@@ -176,12 +176,50 @@ C · <b>vision model</b> — Poe <code>gpt-4o</code>, temperature 0, fixed JSON 
 <section>
 <h2>What route C said, in aggregate</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
-<div><h3>Subject</h3><table><tbody><tr><td>photograph</td><td class="num">20</td><td class="num">40%</td></tr><tr><td>object</td><td class="num">15</td><td class="num">30%</td></tr><tr><td>illustration</td><td class="num">9</td><td class="num">18%</td></tr><tr><td>documentary</td><td class="num">4</td><td class="num">8%</td></tr><tr><td>?</td><td class="num">1</td><td class="num">2%</td></tr><tr><td>pure_type</td><td class="num">1</td><td class="num">2%</td></tr></tbody></table></div>
+<div><h3>Subject</h3><table><tbody><tr><td>photograph</td><td class="num">20</td><td class="num">40%</td></tr><tr><td>object</td><td class="num">15</td><td class="num">30%</td></tr><tr><td>illustration</td><td class="num">9</td><td class="num">18%</td></tr><tr><td>documentary</td><td class="num">4</td><td class="num">8%</td></tr><tr><td>None</td><td class="num">1</td><td class="num">2%</td></tr><tr><td>pure_type</td><td class="num">1</td><td class="num">2%</td></tr></tbody></table></div>
 <div><h3>Rhetorical figure</h3><table><tbody><tr><td>visual_pun</td><td class="num">15</td><td class="num">30%</td></tr><tr><td>documentary</td><td class="num">10</td><td class="num">20%</td></tr><tr><td>contrast</td><td class="num">8</td><td class="num">16%</td></tr><tr><td>exaggeration</td><td class="num">7</td><td class="num">14%</td></tr><tr><td>none</td><td class="num">4</td><td class="num">8%</td></tr><tr><td>personification</td><td class="num">3</td><td class="num">6%</td></tr><tr><td>?</td><td class="num">1</td><td class="num">2%</td></tr><tr><td>repeat</td><td class="num">1</td><td class="num">2%</td></tr><tr><td>irony</td><td class="num">1</td><td class="num">2%</td></tr></tbody></table></div>
 <div><h3>Tone</h3><table><tbody><tr><td>aspirational</td><td class="num">15</td><td class="num">30%</td></tr><tr><td>neutral</td><td class="num">14</td><td class="num">28%</td></tr><tr><td>urgent</td><td class="num">10</td><td class="num">20%</td></tr><tr><td>ironic</td><td class="num">6</td><td class="num">12%</td></tr><tr><td>warm</td><td class="num">3</td><td class="num">6%</td></tr><tr><td>?</td><td class="num">1</td><td class="num">2%</td></tr><tr><td>humorous</td><td class="num">1</td><td class="num">2%</td></tr></tbody></table></div>
 </div>
 <p class="q">A single run per board at temperature 0. The full run repeats the call three times and reports an agreement rate; a field below 2/3 is reported as unstable rather than as a label.</p>
 </section>
+
+<section>
+<h2>Patterns — what 50 boards can and cannot say</h2>
+<p class="lede">Simon's question: <i>“we are looking for patterns and common tactics — maybe hard for 50 entries?”</i> The honest answer is both. <b>50 cannot resolve category × decade cells</b> (n = 2–3 each) <b>or medal effects</b>, and it should not be used for a cross-year claim about copy length. But it is already enough to show one structural trap, four tactics with countable counts, and a defect in route B that has to be fixed before any claim is made.</p>
+
+<h3>1 · The trap: the eras are not measuring the same object</h3>
+<table><thead><tr><th>era</th><th class="num">boards</th><th class="num">median characters</th><th class="num">median text area</th><th class="num">median text blocks</th><th class="num">zero-text boards</th></tr></thead>
+<tbody><tr><td>1990s</td><td class="num">15</td><td class="num">21</td><td class="num">22%</td><td class="num">4</td><td class="num">4</td></tr><tr><td>2000s</td><td class="num">18</td><td class="num">18</td><td class="num">23%</td><td class="num">3</td><td class="num">2</td></tr><tr><td>2010s–20s</td><td class="num">17</td><td class="num">847</td><td class="num">38%</td><td class="num">35</td><td class="num">2</td></tr></tbody></table>
+<p class="lede">Text tripled after 2010 — which looks like a finding and is not. Restrict the same measurement to <b>print boards only</b>:</p>
+<table style="max-width:640px"><thead><tr><th>era</th><th class="num">n</th><th class="num">median chars</th><th>the three values</th></tr></thead>
+<tbody><tr><td>1990s</td><td class="num">3</td><td class="num">97</td><td style="font-size:13.5px;color:var(--muted)">97, 123, 70</td></tr><tr><td>2000s</td><td class="num">3</td><td class="num">19</td><td style="font-size:13.5px;color:var(--muted)">19, 9, 252</td></tr><tr><td>2010s–20s</td><td class="num">3</td><td class="num">48</td><td style="font-size:13.5px;color:var(--muted)">10, 48, 116</td></tr></tbody></table>
+<p class="lede">No trend survives. The jump is the container: a 2010s <i>case board</i> carries a client name, results, sometimes a paragraph of explanation — text that is <b>about</b> the ad, not in it. Any “ads got wordier / shorter” claim computed across the whole set would be measuring the filing habit of the archive.</p>
+<div class="note">This is the single most useful thing the pilot produced: the confound is now known before the 2,018-picture run, not discovered after the column was drafted.</div>
+
+<h3>2 · Tactic: irony overtakes complement</h3>
+<table style="max-width:640px"><thead><tr><th>era</th><th class="num">complement (image + words both needed)</th><th class="num">irony (image contradicts words)</th><th class="num">repeat</th></tr></thead>
+<tbody><tr><td>1990s</td><td class="num">7 (47%)</td><td class="num">5 (33%)</td><td class="num">2</td></tr><tr><td>2000s</td><td class="num">13 (72%)</td><td class="num">5 (28%)</td><td class="num">0</td></tr><tr><td>2010s–20s</td><td class="num">7 (41%)</td><td class="num">9 (53%)</td><td class="num">0</td></tr></tbody></table>
+<p class="lede">Early boards ask the reader to combine a picture with a line. Later boards increasingly put the two in opposition — the image says one thing, the copy says its opposite, and the joke is in the gap. Small numbers, but the direction is consistent with the qualitative reading of the boards and with the “visual pun” share rising.</p>
+
+<h3>3 · Tactic: nobody in these ads looks at you</h3>
+<p class="lede">Of 50 boards: <b>observed scene 27</b> · <b>no person 20</b> · <b>direct address 2</b>. In a form built on interruption, the Hong Kong boards here almost never break the fourth wall — the viewer is a witness to a scene, not the person being spoken to. 2 of 50 is the clearest single tactic in the set.</p>
+
+<h3>4 · Tactic: the object is the hero</h3>
+<p class="lede">Subject: <b>photograph 20</b> · <b>object 15</b> · <b>illustration 9</b> · documentary 4 · pure type 1. Nearly a third of the boards make the product or a single thing the entire picture — no people, no scene, one object doing the work. That is a house tactic in its own right, and it is the one that survives best into the 2020s.</p>
+
+<h3>5 · Defect: route B is under-reading, and it is fixable</h3>
+<p class="lede"><b>8 of 50 boards returned no text at all</b>, and the 1990s print boards returned 70–123 characters where the qualitative reading of the same boards describes long copy. Two causes: OCR on a photographed poster at 305 px thumbnail scale, and stylised type. <b>Until that is fixed, any character-count claim is invalid</b> — the number would measure OCR failure, not design change.</p>
+<p class="lede">Fix, in order: fetch the full board (already done), upscale to ≤2,000 px for OCR, and re-run the 8 zero-text boards through a vision model with an OCR-only prompt as a cross-check.</p>
+
+<h3>6 · What 50 cannot answer</h3>
+<div class="panel"><dl>
+<dt>category × era</dt><dd>2–3 boards per cell. Any cell-level claim is noise.</dd>
+<dt>medal effects</dt><dd>medal is confounded with era in this sample (most 2000s boards are Gold, most modern ones are Bronze/Silver), so “Silver boards have more text” is an artefact of when they were filed, not of quality.</dd>
+<dt>trends of a few points</dt><dd>with n = 15–18 per era, a 10-point difference is inside sampling error. Only 25-point-plus gaps are worth reporting.</dd>
+<dt>what 50 can do</dt><dd>expose confounds, name tactics with counts, and price the full run — which is what it was for.</dd>
+</dl></div>
+</section>
+
 
 <section>
 <h2>Does the answer depend on the model? 10 boards, two backends</h2>
