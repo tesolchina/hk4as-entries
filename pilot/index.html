@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pilot — three routes on 50 boards</title>
+<style>
+:root{
+  --bg:#f7f5f1; --panel:#fff; --ink:#1c1a17; --muted:#5f594d; --line:#e2ddd3;
+  --accent:#8a2b12; --accent-soft:#f3e7e2; --ok:#1d6b3a; --ok-soft:#e6f1e9;
+  --warn:#8a6a12; --warn-soft:#f7f0dc; --blue:#2b4a6f; --blue-soft:#e8eef6;
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font:17px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans TC",sans-serif}
+.wrap{max-width:1440px;margin:0 auto;padding:0 28px 72px}
+header{background:var(--panel);border-bottom:1px solid var(--line);padding:22px 0 18px}
+header .wrap{padding-bottom:0}
+h1{margin:0 0 6px;font-size:27px;letter-spacing:.2px;line-height:1.25}
+.sub{color:var(--muted);font-size:15px}
+nav.site{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+nav.site a{font-size:14px;padding:7px 15px;border-radius:999px;border:1px solid var(--line);
+           background:#fbfaf7;color:var(--muted);text-decoration:none}
+nav.site a:hover{border-color:#c9c0b2;color:var(--ink)}
+nav.site a.on{background:var(--accent-soft);border-color:#e3c9c0;color:var(--accent);font-weight:600}
+.stats{display:flex;gap:34px;flex-wrap:wrap;margin:22px 0 6px}
+.stat{font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
+.stat b{display:block;font-size:25px;color:var(--ink);font-weight:650;letter-spacing:0;
+        text-transform:none;line-height:1.25}
+section{margin-top:44px}
+h2{font-size:21px;margin:0 0 8px;letter-spacing:.1px}
+h3{font-size:17px;margin:28px 0 10px}
+.lede{color:var(--muted);font-size:15.5px;margin:0 0 16px;max-width:82ch}
+table{width:100%;border-collapse:collapse;background:var(--panel);margin:10px 0 6px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);font-size:14.5px;vertical-align:top}
+th{background:#fbfaf7;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.sum td{font-weight:650;background:#fbfaf7}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.filters{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line);
+         padding:12px 0;display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin-bottom:18px}
+.f{display:flex;flex-direction:column;gap:4px}
+.f label{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+select,input[type=search]{padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:#fff;
+        font:inherit;font-size:14.5px;min-width:132px;color:inherit}
+input[type=search]{min-width:280px}
+.chk{display:flex;align-items:center;gap:7px;font-size:14px;color:var(--muted);padding-bottom:9px}
+.chk input{width:17px;height:17px}
+.count{font-size:13.5px;color:var(--muted);padding-bottom:9px;margin-left:auto}
+.btn{padding:8px 15px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;
+     font:inherit;font-size:14px;text-decoration:none;color:var(--ink);display:inline-block}
+.btn:hover{border-color:#c9c0b2}
+.btn:disabled{opacity:.4;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;
+      text-decoration:none;color:inherit;display:flex;flex-direction:column;text-align:left;padding:0;cursor:pointer;font:inherit}
+.card:hover{border-color:#c9c0b2;box-shadow:0 2px 10px rgba(0,0,0,.07)}
+.thumb{aspect-ratio:4/3;background:#efece6;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .no{font-size:12.5px;color:#9d9587;text-align:center;padding:0 10px;line-height:1.4}
+.cap{padding:10px 12px 12px}
+.cap b{display:block;font-size:15px;font-weight:600;line-height:1.32;margin-bottom:3px;
+       display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cap span{font-size:12.5px;color:var(--muted)}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;border:1px solid var(--line);
+      background:#fff;color:var(--muted);white-space:nowrap}
+.pill.a{background:var(--ok-soft);border-color:#cfe3d5;color:var(--ok)}
+.pill.b{background:var(--blue-soft);border-color:#d3dfec;color:var(--blue)}
+.pill.c{background:var(--warn-soft);border-color:#e6d9b0;color:var(--warn)}
+.pill.n{background:#f1efe9;border-color:#e2ddd3;color:#8b8375}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{font-size:13px;padding:4px 11px;border-radius:999px;background:#f1efe9;border:1px solid var(--line)}
+.pager{display:flex;gap:10px;align-items:center;margin-top:22px;font-size:14.5px}
+.pager .mid{margin:0 auto 0 0;color:var(--muted)}
+.detail{position:fixed;inset:0 0 0 auto;width:min(640px,94vw);background:var(--panel);
+        border-left:1px solid var(--line);box-shadow:-8px 0 30px rgba(0,0,0,.12);
+        transform:translateX(102%);transition:transform .18s ease;z-index:30;overflow-y:auto;padding:26px 28px}
+.detail.open{transform:none}
+.detail .x{position:absolute;top:14px;right:18px;border:0;background:none;font-size:26px;cursor:pointer;color:var(--muted)}
+.detail h2{font-size:22px;margin:10px 0 4px;padding-right:36px}
+.detail .meta{color:var(--muted);font-size:14px;margin-bottom:14px}
+.detail img{width:100%;border:1px solid var(--line);border-radius:8px;margin:8px 0 14px;background:#efece6}
+dl{display:grid;grid-template-columns:120px 1fr;gap:8px 12px;margin:0;font-size:14.5px}
+dt{color:var(--muted)}
+dd{margin:0}
+.note{border-left:4px solid var(--accent);background:var(--accent-soft);padding:14px 18px;
+      font-size:15px;border-radius:0 8px 8px 0;margin:16px 0}
+.note.ok{border-color:var(--ok);background:var(--ok-soft)}
+.note.blue{border-color:var(--blue);background:var(--blue-soft)}
+details{border-top:1px solid var(--line);padding:14px 0}
+details>summary{cursor:pointer;font-size:15.5px;font-weight:600;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"▸ ";color:var(--muted)}
+details[open]>summary::before{content:"▾ "}
+.foot{margin-top:52px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;line-height:1.7}
+.foot a{color:var(--accent)}
+/* flow */
+.loop{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:20px 0}
+.loop .node{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 16px;position:relative}
+.loop .node .step{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.loop .node h4{margin:4px 0 6px;font-size:17px;line-height:1.3}
+.loop .node p{margin:0;font-size:14px;color:var(--muted)}
+.flow{display:flex;flex-direction:column;gap:0;margin:22px 0}
+.stage{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.stage .step{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.stage h4{margin:3px 0 8px;font-size:19px}
+.stage p{margin:0;font-size:15px;color:var(--muted)}
+.arrow{text-align:center;color:#b9b1a2;font-size:22px;line-height:1.1;padding:3px 0}
+.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:14px}
+.branch{background:#fbfaf7;border:1px solid var(--line);border-radius:10px;padding:16px 17px}
+.branch h5{margin:0 0 5px;font-size:16px}
+.branch .tool{font-size:13px;color:var(--accent);margin:0 0 8px}
+.branch ul{margin:0;padding-left:18px;font-size:14px;color:var(--muted)}
+.branch li{margin-bottom:5px}
+.ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin:18px 0}
+.ex figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.ex img{width:100%;display:block;background:#efece6;border-bottom:1px solid var(--line)}
+.ex figcaption{padding:13px 15px;font-size:14px;color:var(--muted);line-height:1.55}
+.ex figcaption b{color:var(--ink);display:block;font-size:15px;margin-bottom:4px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;background:#f1efe9;
+     padding:1px 6px;border-radius:4px}
+pre{background:#fbfaf7;border:1px solid var(--line);border-radius:10px;padding:16px 18px;overflow-x:auto;
+    font-size:13.5px;line-height:1.55}
+.q{font-size:14px;color:var(--muted);font-style:italic;margin:8px 0 0}
+.zh{font-size:15.5px;line-height:1.85}
+.zh b{color:var(--accent)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Pilot — three routes on 50 boards</h1>
+<div class="sub">50 boards across 6 categories and 3 eras · layout + OCR + vision model, measured 29 Nov 2026</div>
+<nav class="site"><a href="../">overview</a><a href="../full_pic/">full_pic</a><a href="../to_analyze/">to_analyze</a><a href="../workflow/">workflow</a><a href="../pilot/" class="on">pilot</a></nav>
+</div></header>
+<main class="wrap">
+
+<div class="stats">
+  <div class="stat">boards analysed<b>50</b></div>
+  <div class="stat">categories<b>6</b></div>
+  <div class="stat">median characters<b>54</b></div>
+  <div class="stat">cross-route conflicts<b>1</b></div>
+  <div class="stat">route C failures<b>1</b></div>
+</div>
+
+<section>
+<h2>What this pilot is for</h2>
+<p class="lede">Not a result — a rehearsal. Fifty boards, deliberately spread across categories and eras, run through all three routes end to end, so that the full run's cost, failure modes and output schema are known before they are spent on two thousand pictures.</p>
+<div class="note blue"><b>The three routes, all on the same 50 pictures.</b><br>
+A · <b>layout</b> — Pillow + NumPy, local, deterministic: white/dark share, saturation, edge density, text-block area, grid seams, dominant colour.<br>
+B · <b>OCR with positions</b> — macOS Vision framework (zh-Hant + en-US), local: every block with height and position, so headline tier, character count and Chinese share are counted, not guessed.<br>
+C · <b>vision model</b> — Poe <code>gpt-4o</code>, temperature 0, fixed JSON schema: subject, rhetorical figure, gaze, image–text division, tone, clarity, why it won.</div>
+</section>
+
+<section>
+<h2>How the 50 were chosen</h2>
+<p class="lede">Six category groups × three board regimes, round-robin so no cell dominates, one picture per MD5, readable boards preferred. Categories and eras are the two axes the column actually argues across, so the sample is stratified on both rather than random.</p>
+<table><thead><tr><th>category group</th><th class="num">1990s</th><th class="num">2000s</th><th class="num">2010s–20s</th><th class="num">total</th></tr></thead>
+<tbody><tr><td>Design & Craft</td><td class="num">3</td><td class="num">3</td><td class="num">3</td><td class="num"><b>9</b></td></tr><tr><td>Digital / Social / Interactive</td><td class="num">0</td><td class="num">3</td><td class="num">2</td><td class="num"><b>5</b></td></tr><tr><td>Film / TV / Cinema</td><td class="num">3</td><td class="num">3</td><td class="num">3</td><td class="num"><b>9</b></td></tr><tr><td>Media / Integrated</td><td class="num">3</td><td class="num">3</td><td class="num">3</td><td class="num"><b>9</b></td></tr><tr><td>Out of Home / Ambient</td><td class="num">3</td><td class="num">3</td><td class="num">3</td><td class="num"><b>9</b></td></tr><tr><td>Print / Press / Poster</td><td class="num">3</td><td class="num">3</td><td class="num">3</td><td class="num"><b>9</b></td></tr><tr class="sum"><td>total</td><td class="num">15</td><td class="num">18</td><td class="num">17</td><td class="num">50</td></tr></tbody></table>
+</section>
+
+<section>
+<h2>What the three routes see, by era</h2>
+<p class="lede">Medians, not means — a handful of boards carry hundreds of characters and would drag an average.</p>
+<div class="panel">
+<div style="font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:8px">median characters of OCR text</div>
+<div style="display:grid;grid-template-columns:170px 1fr 78px;gap:10px;align-items:center;margin:5px 0"><span style="font-size:14px;color:var(--muted)">1990s</span><span style="display:block;background:#eae5db;border-radius:4px;height:20px;position:relative"><span style="display:block;background:var(--accent);opacity:.75;height:20px;border-radius:4px;width:2%"></span></span><span style="font-size:13.5px;text-align:right;font-variant-numeric:tabular-nums">21</span></div><div style="display:grid;grid-template-columns:170px 1fr 78px;gap:10px;align-items:center;margin:5px 0"><span style="font-size:14px;color:var(--muted)">2000s</span><span style="display:block;background:#eae5db;border-radius:4px;height:20px;position:relative"><span style="display:block;background:var(--accent);opacity:.75;height:20px;border-radius:4px;width:2%"></span></span><span style="font-size:13.5px;text-align:right;font-variant-numeric:tabular-nums">18</span></div><div style="display:grid;grid-template-columns:170px 1fr 78px;gap:10px;align-items:center;margin:5px 0"><span style="font-size:14px;color:var(--muted)">2010s–20s</span><span style="display:block;background:#eae5db;border-radius:4px;height:20px;position:relative"><span style="display:block;background:var(--accent);opacity:.75;height:20px;border-radius:4px;width:100%"></span></span><span style="font-size:13.5px;text-align:right;font-variant-numeric:tabular-nums">847</span></div>
+<div style="font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:20px 0 8px">median text-block area (share of the board)</div>
+<div style="display:grid;grid-template-columns:170px 1fr 78px;gap:10px;align-items:center;margin:5px 0"><span style="font-size:14px;color:var(--muted)">1990s</span><span style="display:block;background:#eae5db;border-radius:4px;height:20px;position:relative"><span style="display:block;background:var(--accent);opacity:.75;height:20px;border-radius:4px;width:58%"></span></span><span style="font-size:13.5px;text-align:right;font-variant-numeric:tabular-nums">22.3%</span></div><div style="display:grid;grid-template-columns:170px 1fr 78px;gap:10px;align-items:center;margin:5px 0"><span style="font-size:14px;color:var(--muted)">2000s</span><span style="display:block;background:#eae5db;border-radius:4px;height:20px;position:relative"><span style="display:block;background:var(--accent);opacity:.75;height:20px;border-radius:4px;width:60%"></span></span><span style="font-size:13.5px;text-align:right;font-variant-numeric:tabular-nums">23%</span></div><div style="display:grid;grid-template-columns:170px 1fr 78px;gap:10px;align-items:center;margin:5px 0"><span style="font-size:14px;color:var(--muted)">2010s–20s</span><span style="display:block;background:#eae5db;border-radius:4px;height:20px;position:relative"><span style="display:block;background:var(--accent);opacity:.75;height:20px;border-radius:4px;width:100%"></span></span><span style="font-size:13.5px;text-align:right;font-variant-numeric:tabular-nums">38.4%</span></div>
+<div style="font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:20px 0 8px">median Chinese share of written text</div>
+<div style="display:grid;grid-template-columns:170px 1fr 78px;gap:10px;align-items:center;margin:5px 0"><span style="font-size:14px;color:var(--muted)">1990s</span><span style="display:block;background:#eae5db;border-radius:4px;height:20px;position:relative"><span style="display:block;background:var(--accent);opacity:.75;height:20px;border-radius:4px;width:2%"></span></span><span style="font-size:13.5px;text-align:right;font-variant-numeric:tabular-nums">0%</span></div><div style="display:grid;grid-template-columns:170px 1fr 78px;gap:10px;align-items:center;margin:5px 0"><span style="font-size:14px;color:var(--muted)">2000s</span><span style="display:block;background:#eae5db;border-radius:4px;height:20px;position:relative"><span style="display:block;background:var(--accent);opacity:.75;height:20px;border-radius:4px;width:100%"></span></span><span style="font-size:13.5px;text-align:right;font-variant-numeric:tabular-nums">1.5%</span></div><div style="display:grid;grid-template-columns:170px 1fr 78px;gap:10px;align-items:center;margin:5px 0"><span style="font-size:14px;color:var(--muted)">2010s–20s</span><span style="display:block;background:#eae5db;border-radius:4px;height:20px;position:relative"><span style="display:block;background:var(--accent);opacity:.75;height:20px;border-radius:4px;width:40%"></span></span><span style="font-size:13.5px;text-align:right;font-variant-numeric:tabular-nums">0.6%</span></div>
+</div>
+<p class="q">These are pilot numbers from 50 boards, not findings. They show the routes produce spread where the column needs spread — which is the only thing a pilot has to prove.</p>
+</section>
+
+<section>
+<h2>What route C said, in aggregate</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
+<div><h3>Subject</h3><table><tbody><tr><td>photograph</td><td class="num">20</td><td class="num">40%</td></tr><tr><td>object</td><td class="num">15</td><td class="num">30%</td></tr><tr><td>illustration</td><td class="num">9</td><td class="num">18%</td></tr><tr><td>documentary</td><td class="num">4</td><td class="num">8%</td></tr><tr><td>?</td><td class="num">1</td><td class="num">2%</td></tr><tr><td>pure_type</td><td class="num">1</td><td class="num">2%</td></tr></tbody></table></div>
+<div><h3>Rhetorical figure</h3><table><tbody><tr><td>visual_pun</td><td class="num">15</td><td class="num">30%</td></tr><tr><td>documentary</td><td class="num">10</td><td class="num">20%</td></tr><tr><td>contrast</td><td class="num">8</td><td class="num">16%</td></tr><tr><td>exaggeration</td><td class="num">7</td><td class="num">14%</td></tr><tr><td>none</td><td class="num">4</td><td class="num">8%</td></tr><tr><td>personification</td><td class="num">3</td><td class="num">6%</td></tr><tr><td>?</td><td class="num">1</td><td class="num">2%</td></tr><tr><td>repeat</td><td class="num">1</td><td class="num">2%</td></tr><tr><td>irony</td><td class="num">1</td><td class="num">2%</td></tr></tbody></table></div>
+<div><h3>Tone</h3><table><tbody><tr><td>aspirational</td><td class="num">15</td><td class="num">30%</td></tr><tr><td>neutral</td><td class="num">14</td><td class="num">28%</td></tr><tr><td>urgent</td><td class="num">10</td><td class="num">20%</td></tr><tr><td>ironic</td><td class="num">6</td><td class="num">12%</td></tr><tr><td>warm</td><td class="num">3</td><td class="num">6%</td></tr><tr><td>?</td><td class="num">1</td><td class="num">2%</td></tr><tr><td>humorous</td><td class="num">1</td><td class="num">2%</td></tr></tbody></table></div>
+</div>
+<p class="q">A single run per board at temperature 0. The full run repeats the call three times and reports an agreement rate; a field below 2/3 is reported as unstable rather than as a label.</p>
+</section>
+
+<section>
+<h2>Does the answer depend on the model? 10 boards, two backends</h2>
+<p class="lede">The pilot ran route C on <code>gpt-4o (Poe)</code>. The same 10 boards were then re-run on <code>gemini-2.5-flash</code> through Cheaper Inference, and the labels compared field by field.</p>
+<table style="max-width:520px"><thead><tr><th>field</th><th class="num">agreement</th></tr></thead><tbody><tr><td>subject</td><td class="num">50%</td></tr><tr><td>figure</td><td class="num">30%</td></tr><tr><td>gaze</td><td class="num">50%</td></tr><tr><td>division</td><td class="num">60%</td></tr><tr><td>tone</td><td class="num">70%</td></tr></tbody></table>
+<p class="lede" style="margin-top:12px"><b>Overall 52%.</b> That number is the honest limit on route C: a label both models agree on can be reported; a label they split on is either an unstable field or a genuinely ambiguous picture, and either way it goes to the human read rather than into a chart.</p>
+<details><summary>Where they disagreed, board by board</summary>
+<table><thead><tr><th>id</th><th>year</th><th>gpt-4o says</th><th>gemini-2.5-flash says</th></tr></thead><tbody>
+<tr><td>4</td><td>1991</td><td style="font-size:13px"></td><td style="font-size:13px">Powerful visual and ironic copy highlight the plight of the homeless, making a s</td></tr><tr><td>3225</td><td>2014</td><td style="font-size:13px">Creative storytelling with aspirational visuals drove brand engagement and sales</td><td style="font-size:13px">The campaign successfully elevated the brand's market position and generated sig</td></tr><tr><td>1608</td><td>2005</td><td style="font-size:13px">Evokes perseverance through striking visual storytelling.</td><td style="font-size:13px">Captures the grit and determination of everyday athletes, making the brand relat</td></tr><tr><td>1200</td><td>2001</td><td style="font-size:13px">Clever integration of technology into daily life with subtle humor.</td><td style="font-size:13px">Effectively demonstrates the convenience of accessing messages on the go, integr</td></tr><tr><td>778</td><td>1997</td><td style="font-size:13px">Clever use of barcodes to highlight hidden costs.</td><td style="font-size:13px">Cleverly uses the barcode to represent hidden costs, making the abstract concept</td></tr><tr><td>4245</td><td>2025</td><td style="font-size:13px">Creative use of perspective and scale to inspire curiosity.</td><td style="font-size:13px">Engaging interactive display creates a sense of wonder and aspiration, effective</td></tr><tr><td>1700</td><td>2008</td><td style="font-size:13px">Clever use of football imagery to connect with fans emotionally.</td><td style="font-size:13px">The board effectively uses a football field graphic to present a case study for </td></tr><tr><td>635</td><td>1996</td><td style="font-size:13px">Strong visual metaphor with motivational tone.</td><td style="font-size:13px">The ad effectively uses a visual metaphor of rappelling to convey the journey of</td></tr><tr><td>3042</td><td>2010</td><td style="font-size:13px">Innovative use of IP cameras for real-time betting.</td><td style="font-size:13px">Innovative use of IP camera tech for real-time betting, creating engaging and no</td></tr>
+</tbody></table></details>
+<p class="q">Cheaper Inference is the backend chosen for the full run on cost; this check is what licenses the switch.</p>
+</section>
+
+<section>
+<h2>The 50 boards, with all three routes</h2>
+<p class="lede">Each card shows the board, the vision model's one-line reading, and the raw output of both measurement routes underneath.</p>
+<figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1991/003.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Rain Forests</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1991 · Print / Press / Poster · Leo Burnett Limited · <span class="pill">Best</span></div>
+<div class="chips" style="margin-bottom:12px"></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> —</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1149×1608 · text area 0.093 · edge 0.035 · white 0.693 · #D7BDB6</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.715 · dark 0.074 · saturation 0.187 · h-seams 32 · v-seams 11</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 6 blocks · 97 chars · zh 0 / en 80</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">OVER 10,000 HIONG KONG FEAFLE AREN'T RELYCLINIG NEIVSPAPERS JUST T0 SAVE THE RAIV FORESTS. •3324531 PILEASE TA AAN</p>
+</details>
+<div class="note" style="margin:10px 0 0">⚠ vision model did not return schema</div>
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2000/058.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Stuck</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2000 · Print / Press / Poster · Leo Burnett Limited · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: no_person</span><span class="chip">division: complement</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of metaphor to convey job search ease.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1104×1482 · text area 0.288 · edge 0.069 · white 0.305 · #A47386</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.745 · dark 0.197 · saturation 0.364 · h-seams 2 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 4 blocks · 19 chars · zh 6 / en 13</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">就有計 JobMarkete mad 睇星峊</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2010/A-11-0253_1__Greenpeace%20Melt_print.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Parallel Consequences Campaign</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2010 · Print / Press / Poster · Leo Burnett Limited · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: illustration</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: no_person</span><span class="chip">division: irony</span><span class="chip">tone: urgent</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of tire tracks to highlight environmental impact.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 800×637 · text area 0.469 · edge 0.182 · white 0.722 · #D8D8D7</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.256 · dark 0.033 · saturation 0.01 · h-seams 10 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 1 blocks · 10 chars · zh 0 / en 10</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">GREENPEACE</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1991/002a.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Winter Nostalgia</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1991 · Film / TV / Cinema · The Ball Partnership · <span class="pill">Best</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: no_person</span><span class="chip">division: complement</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of object to convey job search message.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1632×1278 · text area 0.044 · edge 0.015 · white 0.184 · #81808A</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.277 · dark 0.213 · saturation 0.227 · h-seams 28 · v-seams 37</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 0 blocks · 0 chars · zh 0 / en 0</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0"></p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2000/064.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Emperor of Kowloon</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2000 · Film / TV / Cinema · Euro RSCG Ball Partnership · <span class="pill">Best</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: no_person</span><span class="chip">division: complement</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of everyday objects to convey the message effectively.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 881×1428 · text area 0.225 · edge 0.071 · white 0.394 · #C9CFB9</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.617 · dark 0.01 · saturation 0.188 · h-seams 18 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 12 blocks · 195 chars · zh 138 / en 17</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">香大彩秀它意 1|曾灶財 VO：祖先嚟呢度二千七百年喇，2｜曾灶財 VO：乾淨，全香港都係咁架啦。 二千七百年，係九龍城，手榴山頂， 抹咗咯，咪為過囉。 3一曾灶財 VO：秀茂坪，洗到，彩虹村， 洗到，翠屏村翠樂樓，一樣洗到。 4｜曾灶財VO：洗廚房好，洗厠所好， 洗穿梭機兩架都洗到。 5｜曾灶財 VO：有藍威寶，間屋幾大都洗 到，幾大都洗到喇！ 6｜曾灶財 VO：你間屋，冇我咁大掛！ Super：藍威寶 間屋幾大都洗到</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2014/E-90-0624_2__calligraph-board.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Life in Blossom</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2014 · Film / TV / Cinema · Curious Few · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: illustration</span><span class="chip">figure: personification</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Creative storytelling with aspirational visuals drove brand engagement and sales.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 2000×3400 · text area 0.439 · edge 0.145 · white 0.786 · #E4E2E3</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.588 · dark 0.049 · saturation 0.02 · h-seams 15 · v-seams 1</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 90 blocks · 1620 chars · zh 0 / en 1520</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">NEW caligrapn:ink INSPIRED BY CALLIGRAPHY. INK BLACK FINE TO BOLD EYELINES snu vemura HOW THE ART OF BEAUTY TOOK US FROM NO.5 TO NO.3 *LOREAL GROUP BUSINESS DATA 310,000 VIEWS， NO.2 MOST WATCHED YOUTUBE VIDEO THE PROBLEM • No.5 Market Player • No Branaed Content Strategy For Digital THE OPPORTUNITY • We developea the branded content umbrella "The Art of Beauty" Which is a series of projects starti</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1996/066.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Red Plastic Fish</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1996 · Out of Home / Ambient · Ogilvy & Mather Group HK · <span class="pill">Best</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: no_person</span><span class="chip">division: irony</span><span class="chip">tone: ironic</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of visual pun to highlight environmental issues.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1026×1554 · text area 0.13 · edge 0.04 · white 0.1 · #676753</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.66 · dark 0.092 · saturation 0.448 · h-seams 16 · v-seams 8</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 1 blocks · 12 chars · zh 10 / en 0</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">如此海產，豈容天天生產！</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2000/030.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">New Again</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2000 · Out of Home / Ambient · Euro RSCG Ball Partnership · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: observed</span><span class="chip">division: irony</span><span class="chip">tone: ironic</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of humor to highlight product effectiveness.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 929×1395 · text area 0.31 · edge 0.084 · white 0.135 · #858450</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.666 · dark 0.178 · saturation 0.448 · h-seams 1 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 2 blocks · 8 chars · zh 3 / en 5</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">x藍長寶 SWIP</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2010/D-31-0398_1__jaws-tissue02.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Jaws never return Tissue Pack</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2010 · Out of Home / Ambient · Grey Hong Kong · <span class="pill">Silver</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: no_person</span><span class="chip">division: irony</span><span class="chip">tone: urgent</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Creative use of tissue packs to highlight shark finning issue.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 2833×2000 · text area 0.384 · edge 0.109 · white 0.072 · #513C42</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.417 · dark 0.448 · saturation 0.171 · h-seams 3 · v-seams 1</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 51 blocks · 1262 chars · zh 158 / en 1018</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">JAWS never return Tissue Pack Objective Sharks are facing extinction because of one Chinese dish - shark's fin soup. Hong Kong alone consumed 4,460 tons of shark's fin last year. We want to change people's mind about ordering shark's fin soup. Creative Execution We gave each customer a pack of tissues before they entered the restaurant. When the customer opens the pack it appears he is tearing off</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1991/044.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Alan Chan Creations Wrapping Paper</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1991 · Design & Craft · Alan Chan Design Co  · <span class="pill">Silver</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: illustration</span><span class="chip">figure: repeat</span><span class="chip">gaze: no_person</span><span class="chip">division: repeat</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Creative use of patterns to evoke cultural nostalgia.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1413×2991 · text area 0.497 · edge 0.137 · white 0.238 · #9F816C</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.472 · dark 0.173 · saturation 0.39 · h-seams 5 · v-seams 5</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 1 blocks · 1 chars · zh 0 / en 1</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">B</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2005/219.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Nike 2008ing- Bicycle</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2005 · Design & Craft · JWT Shanghai · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: documentary</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: urgent</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Evokes perseverance through striking visual storytelling.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1758×942 · text area 0.236 · edge 0.054 · white 0.183 · #7D6F6C</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.866 · dark 0.188 · saturation 0.162 · h-seams 4 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 1 blocks · 5 chars · zh 5 / en 0</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">奇部进行时</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2010/I-55-0687_1__Greenpeace%20Melt.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Melt</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2010 · Design & Craft · Leo Burnett Limited · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: illustration</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: no_person</span><span class="chip">division: irony</span><span class="chip">tone: urgent</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of tire tracks to depict environmental destruction.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 800×565 · text area 0.537 · edge 0.202 · white 0.687 · #D3D3D2</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.416 · dark 0.039 · saturation 0.013 · h-seams 6 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 2 blocks · 21 chars · zh 0 / en 17</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">GREENPEACE sc8.org.cn/</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1991/041.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Puma Revolution</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1991 · Media / Integrated · The Ball Partnership · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: contrast</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Dynamic visuals embody energy and movement, aligning with brand ethos.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1152×3215 · text area 0.229 · edge 0.065 · white 0.357 · #A28493</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.358 · dark 0.088 · saturation 0.307 · h-seams 33 · v-seams 6</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 4 blocks · 21 chars · zh 21 / en 0</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">禁不住動力 禁不住動力 禁不住動力 禁不佳的動力</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2009/134.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Nike Football Ignite Campaign</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2009 · Media / Integrated · McCann Worldgroup Hong Kong · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: illustration</span><span class="chip">figure: exaggeration</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: urgent</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Dynamic storytelling of intense sports moments.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 2170×1976 · text area 0.747 · edge 0.306 · white 0.377 · #A5A19F</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.098 · dark 0.138 · saturation 0.113 · h-seams 2 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 0 blocks · 0 chars · zh 0 / en 0</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0"></p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2010/073.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Future Daily on April Fool</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2010 · Media / Integrated · McCann Worldgroup (Hong Kong) · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: documentary</span><span class="chip">figure: irony</span><span class="chip">gaze: observed</span><span class="chip">division: irony</span><span class="chip">tone: urgent</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Creative use of satire to highlight press freedom issues.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1865×1527 · text area 0.673 · edge 0.208 · white 0.25 · #969289</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.221 · dark 0.205 · saturation 0.152 · h-seams 0 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 118 blocks · 1682 chars · zh 226 / en 1327</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">400 FUTURE DAILY ON APRIL FOOL 2010 TO ALARM THE PUBLIC THE ALARMING DECLINE OF PRESS FREEDOM BACKGROUND / OBJECTIVE 13 years after the handover, Hong Kong is facing increasing threats to press freedom So when Metro Daily came to us for an ad campaign, we convinced them the need to alarm the public the alarming decline of freedom of speech by letting them speak freehy again without foar of getting</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2001/151.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">U-Mail</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2001 · Digital / Social / Interactive · Fingers 10 · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: contrast</span><span class="chip">gaze: observed</span><span class="chip">division: irony</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever integration of technology into daily life with subtle humor.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1644×820 · text area 0.054 · edge 0.017 · white 0.265 · #E1D8D5</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 2.005 · dark 0.0 · saturation 0.067 · h-seams 13 · v-seams 28</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 7 blocks · 50 chars · zh 0 / en 46</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">Tou heve I voice messege 2 faxes 4e-mal J-Mai Mai CRLL DXVERY</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2010/E-33A-0615.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Future Daily on April Fool</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2010 · Digital / Social / Interactive · McCann Worldgroup (Hong Kong) · <span class="pill">Silver</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: documentary</span><span class="chip">figure: documentary</span><span class="chip">gaze: observed</span><span class="chip">division: irony</span><span class="chip">tone: urgent</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Effectively highlighted press freedom decline through a creative and impactful campaign.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1134×1385 · text area 0.26 · edge 0.089 · white 0.02 · #3D3D39</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.819 · dark 0.6 · saturation 0.075 · h-seams 17 · v-seams 13</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 40 blocks · 1131 chars · zh 6 / en 1056</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">FUTURE DAILY ON APRIL FOOL 2010 TO ALARM THE PUBLIC THE ALARMING DECLINE OF PRESS FREEDOM We want press freedom！ 還我新聞自由 BACKGROUND / OBJECTIVE 13 years after the handover, Hong Kong is facing increasing threats to press freedom. So when Metro Daily came to us for an ad campaign， we convinced them the need to alarm the public the alarming decline of freedom of speech by letting them speak freely ag</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1999/031.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Chart</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1999 · Print / Press / Poster · Grey Group Hong Kong · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: pure_type</span><span class="chip">figure: none</span><span class="chip">gaze: no_person</span><span class="chip">division: repeat</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of tournament bracket to convey schedule.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 636×448 · text area 0.277 · edge 0.071 · white 0.077 · #32486F</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.42 · dark 0.009 · saturation 0.6 · h-seams 6 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 11 blocks · 123 chars · zh 1 / en 33</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">98世 13/703:00am 12/7 03:00am 03:80am 03:00am 03:00am 10.：30pm 317 10:30pm 03:60am 03008m 03:00am o3:00am o3300am 1030pm 10790pm 1680pm 10:0pm</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2008/108.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">adidas Olympic Print - Zheng Zhi</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2008 · Print / Press / Poster · TBWA\CHINA · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: exaggeration</span><span class="chip">gaze: observed</span><span class="chip">division: irony</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Dynamic depiction of teamwork and aspiration.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 591×419 · text area 0.163 · edge 0.047 · white 0.001 · #ADA79A</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.411 · dark 0.0 · saturation 0.113 · h-seams 6 · v-seams 2</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 1 blocks · 9 chars · zh 6 / en 0</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">郵型+13亿人单金</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2023/A-5-0050_1__bSamsung%20POWERbot%20Playroom%205Mb.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Playroom</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2023 · Print / Press / Poster · Cheil HK · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: exaggeration</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Creative visualization of thorough cleaning with engaging storytelling.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1520×1075 · text area 0.301 · edge 0.087 · white 0.04 · #A37B7B</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.414 · dark 0.035 · saturation 0.313 · h-seams 1 · v-seams 11</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 5 blocks · 48 chars · zh 0 / en 46</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">SAMSUNG COVERSス LNOOK AND CRANNY POWERbot™ Robot Vacuum</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1997/240.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Bar Code/ High Risk Driver/ Administration Costs</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1997 · Film / TV / Cinema · Bates Hong Kong Limited · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: no_person</span><span class="chip">division: irony</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of barcodes to highlight hidden costs.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 438×637 · text area 0.211 · edge 0.065 · white 0.855 · #E8E9E7</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.688 · dark 0.007 · saturation 0.035 · h-seams 18 · v-seams 8</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 11 blocks · 202 chars · zh 0 / en 158</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">Bar Coce 02827|33880 02827|33880 28273388 HSBC Insurance VO:There could he all kinds of hidcen costs in yearcar insurance. By Taking our these urnecessury costy we can keep your insuratce premumto 3 TTUTTETEUIT. Insure［Vireet 28:7 3388.</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2008/252.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">adidas Olympic TVC- Together</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2008 · Film / TV / Cinema · TBWA\CHINA · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: exaggeration</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Dynamic storytelling with bold visuals and inspiring message.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 591×620 · text area 0.284 · edge 0.076 · white 0.138 · #C6BAAC</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.953 · dark 0.0 · saturation 0.138 · h-seams 9 · v-seams 2</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 1 blocks · 17 chars · zh 0 / en 17</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">MPOSSIBLEIS NOTHIN</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2025/C-28-0087.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">We've Made It Better - Trev Falls Off His Bike</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2025 · Film / TV / Cinema · Dentsu Creative · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: exaggeration</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: ironic</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Humorous exaggeration effectively highlights app improvements.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1840×1304 · text area 0.266 · edge 0.076 · white 0.011 · #646063</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.411 · dark 0.246 · saturation 0.269 · h-seams 4 · v-seams 6</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 37 blocks · 994 chars · zh 0 / en 929</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">HSBC Life：） We've made ourapp better The Challenge HSBC Hong Kong refreshed its mobile app to make everyday banking smoother. But in one of the world's most financially fluent markets, understanding banking wasn't the issue. Patience was. When things go wrong， people don't want explanations or feature claims. They want banking to work instantly. Yet most banking apps responded by explaining more a</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1999/055.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Water Colours</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1999 · Out of Home / Ambient · DMB&B · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: no_person</span><span class="chip">division: irony</span><span class="chip">tone: ironic</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever juxtaposition of toothpaste and paint tubes.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 618×435 · text area 0.156 · edge 0.053 · white 0.837 · #F1E7DD</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.421 · dark 0.0 · saturation 0.087 · h-seams 17 · v-seams 17</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 0 blocks · 0 chars · zh 0 / en 0</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0"></p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2008/270.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">'AS ONE' 'FOOSBALL' TOURNAMENT</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2008 · Out of Home / Ambient · TBWA\Tequila Hong Kong · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: documentary</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Creative use of live foosball to engage audiences.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 586×416 · text area 0.337 · edge 0.088 · white 0.233 · #BCB6A6</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.409 · dark 0.0 · saturation 0.147 · h-seams 5 · v-seams 3</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 4 blocks · 57 chars · zh 0 / en 54</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">adidas 'AS ONE'FOOSBALL'TOURNAMENT BACKGROUND SOLUTION RESULTS</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2025/B-20-0120_1__bLaunchPhoto1.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Taking Off Again with Kai Tak</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2025 · Out of Home / Ambient · Leo Hong Kong · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: contrast</span><span class="chip">gaze: observed</span><span class="chip">division: irony</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Creative use of perspective and scale to inspire curiosity.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 8256×5504 · text area 0.355 · edge 0.121 · white 0.09 · #91848A</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.5 · dark 0.16 · saturation 0.181 · h-seams 0 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 0 blocks · 0 chars · zh 0 / en 0</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0"></p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1997/190.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Camp Leo Creative Fitness Kit</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1997 · Design & Craft · Leo Burnett Limited · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: none</span><span class="chip">gaze: no_person</span><span class="chip">division: complement</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Innovative packaging design with interactive storytelling elements.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 608×449 · text area 0.273 · edge 0.082 · white 0.127 · #6C7681</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.354 · dark 0.136 · saturation 0.249 · h-seams 2 · v-seams 4</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 0 blocks · 0 chars · zh 0 / en 0</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0"></p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2006/048.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">"My First Love" / "My Brother & Me" & "Kai Tak Boys" Giant Mo</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2006 · Design & Craft · McCann Worldgroup Hong Kong · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: illustration</span><span class="chip">figure: documentary</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Nostalgic storytelling with vibrant visuals celebrating cultural heritage.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 367×1589 · text area 0.201 · edge 0.064 · white 0.127 · #A3A087</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.231 · dark 0.0 · saturation 0.303 · h-seams 9 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 11 blocks · 78 chars · zh 45 / en 33</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">童夢場錄 特募真 人刻青毒 心管月 胃腰泰别空六十周年 PaciFick 革賀國在蔵率十関年 GCohe Feuneseer Raalarare C世R串 動真青表長 容学暮者横理</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2025/G-109-0046_1__bChineseLine.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Preface Just Start Movement</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2025 · Design & Craft · Preface · <span class="pill">Merit</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: documentary</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Effective integration of AI messaging into urban life visuals.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 3400×2000 · text area 0.555 · edge 0.162 · white 0.133 · #858989</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.7 · dark 0.08 · saturation 0.208 · h-seams 0 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 47 blocks · 412 chars · zh 178 / en 189</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">既對手 手？ EFACE WAl， 只會困喺自己嘅九龍城案 PCW I PoEFrAea wang 今年暑假， 我們想讓一百萬人接智Al。 ③ SOEe PREFACE -AA商 JE AI暑期課程 現正招生 中checkIQ？ 不如check Al-Q 學習AI 始於今夏 A習滑健型 行過路過 唔好畀未來同你刷身而過。 時代喺對面 未來時代，喺呢邊。 PREF #LearnTechWithPreface AI，保你暖對手“定係你對手？ Juststart. 學習Ak A29帶你去機場， AI帶你直通世界！ TAX工 PREFACE 學習Al 始於今夏 呢位士司機 都可能學緊AI，你呢？ 可能你未發現， 2025係學習AI嘅尾班車。 學習AI始於今夏 PREFACE 仲check 1Q？不如check Al-Q Q juststart.preface.ai） Al，係你嘅對手”定係你對手？</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1991/043.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">MTR Reliability</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1991 · Media / Integrated · J. Walter Thompson Co. Ltd · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: illustration</span><span class="chip">figure: exaggeration</span><span class="chip">gaze: observed</span><span class="chip">division: irony</span><span class="chip">tone: ironic</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Bold visuals with humorous exaggeration effectively convey the message.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 2126×3187 · text area 0.224 · edge 0.063 · white 0.432 · #C0AAA9</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.667 · dark 0.099 · saturation 0.266 · h-seams 12 · v-seams 5</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 22 blocks · 148 chars · zh 73 / en 34</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">去跳健康舞 PARTY前• 6:04 PM. 去卡拉 OK按咪前• 何車⋯ 特別的® 給特別的你 再度潤 再度 3557 PM. 4:08PM. 06:12PM. 6:22 PM. 6:42 PM. 6:45 PN 多咗時間扮多炒扮 杯附春鳳台上 IMLARINDALNDA可不可不要走， 本有酸高時豚嚼傳面 晤炎面。 多咗時間唱多發唱 各話咁快就到</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2008/378.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Probably the Best Moment in Euro08</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2008 · Media / Integrated · OMD HK · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: documentary</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of football imagery to connect with fans emotionally.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 576×410 · text area 0.224 · edge 0.072 · white 0.005 · #878B76</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.405 · dark 0.0 · saturation 0.228 · h-seams 4 · v-seams 2</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 5 blocks · 63 chars · zh 0 / en 58</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">crleLerg O GANAE Carlsberg- Probably the Best Moment in Euro08 。。 Grlsleig</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2022/I-132-0278_1__bStarlight%20for%20Kam%20Fan%202022%20001.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Starlight</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2022 · Media / Integrated · PS Workshop · <span class="pill">Silver</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: no_person</span><span class="chip">division: irony</span><span class="chip">tone: humorous</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Creative use of CAPTCHA to engage and entertain.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 720×405 · text area 0.522 · edge 0.166 · white 0.057 · #5A3A3D</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.778 · dark 0.507 · saturation 0.621 · h-seams 4 · v-seams 2</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 24 blocks · 589 chars · zh 4 / en 563</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">Coca-Cola Starlight Campaign - Digitize the alienated feelings Our goal was to give youths the confidence to be different, while having some fun in the world of Starlight. We hence leveraged on the most commonly seen digital test-CAPTCHA and turned it into a humorous and fun "lam not an alien" test The digital oxperionce A sorles of Tricky & Fun "Y'm not an alien" CAPTCHA tost： Toll the differonce</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2008/306.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Guinness Passport to Greatness</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2008 · Digital / Social / Interactive · OgilvyOne Worldwide Hong Kong · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: documentary</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of mobile interface to engage audience.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 594×454 · text area 0.12 · edge 0.038 · white 0.02 · #92887B</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.308 · dark 0.0 · saturation 0.139 · h-seams 5 · v-seams 16</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 1 blocks · 8 chars · zh 0 / en 8</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">GUINNESS</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2010/E-36A-0441_1__ps3_part2_t-06_f01.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Kung Fu Rider Viral Video Campaign</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2010 · Digital / Social / Interactive · AGENDA (Hong Kong) Limited · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: documentary</span><span class="chip">figure: contrast</span><span class="chip">gaze: observed</span><span class="chip">division: no_text</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Captures urban life with striking composition and realism.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 720×405 · text area 0.181 · edge 0.057 · white 0.002 · #8C8B92</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.778 · dark 0.0 · saturation 0.131 · h-seams 0 · v-seams 5</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 0 blocks · 0 chars · zh 0 / en 0</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0"></p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1991/057a.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Guard Dog</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1991 · Print / Press / Poster · Backer Spielvogel Bates Ltd · <span class="pill">Silver</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: personification</span><span class="chip">gaze: direct</span><span class="chip">division: irony</span><span class="chip">tone: ironic</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of humor to promote pet adoption.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1038×1098 · text area 0.223 · edge 0.066 · white 0.409 · #A4A2A2</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.945 · dark 0.167 · saturation 0.034 · h-seams 5 · v-seams 6</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 4 blocks · 70 chars · zh 49 / en 5</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">保安主任 品格長好，體魄强健，日夜更工作，忠心耿耿，無不耳咯好（啃胃頭除 外），無犯罪紀錄。有意領養者請電7139104愛護動物協會。 RSPCA</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2000/006.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Waist</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2000 · Print / Press / Poster · J. Walter Thompson Co. Ltd · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: contrast</span><span class="chip">gaze: no_person</span><span class="chip">division: irony</span><span class="chip">tone: urgent</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of irony to highlight cervical cancer awareness.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1089×1455 · text area 0.051 · edge 0.017 · white 0.088 · #C9D7C8</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.748 · dark 0.001 · saturation 0.105 · h-seams 47 · v-seams 31</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 9 blocks · 252 chars · zh 7 / en 226</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">How many people die from an extra inch of fat？ 香港用症基金會 imd Cervical cancer, on the other hand, is a deadly threat to all women. So give it the attention it deserves- don't be the next woman oying of ignorance. Cancertink Hotlne: 2323 7663 www.cancenlund.ong Spondoteo ee CwoW.com Chinese Women on the Web</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2010/A-11-0093_1__Organic%20Town%20Orchard%20Fruit.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Organic Poo Campaign</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2010 · Print / Press / Poster · Leo Burnett Limited · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: no_person</span><span class="chip">division: irony</span><span class="chip">tone: warm</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Creative use of product context to evoke nature.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 3400×2404 · text area 0.053 · edge 0.018 · white 0.001 · #BBC0BB</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.414 · dark 0.012 · saturation 0.057 · h-seams 18 · v-seams 27</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 8 blocks · 116 chars · zh 3 / en 101</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">有機堂 ORGANIC TOwN Shop B4, Basement One, Laguna Ploza ）°ORGANIC BABY FOOD Q PREMIUM ORGANIC BABY FOOD］ Orchard Fruit Peekaboo ENT 40ZM130）</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1991/002b.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Marlboro - CNY '91</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1991 · Film / TV / Cinema · Leo Burnett Limited · <span class="pill">Best</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: documentary</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: warm</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Evokes cultural richness with vibrant composition.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1692×1230 · text area 0.092 · edge 0.028 · white 0.161 · #836151</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.376 · dark 0.248 · saturation 0.444 · h-seams 15 · v-seams 17</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 0 blocks · 0 chars · zh 0 / en 0</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0"></p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2000/062.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Conversation</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2000 · Film / TV / Cinema · Saatchi & Saatchi  · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: documentary</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 3</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Relatable storytelling with a nostalgic tone.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 896×1504 · text area 0.284 · edge 0.075 · white 0.561 · #C0B9BA</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.596 · dark 0.094 · saturation 0.105 · h-seams 13 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 15 blocks · 139 chars · zh 100 / en 10</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">维他妙。 補智 2｜學生甲：好唔好剪短啲頭髮呢？ 學生乙：唔好，長頭髮啱你啲。 搭訕 3｜學生丙：喂，電髮仲好啦！ FVO：各位，搭嗲…呀唔係，搭訕呢種 行為係好唔受歡迎㗎。 4｜其實，你可以選擇搭車、搭船、搭棚 或者搭枱， 始終有造 論世号 5 6|但係就緊記唔好搭訕嘞。 Tagline：始終有益 維他奶</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2015/E-89-0426.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">The Code Word</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2015 · Film / TV / Cinema · J. Walter Thompson Hong Kong  · <span class="pill">Silver</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: personification</span><span class="chip">gaze: direct</span><span class="chip">division: complement</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Creative use of humor to address a sensitive topic.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1423×3342 · text area 0.22 · edge 0.06 · white 0.049 · #C05291</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.426 · dark 0.112 · saturation 0.567 · h-seams 25 · v-seams 11</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 36 blocks · 876 chars · zh 19 / en 825</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">The Canesten CODE WORD OMG 金道買つ Teaser Canesten -The Code Word Trailer with Engsubtitle Ashley eSp-1 Canesten -The Code Word EP1 with Engsubtitle 金道員7 第-集 eSp.2 Canesten - The Code Word EP2 with Engsubtitle JW-TV 皆务号 金道買之思 Riee Bhay y Sta 与同属 YOUTUBE WEBISODES⋯• For Youku access, please click here. iamesten is a sate and effective over-the-counter medication avaiiable riom any Pharnacist to cure y</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1996/067.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">First Day</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1996 · Out of Home / Ambient · Ogilvy & Mather Group HK · <span class="pill">Silver</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: contrast</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Strong visual metaphor with motivational tone.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1464×1046 · text area 0.355 · edge 0.101 · white 0.089 · #9E8451</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.4 · dark 0.134 · saturation 0.485 · h-seams 0 · v-seams 3</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 8 blocks · 197 chars · zh 0 / en 184</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">ON THE FIRST DAY YOU WANT TO GO LAST. ON THE LAST DAY YOU WANT TO GO FIRST. Oufword Bound adventores are not only exaiting and fun, fhey can give you the confidence to face almost anv chollege in ffe/ For more information call now on 2792 4333.</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2000/029.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Brush</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2000 · Out of Home / Ambient · Leo Burnett Limited · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: no_person</span><span class="chip">division: complement</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever metaphor for product benefits, visually striking.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1077×1459 · text area 0.108 · edge 0.022 · white 0.662 · #A7A5A5</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.738 · dark 0.251 · saturation 0.13 · h-seams 35 · v-seams 29</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 1 blocks · 3 chars · zh 0 / en 1</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">A00</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2010/D-30-0851_1__SPCA_Board.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Think Your Place is Small?</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2010 · Out of Home / Ambient · DDB Worldwide Ltd. · <span class="pill">Bronze</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: observed</span><span class="chip">division: irony</span><span class="chip">tone: urgent</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clever use of mailbox design to highlight animal cruelty.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 3400×2000 · text area 0.332 · edge 0.094 · white 0.505 · #BFAF9E</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.7 · dark 0.043 · saturation 0.262 · h-seams 2 · v-seams 2</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 23 blocks · 847 chars · zh 12 / en 809</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">Think your place is small？ Hong Kong is famous for its crampea residential condifions. Could we use this to raise public awareness of the plight of battery-farmed chickens？ Most of Hong Kong's chicken meat and eggs are produced by battery farming. Our task for the SPCA was simple - make people aware of the issue. We knew shock tactics wouldn't work. So we decided to provoke thought instead. By cre</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1992/074.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Creasia '91 Notebook</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1992 · Design & Craft · Leo Burnett Limited · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: none</span><span class="chip">gaze: no_person</span><span class="chip">division: complement</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Elegant design blending tradition and modernity.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1284×1764 · text area 0.089 · edge 0.027 · white 0.284 · #A05559</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.728 · dark 0.158 · saturation 0.509 · h-seams 25 · v-seams 29</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 6 blocks · 10 chars · zh 0 / en 5</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">10 CRR E F 91 1</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2005/179.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Nike Run Free- Road</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2005 · Design & Craft · JWT Shanghai · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: illustration</span><span class="chip">figure: exaggeration</span><span class="chip">gaze: no_person</span><span class="chip">division: irony</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Dynamic metaphor for freedom and movement.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1770×1167 · text area 0.319 · edge 0.078 · white 0.11 · #868B99</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.517 · dark 0.0 · saturation 0.146 · h-seams 1 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 0 blocks · 0 chars · zh 0 / en 0</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0"></p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2010/I-65-0141_1__hi%20tech.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Real-life Betting</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2010 · Design & Craft · McCann Worldgroup (Hong Kong) · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: documentary</span><span class="chip">figure: contrast</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Innovative use of IP cameras for real-time betting.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1684×1191 · text area 0.536 · edge 0.154 · white 0.061 · #407454</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.414 · dark 0.103 · saturation 0.537 · h-seams 1 · v-seams 0</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 35 blocks · 1161 chars · zh 0 / en 1123</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">What's the secrets behind making real-ife bets？ IP camera images are available all over internet. But despite its live surveillance function, these cameras have never before been creatively used in advertising. So we applied the first use of IP camera technology into online gaming： to let people bet on real-life scenarios via IP cam. How could we bet on real-time traffic？ We grabbed feed from a li</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1991/042.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Sport Shoes-Defensive Driving</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">1991 · Media / Integrated · Lintas Hong Kong  · <span class="pill">Silver</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: contrast</span><span class="chip">gaze: no_person</span><span class="chip">division: complement</span><span class="chip">tone: urgent</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Striking visual and text synergy highlights road safety urgency effectively.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1421×1969 · text area 0.636 · edge 0.237 · white 0.227 · #716D6C</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.722 · dark 0.31 · saturation 0.119 · h-seams 2 · v-seams 2</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 5 blocks · 26 chars · zh 21 / en 0</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">去年共有 21251人 在交通意外中 傷亡 馬路危險 不容冒險</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2009/008.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">Happy Whistling Machine</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2009 · Media / Integrated · McCann Worldgroup Hong Kong · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: photograph</span><span class="chip">figure: documentary</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: aspirational</span><span class="chip">clarity_1_5: 4</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Engaged audience with interactive and personalized experience.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1403×2137 · text area 0.3 · edge 0.07 · white 0.338 · #988582</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 0.657 · dark 0.23 · saturation 0.23 · h-seams 8 · v-seams 2</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 2 blocks · 11 chars · zh 5 / en 6</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">Cca Gal 雙人腸歌仔</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2010/079.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">70 Instant Message Packs</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2010 · Media / Integrated · DDB Worldwide Ltd. · <span class="pill">Silver</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: object</span><span class="chip">figure: visual_pun</span><span class="chip">gaze: observed</span><span class="chip">division: complement</span><span class="chip">tone: warm</span><span class="chip">clarity_1_5: 5</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Engaged youth with creative, personalized packaging.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1876×1334 · text area 0.594 · edge 0.164 · white 0.546 · #D7CFC9</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.406 · dark 0.032 · saturation 0.125 · h-seams 2 · v-seams 1</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 41 blocks · 987 chars · zh 10 / en 915</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">70 INSTANT MESSAGE PACKS CHEERS!I NENDE TO 日口Y維他妙 THE CHALLENGE How does a 70 year-old anaiog brand connect wih a digital generation 50 years younger and arive sales？ Vitasoy, a soybean drink so well established that Hong Kong youth felt little attachment to it. THE SOLUTION Teens connect with each other more in text or instant messaging than in person. We transformed Vitasoy packs into instant me</p>
+</details>
+
+</figcaption></figure><figure style="margin:0 0 22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden">
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2001/153.jpg" alt="" style="width:100%;max-height:520px;object-fit:contain;background:#efece6;border-bottom:1px solid var(--line)">
+<figcaption style="padding:16px 18px">
+<b style="font-size:17px">International Financial Centre</b>
+<div style="font-size:14px;color:var(--muted);margin:3px 0 10px">2001 · Digital / Social / Interactive · Fingers 10, BBDO Hong Kong · <span class="pill">Gold</span></div>
+<div class="chips" style="margin-bottom:12px"><span class="chip">subject: illustration</span><span class="chip">figure: none</span><span class="chip">gaze: no_person</span><span class="chip">division: complement</span><span class="chip">tone: neutral</span><span class="chip">clarity_1_5: 3</span></div>
+<p style="font-size:14.5px;margin:0 0 10px"><b>Why it won:</b> Clean design showcasing modernity and sophistication.</p>
+<details style="border-top:1px solid var(--line);padding-top:10px">
+<summary style="font-size:13.5px">route A · layout — 1588×1177 · text area 0.155 · edge 0.038 · white 0.214 · #85807D</summary>
+<p class="q" style="font-family:ui-monospace,Menlo,monospace;font-size:13px">aspect 1.349 · dark 0.0 · saturation 0.1 · h-seams 9 · v-seams 7</p>
+</details>
+<details style="padding-top:10px">
+<summary style="font-size:13.5px">route B · OCR — 12 blocks · 98 chars · zh 0 / en 96</summary>
+<p style="font-size:14px;color:var(--muted);margin:8px 0 0">ifc INTERNATIONAL FINANCE CENTRE ifc ：Design： AFRUT IFE DFFICE TOUIER SHOPPING MALL TC HITE An Elite Hotel TC DKARES</p>
+</details>
+
+</figcaption></figure>
+</section>
+
+<section>
+<h2>What the pilot proved, and what it did not</h2>
+<div class="panel"><dl>
+<dt>worked</dt><dd>all three routes returned structured output on 49/50 boards; OCR is local and free; layout is deterministic; the schema parses.</dd>
+<dt>did not work</dt><dd>1 vision call(s) failed the schema; 1 board(s) produced a cross-route conflict — exactly the cases the human read is for.</dd>
+<dt>cost</dt><dd>50 boards ≈ 12 minutes wall clock, no GPU, one vision call each. Two thousand boards is therefore ~8 hours serial or ~1 hour at 8-way concurrency, plus the vision spend.</dd>
+<dt>next</dt><dd>lock the prompt on this sample, add the three-run agreement check, then run the full set in the order on <a href="../workflow/">the workflow page</a>.</dd>
+</dl></div>
+<p style="margin-top:16px"><a class="btn" href="pilot-50.csv" download>download the 50-row results CSV ↓</a></p>
+</section>
+
+<div class="foot">
+Source: HK4As Kam Fan archive via <code>aaaa.com.hk/work</code>; compiled 2026-11-29.
+
+<br>Data: <a href="../entries.json">entries.json</a> ·
+<a href="https://github.com/tesolchina/hk4as-entries">repo</a> ·
+research record: <a href="https://github.com/luoki0919/SmartDecision/issues/95">SmartDecision#95</a>.
+</div>
+</main>
+</body>
+</html>
