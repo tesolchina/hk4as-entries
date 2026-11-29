@@ -1,0 +1,152 @@
+{
+ "generated_note": "rebuild with analysis/build_verbal_layer.py",
+ "collection": 2012,
+ "ocr": {
+  "nonzero": 1758,
+  "zero": 254,
+  "zero_pct": 12.6
+ },
+ "verbal_layer": {
+  "single": 293,
+  "agree3": 578,
+  "partial": 1108,
+  "none": 33
+ },
+ "by_regime_decade": {
+  "advertisement board|1990s": {
+   "n": 769,
+   "ocr_zero": 96,
+   "median_chars": 118,
+   "median_text_area": 0.21,
+   "ocr_zero_pct": 12.5
+  },
+  "entry board|2000s": {
+   "n": 713,
+   "ocr_zero": 141,
+   "median_chars": 35,
+   "median_text_area": 0.19,
+   "ocr_zero_pct": 19.8
+  },
+  "case board|2010s": {
+   "n": 328,
+   "ocr_zero": 9,
+   "median_chars": 786.0,
+   "median_text_area": 0.386,
+   "ocr_zero_pct": 2.7
+  },
+  "advertisement board|1980s": {
+   "n": 4,
+   "ocr_zero": 2,
+   "median_chars": 29.0,
+   "median_text_area": 0.208,
+   "ocr_zero_pct": 50.0
+  },
+  "case board|2020s": {
+   "n": 198,
+   "ocr_zero": 6,
+   "median_chars": 1046.0,
+   "median_text_area": 0.368,
+   "ocr_zero_pct": 3.0
+  }
+ },
+ "headline_len": {
+  "advertisement board|1990s": {
+   "n": 180,
+   "median": 27.5
+  },
+  "entry board|2000s": {
+   "n": 155,
+   "median": 21
+  },
+  "case board|2010s": {
+   "n": 147,
+   "median": 23
+  },
+  "advertisement board|1980s": {
+   "n": 2,
+   "median": 42.5
+  },
+  "case board|2020s": {
+   "n": 94,
+   "median": 25.5
+  }
+ },
+ "division_by_decade": {
+  "1980s": {
+   "n": 4,
+   "irony_pct": 25.0,
+   "irony_ci": [
+    0,
+    67.4
+   ],
+   "complement_pct": 75.0
+  },
+  "1990s": {
+   "n": 769,
+   "irony_pct": 31.7,
+   "irony_ci": [
+    28.4,
+    35.0
+   ],
+   "complement_pct": 53.6
+  },
+  "2000s": {
+   "n": 713,
+   "irony_pct": 29.7,
+   "irony_ci": [
+    26.4,
+    33.1
+   ],
+   "complement_pct": 62.6
+  },
+  "2010s": {
+   "n": 328,
+   "irony_pct": 14.6,
+   "irony_ci": [
+    10.8,
+    18.5
+   ],
+   "complement_pct": 84.1
+  },
+  "2020s": {
+   "n": 198,
+   "irony_pct": 5.6,
+   "irony_ci": [
+    2.4,
+    8.7
+   ],
+   "complement_pct": 91.9
+  }
+ },
+ "print_only_division": {
+  "1990s": {
+   "n": 319,
+   "irony_pct": 46.4,
+   "complement_pct": 49.8
+  },
+  "2000s": {
+   "n": 181,
+   "irony_pct": 40.3,
+   "complement_pct": 54.7
+  },
+  "2010s": {
+   "n": 45,
+   "irony_pct": 31.1,
+   "complement_pct": 68.9
+  },
+  "2020s": {
+   "n": 12,
+   "irony_pct": 33.3,
+   "complement_pct": 66.7
+  }
+ },
+ "ocr_reliability": {
+  "boards_with_text_area_gt_0_10": 1693,
+  "ocr_missed_over_75pct": 836,
+  "pct": 49.4
+ },
+ "cross_route_conflict": {
+  "ocr_zero_but_consensus_says_text": 196,
+  "ocr_text_but_consensus_says_no_text": 90
+ }
+}
