@@ -1,0 +1,211 @@
+{
+ "id": "912",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "HSBC",
+ "title": "Birth",
+ "md5": "b4e0aeb9559420ad4f24aaa0defa7be1",
+ "px": 1218,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/079.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:49:59",
+ "A": {
+  "px_w": 1218,
+  "px_h": 1901,
+  "aspect": 0.641,
+  "white_share": 0.423,
+  "dark_share": 0.137,
+  "saturation": 0.124,
+  "edge_density": 0.086,
+  "text_area": 0.287,
+  "h_seams": 22,
+  "v_seams": 2,
+  "dominant": "#A19DA1"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 258,
+  "ocr_zh": 0,
+  "ocr_latin": 243,
+  "zh_share": 0.0,
+  "headline_h": 0.0336,
+  "median_h": 0.0146,
+  "type_ratio": 2.29,
+  "text_coverage": 0.05,
+  "ocr_text": "The complere guide to giving birtn chaprer 2. chaprer chapter& WHAT'S NEXT？ HSBC Insurance Your Funure Is Our Future 5. Super: What s Next？ VO: Because you have enough to worry about today. HSBC Insurance provides tne most comprehensive range of products to Iook after tomorrow. 6.Fade in HongkongBank logo.",
+  "blocks": [
+   {
+    "t": "NEXT？",
+    "h": 0.03359302330017089,
+    "x": 0.16553287978364672,
+    "y": 0.21350000034457894,
+    "w": 0.18594104451433918
+   },
+   {
+    "t": "HSBC Insurance",
+    "h": 0.019046511650085418,
+    "x": 0.6417233621641912,
+    "y": 0.2295000003831731,
+    "w": 0.2199546349773912
+   },
+   {
+    "t": "The complere guide to giving birtn",
+    "h": 0.01891621971130364,
+    "x": 0.1402754179688713,
+    "y": 0.8897208700378296,
+    "w": 0.30668849617754246
+   },
+   {
+    "t": "Your Funure Is Our Future",
+    "h": 0.015551032066345227,
+    "x": 0.6415168100516279,
+    "y": 0.19738422039136172,
+    "w": 0.22033089148272966
+   },
+   {
+    "t": "most comprehensive range of products to",
+    "h": 0.014732558250427297,
+    "x": 0.03401361499154834,
+    "y": 0.04050000002046328,
+    "w": 0.38321994061403086
+   },
+   {
+    "t": "WHAT'S",
+    "h": 0.014656441688537636,
+    "x": 0.21085882715744694,
+    "y": 0.24557875602150647,
+    "w": 0.08395128056709186
+   },
+   {
+    "t": "VO: Because you have enough to worry",
+    "h": 0.01465116262435917,
+    "x": 0.0317460291718598,
+    "y": 0.08284883732600856,
+    "w": 0.3673469436336047
+   },
+   {
+    "t": "6.Fade in HongkongBank logo.",
+    "h": 0.014639534950256383,
+    "x": 0.5056689330313419,
+    "y": 0.10599999983177144,
+    "w": 0.29251700890789534
+   },
+   {
+    "t": "chapter&",
+    "h": 0.014015333175659173,
+    "x": 0.5575005729156548,
+    "y": 0.45775818324488027,
+    "w": 0.0867694194156926
+   },
+   {
+    "t": "chaprer",
+    "h": 0.013465280055999784,
+    "x": 0.5573642825164605,
+    "y": 0.768383639600158,
+    "w": 0.0710310735122276
+   },
+   {
+    "t": "chaprer",
+    "h": 0.013349384307861367,
+    "x": 0.06284529112150587,
+    "y": 0.4574778115385766,
+    "w": 0.07129528741940692
+   },
+   {
+    "t": "5. Super: What s Next？",
+    "h": 0.013186046600341839,
+    "x": 0.011337873144473204,
+    "y": 0.10599999981867048,
+    "w": 0.21088434418724403
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses exaggerated scenarios of 'giving birth' to highlight the need for future planning."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHAT'S NEXT?",
+   "why_it_won": "The ad effectively uses a question to engage the viewer, implying a need for future planning."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a visual pun and contrast to highlight the unexpected challenges of life, leading to the need for insurance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking visual puns create memorable urgency for insurance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "What's NEXT?",
+   "why_it_won": "Visual puns shock and stick; irony makes insurance memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun links birth to roasted meat, shocking yet memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative portrayal of life's challenges and insurance relevance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "What's Next?",
+   "why_it_won": "Creative approach to insurance messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of life stages and societal expectations."
+  }
+ }
+}

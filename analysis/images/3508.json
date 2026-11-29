@@ -1,0 +1,204 @@
+{
+ "id": "3508",
+ "year": 2016,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Grey Advertising Hong Kong Limited",
+ "advertiser": "Joy of Life Ltd",
+ "title": "First Photo Last Photo",
+ "md5": "4838edeb005c3da0f128367e9399c22b",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2016/B-53-0217_2__First%20Photo%20Last%20Photo_digital%20supporting%20image_v2.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:30:49",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2000,
+  "aspect": 1.7,
+  "white_share": 0.115,
+  "dark_share": 0.124,
+  "saturation": 0.099,
+  "edge_density": 0.074,
+  "text_area": 0.283,
+  "h_seams": 3,
+  "v_seams": 7,
+  "dominant": "#A6A9AA"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 125,
+  "ocr_zh": 34,
+  "ocr_latin": 90,
+  "zh_share": 0.274,
+  "headline_h": 0.1142,
+  "median_h": 0.0225,
+  "type_ratio": 5.09,
+  "text_coverage": 0.05,
+  "ocr_text": "FIRST PHOTO LAST PHOTO 喜樂生命 Joy of Life 喜樂生命 Joy of Life PECSCL EIRS'T PHIOTO LAST PHOTO 無問斷提供 精彩剩啟體壇動熊 無間斷提供 牆彩刺激 體壇動熊 RECAMEC AREATA CENTCNRC TO CIIC",
+  "blocks": [
+   {
+    "t": "PECSCL EIRS'T PHIOTO LAST PHOTO",
+    "h": 0.11420761489868159,
+    "x": 0.1975001406429731,
+    "y": 0.6992244560169496,
+    "w": 0.18521927777458636
+   },
+   {
+    "t": "FIRST PHOTO LAST PHOTO",
+    "h": 0.042659574508666975,
+    "x": 0.10416666645609318,
+    "y": 0.8723404252301379,
+    "w": 0.4
+   },
+   {
+    "t": "無問斷提供 精彩剩啟體壇動熊",
+    "h": 0.032507022857666046,
+    "x": 0.7073714042171813,
+    "y": 0.2544210035244051,
+    "w": 0.1259135257496553
+   },
+   {
+    "t": "Joy of Life",
+    "h": 0.03219501495361332,
+    "x": 0.1579640190037659,
+    "y": 0.7901685069831783,
+    "w": 0.039792673447552857
+   },
+   {
+    "t": "喜樂生命",
+    "h": 0.03142165660858154,
+    "x": 0.1595144575362498,
+    "y": 0.8023739224821322,
+    "w": 0.03546511481789982
+   },
+   {
+    "t": "喜樂生命",
+    "h": 0.02245242595672603,
+    "x": 0.8444594048836557,
+    "y": 0.891242923370079,
+    "w": 0.050906771491555536
+   },
+   {
+    "t": "無間斷提供",
+    "h": 0.022222221374511686,
+    "x": 0.8241279076322323,
+    "y": 0.2000000004608924,
+    "w": 0.04796511481789978
+   },
+   {
+    "t": "Joy of Life",
+    "h": 0.021322101593017617,
+    "x": 0.8443751808511473,
+    "y": 0.8732895665170503,
+    "w": 0.0510752195470473
+   },
+   {
+    "t": "牆彩刺激",
+    "h": 0.019753086090087857,
+    "x": 0.8299418596991421,
+    "y": 0.17777777801858385,
+    "w": 0.03924418729894308
+   },
+   {
+    "t": "體壇動熊",
+    "h": 0.01749999999999996,
+    "x": 0.8357558132636825,
+    "y": 0.15299999963570055,
+    "w": 0.03924418729894308
+   },
+   {
+    "t": "RECAMEC AREATA CENTCNRC TO CIIC",
+    "h": 0.005080246925354026,
+    "x": 0.6904069754190801,
+    "y": 0.10849999995159054,
+    "w": 0.07848837459788605
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual contrast of life's beginning and end, effectively conveying a serious message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "FIRST PHOTO LAST PHOTO",
+   "why_it_won": "Powerful visual juxtaposition of life and death, effectively conveying a strong social message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses ultrasound images to highlight the issue of gender-selective abortion, creating a powerful and thought-provoking message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor linking birth and death with emotional resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "FIRST PHOTO LAST PHOTO",
+   "why_it_won": "Powerful visual metaphor linking birth and death through ultrasound imagery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful life-cycle narrative through ultrasound imagery across media."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative presentation of impactful themes."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "FIRST PHOTO LAST PHOTO",
+   "why_it_won": "Strong emotional impact and social relevance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Explores the theme of life and death through visual storytelling."
+  }
+ }
+}

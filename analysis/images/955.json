@@ -1,0 +1,155 @@
+{
+ "id": "955",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Sing Tao Daily ",
+ "title": "Pawnshop",
+ "md5": "48e3ba6b8ed1f631bce80ea16adce06a",
+ "px": 1097,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/010.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:05:29",
+ "A": {
+  "px_w": 1097,
+  "px_h": 1416,
+  "aspect": 0.775,
+  "white_share": 0.562,
+  "dark_share": 0.201,
+  "saturation": 0.165,
+  "edge_density": 0.07,
+  "text_area": 0.292,
+  "h_seams": 11,
+  "v_seams": 7,
+  "dominant": "#A69C97"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 41,
+  "ocr_zh": 28,
+  "ocr_latin": 6,
+  "zh_share": 0.824,
+  "headline_h": 0.0959,
+  "median_h": 0.0615,
+  "type_ratio": 1.56,
+  "text_coverage": 0.045,
+  "ocr_text": "金 •Com 周街都係.COm，培辣星島日報［每日雜誌］深入司析，點知邊間買得過？ 星島",
+  "blocks": [
+   {
+    "t": "金",
+    "h": 0.09593022918701177,
+    "x": 0.4315196980783154,
+    "y": 0.5872093041564941,
+    "w": 0.12570356799710175
+   },
+   {
+    "t": "•Com",
+    "h": 0.09236134719848632,
+    "x": 0.45416247877857613,
+    "y": 0.291671206160654,
+    "w": 0.22533459078881052
+   },
+   {
+    "t": "星島",
+    "h": 0.030558139801025397,
+    "x": 0.8367729837621872,
+    "y": 0.07700000002270857,
+    "w": 0.08442776587701617
+   },
+   {
+    "t": "周街都係.COm，培辣星島日報［每日雜誌］深入司析，點知邊間買得過？",
+    "h": 0.015000000000000013,
+    "x": 0.17636021969067506,
+    "y": 0.16400000023502415,
+    "w": 0.6378986973916331
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly juxtaposes traditional pawn shop signs with '.com' to highlight the digital age's impact on everyday life."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "周街都係.com,唔睇星島日報【每日雜誌】深入剖析,點知邊問買得過?",
+   "why_it_won": "Cleverly juxtaposes traditional pawn shop neon with '.Com' to highlight the shift to online information, promoting the newspaper."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a visual pun by combining a traditional pawn shop sign with \".Com\" to highlight the shift to online services, creating an ironic contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Juxtaposes traditional pawnshop neon with .com, mocking digital hype."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "周街都係.com",
+   "why_it_won": "Visual pun on neon sign + .com critiques digital vs street commerce."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Neon sign juxtaposed with .com, mocking digital vs traditional commerce."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of traditional signage to promote modern concepts."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": ".com",
+   "why_it_won": "Clever juxtaposition of traditional and modern elements."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of neon signage in urban context."
+  }
+ }
+}

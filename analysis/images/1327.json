@@ -1,0 +1,141 @@
+{
+ "id": "1327",
+ "year": 2003,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Greenpeace",
+ "title": "School Uniform",
+ "md5": "7b1e617a5be789894e3139ce247b65b2",
+ "px": 1890,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/011.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:24:12",
+ "A": {
+  "px_w": 1890,
+  "px_h": 2382,
+  "aspect": 0.793,
+  "white_share": 0.092,
+  "dark_share": 0.23,
+  "saturation": 0.162,
+  "edge_density": 0.022,
+  "text_area": 0.09,
+  "h_seams": 40,
+  "v_seams": 24,
+  "dominant": "#787771"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 106,
+  "ocr_zh": 0,
+  "ocr_latin": 103,
+  "zh_share": 0.0,
+  "headline_h": 0.093,
+  "median_h": 0.056,
+  "type_ratio": 1.66,
+  "text_coverage": 0.014,
+  "ocr_text": "Who knows whot long term effects Genetically Engineered food could have on yourfomiy GREENTEACE www.greenpeace-china.org",
+  "blocks": [
+   {
+    "t": "www.greenpeace-china.org",
+    "h": 0.09302325372832054,
+    "x": 0.04761904269854337,
+    "y": 0.867732560345142,
+    "w": 0.009157518861155033
+   },
+   {
+    "t": "Who knows whot long term effects Genetically Engineered food could have on yourfomiy GREENTEACE",
+    "h": 0.019033253443131004,
+    "x": 0.24908425547192978,
+    "y": 0.04492023488471508,
+    "w": 0.6868131768766534
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The exaggerated uniform effectively visualizes the potential deformities from GE food, creating an urgent, memorable message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Who knows what long term effects Genetically Engineered food could have on your family?",
+   "why_it_won": "Visually striking and thought-provoking, effectively conveying the potential dangers of GE food."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The exaggerated school uniform effectively visualizes the potential deformities from GE food, creating a disturbing and memorable image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Disturbing visual pun on baby clothes implies GMO risks to children."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Who knows what long term effects Genetically Engineered food could have on your family?",
+   "why_it_won": "Visual pun on baby clothes implies GMO risks to children; emotionally urgent, conceptually sharp."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Baby onesie shaped like GMO corn warns of hidden food risks."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun highlighting food safety concerns."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Who knows what long term effects...",
+   "why_it_won": "Strong visual metaphor for genetic engineering concerns."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Provokes thought on the impact of genetically engineered food."
+  }
+ }
+}

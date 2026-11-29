@@ -1,0 +1,169 @@
+{
+ "id": "1713",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "Diageo Greater China Ltd",
+ "title": "Guinness Passport to Greatness",
+ "md5": "7d06dc68f6d6f660fb57a326b2972c48",
+ "px": 565,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/442.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:52:08",
+ "A": {
+  "px_w": 565,
+  "px_h": 406,
+  "aspect": 1.392,
+  "white_share": 0.02,
+  "dark_share": 0.0,
+  "saturation": 0.121,
+  "edge_density": 0.044,
+  "text_area": 0.136,
+  "h_seams": 2,
+  "v_seams": 14,
+  "dominant": "#877F75"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 114,
+  "ocr_zh": 0,
+  "ocr_latin": 112,
+  "zh_share": 0.0,
+  "headline_h": 0.0314,
+  "median_h": 0.0214,
+  "type_ratio": 1.47,
+  "text_coverage": 0.018,
+  "ocr_text": "Wfy are yeer wmiring that 2Stanf ie if yeu hete Ie frero Wethe faaret seblr ipt AN0 LSie mat aNfgpos lonkirg gim Stete ee tre ber hu ef Guiren",
+  "blocks": [
+   {
+    "t": "Wethe faaret seblr ipt",
+    "h": 0.03142603050518433,
+    "x": 0.18133160777678786,
+    "y": 0.2293953500724739,
+    "w": 0.15481491088867189
+   },
+   {
+    "t": "2Stanf ie if yeu hete Ie frero",
+    "h": 0.023976499745842483,
+    "x": 0.1786186294407304,
+    "y": 0.26274121852714005,
+    "w": 0.15444496154785156
+   },
+   {
+    "t": "aNfgpos lonkirg gim",
+    "h": 0.022539722405488072,
+    "x": 0.18459302158859664,
+    "y": 0.11515151537547907,
+    "w": 0.1031976776123047
+   },
+   {
+    "t": "Wfy are yeer wmiring that",
+    "h": 0.020300361145189294,
+    "x": 0.17732558230216094,
+    "y": 0.3232323233722292,
+    "w": 0.12790697479248042
+   },
+   {
+    "t": "Stete ee tre ber hu ef Guiren",
+    "h": 0.0202764781691932,
+    "x": 0.17587209923209257,
+    "y": 0.0827538249863553,
+    "w": 0.1584302215576172
+   },
+   {
+    "t": "AN0 LSie mat",
+    "h": 0.019297390222881017,
+    "x": 0.2368485147736693,
+    "y": 0.20550282008580278,
+    "w": 0.07281459808349611
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "This campaign effectively used mobile technology to engage rugby fans, offering practical tools and playful interactions related to the event."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "It effectively demonstrates the functionality and user interface of the mobile application in a clear, step-by-step manner."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "This ad effectively showcases the interactive features of the Guinness mobile app, highlighting its utility and engagement for users."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever phone interface parodying bar culture with Guinness branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun: phone becomes bar guide, blending tech and pub culture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever phone interface parodying social interactions with Guinness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Engaging interaction with the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Guinness Hong Kong Survey 2004",
+   "why_it_won": "Engaging questions create a humorous interaction."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of mobile phone for advertising."
+  }
+ }
+}

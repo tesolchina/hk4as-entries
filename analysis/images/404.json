@@ -1,0 +1,190 @@
+{
+ "id": "404",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Pearl & Dean ",
+ "title": "Bra/ Tiger/Mosquito Coil",
+ "md5": "565cacf644d1a0ee2cd89210718f712a",
+ "px": 1418,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/044.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:16:24",
+ "A": {
+  "px_w": 1418,
+  "px_h": 1973,
+  "aspect": 0.719,
+  "white_share": 0.169,
+  "dark_share": 0.033,
+  "saturation": 0.463,
+  "edge_density": 0.085,
+  "text_area": 0.248,
+  "h_seams": 6,
+  "v_seams": 0,
+  "dominant": "#C3B27F"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 164,
+  "ocr_zh": 22,
+  "ocr_latin": 129,
+  "zh_share": 0.146,
+  "headline_h": 0.062,
+  "median_h": 0.0292,
+  "type_ratio": 2.12,
+  "text_coverage": 0.105,
+  "ocr_text": "ADVERTISE ON MTR POSTERS 嶸高創即 用採經一 Gfve you nfuertising a lirtle Hjft. All sizes to meet all advertising necds. 到週顧照樣一 模規小大論無 CALL THE FRIENDLY. PEOPLE AT PEARL & DEAN 貝整 5279125. PoJRAP ON THE MTR.",
+  "blocks": [
+   {
+    "t": "ADVERTISE ON MTR POSTERS",
+    "h": 0.06200312614440917,
+    "x": 0.252259966459096,
+    "y": 0.758550333075218,
+    "w": 0.4860783817041898
+   },
+   {
+    "t": "嶸高創即 用採經一",
+    "h": 0.05449999999999999,
+    "x": 0.2543352681720814,
+    "y": 0.179000000035636,
+    "w": 0.4566473821605529
+   },
+   {
+    "t": "CALL THE FRIENDLY. PEOPLE AT PEARL & DEAN 貝整 5279125. PoJRAP ON THE MTR.",
+    "h": 0.03019829177856448,
+    "x": 0.06846586367733078,
+    "y": 0.045072220118021256,
+    "w": 0.8710406944052069
+   },
+   {
+    "t": "到週顧照樣一",
+    "h": 0.029648467063903783,
+    "x": 0.21789745214371303,
+    "y": 0.09897539805320799,
+    "w": 0.2672451905315542
+   },
+   {
+    "t": "模規小大論無",
+    "h": 0.029209301948547428,
+    "x": 0.5111111072618642,
+    "y": 0.100290697911666,
+    "w": 0.26060606806599873
+   },
+   {
+    "t": "Gfve you nfuertising",
+    "h": 0.016197674274444518,
+    "x": 0.058585863017792145,
+    "y": 0.1468023259032316,
+    "w": 0.15959595108562782
+   },
+   {
+    "t": "advertising necds.",
+    "h": 0.015578280448913517,
+    "x": 0.7958848606704696,
+    "y": 0.13491424354756298,
+    "w": 0.13346826715164284
+   },
+   {
+    "t": "a lirtle Hjft.",
+    "h": 0.013723411083221504,
+    "x": 0.09687138537662747,
+    "y": 0.1333999226242083,
+    "w": 0.08100470382414542
+   },
+   {
+    "t": "All sizes to meet all",
+    "h": 0.013197674274444515,
+    "x": 0.7898989890155437,
+    "y": 0.1525000000537009,
+    "w": 0.14949495105982158
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses typography and footprints to convey the feeling of heat and dancing, creating a dynamic visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "RENOWNED PROMINENCE ADVERTISE ON MTR POSTERS",
+   "why_it_won": "Clever visual pun using lingerie to represent 'lift' for advertising, with a retro aesthetic."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustration of women in bras effectively conveys the product's benefit of giving a \"lift\" and enhancing appearance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Retro glamor meets bold typography, elevating lingerie ads with cultural flair."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "RENOWNED PROMINENCE",
+   "why_it_won": "Bold retro style, clever double meaning, culturally resonant visual pun"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold retro style, clever text, and empowering female imagery."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of vintage style to promote modern advertising."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "RENOWNED PROMINENCE",
+   "why_it_won": "Strong visual appeal and clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Vibrant colors and playful design capture attention."
+  }
+ }
+}

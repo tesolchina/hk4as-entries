@@ -1,0 +1,126 @@
+{
+ "id": "248",
+ "year": 1992,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Triangle Pacific",
+ "advertiser": "Stunt Sportswear International Company",
+ "title": "Quarry",
+ "md5": "b19cd6b7cce1a7583364d47a5376b06f",
+ "px": 1848,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/123.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:06:28",
+ "A": {
+  "px_w": 1848,
+  "px_h": 2166,
+  "aspect": 0.853,
+  "white_share": 0.229,
+  "dark_share": 0.313,
+  "saturation": 0.232,
+  "edge_density": 0.061,
+  "text_area": 0.226,
+  "h_seams": 7,
+  "v_seams": 8,
+  "dominant": "#706C69"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic action shots and dramatic lighting effectively convey the intensity and power of the subject."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Dynamic action shots create a sense of intense physical challenge and determination."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The dynamic action shots and dramatic lighting create a powerful, aspirational narrative of struggle and triumph."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "High-energy visuals convey raw intensity and brand grit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "High-impact visuals convey raw energy and brand intensity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "High-energy visuals capture raw human struggle and triumph dramatically."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the intensity and thrill of extreme sports."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Strength in Every Step",
+   "why_it_won": "Dynamic visuals capture the essence of resilience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the intensity and thrill of extreme sports."
+  }
+ }
+}

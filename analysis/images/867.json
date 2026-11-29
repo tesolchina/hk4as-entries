@@ -1,0 +1,149 @@
+{
+ "id": "867",
+ "year": 1998,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Leo Burnett Limited",
+ "title": "Outside The Box",
+ "md5": "276341dccb55652c39b924ee5b10f946",
+ "px": 1196,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/062.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:48:10",
+ "A": {
+  "px_w": 1196,
+  "px_h": 877,
+  "aspect": 1.364,
+  "white_share": 0.244,
+  "dark_share": 0.215,
+  "saturation": 0.153,
+  "edge_density": 0.04,
+  "text_area": 0.139,
+  "h_seams": 9,
+  "v_seams": 14,
+  "dominant": "#888283"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 14,
+  "ocr_zh": 0,
+  "ocr_latin": 14,
+  "zh_share": 0.0,
+  "headline_h": 0.0645,
+  "median_h": 0.0535,
+  "type_ratio": 1.21,
+  "text_coverage": 0.017,
+  "ocr_text": "G OUTSIDE THE BOX",
+  "blocks": [
+   {
+    "t": "THE",
+    "h": 0.06453476368486477,
+    "x": 0.5508498242721561,
+    "y": 0.7685395175741758,
+    "w": 0.09655120086669922
+   },
+   {
+    "t": "BOX",
+    "h": 0.06421842483999307,
+    "x": 0.5472554742139785,
+    "y": 0.720453398476598,
+    "w": 0.09422879028320308
+   },
+   {
+    "t": "OUTSIDE",
+    "h": 0.042782077034693944,
+    "x": 0.5550419377836225,
+    "y": 0.8186549086584455,
+    "w": 0.09752301788330076
+   },
+   {
+    "t": "G",
+    "h": 0.01782178163203174,
+    "x": 0.2354651163212976,
+    "y": 0.1980198023646772,
+    "w": 0.017441860198974618
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 203 (char 202)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "OUTSIDE THE BOX",
+   "why_it_won": "Clever visual pun on 'thinking outside the box' with a literal jack-in-the-box design."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The literal representation of \"thinking outside the box\" is clever and directly communicates the theme of creativity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'outside the box' with literal box design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "OUTSIDE THE BOX",
+   "why_it_won": "Clever visual pun on creativity; elegant, minimalist execution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'outside the box' with literal box design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of thinking outside the box."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "OUTSIDE THE BOX",
+   "why_it_won": "Clever use of packaging to convey creativity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of thinking outside the box."
+  }
+ }
+}

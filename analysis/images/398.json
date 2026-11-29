@@ -1,0 +1,141 @@
+{
+ "id": "398",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Jardine Riche Monde ",
+ "title": "Stock Market",
+ "md5": "5106d6c0cbf3b655f162fd624c24476e",
+ "px": 1020,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/037.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:15:54",
+ "A": {
+  "px_w": 1020,
+  "px_h": 1848,
+  "aspect": 0.552,
+  "white_share": 0.864,
+  "dark_share": 0.005,
+  "saturation": 0.07,
+  "edge_density": 0.014,
+  "text_area": 0.038,
+  "h_seams": 61,
+  "v_seams": 28,
+  "dominant": "#F2E5E4"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 30,
+  "ocr_zh": 18,
+  "ocr_latin": 4,
+  "zh_share": 0.818,
+  "headline_h": 0.0206,
+  "median_h": 0.0189,
+  "type_ratio": 1.09,
+  "text_coverage": 0.013,
+  "ocr_text": "一萬點之後... 世事無絕對，只有真情趣.軒尼詩 V.S.O.P",
+  "blocks": [
+   {
+    "t": "世事無絕對，只有真情趣.軒尼詩 V.S.O.P",
+    "h": 0.020573780059814473,
+    "x": 0.18137717104396725,
+    "y": 0.06029921747878275,
+    "w": 0.47679276397262793
+   },
+   {
+    "t": "一萬點之後...",
+    "h": 0.017263935089111282,
+    "x": 0.41045356302067726,
+    "y": 0.5137571062509081,
+    "w": 0.1924893199533656
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun linking stock market volatility with traditional good luck symbols, creating an ironic and memorable message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "一萬點之後...",
+   "why_it_won": "Clever visual pun on stock market volatility and traditional good luck symbols, creating an ironic yet aspirational tone for Hennessy."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the goldfish and the red packet creates a clever and memorable image, linking good fortune with the brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on luck and luxury, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "一萬點之後...",
+   "why_it_won": "Visual pun on luck and luxury, ironic text-image contrast"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on luck and luxury, clever cultural symbolism."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a deeper message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "一萬點之後...",
+   "why_it_won": "Clever use of imagery to convey luxury and aspiration."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a message."
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "1651",
+ "year": 2005,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "JWT Shanghai",
+ "advertiser": "LongYin Review",
+ "title": "Aged Ad",
+ "md5": "73660007549b0608831561fcce99ec34",
+ "px": 1772,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/041.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:41:28",
+ "A": {
+  "px_w": 1772,
+  "px_h": 1300,
+  "aspect": 1.363,
+  "white_share": 0.571,
+  "dark_share": 0.0,
+  "saturation": 0.143,
+  "edge_density": 0.038,
+  "text_area": 0.165,
+  "h_seams": 10,
+  "v_seams": 10,
+  "dominant": "#D8C5BC"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 13,
+  "ocr_zh": 13,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.02,
+  "median_h": 0.02,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "幸好有電吟糖不断补给新想法",
+  "blocks": [
+   {
+    "t": "幸好有電吟糖不断补给新想法",
+    "h": 0.01996115182985725,
+    "x": 0.8052325550383482,
+    "y": 0.027722772152575792,
+    "w": 0.1671511688232422
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a box of paper looking like concrete blocks effectively conveys the idea of heavy, substantial ideas."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "幸好有不断补给新想法",
+   "why_it_won": "Clever visual metaphor for the constant need for new ideas, using a mundane object in an unexpected way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image of a box filled with concrete blocks effectively conveys the weight and burden of old ideas, making the text's message impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Worn box holds fresh ideas—visual metaphor for renewal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "幸好有(脑)不断补给新想法",
+   "why_it_won": "Visual pun on brain as recycled paper—clever, minimal, conceptually rich."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Worn box holds pristine paper—ironic contrast highlights value of fresh ideas."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique presentation of everyday objects."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "The Weight of Expectations",
+   "why_it_won": "Strong visual metaphor for hidden value."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "A striking representation of forgotten objects."
+  }
+ }
+}

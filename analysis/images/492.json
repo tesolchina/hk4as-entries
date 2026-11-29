@@ -1,0 +1,211 @@
+{
+ "id": "492",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "ICAC",
+ "title": "Game Show",
+ "md5": "b788ed77545abca808f16121d3f4e722",
+ "px": 1680,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/035.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:22:12",
+ "A": {
+  "px_w": 1680,
+  "px_h": 2994,
+  "aspect": 0.561,
+  "white_share": 0.366,
+  "dark_share": 0.183,
+  "saturation": 0.203,
+  "edge_density": 0.066,
+  "text_area": 0.24,
+  "h_seams": 9,
+  "v_seams": 1,
+  "dominant": "#9E969F"
+ },
+ "B": {
+  "ocr_blocks": 23,
+  "ocr_chars": 204,
+  "ocr_zh": 124,
+  "ocr_latin": 42,
+  "zh_share": 0.747,
+  "headline_h": 0.098,
+  "median_h": 0.0155,
+  "type_ratio": 6.34,
+  "text_coverage": 0.119,
+  "ocr_text": "+ COOP TIONI CAME 賓污遊戲 署政 ICAC 香港勝在有ICAC 可儀：嘩！何生過咗咁多關 有樓又有車嘞。 好，最後一個環節 就係⋯（drum roll） 貪污遊戲！ 搏到就打跛腳都唔駛憂！ 搏唔到呢…成副身家一—無晒！ 今日咁好運， 搏唔搏呀？ 觀眾：搏！搏！搏！搏！ 可儀 ：發達機會仲剩番9.7秒昨！ 何生：搏咪搏！ 可儀：祝你好運嘞，何生！ “令”到圓就贏， 交义就輸啦⋯ MVO：貪污…後果只得一個！ Slogan：香港 勝在有ICAC",
+  "blocks": [
+   {
+    "t": "COOP TIONI CAME",
+    "h": 0.09796869332740998,
+    "x": 0.07817799642681085,
+    "y": 0.6612835262164916,
+    "w": 0.40063607352120534
+   },
+   {
+    "t": "賓污遊戲",
+    "h": 0.05841380688215625,
+    "x": 0.1803519187440429,
+    "y": 0.6633025969451224,
+    "w": 0.22046376182919455
+   },
+   {
+    "t": "+",
+    "h": 0.052325583173182255,
+    "x": 0.5388601024057731,
+    "y": 0.8764534876700534,
+    "w": 0.10103627159481965
+   },
+   {
+    "t": "署政",
+    "h": 0.03212918069415194,
+    "x": 0.6968911926756667,
+    "y": 0.3793604651309933,
+    "w": 0.11658030918666296
+   },
+   {
+    "t": "香港勝在有ICAC",
+    "h": 0.020499331997328007,
+    "x": 0.5414507813941231,
+    "y": 0.3125000000362361,
+    "w": 0.4067357381184896
+   },
+   {
+    "t": "Slogan：香港 勝在有ICAC",
+    "h": 0.019307761488553288,
+    "x": 0.5125840637088124,
+    "y": 0.13311438520295127,
+    "w": 0.2418451763334729
+   },
+   {
+    "t": "ICAC",
+    "h": 0.01925545910954396,
+    "x": 0.694212530122844,
+    "y": 0.3573780844297242,
+    "w": 0.12193763369605659
+   },
+   {
+    "t": "觀眾：搏！搏！搏！搏！",
+    "h": 0.017240449119267143,
+    "x": 0.017908472548805864,
+    "y": 0.07403775871071339,
+    "w": 0.22327428545270647
+   },
+   {
+    "t": "“令”到圓就贏，",
+    "h": 0.016997490872043608,
+    "x": 0.5899247013749901,
+    "y": 0.19690205941120498,
+    "w": 0.13349078950427828
+   },
+   {
+    "t": "好，最後一個環節",
+    "h": 0.01594269395113468,
+    "x": 0.09305812527624392,
+    "y": 0.19842400187907872,
+    "w": 0.15067131405784973
+   },
+   {
+    "t": "何生：搏咪搏！",
+    "h": 0.015661480431566233,
+    "x": 0.01796520626299322,
+    "y": 0.012518097005742135,
+    "w": 0.14800741104852588
+   },
+   {
+    "t": "今日咁好運，",
+    "h": 0.015461643935046232,
+    "x": 0.09307798846465816,
+    "y": 0.12162964361499218,
+    "w": 0.111771483648391
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a game show format to ironically depict the high stakes of corruption, effectively conveying its risks."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "香港 勝在有ICAC",
+   "why_it_won": "Effectively uses game show imagery to highlight the high stakes of corruption."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a game show setting to exaggerate the risks of corruption, making the message urgent and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Satirical game show format exposes corruption with dark humor"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "貪污遊戲",
+   "why_it_won": "Sharp visual pun on corruption as game; ironic tone cuts deep."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative satire on corruption with strong visual metaphors and cultural resonance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative approach to highlight corruption awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Corruption Game",
+   "why_it_won": "Creative approach to a serious topic."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of corruption through humor."
+  }
+ }
+}

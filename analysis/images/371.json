@@ -1,0 +1,176 @@
+{
+ "id": "371",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Live Communications Ltd",
+ "advertiser": "Centaline Property",
+ "title": "Alternative Properties \"Want-Ad\"",
+ "md5": "086d6e157192ddc94f2c382562326493",
+ "px": 1441,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/015.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:13:57",
+ "A": {
+  "px_w": 1441,
+  "px_h": 1067,
+  "aspect": 1.351,
+  "white_share": 0.256,
+  "dark_share": 0.275,
+  "saturation": 0.169,
+  "edge_density": 0.053,
+  "text_area": 0.164,
+  "h_seams": 1,
+  "v_seams": 16,
+  "dominant": "#7E7779"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 102,
+  "ocr_zh": 67,
+  "ocr_latin": 26,
+  "zh_share": 0.72,
+  "headline_h": 0.0295,
+  "median_h": 0.0118,
+  "type_ratio": 2.5,
+  "text_coverage": 0.009,
+  "ocr_text": "中原地康的2業顧間對客戶的紫告、必定5 件坊：中太* 百京旨、研不參千拉段知费，中擦地作准 安不提商美糕新素，搭旗所願客控供多文化解株。 中原地養代理有限公司 CENALNE PRONERTY AGINCY IMTED 尔",
+  "blocks": [
+   {
+    "t": "尔",
+    "h": 0.029469546756228926,
+    "x": 0.9273255814557454,
+    "y": 0.0314341856100977,
+    "w": 0.017441860198974535
+   },
+   {
+    "t": "中原地養代理有限公司",
+    "h": 0.01216216216216226,
+    "x": 0.813953486654119,
+    "y": 0.03513513527705958,
+    "w": 0.1031976776123047
+   },
+   {
+    "t": "中原地康的2業顧間對客戶的紫告、必定5",
+    "h": 0.011787819217991213,
+    "x": 0.04505814198811845,
+    "y": 0.023575638721063275,
+    "w": 0.16279069519042969
+   },
+   {
+    "t": "百京旨、研不參千拉段知费，中擦地作准",
+    "h": 0.011787819217991213,
+    "x": 0.3168604623867301,
+    "y": 0.023575638530739074,
+    "w": 0.1511627960205078
+   },
+   {
+    "t": "安不提商美糕新素，搭旗所願客控供多文化解株。",
+    "h": 0.011787819217991213,
+    "x": 0.5261627883167745,
+    "y": 0.02357563852909894,
+    "w": 0.1976744232177735
+   },
+   {
+    "t": "CENALNE PRONERTY AGINCY IMTED",
+    "h": 0.009823182466867864,
+    "x": 0.8139534867015304,
+    "y": 0.02357563863605794,
+    "w": 0.1031976776123047
+   },
+   {
+    "t": "件坊：中太*",
+    "h": 0.009823182466867753,
+    "x": 0.25872093051473927,
+    "y": 0.02554027518765334,
+    "w": 0.04651162719726565
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a street poster to ironically highlight the difference between informal and professional real estate services."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "上一代濫用木材 下一代等着受害",
+   "why_it_won": "Cleverly uses Chinese characters to illustrate deforestation's impact on future generations."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Authentic street scene with handwritten flyers creates a relatable, trustworthy image for a real estate company."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Street poster mimics real estate ads, ironic twist wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "邊間至係幫到你嘅地產公司，其實一睇就知。",
+   "why_it_won": "Irony between street ad chaos and clean corporate promise wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Juxtaposes gritty street reality with polished real estate promise."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of urban life in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Discover your ideal property in Hong Kong",
+   "why_it_won": "Captures the essence of urban life and real estate."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures urban life and the passage of time."
+  }
+ }
+}

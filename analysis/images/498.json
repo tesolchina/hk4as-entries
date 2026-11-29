@@ -1,0 +1,211 @@
+{
+ "id": "498",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Raise The Red Lantern",
+ "md5": "475ae8c7bc041b6115aa9e7c2e7e66a7",
+ "px": 1654,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/042.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:22:47",
+ "A": {
+  "px_w": 1654,
+  "px_h": 2348,
+  "aspect": 0.704,
+  "white_share": 0.449,
+  "dark_share": 0.384,
+  "saturation": 0.206,
+  "edge_density": 0.055,
+  "text_area": 0.226,
+  "h_seams": 29,
+  "v_seams": 1,
+  "dominant": "#818284"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 327,
+  "ocr_zh": 31,
+  "ocr_latin": 268,
+  "zh_share": 0.104,
+  "headline_h": 0.0913,
+  "median_h": 0.022,
+  "type_ratio": 4.15,
+  "text_coverage": 0.129,
+  "ocr_text": "一日點止五場 即時上演 勾起 们女 一份 大リ代 的無奈 搭地下鐵路 話咁快就到 Super/VO : Raise the Red Lantern （The Title's Typeface） VO:The terrible red lantern， Super/VO : Shining misery aown on all who see it. VO:A path full of obstacles, a heart full of anguish. Super/VO : The unbearable sadness of life. VO:Their story, but a.so yours. Super/VO : Now showing daily, all over Hong Kong. Super/VO : Say MTR and you re almost there.",
+  "blocks": [
+   {
+    "t": "大リ代",
+    "h": 0.09125417420161441,
+    "x": 0.09061352358517752,
+    "y": 0.4931102306214833,
+    "w": 0.25149517682039757
+   },
+   {
+    "t": "们女",
+    "h": 0.054659653359824145,
+    "x": 0.22679780999393548,
+    "y": 0.7657337466047665,
+    "w": 0.10423416266850719
+   },
+   {
+    "t": "搭地下鐵路 話咁快就到",
+    "h": 0.03364565587734236,
+    "x": 0.5463917534158752,
+    "y": 0.5187393523472699,
+    "w": 0.4432989671700234
+   },
+   {
+    "t": "一日點止五場 即時上演",
+    "h": 0.03140183079994108,
+    "x": 0.5132384064507475,
+    "y": 0.8293949674947505,
+    "w": 0.46839585586787713
+   },
+   {
+    "t": "勾起",
+    "h": 0.02489748764687949,
+    "x": 0.06185567070974815,
+    "y": 0.765988372362322,
+    "w": 0.08247422537751758
+   },
+   {
+    "t": "的無奈",
+    "h": 0.023255814482446735,
+    "x": 0.3443298959165058,
+    "y": 0.5058139532626525,
+    "w": 0.1278350534865761
+   },
+   {
+    "t": "VO:A path full of obstacles, a heart full of anguish.",
+    "h": 0.022648736606058484,
+    "x": 0.012193768468139944,
+    "y": 0.19947150009152437,
+    "w": 0.4869535692946077
+   },
+   {
+    "t": "Super/VO : Raise the Red Lantern （The Title's Typeface）",
+    "h": 0.02199324716701212,
+    "x": 0.012252091755201902,
+    "y": 0.32825143219131314,
+    "w": 0.4765029040040243
+   },
+   {
+    "t": "VO:The terrible red lantern，",
+    "h": 0.021828709915915012,
+    "x": 0.0120310280265403,
+    "y": 0.28613234258230824,
+    "w": 0.30594885017736356
+   },
+   {
+    "t": "一份",
+    "h": 0.021802325468047168,
+    "x": 0.030927836091298334,
+    "y": 0.5523255815882875,
+    "w": 0.08453608078132085
+   },
+   {
+    "t": "VO:Their story, but a.so yours.",
+    "h": 0.020442930153321992,
+    "x": 0.012371136208928794,
+    "y": 0.11328790443811554,
+    "w": 0.3216494798948572
+   },
+   {
+    "t": "Super/VO : The unbearable sadness of life.",
+    "h": 0.020161843178016392,
+    "x": 0.012243027620268172,
+    "y": 0.15829065912692297,
+    "w": 0.35483352679583585
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of film stills and evocative typography to promote a movie, creating a sense of drama and intrigue."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "一日點止五場 即時上演",
+   "why_it_won": "Effective use of film stills and text to create a compelling narrative for a movie promotion."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a series of dramatic, film-like stills and text to create a sense of urgency and emotional depth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Red lantern typeface mocks urban despair, MTR as escape"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "一份大時代的無奈",
+   "why_it_won": "Emotional typography + urban grit creates visceral MTR urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional urban narrative with bold typography and cinematic mood."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Powerful visual storytelling about urban life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Raise the Red Lantern (The Title's Typeface)",
+   "why_it_won": "Strong emotional resonance and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Powerful visual storytelling with emotional depth."
+  }
+ }
+}

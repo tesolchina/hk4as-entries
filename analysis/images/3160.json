@@ -1,0 +1,211 @@
+{
+ "id": "3160",
+ "year": 2013,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Leo Burnett, Hong Kong",
+ "advertiser": "Staedtler",
+ "title": "MEmoji",
+ "md5": "48168cfb607d62276c369a055189ea9f",
+ "px": 1420,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2013/A-4B-0073.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:22:59",
+ "A": {
+  "px_w": 1420,
+  "px_h": 868,
+  "aspect": 1.636,
+  "white_share": 0.506,
+  "dark_share": 0.041,
+  "saturation": 0.128,
+  "edge_density": 0.128,
+  "text_area": 0.407,
+  "h_seams": 0,
+  "v_seams": 1,
+  "dominant": "#CAC5C2"
+ },
+ "B": {
+  "ocr_blocks": 30,
+  "ocr_chars": 715,
+  "ocr_zh": 4,
+  "ocr_latin": 677,
+  "zh_share": 0.006,
+  "headline_h": 0.0697,
+  "median_h": 0.019,
+  "type_ratio": 3.67,
+  "text_coverage": 0.087,
+  "ocr_text": "Q STAEDTLER Mars plastic Emojl, now with real emotions. ③ MEmoji by Q STAEDTLER® BrieF: Since 1834, STAEDTLER coloured pencils have helped people express themselves truly and creatively. Nowadays, however, people rely mostly on texting through mobile devices to communicate thoughts and feelings. ［reative: In Asia, emojr is a popular way to add personal touches and emotions to text messages. But are these cookit-cutter graphies enough to express every individual's ungue feelings？ Introducing \"MEmoj'， a mobile app that allows you to use virtual STAEDTLER coloured pencils to create your very own emojt, or MEmoji. Everyone could illustrate their feelings, genuinely and uniquely. 切口 田く / Druw vour MEmoj 図Send mesage © Share or dowrload MEmoj around the wortd → Link to find more real colournd pencils ↓Scan to download MEmoji app Q STAEDTLER®",
+  "blocks": [
+   {
+    "t": "Q STAEDTLER",
+    "h": 0.06967661930964542,
+    "x": 0.8365281903660454,
+    "y": 0.9249416950236887,
+    "w": 0.06107099151611328
+   },
+   {
+    "t": "Emojl, now with real emotions.",
+    "h": 0.05482815057283141,
+    "x": 0.3154069833778477,
+    "y": 0.8739770858911967,
+    "w": 0.3837209167480469
+   },
+   {
+    "t": "Mars plastic",
+    "h": 0.053277129627483766,
+    "x": 0.8402567267908981,
+    "y": 0.9245717676618741,
+    "w": 0.044705387115478556
+   },
+   {
+    "t": "③ MEmoji",
+    "h": 0.037250690491421934,
+    "x": 0.2654237292786448,
+    "y": 0.7899808086200439,
+    "w": 0.08833000183105472
+   },
+   {
+    "t": "Q STAEDTLER®",
+    "h": 0.02887482338763303,
+    "x": 0.6569767439380819,
+    "y": 0.10451306484356326,
+    "w": 0.10174418640136718
+   },
+   {
+    "t": "you to use virtual STAEDTLER coloured pencils",
+    "h": 0.02308027873062657,
+    "x": 0.25135813273578644,
+    "y": 0.5224458471188063,
+    "w": 0.1688009948730469
+   },
+   {
+    "t": "by Q STAEDTLER®",
+    "h": 0.02246867849471723,
+    "x": 0.3502296553500657,
+    "y": 0.7500483214992478,
+    "w": 0.06988952636718754
+   },
+   {
+    "t": "But are these cookit-cutter graphies enough",
+    "h": 0.022074106281986028,
+    "x": 0.25132778159750696,
+    "y": 0.5710506408012637,
+    "w": 0.16883720397949215
+   },
+   {
+    "t": "to express every individual's ungue feelings？",
+    "h": 0.021936587538149532,
+    "x": 0.25137134226684316,
+    "y": 0.5545014864456181,
+    "w": 0.16882696533203123
+   },
+   {
+    "t": "creatively. Nowadays, however, people rely mostly",
+    "h": 0.02188492757794125,
+    "x": 0.25137604417670345,
+    "y": 0.670145399463134,
+    "w": 0.17023857116699215
+   },
+   {
+    "t": "図Send mesage",
+    "h": 0.02138367729374313,
+    "x": 0.348623991807969,
+    "y": 0.22373416278236968,
+    "w": 0.055677124023437496
+   },
+   {
+    "t": "© Share or dowrload MEmoj",
+    "h": 0.021375515652171106,
+    "x": 0.4184521425301298,
+    "y": 0.23252985651125213,
+    "w": 0.09334839630126951
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Effectively bridges traditional art supplies with modern digital communication, offering a creative solution for personal expression."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Emoji, now with real emotions.",
+   "why_it_won": "Effectively showcases a digital product using traditional art supplies, bridging old and new media seamlessly."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "It clearly explains the problem and solution, showcasing the app's features and benefits effectively with a clean layout."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bridges analog pencils with digital emoji creativity seamlessly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Emoji, now with real emotions.",
+   "why_it_won": "Bridges analog creativity with digital expression through clever visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Blends physical pencils with digital emojis for creative self-expression."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of emojis to express emotions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Emoji, now with real emotions.",
+   "why_it_won": "Creative use of traditional tools for modern expression."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of emojis to express emotions."
+  }
+ }
+}

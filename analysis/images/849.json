@@ -1,0 +1,126 @@
+{
+ "id": "849",
+ "year": 1998,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Gallery",
+ "advertiser": "Pearl & Dean/MTR",
+ "title": "Grasshopper",
+ "md5": "1583f94105edce4fefa9b193cb84d565",
+ "px": 1302,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/045.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:46:26",
+ "A": {
+  "px_w": 1302,
+  "px_h": 1829,
+  "aspect": 0.712,
+  "white_share": 0.889,
+  "dark_share": 0.013,
+  "saturation": 0.038,
+  "edge_density": 0.036,
+  "text_area": 0.116,
+  "h_seams": 17,
+  "v_seams": 17,
+  "dominant": "#EAEBE8"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a grasshopper on electrical wires to symbolize nature's peril due to human development, urging environmental awareness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "建設忽略環保 自然走上絕路",
+   "why_it_won": "The visual metaphor of a grasshopper on wires effectively conveys environmental urgency and the consequences of neglecting nature."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a grasshopper on wires resembling grass effectively conveys the environmental message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Striking visual pun merges nature and industry to warn ecological collapse."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "建設忽略環保 自然走上絕路",
+   "why_it_won": "Visual pun merges nature and wire, powerfully warning ecological collapse."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Grasshopper on wire visually puns nature vs. development, urgent eco-warning."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of nature to convey environmental awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "自然走上策略",
+   "why_it_won": "Clever use of imagery to convey environmental message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of nature to convey a message."
+  }
+ }
+}

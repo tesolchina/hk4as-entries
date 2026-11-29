@@ -1,0 +1,141 @@
+{
+ "id": "595",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Batey Ads Hong Kong ",
+ "advertiser": "Aids Concern ",
+ "title": "Rubber Protection",
+ "md5": "30b7207054c58ecb671762dd6616b0b4",
+ "px": 1482,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/013.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:31:11",
+ "A": {
+  "px_w": 1482,
+  "px_h": 1045,
+  "aspect": 1.418,
+  "white_share": 0.91,
+  "dark_share": 0.002,
+  "saturation": 0.043,
+  "edge_density": 0.023,
+  "text_area": 0.071,
+  "h_seams": 25,
+  "v_seams": 21,
+  "dominant": "#F7F2ED"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 10,
+  "ocr_zh": 0,
+  "ocr_latin": 10,
+  "zh_share": 0.0,
+  "headline_h": 0.0376,
+  "median_h": 0.0231,
+  "type_ratio": 1.63,
+  "text_coverage": 0.003,
+  "ocr_text": "ORANGE AIDS",
+  "blocks": [
+   {
+    "t": "AIDS",
+    "h": 0.037599209183496796,
+    "x": 0.8950409039396102,
+    "y": 0.07089111714141827,
+    "w": 0.07038330841064455
+   },
+   {
+    "t": "ORANGE",
+    "h": 0.008510638297872353,
+    "x": 0.754360464777463,
+    "y": 0.5730496454954486,
+    "w": 0.02761627960205082
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses children's alphabet blocks to spell out 'PROTECTION' and 'AIDS' to convey a serious message in an accessible way."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses children's blocks to spell out a serious message, making it accessible and memorable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of \"PROTECTION\" spelled out by erasers is clever and directly relates to the AIDS prevention message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun spells 'PROTECTION' with everyday items."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun using children’s blocks to spell 'PROTECTION' with AIDS message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun spells 'PROTECTION' with everyday items."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of visuals to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Words that play with meanings",
+   "why_it_won": "Clever use of visuals to convey a deeper message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of words and images to convey a message."
+  }
+ }
+}

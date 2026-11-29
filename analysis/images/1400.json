@@ -1,0 +1,141 @@
+{
+ "id": "1400",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi Guangzhou ",
+ "advertiser": "Crest Whitening Toothpaste ",
+ "title": "Whitening",
+ "md5": "6e6ef44bbc3a1ab6a13612c85a13374b",
+ "px": 1148,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/067.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:29:13",
+ "A": {
+  "px_w": 1148,
+  "px_h": 766,
+  "aspect": 1.499,
+  "white_share": 0.049,
+  "dark_share": 0.0,
+  "saturation": 0.065,
+  "edge_density": 0.016,
+  "text_area": 0.052,
+  "h_seams": 17,
+  "v_seams": 32,
+  "dominant": "#D1CFD1"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 13,
+  "ocr_zh": 0,
+  "ocr_latin": 13,
+  "zh_share": 0.0,
+  "headline_h": 0.5153,
+  "median_h": 0.3733,
+  "type_ratio": 1.38,
+  "text_coverage": 0.118,
+  "ocr_text": "CeSf WHITENING",
+  "blocks": [
+   {
+    "t": "CeSf",
+    "h": 0.5152791493657469,
+    "x": 0.1465097065322438,
+    "y": 0.217733735900542,
+    "w": 0.1921925048828125
+   },
+   {
+    "t": "WHITENING",
+    "h": 0.2313329876809641,
+    "x": 0.16459387041221513,
+    "y": 0.3239383639552301,
+    "w": 0.08008486938476561
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear product shot, effectively showcasing Crest Whitening toothpaste and a toothbrush in a simple, clean setup."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clear product shot, simple and direct. Effectively showcases the product without distraction."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clear product shot, simple and effective. Highlights the product's purpose directly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean, minimalist product focus with strong brand visibility."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clean, minimalist product shot conveys efficacy without clutter."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean, minimalist product shot highlights brand and function clearly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Effective visual representation of dental hygiene."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Whiten Your Smile with Crest",
+   "why_it_won": "Effective visual representation of product benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Simple yet effective representation of dental hygiene."
+  }
+ }
+}

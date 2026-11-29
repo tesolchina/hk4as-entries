@@ -1,0 +1,211 @@
+{
+ "id": "110",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bozell Limited",
+ "advertiser": "Reebok",
+ "title": "Challenging The Legends",
+ "md5": "f620d88884820e39e34eb2e919ce7db0",
+ "px": 462,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/073e.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:48:12",
+ "A": {
+  "px_w": 462,
+  "px_h": 1455,
+  "aspect": 0.318,
+  "white_share": 0.845,
+  "dark_share": 0.096,
+  "saturation": 0.054,
+  "edge_density": 0.082,
+  "text_area": 0.257,
+  "h_seams": 33,
+  "v_seams": 8,
+  "dominant": "#DFDDDD"
+ },
+ "B": {
+  "ocr_blocks": 32,
+  "ocr_chars": 404,
+  "ocr_zh": 0,
+  "ocr_latin": 399,
+  "zh_share": 0.0,
+  "headline_h": 0.0235,
+  "median_h": 0.0187,
+  "type_ratio": 1.26,
+  "text_coverage": 0.242,
+  "ocr_text": "B RONZE Advertiser REEBOK HONG KONG Product/ Service SPORTS SHOES Entry Title CHALLENGING THE LEGENDS Agency BOZELL HONG KONG Creative Director CLARKE MALLERY Writer CLARKE MALLERY/LUCILLE LEUNG Art Director CLARKE MALLERY Client Sereice IRENE LEE/NICOLA CHAN Agency Producer EDITH CHEUNG Production House ACADEMY ONE FILMS Director STASCH RADW ANSKI Cameraman STASCH RADWANSKI Editor MARK NORFOLK- PPS Music SCHTUNG MUSIC Production House Producer NICK HIPPSLEY-COXE",
+  "blocks": [
+   {
+    "t": "ACADEMY ONE FILMS",
+    "h": 0.023456842422485358,
+    "x": 0.22033031208741,
+    "y": 0.2525834824601373,
+    "w": 0.5385574724689219
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.021938392639160087,
+    "x": 0.38668471973664553,
+    "y": 0.6029380884779827,
+    "w": 0.2391305599572524
+   },
+   {
+    "t": "Writer",
+    "h": 0.02159742927551267,
+    "x": 0.42055975766063275,
+    "y": 0.462048967615747,
+    "w": 0.15471381661277145
+   },
+   {
+    "t": "Production House",
+    "h": 0.021065193176269537,
+    "x": 0.29934689007071674,
+    "y": 0.2728029307994855,
+    "w": 0.38449180651010956
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.02102554988861083,
+    "x": 0.31217471507575506,
+    "y": 0.3187324862462585,
+    "w": 0.3632369131412146
+   },
+   {
+    "t": "Product/ Service",
+    "h": 0.02082654953002927,
+    "x": 0.336926975682648,
+    "y": 0.6503857066364075,
+    "w": 0.3346114248599646
+   },
+   {
+    "t": "NICK HIPPSLEY-COXE",
+    "h": 0.020609853744506856,
+    "x": 0.22457663753605267,
+    "y": 0.01954362710927282,
+    "w": 0.5258922936781398
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.0203906669616698,
+    "x": 0.3199752450565546,
+    "y": 0.5093185558145812,
+    "w": 0.36827264941713345
+   },
+   {
+    "t": "CLARKE MALLERY/LUCILLE LEUNG",
+    "h": 0.020115894317626948,
+    "x": 0.07499999017295325,
+    "y": 0.44238410585210064,
+    "w": 0.8458333525267787
+   },
+   {
+    "t": "SCHTUNG MUSIC",
+    "h": 0.01995647907257081,
+    "x": 0.2662083110364506,
+    "y": 0.06637634215401433,
+    "w": 0.4425973472355297
+   },
+   {
+    "t": "SPORTS SHOES",
+    "h": 0.019825138092041006,
+    "x": 0.3205423432794747,
+    "y": 0.632541760101357,
+    "w": 0.37142200589929736
+   },
+   {
+    "t": "STASCH RADW ANSKI",
+    "h": 0.019807876586914075,
+    "x": 0.2203714341194277,
+    "y": 0.20740273100713735,
+    "w": 0.5385225403983638
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The bronze medal is clearly displayed, indicating the award won. The text provides all necessary details."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "BRONZE",
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Bronze award."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The entry board is a simple, text-based document with a bronze medal graphic at the top, indicating an award."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist trophy design with clean typography won bronze."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist trophy design with clean typography honors craft"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist bronze award design with clean typography and strong branding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative approach to sports shoe advertising."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Challenging the Legends",
+   "why_it_won": "Strong visual representation of brand identity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative approach to sports advertising."
+  }
+ }
+}

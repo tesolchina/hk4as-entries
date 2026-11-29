@@ -1,0 +1,162 @@
+{
+ "id": "337",
+ "year": 1993,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "Alan Chan Design Co ",
+ "advertiser": "Mr Chan Tea Room",
+ "title": "Mr Chan Tea Room",
+ "md5": "c047955770d29f7fdbf34dae8a705489",
+ "px": 1170,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/209.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:12:54",
+ "A": {
+  "px_w": 1170,
+  "px_h": 946,
+  "aspect": 1.237,
+  "white_share": 0.635,
+  "dark_share": 0.13,
+  "saturation": 0.076,
+  "edge_density": 0.053,
+  "text_area": 0.195,
+  "h_seams": 11,
+  "v_seams": 7,
+  "dominant": "#C0BDBB"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 33,
+  "ocr_zh": 0,
+  "ocr_latin": 31,
+  "zh_share": 0.0,
+  "headline_h": 0.088,
+  "median_h": 0.0502,
+  "type_ratio": 1.75,
+  "text_coverage": 0.015,
+  "ocr_text": "TEA ROOM MRCHAN 。 MRCHAN TE.FOOM MRCHAN",
+  "blocks": [
+   {
+    "t": "。 MRCHAN",
+    "h": 0.08797127590485943,
+    "x": 0.2499999967235595,
+    "y": 0.7737881509314721,
+    "w": 0.01598837804794312
+   },
+   {
+    "t": "MRCHAN",
+    "h": 0.06651516927334811,
+    "x": 0.15017099787387736,
+    "y": 0.6794787156042477,
+    "w": 0.016296171188354497
+   },
+   {
+    "t": "MRCHAN",
+    "h": 0.05017719339528692,
+    "x": 0.4039408959949651,
+    "y": 0.20740691500924768,
+    "w": 0.20665309143066413
+   },
+   {
+    "t": "TE.FOOM",
+    "h": 0.0377019733669437,
+    "x": 0.26453488227319055,
+    "y": 0.804308798505038,
+    "w": 0.007267444610595697
+   },
+   {
+    "t": "TEA ROOM",
+    "h": 0.018194104301914815,
+    "x": 0.4505813956909748,
+    "y": 0.18108776267758986,
+    "w": 0.10901162719726565
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant presentation of tea products and branding, showcasing quality and tradition effectively."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Elegant presentation of tea products and branding, conveying quality and tradition through sophisticated imagery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "The board effectively showcases the brand's elegance and product range through well-composed, complementary photographs and a distinctive logo."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant fusion of tea culture and luxury branding"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Elegant product staging and iconic logo elevate brand luxury."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant branding merges tea culture with luxury through symbolic hand-leaf logo and rich product staging."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcases traditional tea culture with modern aesthetics."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Mr Chan Tea Room",
+   "why_it_won": "Effective presentation of tea culture and products."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcases the elegance of tea culture and presentation."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "99",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Great Eagle Properties ",
+ "title": "Perestroika",
+ "md5": "e5ef394e7ed7fe568907abd2baa0c49c",
+ "px": 534,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/072b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:59:06",
+ "A": {
+  "px_w": 534,
+  "px_h": 1467,
+  "aspect": 0.364,
+  "white_share": 0.867,
+  "dark_share": 0.084,
+  "saturation": 0.047,
+  "edge_density": 0.066,
+  "text_area": 0.191,
+  "h_seams": 32,
+  "v_seams": 11,
+  "dominant": "#E2E1E1"
+ },
+ "B": {
+  "ocr_blocks": 30,
+  "ocr_chars": 347,
+  "ocr_zh": 0,
+  "ocr_latin": 342,
+  "zh_share": 0.0,
+  "headline_h": 0.024,
+  "median_h": 0.0201,
+  "type_ratio": 1.19,
+  "text_coverage": 0.192,
+  "ocr_text": "BRON ZE Advertiser GREAT EAGLE PROPERTIES Product/ Sereice CITIBANK PLAZA Entry Title PERESTROIKA Agency J. WALTER THOMPSON HK LTD Creative Director CHRISTINE PONG/EDDIE BOOTH Writer SWAPAN SETH/CHRISTINE PONG/EDDIE BOOTH Art Director EDDIE BOOTH Client Sereice BENJAMIN NG Agency Producer LULU WONG Production House FILM FACTORY Director LOUIS NG Cameraman LESTER WONG Editor NELSON NG Music ROMEO DIAZ",
+  "blocks": [
+   {
+    "t": "BENJAMIN NG",
+    "h": 0.023953374862670906,
+    "x": 0.3543840668227109,
+    "y": 0.3295930801568341,
+    "w": 0.3071681221762856
+   },
+   {
+    "t": "Product/ Sereice",
+    "h": 0.023214224815368723,
+    "x": 0.36602516769300286,
+    "y": 0.6485993576469119,
+    "w": 0.2918048900562328
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.022481011390686034,
+    "x": 0.3540278763434368,
+    "y": 0.30212688094786544,
+    "w": 0.3157165653103
+   },
+   {
+    "t": "J. WALTER THOMPSON HK LTD",
+    "h": 0.022033879280090374,
+    "x": 0.18286378651506194,
+    "y": 0.5376853781306234,
+    "w": 0.6541345198075851
+   },
+   {
+    "t": "FILM FACTORY",
+    "h": 0.02192958641052245,
+    "x": 0.33796037127472867,
+    "y": 0.23734371284406908,
+    "w": 0.3320960998535156
+   },
+   {
+    "t": "LESTER WONG",
+    "h": 0.021724189758300816,
+    "x": 0.3383350480551008,
+    "y": 0.14466116099895932,
+    "w": 0.33129803164974675
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.02119422817230221,
+    "x": 0.4100498319923236,
+    "y": 0.6027749794347221,
+    "w": 0.20778878180535287
+   },
+   {
+    "t": "LOUIS NG",
+    "h": 0.021159400939941397,
+    "x": 0.40210518024738073,
+    "y": 0.1914551833197874,
+    "w": 0.21570995875767296
+   },
+   {
+    "t": "Client Sereice",
+    "h": 0.021108425140380915,
+    "x": 0.3822443756321786,
+    "y": 0.3513643922778017,
+    "w": 0.25543156298962266
+   },
+   {
+    "t": "LULU WONG",
+    "h": 0.020931872367858873,
+    "x": 0.36610360245133927,
+    "y": 0.28487188659184104,
+    "w": 0.2837761679848471
+   },
+   {
+    "t": "ROMEO DIAZ",
+    "h": 0.02091833305358881,
+    "x": 0.37003201743058073,
+    "y": 0.05131408930673176,
+    "w": 0.28384034712236
+   },
+   {
+    "t": "NELSON NG",
+    "h": 0.020746749877929682,
+    "x": 0.3823526931088003,
+    "y": 0.09863825311296581,
+    "w": 0.2591989957369291
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It lists credits for a bronze award."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It displays credits for a winning entry."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The image is a bronze award certificate, not an advertisement. It lists credits for an entry titled \"PERESTROIKA\" for Citibank Plaza."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design with strong branding and clean hierarchy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object focus, clean hierarchy, strong brand presence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist bronze award design with clean typography and strong branding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to urban lifestyle."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Perestroika",
+   "why_it_won": "Strong visual representation of the concept."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of the theme."
+  }
+ }
+}

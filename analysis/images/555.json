@@ -1,0 +1,148 @@
+{
+ "id": "555",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Stelux Group ",
+ "title": "Girlfriend/Brother & Sister",
+ "md5": "74e5e269cf581351838e32834e1f99b1",
+ "px": 1664,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/100.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:28:04",
+ "A": {
+  "px_w": 1664,
+  "px_h": 3107,
+  "aspect": 0.536,
+  "white_share": 0.362,
+  "dark_share": 0.207,
+  "saturation": 0.174,
+  "edge_density": 0.096,
+  "text_area": 0.35,
+  "h_seams": 4,
+  "v_seams": 2,
+  "dominant": "#9D9595"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 48,
+  "ocr_zh": 0,
+  "ocr_latin": 46,
+  "zh_share": 0.0,
+  "headline_h": 0.0133,
+  "median_h": 0.0117,
+  "type_ratio": 1.13,
+  "text_coverage": 0.005,
+  "ocr_text": "Girlfriend Brother & Sister Life Is A Movie, Starring You",
+  "blocks": [
+   {
+    "t": "Life Is A Movie, Starring You",
+    "h": 0.013290169616463565,
+    "x": 0.018773315769653652,
+    "y": 0.3081615118782135,
+    "w": 0.21989910419170675
+   },
+   {
+    "t": "Girlfriend",
+    "h": 0.01172705077143088,
+    "x": 0.013550134524353984,
+    "y": 0.9839124840083311,
+    "w": 0.07859078737405631
+   },
+   {
+    "t": "Brother & Sister",
+    "h": 0.011712085939895922,
+    "x": 0.016260163790332537,
+    "y": 0.6467181464921363,
+    "w": 0.12466124387887809
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures authentic human moments, evoking relatable emotions and experiences across different life stages."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Life Is A Movie, Starring You",
+   "why_it_won": "Evokes a sense of personal narrative and emotional depth through diverse, relatable scenes."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The board effectively uses a series of photographs to tell a story, creating a compelling narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through cinematic, character-driven visuals"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Life Is A Movie, Starring You",
+   "why_it_won": "Emotional storytelling through cinematic stills elevates personal moments into universal narratives."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional depth and cinematic storytelling across human moments."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures authentic moments of human connection."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Life Is A Movie, Starring You",
+   "why_it_won": "Captures relatable moments of life effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of human connection and emotion."
+  }
+ }
+}

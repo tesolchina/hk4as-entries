@@ -1,0 +1,141 @@
+{
+ "id": "1063",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Dentsu, Young & Rubicam ",
+ "advertiser": "Hong Kong Yakult Co Ltd",
+ "title": "Stock",
+ "md5": "6c098c12d9dddb0b8f8a15425a082dee",
+ "px": 893,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/083.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:02:47",
+ "A": {
+  "px_w": 893,
+  "px_h": 1460,
+  "aspect": 0.612,
+  "white_share": 0.46,
+  "dark_share": 0.095,
+  "saturation": 0.173,
+  "edge_density": 0.069,
+  "text_area": 0.242,
+  "h_seams": 24,
+  "v_seams": 1,
+  "dominant": "#BBB6AA"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 5,
+  "ocr_zh": 1,
+  "ocr_latin": 3,
+  "zh_share": 0.25,
+  "headline_h": 0.0972,
+  "median_h": 0.0559,
+  "type_ratio": 1.74,
+  "text_coverage": 0.021,
+  "ocr_text": "食CoM 2",
+  "blocks": [
+   {
+    "t": "食CoM",
+    "h": 0.09720686721801752,
+    "x": 0.29521681067504907,
+    "y": 0.800111735597629,
+    "w": 0.21674658582101453
+   },
+   {
+    "t": "2",
+    "h": 0.014534883499145557,
+    "x": 0.5154394296360103,
+    "y": 0.7354651164937827,
+    "w": 0.021377672556958105
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the chaos and excitement of a public event with a mascot, showing engagement and brand presence."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The series of images captures a dynamic event, likely a promotional stunt, engaging viewers with its narrative progression."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The series of images documents a public event, likely a protest or demonstration, capturing raw emotions and interactions with a mascot."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Personified mascot disrupts office, blending humor with brand visibility."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Absurd mascot chaos critiques consumer frenzy with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Irony contrasts youth shopping with retirement indifference."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to engage the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Unexpected Moments in Everyday Life",
+   "why_it_won": "Creative use of humor to engage the audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the chaotic excitement of a product launch."
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "id": "522",
+ "year": 1995,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "Lo,. Chan, Ma ",
+ "advertiser": "Leader's (HK) Ltd ",
+ "title": "Lo Lee Kee",
+ "md5": "8652df6739ab10c03caaaafbc9ad32f8",
+ "px": 1662,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/069a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:25:05",
+ "A": {
+  "px_w": 1662,
+  "px_h": 1314,
+  "aspect": 1.265,
+  "white_share": 0.094,
+  "dark_share": 0.251,
+  "saturation": 0.289,
+  "edge_density": 0.049,
+  "text_area": 0.163,
+  "h_seams": 5,
+  "v_seams": 8,
+  "dominant": "#7B665A"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 3,
+  "ocr_zh": 3,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0581,
+  "median_h": 0.0581,
+  "type_ratio": 1.0,
+  "text_coverage": 0.004,
+  "ocr_text": "想體體",
+  "blocks": [
+   {
+    "t": "想體體",
+    "h": 0.058088232684225916,
+    "x": 0.23022651119290133,
+    "y": 0.29522058921652317,
+    "w": 0.062221393585205065
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcases a collection of diverse book designs, highlighting craftsmanship and visual appeal through a well-lit, organized display."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Showcases diverse book designs and printing techniques, highlighting craftsmanship and visual appeal."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The image showcases a collection of beautifully designed books, highlighting their aesthetic and tactile qualities."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant layout and tactile paper textures elevate brand storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Elegant product showcase with tactile, curated layout and refined lighting."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant layout and tactile paper textures create sophisticated visual harmony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Innovative use of materials and layout."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of layout and color in design."
+  }
+ }
+}

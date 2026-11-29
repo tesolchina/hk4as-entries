@@ -1,0 +1,211 @@
+{
+ "id": "511",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership ",
+ "advertiser": "Gallery 13",
+ "title": "Flogging",
+ "md5": "ca5bcb827c04d50b955120391da0e24e",
+ "px": 1660,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/058.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:24:05",
+ "A": {
+  "px_w": 1660,
+  "px_h": 1604,
+  "aspect": 1.035,
+  "white_share": 0.274,
+  "dark_share": 0.663,
+  "saturation": 0.248,
+  "edge_density": 0.064,
+  "text_area": 0.292,
+  "h_seams": 12,
+  "v_seams": 4,
+  "dominant": "#545255"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 151,
+  "ocr_zh": 0,
+  "ocr_latin": 135,
+  "zh_share": 0.0,
+  "headline_h": 0.0546,
+  "median_h": 0.0424,
+  "type_ratio": 1.29,
+  "text_coverage": 0.124,
+  "ocr_text": "PUBLIC FLOGGING QUEENSWAY EXHIBITION HALL. 14TH MAY 2PM. 7 TENIP 1プ JRARY OF CHINESE ARTISTS. Super : Public Flogging of Chinese Artists. Queensway Exhibition Hall. 14th May 2pm.",
+  "blocks": [
+   {
+    "t": "EXHIBITION HALL.",
+    "h": 0.05463496695887726,
+    "x": 0.5313653872205641,
+    "y": 0.7665537294373668,
+    "w": 0.4446952514648437
+   },
+   {
+    "t": "14TH MAY 2PM.",
+    "h": 0.0528803325834728,
+    "x": 0.569117492255061,
+    "y": 0.6612386493683481,
+    "w": 0.36484628295898436
+   },
+   {
+    "t": "QUEENSWAY",
+    "h": 0.04824418804413533,
+    "x": 0.6030143166014739,
+    "y": 0.8225982951605906,
+    "w": 0.2997864379882812
+   },
+   {
+    "t": "OF CHINESE",
+    "h": 0.04616734996345473,
+    "x": 0.10276833841934789,
+    "y": 0.3165963211334316,
+    "w": 0.2900798950195312
+   },
+   {
+    "t": "ARTISTS.",
+    "h": 0.04513825837129393,
+    "x": 0.1466813036599553,
+    "y": 0.2609166704171062,
+    "w": 0.20667750549316405
+   },
+   {
+    "t": "PUBLIC",
+    "h": 0.04387922662138688,
+    "x": 0.16102576490374618,
+    "y": 0.7773085072263698,
+    "w": 0.19248335266113278
+   },
+   {
+    "t": "FLOGGING",
+    "h": 0.0408902691511388,
+    "x": 0.1177325602680161,
+    "y": 0.7246376807362549,
+    "w": 0.2558139495849609
+   },
+   {
+    "t": "Super : Public Flogging of Chinese Artists. Queensway Exhibition Hall. 14th May 2pm.",
+    "h": 0.028598670880493393,
+    "x": 0.011627914022756158,
+    "y": 0.01501035207742718,
+    "w": 0.7093023071289062
+   },
+   {
+    "t": "JRARY",
+    "h": 0.026635641883865913,
+    "x": 0.7071874060091428,
+    "y": 0.4095174410562996,
+    "w": 0.05935872650146479
+   },
+   {
+    "t": "TENIP",
+    "h": 0.024291669359858714,
+    "x": 0.6436779547181327,
+    "y": 0.39707932986089434,
+    "w": 0.057569999694824237
+   },
+   {
+    "t": "1プ",
+    "h": 0.01503759388104231,
+    "x": 0.704941860737397,
+    "y": 0.42857142881135857,
+    "w": 0.026162790298461913
+   },
+   {
+    "t": "7",
+    "h": 0.012030075302282062,
+    "x": 0.627906976757156,
+    "y": 0.41052631583256816,
+    "w": 0.0159883718490601
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses shocking text to grab attention, then reveals a benign art auction, creating a memorable twist."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "PUBLIC FLOGGING OF CHINESE ARTISTS.",
+   "why_it_won": "Clever use of shocking text to draw attention, then revealing the true meaning with an image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The shocking text juxtaposed with the image of an art catalog creates a powerful, ironic statement about the art world."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking phrase juxtaposed with art auction, provokes thought."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "PUBLIC FLOGGING OF CHINESE ARTISTS.",
+   "why_it_won": "Shocking headline + art catalog image creates dark, memorable irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking title contrasts with innocent child image, creating dark irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Provocative commentary on art and society."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Public Flogging of Chinese Artists.",
+   "why_it_won": "Provocative commentary on art and society."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provocative commentary on art and society."
+  }
+ }
+}

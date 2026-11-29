@@ -1,0 +1,211 @@
+{
+ "id": "1412",
+ "year": 2003,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "OgilvyOne Beijing ",
+ "advertiser": "IBM",
+ "title": "Wireless Freedom",
+ "md5": "5fba1a3c3dbc024e31b0c562a130daaf",
+ "px": 2369,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/082.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:30:03",
+ "A": {
+  "px_w": 2369,
+  "px_h": 1481,
+  "aspect": 1.6,
+  "white_share": 0.94,
+  "dark_share": 0.006,
+  "saturation": 0.022,
+  "edge_density": 0.047,
+  "text_area": 0.158,
+  "h_seams": 8,
+  "v_seams": 7,
+  "dominant": "#F6F6F5"
+ },
+ "B": {
+  "ocr_blocks": 19,
+  "ocr_chars": 191,
+  "ocr_zh": 65,
+  "ocr_latin": 107,
+  "zh_share": 0.378,
+  "headline_h": 0.0468,
+  "median_h": 0.0199,
+  "type_ratio": 2.35,
+  "text_coverage": 0.058,
+  "ocr_text": "移动鼠标，放飞尤线自由。 centrino TECHNOLOGY Cantrino™ ANCSILE TECHNOGGY 英特尔”还號” Cantrino ANOOILE TECHNOLOGY 英特尔”迅號 移幼汁苫股ホ 就在配备英特尔国迅驰™移动计算技术 IBM ThinkPad T40 与 X31 IEM. centrino 就在配备英特尔国迅驰™移动计算技术们 IBM ThinkPad T40 与 X31 笔记本电脑 IEH.",
+  "blocks": [
+   {
+    "t": "IEH.",
+    "h": 0.046844299666472966,
+    "x": 0.8459302334888078,
+    "y": 0.1488372106980811,
+    "w": 0.06395348657535593
+   },
+   {
+    "t": "就在配备英特尔国迅驰™移动计算技术",
+    "h": 0.04669679546484906,
+    "x": 0.16860465300527508,
+    "y": 0.1835357618280259,
+    "w": 0.3982558109589267
+   },
+   {
+    "t": "IBM ThinkPad T40 与 X31",
+    "h": 0.03508771929824561,
+    "x": 0.2790697652171948,
+    "y": 0.1255060722676522,
+    "w": 0.2863372158903614
+   },
+   {
+    "t": "IEM.",
+    "h": 0.027941499161816763,
+    "x": 0.8052325589630392,
+    "y": 0.9325236171822006,
+    "w": 0.0377906960274097
+   },
+   {
+    "t": "就在配备英特尔国迅驰™移动计算技术们",
+    "h": 0.027925806650426876,
+    "x": 0.7456395393815662,
+    "y": 0.6906976747855508,
+    "w": 0.20494185178088742
+   },
+   {
+    "t": "英特尔”迅號",
+    "h": 0.02746405839598287,
+    "x": 0.02458662186413856,
+    "y": 0.09673308806326153,
+    "w": 0.07437326938291139
+   },
+   {
+    "t": "英特尔”还號”",
+    "h": 0.026962161868529178,
+    "x": 0.024618449638756302,
+    "y": 0.3760538031203041,
+    "w": 0.07430961383545952
+   },
+   {
+    "t": "移动鼠标，放飞尤线自由。",
+    "h": 0.02361673414304999,
+    "x": 0.46947674470841877,
+    "y": 0.6997300940183775,
+    "w": 0.14680232438357071
+   },
+   {
+    "t": "IBM ThinkPad T40 与 X31 笔记本电脑",
+    "h": 0.023255812816130872,
+    "x": 0.7441860462197645,
+    "y": 0.6558139540744059,
+    "w": 0.20784883780821473
+   },
+   {
+    "t": "Cantrino",
+    "h": 0.019935185770917685,
+    "x": 0.027518684584476937,
+    "y": 0.18305566295647746,
+    "w": 0.048160305103672196
+   },
+   {
+    "t": "Cantrino™",
+    "h": 0.019089126072110107,
+    "x": 0.026130395712013463,
+    "y": 0.46254846024954477,
+    "w": 0.053843859579995726
+   },
+   {
+    "t": "移幼汁苫股ホ",
+    "h": 0.018604650510306575,
+    "x": 0.024709302627227193,
+    "y": 0.0767441863934255,
+    "w": 0.06831395273973168
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the laptop's shape to form a bird, symbolizing wireless freedom and mobility."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "移动鼠标,放飞无线自由。",
+   "why_it_won": "Cleverly uses laptop shape to suggest a bird, symbolizing wireless freedom. Simple, impactful visual."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses the laptop's shape to create a visual pun of a bird in flight, symbolizing freedom and mobility, which aligns with the product's features."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links mouse cursor to laptop hinge, elegant tech storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "移动鼠标，放飞无线自由。",
+   "why_it_won": "Visual pun on mouse cursor as wings; elegant tech minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun links mouse cursor to laptop hinge."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of shapes to represent mobility and technology."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "IBM ThinkPad T40 与 X31",
+   "why_it_won": "Clever use of shapes to represent technology."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of technology through minimalistic design."
+  }
+ }
+}

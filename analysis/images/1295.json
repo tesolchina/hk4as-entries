@@ -1,0 +1,141 @@
+{
+ "id": "1295",
+ "year": 2002,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "TFH Management Ltd ",
+ "title": "Mini-Bus",
+ "md5": "e56ea6ee51b3f50b7dc122cb49aa9606",
+ "px": 1133,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/123.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:21:33",
+ "A": {
+  "px_w": 1133,
+  "px_h": 723,
+  "aspect": 1.567,
+  "white_share": 0.243,
+  "dark_share": 0.001,
+  "saturation": 0.142,
+  "edge_density": 0.093,
+  "text_area": 0.345,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#A79C99"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 45,
+  "ocr_zh": 22,
+  "ocr_latin": 19,
+  "zh_share": 0.537,
+  "headline_h": 0.0658,
+  "median_h": 0.0287,
+  "type_ratio": 2.29,
+  "text_coverage": 0.028,
+  "ocr_text": "有效纖體的： 大巴減到變小巴！ PUBLIC LIGHT BUS 15 SEATS 公 共小型巴士十六産位",
+  "blocks": [
+   {
+    "t": "大巴減到變小巴！",
+    "h": 0.0658206102616361,
+    "x": 0.5459624179561956,
+    "y": 0.5523512633786023,
+    "w": 0.26420480346679687
+   },
+   {
+    "t": "PUBLIC LIGHT BUS 15 SEATS 公 共小型巴士十六産位",
+    "h": 0.028719785445162405,
+    "x": 0.3879410152099246,
+    "y": 0.3750910160359612,
+    "w": 0.2996982421875
+   },
+   {
+    "t": "有效纖體的：",
+    "h": 0.02769765136383917,
+    "x": 0.1162568068454529,
+    "y": 0.5897958220174349,
+    "w": 0.09016080474853515
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using buses to illustrate weight loss, making a complex idea simple and memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "大巴減到變小巴!",
+   "why_it_won": "Clever visual pun demonstrating weight loss by shrinking a double-decker bus into a minibus."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses visual contrast between a large and small bus to convey a message about slimming."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun merges bus types with witty text for memorable impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "大巴減到變小巴!",
+   "why_it_won": "Visual pun on bus size reduction; clever, clear, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: giant bus shrinks to mini bus, cleverly mocking transit cuts."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of bus design to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of bus design to convey a message."
+  }
+ }
+}

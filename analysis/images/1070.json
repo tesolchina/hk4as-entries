@@ -1,0 +1,197 @@
+{
+ "id": "1070",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Hong Kong Cable Television Limited ",
+ "title": "Kids",
+ "md5": "1b68b6955052b6a122593b0c588ad0bb",
+ "px": 904,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/090.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:03:26",
+ "A": {
+  "px_w": 904,
+  "px_h": 1452,
+  "aspect": 0.623,
+  "white_share": 0.492,
+  "dark_share": 0.06,
+  "saturation": 0.109,
+  "edge_density": 0.045,
+  "text_area": 0.123,
+  "h_seams": 16,
+  "v_seams": 0,
+  "dominant": "#B6B4B1"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 146,
+  "ocr_zh": 73,
+  "ocr_latin": 48,
+  "zh_share": 0.603,
+  "headline_h": 0.0208,
+  "median_h": 0.0176,
+  "type_ratio": 1.18,
+  "text_coverage": 0.054,
+  "ocr_text": "3｜教授B：像 Agama 多點罷！ 5 2｜教授A：咦？這是 Skink嗎，教授？ 4|村童哥哥：是 Salamander來！這 Species 在香港才有，所以又叫 Hong Kong Newt，今日我們見到了，實在走運，它們 多在地下1米生活，是這時期才會爬出來交 配的⋯ 有線電視 6| Tagline：看有線 看高一線",
+  "blocks": [
+   {
+    "t": "3｜教授B：像 Agama 多點罷！",
+    "h": 0.020843152999877934,
+    "x": 0.018441567622452654,
+    "y": 0.391088400400183,
+    "w": 0.33617052105801065
+   },
+   {
+    "t": "有線電視",
+    "h": 0.01945629119873038,
+    "x": 0.7201684384014881,
+    "y": 0.1799520869802964,
+    "w": 0.1214346847411718
+   },
+   {
+    "t": "6| Tagline：看有線 看高一線",
+    "h": 0.018880716323852575,
+    "x": 0.49631910797173906,
+    "y": 0.04456024143613191,
+    "w": 0.3337175298846935
+   },
+   {
+    "t": "2｜教授A：咦？這是 Skink嗎，教授？",
+    "h": 0.017674418449401763,
+    "x": 0.49417249554738246,
+    "y": 0.7425000001965971,
+    "w": 0.41724940708705355
+   },
+   {
+    "t": "配的⋯",
+    "h": 0.017627906799316473,
+    "x": 0.4988344973881951,
+    "y": 0.3008720932076262,
+    "w": 0.08857809100449565
+   },
+   {
+    "t": "Species 在香港才有，所以又叫 Hong Kong",
+    "h": 0.01758139514923096,
+    "x": 0.4965035038448013,
+    "y": 0.37050000007955164,
+    "w": 0.46153844646619174
+   },
+   {
+    "t": "Newt，今日我們見到了，實在走運，它們",
+    "h": 0.01616279077529903,
+    "x": 0.4988344988030126,
+    "y": 0.3488372094296366,
+    "w": 0.44289044277625905
+   },
+   {
+    "t": "4|村童哥哥：是 Salamander來！這",
+    "h": 0.016151162624359117,
+    "x": 0.4965035054786682,
+    "y": 0.3953488373363757,
+    "w": 0.4195804014251857
+   },
+   {
+    "t": "多在地下1米生活，是這時期才會爬出來交",
+    "h": 0.016069767475128116,
+    "x": 0.4988344982612133,
+    "y": 0.32549999984887157,
+    "w": 0.4568764577899277
+   },
+   {
+    "t": "5",
+    "h": 0.011627906799316357,
+    "x": 0.023310023275542845,
+    "y": 0.047965116484062764,
+    "w": 0.011655011490872356
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively uses a documentary style to highlight local wildlife, engaging viewers with educational content."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The ad effectively uses a documentary style to highlight local wildlife, subtly linking it to the brand's educational content."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a documentary style to showcase the natural world, subtly linking it to the brand's content."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic nature discovery story with emotional human connection"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "看有線 看高一線",
+   "why_it_won": "Authentic field moments + local species discovery = compelling educational storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic wildlife moment with educational dialogue and brand integration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Highlights local biodiversity and education."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Discovering Hong Kong's Unique Species",
+   "why_it_won": "Highlights local biodiversity and education."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the importance of nature education."
+  }
+ }
+}

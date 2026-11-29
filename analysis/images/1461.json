@@ -1,0 +1,197 @@
+{
+ "id": "1461",
+ "year": 2004,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Communion W Ltd ",
+ "advertiser": "Citibank ",
+ "title": "I.T is Inspiration (A.P.C./Hussein Chalayan/Tsumori Chisato/Helmut Lang/Raf Simons)",
+ "md5": "394ff112ab605d18f91357b046a29e91",
+ "px": 754,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/055.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:34:35",
+ "A": {
+  "px_w": 754,
+  "px_h": 529,
+  "aspect": 1.425,
+  "white_share": 0.391,
+  "dark_share": 0.198,
+  "saturation": 0.142,
+  "edge_density": 0.076,
+  "text_area": 0.316,
+  "h_seams": 8,
+  "v_seams": 0,
+  "dominant": "#827B77"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 148,
+  "ocr_zh": 0,
+  "ocr_latin": 138,
+  "zh_share": 0.0,
+  "headline_h": 0.0292,
+  "median_h": 0.0208,
+  "type_ratio": 1.4,
+  "text_coverage": 0.034,
+  "ocr_text": "I PUTMY HYSTERLA INTO NOT TRYING TO BE EXCEPTIONAL 4. 5. 6. VO: I put my hysteria into trying to be normal. Iput my hysteria into not trying to be exceptional. Citibank I.T VISA Card",
+  "blocks": [
+   {
+    "t": "VO: I put my hysteria into trying to be normal. Iput my hysteria into not trying to be exceptional.",
+    "h": 0.029210297130791263,
+    "x": 0.279026280802663,
+    "y": 0.061965421908600216,
+    "w": 0.7035752563476563
+   },
+   {
+    "t": "HYSTERLA",
+    "h": 0.023373424497425077,
+    "x": 0.7934141145008184,
+    "y": 0.41895510855801343,
+    "w": 0.07160200500488278
+   },
+   {
+    "t": "Citibank I.T VISA Card",
+    "h": 0.023075154024651212,
+    "x": 0.8168604634128399,
+    "y": 0.03105590077974607,
+    "w": 0.1656976776123047
+   },
+   {
+    "t": "I PUTMY",
+    "h": 0.02101768863167175,
+    "x": 0.7906728240613194,
+    "y": 0.4387665180547642,
+    "w": 0.06400318908691416
+   },
+   {
+    "t": "EXCEPTIONAL",
+    "h": 0.020805683570709665,
+    "x": 0.7936046499334813,
+    "y": 0.3602484471660483,
+    "w": 0.0988372116088867
+   },
+   {
+    "t": "5.",
+    "h": 0.020779140314824973,
+    "x": 0.6438953488318226,
+    "y": 0.1594202900072651,
+    "w": 0.014534883499145446
+   },
+   {
+    "t": "INTO NOT",
+    "h": 0.0207172058246754,
+    "x": 0.7921511643245254,
+    "y": 0.39957264956143423,
+    "w": 0.06831394958496084
+   },
+   {
+    "t": "6.",
+    "h": 0.018642387498817636,
+    "x": 0.968023255803722,
+    "y": 0.15942029043646855,
+    "w": 0.014534883499145446
+   },
+   {
+    "t": "TRYING TO BE",
+    "h": 0.018633540878947974,
+    "x": 0.7936046509104863,
+    "y": 0.3809523807133586,
+    "w": 0.10174418640136718
+   },
+   {
+    "t": "4.",
+    "h": 0.016638352999999606,
+    "x": 0.3197674418522798,
+    "y": 0.163561076970406,
+    "w": 0.011627906799316412
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The abstract visuals and ironic tagline create a memorable, thought-provoking ad for a credit card."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "I PUT MY HYSTERIA INTO NOT TRYING TO BE EXCEPTIONAL",
+   "why_it_won": "The abstract visuals and ironic headline create a unique, thought-provoking message for a credit card."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses abstract visuals and an ironic tagline to create a memorable and thought-provoking message for a credit card."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Fireworks morph into text, turning chaos into brand message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "I PUT MY HYSTERIA INTO NOT TRYING TO BE EXCEPTIONAL",
+   "why_it_won": "Visually arresting fireworks + bold copy = emotional resonance with brand ethos."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually arresting fireworks mirror inner conflict, turning hysteria into art."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of societal pressures."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "I PUT MY HYSTERIA INTO NOT TRYING TO BE EXCEPTIONAL",
+   "why_it_won": "Unique visual representation of societal pressures."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual elements to convey a deeper message."
+  }
+ }
+}

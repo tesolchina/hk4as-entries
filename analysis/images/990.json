@@ -1,0 +1,183 @@
+{
+ "id": "990",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "New World Mobility ",
+ "title": "Olympics",
+ "md5": "cff0db8cff48e65b2b947e372722495a",
+ "px": 852,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/039.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:08:02",
+ "A": {
+  "px_w": 852,
+  "px_h": 1516,
+  "aspect": 0.562,
+  "white_share": 0.181,
+  "dark_share": 0.091,
+  "saturation": 0.466,
+  "edge_density": 0.046,
+  "text_area": 0.127,
+  "h_seams": 21,
+  "v_seams": 9,
+  "dominant": "#74A9D0"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 51,
+  "ocr_zh": 36,
+  "ocr_latin": 7,
+  "zh_share": 0.837,
+  "headline_h": 0.0343,
+  "median_h": 0.027,
+  "type_ratio": 1.27,
+  "text_coverage": 0.047,
+  "ocr_text": "澳洲悉尼 自動漫遊服務 世界體壇盛事 必備項目 銷售熱線 21339999 新世界傳動網 考世界除換用 FSTNRES",
+  "blocks": [
+   {
+    "t": "澳洲悉尼",
+    "h": 0.03429290771484372,
+    "x": 0.15225142971537173,
+    "y": 0.900731453303368,
+    "w": 0.22262892264912562
+   },
+   {
+    "t": "自動漫遊服務",
+    "h": 0.03362790679931649,
+    "x": 0.07493540290731303,
+    "y": 0.8633720928243684,
+    "w": 0.3307493488135287
+   },
+   {
+    "t": "必備項目",
+    "h": 0.03236057662963876,
+    "x": 0.1110186284918345,
+    "y": 0.7788778512697981,
+    "w": 0.2094872905690475
+   },
+   {
+    "t": "世界體壇盛事",
+    "h": 0.03213953495025634,
+    "x": 0.09819121314888288,
+    "y": 0.8168604653815601,
+    "w": 0.3255813978744996
+   },
+   {
+    "t": "新世界傳動網",
+    "h": 0.02193344879150394,
+    "x": 0.2322972042695076,
+    "y": 0.701242577943518,
+    "w": 0.1891523612351604
+   },
+   {
+    "t": "銷售熱線 21339999",
+    "h": 0.017664720535278344,
+    "x": 0.08494835717720858,
+    "y": 0.7482486479881773,
+    "w": 0.2460993159283947
+   },
+   {
+    "t": "FSTNRES",
+    "h": 0.016197674274444518,
+    "x": 0.5607235148601927,
+    "y": 0.02450000018206222,
+    "w": 0.09302325265687561
+   },
+   {
+    "t": "考世界除換用",
+    "h": 0.011742959022521982,
+    "x": 0.06457678306760907,
+    "y": 0.027558753071343034,
+    "w": 0.09306865569959756
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly integrates mobile phones into Olympic pictograms, creating a memorable visual pun for roaming services during the Sydney Games."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "澳洲悉尼 自動漫遊服務 世界體壇盛事 必備項目",
+   "why_it_won": "Cleverly integrates product into iconic Olympic pictograms, creating a memorable and relevant visual message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly integrates mobile phones into Olympic pictograms, creating a humorous and memorable visual pun that effectively communicates the service."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual puns merge sports and mobile use, making roaming essential."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "澳洲悉尼自動漫遊服務",
+   "why_it_won": "Visual puns merge sports and phones, making roaming feel essential and playful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual puns merge sports with phone use, highlighting modern obsession."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to convey multitasking."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Stay Connected While You Exercise",
+   "why_it_won": "Clever use of icons to convey multitasking."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Humorous take on multitasking in modern life."
+  }
+ }
+}

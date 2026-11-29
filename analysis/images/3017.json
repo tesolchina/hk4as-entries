@@ -1,0 +1,148 @@
+{
+ "id": "3017",
+ "year": 2010,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Hong Kong",
+ "advertiser": "Hong Kong International Airport",
+ "title": "Art in Airport",
+ "md5": "f91565c6ad06ae0e976cacda3e783ee6",
+ "px": 2160,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/A-13-0555_1__strings.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:10:12",
+ "A": {
+  "px_w": 2160,
+  "px_h": 1440,
+  "aspect": 1.5,
+  "white_share": 0.095,
+  "dark_share": 0.0,
+  "saturation": 0.419,
+  "edge_density": 0.284,
+  "text_area": 0.956,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#D887D1"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 55,
+  "ocr_zh": 0,
+  "ocr_latin": 46,
+  "zh_share": 0.0,
+  "headline_h": 0.0222,
+  "median_h": 0.009,
+  "type_ratio": 2.46,
+  "text_coverage": 0.004,
+  "ocr_text": "Art in Airport TASTING HONG KONCS NOW TO 30 /9 /2010 FREE ADMISSION",
+  "blocks": [
+   {
+    "t": "Art in Airport",
+    "h": 0.022222221559948463,
+    "x": 0.8154069760953607,
+    "y": 0.06736111116735921,
+    "w": 0.09593023370813436
+   },
+   {
+    "t": "NOW TO 30 /9 /2010 FREE ADMISSION",
+    "h": 0.00904139445887675,
+    "x": 0.8168604660293145,
+    "y": 0.03888888884364938,
+    "w": 0.09447674221462676
+   },
+   {
+    "t": "TASTING HONG KONCS",
+    "h": 0.008714597092734366,
+    "x": 0.8183139542355428,
+    "y": 0.0566448801123427,
+    "w": 0.06831395184552225
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of string art to form the word \"AIRPORT\" and create a visual metaphor for connections."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Art in Airport",
+   "why_it_won": "The string art visually connects the idea of an airport network with art, creating an engaging and unique aesthetic."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The string art creates a unique texture for the word \"AIRPORT\", making it visually engaging and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Text as tactile art, threads evoke connectivity and creativity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Art in Airport",
+   "why_it_won": "Stitched typography visually merges craft with travel, elevating airport space into art."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Stitched text disrupts chaos, turning airport noise into tactile art."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of airport art through clever design."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Art in Airport",
+   "why_it_won": "Creative representation of airport art concept."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of thread to depict the word 'AIRPORT'."
+  }
+ }
+}

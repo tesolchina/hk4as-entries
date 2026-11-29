@@ -1,0 +1,155 @@
+{
+ "id": "459",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Lintas Hong Kong ",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "Either Way",
+ "md5": "69c32bfdb3cdd4a8340f7320deb1e4f2",
+ "px": 1109,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/006a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:18:58",
+ "A": {
+  "px_w": 1109,
+  "px_h": 1539,
+  "aspect": 0.721,
+  "white_share": 0.063,
+  "dark_share": 0.214,
+  "saturation": 0.559,
+  "edge_density": 0.041,
+  "text_area": 0.167,
+  "h_seams": 42,
+  "v_seams": 5,
+  "dominant": "#A77E4A"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 16,
+  "ocr_zh": 16,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.1341,
+  "median_h": 0.1294,
+  "type_ratio": 1.04,
+  "text_coverage": 0.2,
+  "ocr_text": "定站起來反污染空氣 必都唔理 自田 實",
+  "blocks": [
+   {
+    "t": "定站起來反污染空氣",
+    "h": 0.1340928497314453,
+    "x": 0.026628190469923235,
+    "y": 0.8514007814243444,
+    "w": 0.9366153711750174
+   },
+   {
+    "t": "自田",
+    "h": 0.12936047363281256,
+    "x": 0.27822579977992173,
+    "y": 0.011627903058899713,
+    "w": 0.07056452927080176
+   },
+   {
+    "t": "實",
+    "h": 0.12936047363281256,
+    "x": 0.15322580046261106,
+    "y": 0.011627903058899713,
+    "w": 0.07459678596993921
+   },
+   {
+    "t": "必都唔理",
+    "h": 0.11839738464355476,
+    "x": 0.5015135993204737,
+    "y": 0.017836191440921856,
+    "w": 0.4687469948015993
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold colors and a strong visual pun (peace sign/V for victory) create an urgent, memorable message about pollution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "寄站起來反污染空氣",
+   "why_it_won": "Bold colors and a strong gesture create an urgent call to action against pollution, making it highly impactful."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The vibrant, contrasting colors and the peace sign create a striking, urgent message about environmental action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold visual pun + urgent tone forces anti-pollution action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "定站起來反污染空氣",
+   "why_it_won": "Shocking color + ironic text forces attention on air pollution urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual pun on peace sign vs. pollution, urgent call to action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Bold visual statement on social issues."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Peace in a Chaotic World",
+   "why_it_won": "Bold colors and irony capture attention effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Bold colors and strong symbolism convey a powerful message."
+  }
+ }
+}

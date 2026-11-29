@@ -1,0 +1,148 @@
+{
+ "id": "3108",
+ "year": 2011,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group, HK",
+ "advertiser": "Orbis",
+ "title": "Strokes / Chaotic / Dilution",
+ "md5": "9aa8ea81db9a5cfd75487c0088656b6b",
+ "px": 2000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2011/A-13-0083_1__chaotic1%20low%20res.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:14:06",
+ "A": {
+  "px_w": 2000,
+  "px_h": 2833,
+  "aspect": 0.706,
+  "white_share": 0.065,
+  "dark_share": 0.643,
+  "saturation": 0.011,
+  "edge_density": 0.508,
+  "text_area": 0.719,
+  "h_seams": 8,
+  "v_seams": 3,
+  "dominant": "#3E3E3E"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 35,
+  "ocr_zh": 3,
+  "ocr_latin": 30,
+  "zh_share": 0.091,
+  "headline_h": 0.0175,
+  "median_h": 0.0146,
+  "type_ratio": 1.2,
+  "text_coverage": 0.005,
+  "ocr_text": "Make a donation at orbis.org.hk ORBIS 奥比斯",
+  "blocks": [
+   {
+    "t": "ORBIS",
+    "h": 0.017492439684602012,
+    "x": 0.892658132229223,
+    "y": 0.04021769686265764,
+    "w": 0.07061871337890624
+   },
+   {
+    "t": "奥比斯",
+    "h": 0.014586171383746627,
+    "x": 0.8930041156728988,
+    "y": 0.026111503012127613,
+    "w": 0.065843620300293
+   },
+   {
+    "t": "Make a donation at orbis.org.hk",
+    "h": 0.013132682886439984,
+    "x": 0.6193415666972094,
+    "y": 0.026111503055960217,
+    "w": 0.24691357421874993
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 2,
+   "why_it_won": "Cleverly uses visual obstruction to simulate impaired vision, reinforcing the message about sight and Orbis's mission."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "MILLIONS NEED YOU TO GET THIS MESSAGE",
+   "why_it_won": "Cleverly uses typography to simulate visual impairment, creating an immersive and impactful message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The intricate typography creates a strong visual impact, drawing the viewer in to decipher the urgent message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Intricate line art forms text, merging form and message powerfully."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Millions Need You to See This",
+   "why_it_won": "Type becomes texture; message emerges only when you look closely—perfect for vision charity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Intricate line art forms hidden message, compelling action through visual surprise."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative visual representation of a critical message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Millions need you to get this message",
+   "why_it_won": "Strong visual appeal with a clear call to action."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of typography to convey urgency."
+  }
+ }
+}

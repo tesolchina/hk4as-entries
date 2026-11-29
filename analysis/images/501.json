@@ -1,0 +1,134 @@
+{
+ "id": "501",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Voices",
+ "md5": "f47ab7cfea0d92fccbfe8c3ef8034fc0",
+ "px": 1680,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/045.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:23:08",
+ "A": {
+  "px_w": 1680,
+  "px_h": 1464,
+  "aspect": 1.148,
+  "white_share": 0.32,
+  "dark_share": 0.304,
+  "saturation": 0.32,
+  "edge_density": 0.079,
+  "text_area": 0.282,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#84828D"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 12,
+  "ocr_zh": 4,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0436,
+  "median_h": 0.0436,
+  "type_ratio": 1.0,
+  "text_coverage": 0.016,
+  "ocr_text": "地鐵熱綫 2750 0170",
+  "blocks": [
+   {
+    "t": "地鐵熱綫 2750 0170",
+    "h": 0.04364430616972226,
+    "x": 0.5770348797460764,
+    "y": 0.2186978302006467,
+    "w": 0.3633721008300782
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The combination of diverse imagery and text creates a compelling narrative, showcasing strong visual storytelling."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "地鐵熱綫 2750 0170",
+   "why_it_won": "Clear, direct, and functional, providing essential information without unnecessary embellishment."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The board uses strong imagery and text to convey urgent messages, creating a powerful and memorable impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Juxtaposes violence, innocence, piety, transit with ironic text for social commentary."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "大控訴 迫切要求 由衷讚美",
+   "why_it_won": "Juxtaposes sacred and violent imagery to critique society with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Snail’s shell mimics AC unit; clever visual pun on cooling needs."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Provocative imagery that challenges societal norms."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Provocative imagery challenges societal norms",
+   "why_it_won": "Strong visual impact with layered meanings"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast|exaggeration|visual_pun|personification",
+   "gaze": "no_person",
+   "division": "irony|no_text",
+   "tone": "ironic|neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Provocative imagery challenging societal norms."
+  }
+ }
+}

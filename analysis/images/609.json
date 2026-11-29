@@ -1,0 +1,183 @@
+{
+ "id": "609",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Kowloon Motor Bus",
+ "title": "Couple",
+ "md5": "6b84004737f77b60224e1e0135a65ad9",
+ "px": 1038,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/029.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:32:26",
+ "A": {
+  "px_w": 1038,
+  "px_h": 1512,
+  "aspect": 0.687,
+  "white_share": 0.811,
+  "dark_share": 0.09,
+  "saturation": 0.044,
+  "edge_density": 0.042,
+  "text_area": 0.149,
+  "h_seams": 33,
+  "v_seams": 10,
+  "dominant": "#E1E0DE"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 72,
+  "ocr_zh": 63,
+  "ocr_latin": 3,
+  "zh_share": 0.955,
+  "headline_h": 0.0642,
+  "median_h": 0.0567,
+  "type_ratio": 1.13,
+  "text_coverage": 0.24,
+  "ocr_text": "新娘潭找不到新娘 將軍澳没有將軍。但 在新娘潭找一個人， 到將軍澳約會某君 依然容易得很。 企淇最天巴士關絡，其連您匙，我近你和我。 么KmR 巴服務 日日進步",
+  "blocks": [
+   {
+    "t": "新娘潭找不到新娘",
+    "h": 0.0641744174957275,
+    "x": 0.040169139097820536,
+    "y": 0.8835000006303472,
+    "w": 0.773784343158661
+   },
+   {
+    "t": "到將軍澳約會某君",
+    "h": 0.059019657135009784,
+    "x": 0.042051949962481246,
+    "y": 0.5984002786611254,
+    "w": 0.7658262294452783
+   },
+   {
+    "t": "將軍澳没有將軍。但",
+    "h": 0.058499999999999996,
+    "x": 0.0380549494599734,
+    "y": 0.7904999991669404,
+    "w": 0.8752643079910389
+   },
+   {
+    "t": "在新娘潭找一個人，",
+    "h": 0.05673255729675286,
+    "x": 0.04016913808920655,
+    "y": 0.6947674419932521,
+    "w": 0.8604651038823691
+   },
+   {
+    "t": "依然容易得很。",
+    "h": 0.05668604660034182,
+    "x": 0.0422832929030352,
+    "y": 0.5029069767110319,
+    "w": 0.65961946045988
+   },
+   {
+    "t": "么KmR",
+    "h": 0.02657519721984869,
+    "x": 0.03941721854812021,
+    "y": 0.021308440876302237,
+    "w": 0.11769366090821734
+   },
+   {
+    "t": "企淇最天巴士關絡，其連您匙，我近你和我。",
+    "h": 0.010174418449401812,
+    "x": 0.6004228313803063,
+    "y": 0.3648255814770761,
+    "w": 0.30655391421033484
+   },
+   {
+    "t": "巴服務 日日進步",
+    "h": 0.009000000000000008,
+    "x": 0.04439746207504591,
+    "y": 0.01449999982554906,
+    "w": 0.10993657674331331
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay and visual reinforce KMB's extensive network, making connections easy across Hong Kong."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "新娘潭找不到新娘，將軍澳沒有將軍。但...依然容易得很。",
+   "why_it_won": "Cleverly uses place names to highlight KMB's extensive network, connecting people across Hong Kong easily."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image and text complement each other to convey a message about connection and ease of travel, despite the literal meaning of the place names."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay + visual metaphor on dating culture wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "新娘潭找不到新娘，將軍澳沒有將軍。",
+   "why_it_won": "Clever wordplay ties place names to human connections, enhanced by intimate photo."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay links place names to dating, with minimalist visuals."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a moment of connection in everyday life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Finding connection in unexpected places",
+   "why_it_won": "Clever use of irony to convey a deeper message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of connection in a unique way."
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "763",
+ "year": 1997,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Kowloon Dairy ",
+ "title": "Doctor",
+ "md5": "77f4fa8071fc8d3ebd6dab34247dd0c3",
+ "px": 448,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/218.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:41:31",
+ "A": {
+  "px_w": 448,
+  "px_h": 634,
+  "aspect": 0.707,
+  "white_share": 0.496,
+  "dark_share": 0.001,
+  "saturation": 0.123,
+  "edge_density": 0.072,
+  "text_area": 0.243,
+  "h_seams": 7,
+  "v_seams": 3,
+  "dominant": "#C8C3C2"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 308,
+  "ocr_zh": 0,
+  "ocr_latin": 293,
+  "zh_share": 0.0,
+  "headline_h": 0.0269,
+  "median_h": 0.0198,
+  "type_ratio": 1.36,
+  "text_coverage": 0.072,
+  "ocr_text": "i. People in Fiong Kone has somc of she lewest cakctum inrakes in she world. ths can lead to serious hcalth prollenss. ： Hicalcaum milk is one way To colleer it m balance. Two glasses a day help matntan hcalthy calcum Jevel. 3 Noriung coule he simpier Time to chonge to o better fosting milk？ 5. Tire T change ro a betcE KaSting mHlk 6, Kowloon Dails: Riches Crearier, Tastses.",
+  "blocks": [
+   {
+    "t": "Time to chonge to o better fosting milk？",
+    "h": 0.026939893722534247,
+    "x": 0.09207529203591151,
+    "y": 0.15055808038429608,
+    "w": 0.3579121418349982
+   },
+   {
+    "t": "m balance. Two glasses a day help matntan",
+    "h": 0.023330078124999987,
+    "x": 0.5438961253815529,
+    "y": 0.6974875356816874,
+    "w": 0.42144153816190777
+   },
+   {
+    "t": "hcalthy calcum Jevel.",
+    "h": 0.020850902557372986,
+    "x": 0.5418983903426164,
+    "y": 0.6751034818851124,
+    "w": 0.2098287666029438
+   },
+   {
+    "t": "ths can lead to serious hcalth prollenss.",
+    "h": 0.02053951072692861,
+    "x": 0.06558671063299025,
+    "y": 0.6745049152732021,
+    "w": 0.37804990172217556
+   },
+   {
+    "t": "3 Noriung coule he simpier",
+    "h": 0.020477909088134738,
+    "x": 0.0675435410924432,
+    "y": 0.3705747676435749,
+    "w": 0.2693570364988508
+   },
+   {
+    "t": "lewest cakctum inrakes in she world.",
+    "h": 0.019023256301879954,
+    "x": 0.06365502992543731,
+    "y": 0.6989999998672451,
+    "w": 0.34702258939621644
+   },
+   {
+    "t": "6, Kowloon Dails: Riches Crearier, Tastses.",
+    "h": 0.018955284118652327,
+    "x": 0.5440525812570259,
+    "y": 0.020266114506020783,
+    "w": 0.419061210233049
+   },
+   {
+    "t": "： Hicalcaum milk is one way To colleer it",
+    "h": 0.01766279029846196,
+    "x": 0.5441478484406534,
+    "y": 0.7238372096534197,
+    "w": 0.4024640505519581
+   },
+   {
+    "t": "i. People in Fiong Kone has somc of she",
+    "h": 0.01761627864837656,
+    "x": 0.06776181605557137,
+    "y": 0.7223837210685254,
+    "w": 0.38193016645763345
+   },
+   {
+    "t": "5. Tire T change ro a betcE KaSting mHlk",
+    "h": 0.017604651451110787,
+    "x": 0.0698151862417253,
+    "y": 0.018895348975380144,
+    "w": 0.3901437546272763
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, sequential storytelling with a strong call to action and product reveal."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Time to change to a better tasting milk?",
+   "why_it_won": "It presents a clear problem and solution, building a logical case for the product with a direct call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a clear, sequential narrative to educate and persuade, building from problem to solution with a direct call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear health message with relatable visuals and logical flow."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Time to change to a better tasting milk?",
+   "why_it_won": "Clear health message with relatable visuals and smooth narrative flow."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear health message with relatable visuals and strong call to action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively highlights health awareness through relatable imagery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Time to change to a better tasting milk?",
+   "why_it_won": "Effective communication of health benefits through relatable imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights health issues with a clear message."
+  }
+ }
+}

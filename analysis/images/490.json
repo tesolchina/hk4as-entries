@@ -1,0 +1,211 @@
+{
+ "id": "490",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "Vacuum Cleaner",
+ "md5": "b1a346773cfd7f0dc38e7b739d32094f",
+ "px": 1668,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/033.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:22:05",
+ "A": {
+  "px_w": 1668,
+  "px_h": 2202,
+  "aspect": 0.757,
+  "white_share": 0.185,
+  "dark_share": 0.368,
+  "saturation": 0.2,
+  "edge_density": 0.058,
+  "text_area": 0.206,
+  "h_seams": 9,
+  "v_seams": 2,
+  "dominant": "#777474"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 125,
+  "ocr_zh": 0,
+  "ocr_latin": 110,
+  "zh_share": 0.0,
+  "headline_h": 0.053,
+  "median_h": 0.0316,
+  "type_ratio": 1.68,
+  "text_coverage": 0.094,
+  "ocr_text": "Who says we aren't helping to clean Ug the environment？ 2 Wie Dreatne in 190 tonnes Bollution a day. Clean up your act Call 25285588 Friends of the Earth",
+  "blocks": [
+   {
+    "t": "to clean Ug",
+    "h": 0.05295835420502848,
+    "x": 0.14662430717539024,
+    "y": 0.7974006961465048,
+    "w": 0.20725722278622413
+   },
+   {
+    "t": "helping",
+    "h": 0.04270110446469122,
+    "x": 0.21614157093050654,
+    "y": 0.8499005136922558,
+    "w": 0.1385936874279873
+   },
+   {
+    "t": "Bollution a day.",
+    "h": 0.03942370089912928,
+    "x": 0.12042756815993823,
+    "y": 0.09753718064919503,
+    "w": 0.30456096548542416
+   },
+   {
+    "t": "Who says we aren't",
+    "h": 0.0394000227509792,
+    "x": 0.08220679685084753,
+    "y": 0.8954575485198446,
+    "w": 0.3500928261297212
+   },
+   {
+    "t": "Clean up your act",
+    "h": 0.031976743138561914,
+    "x": 0.5470249528011473,
+    "y": 0.22965116332243418,
+    "w": 0.4069097871117169
+   },
+   {
+    "t": "Wie Dreatne in",
+    "h": 0.0317377372831783,
+    "x": 0.12250715363507522,
+    "y": 0.23066301979115567,
+    "w": 0.2731525411994623
+   },
+   {
+    "t": "190 tonnes",
+    "h": 0.031479465647462734,
+    "x": 0.1245089484993842,
+    "y": 0.18932169868014037,
+    "w": 0.21931624012313583
+   },
+   {
+    "t": "25285588",
+    "h": 0.03104827146330935,
+    "x": 0.6097970033070044,
+    "y": 0.13734263759964072,
+    "w": 0.27360633465883544
+   },
+   {
+    "t": "the environment？",
+    "h": 0.029106730877757614,
+    "x": 0.12092130675819664,
+    "y": 0.7674418608079538,
+    "w": 0.3186180425776567
+   },
+   {
+    "t": "Call",
+    "h": 0.026162791100553084,
+    "x": 0.5451055646609695,
+    "y": 0.1642441859758863,
+    "w": 0.08253359165694785
+   },
+   {
+    "t": "Friends of the Earth",
+    "h": 0.016084742914212025,
+    "x": 0.6621880987045065,
+    "y": 0.030426884741552307,
+    "w": 0.18426103843487718
+   },
+   {
+    "t": "2",
+    "h": 0.011627906674585242,
+    "x": 0.019193858008852007,
+    "y": 0.33284883747666083,
+    "w": 0.009596928703985052
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a vacuum cleaner to symbolize breathing in pollution, creating a strong visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Clean up your act",
+   "why_it_won": "Cleverly uses a domestic chore to highlight a larger environmental issue, creating a memorable and impactful message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses irony and visual metaphor to highlight the absurdity of thinking we're cleaning the environment while polluting it."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun links cleaning to pollution; urgent call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Clean up your act",
+   "why_it_won": "Visual pun links cleaning to pollution; urgent tone drives action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Uses visual pun to shock about pollution, urging action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of visual puns to convey environmental message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Clean up your act",
+   "why_it_won": "Effective use of irony to convey environmental message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Highlights environmental issues through clever visual metaphors."
+  }
+ }
+}

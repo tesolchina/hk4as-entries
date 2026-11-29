@@ -1,0 +1,183 @@
+{
+ "id": "265",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "Men Armed With Clubs",
+ "md5": "306f97f760199fa6cabdf216b6241058",
+ "px": 573,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/044.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:08:01",
+ "A": {
+  "px_w": 573,
+  "px_h": 853,
+  "aspect": 0.672,
+  "white_share": 0.619,
+  "dark_share": 0.016,
+  "saturation": 0.035,
+  "edge_density": 0.1,
+  "text_area": 0.368,
+  "h_seams": 11,
+  "v_seams": 4,
+  "dominant": "#D7D8D4"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 186,
+  "ocr_zh": 0,
+  "ocr_latin": 176,
+  "zh_share": 0.0,
+  "headline_h": 0.0659,
+  "median_h": 0.0292,
+  "type_ratio": 2.26,
+  "text_coverage": 0.201,
+  "ocr_text": "Once again, wildlife is being threatened by men armed with clubs. If the Sha lo Tung development goes ahead countless species of wildlife will be wiped out at a stroke. I souct Fke to Tke imo Canagn C.il Hetry Nernll oi 528 55k4",
+  "blocks": [
+   {
+    "t": "Once again, wildlife is",
+    "h": 0.06585786437988272,
+    "x": 0.11427210005516072,
+    "y": 0.860731977146471,
+    "w": 0.8255144755045571
+   },
+   {
+    "t": "being threatened by",
+    "h": 0.05699999999999994,
+    "x": 0.15766738379674736,
+    "y": 0.7919999996543468,
+    "w": 0.7343412580944243
+   },
+   {
+    "t": "men armed with clubs.",
+    "h": 0.05453730010986324,
+    "x": 0.09687878909263199,
+    "y": 0.7222072707449869,
+    "w": 0.8541073572067986
+   },
+   {
+    "t": "If the Sha lo Tung development goes ahead",
+    "h": 0.029232558250427254,
+    "x": 0.1274298269029859,
+    "y": 0.21349999967485378,
+    "w": 0.7883368900844029
+   },
+   {
+    "t": "countless species of wildlife will be wiped out",
+    "h": 0.029127906799316317,
+    "x": 0.10367169270649546,
+    "y": 0.1758720932670631,
+    "w": 0.8401728130522228
+   },
+   {
+    "t": "at a stroke.",
+    "h": 0.02658399772644049,
+    "x": 0.4231399050530058,
+    "y": 0.14052673593769482,
+    "w": 0.19942710513160344
+   },
+   {
+    "t": "I souct Fke to Tke imo",
+    "h": 0.01339812946319574,
+    "x": 0.26757493200997995,
+    "y": 0.04764663914240419,
+    "w": 0.1494816825503395
+   },
+   {
+    "t": "Canagn C.il Hetry Nernll oi 528 55k4",
+    "h": 0.012853523254394483,
+    "x": 0.4923320975351284,
+    "y": 0.04699654512211282,
+    "w": 0.28532520929972327
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on \"clubs\" to highlight environmental threat from golf course development."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Once again, wildlife is being threatened by men armed with clubs.",
+   "why_it_won": "Clever visual pun and headline create an immediate, impactful message about environmental threat."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on \"clubs\" and \"stroke\" to highlight the threat of development to wildlife."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun links golf to wildlife extinction."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Once again, wildlife is being threatened by men armed with clubs.",
+   "why_it_won": "Visual pun + irony powerfully link golf to wildlife extinction."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun links golf to wildlife destruction."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message on wildlife conservation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Once again, wildlife is being threatened",
+   "why_it_won": "Strong visual pun highlighting environmental issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the threat to wildlife in a striking manner."
+  }
+ }
+}

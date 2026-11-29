@@ -1,0 +1,162 @@
+{
+ "id": "1253",
+ "year": 2002,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "D'Arcy Greater China ",
+ "advertiser": "Shanghai Dairy Association",
+ "title": "Arm Wrestling",
+ "md5": "1e533fe86333c5da5344977996214b0c",
+ "px": 1937,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/043.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:18:56",
+ "A": {
+  "px_w": 1937,
+  "px_h": 2456,
+  "aspect": 0.789,
+  "white_share": 0.325,
+  "dark_share": 0.331,
+  "saturation": 0.194,
+  "edge_density": 0.029,
+  "text_area": 0.116,
+  "h_seams": 29,
+  "v_seams": 13,
+  "dominant": "#8D898B"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 68,
+  "ocr_zh": 0,
+  "ocr_latin": 63,
+  "zh_share": 0.0,
+  "headline_h": 0.0268,
+  "median_h": 0.016,
+  "type_ratio": 1.68,
+  "text_coverage": 0.015,
+  "ocr_text": "Drink more milk 5• Need strong teeth？ Drink more milk S0% Shanghai Dairy Assoctat",
+  "blocks": [
+   {
+    "t": "S0% Shanghai Dairy Assoctat",
+    "h": 0.02684934752771828,
+    "x": 0.5113789899487746,
+    "y": 0.08677718408268231,
+    "w": 0.2461094497035039
+   },
+   {
+    "t": "Drink more milk",
+    "h": 0.020033929557676133,
+    "x": 0.5983056965057099,
+    "y": 0.23302130469611837,
+    "w": 0.18272940022534512
+   },
+   {
+    "t": "Drink more milk",
+    "h": 0.01598837165956779,
+    "x": 0.12338858462158685,
+    "y": 0.2340116281503517,
+    "w": 0.18047881544682015
+   },
+   {
+    "t": "5•",
+    "h": 0.013105067834015438,
+    "x": 0.02578268844688891,
+    "y": 0.037790697841353804,
+    "w": 0.01657458601598277
+   },
+   {
+    "t": "Need strong teeth？",
+    "h": 0.011807817589576608,
+    "x": 0.7587476964901413,
+    "y": 0.5464169380198416,
+    "w": 0.13075506724071206
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Humorous portrayal of a common problem, effectively linking it to the product's benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Need strong teeth?",
+   "why_it_won": "Cleverly uses a relatable, painful scenario to highlight the benefit of strong teeth, leading to milk consumption."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a humorous, exaggerated scenario to highlight the need for strong teeth, effectively linking it to milk consumption."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Exaggerated pain links milk to strong teeth, ironic twist wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Need strong teeth?",
+   "why_it_won": "Shocking visuals + ironic twist make milk memorable for dental strength."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Contrasts aggression with milk’s calm, cleverly linking teeth and dairy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to promote milk consumption."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Drink more milk",
+   "why_it_won": "Clever use of irony to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of imagery to convey a message."
+  }
+ }
+}

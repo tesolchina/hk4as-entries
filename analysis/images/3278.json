@@ -1,0 +1,135 @@
+{
+ "id": "3278",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "SmarTone Extra",
+ "title": "Underwater",
+ "md5": "0d7d4f90b86f44b4f49769a927bd0b51",
+ "px": 513,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/016.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:53:11",
+ "A": {
+  "px_w": 513,
+  "px_h": 693,
+  "aspect": 0.74,
+  "white_share": 0.315,
+  "dark_share": 0.001,
+  "saturation": 0.202,
+  "edge_density": 0.021,
+  "text_area": 0.058,
+  "h_seams": 25,
+  "v_seams": 17,
+  "dominant": "#EAD3B8"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 27,
+  "ocr_zh": 18,
+  "ocr_latin": 5,
+  "zh_share": 0.783,
+  "headline_h": 0.0281,
+  "median_h": 0.0251,
+  "type_ratio": 1.12,
+  "text_coverage": 0.012,
+  "ocr_text": "喂，係我呀！ 森行老水时，不如時用技收清飲丝 EXTRA！",
+  "blocks": [
+   {
+    "t": "喂，係我呀！",
+    "h": 0.02811759567260741,
+    "x": 0.4301703022645668,
+    "y": 0.18434236497416678,
+    "w": 0.1475179414491395
+   },
+   {
+    "t": "森行老水时，不如時用技收清飲丝 EXTRA！",
+    "h": 0.022011628150939933,
+    "x": 0.32023575256234377,
+    "y": 0.015988371903648657,
+    "w": 0.3732809530722128
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 158 (char 157)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "喂,係我呀!",
+   "why_it_won": "Clever visual metaphor for fresh breath, engaging the viewer directly with a playful tone."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The image of a face underwater with bubbles and the text \"Hey, it's me!\" creates a playful and intriguing visual pun related to freshness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun + irony: face as soap bar, cleverly sells cleansing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "喂,係我呀!",
+   "why_it_won": "Visual pun + irony: face as soap bar, text mocks caller ID."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun with soap bubbles mimicking speech, cleverly promoting product."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique underwater perspective captures attention."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "呼，系我呀！",
+   "why_it_won": "Unique visual approach captures attention effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a unique underwater perspective."
+  }
+ }
+}

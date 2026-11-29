@@ -1,0 +1,141 @@
+{
+ "id": "1581",
+ "year": 2006,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "SPCA",
+ "title": "2nd-Hand Tee",
+ "md5": "31004c6a5318ee437f660c0020798c15",
+ "px": 551,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/073.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:44:17",
+ "A": {
+  "px_w": 551,
+  "px_h": 375,
+  "aspect": 1.469,
+  "white_share": 0.123,
+  "dark_share": 0.001,
+  "saturation": 0.187,
+  "edge_density": 0.07,
+  "text_area": 0.298,
+  "h_seams": 4,
+  "v_seams": 5,
+  "dominant": "#BBAB9D"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 11,
+  "ocr_zh": 0,
+  "ocr_latin": 1,
+  "zh_share": 0.0,
+  "headline_h": 0.0683,
+  "median_h": 0.0576,
+  "type_ratio": 1.19,
+  "text_coverage": 0.041,
+  "ocr_text": "00● 0000•00 E",
+  "blocks": [
+   {
+    "t": "00● 0000•00",
+    "h": 0.06828193832599128,
+    "x": 0.0843023360211513,
+    "y": 0.8443465502111738,
+    "w": 0.5828488159179687
+   },
+   {
+    "t": "E",
+    "h": 0.04690831558294761,
+    "x": 0.869186046223225,
+    "y": 0.8550106611673037,
+    "w": 0.033430233001709
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective use of real-world imagery to showcase the product and its impact, supported by clear textual explanation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "SPCA SECOND-HAND TEE",
+   "why_it_won": "It effectively showcases the product and its impact through a clear visual narrative and supporting text."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The entry board effectively combines text and images to convey the campaign's message and impact, showcasing both the process and the outcome."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear storytelling through real-life visuals and structured layout."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "SPEAK SECOND-HAND TEE",
+   "why_it_won": "Clear concept, strong visual storytelling, effective social message"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Shows real-life second-hand tee culture with clear storytelling"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to promoting secondhand fashion."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "SPEA SECONDHAND TEE",
+   "why_it_won": "Effective promotion of sustainable fashion choices."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Highlights the charm of secondhand fashion."
+  }
+ }
+}

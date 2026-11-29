@@ -1,0 +1,190 @@
+{
+ "id": "1108",
+ "year": 2001,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Sun Hung Kai Properties ",
+ "title": "Aristocrats",
+ "md5": "7a9524c99323172ce4f46bc04ab3658c",
+ "px": 1648,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/023.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:10:09",
+ "A": {
+  "px_w": 1648,
+  "px_h": 1048,
+  "aspect": 1.573,
+  "white_share": 0.186,
+  "dark_share": 0.0,
+  "saturation": 0.119,
+  "edge_density": 0.083,
+  "text_area": 0.341,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#8C8981"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 94,
+  "ocr_zh": 78,
+  "ocr_latin": 9,
+  "zh_share": 0.897,
+  "headline_h": 0.032,
+  "median_h": 0.0165,
+  "type_ratio": 1.94,
+  "text_coverage": 0.024,
+  "ocr_text": "貴族採用的地氈•並非只有紅色、 固貴族的誕 透說貴族居住飽地方，蜜外絕有一 片大草地 營這檯次有晓啡•與有冷年 為何貴族需要嚴假製？ 為何醫生健師沒資格參加麵會？ EEIGHTENN 這扇門•分開了高與低",
+  "blocks": [
+   {
+    "t": "貴族採用的地氈•並非只有紅色、",
+    "h": 0.031963471346681205,
+    "x": 0.13517441817991635,
+    "y": 0.5091324195900946,
+    "w": 0.26598837280273435
+   },
+   {
+    "t": "固貴族的誕",
+    "h": 0.02878107214873682,
+    "x": 0.13509256112567802,
+    "y": 0.20250444113457866,
+    "w": 0.09173348236083986
+   },
+   {
+    "t": "這扇門•分開了高與低",
+    "h": 0.02297105129409882,
+    "x": 0.7688953506711311,
+    "y": 0.1004566212944995,
+    "w": 0.1191860427856446
+   },
+   {
+    "t": "為何醫生健師沒資格參加麵會？",
+    "h": 0.01829714820070083,
+    "x": 0.7979651135456843,
+    "y": 0.4589041099471033,
+    "w": 0.15116279602050775
+   },
+   {
+    "t": "EEIGHTENN",
+    "h": 0.01650943396226412,
+    "x": 0.4636627899552219,
+    "y": 0.15959119509112918,
+    "w": 0.07848837280273435
+   },
+   {
+    "t": "透說貴族居住飽地方，蜜外絕有一",
+    "h": 0.015981735673340602,
+    "x": 0.5450581414087238,
+    "y": 0.7397260271500116,
+    "w": 0.13081394958496095
+   },
+   {
+    "t": "營這檯次有晓啡•與有冷年",
+    "h": 0.015981735673340602,
+    "x": 0.8183139517715248,
+    "y": 0.7420091321819131,
+    "w": 0.1031976776123047
+   },
+   {
+    "t": "為何貴族需要嚴假製？",
+    "h": 0.015981735673340602,
+    "x": 0.578488372818774,
+    "y": 0.45890410934369497,
+    "w": 0.10465116119384765
+   },
+   {
+    "t": "片大草地",
+    "h": 0.013698630362936504,
+    "x": 0.6787790699609091,
+    "y": 0.7420091323382495,
+    "w": 0.03488372039794918
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes aristocratic lifestyle through historical imagery, creating an aspirational tone for luxury real estate."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "一個貴族的誕生 (The Birth of an Aristocrat)",
+   "why_it_won": "Effectively uses historical imagery and rhetorical questions to evoke a sense of aristocratic luxury and exclusivity for a property development."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The board uses historical imagery and rhetorical questions to evoke a sense of aristocratic luxury and exclusivity, aligning with the aspirational tone of the property."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant visuals + ironic text elevate real estate to aristocratic fantasy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "貴族採用的地氈，並非只有紅色",
+   "why_it_won": "Elegant visuals + witty text elevate real estate into aristocratic fantasy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty visual puns expose class divides with elegant irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captivating visuals that evoke a sense of nostalgia."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "The Leighton Hill",
+   "why_it_won": "Strong visual storytelling with historical context."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures historical elegance and serene landscapes."
+  }
+ }
+}

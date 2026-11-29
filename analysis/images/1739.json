@@ -1,0 +1,126 @@
+{
+ "id": "1739",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Monster.com",
+ "title": "Toys",
+ "md5": "fccfa902f06ffa599985be04238f369f",
+ "px": 457,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/134.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:54:00",
+ "A": {
+  "px_w": 457,
+  "px_h": 903,
+  "aspect": 0.506,
+  "white_share": 0.008,
+  "dark_share": 0.0,
+  "saturation": 0.213,
+  "edge_density": 0.03,
+  "text_area": 0.085,
+  "h_seams": 20,
+  "v_seams": 10,
+  "dominant": "#AF9889"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual metaphors effectively convey the feeling of being in the wrong job."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Stuck in the wrong job",
+   "why_it_won": "Clever visual metaphors effectively convey the feeling of being mismatched in a job, resonating with the target audience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual puns effectively convey the message of being in the wrong job, making it memorable and relatable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns on career misfits, strong conceptual unity"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stuck in the wrong job",
+   "why_it_won": "Visual puns critique career mismatch with wit and clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual puns highlight mismatched roles humorously."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor and unexpected elements."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Stuck in the wrong spot.",
+   "why_it_won": "Creative use of humor and unexpected visuals."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of everyday objects to convey humor."
+  }
+ }
+}

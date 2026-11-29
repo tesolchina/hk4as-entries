@@ -1,0 +1,183 @@
+{
+ "id": "560",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Park'n Shop",
+ "title": "Price Gun/Someone To Watch/200 Million",
+ "md5": "65c4e89404605a02e75a5fb371d92caa",
+ "px": 1668,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/103.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:28:27",
+ "A": {
+  "px_w": 1668,
+  "px_h": 3127,
+  "aspect": 0.533,
+  "white_share": 0.421,
+  "dark_share": 0.111,
+  "saturation": 0.208,
+  "edge_density": 0.107,
+  "text_area": 0.404,
+  "h_seams": 6,
+  "v_seams": 0,
+  "dominant": "#BCAAA9"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 65,
+  "ocr_zh": 6,
+  "ocr_latin": 53,
+  "zh_share": 0.102,
+  "headline_h": 0.0564,
+  "median_h": 0.0135,
+  "type_ratio": 4.18,
+  "text_coverage": 0.026,
+  "ocr_text": "Price Gun Someone To Watch es1 T5TE5 Friskies 7 全好酱統保自※ PARK'N SHOP TCK THE BES",
+  "blocks": [
+   {
+    "t": "TCK THE BES",
+    "h": 0.056364957024069406,
+    "x": 0.5880833428762944,
+    "y": 0.37177794338408776,
+    "w": 0.14593216783994678
+   },
+   {
+    "t": "全好酱統保自※",
+    "h": 0.04163374742278658,
+    "x": 0.5020784322688013,
+    "y": 0.44396585642984143,
+    "w": 0.16146455394278325
+   },
+   {
+    "t": "Friskies 7",
+    "h": 0.023620293268462267,
+    "x": 0.7459915905866075,
+    "y": 0.6085551630416289,
+    "w": 0.22458888358063545
+   },
+   {
+    "t": "es1",
+    "h": 0.013761519166209824,
+    "x": 0.01286244617834826,
+    "y": 0.46373683560864287,
+    "w": 0.09660300934057442
+   },
+   {
+    "t": "Someone To Watch",
+    "h": 0.01318919811102437,
+    "x": 3.78073588210451e-09,
+    "y": 0.6482558145097206,
+    "w": 0.15258854927776527
+   },
+   {
+    "t": "T5TE5",
+    "h": 0.011459046922376315,
+    "x": 0.10866009867092133,
+    "y": 0.46550586051180765,
+    "w": 0.09881632047877323
+   },
+   {
+    "t": "Price Gun",
+    "h": 0.011131480526741178,
+    "x": 0.005234961125061125,
+    "y": 0.984986585341054,
+    "w": 0.07672353785672634
+   },
+   {
+    "t": "PARK'N SHOP",
+    "h": 0.008951406649616356,
+    "x": 0.5776566747081345,
+    "y": 0.4024936059976938,
+    "w": 0.0790190753891028
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a price gun as a metaphor for power and influence, creating a memorable and impactful visual narrative."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Price Gun",
+   "why_it_won": "Creative use of a familiar object to represent a key retail concept, engaging and memorable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses humor and exaggeration to highlight the value and excitement of shopping at Park'n Shop."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Iconic elder mascot, bold visual storytelling, cultural resonance"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Price Gun",
+   "why_it_won": "Iconic character + visual humor + brand recall = award magnet"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Iconic brand mascot, emotional connection, visual storytelling across scenes."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor and relatable characters."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Someone To Watch",
+   "why_it_won": "Engaging visuals with a humorous twist."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  }
+ }
+}

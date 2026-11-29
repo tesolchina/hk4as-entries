@@ -1,0 +1,184 @@
+{
+ "id": "1384",
+ "year": 2003,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "ICI Paints ",
+ "title": "Horse Racing",
+ "md5": "f411d48772aa61087ce0e67828a9a72f",
+ "px": 1932,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/053.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:28:01",
+ "A": {
+  "px_w": 1932,
+  "px_h": 2441,
+  "aspect": 0.791,
+  "white_share": 0.702,
+  "dark_share": 0.001,
+  "saturation": 0.092,
+  "edge_density": 0.023,
+  "text_area": 0.062,
+  "h_seams": 37,
+  "v_seams": 21,
+  "dominant": "#EAF7E2"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 87,
+  "ocr_zh": 57,
+  "ocr_latin": 17,
+  "zh_share": 0.77,
+  "headline_h": 0.0495,
+  "median_h": 0.0242,
+  "type_ratio": 2.04,
+  "text_coverage": 0.054,
+  "ocr_text": "SFX：感性音樂 MVO：各位聽眾，又是我呀，阿強呀。 點呀？頭先場得唔得呀？ 我頭先場好得呀！油部牆仲得！ 多謝利登漆。 各位師傅，努力呀！ SLOGAN:ICI利登漆 油漆師傅心得 IC",
+  "blocks": [
+   {
+    "t": "IC",
+    "h": 0.04954954954954949,
+    "x": 0.801834862652011,
+    "y": 0.22235872311147042,
+    "w": 0.0660550451179962
+   },
+   {
+    "t": "點呀？頭先場得唔得呀？",
+    "h": 0.029219759379518928,
+    "x": 0.34862386254418914,
+    "y": 0.8341523339707364,
+    "w": 0.28990824128776843
+   },
+   {
+    "t": "我頭先場好得呀！油部牆仲得！",
+    "h": 0.027652484290820567,
+    "x": 0.3484767980733861,
+    "y": 0.7965621651372128,
+    "w": 0.37102892384025615
+   },
+   {
+    "t": "各位師傅，努力呀！",
+    "h": 0.026228263473823232,
+    "x": 0.3504587195566648,
+    "y": 0.7252252249346511,
+    "w": 0.23486238088667016
+   },
+   {
+    "t": "油漆師傅心得",
+    "h": 0.02424777169192449,
+    "x": 0.3466781833757846,
+    "y": 0.6492133234741424,
+    "w": 0.1635243670540567
+   },
+   {
+    "t": "MVO：各位聽眾，又是我呀，阿強呀。",
+    "h": 0.02180589680589673,
+    "x": 0.27339450266021326,
+    "y": 0.8749999999046414,
+    "w": 0.44954126962223406
+   },
+   {
+    "t": "SLOGAN:ICI利登漆",
+    "h": 0.020522637019676826,
+    "x": 0.21834862189679188,
+    "y": 0.6887796885340007,
+    "w": 0.24954128857725155
+   },
+   {
+    "t": "多謝利登漆。",
+    "h": 0.020477401146041352,
+    "x": 0.35045871463012185,
+    "y": 0.7645348837908386,
+    "w": 0.15779816684762388
+   },
+   {
+    "t": "SFX：感性音樂",
+    "h": 0.020348837100317207,
+    "x": 0.28256881005677603,
+    "y": 0.914244186120954,
+    "w": 0.17247705874235736
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "This is a script for an audio advertisement, not a visual ad. It cannot be judged visually."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is a script for an audio ad, not a visual ad. It lacks visual content to judge."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad is a transcript of an audio advertisement, which is a unique and effective way to convey the message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever speech bubble + local dialect builds brand intimacy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever use of speech bubble and colloquial voice to humanize brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual elements to convey a strong message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "ICI利登漆",
+   "why_it_won": "Effective use of color and layout to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of colors and layout."
+  }
+ }
+}

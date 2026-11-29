@@ -1,0 +1,141 @@
+{
+ "id": "1111",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Nokia ",
+ "title": "Jewelry",
+ "md5": "77d7c18d1535fc9751902104e660aa30",
+ "px": 1048,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/027.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:10:12",
+ "A": {
+  "px_w": 1048,
+  "px_h": 1175,
+  "aspect": 0.892,
+  "white_share": 0.201,
+  "dark_share": 0.0,
+  "saturation": 0.092,
+  "edge_density": 0.036,
+  "text_area": 0.151,
+  "h_seams": 21,
+  "v_seams": 1,
+  "dominant": "#89857E"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 14,
+  "ocr_zh": 9,
+  "ocr_latin": 5,
+  "zh_share": 0.643,
+  "headline_h": 0.0281,
+  "median_h": 0.0214,
+  "type_ratio": 1.32,
+  "text_coverage": 0.006,
+  "ocr_text": "NOKIA 雞酸灣佐數旺角至灣",
+  "blocks": [
+   {
+    "t": "NOKIA",
+    "h": 0.028139516830444355,
+    "x": 0.6448467064295325,
+    "y": 0.16688954395278277,
+    "w": 0.0865280852724084
+   },
+   {
+    "t": "雞酸灣佐數旺角至灣",
+    "h": 0.014616279125213683,
+    "x": 0.6335504858711803,
+    "y": 0.07549999983933908,
+    "w": 0.21172638965829071
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Evokes a sense of everyday life and connection, subtly linking the brand to personal moments."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "Evokes a sense of everyday life and connection, subtly linking the brand to human experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a series of documentary-style photographs to evoke a sense of realism and everyday life, subtly integrating the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic street life captured with emotional depth and brand integration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Authentic street scenes evoke local life, subtly anchoring Nokia in daily Hong Kong reality."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic street life captured with quiet emotional depth."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a moment of connection in urban life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Nokia Professional",
+   "why_it_won": "Strong visual storytelling and emotional resonance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of urban life with emotional depth."
+  }
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "id": "3678",
+ "year": 2019,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Cheil Worldwide Hong Kong",
+ "advertiser": "Chupa Chups (Snack To Home Limited)",
+ "title": "Homework",
+ "md5": "48a6e8f8ff758cec3e764c4574db77b6",
+ "px": 2121,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/A-2-0006_1__Homework.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:36:55",
+ "A": {
+  "px_w": 2121,
+  "px_h": 3000,
+  "aspect": 0.707,
+  "white_share": 0.005,
+  "dark_share": 0.039,
+  "saturation": 0.315,
+  "edge_density": 0.051,
+  "text_area": 0.178,
+  "h_seams": 27,
+  "v_seams": 0,
+  "dominant": "#D5AF9B"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 55,
+  "ocr_zh": 0,
+  "ocr_latin": 54,
+  "zh_share": 0.0,
+  "headline_h": 0.0979,
+  "median_h": 0.0291,
+  "type_ratio": 3.37,
+  "text_coverage": 0.01,
+  "ocr_text": "Chupa Chuips edposa Ians D MATHS eSIS Intensive Practce 2i TONARY",
+  "blocks": [
+   {
+    "t": "Intensive Practce 2i",
+    "h": 0.0978944091796875,
+    "x": 0.8882281999901397,
+    "y": 0.10331552597393068,
+    "w": 0.04506532703223487
+   },
+   {
+    "t": "edposa Ians D",
+    "h": 0.08575580851236986,
+    "x": 0.9117043067466034,
+    "y": 0.8284883756711406,
+    "w": 0.014373727163877525
+   },
+   {
+    "t": "eSIS",
+    "h": 0.030523254394531185,
+    "x": 0.9568788486046681,
+    "y": 0.13517441969590305,
+    "w": 0.016427108412301217
+   },
+   {
+    "t": "MATHS",
+    "h": 0.029069768269856744,
+    "x": 0.96303901250012,
+    "y": 0.1758720928999552,
+    "w": 0.010266944892444618
+   },
+   {
+    "t": "Chuips",
+    "h": 0.02388435109456377,
+    "x": 0.8888736947309771,
+    "y": 0.9270113130140537,
+    "w": 0.0600349505367872
+   },
+   {
+    "t": "Chupa",
+    "h": 0.022421140034993403,
+    "x": 0.8889710270099763,
+    "y": 0.9423785383289842,
+    "w": 0.06315417204343632
+   },
+   {
+    "t": "TONARY",
+    "h": 0.019622093836466514,
+    "x": 0.38729582478415564,
+    "y": 0.08815966018750154,
+    "w": 0.05710950558417027
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly visualizes the escape from studying through a lollipop, making the product the hero."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "a sweet escape.",
+   "why_it_won": "Clever visual metaphor for escaping stress with a sweet treat, executed with charming illustration."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly visualizes escaping stress with a lollipop, using exaggeration for a memorable, relatable message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Whimsical exaggeration turns stress into sweet escape, memorable and brand-aligned."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "a sweet escape.",
+   "why_it_won": "Whimsical exaggeration turns stress into sweet relief, perfectly branding escape."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Whimsical escape from study stress via candy fantasy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of study stress and escape."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "A sweet escape.",
+   "why_it_won": "Creative representation of study stress and escape."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of study and imagination."
+  }
+ }
+}

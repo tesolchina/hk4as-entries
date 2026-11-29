@@ -1,0 +1,176 @@
+{
+ "id": "537",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Jaguar HK",
+ "title": "Virtual Reality",
+ "md5": "04400db588c006dbdabd97caa373aca9",
+ "px": 1170,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/084b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:26:25",
+ "A": {
+  "px_w": 1170,
+  "px_h": 1674,
+  "aspect": 0.699,
+  "white_share": 0.069,
+  "dark_share": 0.263,
+  "saturation": 0.388,
+  "edge_density": 0.018,
+  "text_area": 0.078,
+  "h_seams": 43,
+  "v_seams": 32,
+  "dominant": "#4F6C4B"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 33,
+  "ocr_zh": 0,
+  "ocr_latin": 33,
+  "zh_share": 0.0,
+  "headline_h": 0.0944,
+  "median_h": 0.051,
+  "type_ratio": 1.85,
+  "text_coverage": 0.141,
+  "ocr_text": "You Can KPep tne vIrtuai reallty nelmet",
+  "blocks": [
+   {
+    "t": "vIrtuai",
+    "h": 0.09441722869873037,
+    "x": 0.2869836659667431,
+    "y": 0.3748029464047019,
+    "w": 0.45051581255867745
+   },
+   {
+    "t": "You",
+    "h": 0.06254370498657225,
+    "x": 0.39744119831487645,
+    "y": 0.8842133580753302,
+    "w": 0.29198891308174624
+   },
+   {
+    "t": "tne",
+    "h": 0.05207747077941893,
+    "x": 0.4181195445004671,
+    "y": 0.5158587625235167,
+    "w": 0.1965535263476283
+   },
+   {
+    "t": "nelmet",
+    "h": 0.05104651260375981,
+    "x": 0.2910602991696905,
+    "y": 0.1349999991258387,
+    "w": 0.44490642847762424
+   },
+   {
+    "t": "reallty",
+    "h": 0.050872093200683643,
+    "x": 0.29937629677080235,
+    "y": 0.27034883733255544,
+    "w": 0.4178794238700375
+   },
+   {
+    "t": "KPep",
+    "h": 0.04659656143188462,
+    "x": 0.334514644539579,
+    "y": 0.6431261379349538,
+    "w": 0.3413657214338005
+   },
+   {
+    "t": "Can",
+    "h": 0.04360465240478517,
+    "x": 0.39293139700525553,
+    "y": 0.7659883715131625,
+    "w": 0.2224532142388122
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses typography and color to evoke a sense of speed and real-world experience, contrasting with virtual reality."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "You can keep the virtual reality helmet.",
+   "why_it_won": "Cleverly contrasts virtual experience with the real thrill of driving a Jaguar."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses text and abstract visuals to convey the thrill of driving a Jaguar, making virtual reality unnecessary."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever VR helmet pun with motion blur aesthetic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "You can keep the virtual reality helmet.",
+   "why_it_won": "Blurs tech and luxury with ironic twist on VR vs car experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Blurs tech and luxury with ironic VR helmet twist."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "why_it_won": "Creative use of text and imagery to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "headline_on_board": "You can keep the virtual reality helmet.",
+   "why_it_won": "Clever use of irony to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "why_it_won": "Clever use of text and imagery to convey a message."
+  }
+ }
+}

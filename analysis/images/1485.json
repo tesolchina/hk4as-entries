@@ -1,0 +1,141 @@
+{
+ "id": "1485",
+ "year": 2004,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Foote Cone & Belding ",
+ "advertiser": "SC Johnson ",
+ "title": "Tiger/Eagle/Bear",
+ "md5": "5af201dd44be28185206f27fc68a8a1c",
+ "px": 1806,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/117.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:36:30",
+ "A": {
+  "px_w": 1806,
+  "px_h": 1475,
+  "aspect": 1.224,
+  "white_share": 0.1,
+  "dark_share": 0.132,
+  "saturation": 0.449,
+  "edge_density": 0.155,
+  "text_area": 0.494,
+  "h_seams": 2,
+  "v_seams": 5,
+  "dominant": "#927355"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 8,
+  "ocr_zh": 3,
+  "ocr_latin": 3,
+  "zh_share": 0.5,
+  "headline_h": 0.0321,
+  "median_h": 0.0285,
+  "type_ratio": 1.13,
+  "text_coverage": 0.003,
+  "ocr_text": "OFF！ 有有怕！",
+  "blocks": [
+   {
+    "t": "OFF！",
+    "h": 0.03207638389185863,
+    "x": 0.8924418612352237,
+    "y": 0.11383108912403128,
+    "w": 0.04796511459350594
+   },
+   {
+    "t": "有有怕！",
+    "h": 0.024911030707481907,
+    "x": 0.8212209310721464,
+    "y": 0.048042705442522426,
+    "w": 0.06540697479248048
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual of a tiger made of mosquitoes powerfully conveys the threat of insects, making the product's benefit clear."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "冇有怕!",
+   "why_it_won": "Cleverly visualizes the overwhelming threat of mosquitoes as a tiger, effectively promoting the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of mosquitoes forming a tiger effectively conveys the threat and the product's solution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Swarm forms lion head—clever visual pun for insect repellent."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "方有怕！",
+   "why_it_won": "Mosquito swarm forms lion head—clever visual pun with product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Mosquito swarm forms lion head—clever visual pun for insect repellent."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey the product's effectiveness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Protect Yourself from Nature's Predators",
+   "why_it_won": "Clever use of imagery to convey product benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a message."
+  }
+ }
+}

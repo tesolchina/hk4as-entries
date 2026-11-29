@@ -1,0 +1,190 @@
+{
+ "id": "680",
+ "year": 1996,
+ "group": "Promo & Direct",
+ "medal": "Silver",
+ "agency": "Brushstroke Design ",
+ "advertiser": "Hotel Inter Continental Singapore ",
+ "title": "The Frame of Baba Liew",
+ "md5": "8b94a8f63603e20d5b51a25739e75f37",
+ "px": 1002,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/115.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:37:14",
+ "A": {
+  "px_w": 1002,
+  "px_h": 1674,
+  "aspect": 0.599,
+  "white_share": 0.297,
+  "dark_share": 0.076,
+  "saturation": 0.357,
+  "edge_density": 0.098,
+  "text_area": 0.321,
+  "h_seams": 15,
+  "v_seams": 8,
+  "dominant": "#B29292"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 98,
+  "ocr_zh": 0,
+  "ocr_latin": 95,
+  "zh_share": 0.0,
+  "headline_h": 0.0544,
+  "median_h": 0.0268,
+  "type_ratio": 2.03,
+  "text_coverage": 0.036,
+  "ocr_text": "Pthe STORY UNFOLDS Sthe STORY UNFOLDS to join the INTRIGUE WHODUNNIT2 ENTRI（ invitation INTRIGON Join che. DTRIGUE",
+  "blocks": [
+   {
+    "t": "DTRIGUE",
+    "h": 0.05436641311645507,
+    "x": 0.7585436895819542,
+    "y": 0.163485398788783,
+    "w": 0.07640776849151254
+   },
+   {
+    "t": "Sthe STORY UNFOLDS",
+    "h": 0.04950053596496584,
+    "x": 0.21710281160273734,
+    "y": 0.8036448527246638,
+    "w": 0.23267272796376123
+   },
+   {
+    "t": "Pthe STORY UNFOLDS",
+    "h": 0.03656130599975582,
+    "x": 0.274458550817517,
+    "y": 0.9269340163022881,
+    "w": 0.21340553907798804
+   },
+   {
+    "t": "INTRIGON",
+    "h": 0.0350452690124512,
+    "x": 0.15900364245306128,
+    "y": 0.2268330957096789,
+    "w": 0.13465492872642557
+   },
+   {
+    "t": "Join che.",
+    "h": 0.026837671279907216,
+    "x": 0.7626960426102302,
+    "y": 0.1848146166303246,
+    "w": 0.03734129776739714
+   },
+   {
+    "t": "invitation",
+    "h": 0.024523548126220707,
+    "x": 0.32951812598708985,
+    "y": 0.2557734829953674,
+    "w": 0.08381580231782787
+   },
+   {
+    "t": "WHODUNNIT2",
+    "h": 0.01664864444732661,
+    "x": 0.2707847543311011,
+    "y": 0.7085659748565185,
+    "w": 0.09724636428145217
+   },
+   {
+    "t": "to join the INTRIGUE",
+    "h": 0.01373260593414316,
+    "x": 0.5893466277279159,
+    "y": 0.8369312903958299,
+    "w": 0.17560250054615767
+   },
+   {
+    "t": "ENTRI（",
+    "h": 0.013666451454162565,
+    "x": 0.29235733531741076,
+    "y": 0.35596278939192305,
+    "w": 0.07515391125304871
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging, multi-layered invitation design creates an immersive experience, effectively building anticipation for the event."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Story Unfolds",
+   "why_it_won": "Engaging, multi-layered design creates an immersive experience, inviting participation and building anticipation for an event."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The intricate, playful illustrations and interactive elements create an immersive, intriguing experience, making the invitation unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Immersive mystery theme with tactile storytelling elements"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "The Story Unfolds",
+   "why_it_won": "Tactile mystery box turns invitation into interactive treasure hunt."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Immersive mystery theme with clever interactive design"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative design that engages and intrigues the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Open the case to an international intrigue",
+   "why_it_won": "Creative invitation design that engages the audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative presentation of invitations."
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "1764",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Eight Partnership Ltd",
+ "advertiser": "Nokia",
+ "title": "MC FARMER",
+ "md5": "87fa26e51533e232c103311b3d37cc79",
+ "px": 592,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/182.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:55:59",
+ "A": {
+  "px_w": 592,
+  "px_h": 624,
+  "aspect": 0.949,
+  "white_share": 0.005,
+  "dark_share": 0.0,
+  "saturation": 0.184,
+  "edge_density": 0.034,
+  "text_area": 0.098,
+  "h_seams": 13,
+  "v_seams": 6,
+  "dominant": "#A89987"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 39,
+  "ocr_zh": 7,
+  "ocr_latin": 31,
+  "zh_share": 0.184,
+  "headline_h": 0.0482,
+  "median_h": 0.0288,
+  "type_ratio": 1.67,
+  "text_coverage": 0.024,
+  "ocr_text": "KIMC Farm N酷邦 NSERIES 脂约友源换 \"The Origin of Cool",
+  "blocks": [
+   {
+    "t": "N酷邦",
+    "h": 0.04818604469299326,
+    "x": 0.20367534501576898,
+    "y": 0.25581395453100864,
+    "w": 0.13169984646667546
+   },
+   {
+    "t": "KIMC Farm",
+    "h": 0.03803488349914541,
+    "x": 0.6600306243796266,
+    "y": 0.48546511570369344,
+    "w": 0.15926493734152725
+   },
+   {
+    "t": "脂约友源换",
+    "h": 0.0288354253768921,
+    "x": 0.19289616723611752,
+    "y": 0.17764979387946278,
+    "w": 0.1594636231755055
+   },
+   {
+    "t": "\"The Origin of Cool",
+    "h": 0.02486042213439943,
+    "x": 0.1667573120488487,
+    "y": 0.10326639566889029,
+    "w": 0.20875650612898444
+   },
+   {
+    "t": "NSERIES",
+    "h": 0.01608139562606814,
+    "x": 0.22664624899059232,
+    "y": 0.2369186047869274,
+    "w": 0.09188361213129365
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 202 (char 201)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "The Origin of Cool",
+   "why_it_won": "Effectively links a product to a concept of 'cool' through a series of evocative, documentary-style images."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a documentary style to show the \"origin of cool\" through various scenes, culminating in the brand's tagline."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun links rugged origins to modern cool branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Origin of Cool",
+   "why_it_won": "Visual pun + aspirational tone redefines 'cool' through rugged authenticity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic cool culture captured with raw, cinematic energy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures authentic moments of cultural expression."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "The Origin of Cool",
+   "why_it_won": "Unique visual storytelling and cultural representation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique visual storytelling with cultural significance."
+  }
+ }
+}

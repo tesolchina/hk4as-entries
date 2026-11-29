@@ -1,0 +1,134 @@
+{
+ "id": "861",
+ "year": 1998,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Reebok",
+ "title": "Wall",
+ "md5": "ac0e5aa8d515bb06754f8fd4caaf72d6",
+ "px": 1189,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/054.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:47:35",
+ "A": {
+  "px_w": 1189,
+  "px_h": 1593,
+  "aspect": 0.746,
+  "white_share": 0.096,
+  "dark_share": 0.263,
+  "saturation": 0.273,
+  "edge_density": 0.328,
+  "text_area": 0.792,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#7B6D61"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 18,
+  "ocr_zh": 0,
+  "ocr_latin": 18,
+  "zh_share": 0.0,
+  "headline_h": 0.0436,
+  "median_h": 0.0436,
+  "type_ratio": 1.0,
+  "text_coverage": 0.032,
+  "ocr_text": "MAACKIE CHAN PUMPIFU",
+  "blocks": [
+   {
+    "t": "MAACKIE CHAN PUMPIFU",
+    "h": 0.04364354705810547,
+    "x": 0.14395001485967276,
+    "y": 0.9282820912895111,
+    "w": 0.7277067046382792
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic visual of a shoe breaking through a wall effectively conveys power and durability, linking to Jackie Chan's action image."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "JACKIE CHAN PUMP FUR",
+   "why_it_won": "Visually striking, it effectively conveys power and durability through exaggerated action, linking the product to a celebrity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses exaggeration to show the power and impact of the shoe, linking it to Jackie Chan's dynamic image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Dramatic impact shows shoe power breaking concrete."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "JACKIE CHAN PUMP FURY",
+   "why_it_won": "Dramatic impact: shoe shatters concrete, proving power and durability visually."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Dramatic impact shows shoe power breaking concrete."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor and visual impact."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "JACKIE CHAN PUMP FUR",
+   "why_it_won": "Creative use of visual pun and dynamic imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to promote the product."
+  }
+ }
+}

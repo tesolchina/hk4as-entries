@@ -1,0 +1,190 @@
+{
+ "id": "512",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership ",
+ "advertiser": "Gallery 13",
+ "title": "Hanging",
+ "md5": "4fa964fbad654373659903ee3c5fbc46",
+ "px": 1674,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/059.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:24:12",
+ "A": {
+  "px_w": 1674,
+  "px_h": 1632,
+  "aspect": 1.026,
+  "white_share": 0.29,
+  "dark_share": 0.648,
+  "saturation": 0.247,
+  "edge_density": 0.066,
+  "text_area": 0.295,
+  "h_seams": 12,
+  "v_seams": 0,
+  "dominant": "#585659"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 152,
+  "ocr_zh": 0,
+  "ocr_latin": 140,
+  "zh_share": 0.0,
+  "headline_h": 0.0551,
+  "median_h": 0.0445,
+  "type_ratio": 1.24,
+  "text_coverage": 0.133,
+  "ocr_text": "PUBLIC HANGING QUEENSWAY EXHIBITION HALL. 14TH MAY 2PM. LENUPLDRARY OF MODERN CHINESE ARTISTS Super : Public Hanging of Chinese Artists. Queensway Exhibition Hall. 14th May 2pm.",
+  "blocks": [
+   {
+    "t": "EXHIBITION HALL.",
+    "h": 0.05509967510516822,
+    "x": 0.5327605450196283,
+    "y": 0.7641281072724702,
+    "w": 0.4420227661132813
+   },
+   {
+    "t": "14TH MAY 2PM.",
+    "h": 0.05402395786383207,
+    "x": 0.5704383312376257,
+    "y": 0.659712028409775,
+    "w": 0.363730224609375
+   },
+   {
+    "t": "PUBLIC",
+    "h": 0.04559944348457534,
+    "x": 0.16952188006743513,
+    "y": 0.7768694176376469,
+    "w": 0.1841961212158203
+   },
+   {
+    "t": "QUEENSWAY",
+    "h": 0.04484619336250506,
+    "x": 0.6075581437597171,
+    "y": 0.8210256405472411,
+    "w": 0.2921511535644531
+   },
+   {
+    "t": "CHINESE ARTISTS",
+    "h": 0.04446443802271138,
+    "x": 0.043320599789566726,
+    "y": 0.2717926816563778,
+    "w": 0.4118685302734375
+   },
+   {
+    "t": "HANGING",
+    "h": 0.043076923076923124,
+    "x": 0.12916666900146487,
+    "y": 0.7220512820887689,
+    "w": 0.2458333282470703
+   },
+   {
+    "t": "OF MODERN",
+    "h": 0.043044801369691466,
+    "x": 0.10145963069341053,
+    "y": 0.3253014035195785,
+    "w": 0.2927129821777344
+   },
+   {
+    "t": "LENUPLDRARY",
+    "h": 0.03920740372095355,
+    "x": 0.6655299658377496,
+    "y": 0.4056513710523193,
+    "w": 0.11873881530761721
+   },
+   {
+    "t": "Super : Public Hanging of Chinese Artists. Queensway Exhibition Hall. 14th May 2pm.",
+    "h": 0.030927641452887178,
+    "x": 0.017331373569087476,
+    "y": 0.02684144338135419,
+    "w": 0.7037152709960938
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a double entendre to create a memorable and intriguing advertisement for an art exhibition."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "PUBLIC HANGING OF MODERN CHINESE ARTISTS",
+   "why_it_won": "Clever wordplay creates intrigue, drawing attention to an art exhibition with a memorable, provocative headline."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of \"Public Hanging\" for an art exhibition is clever and memorable, creating an immediate, dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking wordplay on 'hanging' subverts art auction norms."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "PUBLIC HANGING OF MODERN CHINESE ARTISTS",
+   "why_it_won": "Shocking headline subverts expectations; dark humor elevates art auction announcement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking wordplay on 'hanging' with art auction context."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of irony to attract attention."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Public Hanging of Chinese Artists",
+   "why_it_won": "Clever use of wordplay and visual irony."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever play on words and visual representation."
+  }
+ }
+}

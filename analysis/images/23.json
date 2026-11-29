@@ -1,0 +1,148 @@
+{
+ "id": "23",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "The Ball Partnership",
+ "advertiser": "Duchess Of Kent Children's Hospital At Sandy Bay  ",
+ "title": "Halo",
+ "md5": "144b7c4d646c2b1c6e72877d5f295b6e",
+ "px": 997,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/021a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:52:19",
+ "A": {
+  "px_w": 997,
+  "px_h": 1400,
+  "aspect": 0.712,
+  "white_share": 0.238,
+  "dark_share": 0.579,
+  "saturation": 0.02,
+  "edge_density": 0.065,
+  "text_area": 0.251,
+  "h_seams": 6,
+  "v_seams": 10,
+  "dominant": "#4A494A"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 128,
+  "ocr_zh": 0,
+  "ocr_latin": 121,
+  "zh_share": 0.0,
+  "headline_h": 0.0534,
+  "median_h": 0.0464,
+  "type_ratio": 1.15,
+  "text_coverage": 0.077,
+  "ocr_text": "We have ways of straightening out problem children. Wih gour hclp. ne'we fxen mesing frusic fxnes aed crxikcd sproes for Hlong King's chiren since 19Gs.",
+  "blocks": [
+   {
+    "t": "We have ways of straightening out",
+    "h": 0.05337663650512703,
+    "x": 0.08531139921029443,
+    "y": 0.8761455793913828,
+    "w": 0.819113656376185
+   },
+   {
+    "t": "problem children.",
+    "h": 0.04637051010131832,
+    "x": 0.27321592427843133,
+    "y": 0.8356756277012587,
+    "w": 0.4369587416059516
+   },
+   {
+    "t": "Wih gour hclp. ne'we fxen mesing frusic fxnes aed crxikcd sproes for Hlong King's chiren since 19Gs.",
+    "h": 0.018585601806640595,
+    "x": 0.12234757526331846,
+    "y": 0.05023322048912704,
+    "w": 0.675714385643434
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a medical device to create a shocking, attention-grabbing headline, then reveals its true, benevolent purpose."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "We have ways of straightening out problem children.",
+   "why_it_won": "The headline's double meaning, combined with the stark image, creates a powerful and memorable message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses dark humor and irony to highlight the serious work of mending children's spines, creating a memorable and impactful message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun on child correction devices wins for bold social commentary."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "We have ways of straightening out problem children.",
+   "why_it_won": "Visual pun shocks, then reveals charity’s medical mission with dark wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun links child correction to medical device."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to address serious social issues."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "We have ways of straightening out problem children.",
+   "why_it_won": "Clever use of visual irony to provoke thought."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provocative message using humor to address a serious issue."
+  }
+ }
+}

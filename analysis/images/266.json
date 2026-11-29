@@ -1,0 +1,204 @@
+{
+ "id": "266",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "HK Friends Of Orphans In Romania",
+ "title": "6 Years Old",
+ "md5": "0f5a8598083b242da5d75c4187fe618f",
+ "px": 549,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/045.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:08:10",
+ "A": {
+  "px_w": 549,
+  "px_h": 748,
+  "aspect": 0.734,
+  "white_share": 0.41,
+  "dark_share": 0.176,
+  "saturation": 0.076,
+  "edge_density": 0.12,
+  "text_area": 0.369,
+  "h_seams": 4,
+  "v_seams": 2,
+  "dominant": "#8E908E"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 378,
+  "ocr_zh": 0,
+  "ocr_latin": 343,
+  "zh_share": 0.0,
+  "headline_h": 0.0598,
+  "median_h": 0.0205,
+  "type_ratio": 2.92,
+  "text_coverage": 0.167,
+  "ocr_text": "This Romanian child looks just fike any ana soup tnree timn normal 6 year olciaaadly, bersy 12enotrsfe an bree a day, this Romantan orpn are thousands of oter children like him. Without the necessary funds,we can't give Inem Ine care they gesperately need. Please send a donation to： Hong Kong Friends of Orphans in Romania, GPO Box 753, Central Post Office, Hong Kong・ Or phone： （852］ 537 9123. With your help. he can be a healthier and happier 12 year oid.",
+  "blocks": [
+   {
+    "t": "normal 6 year olciaaadly, bersy 12enotrsfe an bree",
+    "h": 0.059770141601562465,
+    "x": 0.03901639532235245,
+    "y": 0.1272527592589272,
+    "w": 0.8986509567385474
+   },
+   {
+    "t": "This Romanian child looks just fike any",
+    "h": 0.03488372039794918,
+    "x": 0.03564355445587887,
+    "y": 0.17732558166674406,
+    "w": 0.9029703166244465
+   },
+   {
+    "t": "of Orphans in Romania, GPO Box 753, Central Post",
+    "h": 0.022339256286621034,
+    "x": 0.302901836834759,
+    "y": 0.07409647320888568,
+    "w": 0.6358121617288616
+   },
+   {
+    "t": "Or phone： （852］ 537 9123.",
+    "h": 0.02166992759704589,
+    "x": 0.30875268126057764,
+    "y": 0.05777692491738473,
+    "w": 0.331001385680986
+   },
+   {
+    "t": "Inem Ine care they gesperately need. Please send a donation to：",
+    "h": 0.021088371276855478,
+    "x": 0.03557288495161722,
+    "y": 0.09474941210848742,
+    "w": 0.7546243693588214
+   },
+   {
+    "t": "Office, Hong Kong・",
+    "h": 0.020500000000000074,
+    "x": 0.03762376701900146,
+    "y": 0.0580000001014318,
+    "w": 0.22376236668724456
+   },
+   {
+    "t": "With your help. he can be a healthier and happier 12 year oid.",
+    "h": 0.019116278648376395,
+    "x": 0.3069307147334977,
+    "y": 0.03488372178742161,
+    "w": 0.6336633334042916
+   },
+   {
+    "t": "are thousands of oter children like him. Without the necessary funds,we can't give",
+    "h": 0.01889534759521494,
+    "x": 0.03762377626202522,
+    "y": 0.11482558225253792,
+    "w": 0.9009900833670386
+   },
+   {
+    "t": "Hong Kong Friends",
+    "h": 0.01750000000000007,
+    "x": 0.037623760707059695,
+    "y": 0.07700000036349008,
+    "w": 0.2198019833265923
+   },
+   {
+    "t": "a day, this Romantan orpn",
+    "h": 0.015000000000000013,
+    "x": 0.263366339337274,
+    "y": 0.133499999948812,
+    "w": 0.28118811251357073
+   },
+   {
+    "t": "ana soup tnree timn",
+    "h": 0.014732558250427297,
+    "x": 0.03762376742730664,
+    "y": 0.1322674419794323,
+    "w": 0.1980197916888411
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual contrast between the child's apparent age and actual age, creating an urgent call to action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "This Romanian child looks just like any normal 6 year old. Sadly, he's 12.",
+   "why_it_won": "The ad uses a stark visual and ironic headline to highlight severe child malnutrition and solicit donations effectively."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The stark contrast between the child's appearance and age, combined with the direct plea, creates a powerful and urgent call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful contrast between child’s smile and dire reality."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "This Romanian child looks just like any normal 6 year old. Sadly, he's 12.",
+   "why_it_won": "Powerful contrast between joyful child and grim reality compels immediate empathy and action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking contrast between child's smile and dire reality moves viewers to act."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message highlighting child welfare issues."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "This Romanian child looks just like any normal 6 year old.",
+   "why_it_won": "Powerful visual contrast highlights urgent need for support."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about child welfare and needs."
+  }
+ }
+}

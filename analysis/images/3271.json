@@ -1,0 +1,126 @@
+{
+ "id": "3271",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Peninsula Group",
+ "title": "Uncrowded",
+ "md5": "394ffd7eaa597982648b433097ad5d20",
+ "px": 449,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/012.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:52:52",
+ "A": {
+  "px_w": 449,
+  "px_h": 697,
+  "aspect": 0.644,
+  "white_share": 0.904,
+  "dark_share": 0.0,
+  "saturation": 0.079,
+  "edge_density": 0.001,
+  "text_area": 0.002,
+  "h_seams": 43,
+  "v_seams": 28,
+  "dominant": "#FDFAE9"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist design uses negative space and sparse text to evoke luxury and exclusivity, contrasting with the idea of a crowded city."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses negative space and minimal text to convey luxury and exclusivity, standing out from typical hotel ads."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design uses negative space and sparse text to evoke luxury and exclusivity, contrasting with the word 'crowded'."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist elegance, typographic precision, quiet luxury"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist elegance; silence speaks louder than words."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist typography conveys elegance through negative space and restraint."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design emphasizes elegance and sophistication."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "The Peninsula",
+   "why_it_won": "Minimalist design evokes curiosity and elegance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design evokes contemplation."
+  }
+ }
+}

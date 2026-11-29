@@ -1,0 +1,155 @@
+{
+ "id": "354",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "BSB Hong Kong",
+ "advertiser": "Whitehall Limited",
+ "title": "Sand Paper",
+ "md5": "0b83e6992834cfdde27519948c45f895",
+ "px": 1433,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/007.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:13:23",
+ "A": {
+  "px_w": 1433,
+  "px_h": 2026,
+  "aspect": 0.707,
+  "white_share": 0.121,
+  "dark_share": 0.31,
+  "saturation": 0.546,
+  "edge_density": 0.021,
+  "text_area": 0.077,
+  "h_seams": 44,
+  "v_seams": 25,
+  "dominant": "#715A56"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 43,
+  "ocr_zh": 1,
+  "ocr_latin": 42,
+  "zh_share": 0.023,
+  "headline_h": 0.7625,
+  "median_h": 0.0174,
+  "type_ratio": 43.72,
+  "text_coverage": 0.685,
+  "ocr_text": "卩 BE PREPARED PREPARATION H HEMORRHOIDAL OINTMENT",
+  "blocks": [
+   {
+    "t": "卩",
+    "h": 0.7624999758992473,
+    "x": 1.4288184200958055e-08,
+    "y": 0.20833334669836479,
+    "w": 0.8882352650747473
+   },
+   {
+    "t": "PREPARATION H",
+    "h": 0.01889534787387981,
+    "x": 0.7104722792772464,
+    "y": 0.08430232614179067,
+    "w": 0.17453798855365232
+   },
+   {
+    "t": "BE PREPARED",
+    "h": 0.015988371567570825,
+    "x": 0.54620123343929,
+    "y": 0.08284883748361427,
+    "w": 0.14784393948989938
+   },
+   {
+    "t": "HEMORRHOIDAL OINTMENT",
+    "h": 0.014807502467917177,
+    "x": 0.7084188931642997,
+    "y": 0.07107601202186054,
+    "w": 0.16837782174806049
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Brilliant visual pun using sandpaper as toilet paper to highlight the discomfort of hemorrhoids, making the product's relief clear."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "BE PREPARED",
+   "why_it_won": "Clever visual pun effectively communicates the product's benefit by highlighting the problem it solves."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of sandpaper as toilet paper effectively communicates the discomfort Preparation H alleviates."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Sandalpaper toilet paper visually puns on hemorrhoid discomfort."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "BE PREPARED",
+   "why_it_won": "Visual pun on toilet paper and sandpaper shocks and sticks."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Sanding paper as toilet paper—shocking visual pun for hemorrhoid cream."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun effectively communicates the product's purpose."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "BE PREPARED",
+   "why_it_won": "Clever visual pun effectively communicates the product's purpose."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey a humorous message."
+  }
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "id": "517",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Hong Kong Transit - Recruit ",
+ "title": "Starry/Smiley/Stabback",
+ "md5": "fb1b2a5e175892affc0d3b3dac598765",
+ "px": 1674,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/065.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:24:40",
+ "A": {
+  "px_w": 1674,
+  "px_h": 3120,
+  "aspect": 0.537,
+  "white_share": 0.421,
+  "dark_share": 0.251,
+  "saturation": 0.225,
+  "edge_density": 0.065,
+  "text_area": 0.267,
+  "h_seams": 15,
+  "v_seams": 1,
+  "dominant": "#96979C"
+ },
+ "B": {
+  "ocr_blocks": 19,
+  "ocr_chars": 124,
+  "ocr_zh": 76,
+  "ocr_latin": 40,
+  "zh_share": 0.655,
+  "headline_h": 0.0178,
+  "median_h": 0.0119,
+  "type_ratio": 1.5,
+  "text_coverage": 0.025,
+  "ocr_text": "Starry Smiley Stabback STARKY「高星」高緻戰蠟 擦出光鮮前糧 圓滑啲， 名成利就 谷易啲！ Omile 6 EHIAESAGR 成功點會有捷徑？ 相信實力 事業先會有保證 成功點會有捷徑？ 相信實力 事業先會有保證 成功點會有捷徑？ 相信實力 事業先會有保證",
+  "blocks": [
+   {
+    "t": "EHIAESAGR",
+    "h": 0.01780849420107322,
+    "x": 0.38469683777457103,
+    "y": 0.04778179993505949,
+    "w": 0.08697488800741582
+   },
+   {
+    "t": "Omile",
+    "h": 0.016337574445284275,
+    "x": 0.2897560987684959,
+    "y": 0.37377888744642096,
+    "w": 0.057127365786827033
+   },
+   {
+    "t": "相信實力",
+    "h": 0.01357058378366316,
+    "x": 0.5825297825265879,
+    "y": 0.07533680126314957,
+    "w": 0.08697295559207452
+   },
+   {
+    "t": "相信實力",
+    "h": 0.013422996569902423,
+    "x": 0.5717348302035198,
+    "y": 0.7483757110439551,
+    "w": 0.09501272404350547
+   },
+   {
+    "t": "Smiley",
+    "h": 0.013237925064869316,
+    "x": 0.013550134519978992,
+    "y": 0.6451923075257724,
+    "w": 0.056910570661939025
+   },
+   {
+    "t": "成功點會有捷徑？",
+    "h": 0.013178294744247032,
+    "x": 0.5311653090741671,
+    "y": 0.7659883721173029,
+    "w": 0.17886179350895126
+   },
+   {
+    "t": "名成利就",
+    "h": 0.012192108692266945,
+    "x": 0.2762901129603691,
+    "y": 0.4444853410218388,
+    "w": 0.08427614237102843
+   },
+   {
+    "t": "圓滑啲，",
+    "h": 0.011858974358974428,
+    "x": 0.2818428171441223,
+    "y": 0.4679487179182771,
+    "w": 0.08130081523134153
+   },
+   {
+    "t": "成功點會有捷徑？",
+    "h": 0.011858974358974428,
+    "x": 0.544715443241769,
+    "y": 0.09294871790153991,
+    "w": 0.1653116606754499
+   },
+   {
+    "t": "事業先會有保證",
+    "h": 0.011858974358974428,
+    "x": 0.5501355006637093,
+    "y": 0.06089743612145693,
+    "w": 0.1517615187267819
+   },
+   {
+    "t": "相信實力",
+    "h": 0.011810314960968848,
+    "x": 0.5799036009918616,
+    "y": 0.4156064704461572,
+    "w": 0.08680526387022103
+   },
+   {
+    "t": "谷易啲！",
+    "h": 0.011672629454197003,
+    "x": 0.2818428171857497,
+    "y": 0.4200581398392712,
+    "w": 0.08130081523134147
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 212 (char 211)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "圓滑啪, 名成利就 容易啲!",
+   "why_it_won": "Clever visual pun on 'smiley' and smooth skin, linking product benefit to social success."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a series of images to tell a story, creating a sense of intrigue and engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual puns + irony critique success myths with sharp wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "成功點會有捷徑？相信實力",
+   "why_it_won": "Visual puns + irony critique shortcuts; strong typographic contrast"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns tie product to success with ironic twist."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Strong visual storytelling and emotional engagement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Success comes with confidence",
+   "why_it_won": "Strong visual narrative with effective messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual elements to convey messages."
+  }
+ }
+}

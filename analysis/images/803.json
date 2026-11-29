@@ -1,0 +1,169 @@
+{
+ "id": "803",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Just Gold ",
+ "title": "Knot",
+ "md5": "b33a4e4225b25c0ed51700bc3af45735",
+ "px": 1182,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/013.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:43:07",
+ "A": {
+  "px_w": 1182,
+  "px_h": 1475,
+  "aspect": 0.801,
+  "white_share": 0.057,
+  "dark_share": 0.006,
+  "saturation": 0.66,
+  "edge_density": 0.097,
+  "text_area": 0.313,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#C0504E"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 54,
+  "ocr_zh": 45,
+  "ocr_latin": 3,
+  "zh_share": 0.938,
+  "headline_h": 0.0372,
+  "median_h": 0.0139,
+  "type_ratio": 2.68,
+  "text_coverage": 0.014,
+  "ocr_text": "是從此被細？1 還是永结同心？ 那管別人有何看法，最重要的是能替自己作出软择！领金店 S0Er 的女人 真好百飾雞金店",
+  "blocks": [
+   {
+    "t": "S0Er",
+    "h": 0.03721167755126953,
+    "x": 0.8588021778562029,
+    "y": 0.0593011379455618,
+    "w": 0.058076222737630134
+   },
+   {
+    "t": "還是永结同心？",
+    "h": 0.016023255825042715,
+    "x": 0.4156079915374947,
+    "y": 0.38950000006678387,
+    "w": 0.16333937436602686
+   },
+   {
+    "t": "是從此被細？1",
+    "h": 0.014593023300170871,
+    "x": 0.4264972792273455,
+    "y": 0.7324999998598912,
+    "w": 0.1451905592252848
+   },
+   {
+    "t": "那管別人有何看法，最重要的是能替自己作出软择！领金店",
+    "h": 0.013127906799316413,
+    "x": 0.3085299537139906,
+    "y": 0.11337209328657638,
+    "w": 0.4010889098587703
+   },
+   {
+    "t": "真好百飾雞金店",
+    "h": 0.01200000000000001,
+    "x": 0.5789473679487285,
+    "y": 0.041999999786403897,
+    "w": 0.13067150711269115
+   },
+   {
+    "t": "的女人",
+    "h": 0.010499999999999954,
+    "x": 0.4936479122461681,
+    "y": 0.0434999999588781,
+    "w": 0.06896551658449401
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a visual pun of a bow to question traditional marriage, appealing to modern women."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "是從此被綑?! 還是永結同心?",
+   "why_it_won": "Evokes traditional wedding imagery with a modern, empowering message for women."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses traditional Chinese elements and a question to engage the audience, promoting a sense of commitment and choice."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on marriage bonds with elegant cultural framing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "是從此被綁？！還是永結同心？",
+   "why_it_won": "Visual pun on marriage knot + gold rings; elegant cultural framing elevates product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: rope knot as wedding symbol, ironic text questions commitment."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of visual pun to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "是从此就绑？！",
+   "why_it_won": "Clever use of imagery to convey a deeper message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

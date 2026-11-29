@@ -1,0 +1,169 @@
+{
+ "id": "574",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "Air Pollution",
+ "md5": "015679ed542fd1e220b8ce55944d34db",
+ "px": 1646,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/120.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:29:40",
+ "A": {
+  "px_w": 1646,
+  "px_h": 2159,
+  "aspect": 0.762,
+  "white_share": 0.177,
+  "dark_share": 0.458,
+  "saturation": 0.29,
+  "edge_density": 0.06,
+  "text_area": 0.224,
+  "h_seams": 12,
+  "v_seams": 2,
+  "dominant": "#71685E"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 59,
+  "ocr_zh": 0,
+  "ocr_latin": 50,
+  "zh_share": 0.0,
+  "headline_h": 0.0827,
+  "median_h": 0.0351,
+  "type_ratio": 2.36,
+  "text_coverage": 0.079,
+  "ocr_text": "Pollution stinks. Clean up your act Call 25285588 Friends of the Earth",
+  "blocks": [
+   {
+    "t": "stinks.",
+    "h": 0.08266412946912971,
+    "x": 0.6785775546024426,
+    "y": 0.3982010275208192,
+    "w": 0.28892179653682226
+   },
+   {
+    "t": "Pollution",
+    "h": 0.06415520420780885,
+    "x": 0.5383306887570729,
+    "y": 0.5019776294481317,
+    "w": 0.3747291240483558
+   },
+   {
+    "t": "Clean up your act",
+    "h": 0.03663472776059751,
+    "x": 0.5425713177327016,
+    "y": 0.219339161353873,
+    "w": 0.4253906769132556
+   },
+   {
+    "t": "25285588",
+    "h": 0.033548531708893936,
+    "x": 0.6126540711503707,
+    "y": 0.12534033771209652,
+    "w": 0.2833366162287363
+   },
+   {
+    "t": "Call",
+    "h": 0.026162790369104516,
+    "x": 0.5447619057062472,
+    "y": 0.15406976786777327,
+    "w": 0.0876190445113153
+   },
+   {
+    "t": "Friends of the Earth",
+    "h": 0.017624892128838443,
+    "x": 0.6685714254134474,
+    "y": 0.01435185225320934,
+    "w": 0.19238095845515646
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for pollution's impact, using diverse faces to convey universal suffering and urgency."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Pollution stinks.",
+   "why_it_won": "Powerful imagery and direct messaging effectively convey the urgency of pollution."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The series of faces covering their noses powerfully conveys the urgency of pollution, making the message impactful and clear."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visceral shock + clear call to action against pollution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Pollution stinks.",
+   "why_it_won": "Visceral visual puns force emotional response to pollution’s human cost."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for pollution’s impact on all ages."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message on pollution and its impact."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Pollution stinks.",
+   "why_it_won": "Powerful imagery highlights urgent environmental message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Powerful message about pollution and its impact."
+  }
+ }
+}

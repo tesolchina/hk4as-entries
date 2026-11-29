@@ -1,0 +1,211 @@
+{
+ "id": "121",
+ "year": 1991,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Reliability I (Taxi Pager)",
+ "md5": "18ab8249f60c9e10aaf9ec23105a7520",
+ "px": 474,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/076b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:51:14",
+ "A": {
+  "px_w": 474,
+  "px_h": 1110,
+  "aspect": 0.427,
+  "white_share": 0.828,
+  "dark_share": 0.116,
+  "saturation": 0.073,
+  "edge_density": 0.077,
+  "text_area": 0.231,
+  "h_seams": 27,
+  "v_seams": 8,
+  "dominant": "#D8D6D6"
+ },
+ "B": {
+  "ocr_blocks": 20,
+  "ocr_chars": 270,
+  "ocr_zh": 0,
+  "ocr_latin": 263,
+  "zh_share": 0.0,
+  "headline_h": 0.0296,
+  "median_h": 0.0218,
+  "type_ratio": 1.36,
+  "text_coverage": 0.193,
+  "ocr_text": "BRONZE Advertiser MASS TRANSIT RAILWAY CORPORATION Product/Service UNDERGROUND RAILWAY Entry Title RELIABILITYI （TAXI PAGER） Agency J. WALTER THOMPSON HK LTD Creative Director GARY CHUI/STANLEY WONG Writer GARY CHUI/KITTY CHONG Client Service BENJAMIN NG/TOM KAO Agency Producer SODY KO Production House CENTRO",
+  "blocks": [
+   {
+    "t": "J. WALTER THOMPSON HK LTD",
+    "h": 0.029616455078124937,
+    "x": 0.10779378367710347,
+    "y": 0.35722233560353744,
+    "w": 0.729710384610107
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.028132545471191372,
+    "x": 0.29902949910462506,
+    "y": 0.13360288341861815,
+    "w": 0.3545251350492169
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.027549167633056593,
+    "x": 0.3631333640481807,
+    "y": 0.44334750923025334,
+    "w": 0.22611422393584418
+   },
+   {
+    "t": "BENJAMIN NG/TOM KAO",
+    "h": 0.02442030525207517,
+    "x": 0.1867685509192457,
+    "y": 0.17398710955942354,
+    "w": 0.5789294633709017
+   },
+   {
+    "t": "Agency",
+    "h": 0.023499999999999965,
+    "x": 0.3979591865546835,
+    "y": 0.3835000004766116,
+    "w": 0.15306121683232393
+   },
+   {
+    "t": "BRONZE",
+    "h": 0.023255813598632824,
+    "x": 0.10884355433880587,
+    "y": 0.9389534885627343,
+    "w": 0.7278911224293765
+   },
+   {
+    "t": "GARY CHUI/STANLEY WONG",
+    "h": 0.023255813598632824,
+    "x": 0.13265305426842416,
+    "y": 0.2979651164632189,
+    "w": 0.6802721224568209
+   },
+   {
+    "t": "Advertiser",
+    "h": 0.022129079818725583,
+    "x": 0.36689476242670266,
+    "y": 0.5964935997630301,
+    "w": 0.21178870457955207
+   },
+   {
+    "t": "SODY KO",
+    "h": 0.02207082366943358,
+    "x": 0.3669226806508238,
+    "y": 0.1139645881848883,
+    "w": 0.21853559078600704
+   },
+   {
+    "t": "MASS TRANSIT RAILWAY",
+    "h": 0.021872003555297836,
+    "x": 0.1698836788754783,
+    "y": 0.5712211920669468,
+    "w": 0.6058714105038788
+   },
+   {
+    "t": "GARY CHUI/KITTY CHONG",
+    "h": 0.02180232620239264,
+    "x": 0.15986392848916323,
+    "y": 0.23691860435014345,
+    "w": 0.6292517347134808
+   },
+   {
+    "t": "CENTRO",
+    "h": 0.021569215774536188,
+    "x": 0.37383027972387484,
+    "y": 0.05171539213055121,
+    "w": 0.20812175312980274
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Bronze award."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It provides details about the award."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "This is an entry board, not an advertisement. It provides details about the entry, not a campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun: coin as taxi pager, implying reliability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object symbolizes reliability through simplicity and weight."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun: coin as taxi pager, implying reliability."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective communication of reliability in transportation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Reliability I (Taxi Pager)",
+   "why_it_won": "Effective visual representation of reliability"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective communication of reliability in public transport."
+  }
+ }
+}

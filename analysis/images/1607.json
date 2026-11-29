@@ -1,0 +1,126 @@
+{
+ "id": "1607",
+ "year": 2005,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike 2008ing- Bicycle",
+ "md5": "495ac25f1b51cdb2d78dcc0fccca80f1",
+ "px": 1761,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/082.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:38:09",
+ "A": {
+  "px_w": 1761,
+  "px_h": 930,
+  "aspect": 1.894,
+  "white_share": 0.175,
+  "dark_share": 0.005,
+  "saturation": 0.211,
+  "edge_density": 0.038,
+  "text_area": 0.157,
+  "h_seams": 7,
+  "v_seams": 9,
+  "dominant": "#8E7B73"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The series of photographs effectively captures a sense of journey and everyday life, with a subtle, almost nostalgic aesthetic."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "The series of grainy, low-fidelity images evokes a sense of raw, unpolished reality."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The series of grainy, muted photographs captures a consistent, almost melancholic, everyday atmosphere."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Raw urban journey, subtle storytelling through sequential frames."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Raw, sequential imagery evokes journey without words; red 'ing' adds motion."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures urban decay and motion with gritty, cohesive rhythm."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of urban life and movement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Journey Through Urban Landscapes",
+   "why_it_won": "Captures the essence of urban life and movement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of everyday life with a unique perspective."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "429",
+ "year": 1994,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "MTV Promos (In House)",
+ "advertiser": "MTV Asia",
+ "title": "Oye MTV Teaser",
+ "md5": "a914bb8acaddad5b34212c2c84cf94dd",
+ "px": 1524,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/056.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:17:14",
+ "A": {
+  "px_w": 1524,
+  "px_h": 3275,
+  "aspect": 0.465,
+  "white_share": 0.661,
+  "dark_share": 0.083,
+  "saturation": 0.13,
+  "edge_density": 0.043,
+  "text_area": 0.154,
+  "h_seams": 33,
+  "v_seams": 10,
+  "dominant": "#C6C9CC"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 309,
+  "ocr_zh": 0,
+  "ocr_latin": 281,
+  "zh_share": 0.0,
+  "headline_h": 0.1042,
+  "median_h": 0.011,
+  "type_ratio": 9.49,
+  "text_coverage": 0.076,
+  "ocr_text": "10 DAY TO GO VSIC TELtVISiON ™ 10 days to go. In the foreground, a man holds a zero, next to a 1. 9 days to go. Boys shooting marbles into a number 9. 8 days to go. Vendor cooks up a jilebi shaped into an 8. 3 days to go. A man carries a tokra with a 3 on top through the crowded streets. 1 day to gqo. A man drives a cart with a large 1 down a road. Two boys on the beach. OYE Countdown end slate.",
+  "blocks": [
+   {
+    "t": "10",
+    "h": 0.10424109751197164,
+    "x": 0.04465325134265682,
+    "y": 0.8627687519096647,
+    "w": 0.3543407610395136
+   },
+   {
+    "t": "DAY",
+    "h": 0.023255812816130872,
+    "x": 0.19062500078186645,
+    "y": 0.2630813961500741,
+    "w": 0.07187499899876715
+   },
+   {
+    "t": "TO GO",
+    "h": 0.020480165260324257,
+    "x": 0.17187499883210045,
+    "y": 0.2411477413982953,
+    "w": 0.10625000200246576
+   },
+   {
+    "t": "VSIC TELtVISiON ™",
+    "h": 0.01569780645498564,
+    "x": 0.17918750052971452,
+    "y": 0.025377841073225382,
+    "w": 0.10424999927911235
+   },
+   {
+    "t": "Boys shooting marbles into a number 9.",
+    "h": 0.013154352395380209,
+    "x": 0.5310312909283581,
+    "y": 0.7965119239265219,
+    "w": 0.33165744971728384
+   },
+   {
+    "t": "Two boys on the beach. OYE Countdown end slate.",
+    "h": 0.012838384025117278,
+    "x": 0.5311011645580855,
+    "y": 0.13488141681688792,
+    "w": 0.42835606051868025
+   },
+   {
+    "t": "A man drives a cart with a large 1 down a road.",
+    "h": 0.012341765984801856,
+    "x": 0.5309225527771181,
+    "y": 0.2929622572016086,
+    "w": 0.39115729544732203
+   },
+   {
+    "t": "A man carries a tokra with a 3 on top",
+    "h": 0.011594882960430097,
+    "x": 0.5310416991193738,
+    "y": 0.459220862450489,
+    "w": 0.31291184713208453
+   },
+   {
+    "t": "Vendor cooks up a jilebi shaped into an 8.",
+    "h": 0.010378510378510453,
+    "x": 0.531250007850746,
+    "y": 0.6263736261887339,
+    "w": 0.3531249839802739
+   },
+   {
+    "t": "through the crowded streets.",
+    "h": 0.010378510378510453,
+    "x": 0.5312499957830149,
+    "y": 0.44902319919476297,
+    "w": 0.23750000800986315
+   },
+   {
+    "t": "3 days to go.",
+    "h": 0.01033816785893893,
+    "x": 0.53121403918834,
+    "y": 0.47084835827215776,
+    "w": 0.10632192056010092
+   },
+   {
+    "t": "10 days to go.",
+    "h": 0.010300203120752194,
+    "x": 0.5337799496088093,
+    "y": 0.9754285956524164,
+    "w": 0.11969525795283287
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative use of everyday objects and scenes to form numbers, effectively building anticipation for the MTV countdown."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "10 days to go.",
+   "why_it_won": "Creative use of everyday objects and scenes to form numbers, effectively counting down to an event."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The campaign effectively uses everyday objects and scenes to create a memorable and engaging countdown."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative countdown using local culture and everyday objects."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Creative countdown using local culture and everyday objects."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative countdown using everyday objects and local culture."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative countdown using everyday objects."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Countdown to the Event",
+   "why_it_won": "Creative representation of countdown using local culture."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of countdown days."
+  }
+ }
+}

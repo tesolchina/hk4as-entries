@@ -1,0 +1,126 @@
+{
+ "id": "3246",
+ "year": 2014,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Stabilo",
+ "title": "Judas",
+ "md5": "00af9ea6338d6349b734d55d20604583",
+ "px": 3000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/C-49-0565_1__Judas_C_49_0565_outdoor%20Bus%20Shelter.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:27:32",
+ "A": {
+  "px_w": 3000,
+  "px_h": 1949,
+  "aspect": 1.539,
+  "white_share": 0.31,
+  "dark_share": 0.117,
+  "saturation": 0.066,
+  "edge_density": 0.27,
+  "text_area": 0.678,
+  "h_seams": 3,
+  "v_seams": 4,
+  "dominant": "#A6A9AC"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of a highlighter to pinpoint a specific detail in a complex illustration, demonstrating product benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "And while they were eating, he said, \"Truly I tell you, one of you will betray me.\"",
+   "why_it_won": "Cleverly uses a familiar story and visual chaos to demonstrate the product's highlighting ability."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The highlighter marks the betrayer in a complex illustration, cleverly linking the product to the biblical quote."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Masterful visual pun: pen draws biblical betrayal, blending art and product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "And while they were eating, he said, \"Truly I tell you, one of you will betray me.\"",
+   "why_it_won": "Masterful visual pun: pen draws biblical scenes, one figure highlighted in orange as the betrayer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Masterful visual pun: orange highlighter reveals betrayal in biblical scene."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Complex narrative captured through intricate details."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "And while they were eating, he said...",
+   "why_it_won": "Complex imagery enhances the narrative depth."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Complexity and depth of narrative in a single image."
+  }
+ }
+}

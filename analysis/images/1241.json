@@ -1,0 +1,155 @@
+{
+ "id": "1241",
+ "year": 2002,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Sony",
+ "title": "Rescue/Tissue Box/Sushi",
+ "md5": "595fd3aa9856085046d2dbe1a11fb686",
+ "px": 1859,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/023.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:18:21",
+ "A": {
+  "px_w": 1859,
+  "px_h": 2471,
+  "aspect": 0.752,
+  "white_share": 0.315,
+  "dark_share": 0.403,
+  "saturation": 0.116,
+  "edge_density": 0.039,
+  "text_area": 0.139,
+  "h_seams": 21,
+  "v_seams": 10,
+  "dominant": "#7C7876"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 47,
+  "ocr_zh": 0,
+  "ocr_latin": 42,
+  "zh_share": 0.0,
+  "headline_h": 0.0178,
+  "median_h": 0.0154,
+  "type_ratio": 1.15,
+  "text_coverage": 0.011,
+  "ocr_text": "Rescue So-net. Broadband by Sony・ Now you know if. o-nef",
+  "blocks": [
+   {
+    "t": "Now you know if.",
+    "h": 0.017799352750809017,
+    "x": 0.6332046325942806,
+    "y": 0.19457928783759315,
+    "w": 0.20656370757728493
+   },
+   {
+    "t": "So-net. Broadband by Sony・",
+    "h": 0.017479491465300034,
+    "x": 0.08687258732784627,
+    "y": 0.18891585748571327,
+    "w": 0.33011582897555447
+   },
+   {
+    "t": "Rescue",
+    "h": 0.013395727645232003,
+    "x": 0.013446968666996127,
+    "y": 0.9693195781491055,
+    "w": 0.054187142977150535
+   },
+   {
+    "t": "o-nef",
+    "h": 0.008899676375404564,
+    "x": 0.23166023239061875,
+    "y": 0.10598705491883986,
+    "w": 0.04054053932107907
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic narrative implies speed and efficiency, linking broadband to quick resolution of a tense situation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Rescue",
+   "why_it_won": "The sequential narrative creates suspense, leading to a clever reveal that links the product to a surprising outcome."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The narrative sequence creates suspense, leading to a clear product reveal. The 'Rescue' theme is intriguing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Twist ending subverts thriller tropes to reveal broadband ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Now you know it.",
+   "why_it_won": "Twists thriller tropes into tech reveal with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Twists rescue into dark humor with absurd smile reveal."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual storytelling to convey the message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Now you know it.",
+   "why_it_won": "Clever use of irony to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast|exaggeration|visual_pun",
+   "gaze": "observed",
+   "division": "irony|no_text",
+   "tone": "ironic|neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative storytelling through visual elements."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "1787",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "The Dairy Farm Company, Limited",
+ "title": "Father & Daughter",
+ "md5": "2bfb03a1007c265ac3662ed2697b42e2",
+ "px": 583,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/232.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:58:09",
+ "A": {
+  "px_w": 583,
+  "px_h": 807,
+  "aspect": 0.722,
+  "white_share": 0.0,
+  "dark_share": 0.0,
+  "saturation": 0.141,
+  "edge_density": 0.034,
+  "text_area": 0.076,
+  "h_seams": 19,
+  "v_seams": 3,
+  "dominant": "#988E87"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 17,
+  "ocr_zh": 0,
+  "ocr_latin": 17,
+  "zh_share": 0.0,
+  "headline_h": 0.019,
+  "median_h": 0.0176,
+  "type_ratio": 1.08,
+  "text_coverage": 0.004,
+  "ocr_text": "Wellcome I wellcome",
+  "blocks": [
+   {
+    "t": "Wellcome",
+    "h": 0.01895656967163084,
+    "x": 0.7161372752299051,
+    "y": 0.44761970165327924,
+    "w": 0.13122940063476562
+   },
+   {
+    "t": "I wellcome",
+    "h": 0.016189521789550798,
+    "x": 0.7000965420707966,
+    "y": 0.13833894939861324,
+    "w": 0.11119275079869828
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "This campaign effectively uses a narrative sequence to evoke empathy and highlight the value of small savings for everyday needs."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "珍惜一文一單",
+   "why_it_won": "Evokes nostalgia and empathy through a child's journey, subtly promoting the brand's accessibility and value."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The narrative sequence effectively conveys the journey and value of small savings."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through everyday moments, subtly branding with warmth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "珍惜一文一毫",
+   "why_it_won": "Emotional storytelling through everyday moments, subtly branding with warmth and authenticity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through everyday moments, subtle brand integration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures everyday moments with emotional depth."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Every penny counts at Wellcome",
+   "why_it_won": "Captures everyday moments with emotional resonance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures childhood curiosity in everyday settings."
+  }
+ }
+}

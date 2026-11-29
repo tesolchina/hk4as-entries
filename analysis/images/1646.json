@@ -1,0 +1,169 @@
+{
+ "id": "1646",
+ "year": 2005,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Young & Rubicam,Shanghai",
+ "advertiser": "Green House Organic, China",
+ "title": "Potato",
+ "md5": "9a36239c31d8923a97ec5ff9fe34fed2",
+ "px": 1753,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/032.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:41:08",
+ "A": {
+  "px_w": 1753,
+  "px_h": 972,
+  "aspect": 1.803,
+  "white_share": 0.659,
+  "dark_share": 0.001,
+  "saturation": 0.101,
+  "edge_density": 0.045,
+  "text_area": 0.193,
+  "h_seams": 7,
+  "v_seams": 8,
+  "dominant": "#CDC9C0"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 46,
+  "ocr_zh": 14,
+  "ocr_latin": 28,
+  "zh_share": 0.333,
+  "headline_h": 0.1394,
+  "median_h": 0.0854,
+  "type_ratio": 1.63,
+  "text_coverage": 0.106,
+  "ocr_text": "转 基 因 食品 你不 该 看得 更仔细吗？ GREEN HOUSE ORGANIC www.YFYB1o.com",
+  "blocks": [
+   {
+    "t": "更仔细吗？",
+    "h": 0.13935217186001658,
+    "x": 0.6071882038020787,
+    "y": 0.24922155232804888,
+    "w": 0.30015847778320315
+   },
+   {
+    "t": "转 基 因 食品",
+    "h": 0.09040573615890113,
+    "x": 0.5695858750109754,
+    "y": 0.7582813724706866,
+    "w": 0.33030685424804684
+   },
+   {
+    "t": "你不 该",
+    "h": 0.08666392095682862,
+    "x": 0.6409883701115855,
+    "y": 0.5983754502781197,
+    "w": 0.18895349121093752
+   },
+   {
+    "t": "看得",
+    "h": 0.08416005420340533,
+    "x": 0.6540697687486752,
+    "y": 0.435695540000405,
+    "w": 0.13953488159179694
+   },
+   {
+    "t": "www.YFYB1o.com",
+    "h": 0.01849114507544347,
+    "x": 0.6729651147878183,
+    "y": 0.13898916953215323,
+    "w": 0.12645349121093752
+   },
+   {
+    "t": "GREEN HOUSE ORGANIC",
+    "h": 0.018372702684643527,
+    "x": 0.6380813958089925,
+    "y": 0.17585301874332537,
+    "w": 0.19476744079589847
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a simple, unappealing image of a potato to question the safety of GMOs, creating urgency and curiosity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "转基因食品 你不该看得更仔细吗?",
+   "why_it_won": "Effectively uses a simple, unappealing image to provoke thought about GMOs, enhanced by a direct question."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The image of a sprouting potato paired with the text \"Shouldn't you look closer?\" creates an urgent call to scrutinize GMOs."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Potato face implies hidden GMO risks, urging consumer vigilance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "转基因食品 你不该看得更仔细吗？",
+   "why_it_won": "Potato face visually puns GMO risk; text demands scrutiny."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist design highlights onion’s detail with ironic text."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to challenge perceptions of food."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "你不该看得更仔细吗？",
+   "why_it_won": "Clever use of a potato to challenge perceptions."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of a potato to convey a message."
+  }
+ }
+}

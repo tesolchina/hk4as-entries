@@ -1,0 +1,176 @@
+{
+ "id": "4",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Best",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Salvation Army",
+ "title": "Rain Forests",
+ "md5": "8f56b3428b24ec015fe85f84cce7c901",
+ "px": 1149,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/003.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:53:53",
+ "A": {
+  "px_w": 1149,
+  "px_h": 1608,
+  "aspect": 0.715,
+  "white_share": 0.693,
+  "dark_share": 0.074,
+  "saturation": 0.187,
+  "edge_density": 0.035,
+  "text_area": 0.093,
+  "h_seams": 32,
+  "v_seams": 11,
+  "dominant": "#D7BDB6"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 110,
+  "ocr_zh": 0,
+  "ocr_latin": 92,
+  "zh_share": 0.0,
+  "headline_h": 0.0466,
+  "median_h": 0.0177,
+  "type_ratio": 2.63,
+  "text_coverage": 0.09,
+  "ocr_text": "OVER 10,000 HIONG KONG FEQFLE AREN'T RECYCLING NEIVSPAPERS JUST:T0 SAVE THIE RAIN FORESTS. NEED ▶3324531 PLEASE CALL VATTON ARMY",
+  "blocks": [
+   {
+    "t": "OVER 10,000 HIONG KONG FEQFLE AREN'T",
+    "h": 0.04656114959716795,
+    "x": 0.10343694512717716,
+    "y": 0.2021067647587611,
+    "w": 0.8114074280211976
+   },
+   {
+    "t": "JUST:T0 SAVE THIE RAIN FORESTS.",
+    "h": 0.041316490173339826,
+    "x": 0.13796538249656182,
+    "y": 0.10454460858526637,
+    "w": 0.7241481540920018
+   },
+   {
+    "t": "RECYCLING NEIVSPAPERS",
+    "h": 0.03500000000000003,
+    "x": 0.22967480836532464,
+    "y": 0.1554999999720137,
+    "w": 0.5182926631473995
+   },
+   {
+    "t": "▶3324531",
+    "h": 0.017674418449401874,
+    "x": 0.45121951220057305,
+    "y": 0.05500000019659701,
+    "w": 0.08130081283462626
+   },
+   {
+    "t": "VATTON ARMY",
+    "h": 0.010500000000000065,
+    "x": 0.7500000005767293,
+    "y": 0.058000000034212906,
+    "w": 0.1097560962596974
+   },
+   {
+    "t": "PLEASE CALL",
+    "h": 0.010499999999999954,
+    "x": 0.5650406506796751,
+    "y": 0.05800000004742656,
+    "w": 0.10975609625969729
+   },
+   {
+    "t": "NEED",
+    "h": 0.009000000000000008,
+    "x": 0.28252032558547824,
+    "y": 0.05950000016752732,
+    "w": 0.04471544652552034
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual and ironic headline highlight the plight of the homeless, making a strong emotional appeal for help."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "OVER 10,000 HONG KONG PEOPLE AREN'T RECYCLING NEWSPAPERS. JUST TO SAVE THE RAIN FORESTS.",
+   "why_it_won": "Powerful visual and ironic headline highlight the plight of the homeless, creating an urgent call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual of homelessness linked to a common environmental issue, creating a strong, urgent call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun links homelessness and recycling with emotional urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "OVER 10,000 HONG KONG PEOPLE AREN'T RECYCLING NEWSPAPERS",
+   "why_it_won": "Powerful visual pun exposes hypocrisy; urgent call to action for homeless aid."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun links homelessness and recycling with emotional urgency."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Powerful message on recycling and homelessness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Over 10,000 Hong Kong people aren't recycling newspapers",
+   "why_it_won": "Strong visual impact highlighting social issue."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about recycling and homelessness."
+  }
+ }
+}

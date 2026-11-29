@@ -1,0 +1,134 @@
+{
+ "id": "3299",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Foote Cone & Belding",
+ "advertiser": "Oxfam HK",
+ "title": "Walnut",
+ "md5": "268e902228050a248520d2c6d0db2801",
+ "px": 1034,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/032.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:54:34",
+ "A": {
+  "px_w": 1034,
+  "px_h": 1441,
+  "aspect": 0.718,
+  "white_share": 0.242,
+  "dark_share": 0.029,
+  "saturation": 0.15,
+  "edge_density": 0.051,
+  "text_area": 0.174,
+  "h_seams": 13,
+  "v_seams": 11,
+  "dominant": "#C6B9AC"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 2,
+  "ocr_zh": 2,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0353,
+  "median_h": 0.0353,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "鮮門",
+  "blocks": [
+   {
+    "t": "鮮門",
+    "h": 0.03530146789550781,
+    "x": 0.03986304904063313,
+    "y": 0.0279408117956077,
+    "w": 0.09493996240302381
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun of a brain in a walnut shell to highlight the importance of education and support."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "種瓜得瓜,種合桃得甚麼?",
+   "why_it_won": "Clever visual pun and headline effectively link a common belief to a charitable cause, creating a memorable and impactful message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a brain inside a walnut shell cleverly links the idea of \"brain food\" with the need for education funding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Brain in peach pit visually puns education investment payoff."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "種瓜得瓜，種合桃得甚麼？",
+   "why_it_won": "Visual pun on brain/nut challenges education investment logic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Brain in peach visually puns on 'plant peach, get what?' to critique education gaps."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a thought-provoking message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "得智慧？",
+   "why_it_won": "Clever use of imagery to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a message."
+  }
+ }
+}

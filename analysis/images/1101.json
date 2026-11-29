@@ -1,0 +1,126 @@
+{
+ "id": "1101",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Kowloon Motor Bus ",
+ "title": "Pool",
+ "md5": "4a5bff79c5f73e88aa39be1d3747b823",
+ "px": 1048,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/013.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:09:38",
+ "A": {
+  "px_w": 1048,
+  "px_h": 1193,
+  "aspect": 0.878,
+  "white_share": 0.333,
+  "dark_share": 0.0,
+  "saturation": 0.139,
+  "edge_density": 0.028,
+  "text_area": 0.125,
+  "h_seams": 31,
+  "v_seams": 11,
+  "dominant": "#A3ABBC"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad effectively uses a real-world setting to showcase the product's portability and outdoor usability."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The dominant image of people in a pool with a city backdrop is visually engaging and intriguing."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The composition of multiple screens within the main image creates a dynamic and engaging visual narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merging pool crowd with TV screen"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on screen vs real life, cleverly critiques digital escapism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun merging pool crowd with TV screen."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative portrayal of urban life and community."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Innovative Perspectives on Urban Life",
+   "why_it_won": "Unique visual storytelling and strong thematic elements."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Explores themes of isolation and urban life."
+  }
+ }
+}

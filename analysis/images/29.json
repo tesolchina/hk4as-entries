@@ -1,0 +1,126 @@
+{
+ "id": "29",
+ "year": 1991,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "J. Walter Thompson",
+ "title": "Junk Mail",
+ "md5": "e8955422dfa8d92203703071e0df7c1e",
+ "px": 1705,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/026a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:52:50",
+ "A": {
+  "px_w": 1705,
+  "px_h": 1117,
+  "aspect": 1.526,
+  "white_share": 0.13,
+  "dark_share": 0.588,
+  "saturation": 0.246,
+  "edge_density": 0.023,
+  "text_area": 0.094,
+  "h_seams": 17,
+  "v_seams": 18,
+  "dominant": "#555151"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Simple, clean product shot of a box with crumpled paper, likely for packaging or a gift."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The image is a clear, well-lit photograph of a simple object, likely for product display."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image clearly depicts a simple object, a box with crumpled paper, in a straightforward manner."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: crumpled paper as luxury product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual metaphor for waste or disappointment in packaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever twist: empty box with tissue implies unboxing disappointment."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of simplicity and elegance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Clever use of packaging to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of packaging to convey simplicity."
+  }
+ }
+}

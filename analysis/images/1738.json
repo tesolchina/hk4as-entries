@@ -1,0 +1,126 @@
+{
+ "id": "1738",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Monster.com",
+ "title": "Toys",
+ "md5": "fd31fb0615a707bc53b5df73d5d1ebbe",
+ "px": 438,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/126.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:54:00",
+ "A": {
+  "px_w": 438,
+  "px_h": 899,
+  "aspect": 0.487,
+  "white_share": 0.007,
+  "dark_share": 0.0,
+  "saturation": 0.213,
+  "edge_density": 0.032,
+  "text_area": 0.078,
+  "h_seams": 17,
+  "v_seams": 10,
+  "dominant": "#AD9787"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual puns effectively convey the feeling of being in the wrong job, making the message relatable and memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stuck in the wrong job!",
+   "why_it_won": "Clever visual metaphors effectively convey the feeling of being in the wrong job, making the message relatable and memorable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual puns effectively convey the feeling of being in the wrong job, making the message relatable and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Unexpected object mashups create clever, memorable visual puns."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stuck in the wrong job?",
+   "why_it_won": "Visual puns twist toys into absurd职场 metaphors, witty and instantly legible."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Unexpected mashups create clever, humorous visual puns."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of everyday objects to convey humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Think outside the box",
+   "why_it_won": "Creative use of visual metaphors."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of everyday objects to convey humor."
+  }
+ }
+}

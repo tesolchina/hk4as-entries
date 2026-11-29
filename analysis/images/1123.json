@@ -1,0 +1,211 @@
+{
+ "id": "1123",
+ "year": 2001,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "New World Mobility ",
+ "title": "Man/ Woman/ Family",
+ "md5": "3f74cc2911df9b87d7011ad562c854a4",
+ "px": 1628,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/037.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:10:51",
+ "A": {
+  "px_w": 1628,
+  "px_h": 853,
+  "aspect": 1.909,
+  "white_share": 0.327,
+  "dark_share": 0.0,
+  "saturation": 0.158,
+  "edge_density": 0.185,
+  "text_area": 0.619,
+  "h_seams": 1,
+  "v_seams": 1,
+  "dominant": "#DCCABE"
+ },
+ "B": {
+  "ocr_blocks": 23,
+  "ocr_chars": 212,
+  "ocr_zh": 137,
+  "ocr_latin": 27,
+  "zh_share": 0.835,
+  "headline_h": 0.2574,
+  "median_h": 0.0443,
+  "type_ratio": 5.81,
+  "text_coverage": 0.32,
+  "ocr_text": "新世聚傅動酒 海阪殺費 這是幾十年所的 物價啊！ 用道4&8便可以買到全新 MOTOROLA T1897，真是很超值的！ 價格倒流數十年 出機願望能實現 付出$488 就可以腾员一部全新 Motorola T1897！ 0000 （新田探健動網 【新世界態助維 最後明天 再見吧！數十年前的物價/ MOTOROLA T189 $488出機優惠， 深得諸君各位愛護，貨源有限， 明天便是最後機靈了！ （新世界傳動細 ※好的昨光總芝肥参新 對迎其体費照與水准量 えは「ムモ八ススス",
+  "blocks": [
+   {
+    "t": "最後明天",
+    "h": 0.25737226646365097,
+    "x": 0.7160584731002996,
+    "y": 0.4685261259642901,
+    "w": 0.26071211242675785
+   },
+   {
+    "t": "MOTOROLA T1897，真是很超值的！",
+    "h": 0.1975158953484688,
+    "x": 0.03459658541209845,
+    "y": 0.41092304789063383,
+    "w": 0.2840089721679687
+   },
+   {
+    "t": "這是幾十年所的",
+    "h": 0.18230084426530446,
+    "x": 0.0579090241692449,
+    "y": 0.6386537559142891,
+    "w": 0.21125474548339843
+   },
+   {
+    "t": "用道4&8便可以買到全新",
+    "h": 0.1648273832015409,
+    "x": 0.01943330766367177,
+    "y": 0.4485550549873152,
+    "w": 0.20670051574707032
+   },
+   {
+    "t": "再見吧！數十年前的物價/",
+    "h": 0.1551277655681581,
+    "x": 0.7303682712583295,
+    "y": 0.40521338457445355,
+    "w": 0.20701365661621096
+   },
+   {
+    "t": "物價啊！",
+    "h": 0.12011594262741909,
+    "x": 0.1083841168766468,
+    "y": 0.6108045757121936,
+    "w": 0.11409383392333984
+   },
+   {
+    "t": "付出$488",
+    "h": 0.057230527164371936,
+    "x": 0.4868019734269378,
+    "y": 0.5697226869004482,
+    "w": 0.11796582031249997
+   },
+   {
+    "t": "Motorola T1897！",
+    "h": 0.053838336740741344,
+    "x": 0.4636136316753541,
+    "y": 0.44538000097329655,
+    "w": 0.17597041320800788
+   },
+   {
+    "t": "0000",
+    "h": 0.05263157837263499,
+    "x": 0.13372092929492327,
+    "y": 0.2631578954628053,
+    "w": 0.011627908706665052
+   },
+   {
+    "t": "價格倒流數十年",
+    "h": 0.05003594806176104,
+    "x": 0.4127906952354186,
+    "y": 0.7839335176666189,
+    "w": 0.17441860961914063
+   },
+   {
+    "t": "出機願望能實現",
+    "h": 0.04986149664143569,
+    "x": 0.4447674435754975,
+    "y": 0.7202216062770179,
+    "w": 0.17005813598632807
+   },
+   {
+    "t": "明天便是最後機靈了！",
+    "h": 0.04432132953905876,
+    "x": 0.7500000002072357,
+    "y": 0.235457064131671,
+    "w": 0.17296511840820306
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Nostalgic illustration and bold pricing create an irresistible offer for a new phone."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "這是幾十年前的物價啊!",
+   "why_it_won": "Effectively uses retro style and price comparison to highlight value and urgency."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively uses nostalgia and urgency to promote a phone deal, making it highly appealing to consumers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Nostalgic pricing urgency drives FOMO with retro visuals"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "這是幾十年前的物價啊!",
+   "why_it_won": "Nostalgic illustration + urgency drives retro tech sale effectively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Nostalgic retro style with urgent pricing drives impulse buys."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative retro design with a humorous twist."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "這是幾十年前的物價啊！",
+   "why_it_won": "Nostalgic appeal combined with a modern product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative vintage advertisement for a Motorola phone."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "2720",
+ "year": 2012,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather (HK) Pte Ltd",
+ "advertiser": "Beijing Sports Radio",
+ "title": "Boxing",
+ "md5": "6b7bb6fcabe131bde4338bbc286a7983",
+ "px": 2828,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/C-51-0122_1__boxing.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:15:40",
+ "A": {
+  "px_w": 2828,
+  "px_h": 2000,
+  "aspect": 1.414,
+  "white_share": 0.001,
+  "dark_share": 0.598,
+  "saturation": 0.368,
+  "edge_density": 0.065,
+  "text_area": 0.201,
+  "h_seams": 2,
+  "v_seams": 3,
+  "dominant": "#423D3E"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Captures a dramatic sports moment, effectively linking it to a sports radio station for immediate impact."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Captures a dramatic sports moment, implying the radio station delivers exciting, live sports coverage."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures a dramatic moment in sports, highlighting the intensity and outcome of a boxing match."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Captures peak drama in boxing with crowd intensity and decisive moment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Powerful real moment; image and brand merge without words."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Captures decisive moment of knockout in crowded arena, raw emotion and drama."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the intensity and drama of a pivotal boxing moment."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Beijing Sports Radio: The Fight of the Century",
+   "why_it_won": "Captures the intensity of the moment effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the intensity of a pivotal moment in sports."
+  }
+ }
+}

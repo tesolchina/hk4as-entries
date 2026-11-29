@@ -1,0 +1,134 @@
+{
+ "id": "1307",
+ "year": 2002,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "The Economist ",
+ "title": "Well-Connected",
+ "md5": "26915c04b5b3a17c4506af042bd42fda",
+ "px": 2279,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/145.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:22:20",
+ "A": {
+  "px_w": 2279,
+  "px_h": 1473,
+  "aspect": 1.547,
+  "white_share": 0.112,
+  "dark_share": 0.046,
+  "saturation": 0.229,
+  "edge_density": 0.102,
+  "text_area": 0.36,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#747182"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 15,
+  "ocr_zh": 0,
+  "ocr_latin": 13,
+  "zh_share": 0.0,
+  "headline_h": 0.1085,
+  "median_h": 0.1085,
+  "type_ratio": 1.0,
+  "text_coverage": 0.053,
+  "ocr_text": "We ll-conneci ed.",
+  "blocks": [
+   {
+    "t": "We ll-conneci ed.",
+    "h": 0.10851750574409558,
+    "x": 0.3167431581225329,
+    "y": 0.4717976068115811,
+    "w": 0.4853059467516448
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the train's length to spell out \"Well-connected,\" visually reinforcing the message of The Economist."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "Well-connected.",
+   "why_it_won": "Cleverly uses the train's physical connection to illustrate the headline's meaning for The Economist."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad cleverly uses the train's physical connection to illustrate the concept of being \"well-connected\" by The Economist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Train spells 'well-connected'—clever, literal, and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Well-connected.",
+   "why_it_won": "Clever visual pun on connectivity using train as literal ad medium."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Train spells 'Well-connected'—clever, literal, and memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of words to convey connectivity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Well-connected.",
+   "why_it_won": "Effective visual representation of connectivity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of words on a train to convey connectivity."
+  }
+ }
+}

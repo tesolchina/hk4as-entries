@@ -1,0 +1,148 @@
+{
+ "id": "1488",
+ "year": 2004,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson-Bridge Advertising Co Ltd ",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Shoes and Blackboard (Red)",
+ "md5": "718ca59a95c9891a8c1d9ba0be705464",
+ "px": 1818,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/127.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:36:43",
+ "A": {
+  "px_w": 1818,
+  "px_h": 1356,
+  "aspect": 1.341,
+  "white_share": 0.246,
+  "dark_share": 0.209,
+  "saturation": 0.127,
+  "edge_density": 0.042,
+  "text_area": 0.152,
+  "h_seams": 15,
+  "v_seams": 4,
+  "dominant": "#9C9C94"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 23,
+  "ocr_zh": 5,
+  "ocr_latin": 16,
+  "zh_share": 0.238,
+  "headline_h": 0.0234,
+  "median_h": 0.0195,
+  "type_ratio": 1.2,
+  "text_coverage": 0.005,
+  "ocr_text": "，这粑儿，还 不 Zoom Adrenaline AF",
+  "blocks": [
+   {
+    "t": "，这粑儿，还",
+    "h": 0.02339181311967864,
+    "x": 0.3226744195460792,
+    "y": 0.4775828459075866,
+    "w": 0.12790697479248042
+   },
+   {
+    "t": "不",
+    "h": 0.019493177173604215,
+    "x": 0.45203488392742774,
+    "y": 0.4814814817835682,
+    "w": 0.023255813598632824
+   },
+   {
+    "t": "Zoom Adrenaline AF",
+    "h": 0.014306326653938162,
+    "x": 0.06526974215540081,
+    "y": 0.05027852405107913,
+    "w": 0.0875132522583008
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic visual of a shoe breaking through a blackboard, symbolizing breaking free from constraints and pushing limits."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "这地儿,还不够我加",
+   "why_it_won": "Cleverly uses a classroom setting to convey a message of breaking free and pushing limits."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The shoe breaking through the blackboard symbolizes breaking free from limitations and achieving greatness, aligning with Nike's aspirational message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Chalkboard crack morphs into sneaker, blending school grit with athletic ambition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "这点地儿，还不够我加速",
+   "why_it_won": "Chalkboard smash visual pun + sneaker = explosive energy metaphor"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Chalkboard crack mimics sneaker motion, blending classroom with athletic drive."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of classroom setting to convey a motivational message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Just Do It",
+   "why_it_won": "Strong visual metaphor for overcoming obstacles."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of classroom elements to convey a message."
+  }
+ }
+}

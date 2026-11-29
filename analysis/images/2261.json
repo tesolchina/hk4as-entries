@@ -1,0 +1,211 @@
+{
+ "id": "2261",
+ "year": 2015,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "McCANN & SPENCER",
+ "advertiser": "Coca Cola China ",
+ "title": "Invisible Happiness",
+ "md5": "20a3e06f1392afb6e827be88a74f6f1e",
+ "px": 2000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2015/C-60-0303_2__Coke_Invisible%20Happiness.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:28:21",
+ "A": {
+  "px_w": 2000,
+  "px_h": 1439,
+  "aspect": 1.39,
+  "white_share": 0.051,
+  "dark_share": 0.032,
+  "saturation": 0.614,
+  "edge_density": 0.1,
+  "text_area": 0.353,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#C94D4B"
+ },
+ "B": {
+  "ocr_blocks": 31,
+  "ocr_chars": 850,
+  "ocr_zh": 0,
+  "ocr_latin": 808,
+  "zh_share": 0.0,
+  "headline_h": 0.1817,
+  "median_h": 0.0166,
+  "type_ratio": 10.92,
+  "text_coverage": 0.206,
+  "ocr_text": "TSIM SHA TSUI KOW/LOON TONG SHA TIN SHUM SHUI PO CENTRAL SHEK ● CHAI WA Cocacol CAUSEWAY EAY AHappinas Life can be sreat. But only when you can see it Citylife is busy. Sometimes we are so wrapped up in work And They were no orJinary vending Machines. or school work that we miss out on the great things • happening around us. They were invisible. Each one was carefully camouflaged to blend into o encourage people to be more conscious of the life around them, Coca-Cola invented and installed a new type of vending machines around town. Jits environment- so that anyone aware enough to successfully spot our vending machines was rewarded with a free Coke to refresh their afternoon， SIU SAI WAN f In four weeks over 1000 Facebook & Instagram posts， - but more than 250.000 shares and likes........... Our vending machines went from being a series of experiential stunts to a successful piece of viral campaign. A little invisible happiness from Coca-Cola, with lots of visible results to surprise even the busiest amonast us.",
+  "blocks": [
+   {
+    "t": "AHappinas",
+    "h": 0.18168801201714402,
+    "x": 0.07959685774703967,
+    "y": 0.2559301876571305,
+    "w": 0.5646434936523437
+   },
+   {
+    "t": "Cocacol",
+    "h": 0.0646729389826457,
+    "x": 0.15261628053026652,
+    "y": 0.4193548378244736,
+    "w": 0.12354650878906251
+   },
+   {
+    "t": "f",
+    "h": 0.040322579277886295,
+    "x": 0.9447674424209004,
+    "y": 0.312500001019659,
+    "w": 0.01889534759521483
+   },
+   {
+    "t": "Life can be sreat. But only when you can see it",
+    "h": 0.03629032240973584,
+    "x": 0.07412789834588147,
+    "y": 0.20967741944766938,
+    "w": 0.571220947265625
+   },
+   {
+    "t": "• happening around us.",
+    "h": 0.030743960539499904,
+    "x": 0.06602673767668486,
+    "y": 0.1352748176918248,
+    "w": 0.10023905944824217
+   },
+   {
+    "t": "And They were no orJinary vending Machines.",
+    "h": 0.027597313457065065,
+    "x": 0.3734138992044135,
+    "y": 0.16849936505349006,
+    "w": 0.2706118469238281
+   },
+   {
+    "t": "They were invisible.",
+    "h": 0.02623746924930148,
+    "x": 0.37333200953203516,
+    "y": 0.1432997007965514,
+    "w": 0.11376072692871092
+   },
+   {
+    "t": "CAUSEWAY EAY",
+    "h": 0.02101978328492904,
+    "x": 0.4837211676755471,
+    "y": 0.44792923620153446,
+    "w": 0.08198575592041019
+   },
+   {
+    "t": "Each one was carefully camouflaged to blend into",
+    "h": 0.020351118511623745,
+    "x": 0.3720554353655255,
+    "y": 0.12328021244538423,
+    "w": 0.20941021728515624
+   },
+   {
+    "t": "SHUM SHUI PO",
+    "h": 0.019376894500520492,
+    "x": 0.26445265156230163,
+    "y": 0.8643034887585164,
+    "w": 0.06847841644287112
+   },
+   {
+    "t": "SIU SAI WAN",
+    "h": 0.018412334389156793,
+    "x": 0.7354459897083805,
+    "y": 0.399059962016458,
+    "w": 0.06544522857666013
+   },
+   {
+    "t": "In four weeks over 1000 Facebook & Instagram posts，",
+    "h": 0.018299801482094646,
+    "x": 0.6961487333297548,
+    "y": 0.14485128376299394,
+    "w": 0.22835162353515626
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative experiential marketing that blends into the environment, creating a delightful surprise and viral social media engagement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Life can be great. But only when you can see it.",
+   "why_it_won": "Effectively showcases a clever experiential campaign with clear visual evidence and strong social media results."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively showcases the campaign's reach and engagement through a clear, visually appealing layout and compelling narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Invisible vending machines sparked viral joy and engagement across Hong Kong."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "INVISIBLE Happiness",
+   "why_it_won": "Blends urban photography with hidden vending machines to reward mindful observation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Invisible vending machines surprise busy people with free Coke, sparking viral joy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative engagement with the audience through invisible vending machines."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Invisible Happiness",
+   "why_it_won": "Creative engagement with the environment and audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative campaign highlighting unnoticed happiness."
+  }
+ }
+}

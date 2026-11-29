@@ -1,0 +1,211 @@
+{
+ "id": "3092",
+ "year": 2011,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "JWT Hong Kong",
+ "advertiser": "Johnson & Johnson",
+ "title": "Bad Breath",
+ "md5": "b15b1d212e782a893b27a6b8b38a579f",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2011/B-19-0545_2__flip%20book%20board%20B19.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:13:42",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2000,
+  "aspect": 1.7,
+  "white_share": 0.139,
+  "dark_share": 0.06,
+  "saturation": 0.291,
+  "edge_density": 0.092,
+  "text_area": 0.368,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#9A81A9"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 790,
+  "ocr_zh": 28,
+  "ocr_latin": 720,
+  "zh_share": 0.037,
+  "headline_h": 0.0782,
+  "median_h": 0.0175,
+  "type_ratio": 4.46,
+  "text_coverage": 0.148,
+  "ocr_text": "LISTERINE - BAD BREATH SCENTED FLIP BOOK Front Back Blown away？ Our Brief To convey the message that Listerine effectively eliminates bacteria and bad breath after each meal. H/L: Blown away？ B/C： Use Listerine after a heavy meal. It cuts down 90% of the bacteria that causes bad breath, leaving your breath fresh at al times. Discount Coupon for Listerine Our Work We decided to share this with people in a fun and engaging manner by creating a DM with a flip book...with a slight twist！ Special technoloay was used to add an onion-flavored scent to the flip book. Once people flipped through it, it would appear as if the sexy woman in the book has a strong onion breath when she spoke. Our Result Redemption rates shot through the roof at 66%， while sales increased by 26%. We created a refreshing way for people to stay fresh. 二樓1/F 2/F 防牙鲤炎，防菇牙，减牙垢 業白牙協・防口菜，殺維路 LISTERINE 全護李施德林 Please see the attached video and actual flip book. B19 Best Direct Mail",
+  "blocks": [
+   {
+    "t": "LISTERINE - BAD BREATH SCENTED FLIP BOOK",
+    "h": 0.07815957260131834,
+    "x": 0.020833333176775166,
+    "y": 0.8723404262313608,
+    "w": 0.8875000000000001
+   },
+   {
+    "t": "Blown away？",
+    "h": 0.0458108825683593,
+    "x": 0.6621853104886248,
+    "y": 0.7150356032315099,
+    "w": 0.06069081025965073
+   },
+   {
+    "t": "2/F",
+    "h": 0.030510457992553697,
+    "x": 0.7343426203547613,
+    "y": 0.3909298327518562,
+    "w": 0.030005181256462565
+   },
+   {
+    "t": "H/L: Blown away？",
+    "h": 0.02981951332092292,
+    "x": 0.5086079328981187,
+    "y": 0.5679033089565011,
+    "w": 0.12239304486443014
+   },
+   {
+    "t": "Our Brief",
+    "h": 0.02259182357788081,
+    "x": 0.020326762472978564,
+    "y": 0.5529016193008391,
+    "w": 0.06399763668284697
+   },
+   {
+    "t": "B19 Best Direct Mail",
+    "h": 0.022222221374511686,
+    "x": 0.8444767459920192,
+    "y": 0.014814815251154467,
+    "w": 0.132267438103171
+   },
+   {
+    "t": "LISTERINE",
+    "h": 0.022082902908325153,
+    "x": 0.9053709575281013,
+    "y": 0.1963659559857197,
+    "w": 0.049723201078527124
+   },
+   {
+    "t": "二樓1/F",
+    "h": 0.02184473514556884,
+    "x": 0.7149845203047436,
+    "y": 0.4564537575614688,
+    "w": 0.04687379724839158
+   },
+   {
+    "t": "Back",
+    "h": 0.02011236572265629,
+    "x": 0.7601324441852367,
+    "y": 0.8393265332408871,
+    "w": 0.029153716143439756
+   },
+   {
+    "t": "Our Work",
+    "h": 0.020000000000000018,
+    "x": 0.02034883781502824,
+    "y": 0.47400000046984947,
+    "w": 0.0668604637594784
+   },
+   {
+    "t": "through it, it would appear as if the sexy woman in the book has a strong onion breath when she spoke.",
+    "h": 0.020000000000000018,
+    "x": 0.021802325924835386,
+    "y": 0.38499999992067013,
+    "w": 0.4738372084673714
+   },
+   {
+    "t": "Our Result",
+    "h": 0.019753086090087857,
+    "x": 0.02034883745118924,
+    "y": 0.33086419771544995,
+    "w": 0.07412790635052852
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative use of scent and visual pun to create a memorable and effective direct mail campaign."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "LISTERINE - BAD BREATH SCENTED FLIP BOOK",
+   "why_it_won": "Cleverly uses a sensory experience (smell) to create a memorable and impactful demonstration of bad breath."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative use of scent and visual storytelling to create a memorable, engaging, and effective direct mail campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Scented flip book creates humorous, memorable experience with onion breath gag."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "LISTERINE - BAD BREATH SCENTED FLIP BOOK",
+   "why_it_won": "Scented flip book creates memorable, interactive bad breath metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Scented flip book humorously links onion breath to Listerine’s freshening power."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative engagement led to high redemption rates."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Blown away?",
+   "why_it_won": "Creative engagement with a humorous twist."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative engagement with a humorous twist."
+  }
+ }
+}

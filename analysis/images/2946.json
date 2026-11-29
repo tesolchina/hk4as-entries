@@ -1,0 +1,176 @@
+{
+ "id": "2946",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "TBWA\\ TEQUILA\\ HONG KONG ",
+ "advertiser": "TBWA\\Tequila Hong Kong",
+ "title": "Hand-cut",
+ "md5": "d38fbf537b54538ace4e3e5136322c4b",
+ "px": 2000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/G-40-1187_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:47:48",
+ "A": {
+  "px_w": 2000,
+  "px_h": 3400,
+  "aspect": 0.588,
+  "white_share": 0.182,
+  "dark_share": 0.305,
+  "saturation": 0.056,
+  "edge_density": 0.03,
+  "text_area": 0.115,
+  "h_seams": 47,
+  "v_seams": 9,
+  "dominant": "#A4ACAE"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 153,
+  "ocr_zh": 0,
+  "ocr_latin": 136,
+  "zh_share": 0.0,
+  "headline_h": 0.0677,
+  "median_h": 0.0522,
+  "type_ratio": 1.3,
+  "text_coverage": 0.203,
+  "ocr_text": "AT TEWAI TEAUICAI TIECLET ITERNS DO ACTUAL TO APPLY. GO TO HTTP：（/CLIENT.TEQUILA-HK.COM.HKIUNInTERN SUBMISSION DEADLINE: 18 MAY 2007 TBUAI TEQUILAI This type has been hand-cut.",
+  "blocks": [
+   {
+    "t": "AT TEWAI",
+    "h": 0.06765799129710481,
+    "x": 0.13019470301376965,
+    "y": 0.759759707843584,
+    "w": 0.6753211669921875
+   },
+   {
+    "t": "ITERNS",
+    "h": 0.05813897301169002,
+    "x": 0.22418900035363687,
+    "y": 0.4734179349956116,
+    "w": 0.5687490844726563
+   },
+   {
+    "t": "TIECLET",
+    "h": 0.05237688176772182,
+    "x": 0.1283950502678381,
+    "y": 0.5770348830313248,
+    "w": 0.6740740966796874
+   },
+   {
+    "t": "TEAUICAI",
+    "h": 0.052234968297621864,
+    "x": 0.288420656836043,
+    "y": 0.6725276402465372,
+    "w": 0.6009083251953125
+   },
+   {
+    "t": "DO ACTUAL",
+    "h": 0.049932580835678975,
+    "x": 0.11826438489475441,
+    "y": 0.3746293811905006,
+    "w": 0.77580517578125
+   },
+   {
+    "t": "This type has been hand-cut.",
+    "h": 0.022193361170151693,
+    "x": 0.02205401528425358,
+    "y": 0.10122115611749183,
+    "w": 0.3755883178710937
+   },
+   {
+    "t": "TO APPLY. GO TO HTTP：（/CLIENT.TEQUILA-HK.COM.HKIUNInTERN SUBMISSION DEADLINE: 18 MAY 2007 TBUAI TEQUILAI",
+    "h": 0.012156321581672236,
+    "x": 0.0838757857419547,
+    "y": 0.1656448755557829,
+    "w": 0.8322528076171876
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses hand-cut type to demonstrate the \"actual work\" interns do, reinforcing the message visually."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "AT TBWA\\ TEQUILA\\ THEY LET INTERNS DO ACTUAL WORK",
+   "why_it_won": "Cleverly uses the medium to reinforce the message of hands-on work, creating a memorable visual."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The hand-cut typography creates a striking visual that reinforces the message of doing \"actual work\" with a tangible, crafted aesthetic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Hand-cut type visually proves interns do real work."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "AT TBWA\\ TEQUILA\\ THEY LET INTERNS DO ACTUAL WORK",
+   "why_it_won": "Hand-cut type visually proves interns do real work, merging craft and message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Hand-cut type visually reinforces message of authentic intern work."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of typography and shadows."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "AT TBWA TEQUILA THEY LET INTERNS DO ACTUAL WORK",
+   "why_it_won": "Clever use of typography to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of typography to convey a message."
+  }
+ }
+}

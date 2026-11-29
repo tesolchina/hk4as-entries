@@ -1,0 +1,190 @@
+{
+ "id": "641",
+ "year": 1996,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership ",
+ "advertiser": "Morroco's",
+ "title": "Boat",
+ "md5": "6472fadc94ddcc5d3239584ce3bfef4b",
+ "px": 533,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/071.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:35:12",
+ "A": {
+  "px_w": 533,
+  "px_h": 749,
+  "aspect": 0.712,
+  "white_share": 0.133,
+  "dark_share": 0.013,
+  "saturation": 0.336,
+  "edge_density": 0.058,
+  "text_area": 0.238,
+  "h_seams": 16,
+  "v_seams": 5,
+  "dominant": "#627E5E"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 172,
+  "ocr_zh": 0,
+  "ocr_latin": 152,
+  "zh_share": 0.0,
+  "headline_h": 0.0724,
+  "median_h": 0.0537,
+  "type_ratio": 1.35,
+  "text_coverage": 0.205,
+  "ocr_text": "THIS IS HOW YOU GET TO MOROCCO'S. THIS IS HOW YOU GET BACK. Oppesite the Port OTTree or CEeung Chraur （right. off thte Ferry）， we Te open Tor drsnks, foed, danee are diee, Give Hs A call If you get Iost. 2980 9767.",
+  "blocks": [
+   {
+    "t": "MOROCCO'S.",
+    "h": 0.07238098144531258,
+    "x": 0.21141055184773722,
+    "y": 0.5736454335989911,
+    "w": 0.5943306483579485
+   },
+   {
+    "t": "GET BACK.",
+    "h": 0.06440760803222656,
+    "x": 0.2683948236420224,
+    "y": 0.22903312855241786,
+    "w": 0.4884983019882374
+   },
+   {
+    "t": "HOW YOU",
+    "h": 0.06052437782287601,
+    "x": 0.2689645448667627,
+    "y": 0.7788507843233444,
+    "w": 0.5007907138781601
+   },
+   {
+    "t": "HOW YOU",
+    "h": 0.05815116310119628,
+    "x": 0.2632653038532065,
+    "y": 0.3328488376688442,
+    "w": 0.4795918411083436
+   },
+   {
+    "t": "GET TO",
+    "h": 0.053673002243041945,
+    "x": 0.33448599687210007,
+    "y": 0.6810123370590797,
+    "w": 0.3310280060500242
+   },
+   {
+    "t": "THIS IS",
+    "h": 0.05178041076660156,
+    "x": 0.34271601829080206,
+    "y": 0.4370458411466479,
+    "w": 0.3206904121998991
+   },
+   {
+    "t": "THIS IS",
+    "h": 0.050999999999999934,
+    "x": 0.34489795687003005,
+    "y": 0.8865000002843758,
+    "w": 0.3102040880181816
+   },
+   {
+    "t": "Tor drsnks, foed, danee are diee, Give Hs A call If you get Iost. 2980 9767.",
+    "h": 0.016854003906250026,
+    "x": 0.032584175174746266,
+    "y": 0.02559103969755916,
+    "w": 0.6756465783279932
+   },
+   {
+    "t": "Oppesite the Port OTTree or CEeung Chraur （right. off thte Ferry）， we Te open",
+    "h": 0.016332838058471744,
+    "x": 0.03258522797350386,
+    "y": 0.04184435900072081,
+    "w": 0.6817593949564388
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses two photos of the same ferry to create a humorous contrast about getting to and from a bar."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "THIS IS HOW YOU GET TO MOROCCO'S. THIS IS HOW YOU GET BACK.",
+   "why_it_won": "Clever visual pun using photos to illustrate the journey and the aftermath of a good time."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the ferry getting you there and back, combined with the crumpled napkin, creates a humorous and memorable ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay with ferry visuals creates memorable brand twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "THIS IS HOW YOU GET TO MOROCCO'S.",
+   "why_it_won": "Clever visual pun with ferry photos implies exotic escape, ironic twist wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun contrasts ferry trip with paper bag return."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of text and imagery to convey a fun message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "This is how you get to Morocco's.",
+   "why_it_won": "Clever use of text and imagery to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of text and imagery to convey a message."
+  }
+ }
+}

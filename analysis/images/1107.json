@@ -1,0 +1,169 @@
+{
+ "id": "1107",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "E*Trade ",
+ "title": "Toilet Campaign",
+ "md5": "1dea4571abaf83214ead010c4b38ebe6",
+ "px": 1376,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/021.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:09:58",
+ "A": {
+  "px_w": 1376,
+  "px_h": 1284,
+  "aspect": 1.072,
+  "white_share": 0.345,
+  "dark_share": 0.0,
+  "saturation": 0.068,
+  "edge_density": 0.022,
+  "text_area": 0.045,
+  "h_seams": 22,
+  "v_seams": 24,
+  "dominant": "#C0BEC0"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 41,
+  "ocr_zh": 0,
+  "ocr_latin": 41,
+  "zh_share": 0.0,
+  "headline_h": 0.0202,
+  "median_h": 0.0133,
+  "type_ratio": 1.52,
+  "text_coverage": 0.005,
+  "ocr_text": "ETRASE ETRADE ETRADE Deposit more ETRADE E TPAPE",
+  "blocks": [
+   {
+    "t": "Deposit more",
+    "h": 0.020249220591521677,
+    "x": 0.1191860448415515,
+    "y": 0.323987539349445,
+    "w": 0.09883721160888671
+   },
+   {
+    "t": "E TPAPE",
+    "h": 0.01852783742824926,
+    "x": 0.7847458757644606,
+    "y": 0.28482905899047317,
+    "w": 0.05707354354858396
+   },
+   {
+    "t": "ETRADE",
+    "h": 0.017222840941859552,
+    "x": 0.14207037466263053,
+    "y": 0.2863676844940457,
+    "w": 0.05437456512451172
+   },
+   {
+    "t": "ETRASE",
+    "h": 0.009345794669557095,
+    "x": 0.14970930256049864,
+    "y": 0.7211838005032277,
+    "w": 0.040697673797607414
+   },
+   {
+    "t": "ETRADE",
+    "h": 0.009345794669557095,
+    "x": 0.47819767465912044,
+    "y": 0.7180685357043354,
+    "w": 0.04069767379760736
+   },
+   {
+    "t": "ETRADE",
+    "h": 0.007788161883911182,
+    "x": 0.46802325507883186,
+    "y": 0.757009345864898,
+    "w": 0.03779069900512694
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses toilet humor to deliver a memorable and relevant message about depositing money with E*TRADE."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Deposit more.",
+   "why_it_won": "Cleverly uses a common, private space to deliver a memorable and humorous message about finance."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a clever visual pun with toilet seats to humorously promote depositing money, making it memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Toilet seat ads cleverly link hygiene to banking deposits."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Toilet seat ads shock with financial puns, memorable and bold."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever toilet seat ads turn bathroom into bank deposit spot."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey financial advice."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Wouldn't you rather be depositing?",
+   "why_it_won": "Clever use of humor to convey financial message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of humor to convey a financial message."
+  }
+ }
+}

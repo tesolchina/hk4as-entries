@@ -1,0 +1,176 @@
+{
+ "id": "2732",
+ "year": 2012,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather (HK) Pte Ltd",
+ "advertiser": "China Environmental Protection Foundation",
+ "title": "Bird",
+ "md5": "7e6499a724ea4067c5910a5189e34256",
+ "px": 2828,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/F-133-0101_1__bird.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:15:55",
+ "A": {
+  "px_w": 2828,
+  "px_h": 2000,
+  "aspect": 1.414,
+  "white_share": 0.0,
+  "dark_share": 0.062,
+  "saturation": 0.098,
+  "edge_density": 0.058,
+  "text_area": 0.21,
+  "h_seams": 9,
+  "v_seams": 10,
+  "dominant": "#97918D"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 214,
+  "ocr_zh": 9,
+  "ocr_latin": 197,
+  "zh_share": 0.044,
+  "headline_h": 0.0187,
+  "median_h": 0.0145,
+  "type_ratio": 1.29,
+  "text_coverage": 0.015,
+  "ocr_text": "GOODBYE CRUEL WORLD This tree sparrow's death was actually a mystery. When a whole flock of birds fall out of the sky, maybe we should see it as a cry for help. How far can we push nature before itsimply qives up？ www.cepf.org.cn China Environmental 中华环境保护基金会",
+  "blocks": [
+   {
+    "t": "GOODBYE CRUEL WORLD",
+    "h": 0.018690965652465752,
+    "x": 0.26308139678104964,
+    "y": 0.6424999998171322,
+    "w": 0.12354650861640293
+   },
+   {
+    "t": "www.cepf.org.cn",
+    "h": 0.017124633789062482,
+    "x": 0.2948095641420045,
+    "y": 0.5617137926865432,
+    "w": 0.06296953150035639
+   },
+   {
+    "t": "China Environmental",
+    "h": 0.016647844314575222,
+    "x": 0.2936046510259516,
+    "y": 0.5274999997576142,
+    "w": 0.07558139547431658
+   },
+   {
+    "t": "How far can we push nature before itsimply qives up？",
+    "h": 0.014535933971405068,
+    "x": 0.2354651138942445,
+    "y": 0.583000000232474,
+    "w": 0.1787790732808632
+   },
+   {
+    "t": "When a whole flock of birds fall out of the sky, maybe we should see it as a cry for help.",
+    "h": 0.014516427040100144,
+    "x": 0.18459302244269468,
+    "y": 0.6014999999303141,
+    "w": 0.28197674569179854
+   },
+   {
+    "t": "This tree sparrow's death was actually a mystery.",
+    "h": 0.014499999999999957,
+    "x": 0.24563953643580191,
+    "y": 0.6200000001539854,
+    "w": 0.15988371766776985
+   },
+   {
+    "t": "中华环境保护基金会",
+    "h": 0.012500000000000067,
+    "x": 0.2950581397116848,
+    "y": 0.5010000001516084,
+    "w": 0.07267441810273378
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful, shocking visual personifies nature's plight, creating an urgent call to action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "GOODBYE CRUEL WORLD",
+   "why_it_won": "Powerful personification of environmental despair, using a shocking visual to convey urgency and impact."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The image uses a powerful, shocking visual metaphor to convey the urgency of environmental protection, making it highly memorable and impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun on bird suicide highlights environmental crisis."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "GOODBYE CRUEL WORLD",
+   "why_it_won": "Shocking visual + text combo forces reflection on environmental neglect."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual of bird suicide highlights environmental neglect."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message on environmental awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "GOODBYE CRUEL WORLD",
+   "why_it_won": "Powerful visual commentary on environmental issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Powerful message about environmental issues."
+  }
+ }
+}

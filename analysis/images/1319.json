@@ -1,0 +1,211 @@
+{
+ "id": "1319",
+ "year": 2002,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "m digital Hong Kong ",
+ "advertiser": "Nike ",
+ "title": "Nike - Hidden Scorpion",
+ "md5": "3f0b2118e7c3abf8c66849809c21ecc8",
+ "px": 2057,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/171.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:23:28",
+ "A": {
+  "px_w": 2057,
+  "px_h": 2790,
+  "aspect": 0.737,
+  "white_share": 0.001,
+  "dark_share": 0.425,
+  "saturation": 0.23,
+  "edge_density": 0.055,
+  "text_area": 0.171,
+  "h_seams": 23,
+  "v_seams": 14,
+  "dominant": "#5F595A"
+ },
+ "B": {
+  "ocr_blocks": 30,
+  "ocr_chars": 208,
+  "ocr_zh": 64,
+  "ocr_latin": 84,
+  "zh_share": 0.432,
+  "headline_h": 0.0332,
+  "median_h": 0.0267,
+  "type_ratio": 1.25,
+  "text_coverage": 0.129,
+  "ocr_text": "NOKIA 85292213713 Nike：你已被邀 請成為NIKE神秘 聯賽的一份子， 有資格接收組員 標誌（Nokia）。想 Options Back NOKIA 85292213713 Nike： 回覆太慢 通訊管道已被 切斷。如果反應 夠快，下次你還 有機曾。 Options Back NOKIA 85292213713 下載便以手機短 訊寫SKO，然後發 送至501801 Options Back NOKIA 85292213713 Options Back",
+  "blocks": [
+   {
+    "t": "有機曾。",
+    "h": 0.033243547118265604,
+    "x": 0.07198155128517678,
+    "y": 0.18701728116128957,
+    "w": 0.13587508280376884
+   },
+   {
+    "t": "切斷。如果反應",
+    "h": 0.03315106600416173,
+    "x": 0.07649931973567874,
+    "y": 0.24577911885574943,
+    "w": 0.2603871871014031
+   },
+   {
+    "t": "訊寫SKO，然後發",
+    "h": 0.032622057733569965,
+    "x": 0.611848891810876,
+    "y": 0.7385834724595317,
+    "w": 0.2664422423545312
+   },
+   {
+    "t": "聯賽的一份子，",
+    "h": 0.03116627901685709,
+    "x": 0.07648953556701518,
+    "y": 0.7248408600123628,
+    "w": 0.23303207827494835
+   },
+   {
+    "t": "回覆太慢",
+    "h": 0.030881351211164976,
+    "x": 0.1810336425434591,
+    "y": 0.3094139762727818,
+    "w": 0.14580673054657128
+   },
+   {
+    "t": "夠快，下次你還",
+    "h": 0.030625364515516562,
+    "x": 0.07480315406158623,
+    "y": 0.2179211467434382,
+    "w": 0.26181101451462285
+   },
+   {
+    "t": "通訊管道已被",
+    "h": 0.02956519725074902,
+    "x": 0.11395613871619216,
+    "y": 0.27954879673774713,
+    "w": 0.22090662000709882
+   },
+   {
+    "t": "有資格接收組員",
+    "h": 0.029390681003584218,
+    "x": 0.07480314950910431,
+    "y": 0.696057347879202,
+    "w": 0.25
+   },
+   {
+    "t": "標誌（Nokia）。想",
+    "h": 0.029176044805930168,
+    "x": 0.07283464708793615,
+    "y": 0.6655913972894323,
+    "w": 0.25393700483820764
+   },
+   {
+    "t": "Nike：你已被邀",
+    "h": 0.028123572564894173,
+    "x": 0.07665528503889275,
+    "y": 0.7838278371688513,
+    "w": 0.2403928647351798
+   },
+   {
+    "t": "下載便以手機短",
+    "h": 0.027714219999142475,
+    "x": 0.6141732252308724,
+    "y": 0.7702508957539116,
+    "w": 0.24212599032358473
+   },
+   {
+    "t": "請成為NIKE神秘",
+    "h": 0.027698590678553403,
+    "x": 0.07677165040821035,
+    "y": 0.7558139540410351,
+    "w": 0.2421259903235848
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative use of SMS to create an exclusive, time-sensitive Nike experience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Effective use of SMS to create an exclusive, time-sensitive Nike campaign."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The campaign uses a mobile phone to create an interactive and urgent experience, leveraging the device's personal nature."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever SMS interaction mimics real-time game, blending tech and sport."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever SMS narrative turns phone into branded game interface."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever SMS interaction mimics real-time brand engagement with humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Nike: Communication Disruption",
+   "why_it_won": "Clever use of mobile interface to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of text and imagery to convey a message."
+  }
+ }
+}

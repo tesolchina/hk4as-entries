@@ -1,0 +1,148 @@
+{
+ "id": "288",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Conrad International ",
+ "title": "Chicken",
+ "md5": "a18fd4adb845f3317b6f1d4bb83808df",
+ "px": 582,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/096.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:09:39",
+ "A": {
+  "px_w": 582,
+  "px_h": 813,
+  "aspect": 0.716,
+  "white_share": 0.254,
+  "dark_share": 0.001,
+  "saturation": 0.204,
+  "edge_density": 0.098,
+  "text_area": 0.428,
+  "h_seams": 3,
+  "v_seams": 6,
+  "dominant": "#F4DCC3"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 15,
+  "ocr_zh": 0,
+  "ocr_latin": 14,
+  "zh_share": 0.0,
+  "headline_h": 0.0305,
+  "median_h": 0.0147,
+  "type_ratio": 2.07,
+  "text_coverage": 0.003,
+  "ocr_text": "。 CONRAD HONC AONG",
+  "blocks": [
+   {
+    "t": "。",
+    "h": 0.03052325820922852,
+    "x": 0.13995942829453786,
+    "y": 0.11191860375875784,
+    "w": 0.01825558539875391
+   },
+   {
+    "t": "CONRAD",
+    "h": 0.014720930099487273,
+    "x": 0.8235294096169593,
+    "y": 0.05650000003589073,
+    "w": 0.11967546047445121
+   },
+   {
+    "t": "HONC AONG",
+    "h": 0.008720930099487378,
+    "x": 0.8417849889057422,
+    "y": 0.049418604863047055,
+    "w": 0.0770791069755341
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a traditional Chinese New Year greeting card style with a playful chicken toy, effectively blending tradition with a modern touch."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "A traditional and auspicious design for Chinese New Year, effectively using cultural symbols and warm wishes."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The rooster object is a clever personification, wishing prosperity and good fortune for the new year."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun merges rooster with luxury hotel branding for Lunar New Year."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "雞啄唔斷的祝福",
+   "why_it_won": "Clever visual pun merges tradition with modern luxury branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merges chicken and phone, blending tradition with modernity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey festive spirit."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "祝大家雞年快樂",
+   "why_it_won": "Creative use of imagery to convey festive spirit."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique design celebrating the Lunar New Year."
+  }
+ }
+}

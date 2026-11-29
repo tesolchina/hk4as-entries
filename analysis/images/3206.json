@@ -1,0 +1,211 @@
+{
+ "id": "3206",
+ "year": 2014,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "McCann Worldgroup",
+ "advertiser": "HMV Marketing Limited",
+ "title": "Egg Music Posters",
+ "md5": "2bdcc7158cb3d142ec523935d44e568a",
+ "px": 1980,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/C-42-0338_1__MUSIC%20Reborn_POSTERS.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:25:23",
+ "A": {
+  "px_w": 1980,
+  "px_h": 1400,
+  "aspect": 1.414,
+  "white_share": 0.007,
+  "dark_share": 0.627,
+  "saturation": 0.177,
+  "edge_density": 0.087,
+  "text_area": 0.271,
+  "h_seams": 1,
+  "v_seams": 6,
+  "dominant": "#5C4E4C"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 686,
+  "ocr_zh": 0,
+  "ocr_latin": 669,
+  "zh_share": 0.0,
+  "headline_h": 0.0619,
+  "median_h": 0.0168,
+  "type_ratio": 3.69,
+  "text_coverage": 0.085,
+  "ocr_text": "MUSIC REBORN EGG MUSIC POSTERS Music used to be something you felt, something you smelled, and something you saw. But ever since the cloud, music has become just a file to listen to. The days of real music sensations died when HMV died. Now they've both been reborn. HMV is being reborn in Hong Kong as HMVideal, bringing the real music back with it. We took a simple touch technology and applied it to our egg music posters, which were a smash on the street, in store， and even more popular in the MTR, when we let commuters get their hands on them, transforming their dailly travels from humdrum to bass and drum. MTR JAMMING STUDIO IN-STORE GUERRILLA drum kit piano CONSUMERS PLAYING POSTERS PLACED IN STORE vocal LOCAL BANDS PERFORMING ON THE STREETS bass Saxophone guitar violin turntable drum kit tom BJEUS hmv ideal floortom",
+  "blocks": [
+   {
+    "t": "drum kit",
+    "h": 0.06190232812430929,
+    "x": 0.6364699028474893,
+    "y": 0.8242849755923425,
+    "w": 0.21833926391601566
+   },
+   {
+    "t": "EGG MUSIC POSTERS",
+    "h": 0.04956013411072735,
+    "x": 0.06686046230071316,
+    "y": 0.8952772079566876,
+    "w": 0.4244186096191406
+   },
+   {
+    "t": "floortom",
+    "h": 0.04147483739353819,
+    "x": 0.8989116573880314,
+    "y": 0.3909668945474686,
+    "w": 0.011769709587097221
+   },
+   {
+    "t": "ideal",
+    "h": 0.03327434167497734,
+    "x": 0.7284883726087399,
+    "y": 0.059132849815095256,
+    "w": 0.03343023300170889
+   },
+   {
+    "t": "BJEUS",
+    "h": 0.032741050234609825,
+    "x": 0.6077152732752913,
+    "y": 0.26823183843101683,
+    "w": 0.020447046279907233
+   },
+   {
+    "t": "hmv",
+    "h": 0.029075626605302274,
+    "x": 0.7223837202002237,
+    "y": 0.09618104635166036,
+    "w": 0.04360465240478517
+   },
+   {
+    "t": "guitar",
+    "h": 0.023496263603847156,
+    "x": 0.17517750731781967,
+    "y": 0.2127526037398919,
+    "w": 0.042022533416748054
+   },
+   {
+    "t": "MUSIC REBORN",
+    "h": 0.02085626580590405,
+    "x": 0.06831395483600619,
+    "y": 0.9466119094169306,
+    "w": 0.12354650878906251
+   },
+   {
+    "t": "drum kit",
+    "h": 0.019871696893025592,
+    "x": 0.047852662213754865,
+    "y": 0.4510497778643524,
+    "w": 0.05545746612548828
+   },
+   {
+    "t": "Saxophone",
+    "h": 0.018816876445160613,
+    "x": 0.04067507432572847,
+    "y": 0.2154375578244676,
+    "w": 0.0683591537475586
+   },
+   {
+    "t": "piano",
+    "h": 0.018551649770777168,
+    "x": 0.1773255819604634,
+    "y": 0.4517453802444098,
+    "w": 0.03633720779418945
+   },
+   {
+    "t": "bass",
+    "h": 0.018551649770777168,
+    "x": 0.4229651162323353,
+    "y": 0.4517453802444098,
+    "w": 0.03197674369812009
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses eggs as musical instruments, engaging commuters and bringing music back to life."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "EGG MUSIC POSTERS",
+   "why_it_won": "Cleverly uses a common object to represent musical instruments, engaging the audience with interactive technology."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses eggs as musical instruments, engaging commuters and bringing music back to life in a fun, interactive way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative egg-shaped interactive music posters revived tactile music experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "EGG MUSIC POSTERS",
+   "why_it_won": "Turned egg posters into playable instruments, blending art, tech, and music in public spaces."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative egg-shaped posters turn public spaces into interactive music studios."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative engagement with music through interactive posters."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Music Reborn: Egg Music Posters",
+   "why_it_won": "Creative engagement with music through interactive design."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of music through interactive posters."
+  }
+ }
+}

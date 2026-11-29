@@ -1,0 +1,162 @@
+{
+ "id": "1439",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nestle Hong Kong Limited",
+ "title": "Roof/Harbour/Classroom",
+ "md5": "6d51e6822bad1c42519c5ac3b41e1228",
+ "px": 1155,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/108.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:32:40",
+ "A": {
+  "px_w": 1155,
+  "px_h": 700,
+  "aspect": 1.65,
+  "white_share": 0.208,
+  "dark_share": 0.001,
+  "saturation": 0.144,
+  "edge_density": 0.128,
+  "text_area": 0.512,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#B6AEA3"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 82,
+  "ocr_zh": 41,
+  "ocr_latin": 29,
+  "zh_share": 0.586,
+  "headline_h": 0.0241,
+  "median_h": 0.0216,
+  "type_ratio": 1.11,
+  "text_coverage": 0.017,
+  "ocr_text": "VO：雀樂堡歐Lam Lam用雪條 SFX：啪「 VO：之前硬礴崩，之後條條fing，不過唔好亂咁fing呀！ 男：哎吔！ VO：全新黑加侖子味，雀巢堡獸Lam Lam別雪條！",
+  "blocks": [
+   {
+    "t": "VO：之前硬礴崩，之後條條fing，不過唔好亂咁fing呀！",
+    "h": 0.024099532527105283,
+    "x": 0.6744186109655019,
+    "y": 0.5346534653132865,
+    "w": 0.2747092895507812
+   },
+   {
+    "t": "VO：全新黑加侖子味，雀巢堡獸Lam Lam別雪條！",
+    "h": 0.021707386860359668,
+    "x": 0.6729651161582376,
+    "y": 0.033573141369612314,
+    "w": 0.25
+   },
+   {
+    "t": "VO：雀樂堡歐Lam Lam用雪條",
+    "h": 0.021642092430945614,
+    "x": 0.0116279076130821,
+    "y": 0.5443645082734618,
+    "w": 0.15552325439453124
+   },
+   {
+    "t": "男：哎吔！",
+    "h": 0.02160396512978935,
+    "x": 0.3428615816604467,
+    "y": 0.03741778441476429,
+    "w": 0.04978268814086917
+   },
+   {
+    "t": "SFX：啪「",
+    "h": 0.01980198019801982,
+    "x": 0.01162790774685172,
+    "y": 0.04042904258804536,
+    "w": 0.04796511459350586
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The storyboard effectively uses exaggerated character reactions and visual puns to convey the product's impact."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "雀巢怪獸Lam Lam脷雪條",
+   "why_it_won": "Engaging storyboard uses humor and exaggeration to introduce a new ice cream flavor."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The storyboard uses exaggerated illustrations and a humorous tone to depict the ice cream's effect, creating a memorable and engaging ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty visual puns and exaggerated school chaos boost snack appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual puns + classroom chaos make snack ads unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humor + absurdity in classroom chaos wins viewer engagement."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to engage the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "New Lam Lam Snack: Fun and Healthy!",
+   "why_it_won": "Creative visuals engaging the target audience effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual storytelling and humor."
+  }
+ }
+}

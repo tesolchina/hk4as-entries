@@ -1,0 +1,162 @@
+{
+ "id": "735",
+ "year": 1997,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Flamingo",
+ "md5": "daf2744d535c71e2f8d672afe50cec05",
+ "px": 690,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/138.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:40:17",
+ "A": {
+  "px_w": 690,
+  "px_h": 415,
+  "aspect": 1.663,
+  "white_share": 0.243,
+  "dark_share": 0.171,
+  "saturation": 0.356,
+  "edge_density": 0.056,
+  "text_area": 0.189,
+  "h_seams": 6,
+  "v_seams": 14,
+  "dominant": "#B17F6C"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 24,
+  "ocr_zh": 21,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.076,
+  "median_h": 0.0731,
+  "type_ratio": 1.04,
+  "text_coverage": 0.069,
+  "ocr_text": "回應您需求， 地鐵月台 已增添座椅， 讓您 隨時唞一唞。",
+  "blocks": [
+   {
+    "t": "已增添座椅，",
+    "h": 0.07602909361066523,
+    "x": 0.7016291244601235,
+    "y": 0.47937336068278635,
+    "w": 0.23825483703613282
+   },
+   {
+    "t": "隨時唞一唞。",
+    "h": 0.07472166166130989,
+    "x": 0.7016536790814193,
+    "y": 0.26996882742318584,
+    "w": 0.23956192016601563
+   },
+   {
+    "t": "回應您需求，",
+    "h": 0.07307585463944377,
+    "x": 0.7015329986514958,
+    "y": 0.6884984108843587,
+    "w": 0.23836021423339837
+   },
+   {
+    "t": "地鐵月台",
+    "h": 0.0635650780752377,
+    "x": 0.7310530352206192,
+    "y": 0.5889904094408265,
+    "w": 0.1672543945312499
+   },
+   {
+    "t": "讓您",
+    "h": 0.06038647364459293,
+    "x": 0.7718023242782015,
+    "y": 0.38164251204943,
+    "w": 0.08720930480957023
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the flamingo's stance highlights the need for seating, cleverly promoting the new subway platform benches."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "回應您需求, 地鐵月台已增添座椅, 讓您隨時啦一啦。",
+   "why_it_won": "Clever visual pun using a flamingo's stance to represent the need for seating, effectively communicating the message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the flamingo's leg mimicking a person resting is clever and effectively communicates the message of added seating."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Flamingo’s pose mimics crowded metro, witty visual pun on seating."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "回應您需求，地鐵月台已增添座椅，讓您隨時咁一啲。",
+   "why_it_won": "Flamingo’s pose mimics waiting posture; ironic text mocks sparse seating."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Flamingo’s pose mimics seat, blending nature and transit humorously."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Flamingo-inspired seating for your comfort",
+   "why_it_won": "Creative use of imagery to convey comfort."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a message."
+  }
+ }
+}

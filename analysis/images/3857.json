@@ -1,0 +1,148 @@
+{
+ "id": "3857",
+ "year": 2021,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Volkswagen",
+ "title": "Abandoned Stations",
+ "md5": "33fff260b91dfb35af4ebce763aec00f",
+ "px": 4796,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/H-71-0138_1__Abandoned%20Stations%20-%20Design%20Entry%20Board.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:43:22",
+ "A": {
+  "px_w": 4796,
+  "px_h": 3392,
+  "aspect": 1.414,
+  "white_share": 0.437,
+  "dark_share": 0.006,
+  "saturation": 0.131,
+  "edge_density": 0.062,
+  "text_area": 0.243,
+  "h_seams": 11,
+  "v_seams": 1,
+  "dominant": "#CBCEC9"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 90,
+  "ocr_zh": 0,
+  "ocr_latin": 83,
+  "zh_share": 0.0,
+  "headline_h": 0.0361,
+  "median_h": 0.0264,
+  "type_ratio": 1.37,
+  "text_coverage": 0.018,
+  "ocr_text": "Snol The all-electric ID. range is here Abandoned Stations. Volkswagen's all-electric ID. range is here.",
+  "blocks": [
+   {
+    "t": "Snol",
+    "h": 0.036135570531473205,
+    "x": 0.20713538107303497,
+    "y": 0.6641886514250419,
+    "w": 0.07083282773456873
+   },
+   {
+    "t": "Abandoned Stations. Volkswagen's all-electric ID. range is here.",
+    "h": 0.02637574248026331,
+    "x": 0.030465170484356284,
+    "y": 0.04101960508721125,
+    "w": 0.4681516980367994
+   },
+   {
+    "t": "The all-electric ID. range is here",
+    "h": 0.016483262745561666,
+    "x": 0.04796511853353579,
+    "y": 0.35728952820463244,
+    "w": 0.16569767301044766
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses abandoned gas stations to symbolize the shift to electric vehicles, highlighting the obsolescence of old technology."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "The all-electric ID. range is here",
+   "why_it_won": "Cleverly uses the obsolescence of gas stations to highlight the future of electric vehicles."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The campaign cleverly uses abandoned gas stations to symbolize the shift to electric vehicles, highlighting the obsolescence of old technology."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Abandoned gas stations ironically announce electric cars' arrival."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "The all-electric ID. range is here",
+   "why_it_won": "Irony of dead gas stations announcing electric future wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Juxtaposes decayed gas stations with EV message, clever irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of abandoned gas stations highlights electric vehicle transition."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Abandoned Stations",
+   "why_it_won": "Strong visual metaphor for transition to electric vehicles."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of abandoned places with a modern twist."
+  }
+ }
+}

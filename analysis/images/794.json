@@ -1,0 +1,155 @@
+{
+ "id": "794",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "DHL Worldwide ",
+ "title": "Speaker",
+ "md5": "beb638fa37e2fb56715481f735311667",
+ "px": 1826,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/008.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:42:38",
+ "A": {
+  "px_w": 1826,
+  "px_h": 1173,
+  "aspect": 1.557,
+  "white_share": 0.17,
+  "dark_share": 0.191,
+  "saturation": 0.225,
+  "edge_density": 0.169,
+  "text_area": 0.534,
+  "h_seams": 0,
+  "v_seams": 1,
+  "dominant": "#78796D"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 257,
+  "ocr_zh": 0,
+  "ocr_latin": 247,
+  "zh_share": 0.0,
+  "headline_h": 0.025,
+  "median_h": 0.0138,
+  "type_ratio": 1.81,
+  "text_coverage": 0.027,
+  "ocr_text": "Aerstan the tme ind eTwr put into cach shpmen. and we Enuw how much dependy npnn frtiens po mm or rorldwne souremg: and fumteo Box. fo make mr-fresght casy +mrotarons Tha will cnatir You to detiver \" WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE？、 The world's leadina air ex",
+  "blocks": [
+   {
+    "t": "WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE？、",
+    "h": 0.024999647497016775,
+    "x": 0.05668605424088417,
+    "y": 0.020249221610252666,
+    "w": 0.6482557983398438
+   },
+   {
+    "t": "Aerstan the tme ind eTwr put into cach shpmen. and we Enuw how much dependy npnn frtiens po mm",
+    "h": 0.01587782099239554,
+    "x": 0.3240952464926684,
+    "y": 0.9613550241584324,
+    "w": 0.3518151245117187
+   },
+   {
+    "t": "or rorldwne souremg: and fumteo Box. fo make mr-fresght casy +mrotarons Tha will cnatir You to detiver \"",
+    "h": 0.011682242990654124,
+    "x": 0.324127900512452,
+    "y": 0.9454828660713448,
+    "w": 0.3502907104492188
+   },
+   {
+    "t": "The world's leadina air ex",
+    "h": 0.01131221735588861,
+    "x": 0.8095930237932598,
+    "y": 0.02941176464617179,
+    "w": 0.0930232543945313
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual metaphor of people as components of a complex sound system effectively conveys the effort DHL puts into logistics."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE?",
+   "why_it_won": "Cleverly uses visual exaggeration to emphasize the value of the product being shipped, reinforcing the brand's premium service."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of people as components of a giant sound system effectively conveys the complexity and value of their work."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual metaphor of scale and care wins trust in logistics."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE?",
+   "why_it_won": "Visual scale exaggerates DHL’s global reach; human presence adds trust and scale."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Shows scale of logistics with human teamwork, reinforcing DHL’s reliability and global reach."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual representation of teamwork and reliability."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE?",
+   "why_it_won": "Strong visual representation of reliability and teamwork."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of logistics and teamwork."
+  }
+ }
+}

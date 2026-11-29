@@ -1,0 +1,155 @@
+{
+ "id": "4211",
+ "year": 2024,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Leo Burnett Hong Kong",
+ "advertiser": "Cathay",
+ "title": "Asia Miles 25th Anniversary - Unlocking possibilities",
+ "md5": "a62eaf78a9f74cc72cb12aabb11fa5e8",
+ "px": 5897,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2024/M-203-0322_2__bAML240114%20AM25_KV_EN.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:57:54",
+ "A": {
+  "px_w": 5897,
+  "px_h": 3061,
+  "aspect": 1.926,
+  "white_share": 0.427,
+  "dark_share": 0.14,
+  "saturation": 0.215,
+  "edge_density": 0.066,
+  "text_area": 0.261,
+  "h_seams": 3,
+  "v_seams": 4,
+  "dominant": "#A0918A"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 46,
+  "ocr_zh": 0,
+  "ocr_latin": 41,
+  "zh_share": 0.0,
+  "headline_h": 0.1845,
+  "median_h": 0.062,
+  "type_ratio": 2.98,
+  "text_coverage": 0.09,
+  "ocr_text": "25 %oNorA Possibilities Unlocked& ASIA MILES > CATHAY",
+  "blocks": [
+   {
+    "t": "25 %oNorA",
+    "h": 0.18449093619185397,
+    "x": 0.18895348465559497,
+    "y": 0.40210123914302,
+    "w": 0.29651163494776167
+   },
+   {
+    "t": "Possibilities Unlocked&",
+    "h": 0.0847197772210968,
+    "x": 0.5707146112647244,
+    "y": 0.4499941939859724,
+    "w": 0.3250756642175099
+   },
+   {
+    "t": "ASIA MILES",
+    "h": 0.039266220136494945,
+    "x": 0.7834302360058575,
+    "y": 0.07821229067647684,
+    "w": 0.14098836505223833
+   },
+   {
+    "t": "> CATHAY",
+    "h": 0.03834134004405254,
+    "x": 0.8710835982279616,
+    "y": 0.03025526471721418,
+    "w": 0.06578247887747624
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a triptych to convey the emotional journey and benefits of the brand over 25 years."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "25 Years of A Possibilities Unlocked",
+   "why_it_won": "Effectively uses a triptych to convey emotional connections and aspirational travel experiences over time."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a triptych to show different life moments, connecting them to the brand's 25-year journey and future possibilities."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotionally resonant triptych celebrating loyalty and human connection through travel."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "25 Years of A Possibilities Unlocked",
+   "why_it_won": "Emotional storytelling across cultures, seamless brand integration, elegant typography."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrates emotional milestones through travel, connecting personal stories with brand legacy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Celebrates connections and experiences over 25 years."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "25 Years of Possibilities Unlocked",
+   "why_it_won": "Celebrates emotional connections and travel experiences."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Celebrating 25 years of possibilities and connections."
+  }
+ }
+}

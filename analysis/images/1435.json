@@ -1,0 +1,148 @@
+{
+ "id": "1435",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Coca Cola China ",
+ "title": "Super Lemon",
+ "md5": "879a7d8ff3ca1d03f753079f660e1c13",
+ "px": 2334,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/105.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:32:23",
+ "A": {
+  "px_w": 2334,
+  "px_h": 1422,
+  "aspect": 1.641,
+  "white_share": 0.299,
+  "dark_share": 0.162,
+  "saturation": 0.294,
+  "edge_density": 0.054,
+  "text_area": 0.197,
+  "h_seams": 2,
+  "v_seams": 4,
+  "dominant": "#B6AE83"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 30,
+  "ocr_zh": 7,
+  "ocr_latin": 21,
+  "zh_share": 0.25,
+  "headline_h": 0.0312,
+  "median_h": 0.0193,
+  "type_ratio": 1.62,
+  "text_coverage": 0.005,
+  "ocr_text": "易就。 SUPER：激檸 Sprite Super Lemon渴就喝",
+  "blocks": [
+   {
+    "t": "易就。",
+    "h": 0.03123269168301135,
+    "x": 0.723837209836415,
+    "y": 0.3126491649846239,
+    "w": 0.04651162638660167
+   },
+   {
+    "t": "SUPER：激檸",
+    "h": 0.019282734008445712,
+    "x": 0.662790698285913,
+    "y": 0.049929676585528604,
+    "w": 0.06686046374794141
+   },
+   {
+    "t": "Sprite Super Lemon渴就喝",
+    "h": 0.019093078903005045,
+    "x": 0.7107558167097382,
+    "y": 0.023866348463446485,
+    "w": 0.13953487915980478
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a series of intense, almost distressed human images to create a strong contrast with the refreshing product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "SUPER: 激檸 Sprite Super Lemon渴就喝",
+   "why_it_won": "The ad uses a series of intense, almost painful, human moments to create a strong contrast with the refreshing product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a series of dramatic, almost distressed, human images to create a sense of urgency and relief, which the Sprite bottle then provides."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic human struggle contrasts with refreshing Sprite payoff."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Sprite Super Lemon 渴就喝",
+   "why_it_won": "Visceral thirst imagery + product payoff creates urgent, memorable desire."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional buildup contrasts with product payoff, driving thirst relief."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures intense emotions, highlighting the product's refreshing nature."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Sprite Super Lemon",
+   "why_it_won": "Strong emotional impact through visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures complex emotions through visual storytelling."
+  }
+ }
+}

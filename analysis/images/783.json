@@ -1,0 +1,162 @@
+{
+ "id": "783",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Grand Kam Fan / Kam Fan",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Just Gold",
+ "title": "Injection",
+ "md5": "7648c8f049c061bc6070159818884d4b",
+ "px": 1212,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/001.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:42:20",
+ "A": {
+  "px_w": 1212,
+  "px_h": 1721,
+  "aspect": 0.704,
+  "white_share": 0.356,
+  "dark_share": 0.406,
+  "saturation": 0.167,
+  "edge_density": 0.063,
+  "text_area": 0.234,
+  "h_seams": 10,
+  "v_seams": 2,
+  "dominant": "#727779"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 86,
+  "ocr_zh": 35,
+  "ocr_latin": 27,
+  "zh_share": 0.565,
+  "headline_h": 0.019,
+  "median_h": 0.0183,
+  "type_ratio": 1.04,
+  "text_coverage": 0.025,
+  "ocr_text": "2.Super：最痛的一次！？ 3.FVO1女主角：呀！（叫聲） FVO2：噤住佢啦，咁大個人都怕打針嘅？！ 5.Super：最率真。 6.FVO：真的女人真的首飾 Just Gold",
+  "blocks": [
+   {
+    "t": "6.FVO：真的女人真的首飾 Just Gold",
+    "h": 0.019013375282287637,
+    "x": 0.5008845150425418,
+    "y": 0.03596055945967258,
+    "w": 0.35286155613985926
+   },
+   {
+    "t": "5.Super：最率真。",
+    "h": 0.018983634948730455,
+    "x": 0.003930380498313684,
+    "y": 0.03560849643759223,
+    "w": 0.16541832143610175
+   },
+   {
+    "t": "2.Super：最痛的一次！？",
+    "h": 0.018311683654785194,
+    "x": 0.5007670061263599,
+    "y": 0.722898942233983,
+    "w": 0.22316676920110523
+   },
+   {
+    "t": "FVO2：噤住佢啦，咁大個人都怕打針嘅？！",
+    "h": 0.017593023300170874,
+    "x": 0.02268040809282197,
+    "y": 0.3544999998285866,
+    "w": 0.37731959603049536
+   },
+   {
+    "t": "3.FVO1女主角：呀！（叫聲）",
+    "h": 0.016186046123504605,
+    "x": 0.00618557041523481,
+    "y": 0.38081395362115666,
+    "w": 0.2474226734854958
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses relatable, everyday scenarios to highlight the authenticity and appeal of the product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "真的女人 真的首飾 Just Gold",
+   "why_it_won": "The campaign effectively uses a narrative sequence to convey authenticity and emotional depth, culminating in the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of candid photos captures raw emotions, culminating in a powerful, authentic message about real women and real gold."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling turns fear into luxury with sharp irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "最痛的一次！？",
+   "why_it_won": "Turns fear of needles into luxury jewelry with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional contrast between fear and luxury jewelry payoff."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures complex emotions in a relatable context."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "最痛的第一次！？",
+   "why_it_won": "Strong emotional resonance and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Explores complex emotions in a relatable setting."
+  }
+ }
+}

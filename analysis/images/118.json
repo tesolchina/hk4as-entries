@@ -1,0 +1,211 @@
+{
+ "id": "118",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Taxi Meter",
+ "md5": "3a672a44880d2bb4faa01581f5707d53",
+ "px": 492,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/075c.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:50:32",
+ "A": {
+  "px_w": 492,
+  "px_h": 1368,
+  "aspect": 0.36,
+  "white_share": 0.853,
+  "dark_share": 0.087,
+  "saturation": 0.06,
+  "edge_density": 0.062,
+  "text_area": 0.202,
+  "h_seams": 33,
+  "v_seams": 12,
+  "dominant": "#E1E0DF"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 322,
+  "ocr_zh": 0,
+  "ocr_latin": 318,
+  "zh_share": 0.0,
+  "headline_h": 0.0243,
+  "median_h": 0.0201,
+  "type_ratio": 1.21,
+  "text_coverage": 0.198,
+  "ocr_text": "BRONZE Advertiser MASS TRANSIT RAILWAY CORPORATION Product/Sereice UNDERGROUND RAILWAY Entry Title TAXI METER Agency J. WALTER THOMPSON HK LTD Creative Director GARY CHUI/STANLEY WONG Writer GARY CHUI Art Director STANLEY WONG Client Service BENJAMIN NG/TOM KAO Agency Producer SODY KO Production House MOVIOLA Director MAISY CHOI Cameraman RICHARD WONG Editor CHAN CHUN YAT",
+  "blocks": [
+   {
+    "t": "Agency Producer",
+    "h": 0.0243406009674072,
+    "x": 0.3139125052194261,
+    "y": 0.2530913274437969,
+    "w": 0.3358846664428711
+   },
+   {
+    "t": "Production House",
+    "h": 0.023255813598632824,
+    "x": 0.30241935429527794,
+    "y": 0.2049418606716139,
+    "w": 0.3548387103610568
+   },
+   {
+    "t": "Client Service",
+    "h": 0.023064990997314405,
+    "x": 0.34160149414938606,
+    "y": 0.3052799093851154,
+    "w": 0.2806762059529622
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.02282209205627439,
+    "x": 0.3134532924529856,
+    "y": 0.4556712328851552,
+    "w": 0.3447489420572917
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.022713562011718702,
+    "x": 0.3746601775253682,
+    "y": 0.5562304283255699,
+    "w": 0.22245383792453344
+   },
+   {
+    "t": "J. WALTER THOMPSON HK LTD",
+    "h": 0.02187279129028319,
+    "x": 0.12475525015556473,
+    "y": 0.4868390592404537,
+    "w": 0.71016845703125
+   },
+   {
+    "t": "MOVIOLA",
+    "h": 0.021708580017089862,
+    "x": 0.3624199466799837,
+    "y": 0.18510389501369195,
+    "w": 0.23883874681260853
+   },
+   {
+    "t": "Agency",
+    "h": 0.020658285140991217,
+    "x": 0.40638329938168816,
+    "y": 0.5064174421562077,
+    "w": 0.15516655180189343
+   },
+   {
+    "t": "Cameraman",
+    "h": 0.02052315139770511,
+    "x": 0.3539947009823699,
+    "y": 0.10560768135725729,
+    "w": 0.2518689897325304
+   },
+   {
+    "t": "GARY CHUI/STANLEY WONG",
+    "h": 0.020500000000000074,
+    "x": 0.15322581100547056,
+    "y": 0.43750000016365787,
+    "w": 0.6572580549452038
+   },
+   {
+    "t": "Director",
+    "h": 0.020499999999999963,
+    "x": 0.3951612884809223,
+    "y": 0.15549999972717243,
+    "w": 0.16935484144422747
+   },
+   {
+    "t": "BENJAMIN NG/TOM KAO",
+    "h": 0.020348836898803735,
+    "x": 0.201612893353843,
+    "y": 0.2863372094715124,
+    "w": 0.560483890109592
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear presentation of award details with a bronze medal graphic."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It provides credits for an ad titled 'Taxi Meter'."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The bronze medal is a clear and direct representation of the award received, making the entry immediately understandable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun merging taxi meter and MTR coin."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object focus, strong conceptual link to taxi meter."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun: taxi meter as bronze coin, mocking fare hikes."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of urban transport."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Taxi Meter",
+   "why_it_won": "Effective visual representation of the service."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a message."
+  }
+ }
+}

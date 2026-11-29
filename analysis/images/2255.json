@@ -1,0 +1,211 @@
+{
+ "id": "2255",
+ "year": 2015,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Hong Kong",
+ "advertiser": "GoGo Van",
+ "title": "GoGo Free-niture",
+ "md5": "8510ba2bb2be9cb4790b81453976cf73",
+ "px": 4950,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2015/A-4A-0103_2__GoGo%20Free-niture.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:27:46",
+ "A": {
+  "px_w": 4950,
+  "px_h": 3500,
+  "aspect": 1.414,
+  "white_share": 0.167,
+  "dark_share": 0.027,
+  "saturation": 0.242,
+  "edge_density": 0.132,
+  "text_area": 0.512,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#AEBDC3"
+ },
+ "B": {
+  "ocr_blocks": 63,
+  "ocr_chars": 1424,
+  "ocr_zh": 0,
+  "ocr_latin": 1361,
+  "zh_share": 0.0,
+  "headline_h": 0.1191,
+  "median_h": 0.0145,
+  "type_ratio": 8.19,
+  "text_coverage": 0.17,
+  "ocr_text": "BYE BYE FURNITURE TAKE PHOTO AND UPLOAD 2 •TAG LOCATION FURNITURE ON SHELF BYE BYE FURNITURE！ GOGO FREE•NITURE AN IDEA THAT TURNS A LOGISTICS COMPANY INTO A FREE FURNITURE STORE THAT GENERATED BUSINESS GROWTH PROBLEM For 5 consecutive years Hong Kong has been the most expensive city to buy property in. Currently many people- around 327,000 - can only rent their homes, and are forced to move frequently. Moving houses is an expensive affair because： 1） Disposing furniture requires a disposal fee. 2） New furniture is needed for your new place. GoGo Van, a logistics company based in HK wanted to be the bridge for those disposing and buying new furniture - essentially becoming their go to choice for delivery. SOLUTION GoGo Free-niture is the unique concept, which collects old furniture for $0 disposal fee, and gives it away priced at $0 as welL, the person only has to pay for the delivery. When someone needs to dispose furniture， they simply go to our website, and upload its pictures and tag the tocation- now, the furniture is on our virtual shelf. People interested in owning the furniture go to our website and select what they want and enter their location. We calculate the delivery ch",
+  "blocks": [
+   {
+    "t": "YAN",
+    "h": 0.11909650719684106,
+    "x": 0.3343023223410734,
+    "y": 0.10677618177766846,
+    "w": 0.19186047145298546
+   },
+   {
+    "t": "GOGO",
+    "h": 0.057026974114930296,
+    "x": 0.22348910799136923,
+    "y": 0.8510874382468251,
+    "w": 0.16053151327466209
+   },
+   {
+    "t": "GOGO",
+    "h": 0.03946907824587187,
+    "x": 0.33425949348460693,
+    "y": 0.2379656665441413,
+    "w": 0.10328333718436106
+   },
+   {
+    "t": "FREE•NITURE",
+    "h": 0.028824470487918252,
+    "x": 0.22529070076114152,
+    "y": 0.8172484603647665,
+    "w": 0.15261627378917877
+   },
+   {
+    "t": "TAKE PHOTO AND UPLOAD",
+    "h": 0.026439578469638847,
+    "x": 0.08279371760905103,
+    "y": 0.5355863063072793,
+    "w": 0.0961563095213875
+   },
+   {
+    "t": "AN IDEA THAT TURNS A LOGISTICS COMPANY",
+    "h": 0.022791023842917202,
+    "x": 0.3982558185210044,
+    "y": 0.8828892002281319,
+    "w": 0.3459302205888051
+   },
+   {
+    "t": "FURNITURE",
+    "h": 0.022587269252012043,
+    "x": 0.8284883736057367,
+    "y": 0.7002053386987716,
+    "w": 0.09156976427350727
+   },
+   {
+    "t": "FURNITURE",
+    "h": 0.022587269252011932,
+    "x": 0.08575581546499056,
+    "y": 0.700205338698463,
+    "w": 0.09156976427350724
+   },
+   {
+    "t": "HELLO",
+    "h": 0.0225255452566695,
+    "x": 0.8471967494230569,
+    "y": 0.7238501644136501,
+    "w": 0.052699524258810415
+   },
+   {
+    "t": "INTO A FREE FURNITURE STORE THAT GENERATED",
+    "h": 0.020706677002124252,
+    "x": 0.4026162758293054,
+    "y": 0.8499298735488254,
+    "w": 0.3793604714529855
+   },
+   {
+    "t": "BYE BYE",
+    "h": 0.020687237026647987,
+    "x": 0.09738372252974455,
+    "y": 0.7247545579732195,
+    "w": 0.06540697339981323
+   },
+   {
+    "t": "BUSINESS GROWTH",
+    "h": 0.0205338813813839,
+    "x": 0.402616282693505,
+    "y": 0.8172484597302526,
+    "w": 0.15116278330485022
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear demonstration of a novel service solving a common problem, leading to business growth."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "AN IDEA THAT TURNS A LOGISTICS COMPANY INTO A FREE FURNITURE STORE THAT GENERATED BUSINESS GROWTH",
+   "why_it_won": "Clear visual explanation of a novel service, demonstrating problem, solution, and business growth effectively."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The board clearly explains a problem, solution, and result with a visual flow. The design is clean and easy to follow."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns logistics into free furniture, driving growth via smart circular economy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "GOGO FREE-NITURE",
+   "why_it_won": "Clear, functional design that turns logistics into social good with zero-cost furniture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun with Snickers bars as mustaches, engaging user-generated content."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative solution addressing urban furniture disposal and need."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "GOGO Free-Niture: A New Way to Move",
+   "why_it_won": "Innovative solution addressing a common problem."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative solution for furniture disposal and acquisition."
+  }
+ }
+}

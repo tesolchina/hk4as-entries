@@ -1,0 +1,148 @@
+{
+ "id": "434",
+ "year": 1994,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Guinness ",
+ "title": "Dilemma",
+ "md5": "9ef2b0df25d5cac9a447dde3827bb4ea",
+ "px": 1338,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/059.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:17:21",
+ "A": {
+  "px_w": 1338,
+  "px_h": 3239,
+  "aspect": 0.413,
+  "white_share": 0.613,
+  "dark_share": 0.11,
+  "saturation": 0.105,
+  "edge_density": 0.019,
+  "text_area": 0.071,
+  "h_seams": 74,
+  "v_seams": 23,
+  "dominant": "#C4BEBC"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 64,
+  "ocr_zh": 0,
+  "ocr_latin": 58,
+  "zh_share": 0.0,
+  "headline_h": 0.0272,
+  "median_h": 0.0102,
+  "type_ratio": 2.66,
+  "text_coverage": 0.016,
+  "ocr_text": "MVO : There's only one choice. End super : Guinness. Word of wisdom. GUINNESS",
+  "blocks": [
+   {
+    "t": "GUINNESS",
+    "h": 0.027247804476891013,
+    "x": 0.11243203648773728,
+    "y": 0.04015516813278375,
+    "w": 0.3349950816064673
+   },
+   {
+    "t": "End super : Guinness. Word of wisdom.",
+    "h": 0.010249784257676975,
+    "x": 0.5985915444492257,
+    "y": 0.8037037038594368,
+    "w": 0.3732394459358067
+   },
+   {
+    "t": "MVO : There's only one choice.",
+    "h": 0.010210306850480522,
+    "x": 0.5985915467499686,
+    "y": 0.8154069770149023,
+    "w": 0.2922535256241825
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a narrative sequence to build anticipation and position Guinness as the ultimate, sophisticated choice."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "There's only one choice. Guinness. Word of wisdom.",
+   "why_it_won": "Effectively positions Guinness as the sophisticated choice for discerning individuals in social settings."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "It effectively links Guinness with sophistication and wise choices through social imagery and direct messaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elevates brand via elite social ritual and subtle authority cues."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Guinness. Word of wisdom.",
+   "why_it_won": "Elevates brand through cinematic elegance and cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant social scene subtly sells Guinness as elite choice."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captivating storytelling through visual narrative."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "There's only one choice.",
+   "why_it_won": "Strong visual storytelling and brand alignment."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Conveys deep emotional connection and care for the terminally ill."
+  }
+ }
+}

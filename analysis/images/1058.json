@@ -1,0 +1,204 @@
+{
+ "id": "1058",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "D'Arcy Masius Benton & Bowles (Hong Kong)",
+ "advertiser": "Government Info Services Dept.",
+ "title": "Thank You",
+ "md5": "80f470cceef09538c539296b43c28f3d",
+ "px": 889,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/080.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:02:21",
+ "A": {
+  "px_w": 889,
+  "px_h": 1507,
+  "aspect": 0.59,
+  "white_share": 0.431,
+  "dark_share": 0.182,
+  "saturation": 0.23,
+  "edge_density": 0.081,
+  "text_area": 0.301,
+  "h_seams": 16,
+  "v_seams": 0,
+  "dominant": "#999D92"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 126,
+  "ocr_zh": 63,
+  "ocr_latin": 25,
+  "zh_share": 0.716,
+  "headline_h": 0.042,
+  "median_h": 0.0162,
+  "type_ratio": 2.59,
+  "text_coverage": 0.062,
+  "ocr_text": "2| Hey ! Thank You！ 3｜多謝喎！ 4（國語）謝謝啦！ MVO：各界罪犯多謝大家支持。 咪幫罪犯 咪買盜版 5喂！多謝，多謝，多謝。 MVO：？？？？？？，盗版事業點會咁 旺，牽連？？？點會咁多。 6| Super：咪幫罪犯，咪買盜版 MVO：咪幫罪犯，咪買盗版。",
+  "blocks": [
+   {
+    "t": "咪幫罪犯",
+    "h": 0.04200725555419926,
+    "x": 0.5970813159018952,
+    "y": 0.19440766650738506,
+    "w": 0.19760929689568985
+   },
+   {
+    "t": "咪買盜版",
+    "h": 0.041711311340332013,
+    "x": 0.6738666112892768,
+    "y": 0.16410481688256395,
+    "w": 0.20118448289774238
+   },
+   {
+    "t": "2| Hey ! Thank You！",
+    "h": 0.02320179557800295,
+    "x": 0.49204420234490764,
+    "y": 0.7455603910987172,
+    "w": 0.259836979235633
+   },
+   {
+    "t": "6| Super：咪幫罪犯，咪買盜版",
+    "h": 0.018976709365844724,
+    "x": 0.4973654277161477,
+    "y": 0.07510203019518535,
+    "w": 0.3525970458984375
+   },
+   {
+    "t": "3｜多謝喎！",
+    "h": 0.01786437988281253,
+    "x": 0.012238006258322073,
+    "y": 0.41112594961360316,
+    "w": 0.13562250945527674
+   },
+   {
+    "t": "4（國語）謝謝啦！",
+    "h": 0.016209302425384542,
+    "x": 0.49753694863445713,
+    "y": 0.4127906978095054,
+    "w": 0.2068965459274033
+   },
+   {
+    "t": "旺，牽連？？？點會咁多。",
+    "h": 0.016069767475128227,
+    "x": 0.054187194681109975,
+    "y": 0.03343023287997582,
+    "w": 0.2906403881008342
+   },
+   {
+    "t": "5喂！多謝，多謝，多謝。",
+    "h": 0.016023255825042715,
+    "x": 0.012315264933606618,
+    "y": 0.0769999998777322,
+    "w": 0.30788178524728543
+   },
+   {
+    "t": "MVO：各界罪犯多謝大家支持。",
+    "h": 0.016011627674102802,
+    "x": 0.5394088703249622,
+    "y": 0.3909883722331733,
+    "w": 0.34729063389664994
+   },
+   {
+    "t": "MVO：咪幫罪犯，咪買盗版。",
+    "h": 0.015000000000000013,
+    "x": 0.5394088643791857,
+    "y": 0.055000000006211525,
+    "w": 0.3226601034907971
+   },
+   {
+    "t": "MVO：？？？？？？，盗版事業點會咁",
+    "h": 0.014999999999999902,
+    "x": 0.05418718658513116,
+    "y": 0.055000000004514105,
+    "w": 0.42118227683891685
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses irony by showing criminals thanking the public for supporting their illegal activities, highlighting the impact of piracy."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Hey! Thank You !",
+   "why_it_won": "Uses irony and documentary style to highlight the issue of piracy, engaging the audience with a provocative tone."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses irony by having criminals thank the audience for supporting piracy, highlighting the negative impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun exposes piracy with dark humor and cultural irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "咪幫罪犯 咪買盜版",
+   "why_it_won": "Uses crime film tropes to mock piracy; ironic tone sticks."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Satirizes piracy with criminal gratitude, dark humor wins."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of urban life in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Hey! Thank You!",
+   "why_it_won": "Engaging visuals with relatable themes."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures diverse human experiences in urban settings."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "1586",
+ "year": 2006,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Shanghai",
+ "advertiser": "McDonald's China",
+ "title": "Heavy Tray",
+ "md5": "4276d38a559efa9cf0a37ae984719d7d",
+ "px": 528,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/071.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:44:24",
+ "A": {
+  "px_w": 528,
+  "px_h": 370,
+  "aspect": 1.427,
+  "white_share": 0.739,
+  "dark_share": 0.0,
+  "saturation": 0.122,
+  "edge_density": 0.03,
+  "text_area": 0.101,
+  "h_seams": 7,
+  "v_seams": 9,
+  "dominant": "#E5D7CD"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses a visual pun with the tray to highlight the burger's protein content, making it memorable and engaging."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "More Protein",
+   "why_it_won": "Cleverly uses a visual pun on a tray liner to highlight the product's key benefit in an engaging way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the tray as a scale to visually demonstrate the burger's weight and protein content, engaging the viewer with a simple, effective pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun links burger to protein tray, boosting product appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "More Protein",
+   "why_it_won": "Clever visual pun links burger to protein bar, smart minimal design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun: burger as protein bar, ironic twist on fast food."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote protein."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "More Protein",
+   "why_it_won": "Clever use of humor to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor to convey a message."
+  }
+ }
+}

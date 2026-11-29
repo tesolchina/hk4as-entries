@@ -1,0 +1,128 @@
+{
+ "id": "994",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Panda",
+ "md5": "113a1ee384a74475983669d4fc60390f",
+ "px": 1133,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/043.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:08:31",
+ "A": {
+  "px_w": 1133,
+  "px_h": 1385,
+  "aspect": 0.818,
+  "white_share": 0.224,
+  "dark_share": 0.245,
+  "saturation": 0.196,
+  "edge_density": 0.032,
+  "text_area": 0.125,
+  "h_seams": 21,
+  "v_seams": 11,
+  "dominant": "#9A927E"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 7,
+  "ocr_zh": 7,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0147,
+  "median_h": 0.0147,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "有效去除照眼圈",
+  "blocks": [
+   {
+    "t": "有效去除照眼圈",
+    "h": 0.01465116262435917,
+    "x": 0.7122557745978718,
+    "y": 0.08284883736864423,
+    "w": 0.11722912590194745
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 150 (char 149)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun using a white panda to highlight dark circles, making the product memorable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a panda without dark circles is clever and directly communicates the product's benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Panda’s black eyes humorously mimic dark circles, cleverly selling skincare."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "有效去除黑眼圈",
+   "why_it_won": "Panda’s dark eyes humorously mimic human dark circles, clever visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Panda's black eyes mimic dark circles, cleverly advertising eye cream."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of a panda to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Panda's Delight: A Taste of Nature",
+   "why_it_won": "Strong emotional connection with the audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captivating portrayal of a panda that evokes warmth."
+  }
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "id": "1289",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Product Demo",
+ "md5": "2ab7bc211e38b961796b0dadc4061fa4",
+ "px": 1601,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/109.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:21:03",
+ "A": {
+  "px_w": 1601,
+  "px_h": 2178,
+  "aspect": 0.735,
+  "white_share": 0.768,
+  "dark_share": 0.007,
+  "saturation": 0.035,
+  "edge_density": 0.006,
+  "text_area": 0.016,
+  "h_seams": 53,
+  "v_seams": 38,
+  "dominant": "#EBEAEA"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 39,
+  "ocr_zh": 0,
+  "ocr_latin": 39,
+  "zh_share": 0.0,
+  "headline_h": 0.0321,
+  "median_h": 0.012,
+  "type_ratio": 2.69,
+  "text_coverage": 0.007,
+  "ocr_text": "SKII ADVANCED PROTECT ESSENCE UV product gemo",
+  "blocks": [
+   {
+    "t": "SKII",
+    "h": 0.032139577594123114,
+    "x": 0.24110671780271503,
+    "y": 0.5000000003206524,
+    "w": 0.10276680135548338
+   },
+   {
+    "t": "gemo",
+    "h": 0.013420120305813632,
+    "x": 0.5078231739261491,
+    "y": 0.3283190098600133,
+    "w": 0.049571043245503654
+   },
+   {
+    "t": "product",
+    "h": 0.013314967860422411,
+    "x": 0.505928852763723,
+    "y": 0.5624426078093826,
+    "w": 0.06719367780935448
+   },
+   {
+    "t": "ADVANCED",
+    "h": 0.011963402053650873,
+    "x": 0.2647734994421296,
+    "y": 0.48384388038828097,
+    "w": 0.07321979937035494
+   },
+   {
+    "t": "PROTECT",
+    "h": 0.010284874393263421,
+    "x": 0.2746872173405997,
+    "y": 0.4752354701700001,
+    "w": 0.06327378824260205
+   },
+   {
+    "t": "ESSENCE",
+    "h": 0.008966839127413584,
+    "x": 0.2766479255750378,
+    "y": 0.46499332463600873,
+    "w": 0.06132865458094372
+   },
+   {
+    "t": "UV",
+    "h": 0.008786330647814533,
+    "x": 0.31620553319731265,
+    "y": 0.45494186042725726,
+    "w": 0.021739131055967642
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean, minimalist product shot with good lighting and shadow play, highlighting the product effectively."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clean, minimalist product shot with good lighting and shadow play."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean, minimalist product shot with good lighting and shadow play, highlighting the product effectively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist elegance highlights product purity and premium quality."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist elegance highlights product purity and premium quality."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist elegance highlights product purity and sophistication."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design highlights product effectiveness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "SK-II Advanced Protect Essence UV",
+   "why_it_won": "Minimalist design highlights product effectiveness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalistic design highlights the product effectively."
+  }
+ }
+}

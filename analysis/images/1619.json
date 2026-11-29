@@ -1,0 +1,148 @@
+{
+ "id": "1619",
+ "year": 2005,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike CHBL- Recovery Shot",
+ "md5": "a9e5e0691ac19d20f64e7a0ec0b87bcc",
+ "px": 514,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/125.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:38:57",
+ "A": {
+  "px_w": 514,
+  "px_h": 723,
+  "aspect": 0.711,
+  "white_share": 0.031,
+  "dark_share": 0.0,
+  "saturation": 0.294,
+  "edge_density": 0.047,
+  "text_area": 0.176,
+  "h_seams": 10,
+  "v_seams": 5,
+  "dominant": "#A27D65"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 33,
+  "ocr_zh": 32,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0625,
+  "median_h": 0.0376,
+  "type_ratio": 1.66,
+  "text_coverage": 0.083,
+  "ocr_text": "-帮对手补补谦虚这节课 胆大就能妄为 光荒来自无是 中国產口馬子藍班联奏",
+  "blocks": [
+   {
+    "t": "-帮对手补补谦虚这节课",
+    "h": 0.06252325630187983,
+    "x": 0.29038855716075057,
+    "y": 0.09447674420774788,
+    "w": 0.6850715562093443
+   },
+   {
+    "t": "胆大就能妄为 光荒来自无是",
+    "h": 0.037594612121581994,
+    "x": 0.32295838188451037,
+    "y": 0.047093182078114304,
+    "w": 0.648564506348343
+   },
+   {
+    "t": "中国產口馬子藍班联奏",
+    "h": 0.02470930290222173,
+    "x": 0.32515336900679587,
+    "y": 0.018895348581401294,
+    "w": 0.6421267996357463
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic illustration and bold typography create an aspirational tone, effectively promoting basketball and Nike's brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "补篮 帮对手补补谦虚这节课",
+   "why_it_won": "Strong visual metaphor and bold style effectively convey the brand's message of daring ambition."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated hands and basketball create a dynamic, aspirational feel, while the composition effectively draws the eye upwards."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold scale contrast + cultural wordplay elevates youth sports spirit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "补篮 帮对手补补谦虚这节课",
+   "why_it_won": "Bold visual metaphor + cultural wit + brand ethos fused"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold visual metaphor inspires courage and teamwork in youth basketball."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of visual elements to inspire athletes."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Help young athletes reach their potential",
+   "why_it_won": "Strong visual impact and motivational message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

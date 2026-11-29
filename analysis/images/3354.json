@@ -1,0 +1,190 @@
+{
+ "id": "3354",
+ "year": 1999,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Saatchi & Saatchi China",
+ "advertiser": "Saatchi & Saatchi Guangzhou",
+ "title": "Watch Out Your Behaviour",
+ "md5": "06c16a4121afd7c56f6dc917531fee11",
+ "px": 1215,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/104.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:58:19",
+ "A": {
+  "px_w": 1215,
+  "px_h": 1464,
+  "aspect": 0.83,
+  "white_share": 0.474,
+  "dark_share": 0.221,
+  "saturation": 0.069,
+  "edge_density": 0.051,
+  "text_area": 0.187,
+  "h_seams": 16,
+  "v_seams": 8,
+  "dominant": "#9E9B99"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 91,
+  "ocr_zh": 62,
+  "ocr_latin": 5,
+  "zh_share": 0.925,
+  "headline_h": 0.0279,
+  "median_h": 0.0174,
+  "type_ratio": 1.6,
+  "text_coverage": 0.039,
+  "ocr_text": "1. A：你怎么开车的？瞎了眼啊？ 2.B：怎么啊，想打架啊？ 3. A：怎么，有种你再说一遍？ 4.B：你来啊，我怕你啊？ A：好啊，找死啊，你！ 耳濡目染 影响孩子的成长 保护孩子的心灵 请谨言慎行",
+  "blocks": [
+   {
+    "t": "耳濡目染",
+    "h": 0.027947326660156313,
+    "x": 0.1996014328102107,
+    "y": 0.18878796459712566,
+    "w": 0.13669906064688442
+   },
+   {
+    "t": "保护孩子的心灵",
+    "h": 0.027639534950256395,
+    "x": 0.6077057804004041,
+    "y": 0.1918604649012785,
+    "w": 0.245183884953878
+   },
+   {
+    "t": "影响孩子的成长",
+    "h": 0.02761627960205082,
+    "x": 0.14535902065791217,
+    "y": 0.1438953485815282,
+    "w": 0.24518388495387794
+   },
+   {
+    "t": "请谨言慎行",
+    "h": 0.0261976737976074,
+    "x": 0.644483359795192,
+    "y": 0.1468023257953769,
+    "w": 0.1716287268213479
+   },
+   {
+    "t": "A：好啊，找死啊，你！",
+    "h": 0.017441387176513667,
+    "x": 0.56377721733764,
+    "y": 0.3444010498130483,
+    "w": 0.17897826045392506
+   },
+   {
+    "t": "3. A：怎么，有种你再说一遍？",
+    "h": 0.016220930576324455,
+    "x": 0.0735551632075205,
+    "y": 0.36749999958754664,
+    "w": 0.23992995296616154
+   },
+   {
+    "t": "4.B：你来啊，我怕你啊？",
+    "h": 0.016220929622650204,
+    "x": 0.5359019249721305,
+    "y": 0.36627907004930715,
+    "w": 0.208406305887613
+   },
+   {
+    "t": "2.B：怎么啊，想打架啊？",
+    "h": 0.014616279125213572,
+    "x": 0.5411558665068643,
+    "y": 0.7004999998423131,
+    "w": 0.2049036784344409
+   },
+   {
+    "t": "1. A：你怎么开车的？瞎了眼啊？",
+    "h": 0.01456976747512817,
+    "x": 0.07705778931957454,
+    "y": 0.7019999998622148,
+    "w": 0.25744309023202183
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Effectively uses a narrative sequence to highlight the impact of adult language on children's behavior."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "保护孩子的心灵 请谨言慎行",
+   "why_it_won": "Effectively uses a visual narrative to highlight the impact of adult behavior on children."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a narrative sequence to show the negative impact of adult behavior on children, making the message clear and impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shows kids mirroring adult aggression, urging mindful speech."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "保护孩子的心灵 请谨言慎行",
+   "why_it_won": "Shows real child conflict leading to powerful social message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shows how casual insults harm kids; powerful call to mindful speech."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures childhood innocence and the importance of emotional growth."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Protecting children's hearts, please be gentle",
+   "why_it_won": "Highlights the importance of nurturing children's growth"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures childhood innocence and communication."
+  }
+ }
+}

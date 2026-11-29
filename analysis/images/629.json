@@ -1,0 +1,176 @@
+{
+ "id": "629",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Foote Cone & Belding ",
+ "advertiser": "Icon Ages ",
+ "title": "Ant, Tadpole, Rice Grain",
+ "md5": "f7fce7b31698b2839a3cad8869e9faa8",
+ "px": 954,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/058.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:34:05",
+ "A": {
+  "px_w": 954,
+  "px_h": 1253,
+  "aspect": 0.761,
+  "white_share": 0.122,
+  "dark_share": 0.071,
+  "saturation": 0.525,
+  "edge_density": 0.014,
+  "text_area": 0.079,
+  "h_seams": 52,
+  "v_seams": 41,
+  "dominant": "#41647F"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 32,
+  "ocr_zh": 19,
+  "ocr_latin": 7,
+  "zh_share": 0.731,
+  "headline_h": 0.0235,
+  "median_h": 0.0105,
+  "type_ratio": 2.24,
+  "text_coverage": 0.014,
+  "ocr_text": "有個字刻錯咗，種個幫到我？， CONAOCE專华電腦損 相 片 修 2 9 5",
+  "blocks": [
+   {
+    "t": "有個字刻錯咗，種個幫到我？，",
+    "h": 0.023500000000000076,
+    "x": 0.4885496221282425,
+    "y": 0.696000000318864,
+    "w": 0.27290075555267534
+   },
+   {
+    "t": "CONAOCE專华電腦損",
+    "h": 0.015000000000000013,
+    "x": 0.0877862573772743,
+    "y": 0.03899999978631785,
+    "w": 0.38358779085136746
+   },
+   {
+    "t": "修",
+    "h": 0.011627906799316357,
+    "x": 0.637404580502085,
+    "y": 0.0406976745903751,
+    "w": 0.020992365522547574
+   },
+   {
+    "t": "相 片",
+    "h": 0.010499999999999954,
+    "x": 0.5648854955620659,
+    "y": 0.04199999978596747,
+    "w": 0.07061068801779624
+   },
+   {
+    "t": "5",
+    "h": 0.010174418449401812,
+    "x": 0.8416030533002403,
+    "y": 0.040697674665802985,
+    "w": 0.01908396922649136
+   },
+   {
+    "t": "2",
+    "h": 0.008720930099487267,
+    "x": 0.7137404579678006,
+    "y": 0.040697674594151745,
+    "w": 0.015267175381193043
+   },
+   {
+    "t": "9",
+    "h": 0.008720930099487267,
+    "x": 0.7900763361555895,
+    "y": 0.040697674594151745,
+    "w": 0.013358777831950941
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using a typo in the text to highlight the need for professional photo retouching services."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "有個字刻錯吃,邊個幫到我?",
+   "why_it_won": "Minimalist design effectively highlights the need for precise retouching services with a subtle visual pun."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist design with a clear, intriguing question. The subtle texture adds depth without distraction."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Minimalist irony: typo plea hides service pitch"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "有個字刻錯咗，邊個幫到我？",
+   "why_it_won": "Visual pun on typo + moody abstract backdrop creates clever, memorable irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Visual pun on typo invites viewer to spot the error."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique visual approach with minimalistic design."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "有個字畫得好，這個不到我？",
+   "why_it_won": "Clever use of irony in visual communication."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Evokes curiosity through minimalistic design."
+  }
+ }
+}

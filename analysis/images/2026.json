@@ -1,0 +1,148 @@
+{
+ "id": "2026",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Osim",
+ "title": "Quality Performance",
+ "md5": "50fb4f68c90fdb437ab8c16aa1cd17d6",
+ "px": 1392,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/042.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:04:47",
+ "A": {
+  "px_w": 1392,
+  "px_h": 2159,
+  "aspect": 0.645,
+  "white_share": 0.103,
+  "dark_share": 0.212,
+  "saturation": 0.374,
+  "edge_density": 0.017,
+  "text_area": 0.068,
+  "h_seams": 46,
+  "v_seams": 32,
+  "dominant": "#5D704C"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 22,
+  "ocr_zh": 8,
+  "ocr_latin": 13,
+  "zh_share": 0.381,
+  "headline_h": 0.0174,
+  "median_h": 0.0117,
+  "type_ratio": 1.48,
+  "text_coverage": 0.004,
+  "ocr_text": "osm） 睡得好 世上無難事 SONA PILEOW",
+  "blocks": [
+   {
+    "t": "osm）",
+    "h": 0.017441860834757517,
+    "x": 0.051801803572443995,
+    "y": 0.04796511626866773,
+    "w": 0.08558558321547236
+   },
+   {
+    "t": "睡得好 世上無難事",
+    "h": 0.01174633944476089,
+    "x": 0.7972972982235508,
+    "y": 0.10029069756122888,
+    "w": 0.13738738531353822
+   },
+   {
+    "t": "SONA PILEOW",
+    "h": 0.0074289407995011825,
+    "x": 0.837837839206546,
+    "y": 0.0347222220816632,
+    "w": 0.06531531235267374
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually striking exaggeration of deep sleep, effectively conveying the product's benefit of undisturbed rest."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "睡得好 世上無難事",
+   "why_it_won": "Visually striking and surreal image effectively conveys deep sleep, making the product memorable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The image cleverly uses exaggeration to convey the idea of deep, undisturbed sleep, making the product memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Child sleeping on floating bowls visually links comfort to product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "睡得好 世上無難事",
+   "why_it_won": "Visual pun on sleep stability; culturally resonant, elegant composition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Child sleeps peacefully on floating bowls, symbolizing comfort and dreamlike support."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of perspective and humor to convey comfort."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Sleep Well, Live Well",
+   "why_it_won": "Creative use of space and playful imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of perspective and humor."
+  }
+ }
+}

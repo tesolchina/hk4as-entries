@@ -1,0 +1,211 @@
+{
+ "id": "3593",
+ "year": 2017,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "TeaCha",
+ "title": "Origami Tea Timer",
+ "md5": "c0979d23a45507f15bd232cc412abb6b",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2017/G-98-0368_1__TeaCha-Caseboard-Kamfan.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:34:43",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2000,
+  "aspect": 1.7,
+  "white_share": 0.269,
+  "dark_share": 0.028,
+  "saturation": 0.229,
+  "edge_density": 0.058,
+  "text_area": 0.218,
+  "h_seams": 3,
+  "v_seams": 2,
+  "dominant": "#C0B3A8"
+ },
+ "B": {
+  "ocr_blocks": 23,
+  "ocr_chars": 639,
+  "ocr_zh": 0,
+  "ocr_latin": 621,
+  "zh_share": 0.0,
+  "headline_h": 0.0485,
+  "median_h": 0.0148,
+  "type_ratio": 3.28,
+  "text_coverage": 0.057,
+  "ocr_text": "THE How Art Makes Perfect Tea TEAOTIMER THE CHALLENGE TeaCha's tea bags are brimming with health benefits. To get all the goodness into the cup, they just need some time to steep in the water. But people don't pay attention to TeaCha's researched brewing times - they just drink it straight away. THE SOLUTION We replaced the normal tea tag with a piece of DlY origami. Each piece of origami was designed to take the perfect amount of steeping time to complete. The finished pieces were even benefit-inspired. We engaged drinkers while their hot water soaked up the goodness！ mins mins mins Farl Green Graceful, elegant Oriqami difficulty: Easy Tulsi Harmony Peaceful, balanced Oriqami difficulty: Medium Fruits of the Forest A sweet song Oricrami difficulty: Hard",
+  "blocks": [
+   {
+    "t": "TEAOTIMER",
+    "h": 0.0485377197265624,
+    "x": 0.22084978289202808,
+    "y": 0.7917805231915191,
+    "w": 0.16149810791015626
+   },
+   {
+    "t": "How Art Makes Perfect Tea",
+    "h": 0.04351831054687505,
+    "x": 0.5303526145052954,
+    "y": 0.8393218969087815,
+    "w": 0.2852634923598345
+   },
+   {
+    "t": "We engaged drinkers while their hot water soaked up the goodness！",
+    "h": 0.020429830551147443,
+    "x": 0.16271501104348424,
+    "y": 0.5377694613057993,
+    "w": 0.21670657887178307
+   },
+   {
+    "t": "THE",
+    "h": 0.020000000000000018,
+    "x": 0.23110465172117692,
+    "y": 0.9109999997008571,
+    "w": 0.023255812701057005
+   },
+   {
+    "t": "THE CHALLENGE TeaCha's tea bags are brimming with health benefits.",
+    "h": 0.01750000000000007,
+    "x": 0.16569767767847987,
+    "y": 0.7110000003363128,
+    "w": 0.2281976677389706
+   },
+   {
+    "t": "Farl Green",
+    "h": 0.016725914001464837,
+    "x": 0.27013380261357123,
+    "y": 0.12803311928311067,
+    "w": 0.045514095530790444
+   },
+   {
+    "t": "mins",
+    "h": 0.015043210029602072,
+    "x": 0.295058139470133,
+    "y": 0.4614999999085019,
+    "w": 0.021802325529210742
+   },
+   {
+    "t": "Each piece of origami was designed to take the perfect amount of steeping time",
+    "h": 0.015000000000000013,
+    "x": 0.16424418387030168,
+    "y": 0.5849999998815196,
+    "w": 0.2558139576631434
+   },
+   {
+    "t": "But people don't pay attention to TeaCha's researched brewing times",
+    "h": 0.014999999999999902,
+    "x": 0.16424418854247547,
+    "y": 0.6689999998620584,
+    "w": 0.2180232508042279
+   },
+   {
+    "t": "- they just drink it straight away.",
+    "h": 0.014814814567565948,
+    "x": 0.16424418482360573,
+    "y": 0.649382716184063,
+    "w": 0.10319767671472888
+   },
+   {
+    "t": "THE SOLUTION We replaced the normal tea tag with a piece of DlY origami.",
+    "h": 0.014814814567565948,
+    "x": 0.16424418805359967,
+    "y": 0.6123456791411501,
+    "w": 0.24418604233685662
+   },
+   {
+    "t": "to complete. The finished pieces were even benefit-inspired.",
+    "h": 0.014814814567565948,
+    "x": 0.1642441849396613,
+    "y": 0.567901234700344,
+    "w": 0.1904069788315717
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative tea tag design that engages users and ensures optimal brewing, enhancing the tea experience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "How Art Makes Perfect Tea",
+   "why_it_won": "Innovative use of origami as a tea timer, engaging users creatively while ensuring optimal brewing."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "It's an innovative and engaging solution to a common problem, turning a mundane task into an interactive experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns tea steeping into interactive origami art, blending function with play."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "The Origami Tea Timer",
+   "why_it_won": "Turns tea steeping into art; functional, beautiful, and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns tea steeping into interactive origami art, blending function with play."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of origami to enhance tea brewing experience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Origami Tea Timer",
+   "why_it_won": "Creative integration of art and functionality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of origami to enhance tea brewing experience."
+  }
+ }
+}

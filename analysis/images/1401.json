@@ -1,0 +1,155 @@
+{
+ "id": "1401",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Sony ",
+ "title": "Washing Machine",
+ "md5": "b87fcf1335cfb3130e134af210b795fa",
+ "px": 2460,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/069.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:29:15",
+ "A": {
+  "px_w": 2460,
+  "px_h": 1495,
+  "aspect": 1.645,
+  "white_share": 0.305,
+  "dark_share": 0.13,
+  "saturation": 0.152,
+  "edge_density": 0.055,
+  "text_area": 0.199,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#8E9496"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 71,
+  "ocr_zh": 6,
+  "ocr_latin": 52,
+  "zh_share": 0.103,
+  "headline_h": 0.0285,
+  "median_h": 0.0226,
+  "type_ratio": 1.26,
+  "text_coverage": 0.013,
+  "ocr_text": "So.nei Sony 優質買鍋 熱線 29273888 VO: So-net broadband users just aren't used to waiting.",
+  "blocks": [
+   {
+    "t": "Sony 優質買鍋",
+    "h": 0.028498815342704265,
+    "x": 0.770144035077998,
+    "y": 0.29871174407025314,
+    "w": 0.11227051029360391
+   },
+   {
+    "t": "So.nei",
+    "h": 0.02370004602932041,
+    "x": 0.7062045052494154,
+    "y": 0.30230133264338344,
+    "w": 0.05412600757629882
+   },
+   {
+    "t": "熱線 29273888",
+    "h": 0.0214797137255337,
+    "x": 0.7703488348286243,
+    "y": 0.26730310257438517,
+    "w": 0.15988372554623986
+   },
+   {
+    "t": "VO: So-net broadband users just aren't used to waiting.",
+    "h": 0.01832155492853993,
+    "x": 0.670010146235475,
+    "y": 0.07742024246181534,
+    "w": 0.27334785771563774
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous portrayal of impatience to highlight fast broadband, effectively using visual storytelling."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "So-net Sony 優質寬頻",
+   "why_it_won": "Cleverly uses a mundane task to exaggerate the frustration of waiting, linking it to fast broadband."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad humorously exaggerates the impatience of broadband users, creating a memorable and relatable scenario."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorously contrasts laundry wait with broadband speed."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual absurdity contrasts with tech promise, making speed memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on waiting vs. instant broadband, clever and relatable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative portrayal of everyday frustrations."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "So-net broadband users just aren't used to waiting.",
+   "why_it_won": "Creative depiction of impatience with humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative depiction of everyday frustrations with humor."
+  }
+ }
+}

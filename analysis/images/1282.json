@@ -1,0 +1,148 @@
+{
+ "id": "1282",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Market Catalyst ",
+ "advertiser": "Harmony House ",
+ "title": "Arm/Leg/Back",
+ "md5": "1f39bfab96c4c86e98bcbe253cfacd1f",
+ "px": 761,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/095.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:20:26",
+ "A": {
+  "px_w": 761,
+  "px_h": 1128,
+  "aspect": 0.675,
+  "white_share": 0.034,
+  "dark_share": 0.0,
+  "saturation": 0.373,
+  "edge_density": 0.009,
+  "text_area": 0.017,
+  "h_seams": 59,
+  "v_seams": 40,
+  "dominant": "#D8AD87"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 60,
+  "ocr_zh": 37,
+  "ocr_latin": 6,
+  "zh_share": 0.86,
+  "headline_h": 0.0286,
+  "median_h": 0.0235,
+  "type_ratio": 1.22,
+  "text_coverage": 0.024,
+  "ocr_text": "成因：老公俾舉察抄牌，自做一日。 任何理由，打春婆都乐美码，信好得城會自己般手！MAVC男出）無線：229513896 HH",
+  "blocks": [
+   {
+    "t": "成因：老公俾舉察抄牌，自做一日。",
+    "h": 0.028552728652954107,
+    "x": 0.16103571655590032,
+    "y": 0.6103558945994167,
+    "w": 0.4221416558159722
+   },
+   {
+    "t": "HH",
+    "h": 0.023500000000000076,
+    "x": 0.7225806452791069,
+    "y": 0.6060000000552206,
+    "w": 0.06021505285192419
+   },
+   {
+    "t": "任何理由，打春婆都乐美码，信好得城會自己般手！MAVC男出）無線：229513896",
+    "h": 0.01889534950256344,
+    "x": 0.15698924063074654,
+    "y": 0.5843023252539092,
+    "w": 0.546236572265625
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual of domestic abuse, combined with a handwritten note, creates an urgent and impactful message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "成因:老公俾警察抄牌,白做一日。",
+   "why_it_won": "Powerful visual combined with a relatable, yet shocking, narrative to highlight domestic violence."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The image powerfully depicts domestic violence, using a bruised arm and a note explaining the cause to create an urgent and impactful message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun exposes domestic violence with chilling irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "成因：老公俾警察抄牌，白做一日。",
+   "why_it_won": "Powerful visual metaphor for domestic violence; text and image fuse for emotional impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful domestic violence message through stark visual and text contrast."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual commentary on social issues."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "老公, 你要做的事",
+   "why_it_won": "Powerful visual commentary on domestic violence."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Explores themes of identity and societal issues."
+  }
+ }
+}

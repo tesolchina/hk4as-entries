@@ -1,0 +1,126 @@
+{
+ "id": "736",
+ "year": 1997,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Burnett Boutique",
+ "advertiser": "Pearl & Dean",
+ "title": "Cutlery",
+ "md5": "e70b63375fb8351133063b117a50f79e",
+ "px": 413,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/140.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:40:27",
+ "A": {
+  "px_w": 413,
+  "px_h": 620,
+  "aspect": 0.666,
+  "white_share": 0.964,
+  "dark_share": 0.0,
+  "saturation": 0.017,
+  "edge_density": 0.012,
+  "text_area": 0.042,
+  "h_seams": 31,
+  "v_seams": 22,
+  "dominant": "#FBFBF8"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Effectively uses visual contrast of forks and simple text to highlight quality difference, making the message clear and impactful."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "好又 好差",
+   "why_it_won": "Clear visual metaphor for quality comparison, using simple objects and minimal text."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses two forks to represent good and bad, effectively contrasting quality with simplicity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun on fork tines as 'good' vs 'bad' choices, minimalist impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on fork tines as 'good' vs 'bad' choices, minimalist clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun on fork tines as 'good' vs 'bad' choices."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of forks to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Two Forks, Two Choices",
+   "why_it_won": "Clever use of visual pun to convey choice."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of forks to convey a visual pun."
+  }
+ }
+}

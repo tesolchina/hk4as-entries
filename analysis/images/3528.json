@@ -1,0 +1,211 @@
+{
+ "id": "3528",
+ "year": 2016,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "McDonald's Restaurants (Hong Kong) Limited",
+ "title": "Pop-ple Wall",
+ "md5": "fc5f683e3225067bf9e68e0dd8cac729",
+ "px": 3438,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2016/H-115-0345_1__McDPop-pleWallKamFanAwardBoard-forUpload.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:31:44",
+ "A": {
+  "px_w": 3438,
+  "px_h": 2430,
+  "aspect": 1.415,
+  "white_share": 0.019,
+  "dark_share": 0.039,
+  "saturation": 0.259,
+  "edge_density": 0.109,
+  "text_area": 0.439,
+  "h_seams": 4,
+  "v_seams": 4,
+  "dominant": "#D0B199"
+ },
+ "B": {
+  "ocr_blocks": 25,
+  "ocr_chars": 563,
+  "ocr_zh": 13,
+  "ocr_latin": 520,
+  "zh_share": 0.024,
+  "headline_h": 0.1405,
+  "median_h": 0.0145,
+  "type_ratio": 9.7,
+  "text_coverage": 0.163,
+  "ocr_text": "THE POP-PLE WALL 尊貴鐘錶珠寶 VALUABLE WATCH & JEWELLERR POP POp POPA BUBBLE POPASMILE！ 馨！ 標呱，輕鬆豚啦！。 CHALLENGET。 McDonald's launched the McPepper burger with Nachos. But how do we get busy Hong Kongers to notice this new ingredient? By letting them have fun. SOLUTION Introducing the POP-PLE Wall. We turned the crackle and pop of eating nachos, into a moment of fun. We redecorated a tram, shelter with unique bubble-wrap， allowing pedestrians to simulate the sound of nachos being crunched. RESULT With fun as the main ingredient, the McPepper popped its way into the lives of all Hong Kongers. Over 10 days, over 10 thousand POPs were heard and over 10 thousand smiles were had.",
+  "blocks": [
+   {
+    "t": "POPASMILE！",
+    "h": 0.14054575476626796,
+    "x": 0.5297166245113328,
+    "y": 0.37954107122922387,
+    "w": 0.410112896930901
+   },
+   {
+    "t": "POPA BUBBLE",
+    "h": 0.12682831689654062,
+    "x": 0.09603438414352751,
+    "y": 0.3771569010462328,
+    "w": 0.4157439670706988
+   },
+   {
+    "t": "POP",
+    "h": 0.08648282274787811,
+    "x": 0.4650829161627509,
+    "y": 0.7051646874921673,
+    "w": 0.09131243729605232
+   },
+   {
+    "t": "POp",
+    "h": 0.04712726922682764,
+    "x": 0.2833840347315289,
+    "y": 0.6559572087551253,
+    "w": 0.0523859926127222
+   },
+   {
+    "t": "THE POP-PLE WALL",
+    "h": 0.026694045832127755,
+    "x": 0.40261627548721296,
+    "y": 0.8870636547120413,
+    "w": 0.19767442562331844
+   },
+   {
+    "t": "CHALLENGET。",
+    "h": 0.01752692564034164,
+    "x": 0.17713689370730099,
+    "y": 0.18297777210038102,
+    "w": 0.05859425152506226
+   },
+   {
+    "t": "標呱，輕鬆豚啦！。",
+    "h": 0.01712583220054087,
+    "x": 0.7495204225354839,
+    "y": 0.23336685173768024,
+    "w": 0.048857870318294694
+   },
+   {
+    "t": "to simulate the sound of nachos being",
+    "h": 0.016444499011883495,
+    "x": 0.4577857656744098,
+    "y": 0.11286508021490715,
+    "w": 0.17455662343999961
+   },
+   {
+    "t": "them have fun.",
+    "h": 0.014600168235998523,
+    "x": 0.07101921251177043,
+    "y": 0.1290784489013479,
+    "w": 0.06003007783384917
+   },
+   {
+    "t": "allowing pedestrians",
+    "h": 0.014552859710567745,
+    "x": 0.3677325576433993,
+    "y": 0.112757201841578,
+    "w": 0.08575581477921396
+   },
+   {
+    "t": "尊貴鐘錶珠寶",
+    "h": 0.014536805015532561,
+    "x": 0.3720930242700626,
+    "y": 0.7205761312949124,
+    "w": 0.06104650935716166
+   },
+   {
+    "t": "Over 10 days, over 10 thousand POPs were heard and over 10",
+    "h": 0.014519059608993246,
+    "x": 0.6656976765059625,
+    "y": 0.12921810689053437,
+    "w": 0.264534870922184
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Engaging interactive OOH that effectively communicated the product's key attribute (crunch) through playful participation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "POP A BUBBLE POP A SMILE!",
+   "why_it_won": "Engaging public interaction with a product feature, creating a memorable and fun experience for busy city dwellers."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Engaging, interactive campaign that successfully introduced a new product by creating a fun, memorable experience for the public."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turned street interaction into viral fun with clever sensory pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "POP A BUBBLE POP A SMILE!",
+   "why_it_won": "Turned mundane snack sound into viral public joy with clever experiential design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turned nacho crunch into playful public interaction, boosting brand joy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaged pedestrians with interactive fun, boosting brand awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "POP A BUBBLE POP A SMILE!",
+   "why_it_won": "Engaged pedestrians with interactive fun."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaged pedestrians with interactive fun and creativity."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "1979",
+ "year": 2009,
+ "group": "Media / Integrated",
+ "medal": "Gold",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Coca Cola China ",
+ "title": "Happy Whistling Machine",
+ "md5": "33c0edf5dce76798cf64e876aaff33b2",
+ "px": 1424,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/168.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:00:10",
+ "A": {
+  "px_w": 1424,
+  "px_h": 2161,
+  "aspect": 0.659,
+  "white_share": 0.35,
+  "dark_share": 0.277,
+  "saturation": 0.273,
+  "edge_density": 0.073,
+  "text_area": 0.291,
+  "h_seams": 9,
+  "v_seams": 2,
+  "dominant": "#947E78"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging public interaction with the brand, creating a personalized and shareable experience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Captures the interactive and engaging nature of the Coca-Cola campaign, showing real people participating in the brand experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "It documents the interactive Coca-Cola campaign, showing people engaging with the brand and the resulting digital content."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Blended real people with brand icons for viral street engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Authentic crowd moments with brand integration feel organic, not forced."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging public interaction with iconic branding in urban space."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging interaction with the audience and brand."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Coca-Cola: Refreshing Connections",
+   "why_it_won": "Engaging visuals that connect with the audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of branding and engagement with the audience."
+  }
+ }
+}

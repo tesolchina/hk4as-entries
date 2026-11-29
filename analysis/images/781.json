@@ -1,0 +1,211 @@
+{
+ "id": "781",
+ "year": 1997,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "Foote Cone & Belding ",
+ "advertiser": "7-Eleven Hong Kong",
+ "title": "Challenge",
+ "md5": "efc1348f97d50f8158229d1a367a35fd",
+ "px": 346,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/262.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:42:11",
+ "A": {
+  "px_w": 346,
+  "px_h": 578,
+  "aspect": 0.599,
+  "white_share": 0.935,
+  "dark_share": 0.008,
+  "saturation": 0.029,
+  "edge_density": 0.07,
+  "text_area": 0.206,
+  "h_seams": 10,
+  "v_seams": 7,
+  "dominant": "#F5F5EF"
+ },
+ "B": {
+  "ocr_blocks": 27,
+  "ocr_chars": 202,
+  "ocr_zh": 85,
+  "ocr_latin": 74,
+  "zh_share": 0.535,
+  "headline_h": 0.0365,
+  "median_h": 0.022,
+  "type_ratio": 1.66,
+  "text_coverage": 0.137,
+  "ocr_text": "FCB COPY Client ：7-Eleven Product ：大杯大 Media ：Radio Duration:15sec Date ： 30 December 1997 Qhallenge MVO1 ：我大呀，還個咁大我。 係我大你。你做乜大我· 大你味大你與， 最個人大我架， 就偏要大你呀， 你憑乜哪大我， 就憑大杯大呀， 大杯大吓壞。 好。 你大， 你大….⋯. MVO2 ：7-11嘅大杯大，普通人來必飲得晒• 但係唔飲大杯大，就隨時俾人大。",
+  "blocks": [
+   {
+    "t": "FCB",
+    "h": 0.03649999999999998,
+    "x": 0.1383495174119928,
+    "y": 0.9519999991048413,
+    "w": 0.14805824649154842
+   },
+   {
+    "t": "你憑乜哪大我，",
+    "h": 0.026491817474365242,
+    "x": 0.36616812781647173,
+    "y": 0.30335666642061887,
+    "w": 0.25560909519609504
+   },
+   {
+    "t": "COPY",
+    "h": 0.02574918556213379,
+    "x": 0.13810829067458413,
+    "y": 0.8366893609155162,
+    "w": 0.14611351509922138
+   },
+   {
+    "t": "就憑大杯大呀，",
+    "h": 0.025664013862609858,
+    "x": 0.3661373996763157,
+    "y": 0.2699082717228479,
+    "w": 0.25801802238757304
+   },
+   {
+    "t": "Qhallenge",
+    "h": 0.025486980438232387,
+    "x": 0.14023632752718587,
+    "y": 0.5321559098502887,
+    "w": 0.17600759719568423
+   },
+   {
+    "t": "最個人大我架，",
+    "h": 0.023499999999999965,
+    "x": 0.3665048595477804,
+    "y": 0.3705000001245723,
+    "w": 0.25485435829735753
+   },
+   {
+    "t": "但係唔飲大杯大，就隨時俾人大。",
+    "h": 0.023499999999999965,
+    "x": 0.368932051574137,
+    "y": 0.038999999828565945,
+    "w": 0.5582524014633765
+   },
+   {
+    "t": "Media",
+    "h": 0.02232913780212409,
+    "x": 0.14305553864679807,
+    "y": 0.7003179894167556,
+    "w": 0.10709280482118635
+   },
+   {
+    "t": "你大….⋯.",
+    "h": 0.022124330520629898,
+    "x": 0.3712956551306999,
+    "y": 0.14228085804228363,
+    "w": 0.1530397571187982
+   },
+   {
+    "t": "MVO2",
+    "h": 0.022103124618530257,
+    "x": 0.14525258301884206,
+    "y": 0.07470425167730266,
+    "w": 0.12697056179651636
+   },
+   {
+    "t": "：我大呀，還個咁大我。",
+    "h": 0.022023256301879846,
+    "x": 0.3349514517375934,
+    "y": 0.46947674388380634,
+    "w": 0.4029126302626774
+   },
+   {
+    "t": "：大杯大",
+    "h": 0.02200000000000002,
+    "x": 0.3325242720809924,
+    "y": 0.7340000004264654,
+    "w": 0.14563106734286962
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "This is a radio script, not a visual ad. It's a case study board, not the ad itself."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "This is a radio script, not a visual ad. It cannot be judged as a design piece."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a clever wordplay on \"big\" to promote the large cup size, creating a humorous and memorable message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay in Cantonese, culturally resonant, minimalist execution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Clever wordplay in Cantonese, culturally resonant, minimalist execution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay in radio script, culturally resonant, minimalist execution."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of radio to engage listeners."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Effective radio ad for brand recognition."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative approach to advertising for a well-known brand."
+  }
+ }
+}

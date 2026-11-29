@@ -1,0 +1,211 @@
+{
+ "id": "3950",
+ "year": 2022,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Cheil HK",
+ "advertiser": "Samsung Electronics (China)",
+ "title": "Quest for Dyslexia",
+ "md5": "ff1a96dabc1470280dff753325895a25",
+ "px": 7063,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2022/E-59-0116_1__Quest%20for%20Dyslexia%20-%20Kam%20Fan.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:46:39",
+ "A": {
+  "px_w": 7063,
+  "px_h": 5008,
+  "aspect": 1.41,
+  "white_share": 0.021,
+  "dark_share": 0.437,
+  "saturation": 0.423,
+  "edge_density": 0.095,
+  "text_area": 0.344,
+  "h_seams": 5,
+  "v_seams": 3,
+  "dominant": "#4C443D"
+ },
+ "B": {
+  "ocr_blocks": 38,
+  "ocr_chars": 1621,
+  "ocr_zh": 6,
+  "ocr_latin": 1535,
+  "zh_share": 0.004,
+  "headline_h": 0.108,
+  "median_h": 0.0124,
+  "type_ratio": 8.72,
+  "text_coverage": 0.199,
+  "ocr_text": "GUEST FOR DYSLEAIK THE HACKED GAMING QUESTS THAT HELP DETECT SIGNS OF DYSLEXIA BACKGROUND Dyslexia affects Over 15 million children in Hong Kong & Mainland China. But fewer than 5% are actually diagnosed.As a result, most kids do not get the help they need at a key time in their learning development. INSIGHT Dyslexia is hard to detect. To make matters worse, Chinese parents are too embarrassed to take their kids to a test centre.So we took the test to them by hacking a game they already play. IDEA Samsung presents Quest for Dyslexia—the hacked gaming quests that help detect signs of dyslexia. HOW Working with one of the country's biggest game developers, we hacked Young Warrior —the biggest adventure game of the year and China's equivalent to World of Warcraft. Dyslexics have difficulty recognising the shapes of Chinese characters and often confuse words of a similar shape. Using over 100 of these commonly-mistaken words, we redesigned the gaming quests and let kids play the game， just as they normally would. The quests are a key feature in the game. This is where a child with dyslexia might find it difficult to visualise the characters. -so ‘water'（水）might be misread as ‘wood'（木） ",
+  "blocks": [
+   {
+    "t": "GUEST FOR DYSLEAIK",
+    "h": 0.10804936335637016,
+    "x": 0.06091007235980119,
+    "y": 0.47906838301651744,
+    "w": 0.8854880560012092
+   },
+   {
+    "t": "THE HACKED GAMING QUESTS THAT HELP DETECT SIGNS OF DYSLEXIA",
+    "h": 0.02870285460998967,
+    "x": 0.06831395556001463,
+    "y": 0.4405594402576277,
+    "w": 0.872093019031343
+   },
+   {
+    "t": "-Teft （左）might be misread as right （右）",
+    "h": 0.01953921951614057,
+    "x": 0.3414297414721536,
+    "y": 0.16875565484536315,
+    "w": 0.132541020711263
+   },
+   {
+    "t": "SAMSUNG",
+    "h": 0.016528144249549293,
+    "x": 0.8154069762314626,
+    "y": 0.09221311470594096,
+    "w": 0.06831395436847021
+   },
+   {
+    "t": "get the help they need at a key time in their learning development.",
+    "h": 0.016393115970638195,
+    "x": 0.06825090454729116,
+    "y": 0.30116979020932577,
+    "w": 0.20505796160016743
+   },
+   {
+    "t": "game of the year and China's equivalent to World of Warcraft.",
+    "h": 0.0158193161437562,
+    "x": 0.3400509789105212,
+    "y": 0.31752472750056804,
+    "w": 0.19198381333124065
+   },
+   {
+    "t": "RESULTS",
+    "h": 0.015406631256316916,
+    "x": 0.7542695450305319,
+    "y": 0.36217373359841365,
+    "w": 0.04087951448228622
+   },
+   {
+    "t": "Working with one of the country's biggest game developers, we hacked Young Warrior —the biggest adventure",
+    "h": 0.014493293362063953,
+    "x": 0.3401162849691055,
+    "y": 0.3318181819420116,
+    "w": 0.3459302205888052
+   },
+   {
+    "t": "BACKGROUND",
+    "h": 0.014461767423402994,
+    "x": 0.07122093184418254,
+    "y": 0.36258741281904416,
+    "w": 0.06540697339981322
+   },
+   {
+    "t": "HOW",
+    "h": 0.014461767423402994,
+    "x": 0.3662790699367944,
+    "y": 0.3625874128503075,
+    "w": 0.02180232509734137
+   },
+   {
+    "t": "Dyslexia affects Over 15 million children in Hong Kong & Mainland China.",
+    "h": 0.014444571941882534,
+    "x": 0.0683139627336143,
+    "y": 0.3339160839255646,
+    "w": 0.21947673010447666
+   },
+   {
+    "t": "The hacked game acted as an early detection tool.",
+    "h": 0.014103790763374757,
+    "x": 0.7383093299229091,
+    "y": 0.3322998168046577,
+    "w": 0.1687198063683889
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of gaming to discreetly detect dyslexia, overcoming parental reluctance and reaching a wide audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "QUEST FOR DYSLEXIA",
+   "why_it_won": "Innovative use of gaming to discreetly identify dyslexia, overcoming social stigma and reaching a wide audience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of gaming to discreetly detect dyslexia, overcoming social stigma and reaching a wide audience effectively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Gamified dyslexia detection via popular game, blending tech and social good."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "QUEST FOR DYSLEXIA",
+   "why_it_won": "Turned gaming into dyslexia detection tool with bold visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Hacked game detects dyslexia in kids via misread quests, blending tech and social good."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative approach to raising dyslexia awareness through gaming."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "QUEST FOR DYSLEXIA",
+   "why_it_won": "Innovative approach to raising awareness about dyslexia."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative approach to raising awareness about dyslexia."
+  }
+ }
+}

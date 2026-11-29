@@ -1,0 +1,211 @@
+{
+ "id": "2711",
+ "year": 2012,
+ "group": "Digital / Social / Interactive",
+ "medal": "Gold",
+ "agency": "Leo Burnett Hong Kong",
+ "advertiser": "7-Eleven Hong Kong",
+ "title": "Egg Tart",
+ "md5": "641d8218d7a080ad8ae5de1e8ac2fa85",
+ "px": 1189,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/A-7A-0283.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:14:38",
+ "A": {
+  "px_w": 1189,
+  "px_h": 1444,
+  "aspect": 0.823,
+  "white_share": 0.009,
+  "dark_share": 0.111,
+  "saturation": 0.264,
+  "edge_density": 0.058,
+  "text_area": 0.213,
+  "h_seams": 21,
+  "v_seams": 9,
+  "dominant": "#839C83"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 557,
+  "ocr_zh": 2,
+  "ocr_latin": 533,
+  "zh_share": 0.004,
+  "headline_h": 0.0627,
+  "median_h": 0.0146,
+  "type_ratio": 4.28,
+  "text_coverage": 0.104,
+  "ocr_text": "三国THE TNY CHARVS OF NOSTALGA 7-Eleven's gift colleetions are long time favourites of the city. \"The Tiny Charms of Nostalgia” are decorative charms featuring nostalgic memorabila from Hong Kong's past that everyone knows and loves. To create buzz around this, videos featuring fanatics making real working miniatures of these items were spread online and through their fans to boost excitement and anticipation for this collection. EGG TART First introduced in the 1940's in Cha Chaan Tengs （Hong Kong-style cafes）， they quickly became staples of Chinese restaurants everywhere. Even today, they re popular desserts and snacks for Yum Cha and afternoon tea.",
+  "blocks": [
+   {
+    "t": "三国THE TNY CHARVS OF NOSTALGA",
+    "h": 0.06266666603088389,
+    "x": 0.05555556705734245,
+    "y": 0.9208333334895833,
+    "w": 0.8030302805570322
+   },
+   {
+    "t": "EGG TART",
+    "h": 0.02180232620239264,
+    "x": 0.4893992942849666,
+    "y": 0.11627906948229472,
+    "w": 0.0883392204201236
+   },
+   {
+    "t": "To create buzz around this, videos featuring fanatics making",
+    "h": 0.017170722961425744,
+    "x": 0.48927448428933,
+    "y": 0.2266729426920281,
+    "w": 0.3324521181794881
+   },
+   {
+    "t": "\"The Tiny Charms of Nostalgia” are decorative charms",
+    "h": 0.017039140701293976,
+    "x": 0.4911156071495984,
+    "y": 0.2878746681704968,
+    "w": 0.33055965752676947
+   },
+   {
+    "t": "First introduced in the 1940's in Cha Chaan Tengs",
+    "h": 0.01602131271362306,
+    "x": 0.4893191023646434,
+    "y": 0.09294067320432553,
+    "w": 0.3323350167071689
+   },
+   {
+    "t": "（Hong Kong-style cafes）， they quickly became staples of",
+    "h": 0.014709302425384485,
+    "x": 0.4893992917032987,
+    "y": 0.07249999979368249,
+    "w": 0.3339222644977407
+   },
+   {
+    "t": "Chinese restaurants everywhere. Even today, they re popular",
+    "h": 0.01462790679931647,
+    "x": 0.48939929168813057,
+    "y": 0.05087209313816332,
+    "w": 0.33392226449774076
+   },
+   {
+    "t": "for this collection.",
+    "h": 0.0146214857101441,
+    "x": 0.489118135269893,
+    "y": 0.16697680999957476,
+    "w": 0.1030647769153914
+   },
+   {
+    "t": "everyone knows and loves.",
+    "h": 0.014594272613525305,
+    "x": 0.49100278710530754,
+    "y": 0.24819913677154903,
+    "w": 0.15573984102084593
+   },
+   {
+    "t": "featuring nostalgic memorabila from Hong Kong's past that",
+    "h": 0.014558139324188146,
+    "x": 0.48939929169105895,
+    "y": 0.26744186057985386,
+    "w": 0.3339222644977407
+   },
+   {
+    "t": "7-Eleven's gift colleetions are long time favourites of the city.",
+    "h": 0.013174418449401815,
+    "x": 0.4911660806543535,
+    "y": 0.30950000005933953,
+    "w": 0.3321554710045186
+   },
+   {
+    "t": "real working miniatures of these items were spread online",
+    "h": 0.013151162624359114,
+    "x": 0.4911660806736339,
+    "y": 0.20784883731338044,
+    "w": 0.3321554710045186
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of video and miniature charms to evoke nostalgia and create buzz for 7-Eleven's collection."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE TINY CHARMS OF NOSTALGIA",
+   "why_it_won": "Effectively uses miniature objects to evoke nostalgia and create buzz for a collection."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "It effectively uses nostalgia and miniature charms to engage the audience, creating buzz through online videos."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Nostalgic charm + miniature craft = emotional resonance"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE TINY CHARMS OF NOSTALGIA",
+   "why_it_won": "Turns snack into collectible; nostalgia + craft = emotional resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative fusion of food and charm design evokes nostalgia and delight."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures nostalgia through relatable imagery and effective storytelling."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE TINY CHARMS OF NOSTALGIA",
+   "why_it_won": "Evokes nostalgia through relatable imagery and warm tones."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Nostalgic representation of beloved local treats."
+  }
+ }
+}

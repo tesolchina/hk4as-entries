@@ -1,0 +1,126 @@
+{
+ "id": "1060",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Dentsu, Young & Rubicam ",
+ "advertiser": "Hong Kong Yakult Co Ltd",
+ "title": "Neighbour",
+ "md5": "70bae108cd120a617838d148832c8611",
+ "px": 908,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/081.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:02:30",
+ "A": {
+  "px_w": 908,
+  "px_h": 1424,
+  "aspect": 0.638,
+  "white_share": 0.441,
+  "dark_share": 0.11,
+  "saturation": 0.176,
+  "edge_density": 0.07,
+  "text_area": 0.23,
+  "h_seams": 22,
+  "v_seams": 1,
+  "dominant": "#BCB7AB"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous personification of a product creating a memorable and engaging narrative for the brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Humorous and memorable visual storytelling, effectively using an exaggerated product mascot to create a narrative."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequential narrative and exaggerated expressions create a humorous and memorable story, effectively engaging the viewer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Yakult mascot disrupts domestic scenes with absurd humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Absurd scale shift + domestic chaos = memorable brand surprise"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Whimsical Yakult mascot disrupts domestic scenes with absurd humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to engage the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Unexpected Guests in Your Home",
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor and unexpected elements."
+  }
+ }
+}

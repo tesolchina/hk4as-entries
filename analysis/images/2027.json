@@ -1,0 +1,126 @@
+{
+ "id": "2027",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Penguin Group",
+ "title": "Gripping Novel : Girl",
+ "md5": "c59981b304777277477d88d2512518df",
+ "px": 1398,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/022.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:04:48",
+ "A": {
+  "px_w": 1398,
+  "px_h": 882,
+  "aspect": 1.585,
+  "white_share": 0.231,
+  "dark_share": 0.307,
+  "saturation": 0.309,
+  "edge_density": 0.127,
+  "text_area": 0.444,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#746E5C"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image captures a realistic urban scene, with a subtle human element, conveying a sense of everyday life."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The image captures a sense of urban life and movement, with a subtle human element."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image captures a modern urban landscape with a pedestrian bridge and winding road, conveying a sense of movement and city life."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Urban stillness evokes quiet contemplation in bustling city."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on falling cups and child’s expression creates memorable irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Urban geometry and quiet solitude captured with precision and mood."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures urban life with striking composition and perspective."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "A Journey Through Urban Landscapes",
+   "why_it_won": "Captures the essence of urban life and movement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures urban architecture with a unique perspective."
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "1423",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "M&C Saatchi ",
+ "advertiser": "Wing Tai Asia ",
+ "title": "Egg Tart",
+ "md5": "0f0a2ca6b9ab1767ceeab06262ee574a",
+ "px": 1576,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/094.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:31:07",
+ "A": {
+  "px_w": 1576,
+  "px_h": 2349,
+  "aspect": 0.671,
+  "white_share": 0.13,
+  "dark_share": 0.248,
+  "saturation": 0.182,
+  "edge_density": 0.072,
+  "text_area": 0.268,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#847177"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 109,
+  "ocr_zh": 56,
+  "ocr_latin": 23,
+  "zh_share": 0.709,
+  "headline_h": 0.0218,
+  "median_h": 0.0138,
+  "type_ratio": 1.58,
+  "text_coverage": 0.02,
+  "ocr_text": "LAFE 現推出955-1,080呎3房2廳單位 實力買家信心價：每呎由$4,580起 即將入伙 今日開放現樓示範單位 請即致電：2199 7898 九龍塘街前圖道51號 大戶芳華 九龍塘陶源 再現 ④ watar IHE BLOOMSTELLE",
+  "blocks": [
+   {
+    "t": "LAFE",
+    "h": 0.021802325958901303,
+    "x": 0.4437229444661208,
+    "y": 0.24418604645913944,
+    "w": 0.04329004142490134
+   },
+   {
+    "t": "今日開放現樓示範單位",
+    "h": 0.018895348082197505,
+    "x": 0.04978354603389953,
+    "y": 0.08284883762617334,
+    "w": 0.20129870884309567
+   },
+   {
+    "t": "請即致電：2199 7898",
+    "h": 0.01749999999999996,
+    "x": 0.04978354605908946,
+    "y": 0.062499999873914636,
+    "w": 0.20562771250148715
+   },
+   {
+    "t": "大戶芳華",
+    "h": 0.015216418327169245,
+    "x": 0.3635175872892951,
+    "y": 0.12175225597053618,
+    "w": 0.09114664339172052
+   },
+   {
+    "t": "九龍塘陶源 再現",
+    "h": 0.014569519529951336,
+    "x": 0.3874458880700665,
+    "y": 0.10755813996497177,
+    "w": 0.1341991327740819
+   },
+   {
+    "t": "實力買家信心價：每呎由$4,580起 即將入伙",
+    "h": 0.013081395575340715,
+    "x": 0.04761904939868738,
+    "y": 0.11046511618563837,
+    "w": 0.2705627673773596
+   },
+   {
+    "t": "現推出955-1,080呎3房2廳單位",
+    "h": 0.011627906636988872,
+    "x": 0.04761904373980169,
+    "y": 0.12500000017619717,
+    "w": 0.20129870884309564
+   },
+   {
+    "t": "九龍塘街前圖道51號",
+    "h": 0.011627906636988872,
+    "x": 0.04761904638132786,
+    "y": 0.03779069785592404,
+    "w": 0.11038961265292871
+   },
+   {
+    "t": "④ watar",
+    "h": 0.008936170212765937,
+    "x": 0.5779220784938985,
+    "y": 0.039148936299513104,
+    "w": 0.04329004142490134
+   },
+   {
+    "t": "IHE BLOOMSTELLE",
+    "h": 0.0073626915951992,
+    "x": 0.6883116877383331,
+    "y": 0.03914893611100545,
+    "w": 0.1190476199697117
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes a luxurious lifestyle through detailed vignettes, appealing to a sophisticated audience for real estate."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "大戶的芳華 九龍塘陶源 再現",
+   "why_it_won": "The ad effectively uses a series of vignettes to evoke a sophisticated and aspirational lifestyle, subtly linking it to the property."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a series of intimate, luxurious vignettes to evoke a sophisticated lifestyle, appealing to aspirational buyers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Luxury lifestyle storytelling through fragmented elegance and emotional gaze."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "太太，酥皮蛋撻，小心燙。",
+   "why_it_won": "Luxury lifestyle implied through tea ritual; visual pun on 'cafe' and 'life'."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Luxury lifestyle imagery evokes desire for upscale living."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant portrayal of tea culture and sophistication."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Essence of Afternoon Tea Experience",
+   "why_it_won": "Captivating visuals evoke luxury and sophistication."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the elegance of tea culture with a warm aesthetic."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "863",
+ "year": 1998,
+ "group": "Promo & Direct",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "The Hide Away Herbal Aromatic Spa",
+ "title": "Mouse Pad",
+ "md5": "c853134193ce2a959679e71bf8d88ced",
+ "px": 1212,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/057.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:47:36",
+ "A": {
+  "px_w": 1212,
+  "px_h": 870,
+  "aspect": 1.393,
+  "white_share": 0.122,
+  "dark_share": 0.139,
+  "saturation": 0.365,
+  "edge_density": 0.02,
+  "text_area": 0.057,
+  "h_seams": 23,
+  "v_seams": 27,
+  "dominant": "#8A6356"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 19,
+  "ocr_zh": 0,
+  "ocr_latin": 19,
+  "zh_share": 0.0,
+  "headline_h": 0.044,
+  "median_h": 0.0419,
+  "type_ratio": 1.05,
+  "text_coverage": 0.009,
+  "ocr_text": "Massuge THE HIIDE AWAY",
+  "blocks": [
+   {
+    "t": "THE HIIDE AWAY",
+    "h": 0.04396424652142117,
+    "x": 0.6902068873289474,
+    "y": 0.12259728252802671,
+    "w": 0.12246543121337894
+   },
+   {
+    "t": "Massuge",
+    "h": 0.03993332286399065,
+    "x": 0.4880342551830306,
+    "y": 0.6526424870232725,
+    "w": 0.08341844940185544
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the mouse movement as a visual pun for massage, creating an engaging and memorable ad."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Massage",
+   "why_it_won": "Cleverly uses a mousepad to suggest a massage, creating an unexpected and engaging ad for a spa."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The mousepad's image of a body suggests a relaxing massage, creating a clever, tactile connection to the service."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Mouse pad mimics massage, clever tactile metaphor for relaxation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Massage",
+   "why_it_won": "Clever visual pun: mouse pad as massage surface, blending tech with relaxation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Mouse on back implies massage, clever ad for spa."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of imagery to convey relaxation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Massage.",
+   "why_it_won": "Clever use of imagery to convey relaxation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey a message."
+  }
+ }
+}

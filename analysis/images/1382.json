@@ -1,0 +1,190 @@
+{
+ "id": "1382",
+ "year": 2003,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "ICI Paints ",
+ "title": "Horse Racing",
+ "md5": "acc697ec056dd015c08c0c169716d3e8",
+ "px": 946,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/051.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:27:53",
+ "A": {
+  "px_w": 946,
+  "px_h": 1175,
+  "aspect": 0.805,
+  "white_share": 0.337,
+  "dark_share": 0.0,
+  "saturation": 0.098,
+  "edge_density": 0.024,
+  "text_area": 0.077,
+  "h_seams": 35,
+  "v_seams": 22,
+  "dominant": "#DDF2E5"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 90,
+  "ocr_zh": 60,
+  "ocr_latin": 18,
+  "zh_share": 0.769,
+  "headline_h": 0.0685,
+  "median_h": 0.0235,
+  "type_ratio": 2.91,
+  "text_coverage": 0.062,
+  "ocr_text": "SFX：感性音樂 MVO：各位聽眾，我叫阿強呀， 係一個幾感性油漆師傅， 呢一刻，你係唔係同我一樣， 全情投入，聽緊馬仔呢？ 我用係利登漆，你呢？ SLOGAN:ICI利登漆 油漆師傅心得 ICI",
+  "blocks": [
+   {
+    "t": "ICI",
+    "h": 0.0685,
+    "x": 0.7942238263188476,
+    "y": 0.20049999953426734,
+    "w": 0.09205776238293384
+   },
+   {
+    "t": "我用係利登漆，你呢？",
+    "h": 0.032069767951965256,
+    "x": 0.35379061962100805,
+    "y": 0.7209302329797513,
+    "w": 0.2707581135056774
+   },
+   {
+    "t": "全情投入，聽緊馬仔呢？",
+    "h": 0.030697674751281823,
+    "x": 0.35198556694764105,
+    "y": 0.7600000000639023,
+    "w": 0.3014440311408191
+   },
+   {
+    "t": "油漆師傅心得",
+    "h": 0.025719856262207075,
+    "x": 0.35187419385278335,
+    "y": 0.6462970488207807,
+    "w": 0.16989782108283197
+   },
+   {
+    "t": "係一個幾感性油漆師傅，",
+    "h": 0.023500000000000076,
+    "x": 0.3537906147523783,
+    "y": 0.8414999998334358,
+    "w": 0.3032490984993692
+   },
+   {
+    "t": "呢一刻，你係唔係同我一樣，",
+    "h": 0.023255813598632824,
+    "x": 0.3537906150926866,
+    "y": 0.8037790701386681,
+    "w": 0.3592057696040373
+   },
+   {
+    "t": "SLOGAN:ICI利登漆",
+    "h": 0.02200000000000002,
+    "x": 0.21660649870346219,
+    "y": 0.6859999996767204,
+    "w": 0.25631768836738156
+   },
+   {
+    "t": "SFX：感性音樂",
+    "h": 0.02199999999999991,
+    "x": 0.28519855906760205,
+    "y": 0.920000000404287,
+    "w": 0.18050540900378492
+   },
+   {
+    "t": "MVO：各位聽眾，我叫阿強呀，",
+    "h": 0.02180232620239264,
+    "x": 0.27436823370343766,
+    "y": 0.8808139531861319,
+    "w": 0.38267147467003104
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, concise text-based ad. The speech bubble format is engaging and the message is direct."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The ad uses a speech bubble to present a script, implying a radio ad or voiceover."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a speech bubble to present a monologue, creating a direct and personal connection with the audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist text design with strong brand voice wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Emotional storytelling through voice, elevating paint to passion."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative voice + brand integration in minimal design"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "ICI利登漆",
+   "why_it_won": "Effective communication of brand message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "3292",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Racing Car",
+ "md5": "58c5aa9637933ad0e4b109cddd410207",
+ "px": 571,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/025.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:53:57",
+ "A": {
+  "px_w": 571,
+  "px_h": 704,
+  "aspect": 0.811,
+  "white_share": 0.938,
+  "dark_share": 0.0,
+  "saturation": 0.087,
+  "edge_density": 0.029,
+  "text_area": 0.066,
+  "h_seams": 36,
+  "v_seams": 15,
+  "dominant": "#FBF3E5"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 15,
+  "ocr_zh": 6,
+  "ocr_latin": 7,
+  "zh_share": 0.462,
+  "headline_h": 0.0235,
+  "median_h": 0.0235,
+  "type_ratio": 1.0,
+  "text_coverage": 0.006,
+  "ocr_text": "用咗Rejoice，一旅就知.",
+  "blocks": [
+   {
+    "t": "用咗Rejoice，一旅就知.",
+    "h": 0.023500000000000076,
+    "x": 0.6397849467710066,
+    "y": 0.02599999963373245,
+    "w": 0.24014336789433377
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun combining a comb and a race car to imply speed and smoothness for hair."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "用咗 Rejoice,一梳就知.",
+   "why_it_won": "Clever visual pun combining a comb and a race car to imply speed and smoothness for hair."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a comb shaped like a race car cleverly implies speed and smoothness for hair."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Car-shaped comb visually puns on hair product efficacy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "用咗Rejoice,一梳就知.",
+   "why_it_won": "Visual pun merges car and comb; clever, minimal, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Car-shaped comb visually puns on product's sleek results."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun connecting hair care and speed."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Rejoice - A New Style",
+   "why_it_won": "Clever visual pun connecting hair care and speed."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of everyday objects to convey a message."
+  }
+ }
+}

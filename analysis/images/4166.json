@@ -1,0 +1,126 @@
+{
+ "id": "4166",
+ "year": 2024,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "MHK Restaurants Limited",
+ "title": "Sneak Joy",
+ "md5": "563ebf37fb0c81ed8c23e8e9aa338858",
+ "px": 800,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2024/H-101-0178_1__bMcDonalds-Plane.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:56:38",
+ "A": {
+  "px_w": 800,
+  "px_h": 567,
+  "aspect": 1.411,
+  "white_share": 0.003,
+  "dark_share": 0.022,
+  "saturation": 0.269,
+  "edge_density": 0.016,
+  "text_area": 0.026,
+  "h_seams": 23,
+  "v_seams": 31,
+  "dominant": "#6D5850"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures a relatable, slightly illicit moment of enjoying fast food where it's not typically allowed."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "SNEAK JOY",
+   "why_it_won": "Captures a relatable, slightly illicit moment with a clear product placement, creating intrigue and a sense of shared experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a candid, relatable moment of a passenger eating fast food on a plane, creating a sense of everyday realism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic travel moment with subtle brand integration"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "SNEAK JOY",
+   "why_it_won": "Authentic travel moment subtly branded, evokes quiet joy in mundane luxury."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Authentic travel moment, natural lighting, relatable passenger scene."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a relatable moment of travel and enjoyment."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "SNEAK JOY",
+   "why_it_won": "Captures a relatable moment of joy in travel."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a relatable moment in a unique setting."
+  }
+ }
+}

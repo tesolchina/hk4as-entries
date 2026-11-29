@@ -1,0 +1,126 @@
+{
+ "id": "1712",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "Diageo Greater China Ltd",
+ "title": "Guinness Passport to Greatness",
+ "md5": "ef94df2f5de79d2800f42f5372638a4c",
+ "px": 560,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/432.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:51:48",
+ "A": {
+  "px_w": 560,
+  "px_h": 405,
+  "aspect": 1.383,
+  "white_share": 0.02,
+  "dark_share": 0.0,
+  "saturation": 0.124,
+  "edge_density": 0.044,
+  "text_area": 0.169,
+  "h_seams": 4,
+  "v_seams": 15,
+  "dominant": "#857D72"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcases a mobile app for Guinness Hong Kong Sevens, offering practical tools and social interaction for event-goers."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "It effectively demonstrates the utility and features of the Guinness mobile app for the Hong Kong Sevens."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "It effectively showcases the utility and features of the Guinness mobile app in a practical, user-friendly context."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Phone screen lists absurd bar requests, blending tech with pub humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun: phone as bar menu, blending tech and pub culture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Phone screen lists absurd questions, ends with Guinness bar invite—clever brand twist."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Innovative use of mobile interaction to engage consumers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Guinness Hong Kong Winner 2004",
+   "why_it_won": "Engaging interaction with the audience through humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of mobile technology in advertising."
+  }
+ }
+}

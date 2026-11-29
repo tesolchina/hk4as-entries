@@ -1,0 +1,211 @@
+{
+ "id": "1378",
+ "year": 2003,
+ "group": "Radio / Audio",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Kubrick ",
+ "title": "Dish Washing",
+ "md5": "c90fd9f6f64a724ff9c317e67b5d54d3",
+ "px": 933,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/049.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:27:34",
+ "A": {
+  "px_w": 933,
+  "px_h": 1178,
+  "aspect": 0.792,
+  "white_share": 0.345,
+  "dark_share": 0.0,
+  "saturation": 0.091,
+  "edge_density": 0.036,
+  "text_area": 0.099,
+  "h_seams": 31,
+  "v_seams": 23,
+  "dominant": "#E0F3E2"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 161,
+  "ocr_zh": 119,
+  "ocr_latin": 17,
+  "zh_share": 0.875,
+  "headline_h": 0.0402,
+  "median_h": 0.0234,
+  "type_ratio": 1.72,
+  "text_coverage": 0.106,
+  "ocr_text": "男人：…好边呀，你洗碗吖… 女人：根據哲學家沙特嘅存在主義， 先有存在，後有本質； 本質本來虛無，直至被人賦予價值， 本質先開始形成， 而當我嘅存在，被建基於洗碗呢種本質， 我嘅存在意義就被扭曲， 同時導致本質嘅存在價值扭曲， 你明唔明白呀？ 男人：…得喇…我洗喇… MVO：知識嘅力量，問你怕未？ 睇多啲書， Kubrick書店。 kulorck",
+  "blocks": [
+   {
+    "t": "kulorck",
+    "h": 0.04020547294616694,
+    "x": 0.7006048696710163,
+    "y": 0.17175772963530223,
+    "w": 0.22631319604738798
+   },
+   {
+    "t": "你明唔明白呀？",
+    "h": 0.031018335342407277,
+    "x": 0.29351708342451377,
+    "y": 0.6044036231939094,
+    "w": 0.19645207337658815
+   },
+   {
+    "t": "男人：…好边呀，你洗碗吖…",
+    "h": 0.02519339561462408,
+    "x": 0.22553160020663957,
+    "y": 0.9155292384462643,
+    "w": 0.3434734151820944
+   },
+   {
+    "t": "男人：…得喇…我洗喇…",
+    "h": 0.025063211441040067,
+    "x": 0.22736290326138134,
+    "y": 0.5681958873093391,
+    "w": 0.30680298082756274
+   },
+   {
+    "t": "MVO：知識嘅力量，問你怕未？",
+    "h": 0.025000000000000022,
+    "x": 0.21467890543285398,
+    "y": 0.5290000003096824,
+    "w": 0.38165136780401676
+   },
+   {
+    "t": "先有存在，後有本質；",
+    "h": 0.023499999999999965,
+    "x": 0.297247708841338,
+    "y": 0.838499999678337,
+    "w": 0.27155962857333094
+   },
+   {
+    "t": "我嘅存在意義就被扭曲，",
+    "h": 0.023499999999999965,
+    "x": 0.2935779855826564,
+    "y": 0.6845000001410901,
+    "w": 0.30091742313269415
+   },
+   {
+    "t": "女人：根據哲學家沙特嘅存在主義，",
+    "h": 0.023255813598632824,
+    "x": 0.223853220410653,
+    "y": 0.876453488556568,
+    "w": 0.4293577791464449
+   },
+   {
+    "t": "同時導致本質嘅存在價值扭曲，",
+    "h": 0.023255813598632713,
+    "x": 0.2954128376108963,
+    "y": 0.6468023257649431,
+    "w": 0.38715597595831364
+   },
+   {
+    "t": "睇多啲書，",
+    "h": 0.02203488445281976,
+    "x": 0.29357798130215446,
+    "y": 0.4924999996281598,
+    "w": 0.1339449545349738
+   },
+   {
+    "t": "本質先開始形成，",
+    "h": 0.02200000000000002,
+    "x": 0.29541284168906234,
+    "y": 0.7629999999001189,
+    "w": 0.2183486283427537
+   },
+   {
+    "t": "Kubrick書店。",
+    "h": 0.02200000000000002,
+    "x": 0.2935779855380623,
+    "y": 0.4519999999567076,
+    "w": 0.17981650612571026
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses philosophical concepts in a mundane context to promote reading and a bookstore."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "知識嘅力量,問你怕未?",
+   "why_it_won": "Cleverly uses a domestic argument to highlight the power of knowledge and reading."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a humorous dialogue to promote reading and a bookstore, effectively conveying its message with wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Philosophy meets domestic banter, witty twist on existentialism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "知識嘅力量，問你怕未？",
+   "why_it_won": "Philosophy meets domestic banter—smart, witty, and culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Witty existential humor elevates mundane chore into philosophical punchline."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative dialogue engaging philosophical themes."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "知識的力量，問你怕未？",
+   "why_it_won": "Clever dialogue engaging the audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "A unique blend of dialogue and visual design."
+  }
+ }
+}

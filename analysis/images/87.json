@@ -1,0 +1,211 @@
+{
+ "id": "87",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Lintas Hong Kong ",
+ "advertiser": "Government Info Services Dept.",
+ "title": "Taffic Light-Jay Walker",
+ "md5": "bdd6dff0d608ab20fe5a0c4d1e744e8a",
+ "px": 522,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/068g.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:58:08",
+ "A": {
+  "px_w": 522,
+  "px_h": 1374,
+  "aspect": 0.38,
+  "white_share": 0.853,
+  "dark_share": 0.084,
+  "saturation": 0.055,
+  "edge_density": 0.07,
+  "text_area": 0.217,
+  "h_seams": 32,
+  "v_seams": 11,
+  "dominant": "#E1DFDF"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 352,
+  "ocr_zh": 0,
+  "ocr_latin": 345,
+  "zh_share": 0.0,
+  "headline_h": 0.0226,
+  "median_h": 0.0192,
+  "type_ratio": 1.18,
+  "text_coverage": 0.199,
+  "ocr_text": "BRONZE Advertiser GOVERNMENT INFORMATION SERVICES Product/ Service ROAD SAFETY CAMPAIGN Entry Title TAFFIC LIGHT -JAY WALKER Agency LINTAS: HONG KONG LTD Creative Director JIMMY LAM Writer JIMMY LAM/IOHN FUERY/ VICTOR WONG Art Director NORMAN CHONG/BENNY CHENG Client Seruice HENRY CHAN/SYLVIA WONG Agency Producer JULIA KWAN Production House HONG KONG FILM Director WU HEI Cameraman WU HEI Editor MARK NORFOLK",
+  "blocks": [
+   {
+    "t": "Entry Title",
+    "h": 0.022575501441955526,
+    "x": 0.3771503762961542,
+    "y": 0.5759215521047876,
+    "w": 0.2113481019672595
+   },
+   {
+    "t": "Director",
+    "h": 0.022429391860961934,
+    "x": 0.4028750449600669,
+    "y": 0.15553412948611,
+    "w": 0.16399158678556736
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.02200559043884276,
+    "x": 0.32404663417890134,
+    "y": 0.25582357592874205,
+    "w": 0.3212595487895765
+   },
+   {
+    "t": "GOVERNMENT INFORMATION SERVICES",
+    "h": 0.021874591827392598,
+    "x": 0.049298994050567264,
+    "y": 0.6567469271258359,
+    "w": 0.8747565018503289
+   },
+   {
+    "t": "JIMMY LAM/IOHN FUERY/",
+    "h": 0.020628513336181653,
+    "x": 0.2095805696647561,
+    "y": 0.4069014617301293,
+    "w": 0.5464569894891037
+   },
+   {
+    "t": "JULIA KWAN",
+    "h": 0.020534883499145562,
+    "x": 0.33587786303471934,
+    "y": 0.23546511644950485,
+    "w": 0.2862595407586348
+   },
+   {
+    "t": "TAFFIC LIGHT -JAY WALKER",
+    "h": 0.02053488349914545,
+    "x": 0.17557252725198821,
+    "y": 0.5565000000778404,
+    "w": 0.6145038002415706
+   },
+   {
+    "t": "Agency",
+    "h": 0.020511628150939876,
+    "x": 0.41221374273853406,
+    "y": 0.5259999997461364,
+    "w": 0.14122136768541838
+   },
+   {
+    "t": "HONG KONG FILM",
+    "h": 0.020499999999999963,
+    "x": 0.2862595476513024,
+    "y": 0.1875000003587377,
+    "w": 0.3969465556897615
+   },
+   {
+    "t": "Production House",
+    "h": 0.020348836898803735,
+    "x": 0.31679389479412534,
+    "y": 0.20639534900860845,
+    "w": 0.33206106487073395
+   },
+   {
+    "t": "MARK NORFOLK",
+    "h": 0.020348836898803735,
+    "x": 0.3053435128533236,
+    "y": 0.03633720960292375,
+    "w": 0.3587786222759046
+   },
+   {
+    "t": "ROAD SAFETY CAMPAIGN",
+    "h": 0.019960865020751895,
+    "x": 0.19814424034731043,
+    "y": 0.6072434402304077,
+    "w": 0.5617490266498766
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The bronze medal itself is the dominant visual, signifying an award for the campaign details listed."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It provides credits for a campaign."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The entry board is a simple, text-based document listing credits for a road safety campaign. It's clear and functional."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on jaywalking with traffic light coin."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun on jaywalking with traffic light coin design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on jaywalker as coin, minimalist and impactful."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to road safety awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Taffic Light - Jay Walker",
+   "why_it_won": "Effective visual representation of road safety message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective visual communication for road safety."
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "505",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Hong Kong Telecom",
+ "title": "Imagine",
+ "md5": "e23533e042730b1f3256635f20ecbe09",
+ "px": 814,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/051.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:23:30",
+ "A": {
+  "px_w": 814,
+  "px_h": 868,
+  "aspect": 0.938,
+  "white_share": 0.33,
+  "dark_share": 0.11,
+  "saturation": 0.146,
+  "edge_density": 0.065,
+  "text_area": 0.219,
+  "h_seams": 5,
+  "v_seams": 4,
+  "dominant": "#83858A"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 148,
+  "ocr_zh": 4,
+  "ocr_latin": 132,
+  "zh_share": 0.029,
+  "headline_h": 0.0304,
+  "median_h": 0.025,
+  "type_ratio": 1.22,
+  "text_coverage": 0.045,
+  "ocr_text": "香港電訊 Objective of the Ad : Express Hongkong Telecom's \"can do\" philosophy: we can make dreams, however far-fetched， into realiry. Super ：What can be imagined, can be achieved.",
+  "blocks": [
+   {
+    "t": "Objective of the Ad : Express Hongkong Telecom's \"can do\" philosophy: we can make dreams, however far-fetched，",
+    "h": 0.030400865554809586,
+    "x": 0.006148561963448489,
+    "y": 0.09556615077482344,
+    "w": 0.9908064006488206
+   },
+   {
+    "t": "香港電訊",
+    "h": 0.02676772022247309,
+    "x": 0.7675417966798183,
+    "y": 0.3257806387523716,
+    "w": 0.10892683407391057
+   },
+   {
+    "t": "：What can be imagined, can be achieved.",
+    "h": 0.025000000000000022,
+    "x": 0.17492259762700696,
+    "y": 0.009999999873200549,
+    "w": 0.3452012442322428
+   },
+   {
+    "t": "into realiry.",
+    "h": 0.024415884017944256,
+    "x": 0.18699803637021703,
+    "y": 0.0691598126313202,
+    "w": 0.10330652428080025
+   },
+   {
+    "t": "Super",
+    "h": 0.02199999999999991,
+    "x": 0.0049290506362114775,
+    "y": 0.009999999926348702,
+    "w": 0.052609161019071086
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 202 (char 201)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "只要有夢想 凡事可成真",
+   "why_it_won": "Visually compelling and aspirational, effectively conveying the brand's 'can do' philosophy."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively conveys the 'can do' philosophy by showing dreams becoming reality through technology."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Moon face visual pun embodies dream-to-reality brand promise."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "只要有夢想 凡事可成真",
+   "why_it_won": "Visual pun on moon face + dream theme, strong brand metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Turns moon into smiling face, symbolizing dreams made real through telecom."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of dreams becoming reality."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "What he imagined, can be achieved.",
+   "why_it_won": "Creative representation of dreams and possibilities."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of dreams and aspirations."
+  }
+ }
+}

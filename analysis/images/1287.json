@@ -1,0 +1,183 @@
+{
+ "id": "1287",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "SPCA",
+ "title": "Signs",
+ "md5": "1c64edcbbecfeff6dfee2ca25bd3086b",
+ "px": 1847,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/105.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:20:39",
+ "A": {
+  "px_w": 1847,
+  "px_h": 2286,
+  "aspect": 0.808,
+  "white_share": 0.068,
+  "dark_share": 0.45,
+  "saturation": 0.213,
+  "edge_density": 0.029,
+  "text_area": 0.133,
+  "h_seams": 19,
+  "v_seams": 18,
+  "dominant": "#554C44"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 33,
+  "ocr_zh": 21,
+  "ocr_latin": 6,
+  "zh_share": 0.778,
+  "headline_h": 0.0785,
+  "median_h": 0.0267,
+  "type_ratio": 2.94,
+  "text_coverage": 0.05,
+  "ocr_text": "北方鬆獅園 溫温桑芝惟娹 白淨西施 800 S50n 。 SPCA 坐護動物協會",
+  "blocks": [
+   {
+    "t": "北方鬆獅園",
+    "h": 0.07851889168913706,
+    "x": 0.24280576130878784,
+    "y": 0.8401162783060492,
+    "w": 0.29496401832217267
+   },
+   {
+    "t": "溫温桑芝惟娹",
+    "h": 0.0527730092393236,
+    "x": 0.6020028413365615,
+    "y": 0.803639527864287,
+    "w": 0.3228608168564834
+   },
+   {
+    "t": "S50n",
+    "h": 0.037839020122484635,
+    "x": 0.7985611504947199,
+    "y": 0.25000000032900416,
+    "w": 0.04136690742525706
+   },
+   {
+    "t": "白淨西施",
+    "h": 0.03299926397368658,
+    "x": 0.6291721672958919,
+    "y": 0.7277251398360691,
+    "w": 0.17695227949134196
+   },
+   {
+    "t": "。",
+    "h": 0.020348836743612653,
+    "x": 0.08453237404379285,
+    "y": 0.10319767490581,
+    "w": 0.010791366750543777
+   },
+   {
+    "t": "800",
+    "h": 0.01896528893151206,
+    "x": 0.7571942450642721,
+    "y": 0.47812773438474443,
+    "w": 0.034172660860664394
+   },
+   {
+    "t": "SPCA",
+    "h": 0.013592035021577575,
+    "x": 0.1006159492513658,
+    "y": 0.05497723833065238,
+    "w": 0.048768101316509826
+   },
+   {
+    "t": "坐護動物協會",
+    "h": 0.011878435380189734,
+    "x": 0.0988916420074442,
+    "y": 0.04347938718389455,
+    "w": 0.0755980107691381
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses real-life pet shop signs to highlight the commodification of animals, creating a powerful, ironic message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "飼養寵物，一生一世，咪玩完鬆。",
+   "why_it_won": "Cleverly uses neon signs for pet breeds in a seedy alley to highlight the seriousness of pet ownership."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses irony by placing pet names on signs that resemble those for adult entertainment, highlighting the issue of pet abandonment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Ironically mimics brothel signs to protest pet trade."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "飼養寵物，一生一世，咪玩完鬆。",
+   "why_it_won": "Uses pet shop signage to mock human commodification, ironic contrast wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Ironically uses pet shop signs to critique animal commodification."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique visual representation of urban life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Choose Wisely for a Better Life",
+   "why_it_won": "Strong visual contrast highlights the message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a unique blend of culture and expression."
+  }
+ }
+}

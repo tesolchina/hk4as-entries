@@ -1,0 +1,126 @@
+{
+ "id": "36",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Conrad International ",
+ "title": "Onions, Tomato, Egg, Brush, Wine",
+ "md5": "3ed565eb12fdcf46eb86af9b5d516338",
+ "px": 1461,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/034.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:53:28",
+ "A": {
+  "px_w": 1461,
+  "px_h": 3151,
+  "aspect": 0.464,
+  "white_share": 0.655,
+  "dark_share": 0.04,
+  "saturation": 0.141,
+  "edge_density": 0.048,
+  "text_area": 0.163,
+  "h_seams": 28,
+  "v_seams": 14,
+  "dominant": "#E2D0CC"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant food photography with ample white space and minimal text creates a sophisticated, aspirational feel."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Elegant photography and minimalist layout effectively convey a premium, sophisticated brand image for the hotel."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of images effectively showcases the hotel's luxurious and refined offerings, appealing to a sophisticated audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Luxury food styling with elegant minimalism and brand cohesion"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Elegant still lifes elevate luxury dining with quiet sophistication."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant still life with rich textures and warm tones"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating visuals that evoke a sense of warmth and culinary delight."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Art of Culinary Experience",
+   "why_it_won": "Strong visual appeal and effective storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captivating composition and use of color."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "1628",
+ "year": 2005,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike Suntan",
+ "md5": "66d3568cea2e30ee297b6a1ead8d7f2d",
+ "px": 945,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/137.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:39:45",
+ "A": {
+  "px_w": 945,
+  "px_h": 1472,
+  "aspect": 0.642,
+  "white_share": 0.104,
+  "dark_share": 0.023,
+  "saturation": 0.088,
+  "edge_density": 0.038,
+  "text_area": 0.121,
+  "h_seams": 18,
+  "v_seams": 16,
+  "dominant": "#9D9492"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The image effectively communicates dedication to outdoor activity through visible tan lines, a clear visual metaphor."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "The visual effectively communicates the product's benefit through a simple, relatable, and authentic image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The tan lines cleverly highlight the product's use and the dedication of the athlete, creating an impactful visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Shadow forms Nike swoosh, merging athlete and brand identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "outdoor",
+   "why_it_won": "Shadow forms Nike swoosh—clever visual pun on athletic identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Raw, unfiltered athlete portrait with powerful shadow symbolism."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful portrayal of human resilience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Outlook",
+   "why_it_won": "Strong visual impact and clear message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures genuine joy and connection in everyday moments."
+  }
+ }
+}

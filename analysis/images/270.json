@@ -1,0 +1,176 @@
+{
+ "id": "270",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "BSB Hong Kong",
+ "advertiser": "Garden Bread",
+ "title": "Bikini",
+ "md5": "278ae16ff4196081fd8b526dd7ad2d84",
+ "px": 630,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/056.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:08:21",
+ "A": {
+  "px_w": 630,
+  "px_h": 715,
+  "aspect": 0.881,
+  "white_share": 0.865,
+  "dark_share": 0.01,
+  "saturation": 0.016,
+  "edge_density": 0.112,
+  "text_area": 0.369,
+  "h_seams": 7,
+  "v_seams": 8,
+  "dominant": "#E6E6E4"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 318,
+  "ocr_zh": 0,
+  "ocr_latin": 296,
+  "zh_share": 0.0,
+  "headline_h": 0.0843,
+  "median_h": 0.0289,
+  "type_ratio": 2.92,
+  "text_coverage": 0.177,
+  "ocr_text": "1001 USES Jora STALE BA8EL fig.oue Orjanic Piek-1-Boo Bikini Or alternatively, set a fresh Basel. Thats right. A real American Bagel Irom Petrolsky's baked Ireshi every day They re tasty they re delicious, theyre untque！ They re In llavours like cinnamon-ratsin, onion, garic, olueberry and plain. And they re somins lo a slore near you. So so oul and bas a bagel today! PetrOtskss",
+  "blocks": [
+   {
+    "t": "Jora STALE BA8EL",
+    "h": 0.0843023223876953,
+    "x": 0.16501650255468567,
+    "y": 0.6933139553486669,
+    "w": 0.691419135969424
+   },
+   {
+    "t": "1001 USES",
+    "h": 0.06972510528564446,
+    "x": 0.30169955393095577,
+    "y": 0.7979862846105295,
+    "w": 0.43125435767460624
+   },
+   {
+    "t": "They re In llavours like cinnamon-ratsin, onion, garic, olueberry and plain. And",
+    "h": 0.02920567703247079,
+    "x": 0.16490286675789628,
+    "y": 0.10474916521160749,
+    "w": 0.7131403079774403
+   },
+   {
+    "t": "they re somins lo a slore near you. So so oul and bas a bagel today! PetrOtskss",
+    "h": 0.02888858604431155,
+    "x": 0.16489162292611204,
+    "y": 0.06987811389135545,
+    "w": 0.7131321330075907
+   },
+   {
+    "t": "Or alternatively, set a fresh Basel. Thats right. A real American Bagel",
+    "h": 0.028807157516479553,
+    "x": 0.21446382675148126,
+    "y": 0.17534736904531845,
+    "w": 0.6651713168851093
+   },
+   {
+    "t": "Irom Petrolsky's baked Ireshi every day They re tasty they re delicious, theyre untque！",
+    "h": 0.02728453826904298,
+    "x": 0.16331613332639358,
+    "y": 0.14134875004326863,
+    "w": 0.7162940450748438
+   },
+   {
+    "t": "fig.oue Orjanic Piek-1-Boo Bikini",
+    "h": 0.025289808273315395,
+    "x": 0.37442286375871947,
+    "y": 0.24766175948596936,
+    "w": 0.3303894666483399
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using bagels as a bikini top, creating an ironic and memorable image to promote fresh bagels."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "1001 USES for a STALE BAGEL",
+   "why_it_won": "Cleverly uses humor and an absurd visual to highlight the freshness of the advertised product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses humor and a visual pun to grab attention, then cleverly pivots to promote fresh bagels."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun turns stale bagel into bikini, boosting brand recall."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "1001 USES for a STALE BAGEL",
+   "why_it_won": "Visual pun + irony make stale bagel memorable and funny."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun turns stale bagel into bikini, blending humor and product appeal."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to promote a product."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "1001 USES for a STALE BAGEL",
+   "why_it_won": "Clever use of humor to promote fresh bagels."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on a common food item."
+  }
+ }
+}

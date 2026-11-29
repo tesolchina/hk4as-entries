@@ -1,0 +1,211 @@
+{
+ "id": "31",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "The Ball Partnership",
+ "advertiser": "Duchess Of Kent Children's Hospital At Sandy Bay  ",
+ "title": "Halo, Injury, Shoe",
+ "md5": "cd80d451b92b0c402a67ea14c9cff99f",
+ "px": 1658,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/027.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:52:59",
+ "A": {
+  "px_w": 1658,
+  "px_h": 2274,
+  "aspect": 0.729,
+  "white_share": 0.472,
+  "dark_share": 0.13,
+  "saturation": 0.064,
+  "edge_density": 0.075,
+  "text_area": 0.252,
+  "h_seams": 8,
+  "v_seams": 4,
+  "dominant": "#A7A5A5"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 209,
+  "ocr_zh": 0,
+  "ocr_latin": 194,
+  "zh_share": 0.0,
+  "headline_h": 0.0305,
+  "median_h": 0.0103,
+  "type_ratio": 2.97,
+  "text_coverage": 0.045,
+  "ocr_text": "We have ways of straightening out problem children. We don't add insult to injury. FREE FREE FREE S4260. FREE FREES W'rit pr help, nr w bxen menimg fmgilc kms amd xreket spmcs fnt Hory: Kumg'srbliftt ftrc 1s Put yourself in their shoes. ty walking away.",
+  "blocks": [
+   {
+    "t": "Put yourself in their shoes.",
+    "h": 0.03050341643884502,
+    "x": 0.03569581437066252,
+    "y": 0.42841379134882296,
+    "w": 0.3887229339636422
+   },
+   {
+    "t": "We don't add insult to injury.",
+    "h": 0.030359739573670774,
+    "x": 0.5693427623936587,
+    "y": 0.9313845507527062,
+    "w": 0.37740525635649125
+   },
+   {
+    "t": "problem children.",
+    "h": 0.025309707789223923,
+    "x": 0.11923508206038638,
+    "y": 0.914112360376887,
+    "w": 0.21558771259965884
+   },
+   {
+    "t": "We have ways of straightening out",
+    "h": 0.02481540589345166,
+    "x": 0.027888455039802407,
+    "y": 0.9360465116552823,
+    "w": 0.39840635660905455
+   },
+   {
+    "t": "ty walking away.",
+    "h": 0.01822930925649402,
+    "x": 0.2627526717978064,
+    "y": 0.1233332128649447,
+    "w": 0.13796567284154948
+   },
+   {
+    "t": "S4260.",
+    "h": 0.011627906859707382,
+    "x": 0.8326693229977952,
+    "y": 0.7892441862019293,
+    "w": 0.04382470088355939
+   },
+   {
+    "t": "FREE",
+    "h": 0.008894786566312374,
+    "x": 0.8844621508639968,
+    "y": 0.7703488370831408,
+    "w": 0.0258964152042771
+   },
+   {
+    "t": "FREE",
+    "h": 0.008801466556840887,
+    "x": 0.8406374501888072,
+    "y": 0.8007915565544049,
+    "w": 0.02788844643513455
+   },
+   {
+    "t": "FREE",
+    "h": 0.007486040590096721,
+    "x": 0.780876493493479,
+    "y": 0.8878627967154288,
+    "w": 0.0258964152042771
+   },
+   {
+    "t": "FREE",
+    "h": 0.007475813544415177,
+    "x": 0.8167330672069585,
+    "y": 0.8430079156268225,
+    "w": 0.02589641520427699
+   },
+   {
+    "t": "FREES",
+    "h": 0.007475813544415066,
+    "x": 0.7031872507940785,
+    "y": 0.5826737028909679,
+    "w": 0.02788844643513455
+   },
+   {
+    "t": "W'rit pr help, nr w bxen menimg fmgilc kms amd xreket spmcs fnt Hory: Kumg'srbliftt ftrc 1s",
+    "h": 0.007267441997008017,
+    "x": 0.045816739567981477,
+    "y": 0.5276162790037118,
+    "w": 0.3266932138919255
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful imagery and direct language create an urgent call to action for a children's hospital."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Put yourself in their shoes. Now try walking away.",
+   "why_it_won": "Powerful imagery and direct language create empathy, effectively highlighting the challenges faced by children needing support."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The stark imagery of medical devices combined with direct, impactful headlines effectively conveys the urgent need for support."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphors evoke empathy for disabled children."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Put yourself in their shoes.",
+   "why_it_won": "Powerful visual metaphors force empathy for disabled children’s struggles."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphors evoke empathy for disabled children."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message on empathy and understanding."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Put yourself in their shoes.",
+   "why_it_won": "Strong visual metaphor with impactful messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Powerful commentary on disability and empathy."
+  }
+ }
+}

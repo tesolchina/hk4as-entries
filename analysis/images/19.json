@@ -1,0 +1,211 @@
+{
+ "id": "19",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "The Ball Partnership",
+ "advertiser": "Porro Technologies Ltd ",
+ "title": "Service",
+ "md5": "96215971dba12fa7b063f12593a7544f",
+ "px": 1415,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/016.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:51:45",
+ "A": {
+  "px_w": 1415,
+  "px_h": 2034,
+  "aspect": 0.696,
+  "white_share": 0.762,
+  "dark_share": 0.032,
+  "saturation": 0.022,
+  "edge_density": 0.066,
+  "text_area": 0.199,
+  "h_seams": 4,
+  "v_seams": 2,
+  "dominant": "#DFDCDC"
+ },
+ "B": {
+  "ocr_blocks": 24,
+  "ocr_chars": 331,
+  "ocr_zh": 0,
+  "ocr_latin": 320,
+  "zh_share": 0.0,
+  "headline_h": 0.0538,
+  "median_h": 0.0074,
+  "type_ratio": 7.22,
+  "text_coverage": 0.105,
+  "ocr_text": "If we got any more personal， it would be embarrassing. US S6 THE SEVEN YEAR ITCH THE COERTSHIP Thrrecones atme in any retxticnih NOT TONIGHT BEAR uw meachnehrr eukrady Frerrful 456 Jxi feel weli WHAT KISDOI COMPUTER COMPANY DX YOE THINK WE ARE TEIEU EET FTETMTA Afer sll, wer Ftch srin Nund wif coe sr fhronsy amy CSll o shyr AM IK cAft ur being a fnek rndih, fe yoxi FNE K TAE WE COME FRON A GOIDFAMILY PO?30",
+  "blocks": [
+   {
+    "t": "it would be embarrassing.",
+    "h": 0.05376651505101748,
+    "x": 0.07651621387480835,
+    "y": 0.8786315875695796,
+    "w": 0.8201474119714426
+   },
+   {
+    "t": "If we got any more personal，",
+    "h": 0.049655850540806235,
+    "x": 0.037578299335011126,
+    "y": 0.9198623393065902,
+    "w": 0.8977035263837395
+   },
+   {
+    "t": "PO?30",
+    "h": 0.027801141391930462,
+    "x": 0.753074338525045,
+    "y": 0.07133005508471224,
+    "w": 0.13889588609253622
+   },
+   {
+    "t": "eukrady Frerrful 456",
+    "h": 0.010502901986871427,
+    "x": 0.841021501820639,
+    "y": 0.46836247551865506,
+    "w": 0.08416120345983136
+   },
+   {
+    "t": "WHAT KISDOI",
+    "h": 0.008866708187227013,
+    "x": 0.7849686846417299,
+    "y": 0.40116279053603743,
+    "w": 0.07306889356192903
+   },
+   {
+    "t": "US S6",
+    "h": 0.007511833776063237,
+    "x": 0.7181628398411154,
+    "y": 0.7831858406835478,
+    "w": 0.02922755580837444
+   },
+   {
+    "t": "uw meachnehrr",
+    "h": 0.007503258677944991,
+    "x": 0.4968684773165321,
+    "y": 0.4837758111149303,
+    "w": 0.06471816025211313
+   },
+   {
+    "t": "NOT TONIGHT BEAR",
+    "h": 0.007503258443511629,
+    "x": 0.32359081453276717,
+    "y": 0.48377581132075764,
+    "w": 0.10020876738984702
+   },
+   {
+    "t": "THINK WE ARE",
+    "h": 0.007497541789577178,
+    "x": 0.784968683654387,
+    "y": 0.37500000002262557,
+    "w": 0.07515657823638056
+   },
+   {
+    "t": "sr fhronsy amy",
+    "h": 0.007467528711729621,
+    "x": 0.4237995832656646,
+    "y": 0.3195673550140955,
+    "w": 0.05427974765583621
+   },
+   {
+    "t": "WE COME FRON A GOIDFAMILY",
+    "h": 0.007446090966433783,
+    "x": 0.5240083529757736,
+    "y": 0.1715116279229275,
+    "w": 0.15240083037123175
+   },
+   {
+    "t": "COMPUTER COMPANY DX YOE",
+    "h": 0.007443232522249876,
+    "x": 0.7494780801964561,
+    "y": 0.38790560468149216,
+    "w": 0.1440501024494063
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a humorous, self-deprecating tone to address the overly personal nature of computer advertising."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "If we got any more personal, it would be embarrassing.",
+   "why_it_won": "The ad uses a clever analogy of marriage to explain the complexities of computer systems, making a technical subject relatable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses humor and relatable scenarios to make a complex topic accessible, engaging the audience effectively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty personification of computers as romantic partners wins with humor and insight."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "If we got any more personal, it would be embarrassing.",
+   "why_it_won": "Witty visual puns humanize tech; headline + images create memorable, ironic brand narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual puns turn tech into romantic metaphors, making dry ads unforgettable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey brand message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "If we got any more personal, it would be embarrassing.",
+   "why_it_won": "Clever use of irony to convey brand message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of humor to convey a message about personal connections."
+  }
+ }
+}

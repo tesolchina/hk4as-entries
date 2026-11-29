@@ -1,0 +1,128 @@
+{
+ "id": "960",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Lowe & Partners/Live ",
+ "advertiser": "Lowe & Partners/Live ",
+ "title": "Dog",
+ "md5": "79c9a12f37af36b8117b0dae02b820ac",
+ "px": 1021,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/013.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:05:39",
+ "A": {
+  "px_w": 1021,
+  "px_h": 1488,
+  "aspect": 0.686,
+  "white_share": 0.057,
+  "dark_share": 0.192,
+  "saturation": 0.535,
+  "edge_density": 0.029,
+  "text_area": 0.066,
+  "h_seams": 32,
+  "v_seams": 9,
+  "dominant": "#7E6439"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 18,
+  "ocr_zh": 5,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.009,
+  "median_h": 0.009,
+  "type_ratio": 1.0,
+  "text_coverage": 0.001,
+  "ocr_text": "中一梅 城殺（852） 2895 6663",
+  "blocks": [
+   {
+    "t": "中一梅 城殺（852） 2895 6663",
+    "h": 0.009000000000000008,
+    "x": 0.8326271161011033,
+    "y": 0.09000000001901731,
+    "w": 0.13559322524001227
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 157 (char 156)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "新地盤",
+   "why_it_won": "Subtle visual metaphor for urban development, using a dog and its shadow to imply change."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The stark, grainy image of a dog against a textured wall creates a sense of urban realism and subtle mystery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Dog symbolizes urban displacement; ironic luxury branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "新地盤",
+   "why_it_won": "Visual pun on 'new site' with stray dog; irony critiques urban development."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Haunting urban solitude, stark lighting, emotional weight in simplicity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique perspective on urban life and animal presence."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Strong visual impact and emotional resonance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of solitude and reflection."
+  }
+ }
+}

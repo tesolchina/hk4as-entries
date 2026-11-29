@@ -1,0 +1,148 @@
+{
+ "id": "1621",
+ "year": 2005,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike CHBL- Recovery Shot",
+ "md5": "999ed412b118939fccbfe89ab40e498f",
+ "px": 513,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/187.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:39:07",
+ "A": {
+  "px_w": 513,
+  "px_h": 725,
+  "aspect": 0.708,
+  "white_share": 0.038,
+  "dark_share": 0.0,
+  "saturation": 0.278,
+  "edge_density": 0.051,
+  "text_area": 0.171,
+  "h_seams": 6,
+  "v_seams": 5,
+  "dominant": "#A07B68"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 31,
+  "ocr_zh": 31,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0641,
+  "median_h": 0.0377,
+  "type_ratio": 1.7,
+  "text_coverage": 0.085,
+  "ocr_text": "帮对手补补谦虛这节课 胆大就能安为 光眾来自无長 中国窩中子藍班联突",
+  "blocks": [
+   {
+    "t": "帮对手补补谦虛这节课",
+    "h": 0.06406976509094242,
+    "x": 0.29774128307914266,
+    "y": 0.09593023325924421,
+    "w": 0.6714578833283678
+   },
+   {
+    "t": "胆大就能安为 光眾来自无長",
+    "h": 0.037666666030883755,
+    "x": 0.3000000045288264,
+    "y": 0.045833333350694394,
+    "w": 0.65882351977677
+   },
+   {
+    "t": "中国窩中子藍班联突",
+    "h": 0.02764194774627693,
+    "x": 0.3202161323376176,
+    "y": 0.01981042296969482,
+    "w": 0.6388351095598297
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic illustration and strong messaging create an aspirational tone for basketball players."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "补篮 帮对手补补谦虚这节课",
+   "why_it_won": "Strong visual metaphor and dynamic composition effectively convey the brand's message of ambition and skill."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated hands and basketball create a powerful, aspirational image for basketball players, effectively conveying Nike's message of greatness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold visual metaphor elevates sportsmanship beyond competition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "补篮 帮对手补补谦虚这节课",
+   "why_it_won": "Exaggerated hands + humble players create bold, memorable metaphor for sportsmanship."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold exaggeration and irony elevate sports spirit with cultural wit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual impact and motivational message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Unlock Your Potential in Basketball",
+   "why_it_won": "Strong visual impact and motivational message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Dynamic composition and strong visual impact."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "3280",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "SmarTone Extra",
+ "title": "Blur",
+ "md5": "a8f00608952da558206b6962a052eb7c",
+ "px": 1196,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/017.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:53:13",
+ "A": {
+  "px_w": 1196,
+  "px_h": 1473,
+  "aspect": 0.812,
+  "white_share": 0.312,
+  "dark_share": 0.247,
+  "saturation": 0.243,
+  "edge_density": 0.025,
+  "text_area": 0.087,
+  "h_seams": 30,
+  "v_seams": 14,
+  "dominant": "#B29D86"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 25,
+  "ocr_zh": 16,
+  "ocr_latin": 5,
+  "zh_share": 0.762,
+  "headline_h": 0.0419,
+  "median_h": 0.0291,
+  "type_ratio": 1.44,
+  "text_coverage": 0.013,
+  "ocr_text": "喂，係我呀！ 聲音数查查，不如轉用接清断 EXTRA！",
+  "blocks": [
+   {
+    "t": "喂，係我呀！",
+    "h": 0.04190493392944328,
+    "x": 0.40527859903683594,
+    "y": 0.1795363435580205,
+    "w": 0.18307292167776323
+   },
+   {
+    "t": "聲音数查查，不如轉用接清断 EXTRA！",
+    "h": 0.016209302425384542,
+    "x": 0.3488372046512938,
+    "y": 0.037790697801492024,
+    "w": 0.31663686066425495
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses pixelation to represent unclear communication, promoting a product for clarity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "喂,係我呀!",
+   "why_it_won": "Cleverly uses pixelation to represent unclear communication, linking it to the product's benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The pixelated face creates intrigue, while the text offers a clear, clever solution related to clarity and the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Pixelated face + urgent text creates ironic tech failure humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "喂,係我呀!",
+   "why_it_won": "Pixelated face + urgent text creates ironic tech-failure humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Pixelated face mimics phone static, cleverly ties to clear reception message."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Innovative use of pixelation to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "喂，係我呀！",
+   "why_it_won": "Innovative use of pixelation to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of pixelation to convey a message."
+  }
+ }
+}

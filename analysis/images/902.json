@@ -1,0 +1,156 @@
+{
+ "id": "902",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Bridge/J. Walter Thompson Shanghai ",
+ "advertiser": "Nike ",
+ "title": "Sharp Shooter",
+ "md5": "7dd83b09e2e4f916ab048fa661624d9a",
+ "px": 1224,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/074.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:49:24",
+ "A": {
+  "px_w": 1224,
+  "px_h": 1782,
+  "aspect": 0.687,
+  "white_share": 0.388,
+  "dark_share": 0.214,
+  "saturation": 0.126,
+  "edge_density": 0.077,
+  "text_area": 0.255,
+  "h_seams": 10,
+  "v_seams": 2,
+  "dominant": "#898A8A"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 93,
+  "ocr_zh": 0,
+  "ocr_latin": 86,
+  "zh_share": 0.0,
+  "headline_h": 0.0163,
+  "median_h": 0.0146,
+  "type_ratio": 1.12,
+  "text_coverage": 0.016,
+  "ocr_text": "2 4. American cowboys are not the only ones who can make great shots. 5. China also has sharp shooters Hu Wei Dong.",
+  "blocks": [
+   {
+    "t": "Hu Wei Dong.",
+    "h": 0.016312265396118186,
+    "x": 0.046115158016634114,
+    "y": 0.031243445953824445,
+    "w": 0.12985763660858463
+   },
+   {
+    "t": "4. American cowboys are not the only ones",
+    "h": 0.015963431358337443,
+    "x": 0.5157084892985205,
+    "y": 0.3868359451570166,
+    "w": 0.39136746113650833
+   },
+   {
+    "t": "who can make great shots.",
+    "h": 0.01462790679931636,
+    "x": 0.5348837248852959,
+    "y": 0.363372093141204,
+    "w": 0.24947145065018872
+   },
+   {
+    "t": "5. China also has sharp shooters",
+    "h": 0.013499999999999956,
+    "x": 0.025369974793878165,
+    "y": 0.056500000051968646,
+    "w": 0.2980972578778885
+   },
+   {
+    "t": "2",
+    "h": 0.011627906799316468,
+    "x": 0.5116279070131033,
+    "y": 0.7209302327631325,
+    "w": 0.01479915413446986
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Celebrates Chinese basketball talent, connecting local pride with a global brand through compelling visuals and text."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "American cowboys are not the only ones who can make great shots.",
+   "why_it_won": "Effectively uses a series of documentary-style photos to build a narrative about Chinese basketball talent, culminating in brand recognition."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "This campaign effectively uses a series of photographs to tell a story about basketball and national pride, culminating in the Nike logo."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "China also has sharp shooters.",
+   "why_it_won": "Powerful cultural contrast elevates local athlete to global icon."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrates Chinese athlete with global brand irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Highlights cultural pride in sports through powerful imagery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "China also has sharp shooters.",
+   "why_it_won": "Highlights talent and challenges stereotypes."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Highlights cultural connections through basketball."
+  }
+ }
+}

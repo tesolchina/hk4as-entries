@@ -1,0 +1,128 @@
+{
+ "id": "1606",
+ "year": 2005,
+ "group": "Film / TV / Cinema",
+ "medal": "Grand Kam Fan / Kam Fan",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike 2008ing- Bicycle",
+ "md5": "3817801113c3376ae90cf5f1b2539e37",
+ "px": 1754,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/021.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:37:59",
+ "A": {
+  "px_w": 1754,
+  "px_h": 910,
+  "aspect": 1.927,
+  "white_share": 0.153,
+  "dark_share": 0.014,
+  "saturation": 0.19,
+  "edge_density": 0.045,
+  "text_area": 0.161,
+  "h_seams": 5,
+  "v_seams": 9,
+  "dominant": "#85756E"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 5,
+  "ocr_zh": 5,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0407,
+  "median_h": 0.0407,
+  "type_ratio": 1.0,
+  "text_coverage": 0.004,
+  "ocr_text": "產邮进行时",
+  "blocks": [
+   {
+    "t": "產邮进行时",
+    "h": 0.040715572232226216,
+    "x": 0.8661979709256681,
+    "y": 0.08888591164200643,
+    "w": 0.09609243011474611
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Evokes a sense of perseverance and hard work, aligning with the brand's athletic spirit through everyday struggles."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "备战进行时",
+   "why_it_won": "The series of images effectively conveys a sense of journey and perseverance, aligning with the brand's message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The series of images effectively conveys a sense of journey and perseverance, culminating in a powerful brand message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Raw urban grit meets athletic grit, authentic and unfiltered."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "备战进行时",
+   "why_it_won": "Raw street scenes + bold branding = gritty, authentic energy"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of urban life and movement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Life in Motion",
+   "why_it_won": "Captures the essence of daily life and movement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Captures the essence of daily life with a unique perspective."
+  }
+ }
+}

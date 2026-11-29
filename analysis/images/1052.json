@@ -1,0 +1,211 @@
+{
+ "id": "1052",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "CTI",
+ "title": "Lily",
+ "md5": "ca9f065cba602ca28603c6792ed23ec8",
+ "px": 920,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/075.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:01:53",
+ "A": {
+  "px_w": 920,
+  "px_h": 1500,
+  "aspect": 0.613,
+  "white_share": 0.496,
+  "dark_share": 0.018,
+  "saturation": 0.206,
+  "edge_density": 0.046,
+  "text_area": 0.146,
+  "h_seams": 26,
+  "v_seams": 6,
+  "dominant": "#D6C3B6"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 157,
+  "ocr_zh": 73,
+  "ocr_latin": 11,
+  "zh_share": 0.869,
+  "headline_h": 0.0727,
+  "median_h": 0.0161,
+  "type_ratio": 4.5,
+  "text_coverage": 0.087,
+  "ocr_text": "1|男：我有嘢想同妳講。 女：殊， 2｜男：其實，我係超人嚟㗎。 女：乜咁啱嘅，我都係.柽獸嚟㗎 ！ ：：0.99分税 3｜唱：CTI～殺價！殺到中國China。4｜旁白：低至9毫9，中國新低價， 打佢啦！ 字幕：深圳／蛇口$0.99/分鐘 CTI 2272 1666 6|旁白：登記熱線：2272 1666 字幕：登記熱線：2272 1666",
+  "blocks": [
+   {
+    "t": "：：0.99分税",
+    "h": 0.07269474029541012,
+    "x": 0.5449323885802689,
+    "y": 0.5531147364562721,
+    "w": 0.414293696790885
+   },
+   {
+    "t": "2272 1666",
+    "h": 0.023151063919067405,
+    "x": 0.6609063789170915,
+    "y": 0.1861113998194851,
+    "w": 0.2185498933029797
+   },
+   {
+    "t": "打佢啦！",
+    "h": 0.019000000000000017,
+    "x": 0.5616113732971125,
+    "y": 0.3719999996567076,
+    "w": 0.09715640019825966
+   },
+   {
+    "t": "字幕：深圳／蛇口$0.99/分鐘",
+    "h": 0.017523255348205646,
+    "x": 0.5639810401770333,
+    "y": 0.3255000003394375,
+    "w": 0.31753554974255704
+   },
+   {
+    "t": "女：乜咁啱嘅，我都係.柽獸嚟㗎 ！",
+    "h": 0.017441860198974535,
+    "x": 0.5639810382590448,
+    "y": 0.710755814121443,
+    "w": 0.3862559332544224
+   },
+   {
+    "t": "3｜唱：CTI～殺價！殺到中國China。4｜旁白：低至9毫9，中國新低價，",
+    "h": 0.016197674274444518,
+    "x": 0.05213268291863534,
+    "y": 0.3968023257069142,
+    "w": 0.8767772879919453
+   },
+   {
+    "t": "6|旁白：登記熱線：2272 1666",
+    "h": 0.01608139562606814,
+    "x": 0.5213270176523774,
+    "y": 0.0594999996327642,
+    "w": 0.35781989789903645
+   },
+   {
+    "t": "字幕：登記熱線：2272 1666",
+    "h": 0.016069767475128116,
+    "x": 0.5616113718251252,
+    "y": 0.012999999856507016,
+    "w": 0.31753554974255704
+   },
+   {
+    "t": "2｜男：其實，我係超人嚟㗎。",
+    "h": 0.016034883975982628,
+    "x": 0.521327014954188,
+    "y": 0.7354651164113003,
+    "w": 0.3388625575901051
+   },
+   {
+    "t": "1|男：我有嘢想同妳講。",
+    "h": 0.015999999523162778,
+    "x": 0.05213270680201292,
+    "y": 0.7340000003636404,
+    "w": 0.2867298468485548
+   },
+   {
+    "t": "女：殊，",
+    "h": 0.0159883718490601,
+    "x": 0.0947867286484566,
+    "y": 0.710755814105078,
+    "w": 0.0971564001982597
+   },
+   {
+    "t": "CTI",
+    "h": 0.014697674274444572,
+    "x": 0.6398104260891988,
+    "y": 0.20930232573503738,
+    "w": 0.049763033868438056
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous narrative of a superhero and monster falling in love, then fighting over phone prices."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "CTI ~ Kill the price! Kill to China.",
+   "why_it_won": "Humorous narrative with costumed characters effectively communicates competitive pricing for calls to China."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a humorous narrative with costumed characters to convey a message about competitive pricing, making it memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns + cultural satire made telecom pricing memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "0.99/分鐘",
+   "why_it_won": "Surreal humor + price shock + cultural parody made it unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative parody with cultural references and bold pricing."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "低至9毫9分，中國新低價！",
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of characters and humor."
+  }
+ }
+}

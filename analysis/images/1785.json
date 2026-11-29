@@ -1,0 +1,141 @@
+{
+ "id": "1785",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "The Dairy Farm Company, Limited",
+ "title": "Face Value / Father & Daughter",
+ "md5": "c5fe3267572b37ae72e29720804719f4",
+ "px": 1279,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/206.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:58:01",
+ "A": {
+  "px_w": 1279,
+  "px_h": 834,
+  "aspect": 1.534,
+  "white_share": 0.0,
+  "dark_share": 0.0,
+  "saturation": 0.176,
+  "edge_density": 0.048,
+  "text_area": 0.177,
+  "h_seams": 3,
+  "v_seams": 5,
+  "dominant": "#9F9182"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 20,
+  "ocr_zh": 2,
+  "ocr_latin": 18,
+  "zh_share": 0.1,
+  "headline_h": 0.0161,
+  "median_h": 0.0161,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "E wellcomne 原成 wellcome",
+  "blocks": [
+   {
+    "t": "E wellcomne",
+    "h": 0.01610429447852757,
+    "x": 0.32267441944969,
+    "y": 0.45398773030357975,
+    "w": 0.06540697479248048
+   },
+   {
+    "t": "原成 wellcome",
+    "h": 0.01610429447852757,
+    "x": 0.3139534891963076,
+    "y": 0.15567484682739852,
+    "w": 0.05959302139282224
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The campaign effectively uses a child's perspective to highlight the value of small change, connecting it to everyday life and the Wellcome brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The series of images effectively tells a story of everyday life and the role of the brand within it."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The visual pun of the coin as a face is clever and memorable, creating a strong, unique brand association."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns on coins and daily life, ironic contrast wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual puns on coins + daily life create poetic brand narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative grid juxtaposes daily life with surreal coin motifs, blending reality and metaphor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative storytelling through everyday moments."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Every coin tells a story",
+   "why_it_won": "Innovative storytelling through visual narrative."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Explores urban life through a series of vignettes."
+  }
+ }
+}

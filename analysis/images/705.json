@@ -1,0 +1,141 @@
+{
+ "id": "705",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Dentsu, Young & Rubicam, Shanghai ",
+ "advertiser": "Shanghai Administration Of Industry & Commerce",
+ "title": "Blackboard",
+ "md5": "91feec726f743a3f4095d4dee42c0cac",
+ "px": 559,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/036.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:38:39",
+ "A": {
+  "px_w": 559,
+  "px_h": 440,
+  "aspect": 1.27,
+  "white_share": 0.384,
+  "dark_share": 0.018,
+  "saturation": 0.102,
+  "edge_density": 0.104,
+  "text_area": 0.339,
+  "h_seams": 3,
+  "v_seams": 4,
+  "dominant": "#A09992"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 12,
+  "ocr_zh": 11,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.1745,
+  "median_h": 0.1577,
+  "type_ratio": 1.11,
+  "text_coverage": 0.16,
+  "ocr_text": "没有老师 你就读不｜这句话",
+  "blocks": [
+   {
+    "t": "没有老师",
+    "h": 0.17447424843774817,
+    "x": 0.34250677170576044,
+    "y": 0.5135598909819109,
+    "w": 0.3474058837890625
+   },
+   {
+    "t": "你就读不｜这句话",
+    "h": 0.1408460779444538,
+    "x": 0.14433962458952954,
+    "y": 0.38620257445106465,
+    "w": 0.7073475952148437
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a blackboard and text to create an immediate, impactful, and ironic message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "没有老师 你就读不懂这句话",
+   "why_it_won": "Cleverly uses a common object to convey a powerful message about the importance of teachers."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the medium (chalkboard) to deliver a message about the importance of teachers, creating an immediate, relatable impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay on literacy and teacher’s role, visually minimal yet powerful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "没有老师 你就读不懂这句话",
+   "why_it_won": "Self-referential irony: chalkboard needs teacher to be read, proving its point."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay on literacy and teacher’s role, visually ironic."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of irony to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "你就不会懂这句话",
+   "why_it_won": "Clever use of irony to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Provokes thought about education and communication."
+  }
+ }
+}

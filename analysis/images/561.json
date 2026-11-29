@@ -1,0 +1,148 @@
+{
+ "id": "561",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Asia Television Ltd",
+ "advertiser": "Asia Television Ltd",
+ "title": "\"World Cup\" Generic Promotion",
+ "md5": "94d29e60d5ecf49f4b0b9ef65f776a85",
+ "px": 1668,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/104.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:28:29",
+ "A": {
+  "px_w": 1668,
+  "px_h": 2172,
+  "aspect": 0.768,
+  "white_share": 0.256,
+  "dark_share": 0.119,
+  "saturation": 0.359,
+  "edge_density": 0.04,
+  "text_area": 0.137,
+  "h_seams": 15,
+  "v_seams": 5,
+  "dominant": "#BF9284"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 11,
+  "ocr_zh": 10,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0552,
+  "median_h": 0.0327,
+  "type_ratio": 1.69,
+  "text_coverage": 0.014,
+  "ocr_text": "打你個蘭天尼 9 亞洲電視",
+  "blocks": [
+   {
+    "t": "9",
+    "h": 0.05523255911979896,
+    "x": 0.8449905487211234,
+    "y": 0.14534883685725175,
+    "w": 0.07939508378648641
+   },
+   {
+    "t": "打你個蘭天尼",
+    "h": 0.03270352962486878,
+    "x": 0.6386883280956256,
+    "y": 0.3466373848184684,
+    "w": 0.208459099419683
+   },
+   {
+    "t": "亞洲電視",
+    "h": 0.024408024318969046,
+    "x": 0.818352496583957,
+    "y": 0.12151691809066745,
+    "w": 0.1288904697774983
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Evokes emotion through close-ups and narrative snippets, creating an aspirational and relatable story."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Captures raw human emotion and everyday life, creating a relatable and authentic narrative for the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "The series of images tells a story, creating a compelling narrative that draws the viewer in."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through intimate, gritty street scenes"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "一個球迷的故事",
+   "why_it_won": "Emotional storytelling through intimate, warm documentary-style visuals."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through intimate, warm documentary-style visuals."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the resilience of everyday life in a poignant manner."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "一個挑迷的故事",
+   "why_it_won": "Emotional storytelling through powerful imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of human resilience and emotion."
+  }
+ }
+}

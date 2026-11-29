@@ -1,0 +1,211 @@
+{
+ "id": "3114",
+ "year": 2013,
+ "group": "Design & Craft",
+ "medal": "Best Work",
+ "agency": "Leo Burnett, Hong Kong",
+ "advertiser": "7-Eleven Hong Kong",
+ "title": "Napkin",
+ "md5": "ee763576e186fc2f8baa4f777a38b1a3",
+ "px": 4950,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2013/G-132-0618%20Napkin_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:20:08",
+ "A": {
+  "px_w": 4950,
+  "px_h": 3501,
+  "aspect": 1.414,
+  "white_share": 0.549,
+  "dark_share": 0.008,
+  "saturation": 0.02,
+  "edge_density": 0.071,
+  "text_area": 0.236,
+  "h_seams": 8,
+  "v_seams": 3,
+  "dominant": "#DADBDA"
+ },
+ "B": {
+  "ocr_blocks": 22,
+  "ocr_chars": 576,
+  "ocr_zh": 32,
+  "ocr_latin": 508,
+  "zh_share": 0.059,
+  "headline_h": 0.115,
+  "median_h": 0.0145,
+  "type_ratio": 7.92,
+  "text_coverage": 0.054,
+  "ocr_text": "7-ELEVEn。 NAPKIN 分鐘 菜36 COVER 7-eleven offers a variety of quality hot foods. We wanted to remind Hong Kong that it's always there for them in an emotionally relatable way. In Hong Kong there's a popular magazine called Black Paper' that covers hot local topics and sells only in 7-Eleven. So we wrote our very own Meal Paper' （it sounds like Napkin Paper' in Cantonese）， which covered 7-Eleven's hot food culture, with a strong local Hong Kong perspective. Meal Paper' was printed on napkins and placed at 7-Eleven eating areas. They were free, and doubled as real napkins, making them entertaining and useful. BLACK PAPER' 豆腐火脯飯係男人的浪漫 叮叮意粉加隻雞髀 就係小學雞 CNOOD MEAL PAPER' 那冷冷的「叮- INSIDE PAGE",
+  "blocks": [
+   {
+    "t": "豆腐火脯飯係男人的浪漫",
+    "h": 0.11498973145558478,
+    "x": 0.5668604615597496,
+    "y": 0.6406570861407908,
+    "w": 0.0087209372293382
+   },
+   {
+    "t": "叮叮意粉加隻雞髀",
+    "h": 0.08418890804595736,
+    "x": 0.559593020638578,
+    "y": 0.6858316254089173,
+    "w": 0.005813958625944804
+   },
+   {
+    "t": "CNOOD",
+    "h": 0.06591865357643756,
+    "x": 0.6569767427784742,
+    "y": 0.5543478249300251,
+    "w": 0.09011628135802252
+   },
+   {
+    "t": "那冷冷的「叮-",
+    "h": 0.05749486572779239,
+    "x": 0.8139534865485568,
+    "y": 0.5934291592305596,
+    "w": 0.007267446035430614
+   },
+   {
+    "t": "就係小學雞",
+    "h": 0.05133470211590829,
+    "x": 0.5581395333330483,
+    "y": 0.6221765920888631,
+    "w": 0.007267444852798732
+   },
+   {
+    "t": "7-ELEVEn。 NAPKIN",
+    "h": 0.03297012618012718,
+    "x": 0.05523255672168798,
+    "y": 0.8951612902648173,
+    "w": 0.16860465397910468
+   },
+   {
+    "t": "菜36",
+    "h": 0.020687237026647987,
+    "x": 0.05087209326961697,
+    "y": 0.2854137444502345,
+    "w": 0.0145348830828591
+   },
+   {
+    "t": "In Hong Kong there's a popular magazine called Black Paper' that covers",
+    "h": 0.0192671450792824,
+    "x": 0.1700145127252104,
+    "y": 0.2899450123927412,
+    "w": 0.3082400427924262
+   },
+   {
+    "t": "分鐘",
+    "h": 0.018480492173204244,
+    "x": 0.5305232554459127,
+    "y": 0.5379876802224328,
+    "w": 0.00726744248753497
+   },
+   {
+    "t": "So we wrote our very own Meal Paper' （it sounds like Napkin Paper' in",
+    "h": 0.01789528256880457,
+    "x": 0.17001220219287905,
+    "y": 0.2332676815683017,
+    "w": 0.3038717300172836
+   },
+   {
+    "t": "7-eleven offers a variety of quality hot foods. We wanted to remind Hong",
+    "h": 0.014521312579867884,
+    "x": 0.1700581426265453,
+    "y": 0.3509817674056315,
+    "w": 0.30813952854701454
+   },
+   {
+    "t": "They were free, and doubled as real napkins, making them entertaining",
+    "h": 0.014503313147503305,
+    "x": 0.1715116320562795,
+    "y": 0.1374474054416034,
+    "w": 0.306686038062686
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay and functional design create an engaging and useful promotional item for 7-Eleven."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "我們都一起「叮」過",
+   "why_it_won": "Clever wordplay and visual execution on a common item, creating a memorable and culturally relevant ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on \"ding\" (microwave sound) and a chicken drumstick, creating a memorable and culturally relevant ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever typographic pun on napkin as magazine, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "7-ELEVEN NAPKIN",
+   "why_it_won": "Clever visual pun on napkin as magazine, blending utility and storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever napkin magazine mimics local culture, blending utility and storytelling."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of napkins to engage customers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Meal Paper: A Playful Take on Napkins",
+   "why_it_won": "Clever integration of local culture and functionality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of napkins to engage customers."
+  }
+ }
+}

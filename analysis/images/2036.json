@@ -1,0 +1,141 @@
+{
+ "id": "2036",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Siemens",
+ "title": "Lamp",
+ "md5": "7ab75116733a987f871bbda8546e38ee",
+ "px": 1506,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/019.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:05:47",
+ "A": {
+  "px_w": 1506,
+  "px_h": 1026,
+  "aspect": 1.468,
+  "white_share": 0.921,
+  "dark_share": 0.0,
+  "saturation": 0.006,
+  "edge_density": 0.037,
+  "text_area": 0.197,
+  "h_seams": 7,
+  "v_seams": 28,
+  "dominant": "#F9FAF9"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 42,
+  "ocr_zh": 0,
+  "ocr_latin": 42,
+  "zh_share": 0.0,
+  "headline_h": 0.0176,
+  "median_h": 0.0154,
+  "type_ratio": 1.14,
+  "text_coverage": 0.003,
+  "ocr_text": "Fincis irs wau into everu nook srid craors SIEMENS",
+  "blocks": [
+   {
+    "t": "SIEMENS",
+    "h": 0.01761531619773571,
+    "x": 0.8255373578341586,
+    "y": 0.12338850432240411,
+    "w": 0.04950667953491206
+   },
+   {
+    "t": "Fincis irs wau into everu nook srid craors",
+    "h": 0.013215859030836996,
+    "x": 0.6584302334495329,
+    "y": 0.1277533038584433,
+    "w": 0.12790697479248048
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly illustrates the product's ability to reach every corner using a maze-like lamp design."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual metaphor for thorough cleaning, using a familiar object as a maze."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a maze to represent a vacuum cleaner's ability to reach every corner, linking product function to a familiar visual puzzle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever maze-lamp visual pun on Siemens' pervasive tech integration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Finds its way into every nook and cranny",
+   "why_it_won": "Clever visual pun: lamp base as maze, implying tech that reaches everywhere."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Lamp base as maze visually puns on Siemens' pervasive tech reach."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever design showcases product's versatility."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "finds its way into every nook and cranny.",
+   "why_it_won": "Clever use of visual pun to convey functionality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a lamp using abstract lines."
+  }
+ }
+}

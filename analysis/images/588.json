@@ -1,0 +1,169 @@
+{
+ "id": "588",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Neil Pryde",
+ "title": "Nipple",
+ "md5": "312366374f420fef3ce19504423d2d1d",
+ "px": 1512,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/007.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:30:42",
+ "A": {
+  "px_w": 1512,
+  "px_h": 1081,
+  "aspect": 1.399,
+  "white_share": 0.072,
+  "dark_share": 0.091,
+  "saturation": 0.1,
+  "edge_density": 0.163,
+  "text_area": 0.583,
+  "h_seams": 0,
+  "v_seams": 4,
+  "dominant": "#777678"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 142,
+  "ocr_zh": 0,
+  "ocr_latin": 140,
+  "zh_share": 0.0,
+  "headline_h": 0.0587,
+  "median_h": 0.048,
+  "type_ratio": 1.22,
+  "text_coverage": 0.077,
+  "ocr_text": "The height of exhilaration or Not a Hunes tniind os the beginning ypo H pe ie to experence te figns ofme spon Warourone voo\" wnmly oi cor NEILPRYDEWVETSUTS of hypothermia？",
+  "blocks": [
+   {
+    "t": "The height of",
+    "h": 0.058741258741258684,
+    "x": 0.5749999947081093,
+    "y": 0.8601398589988971,
+    "w": 0.3333333435058594
+   },
+   {
+    "t": "of hypothermia？",
+    "h": 0.05431923499474156,
+    "x": 0.5798010431016424,
+    "y": 0.08439988321903202,
+    "w": 0.32444699096679686
+   },
+   {
+    "t": "the beginning",
+    "h": 0.05314685314685308,
+    "x": 0.5784883744943287,
+    "y": 0.34545454573062306,
+    "w": 0.3255813903808594
+   },
+   {
+    "t": "exhilaration or",
+    "h": 0.04282221894164184,
+    "x": 0.581395352634459,
+    "y": 0.6138211377443257,
+    "w": 0.3241278991699219
+   },
+   {
+    "t": "ypo H pe ie to experence te figns ofme spon Warourone voo\" wnmly oi cor NEILPRYDEWVETSUTS",
+    "h": 0.019529803482802643,
+    "x": 0.5522668575497613,
+    "y": 0.20128203725167904,
+    "w": 0.3809510498046874
+   },
+   {
+    "t": "Not a Hunes tniind os",
+    "h": 0.010162601604328136,
+    "x": 0.5552325562802125,
+    "y": 0.5304878048997042,
+    "w": 0.07994186401367187
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Striking visual metaphor for cold, effectively contrasting exhilaration with hypothermia to highlight product necessity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "大控訴",
+   "why_it_won": "The image of the cannon firing creates a strong sense of urgency and impact, complementing the headline."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The stark image of goosebumps and nipple effectively conveys the cold, creating a visceral connection to the product's benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Juxtaposes thrill of sport with danger of hypothermia using stark visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "The height of exhilaration or the beginning of hypothermia?",
+   "why_it_won": "Shocking visual pun links thrill to danger, forcing product relevance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Juxtaposes thrill of windsurfing with hypothermia risk using stark visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey contrasting experiences."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "The height of exhilaration or the beginning of hypothermia?",
+   "why_it_won": "Clever use of imagery and text to convey duality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery and text to convey a message."
+  }
+ }
+}

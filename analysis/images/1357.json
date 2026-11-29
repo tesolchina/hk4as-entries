@@ -1,0 +1,176 @@
+{
+ "id": "1357",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nestle Hong Kong Limited",
+ "title": "Roof",
+ "md5": "1b991c606234c77f8e4dc0c902d7b7bf",
+ "px": 2340,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/033.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:26:19",
+ "A": {
+  "px_w": 2340,
+  "px_h": 1392,
+  "aspect": 1.681,
+  "white_share": 0.167,
+  "dark_share": 0.135,
+  "saturation": 0.177,
+  "edge_density": 0.125,
+  "text_area": 0.527,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#AAA499"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 101,
+  "ocr_zh": 29,
+  "ocr_latin": 55,
+  "zh_share": 0.345,
+  "headline_h": 0.0937,
+  "median_h": 0.0201,
+  "type_ratio": 4.66,
+  "text_coverage": 0.024,
+  "ocr_text": "濠磐 VO：雀巢Boom Boom Bar雪條 SFX: Boop...Boop VO：裡面有爆爆爆爆爆炸糖，冇呃你㗎！ SFX:Boom！ SFX: Sip...Sip VO：快啲試吓，雀巢Boom Boom Bar雪條啦！",
+  "blocks": [
+   {
+    "t": "濠磐",
+    "h": 0.09372322038672432,
+    "x": 0.08650503374007264,
+    "y": 0.6889065568716083,
+    "w": 0.07080136812650241
+   },
+   {
+    "t": "VO：裡面有爆爆爆爆爆炸糖，冇呃你㗎！",
+    "h": 0.02448836551315481,
+    "x": 0.3444767443640074,
+    "y": 0.5316091948150802,
+    "w": 0.20203488341763493
+   },
+   {
+    "t": "SFX: Sip...Sip",
+    "h": 0.02227011494252873,
+    "x": 0.671511629265045,
+    "y": 0.5316091957113137,
+    "w": 0.07558139246753137
+   },
+   {
+    "t": "VO：快啲試吓，雀巢Boom Boom Bar雪條啦！",
+    "h": 0.02011494252873558,
+    "x": 0.6729651191413486,
+    "y": 0.02658045973476686,
+    "w": 0.2281976683526976
+   },
+   {
+    "t": "VO：雀巢Boom Boom Bar雪條",
+    "h": 0.01951219569677587,
+    "x": 0.017441858138362683,
+    "y": 0.5365853655782908,
+    "w": 0.15697674873547676
+   },
+   {
+    "t": "SFX: Boop...Boop",
+    "h": 0.01951219569677587,
+    "x": 0.01889534972844244,
+    "y": 0.02439024363453901,
+    "w": 0.09447674221462675
+   },
+   {
+    "t": "SFX:Boom！",
+    "h": 0.017321979177409186,
+    "x": 0.3459302311964599,
+    "y": 0.026580459947514457,
+    "w": 0.0639534909501035
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses exaggerated visual effects to humorously convey the explosive sensation of the ice cream, making it memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Effectively uses exaggerated animation to convey the explosive fun of the product, appealing to a youthful audience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The playful illustrations and exaggerated effects effectively convey the product's exciting \"boom\" experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Explosive visual metaphor for candy’s burst of flavor, cleverly tied to product name."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "雀巢Boom Boom Bar雪條",
+   "why_it_won": "Visual explosion metaphor for flavor, clever SFX sync, kid-friendly humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun links candy explosion to kids' hair, humorously selling product."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Boom Boom Bar: A Sweet Explosion of Fun!",
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  }
+ }
+}

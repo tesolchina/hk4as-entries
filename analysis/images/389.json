@@ -1,0 +1,211 @@
+{
+ "id": "389",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Liz's Flat ",
+ "title": "Actual Size/Flatmate From Hell/Marlboro Country/People",
+ "md5": "076a0dcfe855563eb817563dd6796be0",
+ "px": 1142,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/028.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:15:05",
+ "A": {
+  "px_w": 1142,
+  "px_h": 1376,
+  "aspect": 0.83,
+  "white_share": 0.744,
+  "dark_share": 0.187,
+  "saturation": 0.093,
+  "edge_density": 0.103,
+  "text_area": 0.395,
+  "h_seams": 13,
+  "v_seams": 10,
+  "dominant": "#C8C8C7"
+ },
+ "B": {
+  "ocr_blocks": 33,
+  "ocr_chars": 549,
+  "ocr_zh": 0,
+  "ocr_latin": 467,
+  "zh_share": 0.0,
+  "headline_h": 0.0402,
+  "median_h": 0.0262,
+  "type_ratio": 1.54,
+  "text_coverage": 0.241,
+  "ocr_text": "ACTUAL SIZE Small waterfront Stanley flat needs second tenant. $5,250 pm excl. Must see！ （Bring magnifying glass）. CALL LIZ 590 1746 DON'T JUST COME TO MARLBORO COUNTRY LIVE THERE Smoky, waterfront Stanley flat with room to lct. No cOWboyS. $5,250 pm （exclusive）. CALL LIZ 590 1746 FLATMATE FROM HELL SEEKS SOULMATE To share smoky watertront Stanley flat. $5,250 pm exclusive. （Instant possession）. CALL LIZ 590 1746 THERE ARE PEOPLE LIVING ON THE STREETS. THERE ARE PEOPLE LIVING IN DOORWAYS. And some poor sucker has to live with me. Flatsirare. 1wo-bedroom watertront Stanley flat. Beats homelessness. （Just）. $5,250 pm exclusive. CALL LIZ 590 1746",
+  "blocks": [
+   {
+    "t": "LIVING IN DOORWAYS.",
+    "h": 0.04016371917724604,
+    "x": 0.6317698417690659,
+    "y": 0.31660892746874303,
+    "w": 0.3251533232539533
+   },
+   {
+    "t": "ACTUAL SIZE",
+    "h": 0.03949999999999998,
+    "x": 0.08056042327762412,
+    "y": 0.8735000007679844,
+    "w": 0.2889667189264872
+   },
+   {
+    "t": "DON'T JUST COME",
+    "h": 0.035093023300170945,
+    "x": 0.057793348594234684,
+    "y": 0.440406977228351,
+    "w": 0.33274955289909636
+   },
+   {
+    "t": "COUNTRY",
+    "h": 0.03227519226074227,
+    "x": 0.13481214722127352,
+    "y": 0.3428740317936527,
+    "w": 0.176960644090032
+   },
+   {
+    "t": "LIVING ON THE STREETS.",
+    "h": 0.03213953495025634,
+    "x": 0.6217162818616644,
+    "y": 0.4009999997001603,
+    "w": 0.3432574536426958
+   },
+   {
+    "t": "TO MARLBORO",
+    "h": 0.03201162815093994,
+    "x": 0.08756567843355113,
+    "y": 0.3909883723476454,
+    "w": 0.2714535816606269
+   },
+   {
+    "t": "No cOWboyS.",
+    "h": 0.03122430038452151,
+    "x": 0.14092649956854025,
+    "y": 0.143535178869869,
+    "w": 0.16683197021484375
+   },
+   {
+    "t": "To share smoky",
+    "h": 0.029449331283569302,
+    "x": 0.6947256863295065,
+    "y": 0.8033813006748365,
+    "w": 0.1958836383130177
+   },
+   {
+    "t": "Small waterfront Stanley",
+    "h": 0.02812749385833746,
+    "x": 0.07316943084372188,
+    "y": 0.8151235834933367,
+    "w": 0.303833540950913
+   },
+   {
+    "t": "FLATMATE FROM HELL",
+    "h": 0.028000000000000025,
+    "x": 0.6287215322691607,
+    "y": 0.8849999998974762,
+    "w": 0.3274956392954631
+   },
+   {
+    "t": "SEEKS SOULMATE",
+    "h": 0.027639534950256395,
+    "x": 0.663747806810434,
+    "y": 0.8430000002092622,
+    "w": 0.25744309023202183
+   },
+   {
+    "t": "CALL LIZ 590 1746",
+    "h": 0.02650000000000008,
+    "x": 0.08756567842842414,
+    "y": 0.6815000001203716,
+    "w": 0.27145358166062683
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses self-deprecating humor and relatable housing struggles to make flat-sharing ads stand out."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "ACTUAL SIZE",
+   "why_it_won": "Cleverly uses classified ad format with humorous, self-deprecating copy to attract flatmates."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ads use dark humor and irony to highlight the absurdly high cost of living, making them memorable and impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty, self-deprecating copy turns rental pain into award-winning humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "FLATMATE FROM HELL SEEKS SOULMATE",
+   "why_it_won": "Witty headlines turn rental pain into dark humor, making ads unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty, ironic ads turn rental pain into humor with sharp copy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to highlight housing issues."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "FLATMATE FROM HELL SEEKS SOULMATE",
+   "why_it_won": "Clever use of irony to highlight housing issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on flat-sharing ads."
+  }
+ }
+}

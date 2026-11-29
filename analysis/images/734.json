@@ -1,0 +1,134 @@
+{
+ "id": "734",
+ "year": 1997,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Inchcape Motors Ltd ",
+ "title": "Mating",
+ "md5": "51d66ff2be10da52334c36f0580d32a7",
+ "px": 646,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/136.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:40:17",
+ "A": {
+  "px_w": 646,
+  "px_h": 451,
+  "aspect": 1.432,
+  "white_share": 0.862,
+  "dark_share": 0.019,
+  "saturation": 0.035,
+  "edge_density": 0.063,
+  "text_area": 0.218,
+  "h_seams": 11,
+  "v_seams": 4,
+  "dominant": "#E6E5E1"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 70,
+  "ocr_zh": 0,
+  "ocr_latin": 55,
+  "zh_share": 0.0,
+  "headline_h": 0.0446,
+  "median_h": 0.0446,
+  "type_ratio": 1.0,
+  "text_coverage": 0.036,
+  "ocr_text": "Be patient We are working hard on the new 197 aguar XK8. Pre-order hotline: 2520 0989",
+  "blocks": [
+   {
+    "t": "Be patient We are working hard on the new 197 aguar XK8. Pre-order hotline: 2520 0989",
+    "h": 0.04458219069122926,
+    "x": 0.07547572314279273,
+    "y": 0.07222050383602907,
+    "w": 0.817116943359375
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "repeat",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses two Jaguar emblems to imply the new model is so good, it's worth the wait."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Be patient. We are working hard on the new '97 Jaguar XK8.",
+   "why_it_won": "Cleverly uses the iconic Jaguar emblem to create anticipation for a new model, implying double the power."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "repeat",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively builds anticipation for the new Jaguar model by showing two iconic leaping jaguar emblems, implying double the excitement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Iconic logo as dynamic sculpture, builds anticipation for new model."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Be patient. We are working hard on the new '97 Jaguar XK8.",
+   "why_it_won": "Iconic logo as dynamic sculpture; patience framed as luxury, not delay."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Iconic logo conveys speed and luxury, building anticipation for new model."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of imagery to convey speed and anticipation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Be patient. We are working hard on the new '97 Jaguar XK8.",
+   "why_it_won": "Strong visual metaphor for speed and anticipation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of speed and elegance."
+  }
+ }
+}

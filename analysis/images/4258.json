@@ -1,0 +1,134 @@
+{
+ "id": "4258",
+ "year": 2025,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Ogilvy Hong Kong",
+ "advertiser": "Coca-Cola Beverages (Shanghai) Company Limited",
+ "title": "Year of the Snake",
+ "md5": "f2c6466354d194143f9a8cbfb057a09e",
+ "px": 2821,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2025/G-82-0040_1__bMerch.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:59:38",
+ "A": {
+  "px_w": 2821,
+  "px_h": 2000,
+  "aspect": 1.411,
+  "white_share": 0.034,
+  "dark_share": 0.152,
+  "saturation": 0.193,
+  "edge_density": 0.11,
+  "text_area": 0.3,
+  "h_seams": 0,
+  "v_seams": 3,
+  "dominant": "#9A8985"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 7,
+  "ocr_zh": 0,
+  "ocr_latin": 7,
+  "zh_share": 0.0,
+  "headline_h": 0.0886,
+  "median_h": 0.0886,
+  "type_ratio": 1.0,
+  "text_coverage": 0.005,
+  "ocr_text": "CocOins",
+  "blocks": [
+   {
+    "t": "CocOins",
+    "h": 0.08857967376708986,
+    "x": 0.8893638826519386,
+    "y": 0.6597542816370705,
+    "w": 0.0510858445197957
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcases product versatility and lifestyle integration effectively, appealing to a fashion-conscious audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Showcases a fashion collaboration effectively, highlighting product range and style through lifestyle photography."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The image effectively showcases a product line with a consistent, eye-catching design, appealing to fashion-conscious consumers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns children’s drawings into abuse detection tool with emotional clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Bold pattern unifies products; fashion meets brand in wearable art."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold snake print unifies products, creating cohesive, stylish brand identity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcases innovative product design and lifestyle integration."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Fashion Meets Functionality in Bold Style",
+   "why_it_won": "Strong visual appeal and cohesive branding."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcases stylish accessories with a cohesive design."
+  }
+ }
+}

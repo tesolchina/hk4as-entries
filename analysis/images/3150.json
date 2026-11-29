@@ -1,0 +1,211 @@
+{
+ "id": "3150",
+ "year": 2013,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Samsung Electronics",
+ "title": "Virtual Photo Tour",
+ "md5": "1f6ca3d768b87af501f4fb6048da215c",
+ "px": 7016,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2013/H-146-0241_2__NX1000_BOARD.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:22:33",
+ "A": {
+  "px_w": 7016,
+  "px_h": 4961,
+  "aspect": 1.414,
+  "white_share": 0.697,
+  "dark_share": 0.01,
+  "saturation": 0.071,
+  "edge_density": 0.082,
+  "text_area": 0.315,
+  "h_seams": 5,
+  "v_seams": 3,
+  "dominant": "#DAE1E3"
+ },
+ "B": {
+  "ocr_blocks": 33,
+  "ocr_chars": 843,
+  "ocr_zh": 0,
+  "ocr_latin": 764,
+  "zh_share": 0.0,
+  "headline_h": 0.0577,
+  "median_h": 0.0183,
+  "type_ratio": 3.15,
+  "text_coverage": 0.14,
+  "ocr_text": "Challenge To truly experience Samsung's new NX1000 （an interchangeable-lens camera with an Instant WiFi Sharing Function）， we had to get the camera into the hands of the public. But with 1000's of ‘real'physical product trials unfeasible, how could we suceed？ ldea NX1000 VIRTUAL PHOTO TOUR’ A ‘hands-on' camera test...without the camera We created a one-day virtual photo tour SAMSUNG By putting the entire product demo online, we let users take the camera on a full-on test run, virtually step1 Roam around, pick your lens， change the effects filterand SHOOT step2 SELECT your favourite pics step3 SHARE with the Instant WiFi Sharing Function step4 RECEIVE the pics you just shot instantly via email Results SAMSUNG SAMSUNG - Over 22.000 virtual demos in iust 3 weeks - Over 6,900 finished the whole tour, implying they tried all the product features - Sales grew by 767% （versus its predecessor model, the NX200） -12.5% growth in market share View the case study video at www.huntforawards.com/nx1000",
+  "blocks": [
+   {
+    "t": "VIRTUAL PHOTO TOUR’",
+    "h": 0.05769784186364568,
+    "x": 0.5405019034771879,
+    "y": 0.802947307818666,
+    "w": 0.40749619499085443
+   },
+   {
+    "t": "step3",
+    "h": 0.05244466131566117,
+    "x": 0.6607969895660369,
+    "y": 0.4635863485218815,
+    "w": 0.10441399377489846
+   },
+   {
+    "t": "step1",
+    "h": 0.05136206039706914,
+    "x": 0.30232558037533064,
+    "y": 0.4640657085426828,
+    "w": 0.10029069961063442
+   },
+   {
+    "t": "step2",
+    "h": 0.05076870109055187,
+    "x": 0.482392373252058,
+    "y": 0.4635490839370081,
+    "w": 0.10362772714524043
+   },
+   {
+    "t": "step4",
+    "h": 0.048974094685130476,
+    "x": 0.8210086059715728,
+    "y": 0.46536816814104554,
+    "w": 0.10361820553976397
+   },
+   {
+    "t": "photo tour",
+    "h": 0.03778114158341461,
+    "x": 0.10011226738460395,
+    "y": 0.5731462881701439,
+    "w": 0.12825675237746464
+   },
+   {
+    "t": "Challenge",
+    "h": 0.03527149879915692,
+    "x": 0.05199820923227485,
+    "y": 0.8479998135162722,
+    "w": 0.1560215117439391
+   },
+   {
+    "t": "Results",
+    "h": 0.033857803023714106,
+    "x": 0.5406276806800808,
+    "y": 0.22331750539078454,
+    "w": 0.11641905799744623
+   },
+   {
+    "t": "NX1000",
+    "h": 0.03297228632601923,
+    "x": 0.6468023285090486,
+    "y": 0.8807854134755303,
+    "w": 0.17296511029440265
+   },
+   {
+    "t": "one-day virtual",
+    "h": 0.03188015802712452,
+    "x": 0.10000931114854063,
+    "y": 0.6059460422921413,
+    "w": 0.1270084986611018
+   },
+   {
+    "t": "ldea",
+    "h": 0.030855539971949564,
+    "x": 0.26598837358138616,
+    "y": 0.7124824688468908,
+    "w": 0.06540697339981322
+   },
+   {
+    "t": "A ‘hands-on' camera test...without the camera",
+    "h": 0.029525588304431305,
+    "x": 0.5435245859419522,
+    "y": 0.7723574252372868,
+    "w": 0.3955255538698227
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, concise explanation of a virtual product demo, highlighting its innovative approach and impressive results."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "VIRTUAL PHOTO TOUR",
+   "why_it_won": "Clearly explains a successful digital campaign for product demonstration and sales growth."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative virtual demo solved the challenge of widespread product trials, leading to significant sales and market share growth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Virtual demo solved physical trial limits, drove massive engagement and sales."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "VIRTUAL PHOTO TOUR",
+   "why_it_won": "Smart virtual demo solved physical trial limits, drove massive engagement and sales."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Virtual tour let users test camera features online, driving sales and engagement."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative virtual experience increased engagement and sales."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "A ‘hands-on’ camera test…without the camera",
+   "why_it_won": "Innovative approach to virtual product experience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative approach to product demonstration without physical trials."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "1623",
+ "year": 2005,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike Run Free- Road",
+ "md5": "0922699dd2439fc37c1e9ee1276f63fb",
+ "px": 1777,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/111.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:39:17",
+ "A": {
+  "px_w": 1777,
+  "px_h": 1163,
+  "aspect": 1.528,
+  "white_share": 0.112,
+  "dark_share": 0.0,
+  "saturation": 0.13,
+  "edge_density": 0.077,
+  "text_area": 0.325,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#878F9B"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually represents the freedom and endless possibilities of running, making the mundane exciting."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "run free",
+   "why_it_won": "Visually striking and effectively conveys the concept of freedom and endless possibilities through an exaggerated landscape."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated, intertwining roads create a sense of endless possibility and freedom, perfectly aligning with \"runfree\" concept."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually stunning metaphor for freedom in movement, perfectly branded."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "run free",
+   "why_it_won": "Visually arresting metaphor for freedom through surreal highway tangle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Twisted highways symbolize freedom, matching Nike’s 'run free' slogan with surreal creativity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of freedom and movement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Run Free",
+   "why_it_won": "Creative representation of freedom and movement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of freedom and movement."
+  }
+ }
+}

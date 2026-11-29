@@ -1,0 +1,155 @@
+{
+ "id": "3808",
+ "year": 2021,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Chupa Chups (Snacks to Home Limited)",
+ "title": "Joy Sticks: Street Fighter",
+ "md5": "ff549244413f279b170dec2ea86abcfd",
+ "px": 4796,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/A-2-0081_1__Joy%20Stick%20-%20Street%20Fighter.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:40:56",
+ "A": {
+  "px_w": 4796,
+  "px_h": 3392,
+  "aspect": 1.414,
+  "white_share": 0.012,
+  "dark_share": 0.065,
+  "saturation": 0.493,
+  "edge_density": 0.102,
+  "text_area": 0.338,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#966472"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 19,
+  "ocr_zh": 0,
+  "ocr_latin": 19,
+  "zh_share": 0.0,
+  "headline_h": 0.0788,
+  "median_h": 0.0573,
+  "type_ratio": 1.37,
+  "text_coverage": 0.018,
+  "ocr_text": "Joy Stick Chuppa CAupg",
+  "blocks": [
+   {
+    "t": "Joy",
+    "h": 0.07877618968904776,
+    "x": 0.35330737481554897,
+    "y": 0.491567697273253,
+    "w": 0.07604760215395973
+   },
+   {
+    "t": "CAupg",
+    "h": 0.06792728429422468,
+    "x": 0.8788669513583034,
+    "y": 0.8300797890960792,
+    "w": 0.08277215654887848
+   },
+   {
+    "t": "Stick",
+    "h": 0.04672909986755469,
+    "x": 0.5826237327842412,
+    "y": 0.5146231299306689,
+    "w": 0.07748509210253518
+   },
+   {
+    "t": "Chuppa",
+    "h": 0.04068407805069629,
+    "x": 0.8841399429991399,
+    "y": 0.8889572780785976,
+    "w": 0.07874544083126
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'joystick' using a Chupa Chups lollipop in an arcade setting."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Joy Stick",
+   "why_it_won": "Clever visual pun on 'joystick' using a lollipop, connecting the product to gaming fun and nostalgia."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun \"Joy Stick\" is clever and directly relates to the product (lollipop) and the context (arcade game)."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Blends arcade nostalgia with candy, creating playful brand immersion."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Joy Stick",
+   "why_it_won": "Visual pun merges gaming and candy; bold, nostalgic, instantly memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever fusion of arcade game and lollipop as joystick."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun connecting joy and gaming."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Joy Stick",
+   "why_it_won": "Clever wordplay and vibrant visuals engage the audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever play on words with visual elements."
+  }
+ }
+}

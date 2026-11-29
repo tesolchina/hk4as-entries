@@ -1,0 +1,126 @@
+{
+ "id": "28",
+ "year": 1991,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Hyatt Regency Macau ",
+ "title": "Grip",
+ "md5": "2b30b7945fe3f661d6b94cbbfa41b9ba",
+ "px": 806,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/025b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:52:38",
+ "A": {
+  "px_w": 806,
+  "px_h": 539,
+  "aspect": 1.495,
+  "white_share": 0.1,
+  "dark_share": 0.078,
+  "saturation": 0.172,
+  "edge_density": 0.022,
+  "text_area": 0.051,
+  "h_seams": 17,
+  "v_seams": 22,
+  "dominant": "#806F70"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of a physical object to convey the brand's message of relaxation and luxury."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Feel the Hyatt Touch",
+   "why_it_won": "The ad effectively uses a physical object to convey a luxurious and tactile brand experience, enhancing memorability."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a tactile object to represent the \"touch\" of the hotel, creating a memorable and engaging experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant product reveal with tactile luxury packaging design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Luxury unboxing experience elevates product perception through tactile and visual elegance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant product presentation with tactile luxury and minimalist design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative presentation and visual appeal."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Feel the River Flow",
+   "why_it_won": "Strong visual appeal and effective product representation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative presentation of the product."
+  }
+ }
+}

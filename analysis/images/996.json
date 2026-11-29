@@ -1,0 +1,134 @@
+{
+ "id": "996",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi Shanghai ",
+ "advertiser": "M-web",
+ "title": "Games Channel",
+ "md5": "27ed748627ecb22cce84a62c04c45b6f",
+ "px": 1032,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/045.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:08:39",
+ "A": {
+  "px_w": 1032,
+  "px_h": 1508,
+  "aspect": 0.684,
+  "white_share": 0.089,
+  "dark_share": 0.237,
+  "saturation": 0.377,
+  "edge_density": 0.047,
+  "text_area": 0.168,
+  "h_seams": 30,
+  "v_seams": 2,
+  "dominant": "#667974"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 3,
+  "ocr_zh": 3,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.1405,
+  "median_h": 0.1405,
+  "type_ratio": 1.0,
+  "text_coverage": 0.117,
+  "ocr_text": "爆机脉",
+  "blocks": [
+   {
+    "t": "爆机脉",
+    "h": 0.14046969604492188,
+    "x": 0.10432880270728268,
+    "y": 0.18021665474059723,
+    "w": 0.8298381783111752
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated, tired figure effectively conveys the negative impact of excessive computer use, creating an urgent and relatable message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "爆机脉",
+   "why_it_won": "The exaggerated, tired character effectively conveys the negative effects of excessive gaming, creating an urgent warning."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The exaggerated features and dark circles under the eyes effectively convey the exhaustion of someone overusing a computer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Exaggerated fatigue + ironic text critiques tech burnout visually."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "爆机脉",
+   "why_it_won": "Exaggerated fatigue + ironic headline creates memorable tech burnout commentary."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Exaggerated fatigue critiques tech overuse with ironic text."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique visual style and commentary on technology."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Explosive Gaming Experience",
+   "why_it_won": "Unique visual style captures attention and conveys message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique style and thought-provoking concept."
+  }
+ }
+}

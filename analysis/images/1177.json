@@ -1,0 +1,141 @@
+{
+ "id": "1177",
+ "year": 2001,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "TBWA\\Hong Kong",
+ "advertiser": "Aeon Credit Service (Asia) Co Ltd ",
+ "title": "Life Buoy",
+ "md5": "715bf0a97eafadfc3056750ffe6ca4bd",
+ "px": 1152,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/115.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:14:35",
+ "A": {
+  "px_w": 1152,
+  "px_h": 1004,
+  "aspect": 1.147,
+  "white_share": 0.207,
+  "dark_share": 0.0,
+  "saturation": 0.141,
+  "edge_density": 0.09,
+  "text_area": 0.313,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#999FA9"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 8,
+  "ocr_zh": 0,
+  "ocr_latin": 4,
+  "zh_share": 0.0,
+  "headline_h": 0.2108,
+  "median_h": 0.1163,
+  "type_ratio": 1.81,
+  "text_coverage": 0.048,
+  "ocr_text": "AEON 9322",
+  "blocks": [
+   {
+    "t": "9322",
+    "h": 0.21080463304432162,
+    "x": 0.4819848871221373,
+    "y": 0.16621245195126955,
+    "w": 0.2244661560058594
+   },
+   {
+    "t": "AEON",
+    "h": 0.02178899082568808,
+    "x": 0.49273255791142834,
+    "y": 0.5498853206884569,
+    "w": 0.045058139801025354
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The image cleverly uses a lifebuoy with \"AEON CASH\" in a messy, post-racecourse setting, implying financial rescue after gambling losses."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a lifebuoy in a messy, post-race track setting to imply financial rescue."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The lifesaver with \"AEON CASH\" amidst a messy, possibly flooded, racetrack creates a strong ironic visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Lifebuoy as cash rescue, clever visual metaphor for financial aid."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Lifebuoy as cash rescue visual pun in chaotic race track setting"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Lifebuoy as cash symbol in messy stadium, ironic financial rescue."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of imagery to convey financial distress."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Cash in a time of chaos",
+   "why_it_won": "Strong visual commentary on financial security."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the contrast between chaos and a lifebuoy."
+  }
+ }
+}

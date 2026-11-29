@@ -1,0 +1,211 @@
+{
+ "id": "3359",
+ "year": 1999,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "HSBC",
+ "title": "Indulgence",
+ "md5": "aea6e130c0e4a45bebd717f8a14819c3",
+ "px": 1225,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/108.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:58:44",
+ "A": {
+  "px_w": 1225,
+  "px_h": 1565,
+  "aspect": 0.783,
+  "white_share": 0.478,
+  "dark_share": 0.249,
+  "saturation": 0.119,
+  "edge_density": 0.087,
+  "text_area": 0.332,
+  "h_seams": 10,
+  "v_seams": 6,
+  "dominant": "#999798"
+ },
+ "B": {
+  "ocr_blocks": 26,
+  "ocr_chars": 515,
+  "ocr_zh": 0,
+  "ocr_latin": 441,
+  "zh_share": 0.0,
+  "headline_h": 0.0316,
+  "median_h": 0.0168,
+  "type_ratio": 1.88,
+  "text_coverage": 0.096,
+  "ocr_text": "Atterded 150 piofessional Ieris matches 1. Super: Attended 150 professional tennis matches tastee aobina taste Tasteless adl ne1.5 Played 1,600 video games 3. Played 1,000 video games Win a $500,000 spending credit， plus iree air travel for 10 weeks. 5.YO : You too, could indulge yourself with a 500,000 spending credit. You could win simply by using your Hongkong Bank Credit Card. Spen 2 weels at ieaning tower of Pisa 2. Spent 2 weeks at leaning tower of Pisa Bligee （NDpei 4. Bungee Jumped 101 times HongkongBank Your Furure Is Our Futurc 6. Super: Win a $500,000 spending credit， plus free air travel for 10 weeks.",
+  "blocks": [
+   {
+    "t": "aobina taste",
+    "h": 0.03162387561798097,
+    "x": 0.16179222262628426,
+    "y": 0.5494522109454127,
+    "w": 0.11374866003277659
+   },
+   {
+    "t": "Played 1,600",
+    "h": 0.027512088775634713,
+    "x": 0.12042345551466993,
+    "y": 0.43973232772702286,
+    "w": 0.1654610664299469
+   },
+   {
+    "t": "Atterded 150",
+    "h": 0.027087453842163045,
+    "x": 0.11860420025956545,
+    "y": 0.758258598677154,
+    "w": 0.1449808386246059
+   },
+   {
+    "t": "Spen 2 weels",
+    "h": 0.02658670425415033,
+    "x": 0.7606073672752257,
+    "y": 0.8311833920968845,
+    "w": 0.14854407767226419
+   },
+   {
+    "t": "Win a $500,000 spending credit，",
+    "h": 0.023499999999999965,
+    "x": 0.12244898360006112,
+    "y": 0.21199999962314886,
+    "w": 0.2857142773624581
+   },
+   {
+    "t": "tastee",
+    "h": 0.023461919784545815,
+    "x": 0.21797185009366765,
+    "y": 0.5924671953220895,
+    "w": 0.07016614814066491
+   },
+   {
+    "t": "piofessional Ieris matches",
+    "h": 0.02203488445281976,
+    "x": 0.15769944576504807,
+    "y": 0.7354651159827286,
+    "w": 0.1669758763806573
+   },
+   {
+    "t": "Bligee （NDpei",
+    "h": 0.02175186347961422,
+    "x": 0.6434803792114989,
+    "y": 0.5954125637830471,
+    "w": 0.0986967220769226
+   },
+   {
+    "t": "ne1.5",
+    "h": 0.020255935668945235,
+    "x": 0.21825719679533262,
+    "y": 0.4816470851067186,
+    "w": 0.07180762747695163
+   },
+   {
+    "t": "Tasteless adl",
+    "h": 0.01954917907714837,
+    "x": 0.1741369228698392,
+    "y": 0.5222509285819025,
+    "w": 0.11360560157746649
+   },
+   {
+    "t": "6. Super: Win a $500,000 spending credit，",
+    "h": 0.017558139801025385,
+    "x": 0.5510204141311871,
+    "y": 0.07994186061800734,
+    "w": 0.39332095325221506
+   },
+   {
+    "t": "at ieaning tower of Pisa",
+    "h": 0.017415145874023485,
+    "x": 0.7492864505304078,
+    "y": 0.8159746795959397,
+    "w": 0.15820635994123167
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses aspirational scenarios to promote credit card benefits, clearly linking desire to product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Win a $500,000 spending credit, plus free air travel for 10 weeks.",
+   "why_it_won": "Effectively uses aspirational scenarios to promote a credit card prize, clearly linking desire to product use."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses aspirational imagery and text to entice potential credit card users with the promise of luxury and adventure."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Absurd feats contrast with mundane card reward, highlighting irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Win a $500,000 spending credit",
+   "why_it_won": "Exaggerated feats + credit card reward = memorable, aspirational consumer fantasy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Absurd achievements contrast with real bank reward, humorously selling credit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging visuals showcasing adventurous experiences."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Win a $500,000 spending credit",
+   "why_it_won": "Engaging visuals paired with enticing offers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of personal achievements."
+  }
+ }
+}

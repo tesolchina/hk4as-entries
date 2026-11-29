@@ -1,0 +1,141 @@
+{
+ "id": "3549",
+ "year": 2017,
+ "group": "Print / Press / Poster",
+ "medal": "Silver / Highest Ranking",
+ "agency": "Cheil Worldwide, Hong Kong",
+ "advertiser": "JBL (iTect Ltd)",
+ "title": "BLOCK OUT THE CHAOS: BABIES / DOGS / WIFE & DAUGHTER",
+ "md5": "8472acdc2724f97285dd06d5d90f88ce",
+ "px": 3043,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2017/A-17-0439_1__A-2-0045_1__BlockOutTheChaos_Babies_3mb.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:32:56",
+ "A": {
+  "px_w": 3043,
+  "px_h": 2181,
+  "aspect": 1.395,
+  "white_share": 0.002,
+  "dark_share": 0.175,
+  "saturation": 0.344,
+  "edge_density": 0.024,
+  "text_area": 0.062,
+  "h_seams": 13,
+  "v_seams": 19,
+  "dominant": "#906A6C"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 29,
+  "ocr_zh": 0,
+  "ocr_latin": 28,
+  "zh_share": 0.0,
+  "headline_h": 0.0772,
+  "median_h": 0.0447,
+  "type_ratio": 1.73,
+  "text_coverage": 0.009,
+  "ocr_text": "UBL NOISE-CANCELLING HEADPHONES",
+  "blocks": [
+   {
+    "t": "UBL",
+    "h": 0.07718973133566187,
+    "x": 0.4505813955774394,
+    "y": 0.034372135442119256,
+    "w": 0.10029069697496612
+   },
+   {
+    "t": "NOISE-CANCELLING HEADPHONES",
+    "h": 0.012170385156171637,
+    "x": 0.43459302516492154,
+    "y": 0.026369168483442174,
+    "w": 0.13081394952480802
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually striking exaggeration of noise, effectively demonstrating the product's benefit of peace and quiet."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visually striking and immediately communicates the product's benefit with a clear, exaggerated contrast."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The visual exaggeration of crying babies effectively highlights the product's noise-cancelling benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Exaggerated crying babies frame calm mom—perfect noise-cancelling metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "NOISE-CANCELLING HEADPHONES",
+   "why_it_won": "Visually arresting exaggeration shows product’s benefit with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Silent mom amid screaming babies visually sells noise-canceling tech."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of noise-cancelling headphones."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Noise-Cancelling Headphones for Peace",
+   "why_it_won": "Creative depiction of noise cancellation benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of noise-cancelling headphones."
+  }
+ }
+}

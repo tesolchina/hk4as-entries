@@ -1,0 +1,211 @@
+{
+ "id": "4251",
+ "year": 2025,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Cheil HK",
+ "advertiser": "Samsung",
+ "title": "Toxic Backfire",
+ "md5": "420cb9cdc45c3b9d86430e4a225cf31e",
+ "px": 7063,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2025/E-55-0007_1__TOXIC%20BACKFIRE%20HK%20L.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:59:22",
+ "A": {
+  "px_w": 7063,
+  "px_h": 5008,
+  "aspect": 1.41,
+  "white_share": 0.03,
+  "dark_share": 0.177,
+  "saturation": 0.269,
+  "edge_density": 0.087,
+  "text_area": 0.31,
+  "h_seams": 5,
+  "v_seams": 2,
+  "dominant": "#536D62"
+ },
+ "B": {
+  "ocr_blocks": 59,
+  "ocr_chars": 1563,
+  "ocr_zh": 20,
+  "ocr_latin": 1447,
+  "zh_share": 0.014,
+  "headline_h": 0.1156,
+  "median_h": 0.0158,
+  "type_ratio": 7.31,
+  "text_coverage": 0.214,
+  "ocr_text": "SAMSUNG I 射雕 2025 SOCIAL RESPONSIBILITY PROJECT. ieao You're a total p#ssy f***head！ 怎么不去死 p.tch 釆都不如 Get rekt, f***） GG, Dut you S#ck！ eding, d!ck a$$hole 向姐养的 TOXIC BACKFIRE 渣渣 MAKING GAMING. BUELES FACE THEIR OWN TOXIC BEHAVTOUR 「F@#K！ 臭傻逼 BACKGROUND Hong Kong and Mainland China' is the largest mobile gaming market in the world. It's also the most toxic. Accoraing to research （Tencent 2021）， over 70% of all gamers have experienced toxic bullying. INSIGHT When gamers bully, they poison the experience for everyone. So we flipped the script. And made gaming bullies face their own toxic behaviour. PLEASE SEE CASE STUDY FILM AT： www.seeourfilm.com/toxicbackfire HOW In collaboration with NetEase, one of the region's leading game developers, we hacked Condor Heroes'—a ground-breaking MMO-RPG* that captivated millions of gamers. Since bullying happens on voice chat during team play, we used the game's 'Abusive Language Detection System' to identify toxic language. We then made bullies face their own toxic benaviour, quite literally. Every time the system detected any sign of bullying, it visualised the behaviour as a toxic mist, temporarily obscuring the bully's gaming environment. The ",
+  "blocks": [
+   {
+    "t": "TOXIC BACKFIRE",
+    "h": 0.1156235808259124,
+    "x": 0.17127713398545252,
+    "y": 0.6457035180876722,
+    "w": 0.6574605305989584
+   },
+   {
+    "t": "p.tch",
+    "h": 0.034965034965035,
+    "x": 0.35610465120754164,
+    "y": 0.8503496503427806,
+    "w": 0.059593022815764896
+   },
+   {
+    "t": "BUELES FACE THEIR OWN TOXIC BEHAVTOUR",
+    "h": 0.03353491162920319,
+    "x": 0.3487832986034024,
+    "y": 0.5984534355906468,
+    "w": 0.47546946813189794
+   },
+   {
+    "t": "a$$hole",
+    "h": 0.026710993093210567,
+    "x": 0.584302325417878,
+    "y": 0.7704918037832691,
+    "w": 0.0625
+   },
+   {
+    "t": "MAKING GAMING.",
+    "h": 0.02417927321854174,
+    "x": 0.17577110367212143,
+    "y": 0.6064689093661142,
+    "w": 0.17605781555175784
+   },
+   {
+    "t": "射雕",
+    "h": 0.022540982119686914,
+    "x": 0.12063953401671576,
+    "y": 0.9282786893704844,
+    "w": 0.03488372242639934
+   },
+   {
+    "t": "GG, Dut you S#ck！",
+    "h": 0.020629370629370758,
+    "x": 0.36191860448225127,
+    "y": 0.793006993266848,
+    "w": 0.08866279087369405
+   },
+   {
+    "t": "怎么不去死",
+    "h": 0.020629370629370647,
+    "x": 0.6351744177122939,
+    "y": 0.8769230768577324,
+    "w": 0.061046513300093364
+   },
+   {
+    "t": "f***head！",
+    "h": 0.020491802775776446,
+    "x": 0.5537790713669538,
+    "y": 0.8422131150293821,
+    "w": 0.06540697339981316
+   },
+   {
+    "t": "BACKGROUND",
+    "h": 0.020451058874597083,
+    "x": 0.06522508647982342,
+    "y": 0.34813445189710446,
+    "w": 0.0875795606582884
+   },
+   {
+    "t": "In collaboration with NetEase, one of the region's leading game",
+    "h": 0.019824870983203735,
+    "x": 0.34728958693325346,
+    "y": 0.3129665077314011,
+    "w": 0.2560046665252201
+   },
+   {
+    "t": "Hong Kong and Mainland China' is the largest",
+    "h": 0.01885541502412391,
+    "x": 0.06823170529046597,
+    "y": 0.31326903458466415,
+    "w": 0.18764984796917628
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of in-game mechanics to combat bullying, creating a direct consequence for toxic behavior."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "TOXIC BACKFIRE",
+   "why_it_won": "Visually striking, effectively conveys the campaign's core message of toxic behavior backfiring in gaming."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "It effectively uses the game's environment to visualize the negative impact of toxic behavior, making bullies directly experience the consequences."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Turned toxic chat into literal mist—genius visual metaphor for consequences."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "TOXIC BACKFIRE",
+   "why_it_won": "Turned toxic chat into literal mist—visually punishing bullies in-game."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Turned toxic gamers’ words against them in real-time, reducing bullying by 35%."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative approach to combat gaming toxicity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "TOXIC BACKFIRE",
+   "why_it_won": "Strong visual representation of anti-bullying message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Strong message against toxic behavior in gaming."
+  }
+ }
+}

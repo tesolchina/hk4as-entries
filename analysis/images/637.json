@@ -1,0 +1,141 @@
+{
+ "id": "637",
+ "year": 1996,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Neil Pryde",
+ "title": "Neoprene Man",
+ "md5": "4b4f354d44087ce0c17fc41b8395abac",
+ "px": 1110,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/068.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:34:39",
+ "A": {
+  "px_w": 1110,
+  "px_h": 1547,
+  "aspect": 0.718,
+  "white_share": 0.114,
+  "dark_share": 0.273,
+  "saturation": 0.2,
+  "edge_density": 0.266,
+  "text_area": 0.526,
+  "h_seams": 1,
+  "v_seams": 1,
+  "dominant": "#5C5A58"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 97,
+  "ocr_zh": 0,
+  "ocr_latin": 94,
+  "zh_share": 0.0,
+  "headline_h": 0.0207,
+  "median_h": 0.0162,
+  "type_ratio": 1.28,
+  "text_coverage": 0.021,
+  "ocr_text": "Until your body develops a heat-retentive mesh coated with titanium, there is an alternative. NEILPRYDEWVEISUIS",
+  "blocks": [
+   {
+    "t": "Until your body develops a heat-retentive mesh coated with titanium, there is an alternative.",
+    "h": 0.020702797889709412,
+    "x": 0.04042154791077568,
+    "y": 0.06340848098339291,
+    "w": 0.9211779411124652
+   },
+   {
+    "t": "NEILPRYDEWVEISUIS",
+    "h": 0.011627906799316468,
+    "x": 0.7995951423533348,
+    "y": 0.03197674428221409,
+    "w": 0.15991902683438697
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a visual metaphor and ironic copy to highlight the product's advanced material technology."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Until your body develops a heat-retentive mesh coated with titanium, there is an alternative.",
+   "why_it_won": "Striking visual metaphor for wetsuit technology, creating a memorable and unique brand image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the mesh-covered body and the ironic tone of the text create a memorable and clever advertisement for wetsuits."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Mesh skin visual pun + titanium tech twist wins"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Until your body develops a heat-retentive mesh coated with titanium, there is an alternative.",
+   "why_it_won": "Visually arresting exaggeration + ironic copy creates memorable techwear appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Mesh suit mimics titanium skin; clever, surreal solution to heat retention."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of body art to convey product benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Until your body develops a heat-retentive mesh",
+   "why_it_won": "Innovative visual representation of product benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Provocative visual commentary on body and technology."
+  }
+ }
+}

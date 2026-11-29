@@ -1,0 +1,197 @@
+{
+ "id": "169",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "The Ball Partnership",
+ "advertiser": "Hong Kong Convention & Exhibition Centre",
+ "title": "Small Space",
+ "md5": "928ff0fd573294be4590e20a2078b660",
+ "px": 919,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/036.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:00:55",
+ "A": {
+  "px_w": 919,
+  "px_h": 1836,
+  "aspect": 0.501,
+  "white_share": 0.76,
+  "dark_share": 0.177,
+  "saturation": 0.078,
+  "edge_density": 0.102,
+  "text_area": 0.484,
+  "h_seams": 3,
+  "v_seams": 6,
+  "dominant": "#C8C9C8"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 165,
+  "ocr_zh": 0,
+  "ocr_latin": 160,
+  "zh_share": 0.0,
+  "headline_h": 0.1737,
+  "median_h": 0.0938,
+  "type_ratio": 1.85,
+  "text_coverage": 0.649,
+  "ocr_text": "HOPUATE wecn acomote A IOtVG RE characters LEHGG CentrC. Whatever your meeting neeas, we'Tl have no trouble fitting you in. After all. we offer the largest choice of meeting facilities in Hong Kong",
+  "blocks": [
+   {
+    "t": "LEHGG",
+    "h": 0.17365321350097662,
+    "x": 0.09484935281543022,
+    "y": 0.3635951033787951,
+    "w": 0.8200359534836577
+   },
+   {
+    "t": "acomote",
+    "h": 0.131,
+    "x": 0.1130434859293329,
+    "y": 0.6555000038071743,
+    "w": 0.7855072326051024
+   },
+   {
+    "t": "HOPUATE",
+    "h": 0.12943414306640622,
+    "x": 0.14140302849241296,
+    "y": 0.8277333374272482,
+    "w": 0.6877651557237089
+   },
+   {
+    "t": "CentrC.",
+    "h": 0.12689242553710933,
+    "x": 0.10131273210011395,
+    "y": 0.07157770980529021,
+    "w": 0.8038380027055264
+   },
+   {
+    "t": "wecn",
+    "h": 0.09649648284912105,
+    "x": 0.1806460261122067,
+    "y": 0.7566256975446504,
+    "w": 0.6904982149957897
+   },
+   {
+    "t": "RE",
+    "h": 0.09104971694946296,
+    "x": 0.704631100244919,
+    "y": 0.5953968415584486,
+    "w": 0.22544062875226112
+   },
+   {
+    "t": "A IOtVG",
+    "h": 0.07439376068115244,
+    "x": 0.14913685169314092,
+    "y": 0.5818059917229763,
+    "w": 0.6424717703265344
+   },
+   {
+    "t": "characters",
+    "h": 0.07352393341064456,
+    "x": 0.11486963417382016,
+    "y": 0.5144894380207718,
+    "w": 0.7673379437414234
+   },
+   {
+    "t": "After all. we offer the largest choice of meeting facilities in Hong Kong",
+    "h": 0.016069767475128227,
+    "x": 0.11884059448333269,
+    "y": 0.03343023287997582,
+    "w": 0.7681159287869573
+   },
+   {
+    "t": "Whatever your meeting neeas, we'Tl have no trouble fitting you in.",
+    "h": 0.013081395149231012,
+    "x": 0.1478260976376109,
+    "y": 0.04941860475422,
+    "w": 0.7130434565439433
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses typography to visually represent the message of accommodating many 'characters' (people/letters)."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Fortunately, we can accommodate a lot more characters in the Hong Kong Convention & Exhibition Centre.",
+   "why_it_won": "Cleverly uses typography to convey the message of ample space and capacity for events."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses typography to visually represent the message of accommodating many characters, making it memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever typographic pun celebrates space capacity with bold, playful hierarchy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Fortunately, we can accommodate a lot more characters",
+   "why_it_won": "Clever typographic pun visually embodies capacity and flexibility of venue."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever typographic pun visually conveys capacity and flexibility of venue."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of typography to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "A lot more characters in Hong Kong",
+   "why_it_won": "Clever use of typography to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of typography to convey a message."
+  }
+ }
+}

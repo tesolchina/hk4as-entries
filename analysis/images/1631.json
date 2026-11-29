@@ -1,0 +1,148 @@
+{
+ "id": "1631",
+ "year": 2005,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "TBWA Shanghai",
+ "advertiser": "adidas China",
+ "title": "Weight Lifting",
+ "md5": "d967400960f9ac87e0edf18c2183280a",
+ "px": 1060,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/118.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:39:59",
+ "A": {
+  "px_w": 1060,
+  "px_h": 1457,
+  "aspect": 0.728,
+  "white_share": 0.21,
+  "dark_share": 0.007,
+  "saturation": 0.126,
+  "edge_density": 0.032,
+  "text_area": 0.118,
+  "h_seams": 10,
+  "v_seams": 19,
+  "dominant": "#A59F91"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 34,
+  "ocr_zh": 22,
+  "ocr_latin": 6,
+  "zh_share": 0.786,
+  "headline_h": 0.1958,
+  "median_h": 0.064,
+  "type_ratio": 3.06,
+  "text_coverage": 0.142,
+  "ocr_text": "没百瓜能奇符金 atidas力7洗备業京2008奥起会 ン太平溝圓货出膳",
+  "blocks": [
+   {
+    "t": "ン太平溝圓货出膳",
+    "h": 0.19584291076660154,
+    "x": 0.28356115189712633,
+    "y": 0.12515219396584465,
+    "w": 0.6288455921215015
+   },
+   {
+    "t": "没百瓜能奇符金",
+    "h": 0.06397702407836914,
+    "x": 0.40765754929553283,
+    "y": 0.3565189634915773,
+    "w": 0.18303439381358394
+   },
+   {
+    "t": "atidas力7洗备業京2008奥起会",
+    "h": 0.04332930374145505,
+    "x": 0.4176851954055444,
+    "y": 0.34146872836991227,
+    "w": 0.1713405127053732
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly integrates the building's architecture with the advertisement to create a powerful, aspirational visual."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "没有不能夺的金",
+   "why_it_won": "Clever use of 3D elements and building architecture to create a striking, aspirational visual."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The 3D elements create a striking, memorable visual that interacts with the building, making it highly engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Bold glitch juxtaposes athlete’s calm with digital chaos."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "没有不能夺的金",
+   "why_it_won": "Giant 3D weightlifting ad on building facade, visually stunning and contextually bold."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative 3D illusion merges athlete with building, symbolizing Olympic strength."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of space and humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "没有不能的事",
+   "why_it_won": "Clever use of visual pun to convey determination."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

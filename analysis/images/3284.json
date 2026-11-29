@@ -1,0 +1,141 @@
+{
+ "id": "3284",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "M&C Saatchi",
+ "advertiser": "Mandarin Oriental",
+ "title": "1971 Words",
+ "md5": "0092702fce8deed692cd744bcb17797d",
+ "px": 1107,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/020.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:53:32",
+ "A": {
+  "px_w": 1107,
+  "px_h": 1407,
+  "aspect": 0.787,
+  "white_share": 0.9,
+  "dark_share": 0.0,
+  "saturation": 0.043,
+  "edge_density": 0.049,
+  "text_area": 0.18,
+  "h_seams": 10,
+  "v_seams": 13,
+  "dominant": "#F9F8EE"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 77,
+  "ocr_zh": 0,
+  "ocr_latin": 70,
+  "zh_share": 0.0,
+  "headline_h": 0.0323,
+  "median_h": 0.0247,
+  "type_ratio": 1.31,
+  "text_coverage": 0.016,
+  "ocr_text": "At the new Mandarin Oriental, Kuala Lumpur, it takes 1719 words to paint a picture. ORIENTAL",
+  "blocks": [
+   {
+    "t": "ORIENTAL",
+    "h": 0.03227841186523439,
+    "x": 0.7190975312117235,
+    "y": 0.35914874966364574,
+    "w": 0.10034145757537039
+   },
+   {
+    "t": "At the new Mandarin Oriental, Kuala Lumpur, it takes 1719 words to paint a picture.",
+    "h": 0.01709151840209966,
+    "x": 0.14015425695487707,
+    "y": 0.9587821258477627,
+    "w": 0.7547349941927415
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses an overwhelming amount of text to convey the luxury and detail of the hotel."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "At the new Mandarin Oriental, Kuala Lumpur, it takes 1719 words to paint a picture.",
+   "why_it_won": "The ad uses an overwhelming amount of text to convey luxury, making the reader feel the depth of the experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses a unique approach to engage readers, making them curious about the content."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Type forms image; irony in word count vs visual simplicity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "It takes 1719 words to paint a picture.",
+   "why_it_won": "Turns verbose copy into visual metaphor; irony elevates luxury branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Text forms image, proving words paint pictures better than visuals."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of text to convey a visual concept."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "It takes 1719 words to paint a picture.",
+   "why_it_won": "Clever use of text to create visual impact."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of text to form a visual representation."
+  }
+ }
+}

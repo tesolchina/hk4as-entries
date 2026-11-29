@@ -1,0 +1,148 @@
+{
+ "id": "1192",
+ "year": 2001,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd - Bridge Advertising Co Ltd",
+ "advertiser": "Shanghai Advertising Association ",
+ "title": "Rubbish Separation - Bread and Socks, Fish and Grape, Olive and Screws",
+ "md5": "d9d88e221ab6da494b702fe1f96005e2",
+ "px": 1653,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/141.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:15:55",
+ "A": {
+  "px_w": 1653,
+  "px_h": 861,
+  "aspect": 1.92,
+  "white_share": 0.787,
+  "dark_share": 0.0,
+  "saturation": 0.047,
+  "edge_density": 0.045,
+  "text_area": 0.158,
+  "h_seams": 9,
+  "v_seams": 9,
+  "dominant": "#E9E4E0"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 45,
+  "ocr_zh": 0,
+  "ocr_latin": 39,
+  "zh_share": 0.0,
+  "headline_h": 0.0391,
+  "median_h": 0.0332,
+  "type_ratio": 1.18,
+  "text_coverage": 0.012,
+  "ocr_text": "\"Bread and Socks\" \"Fish and Grape\" “Olive and Screws\"",
+  "blocks": [
+   {
+    "t": "\"Fish and Grape\"",
+    "h": 0.039115305367907305,
+    "x": 0.3385135118933997,
+    "y": 0.9138164356082551,
+    "w": 0.11084569549560547
+   },
+   {
+    "t": "“Olive and Screws\"",
+    "h": 0.03320923327484426,
+    "x": 0.6626091591021713,
+    "y": 0.9196865056827758,
+    "w": 0.12383984375000001
+   },
+   {
+    "t": "\"Bread and Socks\"",
+    "h": 0.033195221035128064,
+    "x": 0.01439580950463251,
+    "y": 0.919679939016974,
+    "w": 0.11663193511962888
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual puns using unexpected pairings of objects to create humorous and memorable imagery."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Bread and Socks",
+   "why_it_won": "Clever visual puns create immediate intrigue, making the viewer question and engage with the unexpected combinations."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The ads cleverly use unexpected pairings of objects to create a memorable and humorous contrast, highlighting the unexpected."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual puns twist expectations with absurd pairings, sparking curiosity and memorability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Bread and Socks",
+   "why_it_won": "Visual puns subvert expectations, making mundane objects absurdly memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual puns twist familiar phrases into absurd, memorable images."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns that challenge perceptions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Unexpected Pairings",
+   "why_it_won": "Clever juxtaposition of unrelated items."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative juxtaposition of unexpected items."
+  }
+ }
+}

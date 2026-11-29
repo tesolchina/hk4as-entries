@@ -1,0 +1,155 @@
+{
+ "id": "1184",
+ "year": 2001,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi Guangzhou",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Crosses/ Flags/ Full-Stops",
+ "md5": "3e08b650588b605d6ba8db6ff025b447",
+ "px": 1602,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/129.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:15:13",
+ "A": {
+  "px_w": 1602,
+  "px_h": 1381,
+  "aspect": 1.16,
+  "white_share": 0.398,
+  "dark_share": 0.001,
+  "saturation": 0.069,
+  "edge_density": 0.027,
+  "text_area": 0.113,
+  "h_seams": 23,
+  "v_seams": 20,
+  "dominant": "#918C8D"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 31,
+  "ocr_zh": 2,
+  "ocr_latin": 21,
+  "zh_share": 0.087,
+  "headline_h": 0.022,
+  "median_h": 0.0187,
+  "type_ratio": 1.18,
+  "text_coverage": 0.004,
+  "ocr_text": "\"Crosses” \"Flags” 海2終 \"Full-Stops”",
+  "blocks": [
+   {
+    "t": "\"Full-Stops”",
+    "h": 0.02202391679768223,
+    "x": 0.5042064984368689,
+    "y": 0.4790336719192265,
+    "w": 0.07897586059570316
+   },
+   {
+    "t": "\"Flags”",
+    "h": 0.020499211729540945,
+    "x": -6.4697036705752e-10,
+    "y": 0.4789207416978918,
+    "w": 0.049418605804443363
+   },
+   {
+    "t": "\"Crosses”",
+    "h": 0.01690546653110303,
+    "x": 9.53042668783155e-10,
+    "y": 0.9662731876350963,
+    "w": 0.06395348739624024
+   },
+   {
+    "t": "海2終",
+    "h": 0.015302269198778307,
+    "x": 0.40697674368809894,
+    "y": 0.516020236549164,
+    "w": 0.033430233001709
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses visual puns to represent dandruff as different symbols, highlighting the product's effectiveness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Crosses",
+   "why_it_won": "Cleverly uses visual puns to represent dandruff, making the problem relatable and the solution clear."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses visual puns (crosses, flags, full-stops) to represent dandruff, making a common problem relatable and humorous."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual puns turn dandruff into traffic signs, witty and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual puns turn dandruff into typography; clever, clean, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual puns turn dandruff into punctuation marks."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of hair to convey product benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Hair Care with a Twist",
+   "why_it_won": "Clever use of visual puns to convey product benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of hair to convey a message."
+  }
+ }
+}

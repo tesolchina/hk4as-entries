@@ -1,0 +1,197 @@
+{
+ "id": "534",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Batey Ads Hong Kong ",
+ "advertiser": "Neil Pryde",
+ "title": "Private Parts",
+ "md5": "bbad4c17ef9ab880601f0bcd43cf5b85",
+ "px": 1632,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/083a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:26:16",
+ "A": {
+  "px_w": 1632,
+  "px_h": 1152,
+  "aspect": 1.417,
+  "white_share": 0.064,
+  "dark_share": 0.292,
+  "saturation": 0.157,
+  "edge_density": 0.05,
+  "text_area": 0.129,
+  "h_seams": 11,
+  "v_seams": 14,
+  "dominant": "#6C6D7A"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 558,
+  "ocr_zh": 0,
+  "ocr_latin": 554,
+  "zh_share": 0.0,
+  "headline_h": 0.0453,
+  "median_h": 0.0139,
+  "type_ratio": 3.26,
+  "text_coverage": 0.089,
+  "ocr_text": "The first signs of hypothermia are shivering, numbness and the apparent disappearance of your private parts. In is efforte to Keee you allve io The treripg coid the sody cuts our the bicod suppiy to atoanecossary appendages Unforunatery tnis inerces yous hands an tcetlessomtat i mosr soortsinaisoansabre i wndsurting Which s why our suts mre desrared socamcat tor oir spor The vour wm oddleas are all bre-ahaped to suppor a nararl wnd sume osurweweever alowee tor the musce extension in your forearms. for when youve hr By a paricaisrty soons nust Then there s me revurace textore of our neoorene tha preventaste cofecton af witer droolersto mnmmse neet Toss through",
+  "blocks": [
+   {
+    "t": "are shivering, numbness and",
+    "h": 0.04526748873356723,
+    "x": 0.5624999956475869,
+    "y": 0.7716049387779351,
+    "w": 0.37936047363281256
+   },
+   {
+    "t": "of your private parts.",
+    "h": 0.0441537511247414,
+    "x": 0.5608042183968209,
+    "y": 0.5695271579035324,
+    "w": 0.2810468444824219
+   },
+   {
+    "t": "The first signs of hypothermia",
+    "h": 0.04246662021020986,
+    "x": 0.5623674330842182,
+    "y": 0.8805287858453638,
+    "w": 0.37960272216796875
+   },
+   {
+    "t": "the apparent disappearance",
+    "h": 0.037037036236555076,
+    "x": 0.5610465058188656,
+    "y": 0.6769547329242465,
+    "w": 0.38081396484374996
+   },
+   {
+    "t": "textore of our neoorene tha preventaste cofecton af witer droolersto mnmmse neet Toss through",
+    "h": 0.015042835862373205,
+    "x": 0.5595583469505304,
+    "y": 0.1358878128238562,
+    "w": 0.37943276977539064
+   },
+   {
+    "t": "i wndsurting Which s why our suts mre desrared socamcat tor oir spor The vour wm oddleas",
+    "h": 0.012747875354107707,
+    "x": 0.5610465182437394,
+    "y": 0.3002832861968867,
+    "w": 0.3793604431152344
+   },
+   {
+    "t": "In is efforte to Keee you allve io The treripg coid the sody cuts our the bicod suppiy to atoanecossary",
+    "h": 0.012747875354107596,
+    "x": 0.5610465072860806,
+    "y": 0.4072237961951424,
+    "w": 0.37936047363281256
+   },
+   {
+    "t": "extension in your forearms. for when youve hr By a paricaisrty soons nust Then there s me revurace",
+    "h": 0.012747875354107596,
+    "x": 0.5610465087133739,
+    "y": 0.19121813053125658,
+    "w": 0.3779069824218749
+   },
+   {
+    "t": "appendages Unforunatery tnis inerces yous hands an tcetlessomtat i mosr soortsinaisoansabre",
+    "h": 0.012345678745518285,
+    "x": 0.5610465072625703,
+    "y": 0.3539094651587019,
+    "w": 0.37936047363281256
+   },
+   {
+    "t": "are all bre-ahaped to suppor a nararl wnd sume osurweweever alowee tor the musce",
+    "h": 0.010288065621265274,
+    "x": 0.5595930175054504,
+    "y": 0.24691358036007005,
+    "w": 0.3808139648437501
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses humor and a visual pun to highlight the product's benefit of warmth."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "The first signs of hypothermia are shivering, numbness and the apparent disappearance of your private parts.",
+   "why_it_won": "Cleverly uses humor and a relatable, albeit exaggerated, scenario to highlight the product's benefit of warmth."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses humor and a visual pun to highlight the product's benefit of keeping you warm, preventing an embarrassing situation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking humor + medical fact sells wetsuits memorably."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "The first signs of hypothermia are shivering, numbness and the apparent disappearance of your private parts.",
+   "why_it_won": "Visual pun + irony + shock value made safety message unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Humor + shock value highlight wetsuit necessity in cold water."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous take on hypothermia awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "The first signs of hypothermia",
+   "why_it_won": "Effective use of humor to convey a serious message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on hypothermia awareness."
+  }
+ }
+}

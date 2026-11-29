@@ -1,0 +1,155 @@
+{
+ "id": "1249",
+ "year": 2002,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Winner Food ",
+ "title": "Chopsticks/Table-Cloth/Bunkbed",
+ "md5": "6a0af45a897046dd14b3800bbf0bbefd",
+ "px": 1871,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/033.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:18:27",
+ "A": {
+  "px_w": 1871,
+  "px_h": 2484,
+  "aspect": 0.753,
+  "white_share": 0.328,
+  "dark_share": 0.038,
+  "saturation": 0.119,
+  "edge_density": 0.066,
+  "text_area": 0.252,
+  "h_seams": 8,
+  "v_seams": 1,
+  "dominant": "#A7A09B"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 45,
+  "ocr_zh": 27,
+  "ocr_latin": 12,
+  "zh_share": 0.692,
+  "headline_h": 0.1017,
+  "median_h": 0.0276,
+  "type_ratio": 3.69,
+  "text_coverage": 0.02,
+  "ocr_text": "Chopsticks 弓 六公仔點了 6.VO：公仔雞絲粉…公仔雞絲粉⋯公仔雞絲粉.公仔雞絲粉卷",
+  "blocks": [
+   {
+    "t": "弓",
+    "h": 0.1017441864750811,
+    "x": 0.02504816958336135,
+    "y": 0.744186046565091,
+    "w": 0.0732177261613373
+   },
+   {
+    "t": "六公仔點了",
+    "h": 0.03784526910950792,
+    "x": 0.5185332108371015,
+    "y": 0.4884931325260974,
+    "w": 0.09311698033259463
+   },
+   {
+    "t": "Chopsticks",
+    "h": 0.017321446859510203,
+    "x": 0.009415849773009955,
+    "y": 0.9673567184540334,
+    "w": 0.08328776074270917
+   },
+   {
+    "t": "6.VO：公仔雞絲粉…公仔雞絲粉⋯公仔雞絲粉.公仔雞絲粉卷",
+    "h": 0.01619069856530031,
+    "x": 0.5047413214307993,
+    "y": 0.03479702028008236,
+    "w": 0.46835917285364914
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the visual pun of chopsticks to represent the product, creating an engaging and memorable ad."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Chopsticks",
+   "why_it_won": "Cleverly uses a sequence of TV screens to tell a story, engaging the viewer with a subtle narrative progression."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequential narrative effectively demonstrates the product's use and cultural relevance, making it clear and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using TVs to mimic chopstick use in ads."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Chopsticks",
+   "why_it_won": "Clever visual pun using TVs to mimic chopstick use in ads."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using TVs to reveal chopstick product story."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of nostalgia to promote modern products."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Chopsticks: A Playful Take on Tradition",
+   "why_it_won": "Clever use of imagery to convey cultural humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a message."
+  }
+ }
+}

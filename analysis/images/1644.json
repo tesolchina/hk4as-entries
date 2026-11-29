@@ -1,0 +1,163 @@
+{
+ "id": "1644",
+ "year": 2005,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Young & Rubicam,Shanghai",
+ "advertiser": "Green House Organic, China",
+ "title": "Onion",
+ "md5": "4b261ddc2189e9f535588dbf45fe229b",
+ "px": 1757,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/031.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:40:50",
+ "A": {
+  "px_w": 1757,
+  "px_h": 995,
+  "aspect": 1.766,
+  "white_share": 0.678,
+  "dark_share": 0.0,
+  "saturation": 0.064,
+  "edge_density": 0.046,
+  "text_area": 0.211,
+  "h_seams": 7,
+  "v_seams": 11,
+  "dominant": "#D0CBC8"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 46,
+  "ocr_zh": 14,
+  "ocr_latin": 29,
+  "zh_share": 0.326,
+  "headline_h": 0.1234,
+  "median_h": 0.0829,
+  "type_ratio": 1.49,
+  "text_coverage": 0.099,
+  "ocr_text": "转 基 因 食品 你不该 看得 更仔细吗？ GREEN HOUSE ORGANIC WWW.YFYBIO.COM",
+  "blocks": [
+   {
+    "t": "更仔细吗？",
+    "h": 0.12335904663948627,
+    "x": 0.600107820712286,
+    "y": 0.2652435539511995,
+    "w": 0.2983308715820312
+   },
+   {
+    "t": "转 基 因 食品",
+    "h": 0.0895598179038758,
+    "x": 0.5635910154761533,
+    "y": 0.7584382319803538,
+    "w": 0.33064514160156244
+   },
+   {
+    "t": "你不该",
+    "h": 0.08625924208138946,
+    "x": 0.6364956778421742,
+    "y": 0.5998323790384825,
+    "w": 0.1877423553466797
+   },
+   {
+    "t": "看得",
+    "h": 0.07961402596517508,
+    "x": 0.6555232562869793,
+    "y": 0.44346289601503786,
+    "w": 0.13226744079589847
+   },
+   {
+    "t": "WWW.YFYBIO.COM",
+    "h": 0.01808462463082361,
+    "x": 0.6656976753209476,
+    "y": 0.1537102474292642,
+    "w": 0.12790697479248048
+   },
+   {
+    "t": "GREEN HOUSE ORGANIC",
+    "h": 0.01794871845851942,
+    "x": 0.6308139525285588,
+    "y": 0.18974358949543657,
+    "w": 0.19622093200683588
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of the onion resembling genitalia effectively highlights the hidden dangers of GMOs, creating a memorable and impactful message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "转基因食品 你不该看得更仔细吗?",
+   "why_it_won": "Clever visual pun and urgent headline effectively question GMOs, prompting deeper consideration of food origins."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the onion resembling female genitalia is striking and effectively conveys the message about examining GMOs closely."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "转基因食品 你不该看得更仔细吗？",
+   "why_it_won": "Visual pun on onion layers critiques GMO transparency with stark irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Onion layers mirror hidden GMO truths, urging scrutiny."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "你不该看得更仔细吗？",
+   "why_it_won": "Clever use of visual pun to provoke thought."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of an onion to convey a deeper message."
+  }
+ }
+}

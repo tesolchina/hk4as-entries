@@ -1,0 +1,211 @@
+{
+ "id": "937",
+ "year": 1998,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Western Harbour Tunnel ",
+ "title": "Lost & Found",
+ "md5": "d13d4f6280db19c6b6b0d3ad4d9cad89",
+ "px": 828,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/100.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:51:58",
+ "A": {
+  "px_w": 828,
+  "px_h": 1128,
+  "aspect": 0.734,
+  "white_share": 0.96,
+  "dark_share": 0.005,
+  "saturation": 0.004,
+  "edge_density": 0.045,
+  "text_area": 0.136,
+  "h_seams": 39,
+  "v_seams": 14,
+  "dominant": "#F9F9F8"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 127,
+  "ocr_zh": 83,
+  "ocr_latin": 31,
+  "zh_share": 0.728,
+  "headline_h": 0.0363,
+  "median_h": 0.0285,
+  "type_ratio": 1.27,
+  "text_coverage": 0.124,
+  "ocr_text": "EURO RSCG PARTNERSHIP FVO： 本人昨日由旺角乘的士經公主道過海， 遺失寶貴光陰十二分鐘， 曾獲相同教訓者， 請即𨍭用西隧。共勉。 MVO：本人每日由灣仔駕車經西隧往尖沙咀， 拾獲寶貴青春每天十四分鐘，開心不已， 特此致意。 Slogan：西隧 過海速速到",
+  "blocks": [
+   {
+    "t": "EURO RSCG",
+    "h": 0.03628973770141608,
+    "x": 0.43734414618894796,
+    "y": 0.8531384295826704,
+    "w": 0.2975561781215407
+   },
+   {
+    "t": "請即𨍭用西隧。共勉。",
+    "h": 0.030929747581481926,
+    "x": 0.25510148299086505,
+    "y": 0.37804509369259254,
+    "w": 0.3590914443013454
+   },
+   {
+    "t": "本人昨日由旺角乘的士經公主道過海，",
+    "h": 0.030908184051513632,
+    "x": 0.25326559911869434,
+    "y": 0.5343995156982386,
+    "w": 0.6122591605953038
+   },
+   {
+    "t": "Slogan：西隧",
+    "h": 0.03071574211120598,
+    "x": 0.08264488866244266,
+    "y": 0.10638042139805182,
+    "w": 0.25255449591280654
+   },
+   {
+    "t": "拾獲寶貴青春每天十四分鐘，開心不已，",
+    "h": 0.029863654136657702,
+    "x": 0.25725075858403534,
+    "y": 0.2447977351567311,
+    "w": 0.6517984249936137
+   },
+   {
+    "t": "遺失寶貴光陰十二分鐘，",
+    "h": 0.029452104568481463,
+    "x": 0.2552469277517914,
+    "y": 0.4824405561173324,
+    "w": 0.3924483629273459
+   },
+   {
+    "t": "特此致意。",
+    "h": 0.027628426551818852,
+    "x": 0.2572270126882991,
+    "y": 0.19258113605694538,
+    "w": 0.17465488527386325
+   },
+   {
+    "t": "MVO：本人每日由灣仔駕車經西隧往尖沙咀，",
+    "h": 0.02762790679931637,
+    "x": 0.08118811538162109,
+    "y": 0.29650000044913727,
+    "w": 0.7900990166521203
+   },
+   {
+    "t": "曾獲相同教訓者，",
+    "h": 0.02650000000000008,
+    "x": 0.255445540370249,
+    "y": 0.4315000001217034,
+    "w": 0.2831683249824378
+   },
+   {
+    "t": "過海速速到",
+    "h": 0.026162790298461913,
+    "x": 0.32871287540828464,
+    "y": 0.11191860506879225,
+    "w": 0.22970296251676392
+   },
+   {
+    "t": "FVO：",
+    "h": 0.020593023300170987,
+    "x": 0.07920791955090607,
+    "y": 0.5389999999699673,
+    "w": 0.11287128957805583
+   },
+   {
+    "t": "PARTNERSHIP",
+    "h": 0.014744185924530084,
+    "x": 0.5108910876825258,
+    "y": 0.835755814075392,
+    "w": 0.14851485416090127
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses contrasting narratives to highlight the time-saving benefit of the Western Harbour Tunnel."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever use of classified ad format to highlight time-saving benefits of the Western Harbour Tunnel."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a clever contrast between two fictional classifieds to highlight the time-saving benefit of the Western Harbour Tunnel."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty wordplay turns traffic pain into brand benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Witty wordplay turns traffic pain into poetic gain."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay on time loss vs. time gained using tunnel travel."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to promoting a partnership."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "西隱 過海速達到",
+   "why_it_won": "Effective use of minimal text and clear message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of language and design."
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "id": "1476",
+ "year": 2004,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "I.T",
+ "title": "Unisex Apparel-Guy",
+ "md5": "03ece9993a124d79a579b541b45ee52b",
+ "px": 1380,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/089.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:35:35",
+ "A": {
+  "px_w": 1380,
+  "px_h": 1914,
+  "aspect": 0.721,
+  "white_share": 0.266,
+  "dark_share": 0.407,
+  "saturation": 0.354,
+  "edge_density": 0.042,
+  "text_area": 0.124,
+  "h_seams": 22,
+  "v_seams": 9,
+  "dominant": "#675853"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 221,
+  "ocr_zh": 0,
+  "ocr_latin": 207,
+  "zh_share": 0.0,
+  "headline_h": 0.0495,
+  "median_h": 0.0102,
+  "type_ratio": 4.86,
+  "text_coverage": 0.023,
+  "ocr_text": "5cm unisex apparer Hong kong China pclerson street / festivcl walk / grerville food / whampoa gerden /tai po mega mall/yuen Iong plaza / fuen mun town plazo /langham place shrchai hecting sseton / shcnghai fashion 100 / beiing orertot plaza / hangzhou lane crawford",
+  "blocks": [
+   {
+    "t": "5cm",
+    "h": 0.049504142761230496,
+    "x": 0.14711812003783545,
+    "y": 0.39516466500604586,
+    "w": 0.15150160663832243
+   },
+   {
+    "t": "unisex apparer",
+    "h": 0.014709302425384485,
+    "x": 0.14919354745477004,
+    "y": 0.38499999980141697,
+    "w": 0.15120967912607813
+   },
+   {
+    "t": "shrchai hecting sseton / shcnghai fashion 100 / beiing orertot plaza / hangzhou lane crawford",
+    "h": 0.011669433593749945,
+    "x": 0.1733369058721471,
+    "y": 0.056301899429247015,
+    "w": 0.5041268146319131
+   },
+   {
+    "t": "Hong kong",
+    "h": 0.008720930099487378,
+    "x": 0.07862903210685483,
+    "y": 0.06831395357913228,
+    "w": 0.062499999999999986
+   },
+   {
+    "t": "pclerson street / festivcl walk / grerville food / whampoa gerden /tai po mega mall/yuen Iong plaza / fuen mun town plazo /langham place",
+    "h": 0.008720930099487267,
+    "x": 0.17338709668690988,
+    "y": 0.06831395355623682,
+    "w": 0.7500000000000001
+   },
+   {
+    "t": "China",
+    "h": 0.007499999999999951,
+    "x": 0.08064516168809226,
+    "y": 0.058000000013135655,
+    "w": 0.03427419252435311
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Boldly uses nudity to highlight the concept of \"unisex apparel\" for a brand named \"5cm\"."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "5cm unisex apparel",
+   "why_it_won": "The stark contrast between the nude model and the 'unisex apparel' tagline creates a memorable and thought-provoking image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The irony of a naked person advertising \"unisex apparel\" is striking and memorable, creating a strong visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold nudity symbolizes unisex freedom, challenging norms with elegance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "5cm unisex apparel",
+   "why_it_won": "Bold minimalism + vulnerable nudity redefines unisex fashion with emotional depth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold minimalism challenges norms with raw, unfiltered human form."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique portrayal of fashion and identity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "5cm unisex apparel",
+   "why_it_won": "Unique visual approach to fashion advertising."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique composition and thought-provoking subject matter."
+  }
+ }
+}

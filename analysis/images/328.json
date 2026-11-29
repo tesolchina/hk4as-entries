@@ -1,0 +1,197 @@
+{
+ "id": "328",
+ "year": 1993,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Enterprise (AJWT Enterprise)",
+ "advertiser": "Hutchison Whampoa Ltd",
+ "title": "Strive",
+ "md5": "9ce66c288368154185c4d3aee72279c1",
+ "px": 1332,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/181.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:12:01",
+ "A": {
+  "px_w": 1332,
+  "px_h": 1039,
+  "aspect": 1.282,
+  "white_share": 0.546,
+  "dark_share": 0.018,
+  "saturation": 0.125,
+  "edge_density": 0.038,
+  "text_area": 0.145,
+  "h_seams": 9,
+  "v_seams": 16,
+  "dominant": "#B5BBAE"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 228,
+  "ocr_zh": 37,
+  "ocr_latin": 173,
+  "zh_share": 0.176,
+  "headline_h": 0.0179,
+  "median_h": 0.0152,
+  "type_ratio": 1.18,
+  "text_coverage": 0.02,
+  "ocr_text": "Strive Supers: To endlessly try to fly, to soar beyond che limits, to surpass yourself. The character “Strivc\". One company recognises this character in the people of Hong Kong- Hutchison W'hampoa Limited （logo）. Super：心比天高，肢翅向雲霄，不 作田間為。遠古番字約精神，今日 我們與你互勉。和記黄埔有限公司",
+  "blocks": [
+   {
+    "t": "One company recognises this character",
+    "h": 0.017948143298809338,
+    "x": 0.7571128487472525,
+    "y": 0.5527762749754075,
+    "w": 0.1572766265869141
+   },
+   {
+    "t": "beyond che limits, to surpass yourself.",
+    "h": 0.016554215015509133,
+    "x": 0.7557414288543594,
+    "y": 0.5850098391282932,
+    "w": 0.1527876434326172
+   },
+   {
+    "t": "Super：心比天高，肢翅向雲霄，不",
+    "h": 0.016411041602110266,
+    "x": 0.7542720088041052,
+    "y": 0.4950994186565062,
+    "w": 0.15134689331054696
+   },
+   {
+    "t": "Supers: To endlessly try to fly, to soar",
+    "h": 0.01538461538461533,
+    "x": 0.7572674439143285,
+    "y": 0.6012820515002677,
+    "w": 0.15406976318359367
+   },
+   {
+    "t": "Hutchison W'hampoa Limited （logo）.",
+    "h": 0.01538461538461533,
+    "x": 0.7572674453676367,
+    "y": 0.5211538460617342,
+    "w": 0.15261627197265626
+   },
+   {
+    "t": "in the people of Hong Kong-",
+    "h": 0.015030081455524091,
+    "x": 0.7572674437342232,
+    "y": 0.5381750467532855,
+    "w": 0.1191860427856446
+   },
+   {
+    "t": "作田間為。遠古番字約精神，今日",
+    "h": 0.013461538461538414,
+    "x": 0.7558139569642532,
+    "y": 0.4820512818014663,
+    "w": 0.15261627197265626
+   },
+   {
+    "t": "我們與你互勉。和記黄埔有限公司",
+    "h": 0.013139235056363607,
+    "x": 0.7558139507549866,
+    "y": 0.4673076923276812,
+    "w": 0.15116279602050775
+   },
+   {
+    "t": "The character “Strivc\".",
+    "h": 0.013035381757296127,
+    "x": 0.7572674424963104,
+    "y": 0.5716945996348299,
+    "w": 0.0930232543945313
+   },
+   {
+    "t": "Strive",
+    "h": 0.012077526557139895,
+    "x": 0.7571540720005562,
+    "y": 0.6345571402477281,
+    "w": 0.026389530181884835
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes aspiration through natural imagery and text, connecting a company's spirit to Hong Kong people."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Strive",
+   "why_it_won": "The ad effectively uses imagery and text to convey a message of aspiration and striving, connecting it to the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The composition and imagery effectively convey the concept of \"strive\" and aspiration, linking it to the company's logo."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on 'strive' with birds and Chinese characters"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Strive",
+   "why_it_won": "Visual pun on 'strive' with bird and Chinese character, elegant layout"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on 'strive' with birds and Chinese character, inspiring message."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the spirit of striving in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Strive",
+   "why_it_won": "Effective visual representation of aspiration and growth."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of striving and growth."
+  }
+ }
+}

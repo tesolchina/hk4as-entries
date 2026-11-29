@@ -1,0 +1,211 @@
+{
+ "id": "113",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Waly Decorative Products ",
+ "title": "Waly Wallpaper",
+ "md5": "4980da8b28be59274cf83a28f90f4320",
+ "px": 507,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/074b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:48:42",
+ "A": {
+  "px_w": 507,
+  "px_h": 1560,
+  "aspect": 0.325,
+  "white_share": 0.861,
+  "dark_share": 0.074,
+  "saturation": 0.047,
+  "edge_density": 0.066,
+  "text_area": 0.214,
+  "h_seams": 33,
+  "v_seams": 12,
+  "dominant": "#E4E3E3"
+ },
+ "B": {
+  "ocr_blocks": 35,
+  "ocr_chars": 415,
+  "ocr_zh": 0,
+  "ocr_latin": 411,
+  "zh_share": 0.0,
+  "headline_h": 0.0234,
+  "median_h": 0.0203,
+  "type_ratio": 1.15,
+  "text_coverage": 0.24,
+  "ocr_text": "BRONZE Advertiser WALY DECORATIVE PRODUCTS Product/ Service WALY WALLPAPER Entry Title WALY WALLPAPER Agency GREY ADVERTISING HONG KONG LTD Creative Director LEONIE KI/CHRIS KYME Writer CHRIS KYMEJETHRO CHAN Art Director MICHAEL CHEUNG Client Sereice CAROL CHEUNG Photographer JONATHAN BRADE Print Produetion GARY WONG/GARY CHEUNG Agency Producer FANNY LAM Production House THE FILM FACTORY Director LOUIS NG Cameraman LESTER WONG Editor NELSON NG Music ANDREW HAGEN- SCHTUNG MUSIC",
+  "blocks": [
+   {
+    "t": "Production House",
+    "h": 0.023351449966430682,
+    "x": 0.3115251929250379,
+    "y": 0.2210319600568018,
+    "w": 0.3518741548978366
+   },
+   {
+    "t": "CHRIS KYMEJETHRO CHAN",
+    "h": 0.023257802963256857,
+    "x": 0.1703395462854643,
+    "y": 0.46719592786106157,
+    "w": 0.6218743896484374
+   },
+   {
+    "t": "WALY WALLPAPER",
+    "h": 0.023209066390991184,
+    "x": 0.26249999131188473,
+    "y": 0.6614999997281281,
+    "w": 0.42916668231670674
+   },
+   {
+    "t": "JONATHAN BRADE",
+    "h": 0.02319754981994626,
+    "x": 0.2618652772995835,
+    "y": 0.3353581400767862,
+    "w": 0.44283728966346153
+   },
+   {
+    "t": "Photographer",
+    "h": 0.022141736984252924,
+    "x": 0.35397678815065214,
+    "y": 0.35293454427014626,
+    "w": 0.2628797560471755
+   },
+   {
+    "t": "MICHAEL CHEUNG",
+    "h": 0.02169621086120599,
+    "x": 0.2666666743172681,
+    "y": 0.4234999999170912,
+    "w": 0.4333333176832933
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.02165087890624995,
+    "x": 0.36666666644021734,
+    "y": 0.6359945876340081,
+    "w": 0.22500000000000003
+   },
+   {
+    "t": "WALY WALLPAPER",
+    "h": 0.02165087890624995,
+    "x": 0.26249999123748,
+    "y": 0.6184032481427253,
+    "w": 0.42916668231670674
+   },
+   {
+    "t": "LEONIE KI/CHRIS KYME",
+    "h": 0.02165087890624995,
+    "x": 0.22083334117918674,
+    "y": 0.5128552100949129,
+    "w": 0.5208333176832932
+   },
+   {
+    "t": "GARY WONG/GARY CHEUNG",
+    "h": 0.021360401153564523,
+    "x": 0.162062226396965,
+    "y": 0.2927945972515831,
+    "w": 0.6508928034855769
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.021300092697143502,
+    "x": 0.3122210455739203,
+    "y": 0.5299453528567909,
+    "w": 0.3380579082782452
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.021198263168335063,
+    "x": 0.3205789418930278,
+    "y": 0.26612617298292407,
+    "w": 0.3338421161358174
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The bronze award is clearly displayed, indicating recognition for the work. The details are well-organized and legible."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is a credits list, not an advertisement. It cannot be judged as an ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The bronze medal itself is the subject, representing the award. No other visual elements are present."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist object focus, clean typography, strong brand identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object focus, clean layout, strong brand presence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design highlights product texture and brand elegance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of wallpaper in a unique visual context."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "WALY WALLPAPER",
+   "why_it_won": "Strong visual representation of the product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of wallpaper design in a unique presentation."
+  }
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "id": "1216",
+ "year": 2002,
+ "group": "Film / TV / Cinema",
+ "medal": "Grand Kam Fan / Kam Fan",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nestle Hong Kong Limited",
+ "title": "Cast of Tears/Wallpaper/Shameless Doll",
+ "md5": "7512728729cf4d1c67d990249164df6e",
+ "px": 1853,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/003.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:17:45",
+ "A": {
+  "px_w": 1853,
+  "px_h": 2490,
+  "aspect": 0.744,
+  "white_share": 0.314,
+  "dark_share": 0.153,
+  "saturation": 0.202,
+  "edge_density": 0.078,
+  "text_area": 0.295,
+  "h_seams": 7,
+  "v_seams": 1,
+  "dominant": "#A5918B"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 87,
+  "ocr_zh": 32,
+  "ocr_latin": 42,
+  "zh_share": 0.432,
+  "headline_h": 0.0614,
+  "median_h": 0.0379,
+  "type_ratio": 1.62,
+  "text_coverage": 0.092,
+  "ocr_text": "Castof Tears • 辦公室 吞POP秘技 #日 見者流淚 石膏Boot- 3. 不如 鬆吓，瞄吓，Kithat o 省巢Nestte 6. SUPER：想嘆番陣，不如鬆吓，唞吓，KitKat吓",
+  "blocks": [
+   {
+    "t": "吞POP秘技",
+    "h": 0.061400129325897335,
+    "x": 0.5480732032931045,
+    "y": 0.7961029957330267,
+    "w": 0.3696251532792274
+   },
+   {
+    "t": "見者流淚",
+    "h": 0.058364813011812844,
+    "x": 0.12547201261820096,
+    "y": 0.5664868515047561,
+    "w": 0.2477264404296875
+   },
+   {
+    "t": "省巢Nestte",
+    "h": 0.05406976416407816,
+    "x": 0.7422726289828234,
+    "y": 0.11627907169705165,
+    "w": 0.10882705803699344
+   },
+   {
+    "t": "• 辦公室",
+    "h": 0.04637348833811805,
+    "x": 0.5820889849031462,
+    "y": 0.8510049912263868,
+    "w": 0.22810691331453947
+   },
+   {
+    "t": "鬆吓，瞄吓，Kithat o",
+    "h": 0.04166666666666674,
+    "x": 0.5251396722236262,
+    "y": 0.19583333344298237,
+    "w": 0.4245809906894721
+   },
+   {
+    "t": "#日",
+    "h": 0.037874754940170896,
+    "x": 0.824561403866127,
+    "y": 0.7645348836102259,
+    "w": 0.08771929694610892
+   },
+   {
+    "t": "石膏Boot-",
+    "h": 0.03570324388373802,
+    "x": 0.25699086723412057,
+    "y": 0.5383141093858181,
+    "w": 0.21719817950630393
+   },
+   {
+    "t": "不如",
+    "h": 0.03053259485696702,
+    "x": 0.5321637415096716,
+    "y": 0.2441767074856126,
+    "w": 0.07602339397870739
+   },
+   {
+    "t": "Castof Tears",
+    "h": 0.01719849674577212,
+    "x": 0.011529495708331394,
+    "y": 0.9703251702542914,
+    "w": 0.10169734358144551
+   },
+   {
+    "t": "6. SUPER：想嘆番陣，不如鬆吓，唞吓，KitKat吓",
+    "h": 0.014574577147702161,
+    "x": 0.5068226195118604,
+    "y": 0.0377510042002106,
+    "w": 0.3469785424883698
+   },
+   {
+    "t": "3.",
+    "h": 0.011766834335633525,
+    "x": 0.011695906603123895,
+    "y": 0.3561046514750241,
+    "w": 0.01364522355788477
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'cast of tears' and 'cast' (plaster boot) for KitKat's 'break' message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "不如鬆吓,啦吓,KitKat 吓",
+   "why_it_won": "Cleverly uses visual metaphor and humor to connect stress relief with the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a cast boot crying tears is clever and memorable, effectively linking the product to the idea of comfort and relief."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns turn office pain into KitKat relief."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "不如鬆吓, 啐吓, KitKat 吓",
+   "why_it_won": "Visual puns turn office pain into KitKat relief with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns turn office pain into KitKat relief."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "不如聽, 喝聽, KitKat聽",
+   "why_it_won": "Clever use of visual pun and irony."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "3898",
+ "year": 2021,
+ "group": "Media / Integrated",
+ "medal": "Merit",
+ "agency": "OMD Hong Kong",
+ "advertiser": "McDonald's Hong Kong",
+ "title": "McDonald's App Revamp + Value Double Up Campaign",
+ "md5": "1d1b9de3e2a4f772ef42f7a00abafeee",
+ "px": 800,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/I-111-0373_2__McDonald's%20photo-1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:44:50",
+ "A": {
+  "px_w": 800,
+  "px_h": 450,
+  "aspect": 1.778,
+  "white_share": 0.338,
+  "dark_share": 0.03,
+  "saturation": 0.448,
+  "edge_density": 0.119,
+  "text_area": 0.36,
+  "h_seams": 0,
+  "v_seams": 1,
+  "dominant": "#CD8889"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 251,
+  "ocr_zh": 72,
+  "ocr_latin": 122,
+  "zh_share": 0.371,
+  "headline_h": 0.2103,
+  "median_h": 0.0352,
+  "type_ratio": 5.97,
+  "text_coverage": 0.263,
+  "ocr_text": "MONDAY 賚勁賞 VALUE MONDAY DOUBLE UP 只街 ONLY 立即下載 DOWNLOAD NOW M NAR © 2020.MODONA Fo EEee WAE Nsse Nfer So Be Mebs Hello•你好！ 最勁嘅著數， 一嘟就用到！ SCAN THE QR CODE TO RECEIVE THE BEST OFFERS M 変當勞APP 江国食/外所食取 S1 歎港式奶茶杯装 （凍/熱）（全日適用） 白和幼用蛋：23C42020 $10 $10数9件楽栄題 の税8電量/28002000 $10 S10款火腱的定士演堡 兩信 白有注管里129002650",
+  "blocks": [
+   {
+    "t": "賚勁賞",
+    "h": 0.21032430265978852,
+    "x": 0.016077816406107302,
+    "y": 0.6559401440382966,
+    "w": 0.30784884643554694
+   },
+   {
+    "t": "MONDAY",
+    "h": 0.17451355766445453,
+    "x": 0.017827757969623916,
+    "y": 0.7938253882093806,
+    "w": 0.3086885070800781
+   },
+   {
+    "t": "NAR © 2020.MODONA",
+    "h": 0.14432989089992931,
+    "x": 0.005813949678625065,
+    "y": 0.038659799223574653,
+    "w": 0.010174426078796386
+   },
+   {
+    "t": "一嘟就用到！",
+    "h": 0.1339834968743061,
+    "x": 0.6411410244962064,
+    "y": 0.7881635847839514,
+    "w": 0.22406033325195307
+   },
+   {
+    "t": "M",
+    "h": 0.11082474080114557,
+    "x": 0.4345930250835455,
+    "y": 0.6752577330181658,
+    "w": 0.0683139495849609
+   },
+   {
+    "t": "VALUE MONDAY DOUBLE UP",
+    "h": 0.10487010339225367,
+    "x": 0.024030855324912524,
+    "y": 0.6205261660475347,
+    "w": 0.29909707641601563
+   },
+   {
+    "t": "最勁嘅著數，",
+    "h": 0.10034730887540066,
+    "x": 0.6499820454399414,
+    "y": 0.8686459065610196,
+    "w": 0.18422647094726563
+   },
+   {
+    "t": "TO RECEIVE THE BEST OFFERS",
+    "h": 0.06085181363310743,
+    "x": 0.6572142763061899,
+    "y": 0.7487061856392451,
+    "w": 0.1667496337890625
+   },
+   {
+    "t": "立即下載",
+    "h": 0.055161386357742814,
+    "x": 0.10021458001953272,
+    "y": 0.36288322438604914,
+    "w": 0.11643130493164063
+   },
+   {
+    "t": "変當勞APP",
+    "h": 0.04911376316212834,
+    "x": 0.4097257517797176,
+    "y": 0.5682266236775557,
+    "w": 0.12386244964599613
+   },
+   {
+    "t": "SCAN THE QR CODE",
+    "h": 0.048773255695458206,
+    "x": 0.6820438308766396,
+    "y": 0.7755737200472473,
+    "w": 0.11578710937499992
+   },
+   {
+    "t": "$10",
+    "h": 0.04440497335701599,
+    "x": 0.37063953417960704,
+    "y": 0.2264653640921993,
+    "w": 0.03779069900512694
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear promotion of app-exclusive deals with a celebrity endorsement, driving downloads and engagement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "MONDAY VALUE MONDAY DOUBLE UP",
+   "why_it_won": "Effectively promotes app downloads and deals with clear visuals and a recognizable celebrity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad clearly promotes McDonald's app deals with a cheerful person, making it inviting and easy to understand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Vibrant, clear offer with celebrity endorsement drives app downloads."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "MONDAY 麥麥勁賞 VALUE MONDAY DOUBLE UP",
+   "why_it_won": "Vibrant, clear offer with celebrity endorsement and app integration drives action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Vibrant, clear offer with celebrity endorsement drives app downloads."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging visuals and clear messaging drive app downloads."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "MONDAY VALUE MONDAY DOUBLE UP",
+   "why_it_won": "Effective promotion of app features and offers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective promotion of McDonald's app and offers."
+  }
+ }
+}

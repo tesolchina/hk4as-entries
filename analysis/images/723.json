@@ -1,0 +1,134 @@
+{
+ "id": "723",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Wella ",
+ "title": "Longevity",
+ "md5": "74a8d1d45121943681fe4c8b9311d608",
+ "px": 447,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/064.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:39:27",
+ "A": {
+  "px_w": 447,
+  "px_h": 598,
+  "aspect": 0.747,
+  "white_share": 0.915,
+  "dark_share": 0.008,
+  "saturation": 0.025,
+  "edge_density": 0.096,
+  "text_area": 0.301,
+  "h_seams": 10,
+  "v_seams": 8,
+  "dominant": "#F1F2ED"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 7,
+  "ocr_zh": 7,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0132,
+  "median_h": 0.0132,
+  "type_ratio": 1.0,
+  "text_coverage": 0.001,
+  "ocr_text": "型之素 生民念来",
+  "blocks": [
+   {
+    "t": "型之素 生民念来",
+    "h": 0.013174418449401926,
+    "x": 0.8463035016579161,
+    "y": 0.6220000000765452,
+    "w": 0.10505836619590336
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a traditional figure with an exaggerated hairstyle to promote hair tonic."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a traditional figure with an exaggerated modern hairstyle to humorously promote hair growth."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The visual pun of the old man's hair styled like a modern pompadour, combined with the hair product, is clever and humorous."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Mythical figure embodies product’s timeless wisdom and trust."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Mythical figure lends cultural authority to product"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Irony in ancient sage endorsing modern product"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of cultural elements to convey brand message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Ancient Wisdom for Modern Care",
+   "why_it_won": "Unique blend of tradition and contemporary branding."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative blend of traditional and modern elements."
+  }
+ }
+}

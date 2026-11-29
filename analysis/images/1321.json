@@ -1,0 +1,190 @@
+{
+ "id": "1321",
+ "year": 2003,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Greenpeace",
+ "title": "Fish",
+ "md5": "a13723aaa131e892d0828b03275fce68",
+ "px": 1806,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/004.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:23:38",
+ "A": {
+  "px_w": 1806,
+  "px_h": 2412,
+  "aspect": 0.749,
+  "white_share": 0.7,
+  "dark_share": 0.015,
+  "saturation": 0.079,
+  "edge_density": 0.024,
+  "text_area": 0.076,
+  "h_seams": 33,
+  "v_seams": 22,
+  "dominant": "#E7DFD9"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 228,
+  "ocr_zh": 0,
+  "ocr_latin": 206,
+  "zh_share": 0.0,
+  "headline_h": 0.0974,
+  "median_h": 0.0325,
+  "type_ratio": 3.0,
+  "text_coverage": 0.049,
+  "ocr_text": "www.greenpeace-china.org It's being developed in China， the US and India right now. Frankenfish - part fish, part human genome. Yum. It's your right to know what youre eating. Genetically Engineered Food Label Them Now！ GREENPEACE For enquiries and donation: 2854 8300",
+  "blocks": [
+   {
+    "t": "www.greenpeace-china.org",
+    "h": 0.0973837173993315,
+    "x": 0.03883494593816071,
+    "y": 0.875000002982747,
+    "w": 0.01165049680707727
+   },
+   {
+    "t": "GREENPEACE",
+    "h": 0.03715702708483137,
+    "x": 0.7450978518538205,
+    "y": 0.05481205624395746,
+    "w": 0.17605643203752253
+   },
+   {
+    "t": "Yum. It's your right to know what youre eating.",
+    "h": 0.03657421504284808,
+    "x": 0.4798848873613257,
+    "y": 0.08337788829073389,
+    "w": 0.2457558599157323
+   },
+   {
+    "t": "Frankenfish - part fish, part human genome.",
+    "h": 0.03493405495512347,
+    "x": 0.4857126043195045,
+    "y": 0.09572374800933747,
+    "w": 0.24183617609811908
+   },
+   {
+    "t": "Label Them Now！",
+    "h": 0.03246897290990525,
+    "x": 0.7489768451482652,
+    "y": 0.07924851894082974,
+    "w": 0.17762509638552915
+   },
+   {
+    "t": "Genetically Engineered Food",
+    "h": 0.030378177193662204,
+    "x": 0.7535145604333453,
+    "y": 0.09561033049689849,
+    "w": 0.1740970886162877
+   },
+   {
+    "t": "the US and India right now.",
+    "h": 0.02667478779655197,
+    "x": 0.5829420605142805,
+    "y": 0.10698230398985309,
+    "w": 0.14660904758660376
+   },
+   {
+    "t": "For enquiries and donation: 2854 8300",
+    "h": 0.026587130418464278,
+    "x": 0.7423250371232832,
+    "y": 0.043342501243377796,
+    "w": 0.17721515372478025
+   },
+   {
+    "t": "It's being developed in China，",
+    "h": 0.02555903312974106,
+    "x": 0.5731665547177502,
+    "y": 0.11931585939485267,
+    "w": 0.1604034153461984
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual effectively highlights the dangers of genetically engineered food, demanding labeling."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Genetically Engineered Food Label Them Now!",
+   "why_it_won": "The shocking visual of a fish with a human ear effectively conveys the urgency of GMO labeling."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The shocking visual of a fish with a human ear effectively highlights the unnaturalness of genetically engineered food, creating a strong, memorable impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun exposes GMO risks with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Genetically Engineered Food Label Them Now!",
+   "why_it_won": "Shocking visual pun forces awareness of GMO food labeling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun warns of GMO food risks with human ear on fish."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun highlighting food labeling issues."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Label Them Now!",
+   "why_it_won": "Strong visual impact highlighting food transparency."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about genetically engineered food."
+  }
+ }
+}

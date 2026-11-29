@@ -1,0 +1,141 @@
+{
+ "id": "821",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "DMB&B",
+ "advertiser": "SPCA",
+ "title": "The 'Fortune Inviting' Cat",
+ "md5": "721899a540eeb7171acb0a25ab0052db",
+ "px": 1182,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/023.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:44:02",
+ "A": {
+  "px_w": 1182,
+  "px_h": 1722,
+  "aspect": 0.686,
+  "white_share": 0.839,
+  "dark_share": 0.001,
+  "saturation": 0.045,
+  "edge_density": 0.01,
+  "text_area": 0.024,
+  "h_seams": 58,
+  "v_seams": 43,
+  "dominant": "#F5F1EA"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 57,
+  "ocr_zh": 38,
+  "ocr_latin": 4,
+  "zh_share": 0.905,
+  "headline_h": 0.0205,
+  "median_h": 0.0183,
+  "type_ratio": 1.12,
+  "text_coverage": 0.014,
+  "ocr_text": "急需援助•重建正在拆卸的九龍中心•支票抬頭寫「香港愛護動物協會」，寄灣仔運盛街5號或電：2802 0501 SPCA点",
+  "blocks": [
+   {
+    "t": "SPCA点",
+    "h": 0.020499999999999963,
+    "x": 0.8538135602701146,
+    "y": 0.043500000036502784,
+    "w": 0.09110169368999699
+   },
+   {
+    "t": "急需援助•重建正在拆卸的九龍中心•支票抬頭寫「香港愛護動物協會」，寄灣仔運盛街5號或電：2802 0501",
+    "h": 0.016002796173095746,
+    "x": 0.07833373937413679,
+    "y": 0.04237814738640777,
+    "w": 0.7628218314390488
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the Maneki-neko (beckoning cat) imagery to solicit donations for animal welfare, creating a memorable visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a familiar cultural icon to evoke empathy and encourage donations for animal welfare."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The cat's pose and the gold ingot create a strong visual pun, making the ad memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun merges cat, gold ingot, and charity appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun merges luck charm with animal rescue plea."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cat holds 'fortune' ingot, ironic plea for animal shelter funds."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative use of a cat to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Adopt a pet, gain a friend!",
+   "why_it_won": "Creative use of humor to promote pet adoption."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous depiction of a cat promoting adoption."
+  }
+ }
+}

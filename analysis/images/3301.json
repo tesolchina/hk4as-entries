@@ -1,0 +1,184 @@
+{
+ "id": "3301",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Siber Hegner",
+ "title": "Compelling",
+ "md5": "8033480a90e908ea92587f17f3c7d7fb",
+ "px": 972,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/034.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:54:46",
+ "A": {
+  "px_w": 972,
+  "px_h": 1408,
+  "aspect": 0.69,
+  "white_share": 0.093,
+  "dark_share": 0.03,
+  "saturation": 0.323,
+  "edge_density": 0.058,
+  "text_area": 0.161,
+  "h_seams": 21,
+  "v_seams": 14,
+  "dominant": "#DCBD9A"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 45,
+  "ocr_zh": 18,
+  "ocr_latin": 24,
+  "zh_share": 0.429,
+  "headline_h": 0.0821,
+  "median_h": 0.0269,
+  "type_ratio": 3.06,
+  "text_coverage": 0.039,
+  "ocr_text": "掯 ？ 仲掯？ 原味 ORIGINAL FISHERMANS FRIEND 至掯！ 英國漁夫之驟 至掯嘅喉糖",
+  "blocks": [
+   {
+    "t": "FISHERMANS FRIEND",
+    "h": 0.08208137512207025,
+    "x": 0.4561240653774405,
+    "y": 0.11332075114482432,
+    "w": 0.2717418725939765
+   },
+   {
+    "t": "掯",
+    "h": 0.03052325630187991,
+    "x": 0.562105262746129,
+    "y": 0.6468023255554554,
+    "w": 0.040000000552854686
+   },
+   {
+    "t": "至掯！",
+    "h": 0.029197673797607404,
+    "x": 0.402105261585272,
+    "y": 0.08430232601082122,
+    "w": 0.10736842500990712
+   },
+   {
+    "t": "仲掯？",
+    "h": 0.029116278648376404,
+    "x": 0.36631579149322524,
+    "y": 0.43600000034495523,
+    "w": 0.10526315440302314
+   },
+   {
+    "t": "英國漁夫之驟",
+    "h": 0.026862441062927234,
+    "x": 0.6864735049078736,
+    "y": 0.013349952174934288,
+    "w": 0.14689944723378057
+   },
+   {
+    "t": "？",
+    "h": 0.023255813598632824,
+    "x": 0.5999999998686342,
+    "y": 0.6497093026968076,
+    "w": 0.027368421139924437
+   },
+   {
+    "t": "ORIGINAL",
+    "h": 0.019940149307250965,
+    "x": 0.5057090916479308,
+    "y": 0.24170656697060244,
+    "w": 0.09167284205339965
+   },
+   {
+    "t": "至掯嘅喉糖",
+    "h": 0.018880841255188074,
+    "x": 0.8309683193621905,
+    "y": 0.011408897490522873,
+    "w": 0.12932543547257125
+   },
+   {
+    "t": "原味",
+    "h": 0.018037554740905737,
+    "x": 0.5290572091702667,
+    "y": 0.25478936193181856,
+    "w": 0.049254005542699875
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 154 (char 153)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "措? 仲措? 至措!",
+   "why_it_won": "Clever visual pun using objects to represent the product's strong, soothing effect on a sore throat."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of \"choking\" with a crocodile, bow tie, and Fisherman's Friend is clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links crocodile, bowtie, and throat lozenge."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "至揹！",
+   "why_it_won": "Visual pun on '至揹' with crocodile, bowtie, and lozenge creates clever, memorable irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links crocodile, bowtie, and throat lozenge."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of objects to create humor and brand recognition."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "What do you need for a fresh breath?",
+   "why_it_won": "Clever use of visual puns to convey freshness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of objects to convey humor."
+  }
+ }
+}

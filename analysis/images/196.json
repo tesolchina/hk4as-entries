@@ -1,0 +1,197 @@
+{
+ "id": "196",
+ "year": 1992,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "Communications Express Ltd",
+ "advertiser": "Wiltona Enterprises Ltd",
+ "title": "George Bush's Shoes",
+ "md5": "601346f5eda5afbf52fd50ffeef3092b",
+ "px": 1692,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/070.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:03:18",
+ "A": {
+  "px_w": 1692,
+  "px_h": 2100,
+  "aspect": 0.806,
+  "white_share": 0.49,
+  "dark_share": 0.298,
+  "saturation": 0.286,
+  "edge_density": 0.047,
+  "text_area": 0.154,
+  "h_seams": 8,
+  "v_seams": 11,
+  "dominant": "#958889"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 86,
+  "ocr_zh": 0,
+  "ocr_latin": 78,
+  "zh_share": 0.0,
+  "headline_h": 0.0774,
+  "median_h": 0.0436,
+  "type_ratio": 1.77,
+  "text_coverage": 0.05,
+  "ocr_text": "How would you like to step into George Bushis shoes. （Ort AOY & shoes special discount！ ... Just For You！",
+  "blocks": [
+   {
+    "t": "George Bushis shoes.",
+    "h": 0.0773766508556547,
+    "x": 0.3746739629344929,
+    "y": 0.6808546632192213,
+    "w": 0.19312055511113885
+   },
+   {
+    "t": "would you like",
+    "h": 0.06097669328962052,
+    "x": 0.4275456116015224,
+    "y": 0.7419797914578594,
+    "w": 0.13584783567604442
+   },
+   {
+    "t": "Just For You！",
+    "h": 0.05215222676595044,
+    "x": 0.5613001291828444,
+    "y": 0.6143722009344255,
+    "w": 0.12879242231941668
+   },
+   {
+    "t": "to step into",
+    "h": 0.04911013648623508,
+    "x": 0.428572238458291,
+    "y": 0.7202993293083259,
+    "w": 0.10609404471467293
+   },
+   {
+    "t": "special",
+    "h": 0.04531548272995711,
+    "x": 0.5848280085551684,
+    "y": 0.6735274481616023,
+    "w": 0.07621608220093645
+   },
+   {
+    "t": "discount！ ...",
+    "h": 0.04194596790132066,
+    "x": 0.5806953979742815,
+    "y": 0.6499828982458438,
+    "w": 0.110787267662391
+   },
+   {
+    "t": "How",
+    "h": 0.03733961196172808,
+    "x": 0.4767403652410313,
+    "y": 0.7825781890439507,
+    "w": 0.05875909413006292
+   },
+   {
+    "t": "& shoes",
+    "h": 0.03375512985956097,
+    "x": 0.6012794093017829,
+    "y": 0.7143125855498986,
+    "w": 0.07407075237156935
+   },
+   {
+    "t": "AOY",
+    "h": 0.024836655571347066,
+    "x": 0.6126126134609026,
+    "y": 0.7456395352493776,
+    "w": 0.04324324136648339
+   },
+   {
+    "t": "（Ort",
+    "h": 0.020476190476190426,
+    "x": 0.6252252253864294,
+    "y": 0.7790476193649005,
+    "w": 0.0306306302406546
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a visual pun and a famous name to create an engaging and memorable direct mail piece."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "How would you like to step into George Bush's shoes...",
+   "why_it_won": "Clever visual pun and headline create an engaging and memorable direct mail piece for shoes."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of stepping into George Bush's shoes is clever and directly engages the viewer with a political and aspirational message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay on 'step into shoes' with political twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "How would you like to step into George Bush's shoes...",
+   "why_it_won": "Clever visual pun + political irony in luxury product context"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay on 'step into his shoes' with political twist."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever play on words and visual representation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "How would you like to step into George Bush's shoes...",
+   "why_it_won": "Clever use of metaphor and humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever play on stepping into someone else's shoes."
+  }
+ }
+}

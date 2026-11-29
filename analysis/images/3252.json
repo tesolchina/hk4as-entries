@@ -1,0 +1,126 @@
+{
+ "id": "3252",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Best",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Adidas",
+ "title": "Ball-Del Piero",
+ "md5": "11d2193f44d16aa4ba728b1547804feb",
+ "px": 638,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/005.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:52:18",
+ "A": {
+  "px_w": 638,
+  "px_h": 512,
+  "aspect": 1.246,
+  "white_share": 0.972,
+  "dark_share": 0.0,
+  "saturation": 0.066,
+  "edge_density": 0.012,
+  "text_area": 0.049,
+  "h_seams": 26,
+  "v_seams": 32,
+  "dominant": "#FBF8EB"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly combines a snake and a soccer ball to create a striking visual pun, implying danger or unpredictability in sports."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "见,无心的。",
+   "why_it_won": "Clever visual pun combining a snake and a soccer ball, creating an engaging and memorable image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun combining a snake and a soccer ball, creating an unexpected and memorable image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Snake made of soccer balls visually puns danger in sports."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "港比超級的射球",
+   "why_it_won": "Visual pun: snake as soccer ball trail, clever, minimal, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Snake made of soccer balls visually puns danger in sports."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a deeper message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "A snake in disguise",
+   "why_it_won": "Clever use of visual pun and minimalism."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique representation of a snake using minimalistic design."
+  }
+ }
+}

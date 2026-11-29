@@ -1,0 +1,162 @@
+{
+ "id": "801",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Light Rail Transit ",
+ "title": "School",
+ "md5": "359d48253ce20460f451bc860aabd31d",
+ "px": 1784,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/012.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:43:05",
+ "A": {
+  "px_w": 1784,
+  "px_h": 843,
+  "aspect": 2.116,
+  "white_share": 0.071,
+  "dark_share": 0.087,
+  "saturation": 0.234,
+  "edge_density": 0.144,
+  "text_area": 0.543,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#AA9682"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 24,
+  "ocr_zh": 8,
+  "ocr_latin": 13,
+  "zh_share": 0.381,
+  "headline_h": 0.0689,
+  "median_h": 0.0436,
+  "type_ratio": 1.58,
+  "text_coverage": 0.016,
+  "ocr_text": "KER 第438輪 秋季聯校集訓 huialgot ai",
+  "blocks": [
+   {
+    "t": "huialgot",
+    "h": 0.06885839869557675,
+    "x": 0.8497316662610754,
+    "y": 0.8821116224530879,
+    "w": 0.08349731445312503
+   },
+   {
+    "t": "第438輪",
+    "h": 0.04738066917242001,
+    "x": 0.2949782238817356,
+    "y": 0.5330581321365907,
+    "w": 0.0873691329956055
+   },
+   {
+    "t": "秋季聯校集訓",
+    "h": 0.04361754693642228,
+    "x": 0.27598393539206884,
+    "y": 0.49118866568401465,
+    "w": 0.12102405548095702
+   },
+   {
+    "t": "ai",
+    "h": 0.037056251509749116,
+    "x": 0.9404069768149645,
+    "y": 0.9079754601506066,
+    "w": 0.017441860198974646
+   },
+   {
+    "t": "KER",
+    "h": 0.015856236786469302,
+    "x": 0.09011627869178546,
+    "y": 0.9291754757047717,
+    "w": 0.021802326202392572
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "A nostalgic, documentary-style photo capturing a moment in Hong Kong's past."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "第438輪 秋季聯校集訓",
+   "why_it_won": "The ad effectively uses a nostalgic, documentary style photograph to evoke a sense of community and history, subtly linking it to the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image clearly documents a group of young women, likely a volleyball team, with a sign providing context. The direct gaze engages the viewer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Team unity + transit metaphor, clean layout, emotional resonance"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "第438輪秋季聯校集訓",
+   "why_it_won": "Visual pun on pregnancy as team growth; clever, warm, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Team unity meets urban transit, clever visual metaphor for light rail."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Showcases teamwork and school spirit effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Team 438 Volleyball Training",
+   "why_it_won": "Captures teamwork and spirit in sports."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a moment of teamwork and camaraderie."
+  }
+ }
+}

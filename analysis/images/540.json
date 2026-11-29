@@ -1,0 +1,156 @@
+{
+ "id": "540",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "HSBC",
+ "title": "Blend-In",
+ "md5": "068d2429f09157a7ec814da7cba2e423",
+ "px": 1644,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/088a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:26:50",
+ "A": {
+  "px_w": 1644,
+  "px_h": 1218,
+  "aspect": 1.35,
+  "white_share": 0.045,
+  "dark_share": 0.269,
+  "saturation": 0.495,
+  "edge_density": 0.165,
+  "text_area": 0.634,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#614641"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 247,
+  "ocr_zh": 0,
+  "ocr_latin": 234,
+  "zh_share": 0.0,
+  "headline_h": 0.0418,
+  "median_h": 0.0219,
+  "type_ratio": 1.91,
+  "text_coverage": 0.069,
+  "ocr_text": "Before you can stand out in Asian markets, you have to blend in. Different countries, cultures and customs, In Asia, there's a lot more to master than just buying and selling With over 600 offices in 19 countries throughout the region, we speak their language and yours. HongkongBank Memtr Hus Grm",
+  "blocks": [
+   {
+    "t": "HongkongBank",
+    "h": 0.041798461625772276,
+    "x": 0.7135719686718308,
+    "y": 0.048213260650867396,
+    "w": 0.18630519104003906
+   },
+   {
+    "t": "Before you can stand out in Asian markets, you have to blend in.",
+    "h": 0.04125585440199386,
+    "x": 0.03779068629316589,
+    "y": 0.9196078432647593,
+    "w": 0.8241279296875
+   },
+   {
+    "t": "With over 600 offices in 19 countries throughout the region, we speak their language and yours.",
+    "h": 0.021894102315349384,
+    "x": 0.03779070846125751,
+    "y": 0.05098039198756288,
+    "w": 0.5828488159179687
+   },
+   {
+    "t": "Different countries, cultures and customs, In Asia, there's a lot more to master than just buying and selling",
+    "h": 0.02156862781437141,
+    "x": 0.0392441952651584,
+    "y": 0.07254901943104952,
+    "w": 0.6468023071289062
+   },
+   {
+    "t": "Memtr Hus Grm",
+    "h": 0.010121457489878583,
+    "x": 0.7194767432098814,
+    "y": 0.03508771939377753,
+    "w": 0.07122093200683599
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses visual contrast to illustrate the concept of blending in before standing out in Asian markets."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Before you can stand out in Asian markets, you have to blend in.",
+   "why_it_won": "Cleverly uses visual contrast to illustrate the headline's message of blending in to succeed in diverse Asian markets."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses visual contrast to illustrate the concept of blending in before standing out, aligning with the headline."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on blending in to stand out in Asia."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Before you can stand out in Asian markets, you have to blend in.",
+   "why_it_won": "Visual pun on blending in vs standing out; culturally rich, memorable, and strategically smart."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends cultural visuals with business message cleverly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of cultural blending in marketing."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Before you can stand out in Asian markets, you have to blend in.",
+   "why_it_won": "Strong visual metaphor for market integration."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  }
+ }
+}

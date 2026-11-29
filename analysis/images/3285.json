@@ -1,0 +1,162 @@
+{
+ "id": "3285",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Eveready",
+ "title": "Bull",
+ "md5": "d7bb101d85070fb273fdeeb3e87ac6f6",
+ "px": 537,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/021.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:53:46",
+ "A": {
+  "px_w": 537,
+  "px_h": 711,
+  "aspect": 0.755,
+  "white_share": 0.091,
+  "dark_share": 0.038,
+  "saturation": 0.609,
+  "edge_density": 0.028,
+  "text_area": 0.089,
+  "h_seams": 30,
+  "v_seams": 13,
+  "dominant": "#F1D855"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 28,
+  "ocr_zh": 9,
+  "ocr_latin": 18,
+  "zh_share": 0.333,
+  "headline_h": 0.0653,
+  "median_h": 0.0346,
+  "type_ratio": 1.89,
+  "text_coverage": 0.032,
+  "ocr_text": "心。 中 EnergIzer 感 Energizer勁量 運身是勁",
+  "blocks": [
+   {
+    "t": "EnergIzer",
+    "h": 0.06525999450683584,
+    "x": 0.40957147728624194,
+    "y": 0.10151554723454415,
+    "w": 0.18059775245110715
+   },
+   {
+    "t": "心。",
+    "h": 0.06000000000000005,
+    "x": 0.5423076934056013,
+    "y": 0.6015000008249445,
+    "w": 0.10961538150610517
+   },
+   {
+    "t": "Energizer勁量 運身是勁",
+    "h": 0.03459719085693358,
+    "x": 0.6073175586463221,
+    "y": 0.02973204738913615,
+    "w": 0.3411162723768626
+   },
+   {
+    "t": "中",
+    "h": 0.033430233001709,
+    "x": 0.417307692275641,
+    "y": 0.5305232557314614,
+    "w": 0.04999999999999999
+   },
+   {
+    "t": "感",
+    "h": 0.014534883499145446,
+    "x": 0.5538461536876812,
+    "y": 0.055232558354247896,
+    "w": 0.019230769327934216
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a bull's head with battery terminals to symbolize power, directly linking the product to strength."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a bull icon with battery terminals to symbolize power, directly linking to the product's benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The bull represents power, linking to the battery's energy. The plus/minus symbols cleverly integrate the product's function."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bull with battery terminals = power visual pun, bold and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Energizer 劲量 浑身是劲",
+   "why_it_won": "Bold visual pun merges bull power with battery charge, instantly iconic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Bull with battery terminals as horns, cleverly links power and brand."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey battery power."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Power that charges your life",
+   "why_it_won": "Clever use of imagery to convey energy."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey energy."
+  }
+ }
+}

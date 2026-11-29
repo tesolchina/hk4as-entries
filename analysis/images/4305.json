@@ -1,0 +1,190 @@
+{
+ "id": "4305",
+ "year": 2025,
+ "group": "Special categories",
+ "medal": "Merit",
+ "agency": "Grey Advertising Hong Kong Limited",
+ "advertiser": "HSBC",
+ "title": "HSBC Hong Kong: Celebrating 160 years of great stories",
+ "md5": "9338c09a9e26c1d5e953f76b57dc4129",
+ "px": 4702,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2025/M-209-0257_1__bHSBC%20160A%20Main%20KV.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T03:00:56",
+ "A": {
+  "px_w": 4702,
+  "px_h": 2339,
+  "aspect": 2.01,
+  "white_share": 0.028,
+  "dark_share": 0.019,
+  "saturation": 0.259,
+  "edge_density": 0.101,
+  "text_area": 0.323,
+  "h_seams": 1,
+  "v_seams": 5,
+  "dominant": "#778790"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 101,
+  "ocr_zh": 16,
+  "ocr_latin": 74,
+  "zh_share": 0.178,
+  "headline_h": 0.0566,
+  "median_h": 0.0496,
+  "type_ratio": 1.14,
+  "text_coverage": 0.057,
+  "ocr_text": "滙豐香港 HSBC Hong Kong 1605 盛演世界160年 Celebrating 160 years of great stories 滙豐↓ 滙見新可能 HSECil Opening p a word of opportunity",
+  "blocks": [
+   {
+    "t": "HSBC Hong Kong",
+    "h": 0.05655075331865733,
+    "x": 0.21759638968484388,
+    "y": 0.4398489188103927,
+    "w": 0.1912650153750465
+   },
+   {
+    "t": "of great stories",
+    "h": 0.051380971374207385,
+    "x": 0.5928075336901473,
+    "y": 0.38677308287878787,
+    "w": 0.16467654515826513
+   },
+   {
+    "t": "滙豐香港",
+    "h": 0.05052041484494274,
+    "x": 0.3124676339020389,
+    "y": 0.5080731269764043,
+    "w": 0.10006473177955266
+   },
+   {
+    "t": "盛演世界160年",
+    "h": 0.05000000152131501,
+    "x": 0.5916666634364265,
+    "y": 0.5083333326402434,
+    "w": 0.15833333938840832
+   },
+   {
+    "t": "Celebrating 160 years",
+    "h": 0.04956268051923329,
+    "x": 0.5930232565946025,
+    "y": 0.4431486889166403,
+    "w": 0.23837209126305958
+   },
+   {
+    "t": "HSECil Opening p a word of opportunity",
+    "h": 0.03962190272444388,
+    "x": 0.6351062004625732,
+    "y": 0.2578714628332327,
+    "w": 0.22692460862417074
+   },
+   {
+    "t": "1605",
+    "h": 0.029154517952490133,
+    "x": 0.9229651154310591,
+    "y": 0.9096209918437258,
+    "w": 0.034883722426399366
+   },
+   {
+    "t": "滙見新可能",
+    "h": 0.026908178510123837,
+    "x": 0.7441459648314254,
+    "y": 0.29412608592991296,
+    "w": 0.05385923385620117
+   },
+   {
+    "t": "滙豐↓",
+    "h": 0.02332361436199215,
+    "x": 0.6424418600376075,
+    "y": 0.2944606418434489,
+    "w": 0.04215116349477621
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually striking illustration of HSBC's history and future, effectively conveying 160 years of stories and opportunity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Celebrating 160 years of great stories",
+   "why_it_won": "Effectively uses visual contrast to highlight HSBC's enduring presence and evolution in Hong Kong."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The image effectively contrasts HSBC's past and present, highlighting its long history and continued relevance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Iconic architecture + heritage fusion celebrates legacy with modernity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Celebrating 160 years of great stories",
+   "why_it_won": "Iconic architecture + heritage narrative + bold branding = timeless prestige."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrates legacy with iconic architecture and bold branding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrates HSBC's legacy and future in a visually striking way."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Celebrating 160 years of great stories",
+   "why_it_won": "Strong visual representation of heritage and modernity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Celebrates HSBC's 160 years with a striking visual."
+  }
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "id": "1031",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Sunday ",
+ "title": "Popsicle",
+ "md5": "a8ebb54ef645047c8ba3eb73a279c8fb",
+ "px": 896,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/066.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:01:04",
+ "A": {
+  "px_w": 896,
+  "px_h": 1467,
+  "aspect": 0.611,
+  "white_share": 0.431,
+  "dark_share": 0.075,
+  "saturation": 0.113,
+  "edge_density": 0.071,
+  "text_area": 0.268,
+  "h_seams": 23,
+  "v_seams": 0,
+  "dominant": "#B0ADB3"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 33,
+  "ocr_zh": 7,
+  "ocr_latin": 12,
+  "zh_share": 0.368,
+  "headline_h": 0.0189,
+  "median_h": 0.0136,
+  "type_ratio": 1.39,
+  "text_coverage": 0.009,
+  "ocr_text": "13°C60% its freezing 1｜男旁白：好鬼凍呀！ 2 3 5 6",
+  "blocks": [
+   {
+    "t": "1｜男旁白：好鬼凍呀！",
+    "h": 0.01889534759521483,
+    "x": 0.014251792591686005,
+    "y": 0.7412790705773926,
+    "w": 0.26365793980475144
+   },
+   {
+    "t": "5",
+    "h": 0.01598837184905999,
+    "x": 0.009501188066676389,
+    "y": 0.053779070022659914,
+    "w": 0.021377671174644057
+   },
+   {
+    "t": "13°C60%",
+    "h": 0.014662790775299084,
+    "x": 0.33254156555417874,
+    "y": 0.9489999998599326,
+    "w": 0.11876484922418423
+   },
+   {
+    "t": "its freezing",
+    "h": 0.0136136121749878,
+    "x": 0.18718522667856155,
+    "y": 0.780106556709016,
+    "w": 0.11028668142964917
+   },
+   {
+    "t": "2",
+    "h": 0.013081395149231012,
+    "x": 0.4940617580606755,
+    "y": 0.7441860467204426,
+    "w": 0.019002374377461384
+   },
+   {
+    "t": "3",
+    "h": 0.011627906799316468,
+    "x": 0.011876484901530591,
+    "y": 0.40116279088328743,
+    "w": 0.019002374377461384
+   },
+   {
+    "t": "6",
+    "h": 0.010174418449401812,
+    "x": 0.49643705485785816,
+    "y": 0.056686046674039425,
+    "w": 0.01425178078309608
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a personified object to create a humorous and memorable visual narrative."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "It's freezing.",
+   "why_it_won": "Cleverly uses a visual pun and personification to convey the cold, engaging the viewer with humor."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on \"freezing\" weather, using an ice cream to represent the cold. The animation is engaging and humorous."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Robot struggles in cold, absurdly peeling posters for warmth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "好鬼凍呀！",
+   "why_it_won": "Personified robot reacts to cold with humor, blending tech and local slang."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Robot reacts to cold weather with human-like shock, blending tech and humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of imagery to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "It's freezing.",
+   "why_it_won": "Clever use of humor to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  }
+ }
+}

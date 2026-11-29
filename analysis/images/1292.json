@@ -1,0 +1,148 @@
+{
+ "id": "1292",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "TBWA\\Hong Kong",
+ "advertiser": "Society for Abandoned Animals ",
+ "title": "Stick",
+ "md5": "faaafac69c58b3c494a5b18d4efecb20",
+ "px": 2108,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/115.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:21:12",
+ "A": {
+  "px_w": 2108,
+  "px_h": 1546,
+  "aspect": 1.364,
+  "white_share": 0.093,
+  "dark_share": 0.01,
+  "saturation": 0.253,
+  "edge_density": 0.04,
+  "text_area": 0.088,
+  "h_seams": 6,
+  "v_seams": 8,
+  "dominant": "#6B5E51"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 64,
+  "ocr_zh": 45,
+  "ocr_latin": 4,
+  "zh_share": 0.918,
+  "headline_h": 0.0357,
+  "median_h": 0.0239,
+  "type_ratio": 1.49,
+  "text_coverage": 0.025,
+  "ocr_text": "保護遺棄動物協會 OSAA 是時候，需要一隻狗？每年，有數以干計的動物被遺棄，領養，可令牠們有個美好開始。領養熱線：24744421",
+  "blocks": [
+   {
+    "t": "OSAA",
+    "h": 0.03568967471301632,
+    "x": 0.9084302332659728,
+    "y": 0.09108910923530422,
+    "w": 0.06395348652037991
+   },
+   {
+    "t": "是時候，需要一隻狗？每年，有數以干計的動物被遺棄，領養，可令牠們有個美好開始。領養熱線：24744421",
+    "h": 0.02393272962483839,
+    "x": 0.14825582393361492,
+    "y": 0.0355756796446135,
+    "w": 0.8226743984041449
+   },
+   {
+    "t": "保護遺棄動物協會",
+    "h": 0.021782178002834995,
+    "x": 0.7630813962767499,
+    "y": 0.08910891101272667,
+    "w": 0.13226743984041456
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The image of a broken stick on sand evokes the feeling of abandonment, effectively conveying the campaign's message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "保護遺棄動物協會 SAA",
+   "why_it_won": "The visual pun of the stick resembling a dog bone effectively conveys the message of animal abandonment and adoption."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The image of a broken stick on sand subtly represents abandonment, aligning with the urgent message about adopting abandoned animals."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Stick implies abandoned dog; text urges adoption with emotional punch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "是時候，需要一隻狗？",
+   "why_it_won": "Visual pun on dog bone + sand texture evokes abandonment with quiet urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Stick implies abandoned dog; text urges adoption with emotional punch."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Highlights the importance of animal conservation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "是時候，需要一隻狗？",
+   "why_it_won": "Effective visual metaphor for animal adoption."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the beauty of nature in simplicity."
+  }
+ }
+}

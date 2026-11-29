@@ -1,0 +1,148 @@
+{
+ "id": "1152",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Euro RSCG Partnership",
+ "advertiser": "Winner Food ",
+ "title": "Chopsticks",
+ "md5": "089b1bf2761b9a65fd2785cd4156e944",
+ "px": 1002,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/085.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:13:04",
+ "A": {
+  "px_w": 1002,
+  "px_h": 1137,
+  "aspect": 0.881,
+  "white_share": 0.08,
+  "dark_share": 0.0,
+  "saturation": 0.155,
+  "edge_density": 0.058,
+  "text_area": 0.215,
+  "h_seams": 25,
+  "v_seams": 0,
+  "dominant": "#948E86"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 16,
+  "ocr_zh": 1,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.134,
+  "median_h": 0.0437,
+  "type_ratio": 3.07,
+  "text_coverage": 0.132,
+  "ocr_text": "気をつける！！！ より。 タンメンは",
+  "blocks": [
+   {
+    "t": "気をつける！！！",
+    "h": 0.13404054260253906,
+    "x": 0.055206029774634215,
+    "y": 0.3648331881660627,
+    "w": 0.9111121672371596
+   },
+   {
+    "t": "タンメンは",
+    "h": 0.04369387435913086,
+    "x": 0.7799439520639452,
+    "y": 0.2044984373999944,
+    "w": 0.13982069208186276
+   },
+   {
+    "t": "より。",
+    "h": 0.036333206176757726,
+    "x": 0.5455975848969646,
+    "y": 0.19556372675997447,
+    "w": 0.09030859749108788
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 2,
+   "why_it_won": "The costumes are eye-catching and memorable, creating a strong visual impact for the product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "気をつけろ!!!",
+   "why_it_won": "Engaging personification of products creates memorable, urgent call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The personification of ramen ingredients creates a memorable and humorous campaign, effectively engaging the audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Personified products create viral street theater with bold text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "気をつけろ!!!",
+   "why_it_won": "Street performance + product personification creates viral, memorable urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Personified products create playful street theater that grabs attention."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to engage the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "気をつけろ！！！",
+   "why_it_won": "Creative use of humor to engage viewers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of personification in a humorous context."
+  }
+ }
+}

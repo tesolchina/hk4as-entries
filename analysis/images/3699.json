@@ -1,0 +1,211 @@
+{
+ "id": "3699",
+ "year": 2019,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "Mindshare Hong Kong",
+ "advertiser": "Hong Kong Tourism Board ",
+ "title": "ART THAT MOVES - HK's first mobile, living art gallery",
+ "md5": "2aaea6d8052e2f6ee4ac8662dc4a2081",
+ "px": 14167,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/B-27-0252_2__ArtTrain_Award_Image.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:38:14",
+ "A": {
+  "px_w": 14167,
+  "px_h": 8334,
+  "aspect": 1.7,
+  "white_share": 0.227,
+  "dark_share": 0.089,
+  "saturation": 0.239,
+  "edge_density": 0.235,
+  "text_area": 0.749,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#9C8C91"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 286,
+  "ocr_zh": 6,
+  "ocr_latin": 270,
+  "zh_share": 0.022,
+  "headline_h": 0.0827,
+  "median_h": 0.0224,
+  "type_ratio": 3.69,
+  "text_coverage": 0.057,
+  "ocr_text": "ART THAT MOVES - HK's first mobile, living art gallery To highlight the breadth and diversity of art in H ignore - a fully-dressed, mobile art gallery, deliv series of themed Iiving art cabins including a pc could also be animated with AR, and another C masks. All designed to stop commuters in their SCAN HERE TO 3 西北樓 RONARTS MCATE 金望角 MONGKOK KAM",
+  "blocks": [
+   {
+    "t": "金望角",
+    "h": 0.0826614244792353,
+    "x": 0.1252236111684529,
+    "y": 0.051926650418161135,
+    "w": 0.10610465397910465
+   },
+   {
+    "t": "西北樓",
+    "h": 0.044688026981450246,
+    "x": 0.43168604583095976,
+    "y": 0.6121416532816584,
+    "w": 0.05813953611585826
+   },
+   {
+    "t": "ART THAT MOVES -",
+    "h": 0.0395061724503567,
+    "x": 0.014534882938084833,
+    "y": 0.9358024693422053,
+    "w": 0.2718023269895523
+   },
+   {
+    "t": "HK's first mobile, living art gallery",
+    "h": 0.0395061724503567,
+    "x": 0.01598836462131628,
+    "y": 0.8864197532909207,
+    "w": 0.32267443339029944
+   },
+   {
+    "t": "MONGKOK",
+    "h": 0.03335938445633213,
+    "x": 0.1326234414518803,
+    "y": 0.030041288490231466,
+    "w": 0.06473125730242049
+   },
+   {
+    "t": "3",
+    "h": 0.032098763708722555,
+    "x": 0.10901162813880301,
+    "y": 0.7604938283431696,
+    "w": 0.014534883082859107
+   },
+   {
+    "t": "SCAN HERE TO",
+    "h": 0.02759789053545436,
+    "x": 0.08283173876273661,
+    "y": 0.8221923400407123,
+    "w": 0.037551297081841364
+   },
+   {
+    "t": "RONARTS",
+    "h": 0.022376282420166427,
+    "x": 0.5348837212019296,
+    "y": 0.4418212481441527,
+    "w": 0.03343023194207084
+   },
+   {
+    "t": "MCATE",
+    "h": 0.022222221400243325,
+    "x": 0.5319767444214064,
+    "y": 0.4197530868790518,
+    "w": 0.03343023194207084
+   },
+   {
+    "t": "To highlight the breadth and diversity of art in H",
+    "h": 0.017467157836708158,
+    "x": 0.38226744196381035,
+    "y": 0.9578414843614644,
+    "w": 0.1976744182526119
+   },
+   {
+    "t": "ignore - a fully-dressed, mobile art gallery, deliv",
+    "h": 0.01746195283346197,
+    "x": 0.3837209316487203,
+    "y": 0.9382716057420161,
+    "w": 0.1947674372839549
+   },
+   {
+    "t": "masks. All designed to stop commuters in their",
+    "h": 0.01735161287587561,
+    "x": 0.3822674430218405,
+    "y": 0.8764755478419469,
+    "w": 0.19622092776828343
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative mobile art gallery transformed daily commute into an engaging cultural experience, leveraging AR for interactivity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "ART THAT MOVES - HK's first mobile, living art gallery",
+   "why_it_won": "Innovative use of public transport as an art gallery, creating an immersive and engaging experience for commuters."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "It transformed a mundane commute into an engaging art experience, making art accessible and interactive for a broad audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Immersive AR art train transformed commute into cultural journey."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "ART THAT MOVES - HK's first mobile, living art gallery",
+   "why_it_won": "Transformed transit into immersive art, blending tradition with tech for viral engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative mobile art gallery blending tradition, tech, and public space."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of public space to promote local art."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "ART THAT MOVES - HK's first mobile, living art gallery",
+   "why_it_won": "Innovative approach to engage commuters with art."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative mobile art gallery engaging commuters in Hong Kong."
+  }
+ }
+}

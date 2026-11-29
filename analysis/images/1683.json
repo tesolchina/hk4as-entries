@@ -1,0 +1,134 @@
+{
+ "id": "1683",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "TBWA\\CHINA",
+ "advertiser": "adidas",
+ "title": "adidas Olympic Print Craft- Zheng Zhi",
+ "md5": "d1ce33af83bae2a1d96486df82e8d0d0",
+ "px": 594,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/152.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:49:27",
+ "A": {
+  "px_w": 594,
+  "px_h": 419,
+  "aspect": 1.418,
+  "white_share": 0.001,
+  "dark_share": 0.0,
+  "saturation": 0.124,
+  "edge_density": 0.045,
+  "text_area": 0.152,
+  "h_seams": 7,
+  "v_seams": 3,
+  "dominant": "#ACA698"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 7,
+  "ocr_zh": 4,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0208,
+  "median_h": 0.0208,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "师雲+13亿人",
+  "blocks": [
+   {
+    "t": "师雲+13亿人",
+    "h": 0.02075747564329322,
+    "x": 0.7703488373140558,
+    "y": 0.8843971634042792,
+    "w": 0.08575581359863282
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually striking exaggeration of support, making the player appear to float on the crowd's hands."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "郑智+13亿人 IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Visually striking, effectively conveys support and aspiration for a national team."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The image uses exaggeration to show a player being lifted by the crowd, symbolizing collective support and aspiration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual metaphor of player soaring over crowd, symbolizing triumph against odds."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "用爱→13亿人",
+   "why_it_won": "Visual metaphor of player soaring over crowd, symbolizing unity and aspiration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Dramatic scale contrast elevates athlete above crowd, symbolizing global impact."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the spirit of aspiration in sports."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Reach for greatness in every game",
+   "why_it_won": "Powerful imagery evokes emotion and aspiration."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the spirit of aspiration in sports."
+  }
+ }
+}

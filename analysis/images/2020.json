@@ -1,0 +1,211 @@
+{
+ "id": "2020",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Orbis",
+ "title": "Obama",
+ "md5": "cdfa34e109a2f20ca2a745d5d4d8feb0",
+ "px": 1470,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/028.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:04:12",
+ "A": {
+  "px_w": 1470,
+  "px_h": 2465,
+  "aspect": 0.596,
+  "white_share": 0.598,
+  "dark_share": 0.003,
+  "saturation": 0.027,
+  "edge_density": 0.067,
+  "text_area": 0.229,
+  "h_seams": 26,
+  "v_seams": 3,
+  "dominant": "#E5E4E8"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 619,
+  "ocr_zh": 0,
+  "ocr_latin": 595,
+  "zh_share": 0.0,
+  "headline_h": 0.0192,
+  "median_h": 0.0167,
+  "type_ratio": 1.15,
+  "text_coverage": 0.128,
+  "ocr_text": "WEPpERing。 OPBIS Help them see what's happening. Donate now and bring light to 45 million blind people around the world. Visit www.orbis.org.nk With so many major stories breaking around the world, nobody wants to miss a thing. With this in mind, Orbis asked us to remind the public that they can help blind people see what's happening. We created a special bus stop installation featuring posters of some of the biggest stories over the last decade. However, the iconic visuals were formed entirely from Braille. Judging by the reaction of passers-by, this campaign was an intriguing reminder of how we can help blind people see what's happening. Best of all, public interest in Orbis'mission has increased considerably since the launch.",
+  "blocks": [
+   {
+    "t": "how we can help blind people see what's happening. Best of all, public interest in",
+    "h": 0.019189934370871575,
+    "x": 0.06092444882354498,
+    "y": 0.08287435201260596,
+    "w": 0.8537759586256378
+   },
+   {
+    "t": "Orbis'mission has increased considerably since the launch.",
+    "h": 0.018237826307904714,
+    "x": 0.06331492178073704,
+    "y": 0.06626159188306513,
+    "w": 0.6197327075361394
+   },
+   {
+    "t": "thing. With this in mind, Orbis asked us to remind the public that they can help",
+    "h": 0.01757153049292648,
+    "x": 0.06341462593917042,
+    "y": 0.22952149262198518,
+    "w": 0.8292683088860543
+   },
+   {
+    "t": "We created a special bus stop installation featuring posters of some of the biggest",
+    "h": 0.01755856346136564,
+    "x": 0.06341464461554644,
+    "y": 0.1758720931812211,
+    "w": 0.8634146138924319
+   },
+   {
+    "t": "stories over the last decade. However, the iconic visuals were formed entirely from",
+    "h": 0.01748429829766862,
+    "x": 0.06097560461976621,
+    "y": 0.15693430621337012,
+    "w": 0.868292693053784
+   },
+   {
+    "t": "Judging by the reaction of passers-by, this campaign was an intriguing reminder of",
+    "h": 0.017477225019790654,
+    "x": 0.0585365761443679,
+    "y": 0.10174418619311099,
+    "w": 0.8829268474968112
+   },
+   {
+    "t": "With so many major stories breaking around the world, nobody wants to miss a",
+    "h": 0.01747133126610767,
+    "x": 0.06341465029036956,
+    "y": 0.24854651177851472,
+    "w": 0.8414633822278912
+   },
+   {
+    "t": "WEPpERing。 OPBIS",
+    "h": 0.017148199646045637,
+    "x": 0.6801558955161414,
+    "y": 0.6369095966858438,
+    "w": 0.16184060232979902
+   },
+   {
+    "t": "blind people see what's happening.",
+    "h": 0.016220600162206056,
+    "x": 0.06341463451845512,
+    "y": 0.21208434689275835,
+    "w": 0.3731707306946216
+   },
+   {
+    "t": "Braille.",
+    "h": 0.015540269942952767,
+    "x": 0.06292501602342782,
+    "y": 0.1405815959548573,
+    "w": 0.08183848063151042
+   },
+   {
+    "t": "happening.",
+    "h": 0.015095510428645986,
+    "x": 0.6943360629475451,
+    "y": 0.41408805129470916,
+    "w": 0.1064736502511161
+   },
+   {
+    "t": "around the world. Visit",
+    "h": 0.014067933700573909,
+    "x": 0.6972729179330259,
+    "y": 0.37302233075011837,
+    "w": 0.2030173580662734
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative use of Braille to create iconic images, effectively engaging the public with the cause of blindness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Help them see what's happening.",
+   "why_it_won": "Innovative use of Braille to create iconic visuals, effectively engaging the public with a tactile and empathetic message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The campaign effectively uses Braille to create iconic visuals, engaging the public in a unique way to highlight the issue of blindness and Orbis' mission."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Braille visuals let blind 'see' news—powerful empathy tool."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Help them see what's happening.",
+   "why_it_won": "Braille visuals let blind 'see' news—powerful, tactile empathy that drives action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Braille visuals let blind 'see' news—powerful, tactile empathy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of Braille to raise awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Help them see what's happening.",
+   "why_it_won": "Innovative use of Braille to convey a powerful message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness for blind people using Braille visuals."
+  }
+ }
+}

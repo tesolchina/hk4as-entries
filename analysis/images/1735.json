@@ -1,0 +1,141 @@
+{
+ "id": "1735",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Monster.com",
+ "title": "Soldier",
+ "md5": "51768c6cca3e3fdc66f1e3f118bd2a1b",
+ "px": 584,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/088.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:53:35",
+ "A": {
+  "px_w": 584,
+  "px_h": 434,
+  "aspect": 1.346,
+  "white_share": 0.001,
+  "dark_share": 0.0,
+  "saturation": 0.304,
+  "edge_density": 0.019,
+  "text_area": 0.048,
+  "h_seams": 17,
+  "v_seams": 24,
+  "dominant": "#A98874"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 29,
+  "ocr_zh": 0,
+  "ocr_latin": 29,
+  "zh_share": 0.0,
+  "headline_h": 0.0217,
+  "median_h": 0.0197,
+  "type_ratio": 1.1,
+  "text_coverage": 0.006,
+  "ocr_text": "Stuck in the wronrjpbi TORSEeKCOm",
+  "blocks": [
+   {
+    "t": "Stuck in the wronrjpbi",
+    "h": 0.021734493096455587,
+    "x": 0.6482558122826181,
+    "y": 0.09959623099903148,
+    "w": 0.1656976776123047
+   },
+   {
+    "t": "TORSEeKCOm",
+    "h": 0.017758702525861536,
+    "x": 0.8430232546767125,
+    "y": 0.1016150741733517,
+    "w": 0.11046511840820306
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a toy soldier in a jewelry box to symbolize being stuck in the wrong job, creating an immediate visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stuck in the wrong job!",
+   "why_it_won": "Clever visual metaphor for job dissatisfaction, combining unexpected elements to create a memorable and relatable message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The visual pun of a toy soldier in a jewelry box effectively conveys the message of being in the wrong job."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Toy soldier in music box critiques career stagnation with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stuck in the wrong job?",
+   "why_it_won": "Visual pun on toy soldier in music box critiques career stagnation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Toy soldier in music box critiques career stagnation with dark humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever representation of feeling trapped in a job."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Stuck in the wrong job!",
+   "why_it_won": "Clever use of imagery to convey a relatable message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of feeling trapped in a job."
+  }
+ }
+}

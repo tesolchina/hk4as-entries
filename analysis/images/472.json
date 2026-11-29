@@ -1,0 +1,134 @@
+{
+ "id": "472",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "KCRC",
+ "title": "Bicycle's Lock",
+ "md5": "0abd1037eacf92b4195d30e860ad3547",
+ "px": 1107,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/016b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:20:26",
+ "A": {
+  "px_w": 1107,
+  "px_h": 1524,
+  "aspect": 0.726,
+  "white_share": 0.798,
+  "dark_share": 0.039,
+  "saturation": 0.078,
+  "edge_density": 0.032,
+  "text_area": 0.128,
+  "h_seams": 33,
+  "v_seams": 22,
+  "dominant": "#E0DCD3"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 12,
+  "ocr_zh": 11,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0146,
+  "median_h": 0.0146,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "有証嘢可幸得避九廣纖路？",
+  "blocks": [
+   {
+    "t": "有証嘢可幸得避九廣纖路？",
+    "h": 0.014581395149230958,
+    "x": 0.4059999969936161,
+    "y": 0.3619186047854984,
+    "w": 0.20400000538050966
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a locked bicycle wheel to symbolize immobility, contrasting with the KCRC's promise of reliable transport."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "有乜嘢可靠得過九廣鐵路?",
+   "why_it_won": "Clever visual pun for reliability, simple and effective."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image of a locked bicycle wheel effectively conveys the message of immobility and the need for reliable transport."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on bike lock as railway barrier, clever irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "有乜嘢可靠得過九廣鐵路？",
+   "why_it_won": "Visual pun on bike lock + railway reliability, ironic text-image contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on train delay with locked bike wheel."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a message about transportation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "有什麼可以讓人旅行?",
+   "why_it_won": "Clever use of imagery to provoke thought."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of a bicycle wheel to convey a message."
+  }
+ }
+}

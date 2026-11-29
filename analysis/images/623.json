@@ -1,0 +1,211 @@
+{
+ "id": "623",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership ",
+ "advertiser": "Euro RSCG Ball Partnership ",
+ "title": "Conrad",
+ "md5": "6ac895d9e02469abccb73c6a1bda4bf1",
+ "px": 1032,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/043.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:33:30",
+ "A": {
+  "px_w": 1032,
+  "px_h": 1512,
+  "aspect": 0.683,
+  "white_share": 0.871,
+  "dark_share": 0.006,
+  "saturation": 0.04,
+  "edge_density": 0.143,
+  "text_area": 0.527,
+  "h_seams": 9,
+  "v_seams": 8,
+  "dominant": "#EEEEEE"
+ },
+ "B": {
+  "ocr_blocks": 74,
+  "ocr_chars": 2194,
+  "ocr_zh": 0,
+  "ocr_latin": 2125,
+  "zh_share": 0.0,
+  "headline_h": 0.0247,
+  "median_h": 0.0167,
+  "type_ratio": 1.48,
+  "text_coverage": 0.432,
+  "ocr_text": "WHAT NOT TO DISCUSS AT A CHARITY FUNCTION. Never Jeel tempted to discuss the size of your personal donation to the charity in question. This saves you the® embarrassment of the person you are talking to thinking that it is either too large or too small. Which of course depends upon the size of the donation the person you are talking to made. Never mention the lact that charitable donations are completely tax-deductible. Seasoned philanthropists know this already. You run the risk of people thinking that you have only recently found out, leading them to conclude that this is your first charitable donation. Never draw reference to any other charities. One question to avoid at all costs is： “Didn't I see you at the save the Blue-nosed Arctic Otter Cheese and Wine benefit？\" There is more than a slight chance you may appear to be a Charity groupie， Never mention Live Aid, Farm Aid， or any other kind of Aid. Unless you cut yoursell and need First Aid. Or, if you are extremely thirsty, it is permissible to request Lemonade. Never ask your fellow guests What on earth all this is in aid of. Even if you can't for the life of you remember， Never reveal details of your individual wealth. You m",
+  "blocks": [
+   {
+    "t": "WHAT NOT TO DISCUSS AT A CHARITY FUNCTION.",
+    "h": 0.024662389755248926,
+    "x": 0.11257847137342757,
+    "y": 0.9068951363455702,
+    "w": 0.8174449200162428
+   },
+   {
+    "t": "Never reveal details of your",
+    "h": 0.02106616020202634,
+    "x": 0.17834245152269815,
+    "y": 0.10226050721660163,
+    "w": 0.25834662463968705
+   },
+   {
+    "t": "this could only be seen as a somewhat",
+    "h": 0.019821311950683596,
+    "x": 0.527374931391011,
+    "y": 0.67168381051065,
+    "w": 0.3707775378471587
+   },
+   {
+    "t": "backhanded compliment.",
+    "h": 0.019677261352539,
+    "x": 0.5271996352728234,
+    "y": 0.6524995752616831,
+    "w": 0.24355227915818323
+   },
+   {
+    "t": "producing next year's brochure, Free ol",
+    "h": 0.019673641204833947,
+    "x": 0.5232187419928334,
+    "y": 0.2830232552898273,
+    "w": 0.372736761894617
+   },
+   {
+    "t": "on the quality of the wine, food, service",
+    "h": 0.01964761734008791,
+    "x": 0.5275107298942504,
+    "y": 0.7742075894709813,
+    "w": 0.3875477289560074
+   },
+   {
+    "t": "individual wealth. You may run the risk",
+    "h": 0.019478700637817425,
+    "x": 0.09979518284391369,
+    "y": 0.08195173817712909,
+    "w": 0.391839894508373
+   },
+   {
+    "t": "world. Certainly not over dinner.",
+    "h": 0.019117191314697246,
+    "x": 0.5253047000152296,
+    "y": 0.5083859321938461,
+    "w": 0.3175638179304311
+   },
+   {
+    "t": "charity in question. This saves you the®",
+    "h": 0.019007575988769454,
+    "x": 0.10413907063489736,
+    "y": 0.6729039937100623,
+    "w": 0.38751158148792086
+   },
+   {
+    "t": "an advertising agency called Buro RSGG",
+    "h": 0.018949418067932045,
+    "x": 0.5232405608518578,
+    "y": 0.10057901485524079,
+    "w": 0.3726765310083616
+   },
+   {
+    "t": "you can't for the life of you remember，",
+    "h": 0.018908424377441335,
+    "x": 0.10196849272034353,
+    "y": 0.12260929738432247,
+    "w": 0.37484048645108897
+   },
+   {
+    "t": "Never ask your fellow guests",
+    "h": 0.018891506195068408,
+    "x": 0.17848206343442669,
+    "y": 0.16347949540708917,
+    "w": 0.26860435117216097
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever, humorous advice for charity events, engaging readers with relatable social faux pas."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "WHAT NOT TO DISCUSS AT A CHARITY FUNCTION.",
+   "why_it_won": "Clever, witty, and highly relevant advice for a specific social situation, delivered with engaging irony."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The clear, concise, and humorous advice on charity event etiquette makes it highly engaging and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Sharp satire on charity event hypocrisy via dry, rule-based text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "WHAT NOT TO DISCUSS AT A CHARITY FUNCTION.",
+   "why_it_won": "Sharp ironic tone exposes hypocrisy in charity culture with witty, self-aware copy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty, ironic guide to charity etiquette using dry humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly highlights social faux pas at charity events."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "Unique visual approach to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Provides humorous yet practical advice for charity functions."
+  }
+ }
+}

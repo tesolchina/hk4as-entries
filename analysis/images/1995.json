@@ -1,0 +1,183 @@
+{
+ "id": "1995",
+ "year": 2009,
+ "group": "Media / Integrated",
+ "medal": "Silver",
+ "agency": "David Communications Group Ltd",
+ "advertiser": "Hong Kong Red Cross",
+ "title": "The Bloddy Ruins",
+ "md5": "2b8165c31b76733e3143fd4d157b82ed",
+ "px": 1428,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/170.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:01:40",
+ "A": {
+  "px_w": 1428,
+  "px_h": 1770,
+  "aspect": 0.807,
+  "white_share": 0.37,
+  "dark_share": 0.082,
+  "saturation": 0.158,
+  "edge_density": 0.09,
+  "text_area": 0.326,
+  "h_seams": 4,
+  "v_seams": 2,
+  "dominant": "#B0A6A1"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 194,
+  "ocr_zh": 4,
+  "ocr_latin": 181,
+  "zh_share": 0.022,
+  "headline_h": 0.0196,
+  "median_h": 0.0176,
+  "type_ratio": 1.11,
+  "text_coverage": 0.036,
+  "ocr_text": "Exnibition in Pacific Place, one of Hong Kong's top shopping malls People navigating around the battlefield 2-dimensional photos come to life with true， touching stories Over 300 old shoes recruited from Red Cross' members J用健重地",
+  "blocks": [
+   {
+    "t": "2-dimensional photos come to life with true，",
+    "h": 0.019571381568908697,
+    "x": 0.0755571070879873,
+    "y": 0.33860230161531646,
+    "w": 0.40565988004133746
+   },
+   {
+    "t": "J用健重地",
+    "h": 0.01867596530914306,
+    "x": 0.6674830639650783,
+    "y": 0.26607380117987867,
+    "w": 0.07058823596146035
+   },
+   {
+    "t": "Exnibition in Pacific Place, one of Hong",
+    "h": 0.017686046600341787,
+    "x": 0.0756756689326572,
+    "y": 0.6639999997830873,
+    "w": 0.36036037364709184
+   },
+   {
+    "t": "Kong's top shopping malls",
+    "h": 0.0176511631011963,
+    "x": 0.07567567140566764,
+    "y": 0.6453488373519566,
+    "w": 0.24504505332370083
+   },
+   {
+    "t": "People navigating around the battlefield",
+    "h": 0.017639534950256386,
+    "x": 0.5513513425048984,
+    "y": 0.665499999806367,
+    "w": 0.36396398154333176
+   },
+   {
+    "t": "touching stories",
+    "h": 0.016232557773590117,
+    "x": 0.0738738734361715,
+    "y": 0.319767441993867,
+    "w": 0.15135135201568795
+   },
+   {
+    "t": "Cross' members",
+    "h": 0.01616279077529903,
+    "x": 0.5531531560394006,
+    "y": 0.3224999999336302,
+    "w": 0.1531531465097875
+   },
+   {
+    "t": "Over 300 old shoes recruited from Red",
+    "h": 0.014558139324188146,
+    "x": 0.5531531593850085,
+    "y": 0.34300000011560194,
+    "w": 0.354954942894691
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of everyday objects to create a powerful, thought-provoking exhibition about conflict and human suffering."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "soffering '09 150 YEARS",
+   "why_it_won": "The campaign effectively uses a visual metaphor to represent the impact of war, engaging the public in a unique way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively used a public space to raise awareness for a serious cause, engaging passersby with a powerful visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Red shoes symbolize aid, turning charity into immersive art."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Red shoes as war relics transform charity into visceral experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor using red shoes to symbolize suffering and aid."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of shoes to convey powerful stories."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Exhibition in Pacific Place, one of Hong Kong’s top shopping malls",
+   "why_it_won": "Engaging visual representation of community involvement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the impact of community involvement."
+  }
+ }
+}

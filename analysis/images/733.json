@@ -1,0 +1,134 @@
+{
+ "id": "733",
+ "year": 1997,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Jardine Pacific Ltd",
+ "title": "Matsuda",
+ "md5": "f7ec879aedacd9173176523f2b63f2a2",
+ "px": 433,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/134.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:40:17",
+ "A": {
+  "px_w": 433,
+  "px_h": 541,
+  "aspect": 0.8,
+  "white_share": 0.216,
+  "dark_share": 0.001,
+  "saturation": 0.168,
+  "edge_density": 0.334,
+  "text_area": 0.938,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#B4C8D7"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 7,
+  "ocr_zh": 0,
+  "ocr_latin": 6,
+  "zh_share": 0.0,
+  "headline_h": 0.0177,
+  "median_h": 0.0177,
+  "type_ratio": 1.0,
+  "text_coverage": 0.001,
+  "ocr_text": "MiIS.DR",
+  "blocks": [
+   {
+    "t": "MiIS.DR",
+    "h": 0.017686046600341787,
+    "x": 0.8257713256012812,
+    "y": 0.06831395365051274,
+    "w": 0.0798548078536987
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant visual metaphor for precision and design, subtly linking to the brand's aesthetic."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Elegant visual metaphor for precision and design, evoking a sense of calm and sophistication."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The serene, abstract composition of the zen garden evokes a sense of calm and balance, subtly reflecting the brand's aesthetic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Zen garden ripples form face, clever visual metaphor"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun merges zen garden with face, minimalist yet evocative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merging zen garden with face, minimalist yet expressive."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of simplicity to convey depth."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Rocks in a Zen Garden",
+   "why_it_won": "Clever use of visual metaphor and simplicity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of simplicity and contrast."
+  }
+ }
+}

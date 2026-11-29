@@ -1,0 +1,190 @@
+{
+ "id": "947",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Hong Kong Cancer Fund ",
+ "title": "Waist",
+ "md5": "6b927edae3ace565eaff1dc432c4a9a2",
+ "px": 1089,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/006.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:05:02",
+ "A": {
+  "px_w": 1089,
+  "px_h": 1455,
+  "aspect": 0.748,
+  "white_share": 0.088,
+  "dark_share": 0.001,
+  "saturation": 0.105,
+  "edge_density": 0.017,
+  "text_area": 0.051,
+  "h_seams": 47,
+  "v_seams": 31,
+  "dominant": "#C9D7C8"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 258,
+  "ocr_zh": 6,
+  "ocr_latin": 235,
+  "zh_share": 0.025,
+  "headline_h": 0.0175,
+  "median_h": 0.0146,
+  "type_ratio": 1.2,
+  "text_coverage": 0.034,
+  "ocr_text": "How many people die from an extra inch of fat？ Th Hhre Km Fne 香港用症基金 Cervical cancer,on the other hand, is a deadly threat to all women. so give it the aftention it deserves- don t be the next woman aying of ignorance. Cancertink Hotline: 2323 7663 www.cancerfundong Sponrorcd sy EWoW.com Chinese Women on the weh",
+  "blocks": [
+   {
+    "t": "How many people die from an extra inch of fat？",
+    "h": 0.017523255348205424,
+    "x": 0.5029126255004684,
+    "y": 0.5130000003367146,
+    "w": 0.42330096239712156
+   },
+   {
+    "t": "Th Hhre Km Fne",
+    "h": 0.016225500106811563,
+    "x": 0.8290946682334477,
+    "y": 0.18302097090253777,
+    "w": 0.10685920715332031
+   },
+   {
+    "t": "香港用症基金",
+    "h": 0.016194715499877943,
+    "x": 0.7821744748227399,
+    "y": 0.17148258306256736,
+    "w": 0.11526673872840587
+   },
+   {
+    "t": "so give it the aftention it deserves- don t be the next woman",
+    "h": 0.014936255931854214,
+    "x": 0.044564227353876204,
+    "y": 0.05777028373375859,
+    "w": 0.464234948795747
+   },
+   {
+    "t": "EWoW.com",
+    "h": 0.01462790679931636,
+    "x": 0.8271844685510124,
+    "y": 0.05087209314532892,
+    "w": 0.13592232484868505
+   },
+   {
+    "t": "aying of ignorance. Cancertink Hotline: 2323 7663 www.cancerfundong",
+    "h": 0.01323255825042724,
+    "x": 0.044660192829041004,
+    "y": 0.041999999952822,
+    "w": 0.4660194111380348
+   },
+   {
+    "t": "Cervical cancer,on the other hand, is a deadly threat to all women.",
+    "h": 0.013081395149230901,
+    "x": 0.04466019449931571,
+    "y": 0.07848837219598614,
+    "w": 0.46407766903147984
+   },
+   {
+    "t": "Chinese Women on the weh",
+    "h": 0.009000000000000008,
+    "x": 0.8349514581049976,
+    "y": 0.044999999807206925,
+    "w": 0.12815533602301454
+   },
+   {
+    "t": "Sponrorcd sy",
+    "h": 0.007499999999999951,
+    "x": 0.9087378638270915,
+    "y": 0.0724999999857352,
+    "w": 0.052427184773001345
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a common vanity concern to highlight a more serious, overlooked health threat."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "How many people die from an extra inch of fat?",
+   "why_it_won": "Effectively uses a common concern to highlight a more serious, often overlooked health threat."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a visual contrast between perceived body image issues and the real threat of cervical cancer to create an urgent message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun links fat to cervical cancer death."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "How many people die from an extra inch of fat?",
+   "why_it_won": "Visual pun shocks, redirects focus from fat to cervical cancer risk."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocks with fat vs cancer threat, urging awareness through stark contrast."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective visual metaphor for cancer awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "How many people die from an extra inch of fat?",
+   "why_it_won": "Effective use of visual contrast to convey urgency."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about cervical cancer and body image."
+  }
+ }
+}

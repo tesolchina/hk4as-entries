@@ -1,0 +1,197 @@
+{
+ "id": "1094",
+ "year": 2001,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "ING Life ",
+ "title": "English Lesson",
+ "md5": "4c0eecd67ded2a592ec1b2bb0e7cd4c3",
+ "px": 1044,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/007.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:09:18",
+ "A": {
+  "px_w": 1044,
+  "px_h": 1291,
+  "aspect": 0.809,
+  "white_share": 0.209,
+  "dark_share": 0.0,
+  "saturation": 0.157,
+  "edge_density": 0.022,
+  "text_area": 0.062,
+  "h_seams": 33,
+  "v_seams": 21,
+  "dominant": "#9A98A2"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 80,
+  "ocr_zh": 16,
+  "ocr_latin": 60,
+  "zh_share": 0.211,
+  "headline_h": 0.1094,
+  "median_h": 0.0269,
+  "type_ratio": 4.06,
+  "text_coverage": 0.11,
+  "ocr_text": "英語速成 MPROVE HOUR ENGLSH CH Example（例句）： Aena has changed to ING iafe FEtna 英縮发表入將 ING. ING A 安泰人需",
+  "blocks": [
+   {
+    "t": "英語速成",
+    "h": 0.10940041351318353,
+    "x": 0.22370661038848685,
+    "y": 0.6226253748185842,
+    "w": 0.5256567956195921
+   },
+   {
+    "t": "MPROVE HOUR ENGLSH",
+    "h": 0.05980628395080567,
+    "x": 0.21040884281624886,
+    "y": 0.5595186716798769,
+    "w": 0.5380671139258537
+   },
+   {
+    "t": "FEtna",
+    "h": 0.03292185974121098,
+    "x": 0.12874333773609084,
+    "y": 0.126770065366135,
+    "w": 0.08734839101067579
+   },
+   {
+    "t": "ING.",
+    "h": 0.029902662277221714,
+    "x": 0.4395366684174086,
+    "y": 0.12678011712291926,
+    "w": 0.070233744655463
+   },
+   {
+    "t": "英縮发表入將",
+    "h": 0.028352383613586496,
+    "x": 0.12837644563471867,
+    "y": 0.10825057262215054,
+    "w": 0.08459137868232866
+   },
+   {
+    "t": "ING A",
+    "h": 0.025516181945800742,
+    "x": 0.7446476674988157,
+    "y": 0.1262896925278525,
+    "w": 0.14070221814885275
+   },
+   {
+    "t": "Aena has changed to ING iafe",
+    "h": 0.0183731689453126,
+    "x": 0.3498901112316525,
+    "y": 0.21919318134119425,
+    "w": 0.22487192425061808
+   },
+   {
+    "t": "CH",
+    "h": 0.017441860198974535,
+    "x": 0.12926391501302464,
+    "y": 0.22529069798190793,
+    "w": 0.041292636149893314
+   },
+   {
+    "t": "安泰人需",
+    "h": 0.016104650974273715,
+    "x": 0.7468581690221477,
+    "y": 0.09000000008221032,
+    "w": 0.1382405737274509
+   },
+   {
+    "t": "Example（例句）：",
+    "h": 0.014534883499145557,
+    "x": 0.3482944370416465,
+    "y": 0.23546511643271173,
+    "w": 0.12567324455647888
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, concise demonstration of a brand name change, using a simple before-and-after comparison."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "IMPROVE YOUR ENGLISH",
+   "why_it_won": "Effectively uses a multi-panel layout to demonstrate a brand transition and language learning."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad clearly demonstrates the transition from Aetna to ING Life, using visual examples of the old and new branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on brand rebranding with bilingual wordplay."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "英語速成 IMPROVE YOUR ENGLISH",
+   "why_it_won": "Clever visual pun on brand name change, witty and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on brand name change, bilingual humor"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to language learning advertising."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Improve Your English",
+   "why_it_won": "Effective visual communication of language improvement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visuals to convey a message."
+  }
+ }
+}

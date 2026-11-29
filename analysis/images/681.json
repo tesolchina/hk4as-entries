@@ -1,0 +1,126 @@
+{
+ "id": "681",
+ "year": 1996,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Bates",
+ "title": "Secret of Love",
+ "md5": "e90df1a345bc93288c8a0137ee0e80b0",
+ "px": 1536,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/116.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:37:14",
+ "A": {
+  "px_w": 1536,
+  "px_h": 1128,
+  "aspect": 1.362,
+  "white_share": 0.121,
+  "dark_share": 0.036,
+  "saturation": 0.434,
+  "edge_density": 0.029,
+  "text_area": 0.078,
+  "h_seams": 12,
+  "v_seams": 17,
+  "dominant": "#AF8766"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant packaging for an intimate product, using traditional art and a pop-up design."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "爱中奧秘",
+   "why_it_won": "The product's intricate design and cultural references are clearly showcased, creating an intriguing and aspirational feel."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The product is presented clearly and elegantly, with a focus on its intricate details and cultural aesthetic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant 3D pop-up merges tradition with modern luxury packaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Elegant 3D pop-up merges tradition and surprise, elevating luxury unboxing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative 3D pop-up with cultural motifs and elegant packaging."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative design showcasing cultural heritage."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Artistry in Packaging Design",
+   "why_it_won": "Innovative use of materials and form."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique design and presentation of the object."
+  }
+ }
+}

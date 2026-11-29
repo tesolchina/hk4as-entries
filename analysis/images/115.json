@@ -1,0 +1,211 @@
+{
+ "id": "115",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Waly Decorative Products ",
+ "title": "Waly Carpet",
+ "md5": "b6ab995acfe75b1fec0ef1a413802802",
+ "px": 492,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/074d.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:50:06",
+ "A": {
+  "px_w": 492,
+  "px_h": 1599,
+  "aspect": 0.308,
+  "white_share": 0.867,
+  "dark_share": 0.04,
+  "saturation": 0.007,
+  "edge_density": 0.074,
+  "text_area": 0.235,
+  "h_seams": 20,
+  "v_seams": 11,
+  "dominant": "#E6E6E6"
+ },
+ "B": {
+  "ocr_blocks": 38,
+  "ocr_chars": 423,
+  "ocr_zh": 0,
+  "ocr_latin": 415,
+  "zh_share": 0.0,
+  "headline_h": 0.0463,
+  "median_h": 0.017,
+  "type_ratio": 2.72,
+  "text_coverage": 0.236,
+  "ocr_text": "SILVER KONG KON 0 AA'S Advertiser WALY DECORATIVE PRODUCTS Product/ Seroice WALY CARPET Entry Title WALY CARPET Agency GREY ADVERTISING HONG KONG LTD Creative Director LEONIE KI/CHRIS KYME Writer CHRIS KYME/JETHRO CHAN Art Director MICHAEL CHEUNG Client Service： CAROL CHEUNG Photographer JONATHAN BRADE Print Production GARY WONG/GARY CHEUNG Agency Producer FANNY LAM Production House THE FILM FACTORY Director LOUIS NG Cameraman LESTER WONG Editor NELSON NG Music ANDREW HAGEN- SCHTUNG MUSIC",
+  "blocks": [
+   {
+    "t": "KONG KON",
+    "h": 0.04628248977661131,
+    "x": 0.27679295130981457,
+    "y": 0.8772508041529054,
+    "w": 0.341684341430664
+   },
+   {
+    "t": "AA'S",
+    "h": 0.04409322357177736,
+    "x": 0.6415116530671601,
+    "y": 0.8391374508626263,
+    "w": 0.0839873970328987
+   },
+   {
+    "t": "CAROL CHEUNG",
+    "h": 0.020533812522888106,
+    "x": 0.30744569521411,
+    "y": 0.3851129293261859,
+    "w": 0.38957999588607195
+   },
+   {
+    "t": "JONATHAN BRADE",
+    "h": 0.020485773086547865,
+    "x": 0.27819307525096304,
+    "y": 0.34256849224479824,
+    "w": 0.44780716338715
+   },
+   {
+    "t": "CHRIS KYME/JETHRO CHAN",
+    "h": 0.02044927597045898,
+    "x": 0.187102128131183,
+    "y": 0.47029113937847045,
+    "w": 0.6300115213765727
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.019925373077392616,
+    "x": 0.3369925457287497,
+    "y": 0.27420286400119354,
+    "w": 0.34271198124080504
+   },
+   {
+    "t": "GARY WONG/GARY CHEUNG",
+    "h": 0.019877548217773433,
+    "x": 0.17039030533648553,
+    "y": 0.3001694402876658,
+    "w": 0.6675878747717128
+   },
+   {
+    "t": "GREY ADVERTISING",
+    "h": 0.018295367240905858,
+    "x": 0.26624678231586146,
+    "y": 0.5748892261192808,
+    "w": 0.46342691198571934
+   },
+   {
+    "t": "Photographer",
+    "h": 0.01821152114868163,
+    "x": 0.37491398576188334,
+    "y": 0.360598989122482,
+    "w": 0.2626720279842228
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.01820603275299071,
+    "x": 0.3291666605509379,
+    "y": 0.5325000002533904,
+    "w": 0.3458333448930221
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.018069961547851565,
+    "x": 0.38749999400748203,
+    "y": 0.6354300389177125,
+    "w": 0.2208333448930221
+   },
+   {
+    "t": "Client Service：",
+    "h": 0.01805411338806151,
+    "x": 0.3662530128686273,
+    "y": 0.4036815440931425,
+    "w": 0.2799939737691508
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It lists credits for an award-winning campaign."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "SILVER",
+   "why_it_won": "This board is a credit list for an award, not an advertisement itself. It won a Silver award."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "This is an entry board for an award, not an advertisement. It lists credits for a campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean layout, strong branding, award recognition"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clean, authoritative award presentation with perfect hierarchy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist award design with clean typography and strong branding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of carpet design showcased effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "WALY CARPET",
+   "why_it_won": "Effective visual representation of the product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Awarded for its elegant design and effective branding."
+  }
+ }
+}

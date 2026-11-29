@@ -1,0 +1,162 @@
+{
+ "id": "3020",
+ "year": 2010,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Greenpeace",
+ "title": "Parallel Consequences Campaign",
+ "md5": "6f3bdcfea45402e80500ee15c1427a1b",
+ "px": 800,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/A-11-0253_1__Greenpeace%20Melt_print.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:10:21",
+ "A": {
+  "px_w": 800,
+  "px_h": 637,
+  "aspect": 1.256,
+  "white_share": 0.722,
+  "dark_share": 0.033,
+  "saturation": 0.01,
+  "edge_density": 0.182,
+  "text_area": 0.469,
+  "h_seams": 10,
+  "v_seams": 0,
+  "dominant": "#D8D8D7"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 54,
+  "ocr_zh": 22,
+  "ocr_latin": 22,
+  "zh_share": 0.5,
+  "headline_h": 0.0693,
+  "median_h": 0.0314,
+  "type_ratio": 2.21,
+  "text_coverage": 0.023,
+  "ocr_text": "GREENPEACE htp:/cart 00.crg.cn/ 一路発駛，同時一路織毀。每天，私家車探放 支待無車日",
+  "blocks": [
+   {
+    "t": "一路発駛，同時一路織毀。每天，私家車探放",
+    "h": 0.06927911480467519,
+    "x": 0.4718063660027435,
+    "y": 0.3330688753190001,
+    "w": 0.20666557312011724
+   },
+   {
+    "t": "支待無車日",
+    "h": 0.04526372890376562,
+    "x": 0.9232558122679555,
+    "y": 0.19050682373011196,
+    "w": 0.052906978607177746
+   },
+   {
+    "t": "GREENPEACE",
+    "h": 0.031407035175879394,
+    "x": 0.8241279047484541,
+    "y": 0.9139447242157162,
+    "w": 0.14970930480957023
+   },
+   {
+    "t": "00.crg.cn/",
+    "h": 0.015107395061895512,
+    "x": 0.9330825626466651,
+    "y": 0.8957309743373684,
+    "w": 0.04081161880493167
+   },
+   {
+    "t": "htp:/cart",
+    "h": 0.013190954773869334,
+    "x": 0.8241279062830725,
+    "y": 0.8976130655899346,
+    "w": 0.04360465240478517
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly illustrates the environmental impact of driving by forming tire tracks from images of destruction and pollution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "一路駕駛,同時一路被毀",
+   "why_it_won": "Cleverly visualizes the environmental impact of driving, making a complex issue tangible and urgent."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of tire tracks made of environmental destruction is highly effective and memorable, clearly conveying the message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Tire tracks made of pollution icons powerfully visualize environmental damage."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Tire tread made of environmental damage icons powerfully visualizes car pollution impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Tire tracks reveal environmental damage, urging eco-awareness with stark visual metaphor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of tire tracks to convey environmental message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Tread Lightly on the Earth",
+   "why_it_won": "Clever use of tire tracks to convey environmental message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of tire tracks to convey environmental messages."
+  }
+ }
+}

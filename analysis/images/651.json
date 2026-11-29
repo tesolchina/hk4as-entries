@@ -1,0 +1,126 @@
+{
+ "id": "651",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Best",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "HSBC",
+ "title": "Everybody Got What They Want",
+ "md5": "4061c01c0cfa7f0ca43c8f9b8b1afa33",
+ "px": 516,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/088.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:35:44",
+ "A": {
+  "px_w": 516,
+  "px_h": 2208,
+  "aspect": 0.234,
+  "white_share": 0.165,
+  "dark_share": 0.171,
+  "saturation": 0.27,
+  "edge_density": 0.177,
+  "text_area": 0.531,
+  "h_seams": 11,
+  "v_seams": 2,
+  "dominant": "#877F7F"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses pop-up books to introduce color and whimsy into mundane, black-and-white scenes, creating a delightful contrast."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever use of color and pop-up books to highlight the contrast between everyday life and imagination."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of images effectively uses color contrast to highlight the product within a black and white setting."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual puns transform mundane scenes into whimsical storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual puns bridge reality and imagination, making ads memorable and emotionally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Juxtaposes mundane scenes with absurd cutouts, creating surreal humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of color and context to convey messages."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Colorful Imagination in Everyday Life",
+   "why_it_won": "Creative use of color contrasts with monochrome surroundings."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of color and juxtaposition."
+  }
+ }
+}

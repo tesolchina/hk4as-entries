@@ -1,0 +1,176 @@
+{
+ "id": "4051",
+ "year": 2023,
+ "group": "Film / TV / Cinema",
+ "medal": "Grand Kam Fan / Gold",
+ "agency": "Omelette Digital Limited",
+ "advertiser": "Oriental Watch Company",
+ "title": "Take Your Time To Rediscover The City",
+ "md5": "95898ce7bf394024bed566034036d0a1",
+ "px": 2000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/C-50-0299_1__Oriental%20Watch%20Company%20-%20Take%20Your%20Time%20to%20Rediscover%20The%20City%20-%20Visual%201.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:51:25",
+ "A": {
+  "px_w": 2000,
+  "px_h": 3400,
+  "aspect": 0.588,
+  "white_share": 0.011,
+  "dark_share": 0.906,
+  "saturation": 0.249,
+  "edge_density": 0.048,
+  "text_area": 0.17,
+  "h_seams": 47,
+  "v_seams": 12,
+  "dominant": "#181515"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 80,
+  "ocr_zh": 8,
+  "ocr_latin": 68,
+  "zh_share": 0.105,
+  "headline_h": 0.1361,
+  "median_h": 0.0379,
+  "type_ratio": 3.59,
+  "text_coverage": 0.206,
+  "ocr_text": "東方表行 Oriental Watch Company Since 1961 東步暴行 ORENTAL MATCH SG TAKE YOUR TIME Rediscover The City",
+  "blocks": [
+   {
+    "t": "東步暴行",
+    "h": 0.13609283896053537,
+    "x": 0.15575422550054663,
+    "y": 0.46331726566789166,
+    "w": 0.6285199584960938
+   },
+   {
+    "t": "ORENTAL MATCH SG",
+    "h": 0.10105527990004592,
+    "x": 0.14596744786419957,
+    "y": 0.4020229356282651,
+    "w": 0.6395245971679687
+   },
+   {
+    "t": "Rediscover The City",
+    "h": 0.04414750491871555,
+    "x": 0.2359779591494405,
+    "y": 0.07652217694519736,
+    "w": 0.5256204833984375
+   },
+   {
+    "t": "TAKE YOUR TIME",
+    "h": 0.037941176470588256,
+    "x": 0.18024691872787207,
+    "y": 0.12205882327757278,
+    "w": 0.6320987548828125
+   },
+   {
+    "t": "東方表行",
+    "h": 0.026885382708381145,
+    "x": 0.4591242569499801,
+    "y": 0.91824335518322,
+    "w": 0.20027000427246094
+   },
+   {
+    "t": "Oriental Watch Company",
+    "h": 0.011811332702636679,
+    "x": 0.4614928960769355,
+    "y": 0.906585364030747,
+    "w": 0.19794650268554687
+   },
+   {
+    "t": "Since 1961",
+    "h": 0.008823529411764675,
+    "x": 0.4666666678100273,
+    "y": 0.895294117592076,
+    "w": 0.06666666412353517
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes nostalgia for Hong Kong's neon heritage, linking it to the brand's long history and timelessness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "TAKE YOUR TIME Rediscover The City",
+   "why_it_won": "Evokes nostalgia for Hong Kong's iconic neon signs, linking it to the brand's heritage and a call to slow down."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The neon sign evokes nostalgia, connecting the brand's history with rediscovering the city."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Nostalgic neon sign evokes heritage and urban rediscovery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "TAKE YOUR TIME Rediscover The City",
+   "why_it_won": "Nostalgic neon sign evokes city’s soul, aligning brand with timeless urban rhythm."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Neon sign evokes nostalgia, inviting urban exploration with poetic tagline."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of urban life and nostalgia."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "TAKE YOUR TIME",
+   "why_it_won": "Captures the essence of urban exploration."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of urban life through vibrant signage."
+  }
+ }
+}

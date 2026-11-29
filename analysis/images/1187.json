@@ -1,0 +1,126 @@
+{
+ "id": "1187",
+ "year": 2001,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi Guangzhou",
+ "advertiser": "Victorinox Hong Kong Ltd ",
+ "title": "Tool Box",
+ "md5": "dd7346c5df7f276b5d1aed3a714da0b6",
+ "px": 1308,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/133.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:15:32",
+ "A": {
+  "px_w": 1308,
+  "px_h": 980,
+  "aspect": 1.335,
+  "white_share": 0.087,
+  "dark_share": 0.0,
+  "saturation": 0.424,
+  "edge_density": 0.012,
+  "text_area": 0.056,
+  "h_seams": 30,
+  "v_seams": 41,
+  "dominant": "#98585F"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual contrast of a tiny Swiss Army knife in a large briefcase humorously highlights its compact utility."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses scale to highlight the compact versatility of the product within a familiar context."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The tiny Swiss Army knife in the large briefcase creates an ironic contrast, highlighting its compact utility."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist luxury: tiny knife in vast case implies premium value."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist scale contrast elevates utility to luxury, pure visual storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist power: tiny tool in vast case implies infinite utility."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of minimalism to convey brand identity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Essential Tool for Every Situation",
+   "why_it_won": "Clever use of minimalism to convey versatility."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique presentation of a simple object."
+  }
+ }
+}

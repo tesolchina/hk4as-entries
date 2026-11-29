@@ -1,0 +1,162 @@
+{
+ "id": "824",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Foote Cone & Belding ",
+ "advertiser": "Wing Tang Hair ",
+ "title": "Hair",
+ "md5": "8db00fa0ac2293694867a31bd54c6c45",
+ "px": 1146,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/026.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:44:21",
+ "A": {
+  "px_w": 1146,
+  "px_h": 1644,
+  "aspect": 0.697,
+  "white_share": 0.056,
+  "dark_share": 0.257,
+  "saturation": 0.092,
+  "edge_density": 0.22,
+  "text_area": 0.626,
+  "h_seams": 5,
+  "v_seams": 0,
+  "dominant": "#646262"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 172,
+  "ocr_zh": 0,
+  "ocr_latin": 156,
+  "zh_share": 0.0,
+  "headline_h": 0.0139,
+  "median_h": 0.0116,
+  "type_ratio": 1.2,
+  "text_coverage": 0.019,
+  "ocr_text": "God created very few perfect heads. The other ones he gave hair. And Wing Tang. Wing Tang hair The Peninsula 7/F. Salispary Road.KowEoon. Hong Kong. Kowloon Shangri-ta M/F, 64 Mady Raad. Kowloan.Hong Kong",
+  "blocks": [
+   {
+    "t": "And Wing Tang.",
+    "h": 0.013925821304321295,
+    "x": 0.6997728797838797,
+    "y": 0.03464595593463582,
+    "w": 0.13595628122688197
+   },
+   {
+    "t": "God created very few perfect heads. The other ones he gave hair.",
+    "h": 0.01200000000000001,
+    "x": 0.16041667378439042,
+    "y": 0.05650000000348143,
+    "w": 0.6041666520719379
+   },
+   {
+    "t": "Kowloon Shangri-ta M/F, 64 Mady Raad. Kowloan.Hong Kong",
+    "h": 0.011627906799316357,
+    "x": 0.5583333345974938,
+    "y": 0.0014534884789755287,
+    "w": 0.42083333041438753
+   },
+   {
+    "t": "The Peninsula 7/F. Salispary Road.KowEoon. Hong Kong.",
+    "h": 0.010174418449401812,
+    "x": 0.13541666943706174,
+    "y": 0.0029069768262343088,
+    "w": 0.40416666082877506
+   },
+   {
+    "t": "Wing Tang hair",
+    "h": 0.008720930099487267,
+    "x": 0.014583335051381935,
+    "y": 0.002906976819620377,
+    "w": 0.10416666301798445
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual of a hair whorl combined with the witty copy creates a memorable and effective advertisement for a hair salon."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "God created very few perfect heads. The other ones he gave hair. And Wing Tang.",
+   "why_it_won": "Clever headline and visual combine to create a memorable and humorous ad for a hair salon."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The close-up of hair with the witty tagline creates a memorable and clever advertisement for a hair salon."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty visual pun on hair and imperfection, clever copy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "God created very few perfect heads. The other ones he gave hair.",
+   "why_it_won": "Witty visual pun on hair swirls; irony elevates a mundane subject into clever branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on hair and perfection, minimalist text amplifies wit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "God created very few perfect heads.",
+   "why_it_won": "Clever use of visual pun and irony."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever visual pun on hair and perfection."
+  }
+ }
+}

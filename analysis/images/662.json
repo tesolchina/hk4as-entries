@@ -1,0 +1,141 @@
+{
+ "id": "662",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Philips DAP",
+ "title": "Bubbles",
+ "md5": "b1a396c305b947d0e51df2692e426bff",
+ "px": 522,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/096.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:36:13",
+ "A": {
+  "px_w": 522,
+  "px_h": 2238,
+  "aspect": 0.233,
+  "white_share": 0.188,
+  "dark_share": 0.11,
+  "saturation": 0.234,
+  "edge_density": 0.112,
+  "text_area": 0.372,
+  "h_seams": 11,
+  "v_seams": 2,
+  "dominant": "#8D9CA6"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 14,
+  "ocr_zh": 7,
+  "ocr_latin": 7,
+  "zh_share": 0.5,
+  "headline_h": 0.0175,
+  "median_h": 0.0159,
+  "type_ratio": 1.1,
+  "text_coverage": 0.014,
+  "ocr_text": "讓我們做得更好 PHILIPS",
+  "blocks": [
+   {
+    "t": "讓我們做得更好",
+    "h": 0.01749271191689883,
+    "x": 0.20416667614768685,
+    "y": 0.06608357608161941,
+    "w": 0.608333309948216
+   },
+   {
+    "t": "PHILIPS",
+    "h": 0.014296883658919568,
+    "x": 0.6580169501093933,
+    "y": 0.029780615523907206,
+    "w": 0.26729943286413427
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively demonstrates the product's function and benefit through a clear, sequential visual narrative."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "讓我們做得更好",
+   "why_it_won": "Clearly demonstrates product function and benefit through a sequential visual narrative."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequential images clearly demonstrate the product's function, making its benefit immediately understandable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean, sequential product demo with elegant minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "讓我們做得更好",
+   "why_it_won": "Visual storytelling of product evolution with elegant minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear product function demo with elegant progression and minimal text."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Innovative Design for Everyday Use",
+   "why_it_won": "Clever use of imagery to convey functionality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a faucet and water flow."
+  }
+ }
+}

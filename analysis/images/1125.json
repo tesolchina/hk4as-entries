@@ -1,0 +1,141 @@
+{
+ "id": "1125",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Heineken Hong Kong Limited ",
+ "title": "Father & Son",
+ "md5": "e4e1ea432491dfd0d743cea5179b5088",
+ "px": 1045,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/039.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:10:53",
+ "A": {
+  "px_w": 1045,
+  "px_h": 1171,
+  "aspect": 0.892,
+  "white_share": 0.154,
+  "dark_share": 0.0,
+  "saturation": 0.062,
+  "edge_density": 0.026,
+  "text_area": 0.097,
+  "h_seams": 31,
+  "v_seams": 15,
+  "dominant": "#878483"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 35,
+  "ocr_zh": 0,
+  "ocr_latin": 31,
+  "zh_share": 0.0,
+  "headline_h": 0.0216,
+  "median_h": 0.0196,
+  "type_ratio": 1.1,
+  "text_coverage": 0.008,
+  "ocr_text": "Heineken Official Beer of The Sevens 2001",
+  "blocks": [
+   {
+    "t": "Heineken",
+    "h": 0.02155398178100587,
+    "x": 0.6757762837645831,
+    "y": 0.20579277657199213,
+    "w": 0.12564612931734775
+   },
+   {
+    "t": "Official Beer of The Sevens 2001",
+    "h": 0.017639534950256275,
+    "x": 0.5814332227373631,
+    "y": 0.1293604652565573,
+    "w": 0.30944625786067126
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The dominant image of an older man suggests a narrative, complemented by smaller vignettes and branding."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "The ad uses a documentary style to evoke a sense of authenticity and connection, likely for a sports event."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a documentary style to evoke nostalgia and connection to the event, subtly promoting the beer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional depth through raw human portraits paired with brand"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Official Beer of The Sevens 2001",
+   "why_it_won": "Human portraits contrasted with event energy, elevating brand through emotional storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional contrast between solemn elder and festive rugby fans."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures authentic emotion and connection."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Official Beer of The Sevens 2001",
+   "why_it_won": "Evokes nostalgia and connection to the brand."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of human experience and emotion."
+  }
+ }
+}

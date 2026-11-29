@@ -1,0 +1,211 @@
+{
+ "id": "281",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Gallery 13",
+ "title": "Tits",
+ "md5": "e66008cab50f9ea161ec8bd832893df9",
+ "px": 480,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/080.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:08:52",
+ "A": {
+  "px_w": 480,
+  "px_h": 742,
+  "aspect": 0.647,
+  "white_share": 0.823,
+  "dark_share": 0.002,
+  "saturation": 0.013,
+  "edge_density": 0.076,
+  "text_area": 0.293,
+  "h_seams": 17,
+  "v_seams": 3,
+  "dominant": "#E6E6E4"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 402,
+  "ocr_zh": 0,
+  "ocr_latin": 391,
+  "zh_share": 0.0,
+  "headline_h": 0.0291,
+  "median_h": 0.0218,
+  "type_ratio": 1.34,
+  "text_coverage": 0.235,
+  "ocr_text": "THERE'S A WOMAN IN LONDON WHO CHOOSES THREE PEOPLE OFF THE STREET. SHE TAKES THEM BACKTOHERSTUDIOWHERE SHEPROCEEDS TO STRIP HERSELF NAKED.SHE THEN ASKS HER APPRENTICES TO COVER HERIN A RANDOM SELECTION OF OIL PAINTS, PAYING SPECIAL ATTENTIONTO HER VARIOUSNOOKS AND CRANNIES.WHEN THEY'VE FINISHED.SHE ROLLS HERSELF UP IN AN ENORMOUS PIECE OF CANVAS.WHICH SHETHEN CALLS MODERN ART.IT HASYETTOREACH THEAUCTION HOUSES. NO WONDER MODERN CHINESEARTIS SOPOPULAR. Galllery la",
+  "blocks": [
+   {
+    "t": "THERE'S A WOMAN IN LONDON WHO",
+    "h": 0.029127906799316428,
+    "x": 0.08764044674849839,
+    "y": 0.9200000001632842,
+    "w": 0.81573033517074
+   },
+   {
+    "t": "AND CRANNIES.WHEN THEY'VE FINISHED.SHE",
+    "h": 0.027993558883667058,
+    "x": 0.04929269669692705,
+    "y": 0.30438318607343784,
+    "w": 0.8946332268221117
+   },
+   {
+    "t": "CHOOSES THREE PEOPLE OFF THE STREET.",
+    "h": 0.02401996612548818,
+    "x": 0.04937453521569728,
+    "y": 0.8575281806264172,
+    "w": 0.899023890311051
+   },
+   {
+    "t": "OF CANVAS.WHICH SHETHEN CALLS MODERN",
+    "h": 0.023279116630554264,
+    "x": 0.04933862736747548,
+    "y": 0.18398357652602348,
+    "w": 0.8945886060664605
+   },
+   {
+    "t": "ART.IT HASYETTOREACH THEAUCTION HOUSES.",
+    "h": 0.022077728271484465,
+    "x": 0.047129392848659364,
+    "y": 0.12485229971931444,
+    "w": 0.9012284197799942
+   },
+   {
+    "t": "SHEPROCEEDS TO STRIP HERSELF NAKED.SHE",
+    "h": 0.02200000000000002,
+    "x": 0.047190991535632845,
+    "y": 0.5435000003581096,
+    "w": 0.8988764437125676
+   },
+   {
+    "t": "A RANDOM SELECTION OF OIL PAINTS, PAYING",
+    "h": 0.02180232620239253,
+    "x": 0.04719099161088695,
+    "y": 0.42441860434583056,
+    "w": 0.8988764437125676
+   },
+   {
+    "t": "NO WONDER MODERN CHINESEARTIS SOPOPULAR.",
+    "h": 0.019287200927734394,
+    "x": 0.04931997828295765,
+    "y": 0.04937079428985425,
+    "w": 0.6946658763856018
+   },
+   {
+    "t": "THEN ASKS HER APPRENTICES TO COVER HERIN",
+    "h": 0.019081396102905157,
+    "x": 0.04719102778987173,
+    "y": 0.48691860432141076,
+    "w": 0.8966291802006858
+   },
+   {
+    "t": "SHE TAKES THEM BACKTOHERSTUDIOWHERE",
+    "h": 0.019000000000000017,
+    "x": 0.047190991514502734,
+    "y": 0.6060000003350509,
+    "w": 0.8988764437125676
+   },
+   {
+    "t": "ROLLS HERSELF UP IN AN ENORMOUS PIECE",
+    "h": 0.018999999999999906,
+    "x": 0.04943821884212909,
+    "y": 0.24699999962674513,
+    "w": 0.8966291802006859
+   },
+   {
+    "t": "SPECIAL ATTENTIONTO HER VARIOUSNOOKS",
+    "h": 0.018895349502563552,
+    "x": 0.04719100243227999,
+    "y": 0.3662790694371385,
+    "w": 0.9011236128888138
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a provocative story and image to create an ironic comparison, highlighting the value of Chinese art."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "THERE'S A WOMAN IN LONDON WHO CHOOSES THREE PEOPLE OFF THE STREET.",
+   "why_it_won": "The ad uses a provocative narrative and image to create an ironic comparison, effectively drawing attention to the gallery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a provocative story and image to create an ironic commentary on modern art, making it memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Sharp satire on art world pretensions via absurd narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "THERE'S A WOMAN IN LONDON WHO CHOOSES THREE PEOPLE OFF THE STREET.",
+   "why_it_won": "Sharp irony mocks art world pretensions with deadpan absurdity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Sharp satire on art world pretensions through absurd narrative."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever commentary on modern art and its reception."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "There's a woman in London who chooses three people off the street.",
+   "why_it_won": "Clever use of irony to critique modern art."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "A unique commentary on modern art and its perception."
+  }
+ }
+}

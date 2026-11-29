@@ -1,0 +1,134 @@
+{
+ "id": "1673",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "TBWA\\CHINA",
+ "advertiser": "adidas",
+ "title": "adidas Olympic Print - Hu Jia",
+ "md5": "1e683f9cbc040397159fa58bf987da77",
+ "px": 611,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/094.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:48:48",
+ "A": {
+  "px_w": 611,
+  "px_h": 416,
+  "aspect": 1.469,
+  "white_share": 0.009,
+  "dark_share": 0.0,
+  "saturation": 0.117,
+  "edge_density": 0.088,
+  "text_area": 0.331,
+  "h_seams": 5,
+  "v_seams": 4,
+  "dominant": "#BCB6A7"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 7,
+  "ocr_zh": 4,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0193,
+  "median_h": 0.0193,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "朝住＋13個入",
+  "blocks": [
+   {
+    "t": "朝住＋13個入",
+    "h": 0.019268040089880256,
+    "x": 0.7776162781986681,
+    "y": 0.8720682300363475,
+    "w": 0.08284883880615235
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for collective support and individual achievement, resonating with the brand's tagline."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Visually striking metaphor for collective support and individual achievement, resonating with the brand's message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for collective support and individual achievement, resonating with the tagline \"Impossible is Nothing.\""
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic scale contrast elevates human achievement"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "超越+13亿人",
+   "why_it_won": "Visual metaphor of triumph over massive crowd, powerful and culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Crowd lifts child like hero, symbolizing collective hope and triumph."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful depiction of triumph and community support."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Stand Tall Among the Crowd",
+   "why_it_won": "Powerful imagery of individuality and strength."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the spirit of triumph amidst a crowd."
+  }
+ }
+}

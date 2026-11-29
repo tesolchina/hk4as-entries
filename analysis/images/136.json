@@ -1,0 +1,148 @@
+{
+ "id": "136",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Jardine Riche Monde",
+ "title": "Water Reservoir",
+ "md5": "1aaa8b3f075cd400dc2c20a594a53971",
+ "px": 1237,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/013.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:59:31",
+ "A": {
+  "px_w": 1237,
+  "px_h": 1824,
+  "aspect": 0.678,
+  "white_share": 0.909,
+  "dark_share": 0.019,
+  "saturation": 0.008,
+  "edge_density": 0.032,
+  "text_area": 0.136,
+  "h_seams": 48,
+  "v_seams": 16,
+  "dominant": "#F1F0F0"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 29,
+  "ocr_zh": 18,
+  "ocr_latin": 4,
+  "zh_share": 0.818,
+  "headline_h": 0.0131,
+  "median_h": 0.0087,
+  "type_ratio": 1.5,
+  "text_coverage": 0.004,
+  "ocr_text": "唔制. 制唔制？ 世事無絕對，只有真情趣.軒尼時V.S.O.P",
+  "blocks": [
+   {
+    "t": "世事無絕對，只有真情趣.軒尼時V.S.O.P",
+    "h": 0.013081395149230901,
+    "x": 0.24839400282540014,
+    "y": 0.09447674429084252,
+    "w": 0.2826552489514196
+   },
+   {
+    "t": "唔制.",
+    "h": 0.00873255825042718,
+    "x": 0.5610278374059615,
+    "y": 0.6089999998622129,
+    "w": 0.029978586157514586
+   },
+   {
+    "t": "制唔制？",
+    "h": 0.00873255825042718,
+    "x": 0.7430406855424635,
+    "y": 0.6089999998433364,
+    "w": 0.04496787923627199
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses visual ambiguity and wordplay to suggest Hennessy V.S.O.P is the only certainty and true pleasure."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "世事無絕對,只有真情趣,軒尼詩V.S.O.P",
+   "why_it_won": "Cleverly uses visual ambiguity and a play on words to suggest that some things are open to interpretation, except Hennessy V.S.O.P."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses visual irony to suggest that while some things are debatable, the pleasure of Hennessy V.S.O.P is not."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on ambiguity, elevates brand with philosophical twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "世事無絕對,只有真情趣.軒尼詩V.S.O.P",
+   "why_it_won": "Visual pun on water levels + brand message elevates mundane to poetic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on water levels mirrors brand’s nuanced appeal."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey brand message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "What do you see?",
+   "why_it_won": "Clever visual play on perception and expectation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of visual pun to convey a message."
+  }
+ }
+}

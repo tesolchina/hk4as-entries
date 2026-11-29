@@ -1,0 +1,148 @@
+{
+ "id": "1346",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Sony ",
+ "title": "Elevator",
+ "md5": "69706dc51cec0b09ce110421d387f3f1",
+ "px": 2363,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/027.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:25:25",
+ "A": {
+  "px_w": 2363,
+  "px_h": 1446,
+  "aspect": 1.634,
+  "white_share": 0.174,
+  "dark_share": 0.142,
+  "saturation": 0.173,
+  "edge_density": 0.038,
+  "text_area": 0.165,
+  "h_seams": 7,
+  "v_seams": 6,
+  "dominant": "#7E7A7B"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 70,
+  "ocr_zh": 6,
+  "ocr_latin": 52,
+  "zh_share": 0.103,
+  "headline_h": 0.0332,
+  "median_h": 0.0238,
+  "type_ratio": 1.4,
+  "text_coverage": 0.016,
+  "ocr_text": "Sonef Sony 便買實獨 然線 2927 3888 VO: So-net broadband users just aren't used to waiting.",
+  "blocks": [
+   {
+    "t": "Sonef Sony 便買實獨",
+    "h": 0.03316664003237646,
+    "x": 0.7120123421311625,
+    "y": 0.28254032519903727,
+    "w": 0.18498348746001214
+   },
+   {
+    "t": "然線 2927 3888",
+    "h": 0.023761182075384468,
+    "x": 0.7805232585522366,
+    "y": 0.2494061755619038,
+    "w": 0.16569766901471294
+   },
+   {
+    "t": "VO: So-net broadband users just aren't used to waiting.",
+    "h": 0.019002374936601063,
+    "x": 0.6758720908430452,
+    "y": 0.05225653225191318,
+    "w": 0.2877907018774455
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a series of mundane, frustrating waiting scenarios to highlight the benefit of fast broadband."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Effectively uses a series of mundane, relatable scenarios to highlight the frustration of waiting."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequence effectively conveys the frustration of waiting, leading to the solution of fast broadband."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually witty metaphor for broadband speed vs. waiting."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visually dramatizes impatience with broadband delays through absurd waiting acts."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on waiting vs. instant broadband, clever and relatable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative depiction of impatience in a waiting scenario."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "So-net broadband users just aren't used to waiting.",
+   "why_it_won": "Effective visual storytelling with relatable scenarios."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of waiting and impatience."
+  }
+ }
+}

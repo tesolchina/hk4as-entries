@@ -1,0 +1,126 @@
+{
+ "id": "425",
+ "year": 1994,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "City Chain Co. Ltd.",
+ "title": "Pilot",
+ "md5": "c24530aa88c9106afd2df1c92dc00d65",
+ "px": 1439,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/054.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:16:58",
+ "A": {
+  "px_w": 1439,
+  "px_h": 2199,
+  "aspect": 0.654,
+  "white_share": 0.647,
+  "dark_share": 0.125,
+  "saturation": 0.14,
+  "edge_density": 0.035,
+  "text_area": 0.131,
+  "h_seams": 19,
+  "v_seams": 7,
+  "dominant": "#C6C1B9"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes strong emotion through a nostalgic romance narrative, highlighting sacrifice and patriotism."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Evokes strong emotion and narrative through a series of cinematic stills, effectively setting a nostalgic and romantic tone."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The images and text work together to tell a compelling story, creating a strong emotional connection with the viewer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional wartime romance resonates deeply with cultural memory."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Emotional wartime romance told through cinematic stills with cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional WWII romance in turbulent China resonates deeply."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes nostalgia and emotional connection to history."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "nostalgic",
+   "clarity_1_5": 3,
+   "headline_on_board": "A Love Story Amidst War",
+   "why_it_won": "Emotional storytelling through powerful imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Emotional storytelling through visual nostalgia."
+  }
+ }
+}

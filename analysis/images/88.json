@@ -1,0 +1,211 @@
+{
+ "id": "88",
+ "year": 1991,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "South China Morning Post ",
+ "title": "Drug Watch-Jack & Jill, Snort, Abuse",
+ "md5": "7af70ad59100c7e7e59a9a98e683e73f",
+ "px": 528,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/070a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:58:10",
+ "A": {
+  "px_w": 528,
+  "px_h": 1868,
+  "aspect": 0.283,
+  "white_share": 0.885,
+  "dark_share": 0.065,
+  "saturation": 0.039,
+  "edge_density": 0.065,
+  "text_area": 0.191,
+  "h_seams": 46,
+  "v_seams": 11,
+  "dominant": "#E8E7E7"
+ },
+ "B": {
+  "ocr_blocks": 38,
+  "ocr_chars": 489,
+  "ocr_zh": 0,
+  "ocr_latin": 473,
+  "zh_share": 0.0,
+  "headline_h": 0.0185,
+  "median_h": 0.0155,
+  "type_ratio": 1.2,
+  "text_coverage": 0.219,
+  "ocr_text": "BRONLE Advertiser SOUTH CHINA MORNING POST LTD Product/Sereice ANTI-DRUGS Entry Title DRUG WATCH -JACK & JILL/SNORT/ABUSE Agency DDB NEEDHAM WORLDWIDE DIK LTD. Creative Director HANS EBERT Writer HANS EBERT Production House MUSICAD FINALIST Adeertiser GOVERNMENT INFORMATION SER VICES Product/ Sereice ENVIRONMENTAL PROTECTION Entry Title GIS \"RADIO\" “INTERVIEW\" \"TREE” Agency I. WALTER THOMPSON HK LTD Creative Director WILLDE NG/DAVID GUERRERO Writer DAVID GUERRERO Art Director ERIC CHAN Client Service BENJAMIN NG Agency Producer SODY KO Production House CENTRO",
+  "blocks": [
+   {
+    "t": "I. WALTER THOMPSON HK LTD",
+    "h": 0.01850344657897951,
+    "x": 0.16211834010698317,
+    "y": 0.24757227345675326,
+    "w": 0.667412424256018
+   },
+   {
+    "t": "GIS \"RADIO\" “INTERVIEW\" \"TREE”",
+    "h": 0.01831172561645511,
+    "x": 0.1413621559367627,
+    "y": 0.28506591522264757,
+    "w": 0.7173445738667734
+   },
+   {
+    "t": "Production House",
+    "h": 0.018149311065673746,
+    "x": 0.32901964643686377,
+    "y": 0.04222251436535274,
+    "w": 0.3419607047899873
+   },
+   {
+    "t": "Client Service",
+    "h": 0.018111239433288517,
+    "x": 0.3664936285909329,
+    "y": 0.11535475818327201,
+    "w": 0.26701274103494915
+   },
+   {
+    "t": "BENJAMIN NG",
+    "h": 0.016855954170227117,
+    "x": 0.3457186531102013,
+    "y": 0.10242108001353889,
+    "w": 0.3085626932420495
+   },
+   {
+    "t": "SODY KO",
+    "h": 0.016761873245239256,
+    "x": 0.39520435518828295,
+    "y": 0.0653218935850911,
+    "w": 0.2095912892911122
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.01662293815612792,
+    "x": 0.39161178333928326,
+    "y": 0.299471549808735,
+    "w": 0.2126097662288814
+   },
+   {
+    "t": "DRUG WATCH -JACK & JILL/SNORT/ABUSE",
+    "h": 0.01662264156341553,
+    "x": 0.04166668804335167,
+    "y": 0.6603773586029434,
+    "w": 0.9124999568656139
+   },
+   {
+    "t": "FINALIST",
+    "h": 0.016613206863403396,
+    "x": 0.0750000096305993,
+    "y": 0.4268867927258877,
+    "w": 0.8416666630721346
+   },
+   {
+    "t": "ENVIRONMENTAL PROTECTION",
+    "h": 0.01657799911499014,
+    "x": 0.1539234525931383,
+    "y": 0.3219341617021294,
+    "w": 0.6880118434083756
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.016372648239135756,
+    "x": 0.3911514033331089,
+    "y": 0.6756715352663301,
+    "w": 0.20953902928652274
+   },
+   {
+    "t": "Product/Sereice",
+    "h": 0.016238008499145473,
+    "x": 0.34971059939374083,
+    "y": 0.7129894863336941,
+    "w": 0.2922454672230428
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Recognized for its clear presentation of award details and associated credits."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "The image is a bronze medal, indicating an award, but provides no advertising content to judge."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an entry board, not an advertisement. It won for its clear presentation of award details."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on drug abuse using coin design"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist award listing; clean hierarchy; no visual distraction."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on drug abuse using coin design"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to address serious issue."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "DRUG WATCH - JACK & JILL/SNORT/ABUSE",
+   "why_it_won": "Strong visual metaphor for anti-drug message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative approach to anti-drug messaging."
+  }
+ }
+}

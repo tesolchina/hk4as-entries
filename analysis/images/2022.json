@@ -1,0 +1,141 @@
+{
+ "id": "2022",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Osim",
+ "title": "Kung Fu",
+ "md5": "c46a9051572a4e3a55757e9199978090",
+ "px": 1326,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/011.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:04:25",
+ "A": {
+  "px_w": 1326,
+  "px_h": 1956,
+  "aspect": 0.678,
+  "white_share": 0.175,
+  "dark_share": 0.133,
+  "saturation": 0.376,
+  "edge_density": 0.023,
+  "text_area": 0.074,
+  "h_seams": 36,
+  "v_seams": 22,
+  "dominant": "#887E5D"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 12,
+  "ocr_zh": 8,
+  "ocr_latin": 4,
+  "zh_share": 0.667,
+  "headline_h": 0.0177,
+  "median_h": 0.0148,
+  "type_ratio": 1.19,
+  "text_coverage": 0.003,
+  "ocr_text": "osim 旺得好 世上無维小",
+  "blocks": [
+   {
+    "t": "osim",
+    "h": 0.017674418449401874,
+    "x": 0.06852248331122225,
+    "y": 0.052325581558491874,
+    "w": 0.07280514022242003
+   },
+   {
+    "t": "旺得好 世上無维小",
+    "h": 0.01200000000000001,
+    "x": 0.7730192722493577,
+    "y": 0.10449999978806934,
+    "w": 0.12847965656831906
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly visualizes the feeling of being 'knocked out' by sleep, linking it to the product's benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "睡得好 世上無難事",
+   "why_it_won": "The visual metaphor of a person sleeping through chaos effectively communicates the product's benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual exaggeration of a person breaking through a wall with a pillow implies the deep, restorative sleep provided by the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Dramatic martial arts pose breaks wall, symbolizing pillow’s power to conquer sleep problems."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "睡得好 世上無難事",
+   "why_it_won": "Visual metaphor powerfully links rest with unstoppable strength."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Kung fu kick shatters wall, humorously implying pillow’s power."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of visual pun to convey relaxation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Relaxation Redefined",
+   "why_it_won": "Creative visual representation of comfort."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of perspective and humor."
+  }
+ }
+}

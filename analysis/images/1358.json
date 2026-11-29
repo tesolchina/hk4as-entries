@@ -1,0 +1,183 @@
+{
+ "id": "1358",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nestle Hong Kong Limited",
+ "title": "Harbour",
+ "md5": "2b2fda13db0f3e3d9dea31af20c0279a",
+ "px": 2340,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/034.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:26:25",
+ "A": {
+  "px_w": 2340,
+  "px_h": 1374,
+  "aspect": 1.703,
+  "white_share": 0.188,
+  "dark_share": 0.106,
+  "saturation": 0.119,
+  "edge_density": 0.134,
+  "text_area": 0.559,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#ADAC9F"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 81,
+  "ocr_zh": 38,
+  "ocr_latin": 27,
+  "zh_share": 0.585,
+  "headline_h": 0.0868,
+  "median_h": 0.0253,
+  "type_ratio": 3.43,
+  "text_coverage": 0.028,
+  "ocr_text": "Nesta 雀巢 鑽會吹8® VO：雀巢變色吹BB雪條 SFX: Veeee... VO：支棍識變色，又可以吹BB... VO：咁都諗到 VO：真係雀巢變色吹BB雪條，快啲買啦。",
+  "blocks": [
+   {
+    "t": "鑽會吹8®",
+    "h": 0.08682421444111343,
+    "x": 0.07915187866867993,
+    "y": 0.7145192982235123,
+    "w": 0.13066916180472088
+   },
+   {
+    "t": "雀巢",
+    "h": 0.03732687660006284,
+    "x": 0.09593023296148354,
+    "y": 0.7821782183441712,
+    "w": 0.0363372085440872
+   },
+   {
+    "t": "VO：雀巢變色吹BB雪條",
+    "h": 0.027487348087316343,
+    "x": 0.01872721430903896,
+    "y": 0.5415179164734167,
+    "w": 0.11950797056540466
+   },
+   {
+    "t": "VO：支棍識變色，又可以吹BB...",
+    "h": 0.0260434657378662,
+    "x": 0.34725923064808173,
+    "y": 0.5393349432928509,
+    "w": 0.16451376890524838
+   },
+   {
+    "t": "Nesta",
+    "h": 0.02460403386855925,
+    "x": 0.09770348802487538,
+    "y": 0.8144554090732019,
+    "w": 0.02718023316473024
+   },
+   {
+    "t": "VO：咁都諗到",
+    "h": 0.02272566471904991,
+    "x": 0.3473582075219222,
+    "y": 0.027003504367121955,
+    "w": 0.06691149198091945
+   },
+   {
+    "t": "VO：真係雀巢變色吹BB雪條，快啲買啦。",
+    "h": 0.022576275177224048,
+    "x": 0.6744186038619173,
+    "y": 0.026928675600299212,
+    "w": 0.2063953497470955
+   },
+   {
+    "t": "SFX: Veeee...",
+    "h": 0.01926004487527677,
+    "x": 0.02023099938797924,
+    "y": 0.030448822023601885,
+    "w": 0.070054685152494
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The whimsical illustration and narrative effectively highlight the product's unique features in a memorable way."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "雀巢變色吹BB雪條",
+   "why_it_won": "Engaging character and playful interaction effectively demonstrate product features."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The whimsical character and magical elements create an engaging, memorable narrative for the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Whimsical character transforms cityscape, blending product with surreal humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "雀巢變色吹BB雪條",
+   "why_it_won": "Visual pun + cityscape contrast made product unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun blends product with fantasy, engaging viewers through humor and surprise."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Colorful Fun with a Twist",
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of character and environment."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "1622",
+ "year": 2005,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike Run Free- Road",
+ "md5": "be4c816db85b3adab107d77d5deada14",
+ "px": 1763,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/025.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:39:13",
+ "A": {
+  "px_w": 1763,
+  "px_h": 1152,
+  "aspect": 1.53,
+  "white_share": 0.083,
+  "dark_share": 0.001,
+  "saturation": 0.173,
+  "edge_density": 0.083,
+  "text_area": 0.303,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#7A848F"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually striking illustration of intertwined roads, effectively conveying the freedom and endless possibilities of \"run free\"."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "run free",
+   "why_it_won": "Visually striking and effectively communicates the concept of freedom and endless possibilities in running."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated, winding roads create a sense of endless possibility and freedom, perfectly aligning with \"run free\" and Nike's brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually stunning metaphor for freedom in movement, perfectly branded."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "run free",
+   "why_it_won": "Visually arresting metaphor for freedom; bold, surreal, and instantly iconic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually stunning metaphor for freedom beyond urban chaos."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of freedom and movement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Run Free",
+   "why_it_won": "Creative representation of freedom in movement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of freedom and movement."
+  }
+ }
+}

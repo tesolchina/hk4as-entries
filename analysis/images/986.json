@@ -1,0 +1,141 @@
+{
+ "id": "986",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "TBWA\\Hong Kong",
+ "advertiser": "Samsonite Asia Ltd ",
+ "title": "Delayproof",
+ "md5": "629f615f4471bb82cfdb82479fc385a0",
+ "px": 1090,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/036.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:07:55",
+ "A": {
+  "px_w": 1090,
+  "px_h": 574,
+  "aspect": 1.899,
+  "white_share": 0.198,
+  "dark_share": 0.079,
+  "saturation": 0.177,
+  "edge_density": 0.1,
+  "text_area": 0.251,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#9299A4"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 13,
+  "ocr_zh": 0,
+  "ocr_latin": 10,
+  "zh_share": 0.0,
+  "headline_h": 0.0552,
+  "median_h": 0.04,
+  "type_ratio": 1.38,
+  "text_coverage": 0.015,
+  "ocr_text": "105 DELAYPROOF",
+  "blocks": [
+   {
+    "t": "DELAYPROOF",
+    "h": 0.0551983527485741,
+    "x": 0.03052326100979019,
+    "y": 0.08254269383203694,
+    "w": 0.2601744079589844
+   },
+   {
+    "t": "105",
+    "h": 0.024793387816572143,
+    "x": 0.2369186048285906,
+    "y": 0.917355372384512,
+    "w": 0.023255813598632796
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Effectively uses a common travel frustration (delays) to highlight the durability and reliability of the product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "DELAYPROOF",
+   "why_it_won": "Effectively uses a common, relatable scenario to highlight the product's durability and reliability."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad effectively uses a common travel frustration (delays) to highlight the durability and reliability of Samsonite luggage."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: suitcase as seat, delays as literal delay-proof."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "DELAYPROOF",
+   "why_it_won": "Visual contrast between stillness and motion sells durability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Man sits on suitcase at delayed flight board; irony of 'Delayproof' brand."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey product reliability."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "DELAYPROOF",
+   "why_it_won": "Clever use of humor to convey product reliability."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on travel delays."
+  }
+ }
+}

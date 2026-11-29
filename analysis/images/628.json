@@ -1,0 +1,134 @@
+{
+ "id": "628",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Dentsu, Young & Rubicam ",
+ "advertiser": "Water Pollution",
+ "title": "Lots",
+ "md5": "2f27e3e9b67288810606cbbfdea27442",
+ "px": 865,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/056.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:34:05",
+ "A": {
+  "px_w": 865,
+  "px_h": 1201,
+  "aspect": 0.72,
+  "white_share": 0.08,
+  "dark_share": 0.0,
+  "saturation": 0.436,
+  "edge_density": 0.077,
+  "text_area": 0.289,
+  "h_seams": 7,
+  "v_seams": 6,
+  "dominant": "#F1D78B"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 1,
+  "ocr_zh": 1,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0465,
+  "median_h": 0.0465,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "簽",
+  "blocks": [
+   {
+    "t": "簽",
+    "h": 0.04651162719726565,
+    "x": 0.8064516120477281,
+    "y": 0.12209302394289534,
+    "w": 0.04838709831237786
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses traditional fortune-telling format to deliver an urgent environmental message about water pollution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "龍王被迫遷",
+   "why_it_won": "Cleverly uses traditional fortune-telling format to deliver a modern environmental message, making it culturally resonant and impactful."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustration of the dragon king and sea creatures personifies the urgent message about water pollution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses fortune-telling format to critique pollution with cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "海港第一簽 龍王被迫遷",
+   "why_it_won": "Clever visual pun using traditional fortune slip to critique pollution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses traditional fortune slip to warn of pollution."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of traditional elements to convey a modern message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "Innovative use of color and form to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique design and cultural representation."
+  }
+ }
+}

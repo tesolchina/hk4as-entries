@@ -1,0 +1,134 @@
+{
+ "id": "45",
+ "year": 1991,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "Alan Chan Design Co ",
+ "advertiser": "Alan Chan Creation Ltd, Tin Magic Ltd ",
+ "title": "Alan Chan Creations Wrapping Paper",
+ "md5": "d85b38507abcef323c07b0099f63a999",
+ "px": 1413,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/044.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:54:24",
+ "A": {
+  "px_w": 1413,
+  "px_h": 2991,
+  "aspect": 0.472,
+  "white_share": 0.238,
+  "dark_share": 0.173,
+  "saturation": 0.39,
+  "edge_density": 0.137,
+  "text_area": 0.497,
+  "h_seams": 5,
+  "v_seams": 5,
+  "dominant": "#9F816C"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 1,
+  "ocr_zh": 1,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0116,
+  "median_h": 0.0116,
+  "type_ratio": 1.0,
+  "text_coverage": 0.0,
+  "ocr_text": "黃",
+  "blocks": [
+   {
+    "t": "黃",
+    "h": 0.011627908696465239,
+    "x": 0.8123076901508848,
+    "y": 0.6322674411168836,
+    "w": 0.030769234836691695
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The intricate patterns and textures create visually rich and engaging designs, showcasing artistic skill and attention to detail."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Visually engaging patterns, showcasing intricate design and texture, creating a strong aesthetic appeal."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "repeat",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The repeated patterns create a visually engaging and harmonious composition, showcasing a variety of textures and designs."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Masterful pattern repetition creates hypnotic visual rhythm and texture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Masterful pattern design using cultural motifs with strong visual rhythm."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "repeat",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Masterful repetition creates rhythm and visual harmony across panels."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique patterns showcasing cultural heritage."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Innovative use of patterns and textures."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique patterns and textures create visual interest."
+  }
+ }
+}

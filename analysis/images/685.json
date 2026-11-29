@@ -1,0 +1,211 @@
+{
+ "id": "685",
+ "year": 1996,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "DMB&B",
+ "advertiser": "Oriental Press Group ",
+ "title": "Break Up",
+ "md5": "9a0da4744abb98900ac3a6cd70fe0fe1",
+ "px": 1107,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/120.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:37:34",
+ "A": {
+  "px_w": 1107,
+  "px_h": 1638,
+  "aspect": 0.676,
+  "white_share": 0.956,
+  "dark_share": 0.002,
+  "saturation": 0.004,
+  "edge_density": 0.05,
+  "text_area": 0.181,
+  "h_seams": 28,
+  "v_seams": 14,
+  "dominant": "#FAFAF9"
+ },
+ "B": {
+  "ocr_blocks": 19,
+  "ocr_chars": 192,
+  "ocr_zh": 106,
+  "ocr_latin": 62,
+  "zh_share": 0.631,
+  "headline_h": 0.0375,
+  "median_h": 0.0191,
+  "type_ratio": 1.96,
+  "text_coverage": 0.108,
+  "ocr_text": "（深情音樂背景） FVO：黃主任， 當初我追隨你、傾慕你， 但漸漸， 我發覺大家根本唔夾⋯ 我勤奮上進， 你吞泡卸鑊！ 分手啦， 我辭職喇⋯ 假如有一日， 我哋係路上遇到， 唔好同我點頭， 我唔識你㗎！ 你嘅秘書。Christine上 MVO：搵更好嘅事業前景， 星期一、星期五， 睇隨東方日報 Eastern Express附送嘅東方 Super Job 啦。 搵Super Job，睇東方 Super Job。 L署 SUPER JOB",
+  "blocks": [
+   {
+    "t": "L署 SUPER JOB",
+    "h": 0.03747274780273435,
+    "x": 0.6931233602883883,
+    "y": 0.06041386938387361,
+    "w": 0.2135215398122573
+   },
+   {
+    "t": "我唔識你㗎！",
+    "h": 0.022800503730774024,
+    "x": 0.20847908832919626,
+    "y": 0.43554742320473583,
+    "w": 0.1894934389012805
+   },
+   {
+    "t": "你吞泡卸鑊！",
+    "h": 0.022176887512207033,
+    "x": 0.2107058507578573,
+    "y": 0.648068533000697,
+    "w": 0.18934098644369451
+   },
+   {
+    "t": "睇隨東方日報 Eastern Express附送嘅東方 Super Job 啦。",
+    "h": 0.02180232620239253,
+    "x": 0.20860215921166161,
+    "y": 0.25581395318120714,
+    "w": 0.7462365415674695
+   },
+   {
+    "t": "搵Super Job，睇東方 Super Job。",
+    "h": 0.02056976699829094,
+    "x": 0.2064516108793363,
+    "y": 0.22093023296774916,
+    "w": 0.4623655962520803
+   },
+   {
+    "t": "MVO：搵更好嘅事業前景，",
+    "h": 0.020558138847351026,
+    "x": 0.09677419421979493,
+    "y": 0.32994186078993926,
+    "w": 0.4043010734242095
+   },
+   {
+    "t": "你嘅秘書。Christine上",
+    "h": 0.020511628150939987,
+    "x": 0.20860214598848636,
+    "y": 0.400999999608214,
+    "w": 0.3161290411413068
+   },
+   {
+    "t": "分手啦，",
+    "h": 0.020348836898803624,
+    "x": 0.20860215170055324,
+    "y": 0.6148255815990478,
+    "w": 0.12688171793017866
+   },
+   {
+    "t": "但漸漸，",
+    "h": 0.019116279602050756,
+    "x": 0.21075269112344913,
+    "y": 0.7584999998381845,
+    "w": 0.12473117670363931
+   },
+   {
+    "t": "我發覺大家根本唔夾⋯",
+    "h": 0.019116279602050756,
+    "x": 0.21075269181269687,
+    "y": 0.7223837206047128,
+    "w": 0.33333332580927566
+   },
+   {
+    "t": "我哋係路上遇到，",
+    "h": 0.019116279602050756,
+    "x": 0.20860214932406557,
+    "y": 0.5084999998097479,
+    "w": 0.25806451831343613
+   },
+   {
+    "t": "唔好同我點頭，",
+    "h": 0.019116279602050756,
+    "x": 0.20860215369082863,
+    "y": 0.4723837206082915,
+    "w": 0.22580644505969166
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a breakup letter format to advertise job listings, creating an engaging and relatable narrative."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a breakup letter format to promote job searching, creating an engaging and relatable narrative."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a breakup letter to ironically promote job searching, creating a memorable and relatable scenario."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional breakup letter masquerades as job ad, clever wordplay wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Emotional breakup letter masquerades as job ad; clever wordplay wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever breakup letter format promotes job ads with emotional irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative storytelling through engaging text."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Super Job: Your Career Awaits",
+   "why_it_won": "Effective communication of job opportunities."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative presentation of job opportunities."
+  }
+ }
+}

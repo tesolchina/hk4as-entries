@@ -1,0 +1,155 @@
+{
+ "id": "3745",
+ "year": 2019,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "Cheil Worldwide Hong Kong",
+ "advertiser": "Penguin Random House North Asia",
+ "title": "Alice",
+ "md5": "1a4c32b801639ae77837463840feab14",
+ "px": 2121,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/G-92-0014_1__Alice.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:40:00",
+ "A": {
+  "px_w": 2121,
+  "px_h": 3000,
+  "aspect": 0.707,
+  "white_share": 0.152,
+  "dark_share": 0.013,
+  "saturation": 0.362,
+  "edge_density": 0.291,
+  "text_area": 0.844,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#A48270"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 31,
+  "ocr_zh": 0,
+  "ocr_latin": 30,
+  "zh_share": 0.0,
+  "headline_h": 0.0292,
+  "median_h": 0.0198,
+  "type_ratio": 1.47,
+  "text_coverage": 0.006,
+  "ocr_text": "AUICE'S ADVEN TURES A WONDER BND Tose",
+  "blocks": [
+   {
+    "t": "A WONDER BND",
+    "h": 0.029237476348876967,
+    "x": 0.44471039375413013,
+    "y": 0.35224731738389026,
+    "w": 0.10228669205215268
+   },
+   {
+    "t": "ADVEN TURES",
+    "h": 0.021986392974853497,
+    "x": 0.4598923070872135,
+    "y": 0.37786254722222945,
+    "w": 0.08434009462117475
+   },
+   {
+    "t": "Tose",
+    "h": 0.01766666666666672,
+    "x": 0.7268993848000189,
+    "y": 0.08566666666415901,
+    "w": 0.039014372254856156
+   },
+   {
+    "t": "AUICE'S",
+    "h": 0.015520127614339185,
+    "x": 0.47364139981940256,
+    "y": 0.3964530606175384,
+    "w": 0.0550293738161135
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Beautifully illustrated, it captures the essence of losing oneself in a book through a classic story."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Lose yourself in a book",
+   "why_it_won": "Visually rich and imaginative, it perfectly captures the essence of escapism through reading."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Richly detailed illustration captures the whimsical essence of Alice in Wonderland, inviting viewers into its magical world."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Rich fantasy world invites readers into timeless literary escape."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Lose Yourself in a Book",
+   "why_it_won": "Richly detailed fantasy world invites escape through reading."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Richly detailed fantasy world invites readers into wonder."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Captivating visual storytelling that invites exploration."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Lose Yourself in a Book",
+   "why_it_won": "Captivating illustration that evokes imagination and nostalgia."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captivating representation of a classic story."
+  }
+ }
+}

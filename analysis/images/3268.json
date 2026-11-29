@@ -1,0 +1,148 @@
+{
+ "id": "3268",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "International Fund For Animal Welfare",
+ "title": "Tiger Penis",
+ "md5": "0c1715b467085d39c2606a1fa5301935",
+ "px": 629,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/011.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:52:45",
+ "A": {
+  "px_w": 629,
+  "px_h": 490,
+  "aspect": 1.284,
+  "white_share": 0.815,
+  "dark_share": 0.007,
+  "saturation": 0.067,
+  "edge_density": 0.092,
+  "text_area": 0.33,
+  "h_seams": 13,
+  "v_seams": 0,
+  "dominant": "#F1F1E6"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 93,
+  "ocr_zh": 0,
+  "ocr_latin": 87,
+  "zh_share": 0.0,
+  "headline_h": 0.0323,
+  "median_h": 0.0135,
+  "type_ratio": 2.4,
+  "text_coverage": 0.031,
+  "ocr_text": "Two ancient ways to improve your sex life. The trouble is, one will be out of stock in 5 years. ss ndo.5s fchdmssco",
+  "blocks": [
+   {
+    "t": "Two ancient ways to improve your sex life. The trouble is, one will be out of stock in 5 years.",
+    "h": 0.032325463056258275,
+    "x": 0.036295621978653686,
+    "y": 0.9104776131294101,
+    "w": 0.9244996948242188
+   },
+   {
+    "t": "fchdmssco",
+    "h": 0.013478818998716391,
+    "x": 0.7354651166981466,
+    "y": 0.05006418474970187,
+    "w": 0.0639534873962403
+   },
+   {
+    "t": "ss ndo.5s",
+    "h": 0.011194029576665154,
+    "x": 0.7340116299354492,
+    "y": 0.08582089584599573,
+    "w": 0.062499996185302775
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a provocative headline to highlight the urgent issue of tiger extinction due to traditional medicine practices."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Two ancient ways to improve your sex life. The trouble is, one will be out of stock in 5 years.",
+   "why_it_won": "The ad uses a stark visual contrast and a provocative headline to highlight the urgency of animal conservation."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses a stark contrast between herbal and tiger-based remedies to highlight the urgency of tiger extinction, effectively conveying its message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun exposes wildlife trade with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Two ancient ways to improve your sex life. The trouble is, one will be out of stock in 5 years.",
+   "why_it_won": "Sharp visual pun exposes wildlife trade hypocrisy with dark humor and clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun highlights extinction risk from traditional medicine demand."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Two ancient ways to improve your sex life.",
+   "why_it_won": "Clever use of humor and visual contrast."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of humor to convey a message."
+  }
+ }
+}

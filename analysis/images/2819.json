@@ -1,0 +1,211 @@
+{
+ "id": "2819",
+ "year": 2012,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Leo Burnett Hong Kong",
+ "advertiser": "WWF",
+ "title": "Blackout",
+ "md5": "4f3515933abc145e0eac2d97ad24cb6c",
+ "px": 936,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/A-2-0078.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:19:58",
+ "A": {
+  "px_w": 936,
+  "px_h": 520,
+  "aspect": 1.8,
+  "white_share": 0.001,
+  "dark_share": 0.917,
+  "saturation": 0.115,
+  "edge_density": 0.047,
+  "text_area": 0.153,
+  "h_seams": 6,
+  "v_seams": 9,
+  "dominant": "#0B0908"
+ },
+ "B": {
+  "ocr_blocks": 19,
+  "ocr_chars": 714,
+  "ocr_zh": 0,
+  "ocr_latin": 682,
+  "zh_share": 0.0,
+  "headline_h": 0.1205,
+  "median_h": 0.0264,
+  "type_ratio": 4.57,
+  "text_coverage": 0.212,
+  "ocr_text": "50+ FAETH HDUR WWF WWF EARTH HOUR BLACKOUT Insight, Strategy and the Idea Earth Hour began in Sydney, 2007. What started as one city taking a stand caught the attention of the worid. In 2008, Earth Hour wentglobal. This year, we went beyond.On top of switching off lights in the real world， Earth Hours is venturing into the virtual worid， Creative Execution WWF, together with corporations, universities, other non-profit organizations, bloggers and intluencers, blacked outtheir own websites and showed their support for Earth Hour, Individuais are also encouraged to black out their own websites and blogs by simply copying and pasting the script from Earth Hour's event page. Results and Effectiveness By making it easier than ever to support Earth Hour in a new channel， participants of Earth Hour skyrocketed as compared to the previous years.",
+  "blocks": [
+   {
+    "t": "BLACKOUT",
+    "h": 0.12050359712230208,
+    "x": 0.5334302370890411,
+    "y": 0.5584532373101216,
+    "w": 0.4171511535644531
+   },
+   {
+    "t": "50+",
+    "h": 0.0678851175651276,
+    "x": 0.5377906972001694,
+    "y": 0.7859007833752132,
+    "w": 0.07848837280273435
+   },
+   {
+    "t": "WWF EARTH HOUR",
+    "h": 0.06572027000591907,
+    "x": 0.5392441852578457,
+    "y": 0.6888489195869503,
+    "w": 0.4069767456054687
+   },
+   {
+    "t": "Insight, Strategy and the Idea",
+    "h": 0.037313433859845646,
+    "x": 0.5374999998521506,
+    "y": 0.5223880592496631,
+    "w": 0.17500000000000004
+   },
+   {
+    "t": "participants of Earth Hour skyrocketed as compared to the previous years.",
+    "h": 0.032510832916918475,
+    "x": 0.5377177969046516,
+    "y": 0.0937275840140741,
+    "w": 0.4289270629882812
+   },
+   {
+    "t": "This year, we went beyond.On top of switching off lights in the real world，",
+    "h": 0.028948380792741313,
+    "x": 0.5377906951169956,
+    "y": 0.4253597128263732,
+    "w": 0.4244186096191406
+   },
+   {
+    "t": "Earth Hours is venturing into the virtual worid，",
+    "h": 0.028886554910124596,
+    "x": 0.5377153306626608,
+    "y": 0.39940234414495723,
+    "w": 0.2661475830078125
+   },
+   {
+    "t": "Earth Hour began in Sydney, 2007. What started as one city taking a",
+    "h": 0.02853335407998059,
+    "x": 0.5377419767317967,
+    "y": 0.4806641055245606,
+    "w": 0.39399343872070314
+   },
+   {
+    "t": "By making it easier than ever to support Earth Hour in a new channel，",
+    "h": 0.026436031293525897,
+    "x": 0.537790701117231,
+    "y": 0.12500000032263714,
+    "w": 0.40261627197265626
+   },
+   {
+    "t": "WWF, together with corporations, universities, other non-profit",
+    "h": 0.026389071409650855,
+    "x": 0.5377906993754263,
+    "y": 0.31564748239816687,
+    "w": 0.35755813598632813
+   },
+   {
+    "t": "to black out their own websites and blogs by simply copying and pasting",
+    "h": 0.02638437593583587,
+    "x": 0.5363372110013054,
+    "y": 0.23471223009066555,
+    "w": 0.42005813598632813
+   },
+   {
+    "t": "organizations, bloggers and intluencers, blacked outtheir own websites",
+    "h": 0.026358547828180368,
+    "x": 0.5377907022192709,
+    "y": 0.289568345405526,
+    "w": 0.4171511535644532
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective visual representation of Earth Hour's impact, combining real-world imagery with a clear call to action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "WWF EARTH HOUR BLACKOUT",
+   "why_it_won": "Effectively uses visual contrast to highlight the campaign's core message of 'blackout' for Earth Hour."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The image effectively uses contrast to highlight the 'blackout' theme, visually reinforcing the campaign's message of energy conservation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual contrast drives global environmental action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "WWF EARTH HOUR BLACKOUT",
+   "why_it_won": "Powerful visual contrast + clear call to action for global environmental movement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for global environmental action through darkness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative approach to raising awareness for Earth Hour."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "WWF EARTH HOUR BLACKOUT",
+   "why_it_won": "Effective visual representation of the blackout theme."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the importance of Earth Hour through visual impact."
+  }
+ }
+}

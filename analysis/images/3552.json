@@ -1,0 +1,141 @@
+{
+ "id": "3552",
+ "year": 2017,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Cheil Worldwide, Hong Kong",
+ "advertiser": "JBL (iTect Ltd)",
+ "title": "BLOCK OUT THE CHAOS: WIFE & DAUGHTER",
+ "md5": "b99d34af5abb188fbde330f8a11e00e0",
+ "px": 3260,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2017/A-5-0276_1__BlockOutTheChaos_Wife&Daughter_3mb.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:33:08",
+ "A": {
+  "px_w": 3260,
+  "px_h": 2337,
+  "aspect": 1.395,
+  "white_share": 0.002,
+  "dark_share": 0.218,
+  "saturation": 0.403,
+  "edge_density": 0.031,
+  "text_area": 0.088,
+  "h_seams": 9,
+  "v_seams": 13,
+  "dominant": "#705F5E"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 29,
+  "ocr_zh": 0,
+  "ocr_latin": 28,
+  "zh_share": 0.0,
+  "headline_h": 0.079,
+  "median_h": 0.0457,
+  "type_ratio": 1.73,
+  "text_coverage": 0.01,
+  "ocr_text": "JBL NOISE-CANCELLING HEADPHONES",
+  "blocks": [
+   {
+    "t": "JBL",
+    "h": 0.07904317707358721,
+    "x": 0.4491731539653498,
+    "y": 0.03897287507614666,
+    "w": 0.10188557443443252
+   },
+   {
+    "t": "NOISE-CANCELLING HEADPHONES",
+    "h": 0.012403763900769915,
+    "x": 0.4345930227469174,
+    "y": 0.02822925574300661,
+    "w": 0.13081395435918325
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly illustrates the benefit of noise-cancelling headphones by exaggerating external noise and internal peace."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "JBL NOISE-CANCELLING HEADPHONES",
+   "why_it_won": "Cleverly visualizes the benefit of noise-cancelling headphones through exaggerated, humorous imagery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Exaggerated visual pun effectively communicates the product's benefit of noise cancellation with humor and clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Exaggerated chaos vs calm hero visually sells noise cancellation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "JBL NOISE-CANCELLING HEADPHONES",
+   "why_it_won": "Visual hyperbole perfectly sells noise cancellation with comic absurdity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Exaggerated chaos highlights headphones' noise cancellation power."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of noise-cancelling headphones."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Noise-Cancelling Headphones",
+   "why_it_won": "Creative depiction of noise cancellation benefits"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of noise-cancelling headphones."
+  }
+ }
+}

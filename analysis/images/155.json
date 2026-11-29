@@ -1,0 +1,156 @@
+{
+ "id": "155",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Bozell Limited",
+ "advertiser": "Agency Public Service",
+ "title": "15 Minutes",
+ "md5": "37722eec626a0f2b3c59c14a6b7138eb",
+ "px": 1299,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/025.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:00:01",
+ "A": {
+  "px_w": 1299,
+  "px_h": 1849,
+  "aspect": 0.703,
+  "white_share": 0.374,
+  "dark_share": 0.086,
+  "saturation": 0.026,
+  "edge_density": 0.071,
+  "text_area": 0.274,
+  "h_seams": 11,
+  "v_seams": 0,
+  "dominant": "#A1A0A0"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 77,
+  "ocr_zh": 0,
+  "ocr_latin": 70,
+  "zh_share": 0.0,
+  "headline_h": 0.1259,
+  "median_h": 0.116,
+  "type_ratio": 1.09,
+  "text_coverage": 0.462,
+  "ocr_text": "1 mnutes to eat tne mea. 100 years to uigest the box. POLLUTION COMES IN ALL SORTS OF PACKAGES.",
+  "blocks": [
+   {
+    "t": "100 years to",
+    "h": 0.12586971664428703,
+    "x": 0.08726522831020461,
+    "y": 0.19603304229478025,
+    "w": 0.8645722781272227
+   },
+   {
+    "t": "uigest the box.",
+    "h": 0.12167167663574219,
+    "x": 0.012098685322037941,
+    "y": 0.07781737071899175,
+    "w": 0.9843645814811522
+   },
+   {
+    "t": "eat tne mea.",
+    "h": 0.1159901809692383,
+    "x": 0.06980970418512704,
+    "y": 0.7442670523404713,
+    "w": 0.8791531688966928
+   },
+   {
+    "t": "1 mnutes to",
+    "h": 0.10852086257934568,
+    "x": 0.05137348331805714,
+    "y": 0.8723384078679117,
+    "w": 0.919980305526538
+   },
+   {
+    "t": "POLLUTION COMES IN ALL SORTS OF PACKAGES.",
+    "h": 0.03949999999999998,
+    "x": 0.10537190595077421,
+    "y": 0.027499999306241807,
+    "w": 0.7995867668141003
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful contrast between quick consumption and long-term environmental impact, using a common object."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "15 minutes to eat the meal. 100 years to digest the box.",
+   "why_it_won": "Clear, impactful visual and text combination highlighting environmental waste from convenience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The stark contrast between quick consumption and long-term pollution is powerfully conveyed, making the environmental message clear and impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "15 minutes to eat the meal.",
+   "why_it_won": "Shocking time contrast exposes plastic waste urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Contrasts meal time vs. box decay to highlight pollution."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message on pollution and waste."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "15 minutes to eat the meal.",
+   "why_it_won": "Powerful message about pollution and waste."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the irony of fast consumption versus slow degradation."
+  }
+ }
+}

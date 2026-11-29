@@ -1,0 +1,134 @@
+{
+ "id": "3275",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Peninsula Group",
+ "title": "Island",
+ "md5": "11f0aff26e74028ec38f83049f97d0c7",
+ "px": 935,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/014.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:53:04",
+ "A": {
+  "px_w": 935,
+  "px_h": 1319,
+  "aspect": 0.709,
+  "white_share": 0.982,
+  "dark_share": 0.0,
+  "saturation": 0.012,
+  "edge_density": 0.0,
+  "text_area": 0.0,
+  "h_seams": 61,
+  "v_seams": 43,
+  "dominant": "#FDFCFA"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 5,
+  "ocr_zh": 0,
+  "ocr_latin": 5,
+  "zh_share": 0.0,
+  "headline_h": 0.009,
+  "median_h": 0.009,
+  "type_ratio": 1.0,
+  "text_coverage": 0.0,
+  "ocr_text": "FEELS",
+  "blocks": [
+   {
+    "t": "FEELS",
+    "h": 0.008999999999999897,
+    "x": 0.5102459018775956,
+    "y": 0.4955000001453489,
+    "w": 0.03278688449617506
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist design evokes exclusivity and luxury, effectively positioning the hotel as an escape within a bustling city."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "THERE ARE STILL SOME PLACES WHERE MANHATTAN ACTUALLY FEELS LIKE AN ISLAND.",
+   "why_it_won": "Minimalist design effectively conveys exclusivity and luxury, relying on evocative text to create a strong brand image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design and aspirational copy create a sense of exclusivity and luxury, effectively promoting the brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist luxury messaging with poetic contrast"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "There are still some places where Manhattan actually feels like an island.",
+   "why_it_won": "Minimalist elegance; lets negative space and typography imply luxury and exclusivity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist elegance conveys exclusivity through restraint and space."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design highlights the essence of tranquility."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "There are still some places where",
+   "why_it_won": "Subtle elegance and minimalism convey luxury."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design evokes contemplation."
+  }
+ }
+}

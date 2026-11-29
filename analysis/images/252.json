@@ -1,0 +1,126 @@
+{
+ "id": "252",
+ "year": 1992,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Children's Cancer Foundation",
+ "title": "Teddy Bear",
+ "md5": "8279fb074d04be97bca53e86335cb8f7",
+ "px": 1837,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/131.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:06:52",
+ "A": {
+  "px_w": 1837,
+  "px_h": 1474,
+  "aspect": 1.246,
+  "white_share": 0.25,
+  "dark_share": 0.215,
+  "saturation": 0.195,
+  "edge_density": 0.037,
+  "text_area": 0.11,
+  "h_seams": 7,
+  "v_seams": 4,
+  "dominant": "#8E8787"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes empathy and concern through intimate, documentary-style shots of a child in a hospital setting."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The series of images effectively conveys a sense of vulnerability and medical context without explicit text."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The images tell a story of illness and recovery, evoking empathy and hope through simple, relatable scenes."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Quiet hospital moments evoke empathy without words."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Quiet hospital moments evoke vulnerability and care without words."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Quiet hospital moments evoke vulnerability and care through subtle, human details."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful depiction of vulnerability and care in a hospital setting."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Hope in the Face of Adversity",
+   "why_it_won": "Powerful portrayal of vulnerability and resilience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the stark reality of illness and vulnerability."
+  }
+ }
+}

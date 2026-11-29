@@ -1,0 +1,211 @@
+{
+ "id": "1016",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Vitasoy ",
+ "title": "Conversation",
+ "md5": "1ee088f8607d9a20f2f59d65c240f3e6",
+ "px": 896,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/062.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:00:38",
+ "A": {
+  "px_w": 896,
+  "px_h": 1504,
+  "aspect": 0.596,
+  "white_share": 0.561,
+  "dark_share": 0.094,
+  "saturation": 0.105,
+  "edge_density": 0.075,
+  "text_area": 0.284,
+  "h_seams": 13,
+  "v_seams": 0,
+  "dominant": "#C0B9BA"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 140,
+  "ocr_zh": 100,
+  "ocr_latin": 10,
+  "zh_share": 0.909,
+  "headline_h": 0.0363,
+  "median_h": 0.0181,
+  "type_ratio": 2.0,
+  "text_coverage": 0.065,
+  "ocr_text": "維他す。 補習 室 2學生甲：好唔好剪短啲頭髮呢？ 學生乙：唔好，長頭髮啱你啲。 搭訕 3｜學生丙：喂，電髮仲好啦！ FVO：各位，搭嗲⋯呀唔係，搭訕呢種 行為係好唔受歡迎㗎。 4｜其買，你可以選擇搭車、搭船、搭棚 或者搭枱， 始終有益 维他事。 5 6|但係就緊記唔好搭訕嘞。 Tagline：始終有益 維他奶",
+  "blocks": [
+   {
+    "t": "搭訕",
+    "h": 0.03633720779418936,
+    "x": 0.06585365600275411,
+    "y": 0.6002906985496108,
+    "w": 0.11951219955546744
+   },
+   {
+    "t": "補習",
+    "h": 0.024013702392578162,
+    "x": 0.1206225674900587,
+    "y": 0.8753958723448313,
+    "w": 0.08328746309216392
+   },
+   {
+    "t": "室",
+    "h": 0.023255813598632713,
+    "x": 0.20243902382337997,
+    "y": 0.8764534887433193,
+    "w": 0.029268293572752263
+   },
+   {
+    "t": "始終有益",
+    "h": 0.022881271362304667,
+    "x": 0.5777844948514411,
+    "y": 0.247235625755599,
+    "w": 0.1567070340150154
+   },
+   {
+    "t": "维他事。",
+    "h": 0.022430830001830993,
+    "x": 0.7751111245442633,
+    "y": 0.24903939693345367,
+    "w": 0.12865751381688473
+   },
+   {
+    "t": "維他す。",
+    "h": 0.022154157638549776,
+    "x": 0.0798668603528475,
+    "y": 0.8994912283558032,
+    "w": 0.12832045075077342
+   },
+   {
+    "t": "Tagline：始終有益 維他奶",
+    "h": 0.02154090213775639,
+    "x": 0.5337601543101321,
+    "y": 0.035826643801803115,
+    "w": 0.2983277340063313
+   },
+   {
+    "t": "6|但係就緊記唔好搭訕嘞。",
+    "h": 0.01889534950256344,
+    "x": 0.490243896815005,
+    "y": 0.08284883690441247,
+    "w": 0.3146341567071492
+   },
+   {
+    "t": "或者搭枱，",
+    "h": 0.017359584808349537,
+    "x": 0.5363324738174354,
+    "y": 0.39611671924418423,
+    "w": 0.1175789545046404
+   },
+   {
+    "t": "FVO：各位，搭嗲⋯呀唔係，搭訕呢種",
+    "h": 0.016197674274444518,
+    "x": 0.05365854044897515,
+    "y": 0.3968023258632607,
+    "w": 0.4146341413459521
+   },
+   {
+    "t": "2學生甲：好唔好剪短啲頭髮呢？",
+    "h": 0.016186046123504605,
+    "x": 0.49268292252437346,
+    "y": 0.7558139536155787,
+    "w": 0.3804878132455301
+   },
+   {
+    "t": "4｜其買，你可以選擇搭車、搭船、搭棚",
+    "h": 0.016093022823333802,
+    "x": 0.49268292571486677,
+    "y": 0.4185000003153435,
+    "w": 0.4341463434616191
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of a relatable school setting and dialogue to subtly promote the product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "但係就緊記唔好搭訕嘞。",
+   "why_it_won": "The ad uses a relatable school setting and dialogue to subtly introduce the product, creating a memorable connection."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a relatable school setting and common social interactions to deliver a clear, memorable message about the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay ties youth slang to brand benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "始終有益 維他奶",
+   "why_it_won": "Clever wordplay ties youth slang to brand benefit with nostalgic visuals."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay links school life to product benefit with humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative portrayal of school life and humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "好嘢！長頭髮嘅你",
+   "why_it_won": "Engaging portrayal of school life and humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures everyday moments with a nostalgic feel."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "1591",
+ "year": 2006,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Beijing",
+ "advertiser": "Beijing Li-Ning Sports Goods Co Ltd",
+ "title": "Shadow Puppet",
+ "md5": "4a123f394b0d7b6bee5e3716fba237c0",
+ "px": 369,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/036.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:44:51",
+ "A": {
+  "px_w": 369,
+  "px_h": 864,
+  "aspect": 0.427,
+  "white_share": 0.108,
+  "dark_share": 0.0,
+  "saturation": 0.315,
+  "edge_density": 0.01,
+  "text_area": 0.022,
+  "h_seams": 50,
+  "v_seams": 20,
+  "dominant": "#F3E7AA"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Dynamic illustration captures the essence of basketball, implying movement and energy effectively."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Dynamic illustration effectively conveys motion and energy, capturing the essence of basketball in a visually engaging way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 2,
+   "why_it_won": "The sequential panels effectively convey movement and action in a dynamic, engaging way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic motion storytelling through sequential exaggeration wins hearts."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "一起跳得更高",
+   "why_it_won": "Dynamic motion and brand synergy elevate simple play into aspiration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic motion and brand synergy in minimalist basketball action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of basketball dynamics."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Shooting for the Stars",
+   "why_it_won": "Creative use of exaggeration in sports illustration."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of basketball dynamics."
+  }
+ }
+}

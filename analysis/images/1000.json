@@ -1,0 +1,155 @@
+{
+ "id": "1000",
+ "year": 2000,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Kowloon Motor Bus ",
+ "title": "Pillow",
+ "md5": "edb40ab339ea9982d4a36124d35b27f2",
+ "px": 701,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/049.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:59:32",
+ "A": {
+  "px_w": 701,
+  "px_h": 1511,
+  "aspect": 0.464,
+  "white_share": 0.194,
+  "dark_share": 0.01,
+  "saturation": 0.263,
+  "edge_density": 0.122,
+  "text_area": 0.358,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#B1968C"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 96,
+  "ocr_zh": 0,
+  "ocr_latin": 95,
+  "zh_share": 0.0,
+  "headline_h": 0.0162,
+  "median_h": 0.0146,
+  "type_ratio": 1.11,
+  "text_coverage": 0.019,
+  "ocr_text": "By the time you corp lete this mind trijp Youll be reldxed inside out. Atfer all transportation is about relaxation",
+  "blocks": [
+   {
+    "t": "By the time you corp lete this mind trijp",
+    "h": 0.016197674274444518,
+    "x": 0.05642634029477893,
+    "y": 0.9620000002220331,
+    "w": 0.44200624268630456
+   },
+   {
+    "t": "Youll be reldxed inside out.",
+    "h": 0.014662790775299084,
+    "x": 0.0532915418338651,
+    "y": 0.6364999998204551,
+    "w": 0.32288400058088634
+   },
+   {
+    "t": "Atfer all transportation is",
+    "h": 0.01462790679931636,
+    "x": 0.05329152987665005,
+    "y": 0.30950000007622536,
+    "w": 0.2978056545915275
+   },
+   {
+    "t": "about relaxation",
+    "h": 0.013093023300170925,
+    "x": 0.053291532768721735,
+    "y": 0.2964999998783939,
+    "w": 0.20062696522679824
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a pillow transforming into a book to symbolize a relaxing journey, linking travel with mental escape."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "By the time you complete this mind trip.",
+   "why_it_won": "Cleverly uses a pillow transforming into a book to symbolize relaxation and mental escape during travel."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun of a pillow opening to reveal a book, suggesting relaxation and escape through reading."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever transformation of pillow into chair implies comfort in transit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun transforms pillow into seat, selling relaxation as travel's true purpose."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly transforms pillow into chair, merging comfort with travel."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey relaxation and transportation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "You'll be relaxed inside out.",
+   "why_it_won": "Clever use of imagery to convey relaxation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of a pillow to convey relaxation."
+  }
+ }
+}

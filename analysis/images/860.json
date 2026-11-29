@@ -1,0 +1,155 @@
+{
+ "id": "860",
+ "year": 1998,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Bozell Limited",
+ "advertiser": "Mazda ",
+ "title": "Folds",
+ "md5": "5f2ed9711a68d35d4e81a8b2efe05c0e",
+ "px": 1727,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/053.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:47:34",
+ "A": {
+  "px_w": 1727,
+  "px_h": 1198,
+  "aspect": 1.442,
+  "white_share": 0.081,
+  "dark_share": 0.484,
+  "saturation": 0.197,
+  "edge_density": 0.069,
+  "text_area": 0.236,
+  "h_seams": 10,
+  "v_seams": 2,
+  "dominant": "#484545"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 104,
+  "ocr_zh": 78,
+  "ocr_latin": 12,
+  "zh_share": 0.867,
+  "headline_h": 0.039,
+  "median_h": 0.0126,
+  "type_ratio": 3.11,
+  "text_coverage": 0.015,
+  "ocr_text": "這個設計，絕非紙上談兵。 98 Mazda 626，率先採用家設計之MAIDAS卸力服街系统、 続終搜幫力禁瞬費吸收及分散、將攢害誠至最低：配合三相H形康柱之 獨特保護矯構及阳安全氣袋，讓你整受：上也可以是安全的地方。",
+  "blocks": [
+   {
+    "t": "這個設計，絕非紙上談兵。",
+    "h": 0.039026018521971295,
+    "x": 0.03031569806699673,
+    "y": 0.9056416159347755,
+    "w": 0.21268202209472659
+   },
+   {
+    "t": "獨特保護矯構及阳安全氣袋，讓你整受：上也可以是安全的地方。",
+    "h": 0.012576417208404855,
+    "x": 0.03052325574722515,
+    "y": 0.8577405858056377,
+    "w": 0.18750000000000003
+   },
+   {
+    "t": "98 Mazda 626，率先採用家設計之MAIDAS卸力服街系统、",
+    "h": 0.012552301203483163,
+    "x": 0.030523259470565847,
+    "y": 0.893305439362123,
+    "w": 0.17587208557128908
+   },
+   {
+    "t": "続終搜幫力禁瞬費吸收及分散、將攢害誠至最低：配合三相H形康柱之",
+    "h": 0.012552301203483052,
+    "x": 0.02906976817140294,
+    "y": 0.8765690377051921,
+    "w": 0.19476744079589842
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a physical fold to represent the car's safety features, making a complex concept tangible and engaging."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "這個設計,絕非紙上談兵。",
+   "why_it_won": "The ad effectively highlights the car's safety features through a clear visual and informative text."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The image effectively showcases the car's design and features, with a clear layout and informative text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Folded paper mimics crash impact, proving safety beyond specs."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "這個設計, 絕非紙上談兵。",
+   "why_it_won": "Tactile fold reveals car’s safety; headline and form unite to prove real-world strength."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative fold reveals car’s safety design, blending form and function cleverly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative design showcasing the car's elegance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "This design is definitely not paper thin.",
+   "why_it_won": "Innovative presentation of the car's design."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative design showcasing the car's features."
+  }
+ }
+}

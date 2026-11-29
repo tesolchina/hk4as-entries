@@ -1,0 +1,126 @@
+{
+ "id": "2953",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Publicis Worldwide Hong Kong",
+ "advertiser": "Western Union",
+ "title": "HK to Philippines",
+ "md5": "3bb72436bded952e3600088f5a6f4119",
+ "px": 2667,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/A-12-1193.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:48:18",
+ "A": {
+  "px_w": 2667,
+  "px_h": 2000,
+  "aspect": 1.333,
+  "white_share": 0.744,
+  "dark_share": 0.021,
+  "saturation": 0.04,
+  "edge_density": 0.052,
+  "text_area": 0.161,
+  "h_seams": 14,
+  "v_seams": 10,
+  "dominant": "#E7E4E3"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses magazine pages to simulate money transfer, connecting sender and receiver visually and emotionally."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "The fastest way to send money worldwide",
+   "why_it_won": "Clever use of magazine format to demonstrate the speed and ease of money transfer, creating an interactive experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of magazine pages to simulate a money transfer, directly engaging the viewer with the product's benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever page-turning banknote illusion bridges sender and receiver emotionally."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "The fastest way to send money worldwide",
+   "why_it_won": "Clever page-turn reveal turns ad into emotional money transfer experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever page-turn reveals banknote transfer, symbolizing fast, personal remittance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective visual storytelling of money transfer."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The fastest way to send money worldwide",
+   "why_it_won": "Effective visual storytelling of the service's purpose"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of sending money across borders."
+  }
+ }
+}

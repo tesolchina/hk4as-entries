@@ -1,0 +1,141 @@
+{
+ "id": "678",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership ",
+ "advertiser": "Hang Seng Bank ",
+ "title": "Nature",
+ "md5": "cc5673f6750938ab27a2cc43d2475842",
+ "px": 528,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/111.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:36:58",
+ "A": {
+  "px_w": 528,
+  "px_h": 2213,
+  "aspect": 0.239,
+  "white_share": 0.157,
+  "dark_share": 0.103,
+  "saturation": 0.243,
+  "edge_density": 0.161,
+  "text_area": 0.508,
+  "h_seams": 7,
+  "v_seams": 2,
+  "dominant": "#7A7E7D"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 20,
+  "ocr_zh": 4,
+  "ocr_latin": 16,
+  "zh_share": 0.2,
+  "headline_h": 0.011,
+  "median_h": 0.0082,
+  "type_ratio": 1.35,
+  "text_coverage": 0.006,
+  "ocr_text": "Homu 恒生銀行 HANG SENG BANK",
+  "blocks": [
+   {
+    "t": "恒生銀行",
+    "h": 0.010992609280773169,
+    "x": 0.40833333601807875,
+    "y": 0.09831181715386328,
+    "w": 0.295833327553489
+   },
+   {
+    "t": "HANG SENG BANK",
+    "h": 0.008160133241207235,
+    "x": 0.4083333360149222,
+    "y": 0.08717253824065985,
+    "w": 0.29583332755348896
+   },
+   {
+    "t": "Homu",
+    "h": 0.007944388764337451,
+    "x": 0.4541666666748615,
+    "y": 0.2442899705206545,
+    "w": 0.09999999855503894
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes a sense of journey and aspiration through diverse natural landscapes, aligning with financial growth."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Evokes a sense of life's journey and aspirations, subtly linking these universal themes to the bank's offerings."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of images effectively conveys a journey of life stages, aligning with the bank's message of support."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional landscapes mirror banking values with poetic minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Evokes emotion through serene landscapes and symbolic words."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating visuals that inspire hope and resilience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Hope and Challenge in Life's Journey",
+   "why_it_won": "Strong visual storytelling with emotional resonance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of human emotions through landscapes."
+  }
+ }
+}

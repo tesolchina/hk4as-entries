@@ -1,0 +1,211 @@
+{
+ "id": "1122",
+ "year": 2001,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "TIME - Asia ",
+ "title": "Our Serial Killer/ Our Entertainment/ Our Clich",
+ "md5": "17efb420881dedd60f440f52e7693adc",
+ "px": 1651,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/035.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:10:44",
+ "A": {
+  "px_w": 1651,
+  "px_h": 727,
+  "aspect": 2.271,
+  "white_share": 0.472,
+  "dark_share": 0.0,
+  "saturation": 0.133,
+  "edge_density": 0.068,
+  "text_area": 0.289,
+  "h_seams": 1,
+  "v_seams": 7,
+  "dominant": "#CAC0BF"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 101,
+  "ocr_zh": 0,
+  "ocr_latin": 96,
+  "zh_share": 0.0,
+  "headline_h": 0.1122,
+  "median_h": 0.0297,
+  "type_ratio": 3.78,
+  "text_coverage": 0.035,
+  "ocr_text": "DUR SERIAL KILLER TIME HIN HIRD！ DUR TIME DUR ENTERTAINMENT Uneresidented のHの DUR TINE C- OUR CLICHE Srngge.com DUR TIME",
+  "blocks": [
+   {
+    "t": "C-",
+    "h": 0.11221121874722573,
+    "x": 0.7863372097794786,
+    "y": 0.6699669982611506,
+    "w": 0.09302325439453119
+   },
+   {
+    "t": "TIME",
+    "h": 0.05280528068542478,
+    "x": 0.14389534826858874,
+    "y": 0.3135313533866605,
+    "w": 0.05523255920410158
+   },
+   {
+    "t": "DUR TINE",
+    "h": 0.03093542619185019,
+    "x": 0.46361492538421595,
+    "y": 0.1016940031685113,
+    "w": 0.07277014923095698
+   },
+   {
+    "t": "DUR TIME",
+    "h": 0.03088512529026377,
+    "x": 0.7921052085726151,
+    "y": 0.09841882408013536,
+    "w": 0.07276632690429685
+   },
+   {
+    "t": "Srngge.com",
+    "h": 0.029984247684478715,
+    "x": 0.8008720933630048,
+    "y": 0.2670454548649178,
+    "w": 0.058139533996582005
+   },
+   {
+    "t": "DUR ENTERTAINMENT",
+    "h": 0.029702971198342087,
+    "x": 0.4273255843248806,
+    "y": 0.5214521447878193,
+    "w": 0.14534883117675773
+   },
+   {
+    "t": "DUR TIME",
+    "h": 0.029702969030900417,
+    "x": 0.13226744185379383,
+    "y": 0.10561056178199191,
+    "w": 0.07412790679931641
+   },
+   {
+    "t": "OUR CLICHE",
+    "h": 0.029702969030900417,
+    "x": 0.7863372114563462,
+    "y": 0.5214521460951108,
+    "w": 0.0843023223876953
+   },
+   {
+    "t": "Uneresidented",
+    "h": 0.027384409037503277,
+    "x": 0.47500032260924185,
+    "y": 0.2964838746202232,
+    "w": 0.05145122909545896
+   },
+   {
+    "t": "DUR SERIAL KILLER",
+    "h": 0.026492648774927297,
+    "x": 0.0973837238738304,
+    "y": 0.5280528052546558,
+    "w": 0.14534883117675781
+   },
+   {
+    "t": "のHの",
+    "h": 0.02386363636363642,
+    "x": 0.48546511646489343,
+    "y": 0.26022727325052075,
+    "w": 0.03197674369812009
+   },
+   {
+    "t": "HIN",
+    "h": 0.02386363636363631,
+    "x": 0.14680232518005373,
+    "y": 0.2670454544879187,
+    "w": 0.021802326202392586
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses current events and ironic headlines to promote Time magazine's relevance."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "OUR SERIAL KILLER",
+   "why_it_won": "Cleverly uses unexpected headlines to highlight the relevance and depth of Time magazine's content."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses irony effectively to highlight how Time magazine covers diverse, impactful global issues."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Sharp irony contrasts global crises with media clichés."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "OUR SERIAL KILLER",
+   "why_it_won": "Sharp irony, bold visuals, and cultural critique in minimal layout."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Sharp irony critiques media's trivialization of serious issues."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of irony to critique societal issues."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "OUR SERIAL KILLER",
+   "why_it_won": "Provocative commentary on societal issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Provokes thought on societal issues through visual irony."
+  }
+ }
+}

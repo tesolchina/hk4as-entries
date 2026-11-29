@@ -1,0 +1,148 @@
+{
+ "id": "393",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Regent Hong Kong ",
+ "title": "Plate",
+ "md5": "de14f8fd7f6d286dbea07f3533eeeb05",
+ "px": 1472,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/032.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:15:27",
+ "A": {
+  "px_w": 1472,
+  "px_h": 2086,
+  "aspect": 0.706,
+  "white_share": 0.8,
+  "dark_share": 0.015,
+  "saturation": 0.015,
+  "edge_density": 0.016,
+  "text_area": 0.053,
+  "h_seams": 53,
+  "v_seams": 29,
+  "dominant": "#E7E6E5"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 185,
+  "ocr_zh": 0,
+  "ocr_latin": 171,
+  "zh_share": 0.0,
+  "headline_h": 0.0307,
+  "median_h": 0.0201,
+  "type_ratio": 1.52,
+  "text_coverage": 0.041,
+  "ocr_text": "WE'RE DONE. Thc resovrion of our Harbourside Festarant is now somplere. So i you re interestied in CRigm lunch, dinner or a little something in between, call 721 1211. Harbourside at The Regent. A Fouk SEASONS REGENT HOTEL",
+  "blocks": [
+   {
+    "t": "Thc resovrion of our Harbourside Festarant is now somplere. So i you re interestied in CRigm",
+    "h": 0.030680727752948944,
+    "x": 0.09876544871458207,
+    "y": 0.056567594330100945,
+    "w": 0.8436213783595873
+   },
+   {
+    "t": "WE'RE DONE.",
+    "h": 0.020143106594067373,
+    "x": 0.417367015094947,
+    "y": 0.2876454068223453,
+    "w": 0.22097208188927686
+   },
+   {
+    "t": "lunch, dinner or a little something in between, call 721 1211. Harbourside at The Regent. A Fouk SEASONS REGENT HOTEL",
+    "h": 0.013081395157460096,
+    "x": 0.0987654395768172,
+    "y": 0.045058139633926464,
+    "w": 0.8518518364947777
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses tools on a plate to signify a restaurant renovation is complete, creating an engaging visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "WE'RE DONE.",
+   "why_it_won": "Clever visual pun using tools on a plate to announce restaurant renovation completion. Simple, elegant, and effective."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of tools on a plate effectively communicates the completion of renovations in a clever, memorable way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: tools on plate = renovation done, ready to serve."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "WE'RE DONE.",
+   "why_it_won": "Clever visual pun: tools on plate signal restaurant renovation complete."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Tools on plate imply renovation complete, clever visual pun for restaurant reopening."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of tools to convey completion."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "WE'RE DONE.",
+   "why_it_won": "Clever use of tools to signify completion."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of tools to convey a message."
+  }
+ }
+}

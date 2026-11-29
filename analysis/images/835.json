@@ -1,0 +1,134 @@
+{
+ "id": "835",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Kodak",
+ "title": "Black & White",
+ "md5": "743e811d4db646e36d7d010bcd20facb",
+ "px": 1128,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/034.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:45:10",
+ "A": {
+  "px_w": 1128,
+  "px_h": 1549,
+  "aspect": 0.728,
+  "white_share": 0.607,
+  "dark_share": 0.176,
+  "saturation": 0.061,
+  "edge_density": 0.017,
+  "text_area": 0.075,
+  "h_seams": 46,
+  "v_seams": 23,
+  "dominant": "#B9B8B1"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 21,
+  "ocr_zh": 0,
+  "ocr_latin": 19,
+  "zh_share": 0.0,
+  "headline_h": 0.0988,
+  "median_h": 0.0988,
+  "type_ratio": 1.0,
+  "text_coverage": 0.001,
+  "ocr_text": "Take Pictures. Further.",
+  "blocks": [
+   {
+    "t": "Take Pictures. Further.",
+    "h": 0.09883720397949225,
+    "x": 0.04391216953270064,
+    "y": 0.8415697710916492,
+    "w": 0.01197606194150317
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Striking black and white portrait effectively demonstrates the film's emotional power and ease of use."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "It wouldn't be the same in colour.",
+   "why_it_won": "Evocative black and white photography highlights the product's ability to capture emotion, making it compelling."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The striking black and white portrait effectively highlights the emotional depth and quality of the film."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional black-and-white portrait elevates film’s artistic power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "It wouldn't be the same in colour.",
+   "why_it_won": "Masterful monochrome portrait that proves black and white’s emotional power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful monochrome emotion, elevates black and white film’s timeless impact."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong emotional impact through monochrome imagery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "It wouldn't be the same in colour.",
+   "why_it_won": "Strong emotional impact through monochrome imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures emotion through contrast in black and white."
+  }
+ }
+}

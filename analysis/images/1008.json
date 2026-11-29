@@ -1,0 +1,176 @@
+{
+ "id": "1008",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Tom.Com ",
+ "title": "Choose Only What You Like",
+ "md5": "304ba427c066ccd0ddd452897495bf68",
+ "px": 660,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/057.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:00:06",
+ "A": {
+  "px_w": 660,
+  "px_h": 1464,
+  "aspect": 0.451,
+  "white_share": 0.286,
+  "dark_share": 0.137,
+  "saturation": 0.283,
+  "edge_density": 0.238,
+  "text_area": 0.718,
+  "h_seams": 0,
+  "v_seams": 2,
+  "dominant": "#AA9690"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 60,
+  "ocr_zh": 47,
+  "ocr_latin": 11,
+  "zh_share": 0.81,
+  "headline_h": 0.0243,
+  "median_h": 0.0205,
+  "type_ratio": 1.18,
+  "text_coverage": 0.031,
+  "ocr_text": "感營煲雞、越 濾感高峰槊自保術 陳寶珠相信馮寶寶未嫁 感蛋疑雞八點 流感高峰搦自保術 陳寶珠相信馮寳寶末嫁 •BiFRDUS RRER",
+  "blocks": [
+   {
+    "t": "陳寶珠相信馮寳寶末嫁",
+    "h": 0.02427470970153811,
+    "x": 0.6297216730667334,
+    "y": 0.279729637615055,
+    "w": 0.3290619437816138
+   },
+   {
+    "t": "陳寶珠相信馮寶寶未嫁",
+    "h": 0.023499999999999965,
+    "x": 0.17684887337057362,
+    "y": 0.28049999992205954,
+    "w": 0.3279742729373094
+   },
+   {
+    "t": "濾感高峰槊自保術",
+    "h": 0.02200000000000002,
+    "x": 0.1897106054936537,
+    "y": 0.5885000001009624,
+    "w": 0.3086816825782116
+   },
+   {
+    "t": "流感高峰搦自保術",
+    "h": 0.020511628150939987,
+    "x": 0.6430868112832415,
+    "y": 0.5884999996120924,
+    "w": 0.3086816825782116
+   },
+   {
+    "t": "感蛋疑雞八點",
+    "h": 0.008732558250427291,
+    "x": 0.7491961423790161,
+    "y": 0.6089999998361986,
+    "w": 0.10289388855386472
+   },
+   {
+    "t": "感營煲雞、越",
+    "h": 0.008720930099487267,
+    "x": 0.29581993659642103,
+    "y": 0.6104651163596713,
+    "w": 0.10289388855386467
+   },
+   {
+    "t": "•BiFRDUS RRER",
+    "h": 0.007267441749572723,
+    "x": 0.7652733123453895,
+    "y": 0.08284883727686099,
+    "w": 0.10932475764576977
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of negative space to highlight the impact of the advertisement when it's fully revealed."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "流感高峰期自保術",
+   "why_it_won": "The ad effectively uses the newspaper format to highlight the product's relevance to current events and public health concerns."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The contrast between the blank and filled pages highlights the content effectively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual contrast elevates emotional storytelling in public health messaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "流感高峰期自保術",
+   "why_it_won": "Strong visual contrast between black void and vibrant content drives engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful before/after contrast highlights media manipulation effectively."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of layout and imagery to engage viewers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Creative Advertising for Modern Living",
+   "why_it_won": "Effective use of visuals and text to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative layout and engaging visuals."
+  }
+ }
+}

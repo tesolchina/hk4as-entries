@@ -1,0 +1,141 @@
+{
+ "id": "3813",
+ "year": 2021,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Volkswagen",
+ "title": "Abandoned Station 3",
+ "md5": "1d61ba260ea166a22f1156300b5b9bbe",
+ "px": 4796,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/A-6-0080_1__Abandoned%20Station%203.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:41:31",
+ "A": {
+  "px_w": 4796,
+  "px_h": 3392,
+  "aspect": 1.414,
+  "white_share": 0.013,
+  "dark_share": 0.013,
+  "saturation": 0.24,
+  "edge_density": 0.071,
+  "text_area": 0.25,
+  "h_seams": 4,
+  "v_seams": 0,
+  "dominant": "#AAAEA6"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 33,
+  "ocr_zh": 0,
+  "ocr_latin": 31,
+  "zh_share": 0.0,
+  "headline_h": 0.0589,
+  "median_h": 0.0418,
+  "type_ratio": 1.41,
+  "text_coverage": 0.014,
+  "ocr_text": "Shol The all-electric ID. range is here",
+  "blocks": [
+   {
+    "t": "Shol",
+    "h": 0.05894728094799151,
+    "x": 0.2750000007101973,
+    "y": 0.5294117644966144,
+    "w": 0.12916666363912915
+   },
+   {
+    "t": "The all-electric ID. range is here",
+    "h": 0.02469969531429761,
+    "x": 0.02325581639133601,
+    "y": 0.034907597530709156,
+    "w": 0.26744185553656685
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a dilapidated gas station to highlight the obsolescence of fossil fuels for electric vehicles."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "The all-electric ID. range is here",
+   "why_it_won": "Cleverly uses a decaying gas station to highlight the shift to electric vehicles."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Juxtaposes an abandoned gas station with an electric car ad, highlighting the shift from fossil fuels to electric vehicles."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Decaying gas station contrasts with electric future, ironic twist wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "The all-electric ID. range is here",
+   "why_it_won": "Juxtaposes decay with innovation; ironic contrast elevates electric car message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Decaying gas station contrasts with electric future, ironic VW message."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the contrast between past and future in automotive evolution."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "The all-electric ID. range is here",
+   "why_it_won": "Strong visual contrast with message about electric vehicles."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of decay and nostalgia."
+  }
+ }
+}

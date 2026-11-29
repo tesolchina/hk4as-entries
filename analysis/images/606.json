@@ -1,0 +1,162 @@
+{
+ "id": "606",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Ansett Australia ",
+ "title": "Chair",
+ "md5": "81c0138cd80853511d0d9632824facce",
+ "px": 1068,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/026.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:31:59",
+ "A": {
+  "px_w": 1068,
+  "px_h": 1530,
+  "aspect": 0.698,
+  "white_share": 0.887,
+  "dark_share": 0.011,
+  "saturation": 0.05,
+  "edge_density": 0.025,
+  "text_area": 0.081,
+  "h_seams": 52,
+  "v_seams": 6,
+  "dominant": "#F7F4EC"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 278,
+  "ocr_zh": 0,
+  "ocr_latin": 260,
+  "zh_share": 0.0,
+  "headline_h": 0.036,
+  "median_h": 0.0162,
+  "type_ratio": 2.22,
+  "text_coverage": 0.073,
+  "ocr_text": "If you don't believe we have the most spacious aircraft flying to Australia, just ask the person sitting in front of you. Ysu might have to sxat tisoudhi, Bcane there's mnore spae htweet （atr sats tha o any oikr arlte. So if you re flying to Atstralia, call Atsett Australia on 2527 7883 or cntat your loc.d trasel agent. ANSETTAUSTRALIA",
+  "blocks": [
+   {
+    "t": "flying to Australia, just ask the person sitting in front of you.",
+    "h": 0.03596358871459959,
+    "x": 0.045578690341135465,
+    "y": 0.08086267961612814,
+    "w": 0.8983831105054619
+   },
+   {
+    "t": "If you don't believe we have the most spacious aircraft",
+    "h": 0.026162790298461913,
+    "x": 0.09583332747958077,
+    "y": 0.11191860485685345,
+    "w": 0.808333344992389
+   },
+   {
+    "t": "ANSETTAUSTRALIA",
+    "h": 0.016209302425384542,
+    "x": 0.7645833323912277,
+    "y": 0.03779069781589828,
+    "w": 0.17916666812404858
+   },
+   {
+    "t": "Ysu might have to sxat tisoudhi, Bcane there's mnore spae htweet （atr sats tha o any oikr arlte.",
+    "h": 0.013499999999999956,
+    "x": 0.045833335054387116,
+    "y": 0.05499999999913052,
+    "w": 0.6416666637519027
+   },
+   {
+    "t": "So if you re flying to Atstralia, call Atsett Australia on 2527 7883 or cntat your loc.d trasel agent.",
+    "h": 0.013116279125213626,
+    "x": 0.04791666806692496,
+    "y": 0.034883721033552306,
+    "w": 0.6416666637519027
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses extreme negative space to exaggerate the benefit of spacious seating, creating an immediate, memorable visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "If you don't believe we have the most spacious aircraft flying to Australia, just ask the person sitting in front of you.",
+   "why_it_won": "Cleverly uses visual exaggeration and irony to highlight spaciousness, making a memorable and impactful statement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses extreme exaggeration to highlight spaciousness, creating a memorable and humorous visual that effectively conveys the message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual exaggeration of seat space creates memorable, witty contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "If you don’t believe we have the most spacious aircraft...",
+   "why_it_won": "Visual exaggeration of seat space creates memorable, ironic contrast with text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun on seat space; minimalist, clever, memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of space to convey comfort."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Most spacious aircraft flying to Australia",
+   "why_it_won": "Clever use of irony and minimalism to convey spaciousness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of space to convey comfort in flying."
+  }
+ }
+}

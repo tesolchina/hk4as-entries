@@ -1,0 +1,126 @@
+{
+ "id": "2812",
+ "year": 2012,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "Well Synergy International Limited",
+ "title": "Shrimp",
+ "md5": "cd86213e84a46d018d7f4a49a87d856b",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/B-11-0233_1__Kikkoman-Shrimp_72dpi.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:19:29",
+ "A": {
+  "px_w": 3400,
+  "px_h": 1831,
+  "aspect": 1.857,
+  "white_share": 0.76,
+  "dark_share": 0.037,
+  "saturation": 0.031,
+  "edge_density": 0.124,
+  "text_area": 0.419,
+  "h_seams": 3,
+  "v_seams": 3,
+  "dominant": "#E2E0DD"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual exaggeration of chopsticks creates a strong, immediate desire for the food, implying irresistible deliciousness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "IRRESISTIBLE",
+   "why_it_won": "Visually striking, clearly communicates desire for the food and product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The chopsticks create a dynamic, urgent visual, drawing the eye directly to the food, emphasizing its irresistible appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Dramatic chopstick burst frames dish, elevating flavor to spectacle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Dramatic chopstick burst frames dish, making sauce the hero visually."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Dramatic chopsticks radiate to highlight dish’s crave-worthy appeal."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Unique presentation makes the dish irresistible."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Irresistible Flavor Awaits",
+   "why_it_won": "Strong visual impact and clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captivating visual pun that highlights the dish."
+  }
+ }
+}

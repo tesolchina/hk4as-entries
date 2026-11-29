@@ -1,0 +1,162 @@
+{
+ "id": "192",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bozell Limited",
+ "advertiser": "MTRC/Pearl & Dean",
+ "title": "15 Minutes",
+ "md5": "f98669e0c272870703bd67357ca4d20d",
+ "px": 1300,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/064.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:03:05",
+ "A": {
+  "px_w": 1300,
+  "px_h": 1873,
+  "aspect": 0.694,
+  "white_share": 0.401,
+  "dark_share": 0.294,
+  "saturation": 0.237,
+  "edge_density": 0.066,
+  "text_area": 0.275,
+  "h_seams": 22,
+  "v_seams": 0,
+  "dominant": "#B0A293"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 38,
+  "ocr_zh": 30,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.1298,
+  "median_h": 0.0974,
+  "type_ratio": 1.33,
+  "text_coverage": 0.367,
+  "ocr_text": "你歎一餐 15分鐘就掂！ 地球啃呢個飯盒 卻要100年！ 任何產品包裝均可導致污染.",
+  "blocks": [
+   {
+    "t": "卻要100年！",
+    "h": 0.1297859802246094,
+    "x": 0.16909411068463598,
+    "y": 0.08481631257290168,
+    "w": 0.686916384298451
+   },
+   {
+    "t": "15分鐘就掂！",
+    "h": 0.1280231323242187,
+    "x": 0.13457540306333063,
+    "y": 0.7513954108570636,
+    "w": 0.7538617488630224
+   },
+   {
+    "t": "地球啃呢個飯盒",
+    "h": 0.09738372039794918,
+    "x": 0.02928869106986963,
+    "y": 0.20784883767021145,
+    "w": 0.9539749189481267
+   },
+   {
+    "t": "你歎一餐",
+    "h": 0.09304651260375973,
+    "x": 0.22803347140890873,
+    "y": 0.8764534891030423,
+    "w": 0.5418410067599514
+   },
+   {
+    "t": "任何產品包裝均可導致污染.",
+    "h": 0.05412744522094726,
+    "x": 0.15439428498604976,
+    "y": 0.03764547894583847,
+    "w": 0.7058982299452898
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual and text contrast highlights the environmental impact of disposable packaging, creating an urgent call to action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "你歎一餐 15分鐘就掂! 地球啃呢個飯盒 卻要100年!",
+   "why_it_won": "Effectively uses visual contrast and impactful text to highlight the environmental cost of disposable packaging."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The image clearly shows the problem of disposable containers, and the text effectively highlights the environmental impact with a stark time contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking contrast between meal time and pollution lifespan."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "你歎一餐 15分鐘就掂!",
+   "why_it_won": "Shocking contrast: 15 min meal vs 100 yr pollution. Clear, urgent, visual punch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking contrast between meal time and pollution duration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Highlights environmental impact of takeout packaging."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "你敍一餐 15分鐘就搞!",
+   "why_it_won": "Highlights environmental impact of takeout packaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights environmental issues with humor."
+  }
+ }
+}

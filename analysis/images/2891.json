@@ -1,0 +1,155 @@
+{
+ "id": "2891",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Grey Hong Kong",
+ "advertiser": "Audio Supplies Company",
+ "title": "Watch",
+ "md5": "1dd6db8aec0b05a61fb4ffa4b3bb7520",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/A-7-0195_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:45:46",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2564,
+  "aspect": 1.326,
+  "white_share": 0.867,
+  "dark_share": 0.024,
+  "saturation": 0.008,
+  "edge_density": 0.055,
+  "text_area": 0.149,
+  "h_seams": 13,
+  "v_seams": 9,
+  "dominant": "#F0F0F1"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 40,
+  "ocr_zh": 0,
+  "ocr_latin": 38,
+  "zh_share": 0.0,
+  "headline_h": 0.1796,
+  "median_h": 0.0166,
+  "type_ratio": 10.83,
+  "text_coverage": 0.018,
+  "ocr_text": "L® HalaeFust never miss a detail. LOUDSPEAKERS",
+  "blocks": [
+   {
+    "t": "L®",
+    "h": 0.17957480872477083,
+    "x": 0.4627823257817863,
+    "y": 0.5788578982627179,
+    "w": 0.07429931640625004
+   },
+   {
+    "t": "HalaeFust",
+    "h": 0.01950078003120126,
+    "x": 0.06104651103697503,
+    "y": 0.026911076292985614,
+    "w": 0.12645348941578585
+   },
+   {
+    "t": "never miss a detail.",
+    "h": 0.013650546021840904,
+    "x": 0.18313953637469807,
+    "y": 0.023010920646240995,
+    "w": 0.1206395317526425
+   },
+   {
+    "t": "LOUDSPEAKERS",
+    "h": 0.00981426536571961,
+    "x": 0.0741279083663578,
+    "y": 0.017160686571750294,
+    "w": 0.09593022963579964
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using a watch in a drum ensemble to highlight the product's detail-oriented sound."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "never miss a detail.",
+   "why_it_won": "Clever visual pun illustrating the product's ability to reproduce even the smallest sound details."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a watch among drums and chairs, representing a missing detail, is clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: taiko drums form speaker cone, highlighting audio precision."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "never miss a detail.",
+   "why_it_won": "Visual pun on precision: taiko drums as speaker drivers, implying sonic detail."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: drums form speaker cone, highlighting audio detail."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual elements to convey brand message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "never miss a detail.",
+   "why_it_won": "Clever use of imagery to convey precision."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of objects to convey a message."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "622",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Nokia ",
+ "title": "Fingerprint",
+ "md5": "fcb6fb7662d64774b5b334566eec2c17",
+ "px": 1584,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/042.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:33:21",
+ "A": {
+  "px_w": 1584,
+  "px_h": 829,
+  "aspect": 1.911,
+  "white_share": 0.088,
+  "dark_share": 0.084,
+  "saturation": 0.233,
+  "edge_density": 0.138,
+  "text_area": 0.246,
+  "h_seams": 1,
+  "v_seams": 25,
+  "dominant": "#91B2B5"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 19,
+  "ocr_zh": 12,
+  "ocr_latin": 5,
+  "zh_share": 0.706,
+  "headline_h": 0.0612,
+  "median_h": 0.0475,
+  "type_ratio": 1.29,
+  "text_coverage": 0.011,
+  "ocr_text": "你估隻拇指係左手抑或右手？ NOKIA3",
+  "blocks": [
+   {
+    "t": "NOKIA3",
+    "h": 0.061206004359754096,
+    "x": 0.9008534691650099,
+    "y": 0.05371392422796828,
+    "w": 0.07406894683837895
+   },
+   {
+    "t": "你估隻拇指係左手抑或右手？",
+    "h": 0.03376885445122502,
+    "x": 0.1250000081988666,
+    "y": 0.5388888901565078,
+    "w": 0.20494184875488283
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Simple, direct, and clever. The fingerprint immediately engages the viewer, highlighting the phone's ease of single-hand use."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "你估隻拇指係左手抑或右手?",
+   "why_it_won": "Cleverly uses a universal symbol of individuality to highlight ease of single-handed phone operation."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a fingerprint to symbolize individuality and ease of use with one hand, connecting to the phone's design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Fingerprint illusion tricks eye, highlights single-hand phone ease."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "你估隻拇指係左手抑或右手？",
+   "why_it_won": "Fingerprint illusion engages user; cleverly links to one-hand phone use."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Fingerprint illusion questions handedness, tying to single-hand phone use."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of fingerprint to symbolize personal connection."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "你信得過指系左手抑或右手？",
+   "why_it_won": "Clever use of fingerprint to convey uniqueness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of fingerprint to symbolize individuality."
+  }
+ }
+}

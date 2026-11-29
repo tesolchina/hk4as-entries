@@ -1,0 +1,197 @@
+{
+ "id": "2793",
+ "year": 2012,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Hong Kong",
+ "advertiser": "Shanghai Dai Zhi Men Food & Beverage Management Co. Ltd",
+ "title": "School Bus Driver",
+ "md5": "5437f4238b5b3caf298b5488fac6e30b",
+ "px": 3940,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/B-11-0289_1__Diamond%20Coffee%20School%20Bus%20Driver.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:18:47",
+ "A": {
+  "px_w": 3940,
+  "px_h": 4950,
+  "aspect": 0.796,
+  "white_share": 0.012,
+  "dark_share": 0.039,
+  "saturation": 0.054,
+  "edge_density": 0.03,
+  "text_area": 0.11,
+  "h_seams": 15,
+  "v_seams": 27,
+  "dominant": "#A09FA2"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 76,
+  "ocr_zh": 0,
+  "ocr_latin": 73,
+  "zh_share": 0.0,
+  "headline_h": 0.032,
+  "median_h": 0.0228,
+  "type_ratio": 1.41,
+  "text_coverage": 0.021,
+  "ocr_text": "WWW.DIAMONDCOFFEE.COM WHEN EVERYONE DEPENDS ON YOU TO STAY AWAKE UInuU1L DIAMOND COFFEE",
+  "blocks": [
+   {
+    "t": "TO STAY",
+    "h": 0.03199116388956702,
+    "x": 0.8087237856183238,
+    "y": 0.21890923880209723,
+    "w": 0.13269559200679037
+   },
+   {
+    "t": "WHEN",
+    "h": 0.030695951174176006,
+    "x": 0.798779353572135,
+    "y": 0.3167741185000812,
+    "w": 0.08309822439033288
+   },
+   {
+    "t": "AWAKE",
+    "h": 0.025228714186047774,
+    "x": 0.8137686027371203,
+    "y": 0.19450773597203452,
+    "w": 0.10056498399776093
+   },
+   {
+    "t": "ON YOU",
+    "h": 0.023582783956376252,
+    "x": 0.8101645010142555,
+    "y": 0.24838302681844282,
+    "w": 0.10959800648912099
+   },
+   {
+    "t": "DEPENDS",
+    "h": 0.023371170437525235,
+    "x": 0.7919708023650264,
+    "y": 0.27325581414670264,
+    "w": 0.12956204518350856
+   },
+   {
+    "t": "EVERYONE",
+    "h": 0.022154883732871444,
+    "x": 0.7989423494153971,
+    "y": 0.2961977995119244,
+    "w": 0.1538368581611419
+   },
+   {
+    "t": "DIAMOND",
+    "h": 0.01211546101267369,
+    "x": 0.8521068311420044,
+    "y": 0.09132599067962688,
+    "w": 0.05308560760593117
+   },
+   {
+    "t": "COFFEE",
+    "h": 0.011708656473765289,
+    "x": 0.855839416157988,
+    "y": 0.07986111092736592,
+    "w": 0.045620437574535155
+   },
+   {
+    "t": "WWW.DIAMONDCOFFEE.COM",
+    "h": 0.010220560762617348,
+    "x": 0.7992700747872009,
+    "y": 0.9709302327402883,
+    "w": 0.1751824780045269
+   },
+   {
+    "t": "UInuU1L",
+    "h": 0.002906976711182341,
+    "x": 0.8631386857972655,
+    "y": 0.1497093023501581,
+    "w": 0.032846715814228045
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually striking exaggeration effectively conveys the heavy responsibility and need for alertness, directly linking to the product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "WHEN EVERYONE DEPENDS ON YOU TO STAY AWAKE",
+   "why_it_won": "Visually striking exaggeration effectively conveys the product's benefit for a demanding lifestyle."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual exaggeration of children stacked on a tired driver powerfully conveys the burden and need for alertness, making the coffee solution clear."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually arresting exaggeration of parental burden, ties to coffee’s wakefulness promise."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "WHEN EVERYONE DEPENDS ON YOU TO STAY AWAKE",
+   "why_it_won": "Visually arresting exaggeration ties parental fatigue to coffee’s necessity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual metaphor for parental exhaustion; coffee as essential fuel."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative depiction of responsibility and humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHEN EVERYONE DEPENDS ON YOU TO STAY AWAKE",
+   "why_it_won": "Creative depiction of coffee's necessity in a humorous context."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative depiction of dependence on coffee."
+  }
+ }
+}

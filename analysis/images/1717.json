@@ -1,0 +1,155 @@
+{
+ "id": "1717",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "HK4As",
+ "title": "Entry Instructions",
+ "md5": "cb32675eea53745a8eeeea7ccaef7eb8",
+ "px": 603,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/324.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:52:12",
+ "A": {
+  "px_w": 603,
+  "px_h": 393,
+  "aspect": 1.534,
+  "white_share": 0.271,
+  "dark_share": 0.0,
+  "saturation": 0.149,
+  "edge_density": 0.043,
+  "text_area": 0.167,
+  "h_seams": 9,
+  "v_seams": 13,
+  "dominant": "#D8CEBB"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 243,
+  "ocr_zh": 0,
+  "ocr_latin": 231,
+  "zh_share": 0.0,
+  "headline_h": 0.0249,
+  "median_h": 0.0211,
+  "type_ratio": 1.18,
+  "text_coverage": 0.034,
+  "ocr_text": "THISYEAR.IT COULD BE ANYYHING Ihe Kam Fan Cal sor Ertnee LM kt census of a pomn magazhe, w Wdectnce,a Bchoof Soxftock. a poosp magezio.a horsersdirg guice Ind a comis bock•on top of the ceil for ertriss poeter. Oo each cf them are fibsls-Irdcafng fow ore can go pbout emiring Kam Fer hwards 2005",
+  "blocks": [
+   {
+    "t": "Oo each cf them are fibsls-Irdcafng fow ore can go pbout emiring Kam Fer hwards 2005",
+    "h": 0.02487454385113863,
+    "x": 0.18309170716262985,
+    "y": 0.11819597334913434,
+    "w": 0.4390532531738281
+   },
+   {
+    "t": "THISYEAR.IT COULD BE ANYYHING",
+    "h": 0.021967487101174576,
+    "x": 0.6118223993222007,
+    "y": 0.2347846589913315,
+    "w": 0.20803727722167964
+   },
+   {
+    "t": "Ihe Kam Fan Cal sor Ertnee LM kt census of a pomn magazhe, w Wdectnce,a Bchoof Soxftock. a poosp magezio.a horsersdirg guice",
+    "h": 0.020304152570619127,
+    "x": 0.18313954403966273,
+    "y": 0.1779141101532541,
+    "w": 0.6468023071289063
+   },
+   {
+    "t": "Ind a comis bock•on top of the ceil for ertriss poeter.",
+    "h": 0.02019825888557658,
+    "x": 0.18313953818261747,
+    "y": 0.1579754604122272,
+    "w": 0.25436045837402343
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses disparate objects to represent the diverse range of possible award entries, creating an engaging visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "THIS YEAR, IT COULD BE ANYTHING",
+   "why_it_won": "Cleverly uses disparate objects to represent the diverse nature of award entries."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses diverse objects to represent the broad scope of entries accepted, making it memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on entry kit as absurd media bundle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "THIS YEAR, IT COULD BE ANYTHING",
+   "why_it_won": "Clever visual pun on entry kit as absurd media collage, ironic tone wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on entry materials as absurd contest submissions."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative presentation of diverse media formats."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "THIS YEAR, IT COULD BE ANYTHING",
+   "why_it_won": "Creative representation of diverse media formats."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative presentation of diverse media formats."
+  }
+ }
+}

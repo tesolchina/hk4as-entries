@@ -1,0 +1,162 @@
+{
+ "id": "4040",
+ "year": 2023,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Cheil HK",
+ "advertiser": "Penguin Random House ",
+ "title": "Timeless Stories",
+ "md5": "0f61c302d1a7c3c079c046c8f71a8fd3",
+ "px": 1075,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/A-15-0007_1__bPenguin%20Classics%20Timeless%20Stories%20-%20Alice%205MB.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:50:52",
+ "A": {
+  "px_w": 1075,
+  "px_h": 1520,
+  "aspect": 0.707,
+  "white_share": 0.731,
+  "dark_share": 0.026,
+  "saturation": 0.108,
+  "edge_density": 0.049,
+  "text_area": 0.165,
+  "h_seams": 22,
+  "v_seams": 15,
+  "dominant": "#D4C9C7"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 46,
+  "ocr_zh": 0,
+  "ocr_latin": 45,
+  "zh_share": 0.0,
+  "headline_h": 0.0576,
+  "median_h": 0.0446,
+  "type_ratio": 1.29,
+  "text_coverage": 0.037,
+  "ocr_text": "Ce Gseat Sleries slat tis tist RTune. PENGUIN CLASSICS",
+  "blocks": [
+   {
+    "t": "RTune.",
+    "h": 0.057580505371093715,
+    "x": 0.43379528281689766,
+    "y": 0.12701251825465243,
+    "w": 0.17363515635359578
+   },
+   {
+    "t": "slat tis tist",
+    "h": 0.05202082824707033,
+    "x": 0.3832286503766959,
+    "y": 0.17109759350513987,
+    "w": 0.24947429478927247
+   },
+   {
+    "t": "Ce Gseat Sleries",
+    "h": 0.04456992340087895,
+    "x": 0.3548654849425082,
+    "y": 0.20971480265229736,
+    "w": 0.2777201262693932
+   },
+   {
+    "t": "CLASSICS",
+    "h": 0.011903224468231222,
+    "x": 0.4517110412787535,
+    "y": 0.03038559749787506,
+    "w": 0.09247114297524206
+   },
+   {
+    "t": "PENGUIN",
+    "h": 0.010499999999999954,
+    "x": 0.45174537976858764,
+    "y": 0.043499999800866385,
+    "w": 0.0903490759864386
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly visualizes the enduring appeal of classic stories across generations, using a unique, engaging style."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "Great stories stand the test of time.",
+   "why_it_won": "Cleverly visualizes the enduring appeal of classic stories across generations with a charming, layered composition."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "The illustration cleverly depicts modern readers embracing classic characters, visually reinforcing the timelessness of Penguin Classics."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Heartwarming visual pun bridges generations through timeless stories."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Great stories stand the test of time.",
+   "why_it_won": "Emotional embrace of timeless tales, visually layered with modern and classic characters."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Timeless stories unite generations through joyful, layered imagery."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of timeless storytelling."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Great stories stand the test of time.",
+   "why_it_won": "Creative representation of timeless literature."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of timeless stories through diverse characters."
+  }
+ }
+}

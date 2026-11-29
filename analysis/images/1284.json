@@ -1,0 +1,162 @@
+{
+ "id": "1284",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "The Economist ",
+ "title": "Leave No Answer Unquestioned",
+ "md5": "2d23733edae2706b8b87f241f955dd50",
+ "px": 1673,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/101.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:20:32",
+ "A": {
+  "px_w": 1673,
+  "px_h": 2268,
+  "aspect": 0.738,
+  "white_share": 0.073,
+  "dark_share": 0.0,
+  "saturation": 0.67,
+  "edge_density": 0.024,
+  "text_area": 0.095,
+  "h_seams": 41,
+  "v_seams": 13,
+  "dominant": "#EA4E62"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 38,
+  "ocr_zh": 0,
+  "ocr_latin": 37,
+  "zh_share": 0.0,
+  "headline_h": 0.1136,
+  "median_h": 0.0597,
+  "type_ratio": 1.9,
+  "text_coverage": 0.189,
+  "ocr_text": "Leave no answer unquestioned. The Economist",
+  "blocks": [
+   {
+    "t": "Leave no",
+    "h": 0.11362585104752254,
+    "x": 0.20353984421903,
+    "y": 0.6357110422998349,
+    "w": 0.5862956531301338
+   },
+   {
+    "t": "unquestioned.",
+    "h": 0.1003357081606695,
+    "x": 0.054575431915892834,
+    "y": 0.3884996612779734,
+    "w": 0.8945410214587066
+   },
+   {
+    "t": "answer",
+    "h": 0.05973401481722607,
+    "x": 0.26574802565760647,
+    "y": 0.5319767429480196,
+    "w": 0.4645669406175329
+   },
+   {
+    "t": "The",
+    "h": 0.022990766656461714,
+    "x": 0.7995352938002541,
+    "y": 0.09281805726765757,
+    "w": 0.06045928736314121
+   },
+   {
+    "t": "Economist",
+    "h": 0.022633547505373608,
+    "x": 0.7440001731554187,
+    "y": 0.0722588076574564,
+    "w": 0.17341697629064934
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold, clear message aligns with brand values. Minimalist design ensures maximum impact and memorability."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Leave no answer unquestioned.",
+   "why_it_won": "Its simplicity and directness effectively communicate the brand's core value of critical thinking."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The bold, clear statement on a striking red background immediately conveys the brand's intellectual and critical stance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typography and stark contrast convey intellectual authority."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Leave no answer unquestioned.",
+   "why_it_won": "Bold minimalism + powerful tagline embodies brand’s intellectual rigor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold minimalism amplifies message impact with zero distraction."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Strong visual impact with a compelling message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Leave no answer unquestioned.",
+   "why_it_won": "Strong visual impact with a thought-provoking message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Provocative message encourages critical thinking."
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "1618",
+ "year": 2005,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike CHBL- Block the Steps",
+ "md5": "f0d501284c58532fe1710b217503da80",
+ "px": 1035,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/048.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:38:49",
+ "A": {
+  "px_w": 1035,
+  "px_h": 1467,
+  "aspect": 0.706,
+  "white_share": 0.075,
+  "dark_share": 0.106,
+  "saturation": 0.254,
+  "edge_density": 0.052,
+  "text_area": 0.182,
+  "h_seams": 9,
+  "v_seams": 1,
+  "dominant": "#876D63"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 33,
+  "ocr_zh": 30,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.6493,
+  "median_h": 0.1843,
+  "type_ratio": 3.52,
+  "text_coverage": 0.581,
+  "ocr_text": "34 竹士生好戸酸館以合量は 胆大就能妄为 兜飛自无 中国高中男子蓝球联赛",
+  "blocks": [
+   {
+    "t": "竹士生好戸酸館以合量は",
+    "h": 0.64926220703125,
+    "x": 0.09541834469440756,
+    "y": 0.2593592764785412,
+    "w": 0.6873878716747078
+   },
+   {
+    "t": "胆大就能妄为 兜飛自无",
+    "h": 0.3090245971679687,
+    "x": 0.3175234325216358,
+    "y": 0.3684758659841274,
+    "w": 0.31566470743238756
+   },
+   {
+    "t": "34",
+    "h": 0.05963953399658195,
+    "x": 0.3127572025346871,
+    "y": 0.7543604662960792,
+    "w": 0.11316872183391796
+   },
+   {
+    "t": "中国高中男子蓝球联赛",
+    "h": 0.0513275489807129,
+    "x": 0.36404761529310886,
+    "y": 0.010938604820454167,
+    "w": 0.5896800097932897
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic illustration and bold typography create an urgent, aspirational tone for a basketball league, effectively conveying intensity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "胆大就能妄为 光荣来自无畏",
+   "why_it_won": "Dynamic illustration and bold typography create an urgent, aspirational message for a basketball league."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic composition and exaggerated figures create a powerful, urgent message. The bold text reinforces the competitive spirit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold visual metaphor merges sport and voice, commanding attention with cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "卡位卡住对方啦啦队的喝彩",
+   "why_it_won": "Bold visual metaphor merges sport and defiance, commanding attention with cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold, exaggerated cheerleaders challenge norms, energizing youth sports spirit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic representation of basketball culture and empowerment."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Unleash Your Potential on the Court",
+   "why_it_won": "Strong visual impact and motivational message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Dynamic representation of sports culture and energy."
+  }
+ }
+}

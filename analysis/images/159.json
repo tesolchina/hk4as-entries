@@ -1,0 +1,204 @@
+{
+ "id": "159",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Kodak",
+ "title": "Lee Theatre",
+ "md5": "9b620fea63c37786c283cff1ef8343fa",
+ "px": 1277,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/029.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:00:24",
+ "A": {
+  "px_w": 1277,
+  "px_h": 1822,
+  "aspect": 0.701,
+  "white_share": 0.932,
+  "dark_share": 0.006,
+  "saturation": 0.002,
+  "edge_density": 0.033,
+  "text_area": 0.152,
+  "h_seams": 35,
+  "v_seams": 18,
+  "dominant": "#F5F5F5"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 156,
+  "ocr_zh": 0,
+  "ocr_latin": 131,
+  "zh_share": 0.0,
+  "headline_h": 0.0183,
+  "median_h": 0.0112,
+  "type_ratio": 1.63,
+  "text_coverage": 0.015,
+  "ocr_text": "FRIDAY, AUGUST 30. 1991 SOUTH CHINA MORNING POST Page 11 Ive saved the Lee Theatre forever. August 30）. 1991. Kodacolor w. Kodak Oficial Fim of the 1992 Otympic Games Kodak Film Remembers",
+  "blocks": [
+   {
+    "t": "Kodak Film Remembers",
+    "h": 0.01826529693603518,
+    "x": 0.4491043596040993,
+    "y": 0.04483355141214185,
+    "w": 0.23641504132628616
+   },
+   {
+    "t": "Kodacolor w.",
+    "h": 0.01637379360198976,
+    "x": 0.3093822810296624,
+    "y": 0.06569440694380113,
+    "w": 0.08529946603380495
+   },
+   {
+    "t": "Kodak",
+    "h": 0.013897812366485573,
+    "x": 0.8631942569034446,
+    "y": 0.08244062895875492,
+    "w": 0.06657214851760318
+   },
+   {
+    "t": "Page 11",
+    "h": 0.011804983139038105,
+    "x": 0.9186632469414601,
+    "y": 0.9627479035640448,
+    "w": 0.04482924206960903
+   },
+   {
+    "t": "Ive saved the Lee Theatre forever.",
+    "h": 0.011627906799316468,
+    "x": 0.5238095291202438,
+    "y": 0.5973837210389946,
+    "w": 0.21739129299103954
+   },
+   {
+    "t": "August 30）. 1991.",
+    "h": 0.011211962699890221,
+    "x": 0.7017127548281868,
+    "y": 0.5804110412519239,
+    "w": 0.07480559845623724
+   },
+   {
+    "t": "FRIDAY, AUGUST 30. 1991",
+    "h": 0.010361160278320236,
+    "x": 0.04331074142486272,
+    "y": 0.9621159315662983,
+    "w": 0.13698100091387305
+   },
+   {
+    "t": "Otympic Games",
+    "h": 0.009098314285278297,
+    "x": 0.8653731852526417,
+    "y": 0.056497354502717645,
+    "w": 0.06428468516481767
+   },
+   {
+    "t": "SOUTH CHINA MORNING POST",
+    "h": 0.009000000000000008,
+    "x": 0.42443064230567285,
+    "y": 0.9634999999947247,
+    "w": 0.15734989530859933
+   },
+   {
+    "t": "Oficial Fim",
+    "h": 0.009000000000000008,
+    "x": 0.8737060050565459,
+    "y": 0.07249999976917232,
+    "w": 0.047619045545983396
+   },
+   {
+    "t": "of the 1992",
+    "h": 0.008720930099487378,
+    "x": 0.8757763968655755,
+    "y": 0.06540697683054164,
+    "w": 0.045548655337171784
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly links Kodak's product to preserving memories, using a local landmark's demolition as a poignant example."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "I've saved the Lee Theatre forever.",
+   "why_it_won": "Effectively links Kodak's product to the preservation of memories and historical moments."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a nostalgic image and a poignant statement to highlight Kodak's role in preserving memories, creating an emotional connection."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional preservation message with iconic architecture and brand legacy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "I've saved the Lee Theatre forever.",
+   "why_it_won": "Emotional preservation message with iconic architecture and brand legacy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotionally resonant preservation message with iconic imagery."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes nostalgia and highlights the importance of preservation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "I've saved the Lee Theatre forever.",
+   "why_it_won": "Effective use of nostalgia and irony."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Evokes nostalgia for a historic theater."
+  }
+ }
+}

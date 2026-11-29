@@ -1,0 +1,126 @@
+{
+ "id": "1332",
+ "year": 2003,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "BBDO CNUAC Advertising Co Ltd ",
+ "advertiser": "Bayer China Co Ltd ",
+ "title": "Frogs - Survival",
+ "md5": "fa0e453bff53d927772dad3cabe47741",
+ "px": 2253,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/014.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:24:40",
+ "A": {
+  "px_w": 2253,
+  "px_h": 1537,
+  "aspect": 1.466,
+  "white_share": 0.282,
+  "dark_share": 0.191,
+  "saturation": 0.129,
+  "edge_density": 0.028,
+  "text_area": 0.121,
+  "h_seams": 13,
+  "v_seams": 15,
+  "dominant": "#948C85"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The personified frog's dramatic pose, seemingly reacting to the insect spray, creates a humorous and memorable visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun for insect repellent, showing a frog 'waving goodbye' to a fly."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The frog's exaggerated pose, seemingly in distress, creates an ironic and memorable visual for pest control."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Frog eating fly visually puns insecticide efficacy with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Frog’s absurdly large mouth visually exaggerates product’s pest-killing power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Hidden essentials in chaos, urging quick action for survival."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Frog with a Twist",
+   "why_it_won": "Clever use of humor and unexpected imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor and unexpected imagery."
+  }
+ }
+}

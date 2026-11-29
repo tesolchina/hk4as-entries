@@ -1,0 +1,155 @@
+{
+ "id": "2949",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "JWT HK",
+ "advertiser": "The Eight Honors and Eight Disgraces Program ",
+ "title": "Sayno / imad / Naïve / Buyweiser",
+ "md5": "199c9e2bb1b04172cc7ef1aec899a0ff",
+ "px": 3401,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/E-28-0311_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:47:51",
+ "A": {
+  "px_w": 3401,
+  "px_h": 2001,
+  "aspect": 1.7,
+  "white_share": 0.489,
+  "dark_share": 0.452,
+  "saturation": 0.002,
+  "edge_density": 0.03,
+  "text_area": 0.126,
+  "h_seams": 12,
+  "v_seams": 15,
+  "dominant": "#979797"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 125,
+  "ocr_zh": 3,
+  "ocr_latin": 115,
+  "zh_share": 0.025,
+  "headline_h": 0.4398,
+  "median_h": 0.0285,
+  "type_ratio": 15.43,
+  "text_coverage": 0.253,
+  "ocr_text": "THE EIGHT HONOURS AND DISGRACES PROGRAM Poster Campaign - “imad” iMad Don't drive yourself mad with inferior quality,Don't buy pirated goods. J榮儿恥",
+  "blocks": [
+   {
+    "t": "iMad",
+    "h": 0.43979070855901914,
+    "x": 0.22083333529652593,
+    "y": 0.3049645364727338,
+    "w": 0.5291666594902814
+   },
+   {
+    "t": "THE EIGHT HONOURS AND DISGRACES PROGRAM Poster Campaign - “imad”",
+    "h": 0.02977737060912722,
+    "x": 0.008694832277292898,
+    "y": 0.955651769355549,
+    "w": 0.5349570694283693
+   },
+   {
+    "t": "J榮儿恥",
+    "h": 0.027222160811905316,
+    "x": 0.7703488377770104,
+    "y": 0.1086419752668708,
+    "w": 0.06395348712039794
+   },
+   {
+    "t": "Don't drive yourself mad with inferior quality,Don't buy pirated goods.",
+    "h": 0.017412604866447023,
+    "x": 0.6089306146006169,
+    "y": 0.09964332540235821,
+    "w": 0.15568075118381652
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay and visual pun on a well-known brand to convey a message about quality."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "iMad",
+   "why_it_won": "Clever wordplay and visual simplicity effectively convey the message about inferior quality and pirated goods."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'iMac' and 'iMad' to highlight the frustration with inferior quality products."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun critiques consumerism with minimalist impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "iMad",
+   "why_it_won": "Clever visual pun critiques consumerism with minimalist wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'iPad' critiques consumerism with minimalism."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever play on words that engages the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "iMad",
+   "why_it_won": "Clever play on words and visual representation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever play on words and visual representation."
+  }
+ }
+}

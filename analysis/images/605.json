@@ -1,0 +1,211 @@
+{
+ "id": "605",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Gallery 13",
+ "title": "Idiot",
+ "md5": "f492116b22967dfba40ef92fa9aaff4c",
+ "px": 990,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/025.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:31:56",
+ "A": {
+  "px_w": 990,
+  "px_h": 1548,
+  "aspect": 0.64,
+  "white_share": 0.119,
+  "dark_share": 0.722,
+  "saturation": 0.315,
+  "edge_density": 0.078,
+  "text_area": 0.351,
+  "h_seams": 8,
+  "v_seams": 3,
+  "dominant": "#3A3836"
+ },
+ "B": {
+  "ocr_blocks": 20,
+  "ocr_chars": 423,
+  "ocr_zh": 0,
+  "ocr_latin": 393,
+  "zh_share": 0.0,
+  "headline_h": 0.0329,
+  "median_h": 0.009,
+  "type_ratio": 3.65,
+  "text_coverage": 0.09,
+  "ocr_text": "Gallery13 There are two ways fo interprel this prece. IF YOU BELIEVE THAT ART SHOULD A： INVOLVE A SKILL OTHER THAN THE ABILITY TO CON PEOPLE INTO The artist is an idiol. SPENDING VAST SUMS OF MONEY ON RUBBISH, THEN WE INVITE YOU TO B： COME TO THE GALLERY 13 AUCTION. OUR COLLECTION REPRESENTS SOME The artist is a genrus， OF THE FINEST CONTEMPORARY ART FROM CHINA AND MONGOLIA, LOCA- and the guy who TION: CITY HALL EXHIBITION HALL （LOWER BLOCK）. PREVIEW: NOV. bought it is an idiol. 23RD & 24TH. AUCTION: NOV. 2STH.",
+  "blocks": [
+   {
+    "t": "The artist is a genrus，",
+    "h": 0.03286448287963872,
+    "x": 0.49993458701426174,
+    "y": 0.2560836313709758,
+    "w": 0.3334626674652099
+   },
+   {
+    "t": "and the guy who",
+    "h": 0.03211899566650389,
+    "x": 0.5394536176375306,
+    "y": 0.19978352544132394,
+    "w": 0.254426097869873
+   },
+   {
+    "t": "bought it is an idiol.",
+    "h": 0.029151162147522003,
+    "x": 0.5124716572296469,
+    "y": 0.14534883746488914,
+    "w": 0.30385487079620355
+   },
+   {
+    "t": "There are two ways fo interprel this prece.",
+    "h": 0.029116278648376404,
+    "x": 0.17687075437862348,
+    "y": 0.5348837211584487,
+    "w": 0.637188196182251
+   },
+   {
+    "t": "Gallery13",
+    "h": 0.026634101867675786,
+    "x": 0.6527596679372025,
+    "y": 0.8609562049032836,
+    "w": 0.1865441560745238
+   },
+   {
+    "t": "The artist is an idiol.",
+    "h": 0.02502182769775385,
+    "x": 0.5054767205577047,
+    "y": 0.377828802945397,
+    "w": 0.3201839447021485
+   },
+   {
+    "t": "B：",
+    "h": 0.01761627864837645,
+    "x": 0.6485260776614221,
+    "y": 0.322500000433669,
+    "w": 0.04081632494926457
+   },
+   {
+    "t": "A：",
+    "h": 0.01749999999999996,
+    "x": 0.6485260776897668,
+    "y": 0.43600000021990404,
+    "w": 0.04081632494926457
+   },
+   {
+    "t": "RUBBISH, THEN WE INVITE YOU TO",
+    "h": 0.011096081256866452,
+    "x": 0.12005902021234043,
+    "y": 0.33233331146873346,
+    "w": 0.2700878620147705
+   },
+   {
+    "t": "TION: CITY HALL EXHIBITION HALL",
+    "h": 0.009000000000000008,
+    "x": 0.12018140712449332,
+    "y": 0.18149999998442834,
+    "w": 0.2721088409423828
+   },
+   {
+    "t": "（LOWER BLOCK）. PREVIEW: NOV.",
+    "h": 0.009000000000000008,
+    "x": 0.12018140785197931,
+    "y": 0.15099999999302438,
+    "w": 0.2698412656784057
+   },
+   {
+    "t": "23RD & 24TH. AUCTION: NOV. 2STH.",
+    "h": 0.009000000000000008,
+    "x": 0.12018140865407859,
+    "y": 0.12050000000411365,
+    "w": 0.2675736904144287
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a visual pun and ironic text to challenge perceptions of modern art, engaging the audience with humor."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "There are two ways to interpret this piece.",
+   "why_it_won": "Cleverly uses an ambiguous art piece to frame an ironic, engaging invitation to an art auction."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses irony to critique contemporary art, making a bold statement that challenges the viewer's perception of value and skill in art."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Sharp irony challenges art value perception with bold text and object."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "There are two ways to interpret this piece.",
+   "why_it_won": "Sharp irony challenges art valuation; bold, minimalist design amplifies the critique."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Sharp irony mocks art world pretension with bold, minimalist design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to critique art valuation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "There are two ways to interpret this piece.",
+   "why_it_won": "Clever use of irony to provoke thought."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Challenges perceptions of art and value."
+  }
+ }
+}

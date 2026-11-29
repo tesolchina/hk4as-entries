@@ -1,0 +1,141 @@
+{
+ "id": "1715",
+ "year": 2008,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Shanghai",
+ "advertiser": "Greenpeace",
+ "title": "Blood Fountain",
+ "md5": "049ee06ad17a259fdfa87ba2a6b64424",
+ "px": 587,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/268.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:52:10",
+ "A": {
+  "px_w": 587,
+  "px_h": 418,
+  "aspect": 1.404,
+  "white_share": 0.189,
+  "dark_share": 0.0,
+  "saturation": 0.139,
+  "edge_density": 0.054,
+  "text_area": 0.202,
+  "h_seams": 13,
+  "v_seams": 4,
+  "dominant": "#BAB0A2"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 29,
+  "ocr_zh": 4,
+  "ocr_latin": 23,
+  "zh_share": 0.148,
+  "headline_h": 0.0388,
+  "median_h": 0.0368,
+  "type_ratio": 1.06,
+  "text_coverage": 0.014,
+  "ocr_text": "\"Biood Foumtain” GREENPEACE 純色和平",
+  "blocks": [
+   {
+    "t": "\"Biood Foumtain”",
+    "h": 0.03882423813423419,
+    "x": 0.08720930402718477,
+    "y": 0.8897471908534472,
+    "w": 0.1700581359863281
+   },
+   {
+    "t": "GREENPEACE 純色和平",
+    "h": 0.03469387868816931,
+    "x": 0.7093023261275891,
+    "y": 0.08775510149934651,
+    "w": 0.2180232543945313
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual of a blood-red fountain powerfully conveys the urgency of whale hunting, creating a memorable and impactful message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Blood Fountain",
+   "why_it_won": "Visually striking and impactful, the image effectively conveys the urgency of the message through a powerful metaphor."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The shocking visual of a blood-red fountain effectively conveys the urgency of whale slaughter, making a strong, memorable statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Striking visual metaphor for bloodshed, powerful environmental message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Blood Fountain",
+   "why_it_won": "Shocking visual metaphor for bloodshed, powerfully merges image and message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking red fountain mimics blood, powerfully symbolizing violence against animals."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual commentary on water pollution."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Blood Fountain",
+   "why_it_won": "Powerful visual metaphor for environmental issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Raises awareness about water pollution and environmental issues."
+  }
+ }
+}

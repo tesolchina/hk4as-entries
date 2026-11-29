@@ -1,0 +1,211 @@
+{
+ "id": "79",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Best",
+ "agency": "The Ball Partnership",
+ "advertiser": "City Chain Co. Ltd.",
+ "title": "Winter Nostalgia",
+ "md5": "76a7e8fd776c01ce47c6d9d2caac1f91",
+ "px": 501,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/067c.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:57:17",
+ "A": {
+  "px_w": 501,
+  "px_h": 1028,
+  "aspect": 0.487,
+  "white_share": 0.946,
+  "dark_share": 0.016,
+  "saturation": 0.005,
+  "edge_density": 0.067,
+  "text_area": 0.227,
+  "h_seams": 17,
+  "v_seams": 13,
+  "dominant": "#F4F4F4"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 317,
+  "ocr_zh": 0,
+  "ocr_latin": 315,
+  "zh_share": 0.0,
+  "headline_h": 0.0274,
+  "median_h": 0.0216,
+  "type_ratio": 1.27,
+  "text_coverage": 0.19,
+  "ocr_text": "Advertiser CITY CHAIN CO LTD Product/ Sereice SOLVIL ET TITUS Entry Title WINTER NOSTALGIA Agency THE BALL PARTNERSHIP Creative Director MIKE CHU Writer IRIS LO Art Director KINSON CHAN Client Seroice FLORINE YUN Agency Producer ANGELA LEE Production House MOVIOLA PRODUCTION LTD Director DAVID TSUI Cameraman RICHARD WONG Editor ADRIAN BRADY - TOUCHES LTD Music ROMEO DIAZ",
+  "blocks": [
+   {
+    "t": "MOVIOLA PRODUCTION LTD",
+    "h": 0.0273778400421143,
+    "x": 0.16693017289959752,
+    "y": 0.31810166075338675,
+    "w": 0.6541899068154838
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.02632958984375,
+    "x": 0.3311350558252597,
+    "y": 0.4113774338387449,
+    "w": 0.33180647268432373
+   },
+   {
+    "t": "Advertiser",
+    "h": 0.025875944137573215,
+    "x": 0.40130951683636495,
+    "y": 0.9486189275979394,
+    "w": 0.2003817078514022
+   },
+   {
+    "t": "Agency",
+    "h": 0.025601781845092764,
+    "x": 0.42556813060140475,
+    "y": 0.7466959808491478,
+    "w": 0.14598857401822385
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.024635494232177813,
+    "x": 0.3937196044664993,
+    "y": 0.8147171366234456,
+    "w": 0.2125607907649673
+   },
+   {
+    "t": "Editor",
+    "h": 0.023517320632934546,
+    "x": 0.42975131246151377,
+    "y": 0.14667157230564565,
+    "w": 0.12855707595480548
+   },
+   {
+    "t": "Writer",
+    "h": 0.02236337280273437,
+    "x": 0.431778685701093,
+    "y": 0.6170085824081902,
+    "w": 0.13371232990366722
+   },
+   {
+    "t": "Director",
+    "h": 0.022079633712768554,
+    "x": 0.41399411793905005,
+    "y": 0.2805293070631901,
+    "w": 0.1660812346597471
+   },
+   {
+    "t": "RICHARD WONG",
+    "h": 0.02200000000000002,
+    "x": 0.30447761704245885,
+    "y": 0.18749999975362586,
+    "w": 0.3820895404541517
+   },
+   {
+    "t": "ADRIAN BRADY - TOUCHES LTD",
+    "h": 0.02200000000000002,
+    "x": 0.13432836890906572,
+    "y": 0.12049999965091773,
+    "w": 0.7194029633758984
+   },
+   {
+    "t": "Cameraman",
+    "h": 0.02197072792053223,
+    "x": 0.37582852401512346,
+    "y": 0.21296045229152394,
+    "w": 0.24233490240892097
+   },
+   {
+    "t": "Production House",
+    "h": 0.02180232620239264,
+    "x": 0.322388052142861,
+    "y": 0.348837209010622,
+    "w": 0.34626867149400026
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is a credits list, not an advertisement. It won for its clear and concise presentation of production details."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It lists credits for a campaign."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an entry board, not an advertisement. It lists production credits clearly and concisely."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist credit layout, clean hierarchy, typographic precision"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist credit roll; clean hierarchy won award."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist typography conveys nostalgia with elegant simplicity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captivating visuals evoke nostalgia effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Winter Nostalgia: A Timeless Elegance",
+   "why_it_won": "Captivating visuals evoke emotional connection."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of winter themes."
+  }
+ }
+}

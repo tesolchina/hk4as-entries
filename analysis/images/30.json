@@ -1,0 +1,141 @@
+{
+ "id": "30",
+ "year": 1991,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "Ball Direct Marketing ",
+ "advertiser": "Her Thai Restaurant ",
+ "title": "Chili",
+ "md5": "03a0fb1405e708762a1d212955b11eff",
+ "px": 1715,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/026b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:52:55",
+ "A": {
+  "px_w": 1715,
+  "px_h": 1275,
+  "aspect": 1.345,
+  "white_share": 0.493,
+  "dark_share": 0.01,
+  "saturation": 0.068,
+  "edge_density": 0.026,
+  "text_area": 0.083,
+  "h_seams": 22,
+  "v_seams": 23,
+  "dominant": "#DCD5D2"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 32,
+  "ocr_zh": 5,
+  "ocr_latin": 24,
+  "zh_share": 0.172,
+  "headline_h": 0.0762,
+  "median_h": 0.0608,
+  "type_ratio": 1.25,
+  "text_coverage": 0.017,
+  "ocr_text": "“她”來自泰國 Add a bit of spice to your life，",
+  "blocks": [
+   {
+    "t": "Add a bit of spice to your life，",
+    "h": 0.07617174664544868,
+    "x": 0.34728987764100155,
+    "y": 0.4673321311420434,
+    "w": 0.1748328704833984
+   },
+   {
+    "t": "“她”來自泰國",
+    "h": 0.045416676661207744,
+    "x": 0.3876385271752383,
+    "y": 0.5041657772964763,
+    "w": 0.08133128356933594
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using a chili pepper in a matchbox to represent adding \"spice\" to life."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Add a bit of spice to your life.",
+   "why_it_won": "Clever visual pun using a chili in a matchbox to represent adding 'spice' to life, with clear messaging."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun of a chili pepper in a matchbox, suggesting adding \"spice\" to life. Simple, direct, and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: chili as spice of life, packaging as cultural artifact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Add a bit of spice to your life.",
+   "why_it_won": "Clever visual pun: chili as spice of life, culturally resonant packaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun: chili as spice of life, packaging mimics its shape."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a playful message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Add a bit of spice to your life.",
+   "why_it_won": "Clever use of imagery to convey the message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of a chili pepper to convey a message."
+  }
+ }
+}

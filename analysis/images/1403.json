@@ -1,0 +1,155 @@
+{
+ "id": "1403",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Sony ",
+ "title": "Fitting Room",
+ "md5": "9624176341587a17e4a58da788487deb",
+ "px": 2334,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/071.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:29:29",
+ "A": {
+  "px_w": 2334,
+  "px_h": 1470,
+  "aspect": 1.588,
+  "white_share": 0.265,
+  "dark_share": 0.167,
+  "saturation": 0.102,
+  "edge_density": 0.041,
+  "text_area": 0.156,
+  "h_seams": 3,
+  "v_seams": 7,
+  "dominant": "#7B807C"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 72,
+  "ocr_zh": 6,
+  "ocr_latin": 52,
+  "zh_share": 0.103,
+  "headline_h": 0.0302,
+  "median_h": 0.0233,
+  "type_ratio": 1.3,
+  "text_coverage": 0.014,
+  "ocr_text": "So.ner Sony 優質賣頭 熱接 2927.3888 VO: So-net broadband users iust aren't used to waitina .",
+  "blocks": [
+   {
+    "t": "Sony 優質賣頭",
+    "h": 0.030218869163876394,
+    "x": 0.7759290836510693,
+    "y": 0.30415000020238714,
+    "w": 0.11815436068210416
+   },
+   {
+    "t": "熱接 2927.3888",
+    "h": 0.02334869410715945,
+    "x": 0.7761627909297182,
+    "y": 0.271889400889999,
+    "w": 0.16860465055464058
+   },
+   {
+    "t": "So.ner",
+    "h": 0.02321702866327191,
+    "x": 0.7078488360648622,
+    "y": 0.310884354059075,
+    "w": 0.05813953625205859
+   },
+   {
+    "t": "VO: So-net broadband users iust aren't used to waitina .",
+    "h": 0.016392363334188587,
+    "x": 0.6715116342144077,
+    "y": 0.07346938759201638,
+    "w": 0.2906976616474535
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively uses irony to highlight the speed of So-net broadband by showing people waiting for other things."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "So-net Sony 優質寬頻",
+   "why_it_won": "Effectively uses a series of candid shots to convey the idea of not waiting, linking it to broadband speed."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a series of candid, documentary-style photographs to convey a sense of real-life situations and emotions."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Glitch effect visually puns slow broadband, cleverly mocking user frustration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Real-life scenes show impatience with slow internet, subtly selling speed."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Shows impatience with waiting, aligning with broadband speed promise."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative portrayal of waiting in a humorous context."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "So-net broadband users just aren't used to waiting.",
+   "why_it_won": "Effective portrayal of waiting and impatience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative depiction of everyday life and waiting."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "11",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nestle China Ltd",
+ "title": "Category III",
+ "md5": "6514d79c51181c0a2783892b149b6ca6",
+ "px": 1193,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/009.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:48:12",
+ "A": {
+  "px_w": 1193,
+  "px_h": 1590,
+  "aspect": 0.75,
+  "white_share": 0.846,
+  "dark_share": 0.054,
+  "saturation": 0.056,
+  "edge_density": 0.031,
+  "text_area": 0.135,
+  "h_seams": 29,
+  "v_seams": 17,
+  "dominant": "#E5E1E0"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 74,
+  "ocr_zh": 0,
+  "ocr_latin": 71,
+  "zh_share": 0.0,
+  "headline_h": 0.0459,
+  "median_h": 0.0238,
+  "type_ratio": 1.93,
+  "text_coverage": 0.016,
+  "ocr_text": "EXCLUSIVELY FOR ADULTS. A Taste of Temptation.After Eight Chxolate Mints. Aner Xtsghn",
+  "blocks": [
+   {
+    "t": "Aner Xtsghn",
+    "h": 0.04593022918701173,
+    "x": 0.8523255827624189,
+    "y": 0.10813953659614595,
+    "w": 0.08759689331054688
+   },
+   {
+    "t": "A Taste of Temptation.After Eight Chxolate Mints.",
+    "h": 0.023833572387695345,
+    "x": 0.3291786201680916,
+    "y": 0.09472559736639619,
+    "w": 0.3744811197916667
+   },
+   {
+    "t": "EXCLUSIVELY FOR ADULTS.",
+    "h": 0.017686895370483402,
+    "x": 0.6199190449705122,
+    "y": 0.7455167290588824,
+    "w": 0.19820098876953118
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses chocolate mints to form a classical temple, implying sophistication and adult indulgence."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "EXCLUSIVELY FOR ADULTS.",
+   "why_it_won": "Cleverly uses product to form a suggestive symbol, implying adult indulgence and sophistication."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses chocolate mints to form a Roman numeral III, subtly referencing the 'After Eight' name and creating an elegant, sophisticated visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: chocolate mints form adult-only triangle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "EXCLUSIVELY FOR ADULTS.",
+   "why_it_won": "Clever visual pun: chocolate mints form a forbidden adult symbol."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: chocolate mints form a forbidden adult symbol."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey adult exclusivity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Exclusively for Adults.",
+   "why_it_won": "Clever use of imagery to convey adult themes."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of shapes to convey a message."
+  }
+ }
+}

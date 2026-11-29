@@ -1,0 +1,148 @@
+{
+ "id": "1653",
+ "year": 2005,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nestle Hong Kong Limited",
+ "title": "Son",
+ "md5": "1995969e71be159b86710bcd9ec000d9",
+ "px": 1740,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/225.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:41:39",
+ "A": {
+  "px_w": 1740,
+  "px_h": 919,
+  "aspect": 1.893,
+  "white_share": 0.168,
+  "dark_share": 0.001,
+  "saturation": 0.167,
+  "edge_density": 0.053,
+  "text_area": 0.197,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#95878E"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 18,
+  "ocr_zh": 11,
+  "ocr_latin": 6,
+  "zh_share": 0.647,
+  "headline_h": 0.0612,
+  "median_h": 0.0515,
+  "type_ratio": 1.19,
+  "text_coverage": 0.013,
+  "ocr_text": "雀巢 雪の果実 選品質 選雀業X Neste",
+  "blocks": [
+   {
+    "t": "雪の果実",
+    "h": 0.06124190128210827,
+    "x": 0.7272005737608761,
+    "y": 0.18437999299764662,
+    "w": 0.0860810089111328
+   },
+   {
+    "t": "雀巢",
+    "h": 0.05147451704198669,
+    "x": 0.7488932815446372,
+    "y": 0.2610717435255655,
+    "w": 0.04459332275390626
+   },
+   {
+    "t": "選品質 選雀業X Neste",
+    "h": 0.03296703280824598,
+    "x": 0.7500000022066527,
+    "y": 0.038461538650822025,
+    "w": 0.15406976318359378
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly personifies fruit to tell a story, leading to product reveal. Engaging and memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "雪の果実",
+   "why_it_won": "Cleverly uses personification to tell a story about fruit and a popsicle, leading to the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The personification of fruits creates a playful and engaging narrative, leading to the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Whimsical personification of fruit and ice cream creates memorable brand story."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "選品質 選雀巢",
+   "why_it_won": "Whimsical personification of fruit and ice cream creates memorable, playful brand story."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Whimsical personification of fruit and ice cream creates playful brand story."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of personification to engage viewers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "Fruits with a twist of fun",
+   "why_it_won": "Creative use of personification engages viewers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of personification to convey a message."
+  }
+ }
+}

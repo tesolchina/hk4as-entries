@@ -1,0 +1,211 @@
+{
+ "id": "552",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Ikea ",
+ "title": "Sofabed",
+ "md5": "1f251678311f9078bb597e50776687e2",
+ "px": 1165,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/098a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:27:56",
+ "A": {
+  "px_w": 1165,
+  "px_h": 1526,
+  "aspect": 0.763,
+  "white_share": 0.757,
+  "dark_share": 0.059,
+  "saturation": 0.051,
+  "edge_density": 0.087,
+  "text_area": 0.317,
+  "h_seams": 1,
+  "v_seams": 11,
+  "dominant": "#DCD8D4"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 130,
+  "ocr_zh": 14,
+  "ocr_latin": 40,
+  "zh_share": 0.259,
+  "headline_h": 0.0487,
+  "median_h": 0.0144,
+  "type_ratio": 3.39,
+  "text_coverage": 0.043,
+  "ocr_text": "簡 489$29 $/479 $4850 HAKON AE 4150 $840 ODENSに地刊 $83 $57 KAToだりま代な f59 $359 9H786 $1295 HTETANH所 #ON $753 $6986 49900 BOH1 SIOKA $1349 $4498 家係咁減傢俬也瘋狂 IKEEA",
+  "blocks": [
+   {
+    "t": "$1349 $4498",
+    "h": 0.04874881935119635,
+    "x": 0.3607815504815186,
+    "y": 0.07918874706310519,
+    "w": 0.21328935335691757
+   },
+   {
+    "t": "簡",
+    "h": 0.029069766998291002,
+    "x": 0.08761904765554762,
+    "y": 0.9331395352670043,
+    "w": 0.034285714085730154
+   },
+   {
+    "t": "家係咁減傢俬也瘋狂",
+    "h": 0.02738168239593508,
+    "x": 0.13513181484494385,
+    "y": 0.03981612019908809,
+    "w": 0.5887783545497829
+   },
+   {
+    "t": "4150 $840",
+    "h": 0.022282195091247514,
+    "x": 0.7933758380727781,
+    "y": 0.5610941023100235,
+    "w": 0.07675511371417565
+   },
+   {
+    "t": "KAToだりま代な",
+    "h": 0.018837209701538127,
+    "x": 0.09017109287720383,
+    "y": 0.4763662787286298,
+    "w": 0.09600067138671874
+   },
+   {
+    "t": "$/479 $4850",
+    "h": 0.016151162624359117,
+    "x": 0.08761904796186244,
+    "y": 0.5885000001775934,
+    "w": 0.0876190465524656
+   },
+   {
+    "t": "$83 $57",
+    "h": 0.01608139467239389,
+    "x": 0.08952380999042858,
+    "y": 0.4869186049330281,
+    "w": 0.06285714165723807
+   },
+   {
+    "t": "#ON $753",
+    "h": 0.015000000000000013,
+    "x": 0.8000000013856534,
+    "y": 0.320999999948812,
+    "w": 0.07238095084774077
+   },
+   {
+    "t": "$1295",
+    "h": 0.01462790679931647,
+    "x": 0.08952380889868178,
+    "y": 0.37200000009249057,
+    "w": 0.05523809630467727
+   },
+   {
+    "t": "ODENSに地刊",
+    "h": 0.014110018253326362,
+    "x": 0.8029008331437979,
+    "y": 0.5519901610546509,
+    "w": 0.06854265545486316
+   },
+   {
+    "t": "489$29",
+    "h": 0.013499999999999956,
+    "x": 0.8114285713634893,
+    "y": 0.85149999976675,
+    "w": 0.05904761898095767
+   },
+   {
+    "t": "f59 $359",
+    "h": 0.013186046600341728,
+    "x": 0.8038095248808598,
+    "y": 0.4433139536079955,
+    "w": 0.06666666433351853
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of calligraphy and product display to convey value and aspiration for home furnishings."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "不知儉識爆熊堂得睡房",
+   "why_it_won": "Strong visual hierarchy with bold calligraphy and clear product display, effectively communicating value."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a striking visual pun with the calligraphy, contrasting it with the product photos. It's memorable and clever."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever calligraphy pun ties frugality to home comfort, boosting IKEA’s value appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "不但知儉識慳 而且出得廳堂入得睡房",
+   "why_it_won": "Clever calligraphy + product puns turn price cuts into cultural wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay mocks luxury, highlights IKEA’s value with humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative layout showcasing products effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "不但知道睡眠",
+   "why_it_won": "Creative presentation of product pricing and features."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of typography and layout."
+  }
+ }
+}

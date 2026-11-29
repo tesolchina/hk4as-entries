@@ -1,0 +1,148 @@
+{
+ "id": "852",
+ "year": 1998,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "Speedpost ",
+ "title": "Hurdles",
+ "md5": "b0019110ebb5070290fbfd5d6e3e2b11",
+ "px": 1843,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/047.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:46:45",
+ "A": {
+  "px_w": 1843,
+  "px_h": 931,
+  "aspect": 1.98,
+  "white_share": 0.123,
+  "dark_share": 0.008,
+  "saturation": 0.552,
+  "edge_density": 0.145,
+  "text_area": 0.529,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#C76B61"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 45,
+  "ocr_zh": 0,
+  "ocr_latin": 44,
+  "zh_share": 0.0,
+  "headline_h": 0.0287,
+  "median_h": 0.0267,
+  "type_ratio": 1.07,
+  "text_coverage": 0.007,
+  "ocr_text": "WE PUT TIME ON YOUR SIDE. veedPos Interatoral courier",
+  "blocks": [
+   {
+    "t": "WE PUT TIME ON YOUR SIDE.",
+    "h": 0.028735632943634903,
+    "x": 0.2936046486048744,
+    "y": 0.35344827549459157,
+    "w": 0.17441860961914063
+   },
+   {
+    "t": "veedPos",
+    "h": 0.026732673267326756,
+    "x": 0.9375000012863514,
+    "y": 0.07425742604460783,
+    "w": 0.043604648590087836
+   },
+   {
+    "t": "Interatoral courier",
+    "h": 0.014367816471817396,
+    "x": 0.9156976748566076,
+    "y": 0.03160919523178307,
+    "w": 0.06976744079589847
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on overcoming obstacles and saving time, directly linking to courier service benefits."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "WE PUT TIME ON YOUR SIDE.",
+   "why_it_won": "Visually striking and clear message about overcoming obstacles and saving time, relevant for a courier service."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual metaphor of hurdles removed from a track effectively communicates the brand's promise of speed and efficiency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Hurdles as time obstacles; clever visual metaphor for efficiency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "WE PUT TIME ON YOUR SIDE.",
+   "why_it_won": "Visual pun on time赛道 + clear brand benefit wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on time and hurdles, strong brand message."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of hurdles to convey timely service."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WE PUT TIME ON YOUR SIDE.",
+   "why_it_won": "Clever visual metaphor for efficiency and speed."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of hurdles to symbolize overcoming obstacles."
+  }
+ }
+}

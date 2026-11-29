@@ -1,0 +1,211 @@
+{
+ "id": "3976",
+ "year": 2022,
+ "group": "Design & Craft",
+ "medal": "Gold",
+ "agency": "Kids & Dogs",
+ "advertiser": "yuu/ DFI group",
+ "title": "Professor yuu",
+ "md5": "d74a3237a34a0519aa09598441955a4a",
+ "px": 7017,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2022/H-107-0027%20yuu%20to%20me%20-%20Professor%20yuu.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:47:48",
+ "A": {
+  "px_w": 7017,
+  "px_h": 4961,
+  "aspect": 1.414,
+  "white_share": 0.047,
+  "dark_share": 0.16,
+  "saturation": 0.385,
+  "edge_density": 0.111,
+  "text_area": 0.392,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#5C6B79"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 408,
+  "ocr_zh": 0,
+  "ocr_latin": 396,
+  "zh_share": 0.0,
+  "headline_h": 0.1264,
+  "median_h": 0.0186,
+  "type_ratio": 6.78,
+  "text_coverage": 0.124,
+  "ocr_text": "ytome Online Shopping O The Brief： To persuade HK people to experience the all-in-one online shopping platform with delivery to your door. O The ldea： An incredible hero was created to introduce yuu to me, the most incredible online Shopping platform in HK. • The Execution： To differentiate ourselves from the normal celebrity endorsement approach, a 3D printed figure was used alongside a miniature set and props to make the social video more eye catching and viralable. PROFESSOR yUU",
+  "blocks": [
+   {
+    "t": "yUU",
+    "h": 0.1264104107486248,
+    "x": 0.3925660118621123,
+    "y": 0.34757966663201023,
+    "w": 0.18154566628592356
+   },
+   {
+    "t": "ytome",
+    "h": 0.10483870967741937,
+    "x": 0.04215116629655525,
+    "y": 0.8253856922257384,
+    "w": 0.14098836505223833
+   },
+   {
+    "t": "PROFESSOR",
+    "h": 0.10420668977841763,
+    "x": 0.31674094022122706,
+    "y": 0.4797241709447726,
+    "w": 0.3287274194142175
+   },
+   {
+    "t": "O The Brief：",
+    "h": 0.02629727768864576,
+    "x": 0.03331284223963107,
+    "y": 0.7424981792658369,
+    "w": 0.08453710495479524
+   },
+   {
+    "t": "O The ldea：",
+    "h": 0.025433878744802185,
+    "x": 0.03336991837597576,
+    "y": 0.6032994879030643,
+    "w": 0.08006248776874846
+   },
+   {
+    "t": "Online Shopping",
+    "h": 0.024894810659186528,
+    "x": 0.05087209628316919,
+    "y": 0.7966339407398391,
+    "w": 0.13081394679962643
+   },
+   {
+    "t": "Shopping platform in HK.",
+    "h": 0.020687237026647987,
+    "x": 0.05087209543839852,
+    "y": 0.5276998598141898,
+    "w": 0.14244185553656685
+   },
+   {
+    "t": "all-in-one online shopping platform with",
+    "h": 0.01984905561257211,
+    "x": 0.05226792125665372,
+    "y": 0.6867571127351907,
+    "w": 0.2646463484991165
+   },
+   {
+    "t": "celebrity endorsement approach, a 3D printed",
+    "h": 0.01864608842226423,
+    "x": 0.05232557846263693,
+    "y": 0.416837782688832,
+    "w": 0.2543604714529855
+   },
+   {
+    "t": "figure was used alongside a miniature set and",
+    "h": 0.018621609220999757,
+    "x": 0.052325574641808155,
+    "y": 0.3941093968040007,
+    "w": 0.255813961937314
+   },
+   {
+    "t": "props to make the social video more eye catching",
+    "h": 0.01858920970772293,
+    "x": 0.05232558063967708,
+    "y": 0.37166324468020506,
+    "w": 0.27180232698955237
+   },
+   {
+    "t": "To persuade HK people to experience the",
+    "h": 0.01858345021037877,
+    "x": 0.05377907443713375,
+    "y": 0.7103786819609288,
+    "w": 0.26308138408358134
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative use of a 3D-printed figure as a brand ambassador, creating a unique and memorable campaign."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "PROFESSOR yuu",
+   "why_it_won": "Innovative use of a 3D printed figure and miniature sets to create a unique and engaging campaign."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The use of a 3D printed figure and miniature sets creates a unique and engaging visual narrative, making the campaign memorable and viral."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "3D professor figure + miniature set creates viral, memorable brand hero."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "PROFESSOR yuu",
+   "why_it_won": "Memorable 3D character + miniature world made tech feel human and fun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative 3D figure + miniature set made campaign viral and memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Unique approach using 3D printed figure to engage audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Professor yuu: Your Online Shopping Hero",
+   "why_it_won": "Creative use of 3D printing to engage audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of a 3D printed figure to engage viewers."
+  }
+ }
+}

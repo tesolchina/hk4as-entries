@@ -1,0 +1,141 @@
+{
+ "id": "3302",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DMB&B",
+ "advertiser": "Sing Tao Daily",
+ "title": "George Soros",
+ "md5": "0687b888a43a049f7c29208f110c9e09",
+ "px": 1261,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/035.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:54:49",
+ "A": {
+  "px_w": 1261,
+  "px_h": 995,
+  "aspect": 1.267,
+  "white_share": 0.611,
+  "dark_share": 0.0,
+  "saturation": 0.045,
+  "edge_density": 0.002,
+  "text_area": 0.006,
+  "h_seams": 33,
+  "v_seams": 41,
+  "dominant": "#F1ECE6"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 21,
+  "ocr_zh": 18,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0632,
+  "median_h": 0.0466,
+  "type_ratio": 1.35,
+  "text_coverage": 0.028,
+  "ocr_text": "機薈局西隧健再融塗 巴西有雞 美元挫至 108圓",
+  "blocks": [
+   {
+    "t": "巴西有雞 美元挫至 108圓",
+    "h": 0.06315789265022231,
+    "x": 0.625000004802793,
+    "y": 0.857894737937184,
+    "w": 0.3541666564941406
+   },
+   {
+    "t": "機薈局西隧健再融塗",
+    "h": 0.03011353448014442,
+    "x": 0.15970227841863072,
+    "y": 0.9018535458632013,
+    "w": 0.17912887573242187
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a tiny, overwhelmed businessman on a newspaper highlights the burden of economic news."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "巴西有難 美元挫至108圓",
+   "why_it_won": "The ad uses a stark visual of a fallen figure against a newspaper to convey economic distress effectively."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The small figure of a person lying down on a newspaper page creates a visual pun, suggesting exhaustion or defeat related to the news."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Irony in news layout critiques economic headlines with visual punch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "巴西有難 美元挫至108圓",
+   "why_it_won": "Visual pun on falling currency with falling figure; ironic text-image clash."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Visual pun on falling economy with literal falling figure."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Subtle commentary on societal issues through visual contrast."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "Subtle commentary on societal issues through visual contrast."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of text in a visual context."
+  }
+ }
+}

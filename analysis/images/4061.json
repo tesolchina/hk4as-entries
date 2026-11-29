@@ -1,0 +1,211 @@
+{
+ "id": "4061",
+ "year": 2023,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "Leo Burnett",
+ "advertiser": "Cathay",
+ "title": "Nobody Does Rugby Sevens Like Hong Kong",
+ "md5": "450d62c072015746e8f9ed5b79a44de0",
+ "px": 4032,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/H-86-0224_2__IMG_8775%20copy.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:52:12",
+ "A": {
+  "px_w": 4032,
+  "px_h": 3024,
+  "aspect": 1.333,
+  "white_share": 0.005,
+  "dark_share": 0.068,
+  "saturation": 0.398,
+  "edge_density": 0.107,
+  "text_area": 0.351,
+  "h_seams": 3,
+  "v_seams": 0,
+  "dominant": "#7B6D57"
+ },
+ "B": {
+  "ocr_blocks": 17,
+  "ocr_chars": 101,
+  "ocr_zh": 6,
+  "ocr_latin": 83,
+  "zh_share": 0.067,
+  "headline_h": 0.1739,
+  "median_h": 0.0202,
+  "type_ratio": 8.61,
+  "text_coverage": 0.036,
+  "ocr_text": "智港士橋 ★KONG IVENS 190 港 HONG>KONG SEVENS 2023 CATHAY メ八 NOBODY DOES RUGBY SEVENS LIKE HONG KONG > CATHA U- STER THAN KROCKET",
+  "blocks": [
+   {
+    "t": "智港士橋",
+    "h": 0.1738513966716786,
+    "x": 0.11587492307821205,
+    "y": 0.5313953513899901,
+    "w": 0.0844795893109034
+   },
+   {
+    "t": "CATHAY",
+    "h": 0.04700820155875396,
+    "x": 0.5703777972194284,
+    "y": 0.6502455201022145,
+    "w": 0.06359141970437665
+   },
+   {
+    "t": "IVENS",
+    "h": 0.04674616314115976,
+    "x": 0.39171511511952856,
+    "y": 0.6524588938403402,
+    "w": 0.06372204281034927
+   },
+   {
+    "t": "メ八",
+    "h": 0.03485271413490254,
+    "x": 0.8840465115573088,
+    "y": 0.5948062007171561,
+    "w": 0.044453488455878376
+   },
+   {
+    "t": "SEVENS",
+    "h": 0.03395546302593577,
+    "x": 0.6931384806608839,
+    "y": 0.7798282555112166,
+    "w": 0.10509512159559464
+   },
+   {
+    "t": "港",
+    "h": 0.02906976679645512,
+    "x": 0.47674418610585184,
+    "y": 0.6124031012795825,
+    "w": 0.02325581368945895
+   },
+   {
+    "t": "> CATHA",
+    "h": 0.02551638890826513,
+    "x": 0.6252327774460792,
+    "y": 0.5687165796854587,
+    "w": 0.05171706184508307
+   },
+   {
+    "t": "KROCKET",
+    "h": 0.022470143736985637,
+    "x": 0.8095144563119705,
+    "y": 0.4707207219767807,
+    "w": 0.04336894883049858
+   },
+   {
+    "t": "STER THAN",
+    "h": 0.020189986657843995,
+    "x": 0.8088424506608759,
+    "y": 0.48648176284788314,
+    "w": 0.05362419476584779
+   },
+   {
+    "t": "U-",
+    "h": 0.01952596253188199,
+    "x": 0.8880813957472986,
+    "y": 0.5076058201095976,
+    "w": 0.01889534791310632
+   },
+   {
+    "t": "2023",
+    "h": 0.01951058201058209,
+    "x": 0.71656976800019,
+    "y": 0.7595899473487313,
+    "w": 0.05377906844729463
+   },
+   {
+    "t": "LIKE HONG KONG",
+    "h": 0.018998603972177674,
+    "x": 0.5603078509078625,
+    "y": 0.5724202562096954,
+    "w": 0.0580918826754131
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging interactive display promoting a local event with strong branding and cultural elements."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Harnessing AI for... pizza sales",
+   "why_it_won": "Visually engaging with a clear concept, effectively showcasing the creative use of AI for brand engagement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The large rugby ball sculptures and neon signs create an engaging, festive atmosphere, effectively promoting the Hong Kong Sevens event."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cultural fusion in rugby branding, bold visuals, immersive experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "HONG KONG SEVENS 2023",
+   "why_it_won": "Bold scale, cultural fusion, and immersive branding elevate event identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Vibrant fusion of rugby and Hong Kong culture, bold visuals inspire pride."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of the Hong Kong Sevens event."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "NOBODY DOES RUGBY SEVENS LIKE HONG KONG",
+   "why_it_won": "Engaging design that captures the spirit of the event."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of the Hong Kong Sevens event."
+  }
+ }
+}

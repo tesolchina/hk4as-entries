@@ -1,0 +1,169 @@
+{
+ "id": "1204",
+ "year": 2001,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Fingers 10",
+ "advertiser": "Fingers 10 Ltd",
+ "title": "Fingers",
+ "md5": "046bdbcb205aec3f38ade2c416505d60",
+ "px": 1636,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/159.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:16:41",
+ "A": {
+  "px_w": 1636,
+  "px_h": 1004,
+  "aspect": 1.629,
+  "white_share": 0.236,
+  "dark_share": 0.0,
+  "saturation": 0.139,
+  "edge_density": 0.026,
+  "text_area": 0.046,
+  "h_seams": 15,
+  "v_seams": 18,
+  "dominant": "#B3B9AE"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 107,
+  "ocr_zh": 0,
+  "ocr_latin": 104,
+  "zh_share": 0.0,
+  "headline_h": 0.0358,
+  "median_h": 0.0189,
+  "type_ratio": 1.89,
+  "text_coverage": 0.017,
+  "ocr_text": "fingers 10 OUENOLKS VeoLiait insheiwgeof broadbnns. Wa unioue vision brandingrand a user friendly and well desiened web site",
+  "blocks": [
+   {
+    "t": "fingers 10",
+    "h": 0.03576298567681824,
+    "x": 0.3008504185504645,
+    "y": 0.6523312731478712,
+    "w": 0.09306660461425781
+   },
+   {
+    "t": "OUENOLKS",
+    "h": 0.021394028337459958,
+    "x": 0.1002906973275276,
+    "y": 0.26465798084108105,
+    "w": 0.09011627960205076
+   },
+   {
+    "t": "a user friendly and well desiened web site",
+    "h": 0.0189452567395636,
+    "x": 0.3750000034953664,
+    "y": 0.10401891245562134,
+    "w": 0.2776162719726563
+   },
+   {
+    "t": "brandingrand",
+    "h": 0.018912529712391213,
+    "x": 0.4171511621158211,
+    "y": 0.12529550820975388,
+    "w": 0.10610465240478512
+   },
+   {
+    "t": "Wa unioue vision",
+    "h": 0.016548462721734603,
+    "x": 0.375000001281604,
+    "y": 0.15130023674660187,
+    "w": 0.11191860198974612
+   },
+   {
+    "t": "VeoLiait insheiwgeof broadbnns.",
+    "h": 0.014184397284293326,
+    "x": 0.40116279204385,
+    "y": 0.21985815597336678,
+    "w": 0.18604650878906243
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The visual pun of \"fingers 10\" is clever and directly relates to the company's name and digital services."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "fingers 10",
+   "why_it_won": "Clever visual pun with hands forming '10' for the brand name, creating a memorable and unique identity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The visual pun of \"fingers 10\" is clever and memorable, creating a unique brand identity. The design is clean and professional."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on 'fingers 10' as digital interaction metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "fingers 10",
+   "why_it_won": "Clever visual pun on 'fingers' as digits and interface, clean layout, strong brand identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on 'fingers 10' as perfect digital solution."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of digital services."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "fingers 10",
+   "why_it_won": "Effective visual representation of digital services."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative design showcasing web services effectively."
+  }
+ }
+}

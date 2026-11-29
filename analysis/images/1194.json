@@ -1,0 +1,211 @@
+{
+ "id": "1194",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "M&C Saatchi",
+ "advertiser": "Kowloon Dairy",
+ "title": "Garbage/ Wedding Bauquet/ Music Lesson/ Back to Home Town",
+ "md5": "fd63b42600a6ff14d31b9be13cde3ae4",
+ "px": 1596,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/145.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:16:06",
+ "A": {
+  "px_w": 1596,
+  "px_h": 1198,
+  "aspect": 1.332,
+  "white_share": 0.871,
+  "dark_share": 0.0,
+  "saturation": 0.017,
+  "edge_density": 0.041,
+  "text_area": 0.147,
+  "h_seams": 10,
+  "v_seams": 14,
+  "dominant": "#F7F5F5"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 116,
+  "ocr_zh": 37,
+  "ocr_latin": 70,
+  "zh_share": 0.346,
+  "headline_h": 0.0298,
+  "median_h": 0.0212,
+  "type_ratio": 1.4,
+  "text_coverage": 0.021,
+  "ocr_text": "\"Carbage\" “Music Lesson” KOWLOON DAIRY “wedding Bauquet\" 阿登田 點解人生有治多涉 限在我飲維記 \"Back to Home Town” 湖？ KOHLGON BASEY 牛 點鮮人生身咁的字 維佳義飲維認 阿赣闊坊",
+  "blocks": [
+   {
+    "t": "阿赣闊坊",
+    "h": 0.029766661825573748,
+    "x": 0.8511416676142446,
+    "y": 0.06305557754144053,
+    "w": 0.07352530670166024
+   },
+   {
+    "t": "湖？",
+    "h": 0.027296937416777634,
+    "x": 0.5843023257810016,
+    "y": 0.32090545980196794,
+    "w": 0.026162790298461913
+   },
+   {
+    "t": "維佳義飲維認",
+    "h": 0.025828002137286976,
+    "x": 0.852428184437282,
+    "y": 0.08587994497115226,
+    "w": 0.07132352447509771
+   },
+   {
+    "t": "\"Carbage\"",
+    "h": 0.024907743248260172,
+    "x": 0.024714414531487094,
+    "y": 0.9491414069352869,
+    "w": 0.07144293975830078
+   },
+   {
+    "t": "限在我飲維記",
+    "h": 0.023823978104064336,
+    "x": 0.3889445367097676,
+    "y": 0.3058413208123465,
+    "w": 0.06800537872314455
+   },
+   {
+    "t": "“wedding Bauquet\"",
+    "h": 0.023519898222861046,
+    "x": 0.3299418589730196,
+    "y": 0.9494007986656264,
+    "w": 0.12645349121093752
+   },
+   {
+    "t": "阿登田",
+    "h": 0.022373633759317002,
+    "x": 0.3326568667039617,
+    "y": 0.29933104750206296,
+    "w": 0.029837648391723648
+   },
+   {
+    "t": "點解人生有治多涉",
+    "h": 0.0201215921800717,
+    "x": 0.3849510566166073,
+    "y": 0.3248146299426331,
+    "w": 0.07316478729248044
+   },
+   {
+    "t": "點鮮人生身咁的字",
+    "h": 0.019594136630488812,
+    "x": 0.8500709060273723,
+    "y": 0.10647677251231369,
+    "w": 0.07602848815917962
+   },
+   {
+    "t": "“Music Lesson”",
+    "h": 0.019558705915306285,
+    "x": 0.024709302075479216,
+    "y": 0.4158607347770421,
+    "w": 0.10174418640136718
+   },
+   {
+    "t": "\"Back to Home Town”",
+    "h": 0.019558705915306285,
+    "x": 0.4825581376886807,
+    "y": 0.41586073477279006,
+    "w": 0.14244186401367187
+   },
+   {
+    "t": "牛",
+    "h": 0.011605415141058728,
+    "x": 0.5479651163352682,
+    "y": 0.025145068174151408,
+    "w": 0.013081395149231012
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Charming illustrations depict everyday life moments, subtly integrating the product as a comforting presence."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Charming illustrations depict everyday life, subtly integrating the product into relatable scenarios."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The illustrations are charming and relatable, depicting everyday life scenarios with a touch of whimsy. The product integration is subtle and natural."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through whimsical scenes elevates brand nostalgia."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Whimsical scenes tie milk to life’s milestones with emotional resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through everyday scenes with milk brand"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative storytelling through humor and irony."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Creative Takes on Everyday Moments",
+   "why_it_won": "Unique illustrations convey relatable themes effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of everyday life."
+  }
+ }
+}

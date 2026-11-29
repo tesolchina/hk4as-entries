@@ -1,0 +1,190 @@
+{
+ "id": "1386",
+ "year": 2003,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "ICI Paints ",
+ "title": "Horse Racing",
+ "md5": "b1354592c91806b95b3ba3407680e5e0",
+ "px": 932,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/055.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:28:07",
+ "A": {
+  "px_w": 932,
+  "px_h": 1189,
+  "aspect": 0.784,
+  "white_share": 0.306,
+  "dark_share": 0.0,
+  "saturation": 0.099,
+  "edge_density": 0.026,
+  "text_area": 0.072,
+  "h_seams": 35,
+  "v_seams": 23,
+  "dominant": "#DDF1DE"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 92,
+  "ocr_zh": 63,
+  "ocr_latin": 18,
+  "zh_share": 0.778,
+  "headline_h": 0.064,
+  "median_h": 0.0226,
+  "type_ratio": 2.83,
+  "text_coverage": 0.057,
+  "ocr_text": "SFX：感性音樂 MVO：各位聽眾，又係我阿強時間了， 我覺得呢個世界真係好靚， 除有利登漆種種色彩， 仲有三重彩、六環彩， 同埋派彩，仲想點呀？ SLOGAN:ICI利登漆 油漆師傅心得心得 ICI",
+  "blocks": [
+   {
+    "t": "ICI",
+    "h": 0.0639534873962403,
+    "x": 0.8129629643385098,
+    "y": 0.1947674425767968,
+    "w": 0.09259258970922357
+   },
+   {
+    "t": "仲有三重彩、六環彩，",
+    "h": 0.024157661437988365,
+    "x": 0.3479686654091664,
+    "y": 0.7609835415716579,
+    "w": 0.2744220616866131
+   },
+   {
+    "t": "同埋派彩，仲想點呀？",
+    "h": 0.023255813598632824,
+    "x": 0.3481481490472696,
+    "y": 0.7238372096735518,
+    "w": 0.27592592823262113
+   },
+   {
+    "t": "油漆師傅心得心得",
+    "h": 0.023255813598632824,
+    "x": 0.344444446732214,
+    "y": 0.6453488373966685,
+    "w": 0.2277777730202188
+   },
+   {
+    "t": "SFX：感性音樂",
+    "h": 0.022596755981445393,
+    "x": 0.273952878361118,
+    "y": 0.9142789024701274,
+    "w": 0.18179348536900108
+   },
+   {
+    "t": "MVO：各位聽眾，又係我阿強時間了，",
+    "h": 0.02200000000000002,
+    "x": 0.26666666527134714,
+    "y": 0.8749999996942205,
+    "w": 0.4666666692616988
+   },
+   {
+    "t": "SLOGAN:ICI利登漆",
+    "h": 0.02200000000000002,
+    "x": 0.2111111083009649,
+    "y": 0.6844999996925407,
+    "w": 0.2555555616106306
+   },
+   {
+    "t": "除有利登漆種種色彩，",
+    "h": 0.02180232429504403,
+    "x": 0.3481481528527081,
+    "y": 0.8008720938481175,
+    "w": 0.27407406787483063
+   },
+   {
+    "t": "我覺得呢個世界真係好靚，",
+    "h": 0.020511628150939987,
+    "x": 0.34814815006758765,
+    "y": 0.838499999607107,
+    "w": 0.3296296255929129
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, concise, and well-structured presentation of an audio advertisement script."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The ad is a transcript of an audio ad, presented clearly within a speech bubble graphic."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a speech bubble to present the text, which is a common and effective way to convey a message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay + speech bubble design resonates with local audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever use of speech bubble and colloquial voice to humanize paint brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative voice + brand integration in speech bubble format"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of color and design to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "ICI利登漆",
+   "why_it_won": "Effective use of color and messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of color and design elements."
+  }
+ }
+}

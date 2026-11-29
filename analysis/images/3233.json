@@ -1,0 +1,211 @@
+{
+ "id": "3233",
+ "year": 2014,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group, HK",
+ "advertiser": "Orbis",
+ "title": "Don't Look Away",
+ "md5": "1e5c4c3affd6fbaef4c5e0a0335df955",
+ "px": 2739,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/A-1A-0039_1__Orbis_Don't%20Look%20Away_.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:26:57",
+ "A": {
+  "px_w": 2739,
+  "px_h": 2000,
+  "aspect": 1.369,
+  "white_share": 0.186,
+  "dark_share": 0.584,
+  "saturation": 0.11,
+  "edge_density": 0.094,
+  "text_area": 0.366,
+  "h_seams": 6,
+  "v_seams": 7,
+  "dominant": "#4E4B49"
+ },
+ "B": {
+  "ocr_blocks": 40,
+  "ocr_chars": 1504,
+  "ocr_zh": 0,
+  "ocr_latin": 1430,
+  "zh_share": 0.0,
+  "headline_h": 0.0366,
+  "median_h": 0.0141,
+  "type_ratio": 2.6,
+  "text_coverage": 0.133,
+  "ocr_text": "YOUR ATTENTION HAS THE POWER TO RESTORE THE SIGHT OF 39 MILLION PEOPLE A MICROSITE EXPERIENCE THAT CAN ONLY BE ACTIVATED BY YOUR EYES BRIEF Blindness affects up to 39 million people worldwide. 90% of the blind live in third world countries. Sadly,90% of people in developed countries usually turn away when asked for help. Our task, to create a unique and compelling way to connect with people on an emotional level to make them more likely to take positive action. IDEA We created an emotional, interactive web experience showing a boy seeing for the first time after eye surgery. Using eye detection technology on a webcam, we were able to physically demonstrate the importance of paying attention to our campaign message, and show how the simple act of 'not looking away'can dramatically improve a life. When the user looked away, the screen turned black. Butwhen the user made eye-contact with the screen, the darkness disappeared allowing users to see the world through the eyes of the patient. The viewers were then directed to make a donation at the Orbis site or to share this. RESULTS 93% of people who didn't look away donated and shared this on Facebook 27,702 in the first 2 weeks. orbisd",
+  "blocks": [
+   {
+    "t": "27702",
+    "h": 0.036592056274414086,
+    "x": 0.7775120369406664,
+    "y": 0.22273982847897256,
+    "w": 0.06706894923300633
+   },
+   {
+    "t": "Orbis",
+    "h": 0.032037847518920914,
+    "x": 0.21802325708994635,
+    "y": 0.08350000066921315,
+    "w": 0.05232557867565296
+   },
+   {
+    "t": "，LOOK -",
+    "h": 0.0243336524963379,
+    "x": 0.2107253943346756,
+    "y": 0.17999902827764092,
+    "w": 0.08732176175082687
+   },
+   {
+    "t": "DON'T",
+    "h": 0.023533296585082963,
+    "x": 0.11615337031608117,
+    "y": 0.18046442768665683,
+    "w": 0.07292581822750341
+   },
+   {
+    "t": "THE POWER TO RESTORE",
+    "h": 0.02201792812347414,
+    "x": 0.10319767307708051,
+    "y": 0.8484999997251822,
+    "w": 0.28052325840414005
+   },
+   {
+    "t": "AWAY",
+    "h": 0.020486915588378896,
+    "x": 0.30664165057655474,
+    "y": 0.1809916019900193,
+    "w": 0.06694925684128361
+   },
+   {
+    "t": "THE SIGHT OF",
+    "h": 0.02016932296752927,
+    "x": 0.16715116440164451,
+    "y": 0.8124999996904192,
+    "w": 0.15406976407461792
+   },
+   {
+    "t": "39 MILLION PEOPLE",
+    "h": 0.02010756969451899,
+    "x": 0.13226743713060912,
+    "y": 0.7768924303467404,
+    "w": 0.2223837302549042
+   },
+   {
+    "t": "YOUR ATTENTION HAS",
+    "h": 0.020045816421508822,
+    "x": 0.11918604384876691,
+    "y": 0.8864541833336178,
+    "w": 0.2485465168082801
+   },
+   {
+    "t": "user made eye-contact with the screen, the darkness disappeared allowing users to see the world through",
+    "h": 0.018158821105957124,
+    "x": 0.4461960254424255,
+    "y": 0.7250437340429823,
+    "w": 0.4811598283531023
+   },
+   {
+    "t": "「DOvareSMAaE、",
+    "h": 0.01780570125579839,
+    "x": 0.7830004690218467,
+    "y": 0.18869138794497098,
+    "w": 0.05184342878578352
+   },
+   {
+    "t": "RESULTS",
+    "h": 0.016369541168212876,
+    "x": 0.4461830444624368,
+    "y": 0.6790662255884294,
+    "w": 0.0480408884312985
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Compelling visual and clear message. The interactive element and results demonstrate strong engagement and impact."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "YOUR ATTENTION HAS THE POWER TO RESTORE THE SIGHT OF 39 MILLION PEOPLE",
+   "why_it_won": "Powerful image and headline effectively convey the campaign's emotional impact and call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The campaign effectively used interactive technology to create an emotional connection, leading to significant donations and shares."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional tech-driven gaze interaction drove massive donations."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "DON'T LOOK AWAY",
+   "why_it_won": "Emotional tech-driven call to action that converts gaze into donations."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Interactive gaze tech made users feel responsibility to help blind child."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional engagement led to significant donations and awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "YOUR ATTENTION HAS THE POWER TO RESTORE SIGHT",
+   "why_it_won": "Emotional engagement led to significant donations."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Emotional engagement led to significant donations and awareness."
+  }
+ }
+}

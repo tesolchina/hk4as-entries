@@ -1,0 +1,176 @@
+{
+ "id": "3812",
+ "year": 2021,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Volkswagen",
+ "title": "Abandoned Station 2",
+ "md5": "cf36bf55986b861c3dfb0d1069c8eec4",
+ "px": 4796,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/A-6-0079_1__Abandoned%20Station%202.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:41:23",
+ "A": {
+  "px_w": 4796,
+  "px_h": 3392,
+  "aspect": 1.414,
+  "white_share": 0.01,
+  "dark_share": 0.015,
+  "saturation": 0.233,
+  "edge_density": 0.069,
+  "text_area": 0.247,
+  "h_seams": 6,
+  "v_seams": 0,
+  "dominant": "#9FA6A0"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 66,
+  "ocr_zh": 0,
+  "ocr_latin": 53,
+  "zh_share": 0.0,
+  "headline_h": 0.0411,
+  "median_h": 0.0247,
+  "type_ratio": 1.67,
+  "text_coverage": 0.017,
+  "ocr_text": "PEGUIAR 2.009 INO LEAD 2.999 MINI-MART The all-electric ID. range is here DANC",
+  "blocks": [
+   {
+    "t": "2.009",
+    "h": 0.0411325591142182,
+    "x": 0.4709302325638059,
+    "y": 0.5687237031164725,
+    "w": 0.05232558174738805
+   },
+   {
+    "t": "2.999",
+    "h": 0.039048212273425253,
+    "x": 0.46366279015265116,
+    "y": 0.5195071878248607,
+    "w": 0.06831395436847026
+   },
+   {
+    "t": "MINI-MART",
+    "h": 0.031257912955478084,
+    "x": 0.03597085108029902,
+    "y": 0.37385427991218756,
+    "w": 0.11698009097386922
+   },
+   {
+    "t": "The all-electric ID. range is here",
+    "h": 0.02469969531429772,
+    "x": 0.024709305779448788,
+    "y": 0.034907597526185885,
+    "w": 0.26598836505223833
+   },
+   {
+    "t": "INO LEAD",
+    "h": 0.01858345021037866,
+    "x": 0.4738372094714571,
+    "y": 0.5564516127317682,
+    "w": 0.04360465019468279
+   },
+   {
+    "t": "DANC",
+    "h": 0.016479663394109334,
+    "x": 0.9607558156770101,
+    "y": 0.2710378683605158,
+    "w": 0.03779069582621253
+   },
+   {
+    "t": "PEGUIAR",
+    "h": 0.016427104302576212,
+    "x": 0.4767441866779157,
+    "y": 0.6057494868946762,
+    "w": 0.04069767301044763
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a derelict gas station to highlight the obsolescence of fossil fuels with electric cars."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "The all-electric ID. range is here",
+   "why_it_won": "Cleverly uses a desolate gas station to symbolize the obsolescence of fossil fuels, highlighting the future of EVs."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The image cleverly contrasts the obsolescence of fossil fuels with the arrival of electric vehicles, creating a powerful statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Decaying gas station contrasts with VW's electric future, ironic and visually sharp."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "The all-electric ID. range is here",
+   "why_it_won": "Decaying gas station visually mocks fossil fuels, elevating EVs as the future."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Decaying gas station contrasts with VW's electric future."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the contrast between old gas stations and modern electric vehicles."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The all-electric ID. range is here",
+   "why_it_won": "Clever juxtaposition of old gas station with electric vehicle message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of abandoned places."
+  }
+ }
+}

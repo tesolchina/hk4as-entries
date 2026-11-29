@@ -1,0 +1,155 @@
+{
+ "id": "1250",
+ "year": 2002,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "D'Arcy Greater China ",
+ "advertiser": "Philips Lighting ",
+ "title": "Domino",
+ "md5": "399b7371e5c72db9101334d7f623bde6",
+ "px": 1889,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/037.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:18:28",
+ "A": {
+  "px_w": 1889,
+  "px_h": 2477,
+  "aspect": 0.763,
+  "white_share": 0.31,
+  "dark_share": 0.274,
+  "saturation": 0.156,
+  "edge_density": 0.071,
+  "text_area": 0.254,
+  "h_seams": 22,
+  "v_seams": 1,
+  "dominant": "#838181"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 60,
+  "ocr_zh": 0,
+  "ocr_latin": 60,
+  "zh_share": 0.0,
+  "headline_h": 0.0181,
+  "median_h": 0.0168,
+  "type_ratio": 1.07,
+  "text_coverage": 0.008,
+  "ocr_text": "Ecotone The longer lasting light bulb Lets make things betterr PHILIPS",
+  "blocks": [
+   {
+    "t": "PHILIPS",
+    "h": 0.01805086343686746,
+    "x": 0.8341831113498289,
+    "y": 0.09126526636047427,
+    "w": 0.08782425330429477
+   },
+   {
+    "t": "Lets make things betterr",
+    "h": 0.017471188783068303,
+    "x": 0.5599999966515791,
+    "y": 0.08866279035329472,
+    "w": 0.15619048264922286
+   },
+   {
+    "t": "The longer lasting light bulb",
+    "h": 0.016142845923521554,
+    "x": 0.6417687759995597,
+    "y": 0.16292992862020572,
+    "w": 0.19459628957919972
+   },
+   {
+    "t": "Ecotone",
+    "h": 0.010009052870829649,
+    "x": 0.7120954801405649,
+    "y": 0.1835000909147999,
+    "w": 0.0576577887963996
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Effectively demonstrates the product's benefit through a relatable, engaging narrative of effort and reward."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The longer lasting light bulb",
+   "why_it_won": "Effectively uses a domino effect metaphor to illustrate the product's longevity and impact."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a domino effect to symbolize the long-lasting nature of the light bulb, creating a compelling visual narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever domino chain visualizes bulb longevity with playful engineering."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Ecotone The longer lasting light bulb",
+   "why_it_won": "Visual metaphor of domino chain shows bulb's lasting power ingeniously."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative domino chain visually links effort to lasting innovation."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of innovation in lighting."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Ecotone: The longer lasting light bulb",
+   "why_it_won": "Creative representation of innovation and sustainability."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of everyday objects to convey a message."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "1363",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Cerebos (HK) Ltd ",
+ "title": "Housewife",
+ "md5": "8e5e85c416caf0cfd7c196043bcd1233",
+ "px": 2333,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/039.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:26:53",
+ "A": {
+  "px_w": 2333,
+  "px_h": 1488,
+  "aspect": 1.568,
+  "white_share": 0.14,
+  "dark_share": 0.094,
+  "saturation": 0.217,
+  "edge_density": 0.053,
+  "text_area": 0.197,
+  "h_seams": 5,
+  "v_seams": 0,
+  "dominant": "#939177"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 26,
+  "ocr_zh": 21,
+  "ocr_latin": 2,
+  "zh_share": 0.913,
+  "headline_h": 0.0277,
+  "median_h": 0.0242,
+  "type_ratio": 1.14,
+  "text_coverage": 0.007,
+  "ocr_text": "日開氏 雞精 VO：每日一樽白蘭氏，可助你紓緩壓力情緒。",
+  "blocks": [
+   {
+    "t": "雞精",
+    "h": 0.027663984606342895,
+    "x": 0.8124999997063653,
+    "y": 0.2095671985718992,
+    "w": 0.02906976812602924
+   },
+   {
+    "t": "VO：每日一樽白蘭氏，可助你紓緩壓力情緒。",
+    "h": 0.02424420336241362,
+    "x": 0.6670512803316239,
+    "y": 0.06548518210234622,
+    "w": 0.22547958360948206
+   },
+   {
+    "t": "日開氏",
+    "h": 0.02083333333333326,
+    "x": 0.8081395342028964,
+    "y": 0.2526881717645364,
+    "w": 0.03779069889071873
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively portrays the daily grind of a homemaker, leading to the product as a solution for stress relief."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Effectively portrays the mundane, stressful reality of daily life, leading to the product as a solution."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively portrays the daily grind of a woman's life, leading to the product as a solution for stress relief."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Real-life stress contrasted with product’s calm promise."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Real-life stress shown, product offers quiet relief without hype."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Real-life stress contrasted with product’s calm promise."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures everyday family dynamics with authenticity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Every day, a little help can ease your burden.",
+   "why_it_won": "Captures relatable family dynamics and everyday challenges."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures everyday family moments with authenticity."
+  }
+ }
+}

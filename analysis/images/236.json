@@ -1,0 +1,197 @@
+{
+ "id": "236",
+ "year": 1992,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Dentsu, Young & Rubicam",
+ "advertiser": "Xian Janssen ",
+ "title": "Can't Stand Still",
+ "md5": "88f88bce0b2aff4d2ca49dd70afd6b3f",
+ "px": 1838,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/109.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:05:42",
+ "A": {
+  "px_w": 1838,
+  "px_h": 2145,
+  "aspect": 0.857,
+  "white_share": 0.257,
+  "dark_share": 0.232,
+  "saturation": 0.293,
+  "edge_density": 0.063,
+  "text_area": 0.23,
+  "h_seams": 9,
+  "v_seams": 1,
+  "dominant": "#907F79"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 61,
+  "ocr_zh": 49,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0669,
+  "median_h": 0.0116,
+  "type_ratio": 5.79,
+  "text_coverage": 0.007,
+  "ocr_text": "大〇平手生秘は花ぶ 安乐士”片 甲苯眯唑 广谱驱虫药 西安杨你 制药有限公司 安乐士”片 广诺驱虫药 大850片・每片500号克 制西有限公",
+  "blocks": [
+   {
+    "t": "大〇平手生秘は花ぶ",
+    "h": 0.06686046561234937,
+    "x": 0.022033895309577143,
+    "y": 0.20639534942492999,
+    "w": 0.013559327940167749
+   },
+   {
+    "t": "广谱驱虫药",
+    "h": 0.01619497549833815,
+    "x": 0.5931927657959354,
+    "y": 0.12635018682776855,
+    "w": 0.0814110773561828
+   },
+   {
+    "t": "安乐士”片",
+    "h": 0.014769440817144153,
+    "x": 0.5931824424706217,
+    "y": 0.18011527983832631,
+    "w": 0.061092741990115385
+   },
+   {
+    "t": "安乐士”片",
+    "h": 0.014340753546409957,
+    "x": 0.6929836114969254,
+    "y": 0.11101435028567652,
+    "w": 0.054825306457585876
+   },
+   {
+    "t": "甲苯眯唑",
+    "h": 0.011738716722756837,
+    "x": 0.5982889236866052,
+    "y": 0.1438399439834095,
+    "w": 0.05426961008430953
+   },
+   {
+    "t": "广诺驱虫药",
+    "h": 0.011362699737975546,
+    "x": 0.6930668463183712,
+    "y": 0.0866151617790678,
+    "w": 0.05115444278820813
+   },
+   {
+    "t": "大850片・每片500号克",
+    "h": 0.008718807899496417,
+    "x": 0.6930465695687487,
+    "y": 0.07864645255019942,
+    "w": 0.06984895824478043
+   },
+   {
+    "t": "制西有限公",
+    "h": 0.007994802889152886,
+    "x": 0.7033052793208227,
+    "y": 0.06213631952168164,
+    "w": 0.04084706851266029
+   },
+   {
+    "t": "制药有限公司",
+    "h": 0.00745573159366264,
+    "x": 0.598305084453087,
+    "y": 0.03914259089159855,
+    "w": 0.04745762755484262
+   },
+   {
+    "t": "西安杨你",
+    "h": 0.007267441798456398,
+    "x": 0.5999999996437495,
+    "y": 0.04651162796220587,
+    "w": 0.030508475153178893
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes empathy for rural education, subtly linking health to children's well-being and future success."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "优胜奖",
+   "why_it_won": "Evokes aspiration for children's health and education, subtly linking it to the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a narrative of children's education and health, implying the product supports a brighter future. The product shot is clear and well-integrated."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Humanizes medicine through school life narrative"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Human warmth + product trust; rural school life elevates medicine’s social value."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Authentic school life moments captured with emotional depth and cultural context."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of education and community engagement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Inspiring Future Generations",
+   "why_it_won": "Captures the essence of education and hope."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of education and community."
+  }
+ }
+}

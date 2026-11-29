@@ -1,0 +1,197 @@
+{
+ "id": "3366",
+ "year": 1999,
+ "group": "Radio / Audio",
+ "medal": "Silver",
+ "agency": "DMB&B",
+ "advertiser": "HK Family Planning Association",
+ "title": "Generous Donation Variety Show",
+ "md5": "e6beeae0d5bba0a2bfb0a78fe0138553",
+ "px": 1011,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/128.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:59:17",
+ "A": {
+  "px_w": 1011,
+  "px_h": 822,
+  "aspect": 1.23,
+  "white_share": 0.94,
+  "dark_share": 0.01,
+  "saturation": 0.004,
+  "edge_density": 0.068,
+  "text_area": 0.187,
+  "h_seams": 19,
+  "v_seams": 10,
+  "dominant": "#F4F5F4"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 162,
+  "ocr_zh": 107,
+  "ocr_latin": 17,
+  "zh_share": 0.863,
+  "headline_h": 0.0463,
+  "median_h": 0.0371,
+  "type_ratio": 1.25,
+  "text_coverage": 0.165,
+  "ocr_text": "歡樂滿東華 （「歡樂滿東華」Music throughout...） VO： 我哋謹代表廣大有需要嘅市民， 多謝以下各位善長人翁，慷慨捐輸： 林先生捐2億，何先生捐5億，周先生捐4億6千萬， 黎先生捐了億，尹先生捐2億2千萬，梁先生捐4億， 熱血男兒，香港家庭計劃指導會精子銀行， 歡迎各位慷慨解囊，幫助不育夫婦。 捐輸熱線：2712 8442。",
+  "blocks": [
+   {
+    "t": "熱血男兒，香港家庭計劃指導會精子銀行，",
+    "h": 0.04633361563031524,
+    "x": 0.14999999969223485,
+    "y": 0.29212792173855573,
+    "w": 0.5499999999999999
+   },
+   {
+    "t": "（「歡樂滿東華」Music throughout...）",
+    "h": 0.04203398025343785,
+    "x": 0.052183087626600524,
+    "y": 0.750586521226734,
+    "w": 0.5177838134765625
+   },
+   {
+    "t": "歡迎各位慷慨解囊，幫助不育夫婦。",
+    "h": 0.03901503446797161,
+    "x": 0.15250977922430206,
+    "y": 0.22425478929216747,
+    "w": 0.4580552673339844
+   },
+   {
+    "t": "黎先生捐了億，尹先生捐2億2千萬，梁先生捐4億，",
+    "h": 0.03830146554944547,
+    "x": 0.15256141251943744,
+    "y": 0.3762202102236065,
+    "w": 0.6905196533203125
+   },
+   {
+    "t": "多謝以下各位善長人翁，慷慨捐輸：",
+    "h": 0.03819603585669029,
+    "x": 0.1539908643401345,
+    "y": 0.5281027545507179,
+    "w": 0.45364544677734375
+   },
+   {
+    "t": "林先生捐2億，何先生捐5億，周先生捐4億6千萬，",
+    "h": 0.03597346795001155,
+    "x": 0.15406976298267033,
+    "y": 0.45357142807920514,
+    "w": 0.6918604736328124
+   },
+   {
+    "t": "捐輸熱線：2712 8442。",
+    "h": 0.03579116248849867,
+    "x": 0.15261628497959276,
+    "y": 0.1517857138467622,
+    "w": 0.3372092895507812
+   },
+   {
+    "t": "我哋謹代表廣大有需要嘅市民，",
+    "h": 0.034119663496592234,
+    "x": 0.15552325249197582,
+    "y": 0.605166051102144,
+    "w": 0.3938953552246094
+   },
+   {
+    "t": "歡樂滿東華",
+    "h": 0.03392857203184463,
+    "x": 0.05668604324525344,
+    "y": 0.9089285711455769,
+    "w": 0.14389535522460936
+   },
+   {
+    "t": "VO：",
+    "h": 0.027060270602705994,
+    "x": 0.05523255839264626,
+    "y": 0.608856088058092,
+    "w": 0.04651162719726563
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a serious tone to discuss a humorous and unexpected topic, creating an ironic and memorable message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "歡樂滿東華",
+   "why_it_won": "Cleverly subverts expectations of a charity appeal with a shocking, humorous twist."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The text is clear and easy to read, with good contrast against the white background. The layout is simple and effective."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, bold typography drives urgent donation appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "歡樂滿東華",
+   "why_it_won": "Powerful minimalism; text alone conveys urgency and scale of giving."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, direct appeal with precise donation details and contact."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective representation of community support."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Effective representation of community support."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights community contributions and support."
+  }
+ }
+}

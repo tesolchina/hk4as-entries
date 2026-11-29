@@ -1,0 +1,211 @@
+{
+ "id": "2910",
+ "year": 2007,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather",
+ "advertiser": "DHL Worldwide ",
+ "title": "Gridlock",
+ "md5": "e803b895d7c2aef8b99dcd58ff97fb74",
+ "px": 1134,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/E-29-0249_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:45:59",
+ "A": {
+  "px_w": 1134,
+  "px_h": 782,
+  "aspect": 1.45,
+  "white_share": 0.334,
+  "dark_share": 0.17,
+  "saturation": 0.219,
+  "edge_density": 0.136,
+  "text_area": 0.474,
+  "h_seams": 1,
+  "v_seams": 1,
+  "dominant": "#A09A89"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 376,
+  "ocr_zh": 13,
+  "ocr_latin": 350,
+  "zh_share": 0.036,
+  "headline_h": 0.1218,
+  "median_h": 0.0215,
+  "type_ratio": 5.67,
+  "text_coverage": 0.097,
+  "ocr_text": "F到 EKPRESSS 健身月費 $175 ① DHL變快一 貨件準時到 Gridlock To demonstrate DHL's inexplicable ability to deliver on time regardless of conditions, this outdoor piece dominated MTR escalators across Hong Kong. The areas either side and between the escalators were covered with giant bird's-eye view of Hong Kong highways jam-packed with stationary traffic. The moving handrails then acted as a fast lane with a steady flow of little yellow DHL vans racing past.",
+  "blocks": [
+   {
+    "t": "貨件準時到",
+    "h": 0.1217808433201002,
+    "x": 0.436034636417839,
+    "y": 0.2457454577498166,
+    "w": 0.20317350006103518
+   },
+   {
+    "t": "DHL變快一",
+    "h": 0.09892028587451884,
+    "x": 0.4494729674466583,
+    "y": 0.31144175576108646,
+    "w": 0.2316068878173828
+   },
+   {
+    "t": "$175",
+    "h": 0.0319069420081981,
+    "x": 0.021802325841021868,
+    "y": 0.6673684205496266,
+    "w": 0.04069767379760742
+   },
+   {
+    "t": "①",
+    "h": 0.027368421139924437,
+    "x": 0.17587209307327017,
+    "y": 0.46526315804657914,
+    "w": 0.017441860198974618
+   },
+   {
+    "t": "Hong Kong highways jam-packed with stationary traffic. The moving handrails then acted as a fast lane with a steady flow of",
+    "h": 0.026406307496886328,
+    "x": 0.07408978301061331,
+    "y": 0.048634055529684694,
+    "w": 0.6381699829101561
+   },
+   {
+    "t": "健身月費",
+    "h": 0.021739130434782483,
+    "x": 0.023255814634882015,
+    "y": 0.7007246375305172,
+    "w": 0.036337207794189454
+   },
+   {
+    "t": "little yellow DHL vans racing past.",
+    "h": 0.021182303497756738,
+    "x": 0.07412791313959165,
+    "y": 0.02736842138853346,
+    "w": 0.17441859436035156
+   },
+   {
+    "t": "To demonstrate DHL's inexplicable ability to deliver on time regardless of conditions, this outdoor piece dominated MTR",
+    "h": 0.019565217391304346,
+    "x": 0.07558138392078484,
+    "y": 0.10289855095231715,
+    "w": 0.6366279296875
+   },
+   {
+    "t": "escalators across Hong Kong. The areas either side and between the escalators were covered with giant bird's-eye view of",
+    "h": 0.019565217391304346,
+    "x": 0.07558138251406109,
+    "y": 0.07753623166109813,
+    "w": 0.6380814208984374
+   },
+   {
+    "t": "Gridlock",
+    "h": 0.01840504079625216,
+    "x": 0.07399892819819061,
+    "y": 0.1297448482050173,
+    "w": 0.046769584655761726
+   },
+   {
+    "t": "F到",
+    "h": 0.016842105423194753,
+    "x": 0.7921511624515055,
+    "y": 0.8273684210568236,
+    "w": 0.02470930290222173
+   },
+   {
+    "t": "EKPRESSS",
+    "h": 0.010877192884251707,
+    "x": 0.8008720927321001,
+    "y": 0.755789473744506,
+    "w": 0.033430233001709
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the escalator's movement to symbolize DHL's speed through traffic, creating a highly engaging and memorable visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "DHL 應變快一步 貨件準時到",
+   "why_it_won": "Cleverly uses an escalator to visualize DHL's speed through Hong Kong's traffic, creating a memorable and impactful message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the escalator's movement to symbolize DHL's speed through traffic, creating a dynamic and memorable visual."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: escalators as fast lanes amid traffic jams."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "DHL應變快一步 貨件準時到",
+   "why_it_won": "Visual pun on escalator as fast lane; traffic jam contrast highlights DHL speed."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Contrasts gridlock with DHL speed using escalator as highway."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of timely delivery amidst urban congestion."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Gridlock",
+   "why_it_won": "Clever visual metaphor for timely delivery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of delivery amidst urban congestion."
+  }
+ }
+}

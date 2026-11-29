@@ -1,0 +1,211 @@
+{
+ "id": "548",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Supatra's Thai Restaurant ",
+ "title": "Yum",
+ "md5": "faad585e569d1c5c35612ebe94d70dcb",
+ "px": 1636,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/094b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:27:27",
+ "A": {
+  "px_w": 1636,
+  "px_h": 1120,
+  "aspect": 1.461,
+  "white_share": 0.424,
+  "dark_share": 0.007,
+  "saturation": 0.352,
+  "edge_density": 0.086,
+  "text_area": 0.285,
+  "h_seams": 0,
+  "v_seams": 13,
+  "dominant": "#BC8DA9"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 74,
+  "ocr_zh": 1,
+  "ocr_latin": 67,
+  "zh_share": 0.015,
+  "headline_h": 0.1725,
+  "median_h": 0.0996,
+  "type_ratio": 1.73,
+  "text_coverage": 0.191,
+  "ocr_text": "yum 株AS MAE $69 yumn pki merkmo EEE SALAI yum YURA 75 yumn STUETA ik soxdso NEED WE SAY MORE？",
+  "blocks": [
+   {
+    "t": "YURA",
+    "h": 0.1724556414750371,
+    "x": 0.3130480959435593,
+    "y": 0.29877246786130285,
+    "w": 0.19539735412597659
+   },
+   {
+    "t": "yum",
+    "h": 0.14392109891794025,
+    "x": 0.04746651983880867,
+    "y": 0.7864746048695845,
+    "w": 0.20629713439941405
+   },
+   {
+    "t": "yumn",
+    "h": 0.13245950963375341,
+    "x": 0.16403007554687116,
+    "y": 0.049830525671395676,
+    "w": 0.1420589294433594
+   },
+   {
+    "t": "yum",
+    "h": 0.12673540324190236,
+    "x": 0.07033563349414891,
+    "y": 0.26898212256304554,
+    "w": 0.18087744140625
+   },
+   {
+    "t": "yumn",
+    "h": 0.12638615517720697,
+    "x": 0.33419729470239673,
+    "y": 0.7336490633863242,
+    "w": 0.17768417358398442
+   },
+   {
+    "t": "pki",
+    "h": 0.11515150975136856,
+    "x": 0.25416666653645836,
+    "y": 0.6545454579652248,
+    "w": 0.11249999999999999
+   },
+   {
+    "t": "merkmo",
+    "h": 0.10747539213974111,
+    "x": 0.33919422518732467,
+    "y": 0.606189064036882,
+    "w": 0.18129328918457033
+   },
+   {
+    "t": "ik soxdso",
+    "h": 0.09957627345175635,
+    "x": 0.28924418459321255,
+    "y": 0.025423728095802622,
+    "w": 0.20494186401367187
+   },
+   {
+    "t": "$69",
+    "h": 0.03516746298240059,
+    "x": 0.07982271819743347,
+    "y": 0.6107765781101138,
+    "w": 0.0495020065307617
+   },
+   {
+    "t": "75",
+    "h": 0.03177966096975504,
+    "x": 0.16715116284290876,
+    "y": 0.21822033927147844,
+    "w": 0.02906976699829103
+   },
+   {
+    "t": "NEED WE SAY MORE？",
+    "h": 0.021470988057825657,
+    "x": 0.6845930258510856,
+    "y": 0.4872881360528536,
+    "w": 0.1366278991699219
+   },
+   {
+    "t": "EEE SALAI",
+    "h": 0.021347272135045392,
+    "x": 0.22819767541901342,
+    "y": 0.51678832096994,
+    "w": 0.09302325439453124
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of typography to convey deliciousness and cultural context for a Thai restaurant."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "NEED WE SAY MORE?",
+   "why_it_won": "Clever use of typography to evoke taste and a concise, intriguing headline."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The playful typography and repetition of \"yum\" create an engaging and memorable visual, effectively conveying deliciousness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold typography + cultural iconography creates witty, memorable brand statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "NEED WE SAY MORE?",
+   "why_it_won": "Typographic play + cultural iconography creates witty, memorable brand statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold typography and cultural iconography create witty, memorable brand statement."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of typography and imagery to convey humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "NEED WE SAY MORE?",
+   "why_it_won": "Clever use of irony and visual appeal."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of typography and imagery to convey a message."
+  }
+ }
+}

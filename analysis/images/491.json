@@ -1,0 +1,183 @@
+{
+ "id": "491",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "Littering",
+ "md5": "35f4ef4cbd29a09697eec0c06c33d86c",
+ "px": 1662,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/034.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:22:11",
+ "A": {
+  "px_w": 1662,
+  "px_h": 2208,
+  "aspect": 0.753,
+  "white_share": 0.14,
+  "dark_share": 0.68,
+  "saturation": 0.128,
+  "edge_density": 0.058,
+  "text_area": 0.269,
+  "h_seams": 7,
+  "v_seams": 0,
+  "dominant": "#45403F"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 78,
+  "ocr_zh": 0,
+  "ocr_latin": 68,
+  "zh_share": 0.0,
+  "headline_h": 0.0924,
+  "median_h": 0.0348,
+  "type_ratio": 2.66,
+  "text_coverage": 0.108,
+  "ocr_text": "Stop oluting. Swaliowihe consequences. Clean up your act Cull 25285588 Friends of the Earth",
+  "blocks": [
+   {
+    "t": "oluting.",
+    "h": 0.09243874618972558,
+    "x": 0.07872962733199508,
+    "y": 0.15790221145929917,
+    "w": 0.39891751836783623
+   },
+   {
+    "t": "Stop",
+    "h": 0.07871110888494959,
+    "x": 0.17552315412504624,
+    "y": 0.2228350589171746,
+    "w": 0.19857804611701832
+   },
+   {
+    "t": "consequences.",
+    "h": 0.03846652265908068,
+    "x": 0.0345264321462001,
+    "y": 0.045337815189354314,
+    "w": 0.4251097898334086
+   },
+   {
+    "t": "Swaliowihe",
+    "h": 0.037576896556909545,
+    "x": 0.11363846234093054,
+    "y": 0.09591670290563192,
+    "w": 0.31121205537614693
+   },
+   {
+    "t": "Clean up your act",
+    "h": 0.03197674474854395,
+    "x": 0.5501930589599087,
+    "y": 0.24127906949410816,
+    "w": 0.4073358896120073
+   },
+   {
+    "t": "25285588",
+    "h": 0.031217860138934572,
+    "x": 0.6057060454566864,
+    "y": 0.14737036776138934,
+    "w": 0.28089236409799
+   },
+   {
+    "t": "Cull",
+    "h": 0.0263102460598601,
+    "x": 0.5424710409848108,
+    "y": 0.17572463768162772,
+    "w": 0.08108108281802329
+   },
+   {
+    "t": "Friends of the Earth",
+    "h": 0.01962049456610193,
+    "x": 0.6599365232337577,
+    "y": 0.03736000885651658,
+    "w": 0.18784614131482213
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually impactful and disturbing, the ad uses a strong metaphor to convey the dire consequences of pollution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Stop polluting. Or swallow the consequences.",
+   "why_it_won": "Visually arresting and disturbing imagery effectively conveys the dire consequences of pollution, creating a strong call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual narrative of a person consuming various forms of pollution is disturbing and effectively conveys the message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun links pollution to bodily harm, unforgettable impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stop polluting. Or swallow the consequences.",
+   "why_it_won": "Shocking visual metaphor forces confrontation with pollution’s bodily cost."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual metaphor for pollution’s deadly cost."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual message on pollution awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Stop polluting or swallow the consequences.",
+   "why_it_won": "Strong visual metaphor for environmental awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast|exaggeration|visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent|aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Powerful message about pollution and consequences."
+  }
+ }
+}

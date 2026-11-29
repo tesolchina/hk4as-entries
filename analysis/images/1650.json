@@ -1,0 +1,134 @@
+{
+ "id": "1650",
+ "year": 2005,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "JWT Shanghai",
+ "advertiser": "LongYin Review",
+ "title": "Aged Ad",
+ "md5": "84e653e775784ef1e47a4041e8ef3a70",
+ "px": 1762,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/127.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:41:14",
+ "A": {
+  "px_w": 1762,
+  "px_h": 1325,
+  "aspect": 1.33,
+  "white_share": 0.577,
+  "dark_share": 0.0,
+  "saturation": 0.146,
+  "edge_density": 0.039,
+  "text_area": 0.152,
+  "h_seams": 14,
+  "v_seams": 8,
+  "dominant": "#DAC4BC"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 13,
+  "ocr_zh": 13,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0195,
+  "median_h": 0.0195,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "幸好有龍吟糖不断补给新想法",
+  "blocks": [
+   {
+    "t": "幸好有龍吟糖不断补给新想法",
+    "h": 0.019492421378480618,
+    "x": 0.8139534913971884,
+    "y": 0.04633204668892643,
+    "w": 0.1686046447753906
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The image of a box full of concrete blocks ironically suggests the weight of ideas, complemented by the text about new ideas."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "幸好有不断补给新想法",
+   "why_it_won": "Clever visual metaphor for fresh ideas, using a mundane object to represent abstract thought."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image is a straightforward depiction of an object, with text complementing the visual."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Worn box holds fresh ideas—visual metaphor for innovation resilience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "幸好有(電)不斷補給新想法",
+   "why_it_won": "Visual pun on battery + box; clever, minimal, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Worn box holds pristine ideas—ironic contrast highlights innovation's resilience."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative representation of traditional values."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Unboxing the Unexpected",
+   "why_it_won": "Creative representation of surprise and anticipation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of everyday objects in a domestic setting."
+  }
+ }
+}

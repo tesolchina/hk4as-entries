@@ -1,0 +1,211 @@
+{
+ "id": "2277",
+ "year": 2015,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "Cheil",
+ "advertiser": "KKBOX",
+ "title": "Secret Stage",
+ "md5": "65afcca042bcded923dc4e84314c1bd8",
+ "px": 4677,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2015/H-117-0317_1__Secret%20Stage.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:29:14",
+ "A": {
+  "px_w": 4677,
+  "px_h": 3307,
+  "aspect": 1.414,
+  "white_share": 0.005,
+  "dark_share": 0.683,
+  "saturation": 0.57,
+  "edge_density": 0.104,
+  "text_area": 0.41,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#182E3C"
+ },
+ "B": {
+  "ocr_blocks": 43,
+  "ocr_chars": 1411,
+  "ocr_zh": 0,
+  "ocr_latin": 1310,
+  "zh_share": 0.0,
+  "headline_h": 0.1222,
+  "median_h": 0.0144,
+  "type_ratio": 8.47,
+  "text_coverage": 0.154,
+  "ocr_text": "2005 Eason's SECRET STAGE POWERED BYKKbox Eason's SECRET STAGE 2014 2003 1996 B RIEF KKBOX- Asia's biggest music streaming service- wanted to drive trials to its mobile service, for music fans on the move. TRATEGY At the same time, we knew that Asia's hottest artist- Eason Chan - was about to celebrate his 20th anniversary in the music industrv. So with one big idea, we wanted to thank Eason's biggest fans for their support and give 1000s of people a reason to use KKBoX. TDEA We staged an exclusive one-off concert for Eason's biggest fans. But this was no ordinary concert. To unlock venue details and tickets， fans had to prove just how well they knew his music. Using livestream and geolocation technology, 1000s of fans roamed the streets of Hong Kong listening to a playlist of Eason's entire catalogue of songs. Fans then followed the music through the city streets-and let the songs quide them to Eason's Secret Stage. The closer they got, the newer the song that would play. So the better they knew the songs, the better their chances. Follow the music to unlock venue details & tickets. The closer you get, the newer the song that will play. The better you know the songs， the better yo",
+  "blocks": [
+   {
+    "t": "Eason's",
+    "h": 0.12219101315962477,
+    "x": 0.06240940578919657,
+    "y": 0.8105677378053534,
+    "w": 0.3475649091932509
+   },
+   {
+    "t": "SECRET STAGE",
+    "h": 0.0473992827898323,
+    "x": 0.06395348230702758,
+    "y": 0.7597535932922541,
+    "w": 0.3415697794111948
+   },
+   {
+    "t": "STAGE",
+    "h": 0.027045823748616638,
+    "x": 0.4590949728100478,
+    "y": 0.7955119957487111,
+    "w": 0.06872865888807517
+   },
+   {
+    "t": "POWERED BYKKbox",
+    "h": 0.026785482698202467,
+    "x": 0.06395349239778854,
+    "y": 0.7247545584457622,
+    "w": 0.19331394679962638
+   },
+   {
+    "t": "SECRET",
+    "h": 0.02537310842377616,
+    "x": 0.4534336128813578,
+    "y": 0.8209890105074876,
+    "w": 0.08150486719040645
+   },
+   {
+    "t": "TDEA",
+    "h": 0.024640657122640075,
+    "x": 0.3662790697835568,
+    "y": 0.2443531829376534,
+    "w": 0.05668604563152979
+   },
+   {
+    "t": "Eason's",
+    "h": 0.023790760762561036,
+    "x": 0.46355135096687383,
+    "y": 0.8453941473710717,
+    "w": 0.059815902558584044
+   },
+   {
+    "t": "2001",
+    "h": 0.022791023842917202,
+    "x": 0.6758720933752951,
+    "y": 0.5112201963211367,
+    "w": 0.02034883650522379
+   },
+   {
+    "t": "RESULTS",
+    "h": 0.02227295398043383,
+    "x": 0.6713958772681354,
+    "y": 0.2434836464050586,
+    "w": 0.07435940939282615
+   },
+   {
+    "t": "TRATEGY",
+    "h": 0.021112463417427674,
+    "x": 0.0871711901437866,
+    "y": 0.1598749798140524,
+    "w": 0.07711110796247209
+   },
+   {
+    "t": "B RIEF",
+    "h": 0.020896650798524763,
+    "x": 0.07263803272339918,
+    "y": 0.24417179805745182,
+    "w": 0.05094486569601392
+   },
+   {
+    "t": "1999",
+    "h": 0.020697316147000433,
+    "x": 0.859011627864573,
+    "y": 0.40041067825323784,
+    "w": 0.02325581368945895
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of geolocation and music knowledge to engage fans and drive app usage, creating a unique concert experience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Eason's SECRET STAGE",
+   "why_it_won": "Visually engaging concept for a music event, clearly outlining the interactive fan experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively blended technology and fan engagement, creating a unique, interactive experience that drove significant user growth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative geo-located music hunt blending fan loyalty with tech."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Eason's SECRET STAGE POWERED BY KKBOX",
+   "why_it_won": "Innovative geo-located music hunt blending fan knowledge with tech for real-world reward."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative fan engagement via geolocation and music knowledge."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative engagement strategy for music fans."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Eason's Secret Stage",
+   "why_it_won": "Engaging concept that connects fans with music."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging visual representation of music history."
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "690",
+ "year": 1996,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Gallery",
+ "advertiser": "Gallery Ltd ",
+ "title": "Lucky Scroll",
+ "md5": "50b6aef5da43f799d92050931d979452",
+ "px": 1242,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/127.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:37:54",
+ "A": {
+  "px_w": 1242,
+  "px_h": 1733,
+  "aspect": 0.717,
+  "white_share": 0.386,
+  "dark_share": 0.202,
+  "saturation": 0.2,
+  "edge_density": 0.053,
+  "text_area": 0.226,
+  "h_seams": 18,
+  "v_seams": 6,
+  "dominant": "#AE9A92"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 7,
+  "ocr_zh": 7,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0658,
+  "median_h": 0.0658,
+  "type_ratio": 1.0,
+  "text_coverage": 0.051,
+  "ocr_text": "愛唯手萬開力便",
+  "blocks": [
+   {
+    "t": "愛唯手萬開力便",
+    "h": 0.06577098846435547,
+    "x": 0.14735905898402143,
+    "y": 0.8144651964339005,
+    "w": 0.7742012481476639
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns combine traditional Chinese blessings with modern imagery for a unique and engaging design."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "出入平安 得心應手 笑口常開 身壯力健",
+   "why_it_won": "Cleverly combines traditional Chinese blessings with modern imagery, creating a visually engaging and culturally relevant ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The design cleverly combines traditional Chinese characters with modern pop culture icons, creating a striking visual contrast that is both humorous and thought-provoking."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold typography + cultural icons create memorable, layered meaning."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Bold typographic collage merges tradition and pop with ironic wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold typography and cultural mashup create striking visual irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of visual elements to convey a strong message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Artistry Meets Functionality in Design",
+   "why_it_won": "Innovative use of color and composition."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of color and composition."
+  }
+ }
+}

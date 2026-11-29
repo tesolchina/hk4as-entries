@@ -1,0 +1,211 @@
+{
+ "id": "44",
+ "year": 1991,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "MTR Reliability",
+ "md5": "189830826d7b317571ef681d36e3ade2",
+ "px": 2126,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/043.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:54:09",
+ "A": {
+  "px_w": 2126,
+  "px_h": 3187,
+  "aspect": 0.667,
+  "white_share": 0.432,
+  "dark_share": 0.099,
+  "saturation": 0.266,
+  "edge_density": 0.063,
+  "text_area": 0.224,
+  "h_seams": 12,
+  "v_seams": 5,
+  "dominant": "#C0AAA9"
+ },
+ "B": {
+  "ocr_blocks": 21,
+  "ocr_chars": 136,
+  "ocr_zh": 62,
+  "ocr_latin": 30,
+  "zh_share": 0.674,
+  "headline_h": 0.0454,
+  "median_h": 0.0073,
+  "type_ratio": 6.18,
+  "text_coverage": 0.027,
+  "ocr_text": "去跳健康舞 FPAFTY前， 6:04 PM. 去卡拉OK按咪前 何車. 特別的® 給特別的你⋯ 再度 再度 4:08PM. 3:557 PM. 0） 6:12 PM. 6:22 PM. 6:42 PM. 6:45 PN 多医時間扮多炒扮 杯附荐鳳台上 INDAINDA、可不可不要走， 晤發面： 防時間喝多後唱 各話咁快就到",
+  "blocks": [
+   {
+    "t": "再度",
+    "h": 0.045426827003545944,
+    "x": 0.12063235106997727,
+    "y": 0.30808281495281364,
+    "w": 0.08418298328360183
+   },
+   {
+    "t": "杯附荐鳳台上",
+    "h": 0.040848036781607866,
+    "x": 0.5630618294610966,
+    "y": 0.46832397716131935,
+    "w": 0.10654105673616832
+   },
+   {
+    "t": "再度",
+    "h": 0.029941860376068496,
+    "x": 0.22221502473302762,
+    "y": 0.34738372099065806,
+    "w": 0.05709500460835526
+   },
+   {
+    "t": "INDAINDA、可不可不要走，",
+    "h": 0.02646351339227726,
+    "x": 0.4822161545158147,
+    "y": 0.4163291901735293,
+    "w": 0.2031283589432179
+   },
+   {
+    "t": "晤發面：",
+    "h": 0.024418604717948655,
+    "x": 0.6084925206416569,
+    "y": 0.34142441881290353,
+    "w": 0.06449643957760687
+   },
+   {
+    "t": "何車.",
+    "h": 0.02238371979487286,
+    "x": 0.22483199659794706,
+    "y": 0.45552325693561946,
+    "w": 0.04619657241950481
+   },
+   {
+    "t": "特別的®",
+    "h": 0.02163164050247024,
+    "x": 0.1656269938291392,
+    "y": 0.42898709170580795,
+    "w": 0.09364657612869681
+   },
+   {
+    "t": "給特別的你⋯",
+    "h": 0.016887473342110604,
+    "x": 0.2534939531159026,
+    "y": 0.4210460849382077,
+    "w": 0.07503104725763243
+   },
+   {
+    "t": "0） 6:12 PM.",
+    "h": 0.013741495618257882,
+    "x": 0.5475719572955363,
+    "y": 0.7139293689213896,
+    "w": 0.04830444206747375
+   },
+   {
+    "t": "3:557 PM.",
+    "h": 0.007528230865746499,
+    "x": 0.6928104578407638,
+    "y": 0.9112296111737099,
+    "w": 0.030501088441147184
+   },
+   {
+    "t": "4:08PM.",
+    "h": 0.007345860695449957,
+    "x": 0.4161220035590934,
+    "y": 0.8124215810770294,
+    "w": 0.032679739922481355
+   },
+   {
+    "t": "去卡拉OK按咪前",
+    "h": 0.007329447505764364,
+    "x": 0.12636165629197468,
+    "y": 0.5014534884968485,
+    "w": 0.14161219915352338
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns and strong imagery effectively convey the message of time-saving."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "據一早午晚都塞到實",
+   "why_it_won": "Cleverly uses visual metaphor to convey the urgency of traffic delays."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a series of photographs to illustrate the passage of time, creating a clear and relatable narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever time-based visual puns with bold, ironic cultural commentary."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "去跳健康舞减肥前...",
+   "why_it_won": "Visual puns on time and body decay, ironic text-image clash, bold color."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative time-based visual puns on daily routines with bold irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor and visual puns to engage viewers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "再度再嚐鮮",
+   "why_it_won": "Creative use of visual elements and humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey humor."
+  }
+ }
+}

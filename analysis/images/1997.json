@@ -1,0 +1,126 @@
+{
+ "id": "1997",
+ "year": 2009,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Dentsu Hong Kong Ltd",
+ "advertiser": "Hong Kong Yakult Co Ltd",
+ "title": "The 40th anniversary for Yakult  -  Party",
+ "md5": "498f0e85394145c069b8ddeb3a00bd45",
+ "px": 1392,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/054.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:01:57",
+ "A": {
+  "px_w": 1392,
+  "px_h": 1038,
+  "aspect": 1.341,
+  "white_share": 0.166,
+  "dark_share": 0.644,
+  "saturation": 0.535,
+  "edge_density": 0.012,
+  "text_area": 0.072,
+  "h_seams": 28,
+  "v_seams": 41,
+  "dominant": "#4C2F34"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 2,
+   "why_it_won": "Captures an intimate, candid moment, evoking emotion and connection through its warm, low-light aesthetic."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "The image captures an intimate, candid moment, evoking a strong emotional response despite its low clarity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "The image captures a moment of intimacy and connection, evoking a strong emotional response despite its low clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Raw intimacy in dim light evokes unspoken human connection."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Moody, atmospheric capture of intimate human moment in low light."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Raw, moody atmosphere captures intimate human moments in dim light."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures intimate moments in a vibrant atmosphere."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "Captures intimate moments effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures an intimate moment in a vibrant setting."
+  }
+ }
+}

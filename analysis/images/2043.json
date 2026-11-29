@@ -1,0 +1,211 @@
+{
+ "id": "2043",
+ "year": 2009,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "The Wrigley Co (HK) Ltd",
+ "title": "Eclipse - Powerful Breath Freshener",
+ "md5": "9e50152a15da6dd7289a67906c8badaf",
+ "px": 1452,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/177.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:06:19",
+ "A": {
+  "px_w": 1452,
+  "px_h": 2237,
+  "aspect": 0.649,
+  "white_share": 0.522,
+  "dark_share": 0.111,
+  "saturation": 0.215,
+  "edge_density": 0.064,
+  "text_area": 0.228,
+  "h_seams": 13,
+  "v_seams": 3,
+  "dominant": "#BEB1A3"
+ },
+ "B": {
+  "ocr_blocks": 21,
+  "ocr_chars": 556,
+  "ocr_zh": 13,
+  "ocr_latin": 514,
+  "zh_share": 0.025,
+  "headline_h": 0.1618,
+  "median_h": 0.0173,
+  "type_ratio": 9.37,
+  "text_coverage": 0.131,
+  "ocr_text": "口级购示 aR無料內場 沖夏美饌发 $5 • Tablemats • Pub coasters • Door posters • Java Jackets THE PERFECT CUP When someone asks， \"Have youjust had a coffee\"，it almost never actually means Mhave you just had a coffee\". Take the hint on your breath The easy way to freshen breath THE PERFECT CUP People need fresh breath the most when they are socializing with others. We went into their social life and reminded them to take Eclipse during these important occasions - after Coffee, after Smoke and after Meal. Tailored creative messages were embedded at various touch points to remind people \"It is time to take Eclipse\" in an engaging and witty way. 22,000 + of Eclipse Gum was redeemed ...",
+  "blocks": [
+   {
+    "t": "THE PERFECT CUP",
+    "h": 0.16183106232371258,
+    "x": 0.48593054195419005,
+    "y": 0.24123275702850178,
+    "w": 0.06338863004994455
+   },
+   {
+    "t": "THE PERFECT CUP",
+    "h": 0.15870408781731737,
+    "x": 0.8726208745862263,
+    "y": 0.2439983001109275,
+    "w": 0.058965719764226154
+   },
+   {
+    "t": "Mhave you just had a coffee\".",
+    "h": 0.022519265891612905,
+    "x": 0.5561866004613353,
+    "y": 0.33197815549177756,
+    "w": 0.22509151910618974
+   },
+   {
+    "t": "people \"It is time to take Eclipse\" in an engaging and witty way.",
+    "h": 0.02127220931065943,
+    "x": 0.04016755944163219,
+    "y": 0.07255375250677543,
+    "w": 0.6824842300625216
+   },
+   {
+    "t": "22,000 + of Eclipse Gum was redeemed ...",
+    "h": 0.021250965980891157,
+    "x": 0.04008724168104535,
+    "y": 0.03171927480781789,
+    "w": 0.44102196391292187
+   },
+   {
+    "t": "People need fresh breath the most when they are socializing with others. We went",
+    "h": 0.0204356622227182,
+    "x": 0.042439682940219964,
+    "y": 0.1730520968771777,
+    "w": 0.8703915094212724
+   },
+   {
+    "t": "When someone asks， \"Have youjust had",
+    "h": 0.019733248276834092,
+    "x": 0.5546126560044041,
+    "y": 0.36326037865779637,
+    "w": 0.3135001442649148
+   },
+   {
+    "t": "Tailored creative messages were embedded at various touch points to remind",
+    "h": 0.017637997679245898,
+    "x": 0.04250558661985627,
+    "y": 0.09428060735292187,
+    "w": 0.8232662316524622
+   },
+   {
+    "t": "occasions - after Coffee, after Smoke and after Meal.",
+    "h": 0.017561361127074404,
+    "x": 0.040268457263870926,
+    "y": 0.1336014299510715,
+    "w": 0.5659955237522598
+   },
+   {
+    "t": "into their social life and reminded them to take Eclipse during these important",
+    "h": 0.01746913766733127,
+    "x": 0.03803132311478485,
+    "y": 0.15549597835408402,
+    "w": 0.8411633199896695
+   },
+   {
+    "t": "a coffee\"，it almost never actually means",
+    "h": 0.017276202279398523,
+    "x": 0.5568634991422153,
+    "y": 0.3487711451457959,
+    "w": 0.3089935681051459
+   },
+   {
+    "t": "• Door posters",
+    "h": 0.01456303379171342,
+    "x": 0.6462269133127581,
+    "y": 0.4598097080236686,
+    "w": 0.14377404835598528
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of contextual advertising to promote fresh breath after common social activities, leading to high redemption rates."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "When someone asks, \"Have you just had a coffee\", it almost never actually means \"have you just had a coffee\".",
+   "why_it_won": "Cleverly uses a common social cue to promote fresh breath, integrating the product into everyday situations."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly integrated product messaging into everyday social touchpoints, making it relevant and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Smart social context integration boosted gum redemption significantly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever social context integration with product placement in daily rituals."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly embeds gum ads in daily social moments with witty copy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging reminders for fresh breath in social settings."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "The easy way to freshen breath",
+   "why_it_won": "Engaging reminder for social situations."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging reminder for fresh breath during social interactions."
+  }
+ }
+}

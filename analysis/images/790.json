@@ -1,0 +1,169 @@
+{
+ "id": "790",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "DHL Worldwide ",
+ "title": "Manuscript",
+ "md5": "6ff7a447829e00965909aed0a7359e0b",
+ "px": 1830,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/006.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:42:28",
+ "A": {
+  "px_w": 1830,
+  "px_h": 1153,
+  "aspect": 1.587,
+  "white_share": 0.184,
+  "dark_share": 0.282,
+  "saturation": 0.269,
+  "edge_density": 0.21,
+  "text_area": 0.735,
+  "h_seams": 0,
+  "v_seams": 1,
+  "dominant": "#716967"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 335,
+  "ocr_zh": 0,
+  "ocr_latin": 325,
+  "zh_share": 0.0,
+  "headline_h": 0.0257,
+  "median_h": 0.0119,
+  "type_ratio": 2.16,
+  "text_coverage": 0.029,
+  "ocr_text": "Mans of tte wnrld、me e anderstand thr titie andf efIorf put Intn Fah shipment. and wf know how much fepends spon delrverink on Tae every tme Fhals why wrve de uf woriwie sourrmy: wnd Tumbo Bos, to make att-frescht Fasy•wonovations thar will enabie you To delover more （ureks wer WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE？ The world's leading air express service",
+  "blocks": [
+   {
+    "t": "WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE？",
+    "h": 0.025678443151807007,
+    "x": 0.05377905691980061,
+    "y": 0.013492063787957531,
+    "w": 0.6380814208984376
+   },
+   {
+    "t": "The world's leading air express service",
+    "h": 0.013850486846197274,
+    "x": 0.8023255841676428,
+    "y": 0.023015872845235208,
+    "w": 0.1453488311767578
+   },
+   {
+    "t": "Mans of tte wnrld、me",
+    "h": 0.011904761904761973,
+    "x": 0.05377906834810618,
+    "y": 0.9746031744829383,
+    "w": 0.07558139801025392
+   },
+   {
+    "t": "uf woriwie sourrmy: wnd Tumbo Bos, to make att-frescht Fasy•wonovations thar will enabie you To delover more （ureks",
+    "h": 0.011867254499405178,
+    "x": 0.32120941050479973,
+    "y": 0.9556844298609479,
+    "w": 0.3851996765136719
+   },
+   {
+    "t": "wer",
+    "h": 0.011520736936538878,
+    "x": 0.4331395345928955,
+    "y": 0.33410138271260614,
+    "w": 0.033430233001709
+   },
+   {
+    "t": "e anderstand thr titie andf efIorf put Intn Fah shipment. and wf know how much fepends spon delrverink on Tae every tme Fhals why wrve de",
+    "h": 0.009523809523809601,
+    "x": 0.30813952981072656,
+    "y": 0.9746031745079248,
+    "w": 0.47383721923828126
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually represents the effort put into work, implying DHL values and protects that effort."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE?",
+   "why_it_won": "Visually represents the value of work and the care DHL takes, using a relatable office setting."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "The visual pun of coffee cups and crumpled papers representing effort effectively conveys the brand's message of valuing hard work."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: crumpled paper = fragile cargo, DHL = reliable delivery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE?",
+   "why_it_won": "Visually dramatizes care in shipping; elevates mundane to art; DHL as essential partner."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual metaphor for precision and care in shipping."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative representation of effort in logistics."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE?",
+   "why_it_won": "Clever visual metaphor for effort and reliability."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of effort in shipping."
+  }
+ }
+}

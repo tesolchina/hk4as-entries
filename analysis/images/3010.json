@@ -1,0 +1,211 @@
+{
+ "id": "3010",
+ "year": 2010,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Mindshare Hong Kong Limited",
+ "advertiser": "HSBC",
+ "title": "HSBC iphone application",
+ "md5": "316939f969cdf61b67d03ec04a05a096",
+ "px": 2000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/E-37A-0791_1__presentation_board.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:09:42",
+ "A": {
+  "px_w": 2000,
+  "px_h": 3400,
+  "aspect": 0.588,
+  "white_share": 0.176,
+  "dark_share": 0.014,
+  "saturation": 0.694,
+  "edge_density": 0.065,
+  "text_area": 0.198,
+  "h_seams": 24,
+  "v_seams": 2,
+  "dominant": "#DB4E54"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 644,
+  "ocr_zh": 0,
+  "ocr_latin": 615,
+  "zh_share": 0.0,
+  "headline_h": 0.0499,
+  "median_h": 0.0103,
+  "type_ratio": 4.85,
+  "text_coverage": 0.139,
+  "ocr_text": "‘HSBC Credit Card iPhone Applicartion' The Chaillenge Boost HSBC credit card usage The Idea 1 Search engine application in iphone for HSBC credit carrd shopping and dining ofters 1 Instanntly search amnd choose merchamnts nearrby from the wide network of HSBC cardl offers The Execution 《 Searrch a list of shops / restarurants nearrby with HSBC carrd offers with offer detorils highlighted 《 Ist advertiser thart employs GPS and Augmented Reality technology on mobile platform （to locate amnd find the selected merchant） 1 On-screen coupon to enjoy crdditional discount amd offer TOP 10 The Result 1 Over 68,000 application downloads in 6 months = Downloaded by 15% of iphone users in Hong Kong 1 Ramked within top 10 in the Lifestyle Application Category for 6 months",
+  "blocks": [
+   {
+    "t": "‘HSBC Credit Card",
+    "h": 0.049906656601849786,
+    "x": 0.1837603854932514,
+    "y": 0.8793719243428376,
+    "w": 0.6000730590820313
+   },
+   {
+    "t": "TOP 10",
+    "h": 0.04696695215561808,
+    "x": 0.5826278057112027,
+    "y": 0.3645979193280273,
+    "w": 0.3458554992675781
+   },
+   {
+    "t": "iPhone Applicartion'",
+    "h": 0.04170365277458643,
+    "x": 0.19486135125266743,
+    "y": 0.8450111613401816,
+    "w": 0.6424454345703124
+   },
+   {
+    "t": "The Chaillenge",
+    "h": 0.01888779359705306,
+    "x": 0.28339499520452743,
+    "y": 0.7377647103995097,
+    "w": 0.1889375305175781
+   },
+   {
+    "t": "The Result",
+    "h": 0.016253075319177968,
+    "x": 0.587610382429897,
+    "y": 0.33126299723889885,
+    "w": 0.13835948181152347
+   },
+   {
+    "t": "The Idea",
+    "h": 0.014534884060130482,
+    "x": 0.4567901221024597,
+    "y": 0.6351744184592758,
+    "w": 0.11604938507080081
+   },
+   {
+    "t": "The Execution",
+    "h": 0.01453488406013037,
+    "x": 0.19506172617431383,
+    "y": 0.4781976742613223,
+    "w": 0.18024691772460938
+   },
+   {
+    "t": "Boost HSBC credit card usage",
+    "h": 0.014269677330465913,
+    "x": 0.30101266079462674,
+    "y": 0.7178350132066049,
+    "w": 0.23252842712402344
+   },
+   {
+    "t": "HSBC credit carrd shopping and dining",
+    "h": 0.012786919649909634,
+    "x": 0.4763970346432341,
+    "y": 0.6023158929646469,
+    "w": 0.2966325988769531
+   },
+   {
+    "t": "《 Searrch a list of shops / restarurants",
+    "h": 0.0125164391012752,
+    "x": 0.1949090364749643,
+    "y": 0.45714360073173277,
+    "w": 0.28669256591796877
+   },
+   {
+    "t": "1 Instanntly search amnd choose merchamnts",
+    "h": 0.011662145502427057,
+    "x": 0.4566735876535198,
+    "y": 0.5711633472604623,
+    "w": 0.3261208801269531
+   },
+   {
+    "t": "1 Over 68,000 application downloads in 6",
+    "h": 0.0116279074724982,
+    "x": 0.5876543266958282,
+    "y": 0.31104651138551487,
+    "w": 0.3283950500488282
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, concise presentation of a successful mobile app campaign, highlighting innovation and strong results."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "'HSBC Credit Card iPhone Application'",
+   "why_it_won": "Clear presentation of problem, solution, and results for a mobile app."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clearly outlines the challenge, idea, execution, and results of the iPhone application, demonstrating its success."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear case study structure with measurable results and visual hierarchy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "HSBC Credit Card iPhone Application",
+   "why_it_won": "Clear, structured case study with strong results and visual hierarchy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative AR app boosted credit card usage with real-time offers."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of technology to boost credit card usage."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Boost HSBC Credit Card Usage with iPhone App",
+   "why_it_won": "Effective use of visuals to convey app benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective use of visuals to convey information."
+  }
+ }
+}

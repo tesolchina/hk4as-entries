@@ -1,0 +1,162 @@
+{
+ "id": "1769",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Eight Partnership Ltd",
+ "advertiser": "Nokia",
+ "title": "MC FARMER",
+ "md5": "5d0ee702e5a74899c18b29fb1adc8f1b",
+ "px": 588,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/298.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:56:24",
+ "A": {
+  "px_w": 588,
+  "px_h": 613,
+  "aspect": 0.959,
+  "white_share": 0.005,
+  "dark_share": 0.0,
+  "saturation": 0.174,
+  "edge_density": 0.04,
+  "text_area": 0.123,
+  "h_seams": 8,
+  "v_seams": 4,
+  "dominant": "#A79887"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 37,
+  "ocr_zh": 7,
+  "ocr_latin": 28,
+  "zh_share": 0.2,
+  "headline_h": 0.0582,
+  "median_h": 0.0283,
+  "type_ratio": 2.05,
+  "text_coverage": 0.027,
+  "ocr_text": "N酷邦 NSERTES 脂的友源劑 \"The Origin of Cool\" MC Fof",
+  "blocks": [
+   {
+    "t": "MC Fof",
+    "h": 0.058220930099487256,
+    "x": 0.6499999971307892,
+    "y": 0.42877907062629383,
+    "w": 0.1636363676864735
+   },
+   {
+    "t": "N酷邦",
+    "h": 0.048023254394531256,
+    "x": 0.20000000078565783,
+    "y": 0.21947674518871207,
+    "w": 0.13181818066100753
+   },
+   {
+    "t": "脂的友源劑",
+    "h": 0.028338369369506844,
+    "x": 0.18932596347738828,
+    "y": 0.1406273269688525,
+    "w": 0.15771170925422806
+   },
+   {
+    "t": "\"The Origin of Cool\"",
+    "h": 0.02552466964721678,
+    "x": 0.16051279457980083,
+    "y": 0.06322747545829122,
+    "w": 0.210879297027747
+   },
+   {
+    "t": "NSERTES",
+    "h": 0.014616279125213683,
+    "x": 0.22424242290245516,
+    "y": 0.20049999984819644,
+    "w": 0.0893939419011503
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Effectively uses documentary-style imagery to connect traditional culture with modern 'cool' for a youth brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "The Origin of Cool",
+   "why_it_won": "Cleverly juxtaposes traditional rural imagery with modern 'cool' concepts, creating a humorous and memorable brand message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly contrasts rural life with hip-hop culture, creating a humorous and memorable message about the origin of cool."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns tie coolness to brand origin story."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Origin of Cool",
+   "why_it_won": "Visually bold, culturally resonant, and conceptually tight with brand identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visuals and cultural fusion create memorable brand identity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures authentic moments of culture and community."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "The Origin of Cool",
+   "why_it_won": "Captures authentic moments with cultural significance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures cultural essence with humor and warmth."
+  }
+ }
+}

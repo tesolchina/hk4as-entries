@@ -1,0 +1,211 @@
+{
+ "id": "73",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Dentsu, Young & Rubicam ",
+ "advertiser": "Mentholatum",
+ "title": "Man",
+ "md5": "8629d8d383f8217f400751908b91b008",
+ "px": 487,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/065e.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:56:49",
+ "A": {
+  "px_w": 487,
+  "px_h": 1398,
+  "aspect": 0.348,
+  "white_share": 0.865,
+  "dark_share": 0.087,
+  "saturation": 0.054,
+  "edge_density": 0.06,
+  "text_area": 0.181,
+  "h_seams": 36,
+  "v_seams": 10,
+  "dominant": "#E2E0E0"
+ },
+ "B": {
+  "ocr_blocks": 27,
+  "ocr_chars": 293,
+  "ocr_zh": 0,
+  "ocr_latin": 284,
+  "zh_share": 0.0,
+  "headline_h": 0.0279,
+  "median_h": 0.0201,
+  "type_ratio": 1.39,
+  "text_coverage": 0.184,
+  "ocr_text": "BRONZE Advertiser MENTHOLATUM （HK） LTD. Product/ Sereice MENTHOLATUM LIPBALM Entry Title MAN Agency DENTSU, YOUNG & RUBICAM Creative Director GARY JOHNSTON /TERRY COMER Writer IRENE TSE Art Director KENDAL YIM Client Sereice EMILY LI Agency Producer PETER CHAN Production House COLOR AD Director C.F.HO Cameraman HARRY LAM Music SCHTUNG MUSIC",
+  "blocks": [
+   {
+    "t": "GARY JOHNSTON /TERRY COMER",
+    "h": 0.02794809532165532,
+    "x": 0.15340400844304675,
+    "y": 0.4551723739371568,
+    "w": 0.7597691327676006
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.023860746383666975,
+    "x": 0.42055592351611876,
+    "y": 0.5750261485694179,
+    "w": 0.22972148588334013
+   },
+   {
+    "t": "Art Director",
+    "h": 0.02382105445861815,
+    "x": 0.4032738340836628,
+    "y": 0.3794383621206239,
+    "w": 0.260000491964406
+   },
+   {
+    "t": "Product/ Sereice",
+    "h": 0.022203647613525446,
+    "x": 0.37903622554864946,
+    "y": 0.6258546979603923,
+    "w": 0.3169275481125404
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.02202105140686028,
+    "x": 0.35772321971685267,
+    "y": 0.47923626339619163,
+    "w": 0.35549212050163875
+   },
+   {
+    "t": "DENTSU, YOUNG & RUBICAM",
+    "h": 0.02200000000000002,
+    "x": 0.19166666644305558,
+    "y": 0.5070000000348891,
+    "w": 0.6875
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.021579103469848704,
+    "x": 0.35810903359203533,
+    "y": 0.2813733294496519,
+    "w": 0.34637128895726704
+   },
+   {
+    "t": "MENTHOLATUM LIPBALM",
+    "h": 0.0205362310409547,
+    "x": 0.2374999992100693,
+    "y": 0.6070000003739833,
+    "w": 0.6041666666666667
+   },
+   {
+    "t": "MAN",
+    "h": 0.020528985023498536,
+    "x": 0.47083333313271597,
+    "y": 0.557971015041718,
+    "w": 0.12500000000000006
+   },
+   {
+    "t": "MENTHOLATUM （HK） LTD.",
+    "h": 0.020499999999999963,
+    "x": 0.22499999977611945,
+    "y": 0.6550000002978196,
+    "w": 0.625
+   },
+   {
+    "t": "KENDAL YIM",
+    "h": 0.0203294448852539,
+    "x": 0.3829617048764014,
+    "y": 0.36157440800726504,
+    "w": 0.3007432564921763
+   },
+   {
+    "t": "Client Sereice",
+    "h": 0.020311683654785084,
+    "x": 0.3911452820447389,
+    "y": 0.3322575802740071,
+    "w": 0.2805608990548671
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Award for Mentholatum Lipbalm, likely for its creative execution in advertising."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "BRONZE",
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Bronze award."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "This is an entry board, not an advertisement. It won a Bronze award."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'man' as coin profile, minimalist execution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object focus, strong brand symbol, clean typographic hierarchy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: coin shaped like lip balm, minimalist design wins."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective branding for a personal care product."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "MAN",
+   "why_it_won": "Effective visual representation of the product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey the message."
+  }
+ }
+}

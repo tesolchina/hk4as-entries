@@ -1,0 +1,149 @@
+{
+ "id": "1153",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Euro RSCG Partnership",
+ "advertiser": "Winner Food ",
+ "title": "Fork & Spoon",
+ "md5": "c0df4dd4e256781719eca4f650927cd5",
+ "px": 1044,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/087.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:13:06",
+ "A": {
+  "px_w": 1044,
+  "px_h": 1180,
+  "aspect": 0.885,
+  "white_share": 0.139,
+  "dark_share": 0.0,
+  "saturation": 0.131,
+  "edge_density": 0.052,
+  "text_area": 0.163,
+  "h_seams": 12,
+  "v_seams": 1,
+  "dominant": "#9F9795"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 16,
+  "ocr_zh": 2,
+  "ocr_latin": 11,
+  "zh_share": 0.154,
+  "headline_h": 0.0892,
+  "median_h": 0.0429,
+  "type_ratio": 2.08,
+  "text_coverage": 0.083,
+  "ocr_text": "GAUTION！！！ MENT 食 食",
+  "blocks": [
+   {
+    "t": "GAUTION！！！",
+    "h": 0.08918732452392575,
+    "x": 0.06555212414111061,
+    "y": 0.37626273746645655,
+    "w": 0.8771529892743644
+   },
+   {
+    "t": "食",
+    "h": 0.045058139801025354,
+    "x": 0.6929392437562427,
+    "y": 0.043604651217462154,
+    "w": 0.04269294092210674
+   },
+   {
+    "t": "食",
+    "h": 0.04069767379760736,
+    "x": 0.7799671583449518,
+    "y": 0.029069767897707988,
+    "w": 0.04269294092210674
+   },
+   {
+    "t": "MENT",
+    "h": 0.02056976699829105,
+    "x": 0.3924466338984197,
+    "y": 0.03343023291687719,
+    "w": 0.0738916257006974
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 161 (char 160)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "CAUTION!!!",
+   "why_it_won": "Uses humor and visual exaggeration to highlight the product's fresh ingredients."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The personification of ingredients and the urgent \"CAUTION!!!\" create a humorous and memorable ad for instant noodles."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humor + shock value in market scene boosts brand recall."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "CAUTION!!!",
+   "why_it_won": "High-energy street theater with bold typography grabs attention and conveys urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Personified noodles create humor and urgency in market scene."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to highlight food freshness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Caution!!!",
+   "why_it_won": "Creative use of humor to convey freshness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "why_it_won": "Humorous take on food safety and freshness."
+  }
+ }
+}

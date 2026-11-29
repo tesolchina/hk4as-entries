@@ -1,0 +1,134 @@
+{
+ "id": "3290",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DMB&B",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Water Colours",
+ "md5": "289070b19462d0e090910205cd7207d7",
+ "px": 1243,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/024.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:53:55",
+ "A": {
+  "px_w": 1243,
+  "px_h": 813,
+  "aspect": 1.529,
+  "white_share": 0.846,
+  "dark_share": 0.009,
+  "saturation": 0.07,
+  "edge_density": 0.053,
+  "text_area": 0.158,
+  "h_seams": 17,
+  "v_seams": 19,
+  "dominant": "#ECE4DF"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 5,
+  "ocr_zh": 0,
+  "ocr_latin": 5,
+  "zh_share": 0.0,
+  "headline_h": 0.0179,
+  "median_h": 0.0179,
+  "type_ratio": 1.0,
+  "text_coverage": 0.001,
+  "ocr_text": "COLOU",
+  "blocks": [
+   {
+    "t": "COLOU",
+    "h": 0.017869521353952034,
+    "x": 0.6468023262446204,
+    "y": 0.4732415900738042,
+    "w": 0.036337207794189474
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using a toothpaste tube among paint tubes to highlight product quality."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun comparing paint tubes to a toothpaste tube, implying artistic quality for Crest."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of replacing a paint tube with toothpaste is clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Toothpaste masquerades as paint—clever visual twist on creativity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun: toothpaste as paint tube, subverts expectations."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Toothpaste masquerades as paint—clever twist on creativity and routine."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of color tubes to convey a humorous message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Art Supplies for Your Smile",
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever juxtaposition of paint and toothpaste."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "1091",
+ "year": 2001,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "ING Life ",
+ "title": "Comb",
+ "md5": "8ae18a76e2208c4f9af4d488fa9e6dda",
+ "px": 888,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/005.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:09:11",
+ "A": {
+  "px_w": 888,
+  "px_h": 1287,
+  "aspect": 0.69,
+  "white_share": 0.434,
+  "dark_share": 0.0,
+  "saturation": 0.109,
+  "edge_density": 0.023,
+  "text_area": 0.078,
+  "h_seams": 37,
+  "v_seams": 17,
+  "dominant": "#A6A5B1"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 7,
+  "ocr_zh": 3,
+  "ocr_latin": 3,
+  "zh_share": 0.5,
+  "headline_h": 0.0296,
+  "median_h": 0.0229,
+  "type_ratio": 1.29,
+  "text_coverage": 0.007,
+  "ocr_text": "ING. 安素人",
+  "blocks": [
+   {
+    "t": "ING.",
+    "h": 0.029566288948059016,
+    "x": 0.6371574189972622,
+    "y": 0.15458856720727898,
+    "w": 0.1339955758357393
+   },
+   {
+    "t": "安素人",
+    "h": 0.016220929622650204,
+    "x": 0.644210526878016,
+    "y": 0.11627906990320647,
+    "w": 0.16210526176120932
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a relatable, everyday struggle of falling asleep on public transport, subtly linking it to the brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Captures a relatable, everyday moment of care, subtly linking it to the brand's message of protection."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The sequence of images effectively tells a story, leading to the brand reveal. It's relatable and intriguing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Subtle human moment implies care, aligning with insurance brand values."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Subtle human moment implies care; brand as silent guardian."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Subtle humor in mundane commute, humanizing brand with relatable moment."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a relatable moment of urban life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "Unique visual style and commentary on urban life."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a moment of human interaction in a unique setting."
+  }
+ }
+}

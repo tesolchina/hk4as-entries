@@ -1,0 +1,197 @@
+{
+ "id": "1375",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Grey Worldwide Guangzhou",
+ "advertiser": "Sam's Garden Foodstuffs Co Ltd ",
+ "title": "Street",
+ "md5": "804abf3aa3dba86dddae4bf86e9f551c",
+ "px": 2331,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/046.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:27:27",
+ "A": {
+  "px_w": 2331,
+  "px_h": 1403,
+  "aspect": 1.661,
+  "white_share": 0.177,
+  "dark_share": 0.202,
+  "saturation": 0.165,
+  "edge_density": 0.069,
+  "text_area": 0.324,
+  "h_seams": 4,
+  "v_seams": 0,
+  "dominant": "#A7ACA8"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 91,
+  "ocr_zh": 38,
+  "ocr_latin": 46,
+  "zh_share": 0.452,
+  "headline_h": 0.0655,
+  "median_h": 0.0231,
+  "type_ratio": 2.84,
+  "text_coverage": 0.038,
+  "ocr_text": "SFX：撞擊約叫聲 SFX：撞擊聲 SFX：撞擊聲 來点车欠的 西而米 裹心 Have something soft Brand: Xue Li Ci SFX：撞擊聲 SUPER：硬的讓你不開心，來點軟一雪麗糍",
+  "blocks": [
+   {
+    "t": "來点车欠的",
+    "h": 0.06552706552706555,
+    "x": 0.3895348846339377,
+    "y": 0.3091168103060473,
+    "w": 0.15697674236003156
+   },
+   {
+    "t": "西而米",
+    "h": 0.06312834639155285,
+    "x": 0.7177089679742285,
+    "y": 0.3406718748922528,
+    "w": 0.12542061126866022
+   },
+   {
+    "t": "裹心",
+    "h": 0.055679424535854616,
+    "x": 0.8750000011185604,
+    "y": 0.21497584575785011,
+    "w": 0.06104650873671669
+   },
+   {
+    "t": "SFX：撞擊聲",
+    "h": 0.023504721812712792,
+    "x": 0.0158787287405051,
+    "y": 0.04259546539627379,
+    "w": 0.061265798212120096
+   },
+   {
+    "t": "SFX：撞擊聲",
+    "h": 0.023312902858114604,
+    "x": 0.34438087291040126,
+    "y": 0.5475222925821134,
+    "w": 0.06269174251916276
+   },
+   {
+    "t": "SFX：撞擊聲",
+    "h": 0.02287295061638539,
+    "x": 0.6728953524518398,
+    "y": 0.5477422693799583,
+    "w": 0.06263952762348579
+   },
+   {
+    "t": "SFX：撞擊約叫聲",
+    "h": 0.022079772079772075,
+    "x": 0.014534883420003962,
+    "y": 0.5455840457212463,
+    "w": 0.0857558144099921
+   },
+   {
+    "t": "SUPER：硬的讓你不開心，來點軟一雪麗糍",
+    "h": 0.022079772079772075,
+    "x": 0.3459302389072641,
+    "y": 0.04344729335006492,
+    "w": 0.22383719652022144
+   },
+   {
+    "t": "Have something soft",
+    "h": 0.02173913102543923,
+    "x": 0.43604651414293205,
+    "y": 0.11594202870281789,
+    "w": 0.13226743668675633
+   },
+   {
+    "t": "Brand: Xue Li Ci",
+    "h": 0.019447540625547766,
+    "x": 0.7776162785405892,
+    "y": 0.11823361854218184,
+    "w": 0.10901162881998427
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous exaggeration of everyday frustrations leading to a need for a soft, comforting snack."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Have something soft",
+   "why_it_won": "Uses exaggerated humor to connect a hard impact with the desire for something soft and comforting."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses humor and contrast to highlight the product's softness, creating a memorable and relatable message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Contrasts violent SFX with soft product via visual pun"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "來點軟的",
+   "why_it_won": "Juxtaposes violent SFX with soft product; irony creates memorable contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Contrasts harsh SFX with soft product, clever visual pun wins."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Have something soft",
+   "why_it_won": "Clever use of humor to convey softness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  }
+ }
+}

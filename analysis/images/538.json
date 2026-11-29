@@ -1,0 +1,176 @@
+{
+ "id": "538",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "South China Morning Post ",
+ "title": "Flower",
+ "md5": "9f17026af97fe90fc6af24db5f3e8e0f",
+ "px": 1626,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/085a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:26:31",
+ "A": {
+  "px_w": 1626,
+  "px_h": 1224,
+  "aspect": 1.328,
+  "white_share": 0.903,
+  "dark_share": 0.005,
+  "saturation": 0.066,
+  "edge_density": 0.044,
+  "text_area": 0.14,
+  "h_seams": 5,
+  "v_seams": 14,
+  "dominant": "#F5E9EA"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 184,
+  "ocr_zh": 0,
+  "ocr_latin": 173,
+  "zh_share": 0.0,
+  "headline_h": 0.6216,
+  "median_h": 0.0195,
+  "type_ratio": 31.88,
+  "text_coverage": 0.036,
+  "ocr_text": "ZLNENH INnd TVildvo XOVa SNIH8 3M GInoMS Ho ORIS THIS JUST A PAIR OF BIRDS PREPARING FOR SPRING？ OR IS GINSENG REALLY AM APHRODISIAC？ IS THIS WHAT MOUNT PINATUBO IS UP TO IN 1994？ Sonath China Horning Prst- GET IT IN WRITING，",
+  "blocks": [
+   {
+    "t": "ORIS THIS JUST A PAIR OF BIRDS PREPARING FOR SPRING？",
+    "h": 0.6216216270983772,
+    "x": 0.09302323583610002,
+    "y": 0.22200772370949862,
+    "w": 0.015988416671752922
+   },
+   {
+    "t": "OR IS GINSENG REALLY AM APHRODISIAC？",
+    "h": 0.440154421376992,
+    "x": 0.8706395191782376,
+    "y": 0.3127413245753392,
+    "w": 0.014534913539886563
+   },
+   {
+    "t": "INnd TVildvo XOVa SNIH8 3M GInoMS Ho",
+    "h": 0.01950499166055497,
+    "x": 0.36191860142136945,
+    "y": 0.8685258961983277,
+    "w": 0.3313953552246094
+   },
+   {
+    "t": "IS THIS WHAT MOUNT PINATUBO IS UP TO IN 1994？",
+    "h": 0.019497300207535817,
+    "x": 0.29215115852277884,
+    "y": 0.1812749004103128,
+    "w": 0.3953488464355468
+   },
+   {
+    "t": "GET IT IN WRITING，",
+    "h": 0.01946653502870843,
+    "x": 0.7892441894744936,
+    "y": 0.04826254846296929,
+    "w": 0.15261627197265626
+   },
+   {
+    "t": "ZLNENH",
+    "h": 0.01767409338577486,
+    "x": 0.28631431966062715,
+    "y": 0.8685760810660039,
+    "w": 0.06399926757812496
+   },
+   {
+    "t": "Sonath China Horning Prst-",
+    "h": 0.013513513136986566,
+    "x": 0.8110465124342966,
+    "y": 0.08880308900073675,
+    "w": 0.11627906799316401
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses ambiguous imagery and questions to highlight the need for reliable information."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "GET IT IN WRITING.",
+   "why_it_won": "Cleverly uses ambiguous imagery and questions to highlight the need for clear, written information from the newspaper."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses ambiguous imagery and questions to highlight the need for clear, written information, effectively promoting the newspaper."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun linking birds, eruption, and social commentary."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "GET IT IN WRITING.",
+   "why_it_won": "Visual pun on birds/sprouts critiques news with wit and layered irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual pun critiques capital punishment with dark irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to provoke thought."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "GET IT IN WRITING.",
+   "why_it_won": "Clever use of imagery and text to provoke thought."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of imagery and text to provoke thought."
+  }
+ }
+}

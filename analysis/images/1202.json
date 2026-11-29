@@ -1,0 +1,204 @@
+{
+ "id": "1202",
+ "year": 2001,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Fingers 10",
+ "advertiser": "I.T Ltd",
+ "title": "Fashion Chemistry",
+ "md5": "08c1a93522b8670d0447de5a043b6d4f",
+ "px": 1634,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/155.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:16:38",
+ "A": {
+  "px_w": 1634,
+  "px_h": 785,
+  "aspect": 2.082,
+  "white_share": 0.607,
+  "dark_share": 0.0,
+  "saturation": 0.053,
+  "edge_density": 0.056,
+  "text_area": 0.248,
+  "h_seams": 3,
+  "v_seams": 5,
+  "dominant": "#D6D4D4"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 169,
+  "ocr_zh": 0,
+  "ocr_latin": 150,
+  "zh_share": 0.0,
+  "headline_h": 0.0727,
+  "median_h": 0.0213,
+  "type_ratio": 3.41,
+  "text_coverage": 0.026,
+  "ocr_text": "Lloshion neys 20471120 5351 Pour Les Hommes e1 LES Fermes 5cm Abcnouse Abcnouse Devinetre Alexander McQueen Alexancre Herchevitch Arn Demeulemeester Arme Soprie De Comp Reseng' Sontos hour INi 2100",
+  "blocks": [
+   {
+    "t": "INi",
+    "h": 0.07272727489471431,
+    "x": 0.7659883708590485,
+    "y": 0.5303030298253701,
+    "w": 0.03052325820922852
+   },
+   {
+    "t": "Lloshion neys",
+    "h": 0.025000000000000022,
+    "x": 0.03488372056535587,
+    "y": 0.7541666667272727,
+    "w": 0.11337209320068359
+   },
+   {
+    "t": "Arme Soprie De Comp",
+    "h": 0.025000000000000022,
+    "x": 0.01889535275552437,
+    "y": 0.454166666969697,
+    "w": 0.11773255157470702
+   },
+   {
+    "t": "20471120",
+    "h": 0.02485190133253734,
+    "x": 0.017407777441313898,
+    "y": 0.6906043529188859,
+    "w": 0.04948677062988281
+   },
+   {
+    "t": "Abcnouse Devinetre",
+    "h": 0.02443181872367861,
+    "x": 0.017441859846541532,
+    "y": 0.5604166665264505,
+    "w": 0.10610465240478516
+   },
+   {
+    "t": "5351 Pour Les Hommes",
+    "h": 0.02130681773026788,
+    "x": 0.01889534864019626,
+    "y": 0.6635416669583931,
+    "w": 0.11337209320068359
+   },
+   {
+    "t": "Arn Demeulemeester",
+    "h": 0.02130681773026788,
+    "x": 0.018895351054394154,
+    "y": 0.4818181821755696,
+    "w": 0.11046511077880858
+   },
+   {
+    "t": "Reseng' Sontos",
+    "h": 0.02130681773026777,
+    "x": 0.018895349812200535,
+    "y": 0.43020833362892885,
+    "w": 0.07703488159179687
+   },
+   {
+    "t": "Alexander McQueen",
+    "h": 0.021212120850880978,
+    "x": 0.018895348118855765,
+    "y": 0.5363636365642679,
+    "w": 0.10610465240478514
+   },
+   {
+    "t": "e1 LES Fermes",
+    "h": 0.021212120850880867,
+    "x": 0.01889534736115211,
+    "y": 0.642424242653072,
+    "w": 0.07558139801025392
+   },
+   {
+    "t": "Alexancre Herchevitch",
+    "h": 0.021212120850880867,
+    "x": 0.018895349658706807,
+    "y": 0.5090909093057423,
+    "w": 0.11627906799316408
+   },
+   {
+    "t": "5cm",
+    "h": 0.018750000000000044,
+    "x": 0.018895349248579166,
+    "y": 0.6177083336957716,
+    "w": 0.027616277694702148
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective digital design for a fashion brand, showcasing news and store information clearly."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The design is clean and functional, effectively presenting information and images in a structured layout."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean digital interface blends fashion with brand identity seamlessly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Clean digital interface aesthetic aligns with brand identity and user experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean digital interface blends fashion with tech aesthetics seamlessly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative design showcasing fashion trends effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Fashion News and Trends",
+   "why_it_won": "Innovative layout and modern aesthetic."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative design showcasing fashion and branding."
+  }
+ }
+}

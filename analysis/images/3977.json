@@ -1,0 +1,211 @@
+{
+ "id": "3977",
+ "year": 2022,
+ "group": "Design & Craft",
+ "medal": "Gold",
+ "agency": "Kids & Dogs",
+ "advertiser": "yuu/ DFI group",
+ "title": "Long-legged Wonder Woman",
+ "md5": "8e7294cf986e13d830ab40f47b60e9fd",
+ "px": 7017,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2022/H-107-0028%20yuu%20to%20me%20-%20Long-legged%20Wonder%20Woman.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:47:50",
+ "A": {
+  "px_w": 7017,
+  "px_h": 4961,
+  "aspect": 1.414,
+  "white_share": 0.017,
+  "dark_share": 0.166,
+  "saturation": 0.528,
+  "edge_density": 0.111,
+  "text_area": 0.393,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#834C4C"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 418,
+  "ocr_zh": 0,
+  "ocr_latin": 403,
+  "zh_share": 0.0,
+  "headline_h": 0.1048,
+  "median_h": 0.0196,
+  "type_ratio": 5.36,
+  "text_coverage": 0.12,
+  "ocr_text": "ytome Online Shopping • The Brief： To persuade HK people to experience the all-in-one online shopping platform with delivery to your door. • The ldea： An incredible hero was created to introduce yuu to me, the most incredible online shopping platform in HK. • The Execution： To differentiate ourselves from the normal celebrity endorsement approach, a 3D printed figure was used alongside a miniature set and props to make the social video more eye catching and viralable. LONG-LEGGED WONDER WOMAN",
+  "blocks": [
+   {
+    "t": "ytome",
+    "h": 0.10483870967741937,
+    "x": 0.03343023607398983,
+    "y": 0.8418653573557986,
+    "w": 0.14098836505223833
+   },
+   {
+    "t": "WONDER WOMAN",
+    "h": 0.09533901669367162,
+    "x": 0.32040162671811906,
+    "y": 0.2552716714096881,
+    "w": 0.3508634113130115
+   },
+   {
+    "t": "LONG-LEGGED",
+    "h": 0.0656532030787742,
+    "x": 0.35153485443338667,
+    "y": 0.3251323272317357,
+    "w": 0.28523015219067777
+   },
+   {
+    "t": "• The Execution：",
+    "h": 0.02962012377895451,
+    "x": 0.024656045811394474,
+    "y": 0.49443018474992206,
+    "w": 0.11638558100140284
+   },
+   {
+    "t": "Online Shopping",
+    "h": 0.024668736344132802,
+    "x": 0.043604647910135165,
+    "y": 0.8131136045539429,
+    "w": 0.1293604714529855
+   },
+   {
+    "t": "• The ldea：",
+    "h": 0.02212393601512508,
+    "x": 0.02751407345194958,
+    "y": 0.6254883401582498,
+    "w": 0.07723929390074714
+   },
+   {
+    "t": "• The Brief：",
+    "h": 0.021316743666125904,
+    "x": 0.027463356619823874,
+    "y": 0.7542701540774428,
+    "w": 0.08312678715539357
+   },
+   {
+    "t": "An incredible hero was created to introduce yuu",
+    "h": 0.020634272656969044,
+    "x": 0.04355125221546513,
+    "y": 0.5932277598304964,
+    "w": 0.263195794726175
+   },
+   {
+    "t": "figure was used alongside a miniature set and",
+    "h": 0.020533880043832275,
+    "x": 0.045058132781343026,
+    "y": 0.42094455915672857,
+    "w": 0.255813961937314
+   },
+   {
+    "t": "to me, the most incredible online shopping",
+    "h": 0.018619449075107708,
+    "x": 0.04505814618902254,
+    "y": 0.5728952775361611,
+    "w": 0.2616278935992528
+   },
+   {
+    "t": "To differentiate ourselves from the normal",
+    "h": 0.018610809160315434,
+    "x": 0.04505814157401476,
+    "y": 0.46598877984756537,
+    "w": 0.24709301903134295
+   },
+   {
+    "t": "all-in-one online shopping platform with",
+    "h": 0.01858345021037877,
+    "x": 0.04505814404079588,
+    "y": 0.6981065919928575,
+    "w": 0.26453487456790986
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of a 3D printed figure and miniature sets to create a viral, eye-catching campaign."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "LONG-LEGGED WONDER WOMAN",
+   "why_it_won": "Creative use of a 3D figure and miniature sets to create an engaging and viralable campaign."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The 3D printed figure and miniature set create a unique, eye-catching, and viralable campaign for online shopping."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold 3D figure + miniature world creates viral, memorable brand hero."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "LONG-LEGGED WONDER WOMAN",
+   "why_it_won": "Striking 3D figure + miniature world creates viral, memorable brand hero."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "3D figure + miniature set creates viral, eye-catching ad for online shopping."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of a 3D figure to engage shoppers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "LONG-LEGGED WONDER WOMAN",
+   "why_it_won": "Unique approach to online shopping promotion."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of a 3D printed figure to promote online shopping."
+  }
+ }
+}

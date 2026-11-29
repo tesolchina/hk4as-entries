@@ -1,0 +1,141 @@
+{
+ "id": "793",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "DHL Worldwide ",
+ "title": "Engine",
+ "md5": "47a2651802b56b6c879871c33d84ebd2",
+ "px": 1848,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/007.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:42:29",
+ "A": {
+  "px_w": 1848,
+  "px_h": 1165,
+  "aspect": 1.586,
+  "white_share": 0.186,
+  "dark_share": 0.149,
+  "saturation": 0.21,
+  "edge_density": 0.198,
+  "text_area": 0.593,
+  "h_seams": 0,
+  "v_seams": 1,
+  "dominant": "#837E77"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 105,
+  "ocr_zh": 0,
+  "ocr_latin": 102,
+  "zh_share": 0.0,
+  "headline_h": 0.0231,
+  "median_h": 0.0185,
+  "type_ratio": 1.25,
+  "text_coverage": 0.017,
+  "ocr_text": "WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE？ The world's lcading air express service",
+  "blocks": [
+   {
+    "t": "WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE？",
+    "h": 0.023143881843203595,
+    "x": 0.06104650587737495,
+    "y": 0.027649769221692044,
+    "w": 0.6308139648437501
+   },
+   {
+    "t": "The world's lcading air express service",
+    "h": 0.013850486846197163,
+    "x": 0.8037790706018727,
+    "y": 0.03456221181942987,
+    "w": 0.13953488159179694
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a large group of people to symbolize the effort behind the service."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE?",
+   "why_it_won": "Effectively uses a large group of people to visually represent the effort and care involved in their work."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a large group of people and their work to emphasize the value and care DHL provides, creating a strong sense of trust."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Humanizes logistics with scale, precision, and pride in craftsmanship."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE?",
+   "why_it_won": "Human scale + logistics precision = trust. Visual proof of care in every shipment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Shows scale of effort behind DHL, reinforcing reliability and trust in logistics."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual representation of teamwork and reliability."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHEN YOU CONSIDER HOW MUCH GOES INTO YOUR WORK, WHY WOULD YOU SEND IT WITH ANYONE ELSE?",
+   "why_it_won": "Strong visual representation of teamwork and reliability."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective visual representation of teamwork and dedication."
+  }
+ }
+}

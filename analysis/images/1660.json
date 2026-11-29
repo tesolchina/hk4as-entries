@@ -1,0 +1,176 @@
+{
+ "id": "1660",
+ "year": 2005,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Recruit Management Consulting (Shanghai) Co., Ltd.",
+ "title": "Pig Head / Spliting body / Trophy",
+ "md5": "7fa025c2d9f68943b7043ab41d005b01",
+ "px": 1743,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/191.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:42:12",
+ "A": {
+  "px_w": 1743,
+  "px_h": 1160,
+  "aspect": 1.503,
+  "white_share": 0.235,
+  "dark_share": 0.001,
+  "saturation": 0.091,
+  "edge_density": 0.183,
+  "text_area": 0.601,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#B0ABB7"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 57,
+  "ocr_zh": 25,
+  "ocr_latin": 22,
+  "zh_share": 0.532,
+  "headline_h": 0.2319,
+  "median_h": 0.0489,
+  "type_ratio": 4.74,
+  "text_coverage": 0.197,
+  "ocr_text": "吃得比你予 做得的你》 Repo 经理 1IO2 Goloror 想得到你应得的？快上WwW.1010job.com 找个好前途",
+  "blocks": [
+   {
+    "t": "吃得比你予",
+    "h": 0.23194090238920562,
+    "x": 0.5336577683554342,
+    "y": 0.4047132975330542,
+    "w": 0.389091064453125
+   },
+   {
+    "t": "做得的你》",
+    "h": 0.21347501829221804,
+    "x": 0.6055303108985566,
+    "y": 0.31369712683810747,
+    "w": 0.37993164062499996
+   },
+   {
+    "t": "经理",
+    "h": 0.08747353711285744,
+    "x": 0.3811358040637266,
+    "y": 0.20029761696751114,
+    "w": 0.10680830383300782
+   },
+   {
+    "t": "Goloror",
+    "h": 0.048907752509589675,
+    "x": 0.8587152067987104,
+    "y": 0.10109197560478811,
+    "w": 0.10233702850341797
+   },
+   {
+    "t": "想得到你应得的？快上WwW.1010job.com 找个好前途",
+    "h": 0.034934496378397406,
+    "x": 0.5188953582415441,
+    "y": 0.03275109271327581,
+    "w": 0.28779067993164054
+   },
+   {
+    "t": "Repo",
+    "h": 0.023790554241375106,
+    "x": 0.49078269456956697,
+    "y": 0.28455497467977786,
+    "w": 0.04837092208862298
+   },
+   {
+    "t": "1IO2",
+    "h": 0.01759569208185241,
+    "x": 0.9296846967262341,
+    "y": 0.09961468969634257,
+    "w": 0.02874620056152344
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses personification and irony to highlight workplace inequality, driving users to the job site."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "吃得比你多 做得比你少",
+   "why_it_won": "The illustration vividly portrays workplace frustration with an exaggerated, lazy boss, effectively driving home the ad's message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustration uses exaggeration and irony to depict an unfair work situation, making the message clear and relatable to job seekers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Sharp satire on lazy bosses using absurd visuals and bold text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "吃得比你多 做得比你少",
+   "why_it_won": "Sharp satire on lazy bosses using grotesque visuals and ironic text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Satirizes lazy bosses with absurd visuals and sharp text."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "吃得比你多 做得比你少",
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor to convey a message."
+  }
+ }
+}

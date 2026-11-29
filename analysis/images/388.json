@@ -1,0 +1,183 @@
+{
+ "id": "388",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Conrad International ",
+ "title": "Mao",
+ "md5": "dcd529c4239f874ddd2c5f2853d551b4",
+ "px": 901,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/027.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:15:02",
+ "A": {
+  "px_w": 901,
+  "px_h": 462,
+  "aspect": 1.95,
+  "white_share": 0.846,
+  "dark_share": 0.023,
+  "saturation": 0.018,
+  "edge_density": 0.078,
+  "text_area": 0.252,
+  "h_seams": 7,
+  "v_seams": 0,
+  "dominant": "#E8E9E6"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 410,
+  "ocr_zh": 0,
+  "ocr_latin": 385,
+  "zh_share": 0.0,
+  "headline_h": 0.1113,
+  "median_h": 0.0257,
+  "type_ratio": 4.33,
+  "text_coverage": 0.088,
+  "ocr_text": "Cs always there's only one Chinese party to join. CONRAD Take a Kreat Ieap forward this New Year's Eve ana head for The Golden Leaf Restauranr in the Conrad Hotel. You'll discover that we really are the parry headquarters in Hong Kong, i you ler yourself go on our Chinese delicactes snd danceffoors And by the time we finish, you may well be in need of , Rreat hetmsman to sreer you hame Festive Caia Dinner HK SB8R per person +10%. Dinner: From 7pm. For reservations. call 321 3838 ar The Golden Leaf",
+  "blocks": [
+   {
+    "t": "Cs always there's",
+    "h": 0.11133252714577246,
+    "x": 0.6462838922429118,
+    "y": 0.5403008842784653,
+    "w": 0.20171957397460938
+   },
+   {
+    "t": "only one Chinese",
+    "h": 0.04709279095685037,
+    "x": 0.658155960054432,
+    "y": 0.48275786374366636,
+    "w": 0.17931475830078114
+   },
+   {
+    "t": "party to join.",
+    "h": 0.04224478663989206,
+    "x": 0.6814213869467276,
+    "y": 0.4006358846956588,
+    "w": 0.13703991699218743
+   },
+   {
+    "t": "CONRAD",
+    "h": 0.025964208978426107,
+    "x": 0.8778855351699583,
+    "y": 0.15274027536483148,
+    "w": 0.0727173004150391
+   },
+   {
+    "t": "Hong Kong, i you ler yourself go on our Chinese delicactes snd danceffoors And by the time we finish, you may well be in need of , Rreat hetmsman to sreer you hame",
+    "h": 0.02549575039750185,
+    "x": 0.04069767787713891,
+    "y": 0.0934844194220158,
+    "w": 0.7776162719726561
+   },
+   {
+    "t": "ar The Golden Leaf",
+    "h": 0.02549575039750185,
+    "x": 0.8662790689014808,
+    "y": 0.06515580758453521,
+    "w": 0.0944767456054687
+   },
+   {
+    "t": "Take a Kreat Ieap forward this New Year's Eve ana head for The Golden Leaf Restauranr in the Conrad Hotel. You'll discover that we really are the parry headquarters in",
+    "h": 0.022662889655338136,
+    "x": 0.04215117050086309,
+    "y": 0.12464589228564538,
+    "w": 0.7732557983398438
+   },
+   {
+    "t": "Festive Caia Dinner HK SB8R per person +10%. Dinner: From 7pm. For reservations. call 321 3838",
+    "h": 0.022662889655338136,
+    "x": 0.040697667927698605,
+    "y": 0.06515580730269976,
+    "w": 0.4127907104492188
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a historical figure and wordplay to create an ironic and memorable ad for a Chinese New Year party."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "As always there's only one Chinese party to join.",
+   "why_it_won": "Cleverly uses a controversial figure to create a memorable and ironic ad for a New Year's Eve party."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a visual pun of Mao Zedong in a tuxedo to ironically promote a New Year's Eve party, playing on the phrase \"Chinese party.\""
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty visual pun on 'Chinese party' with Mao portrait."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "As always there's only one Chinese party to join.",
+   "why_it_won": "Bold visual pun on 'Chinese party' with Mao portrait, ironic luxury twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty visual pun on 'Chinese party' with Mao portrait."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to promote a restaurant."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Only one Chinese party to join.",
+   "why_it_won": "Clever use of irony and cultural reference."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of humor to convey a message."
+  }
+ }
+}

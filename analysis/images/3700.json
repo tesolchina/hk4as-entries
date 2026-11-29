@@ -1,0 +1,211 @@
+{
+ "id": "3700",
+ "year": 2019,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Hakuhodo Hong Kong",
+ "advertiser": "Society for community organization (SOCO)",
+ "title": "Subdivided flat in a lane",
+ "md5": "bf6906872887fe8fc09965dd0b705a64",
+ "px": 2821,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/B-28-0105_3__Subdivided%20flat%20board_Kamfan.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:38:24",
+ "A": {
+  "px_w": 2821,
+  "px_h": 2000,
+  "aspect": 1.411,
+  "white_share": 0.021,
+  "dark_share": 0.239,
+  "saturation": 0.25,
+  "edge_density": 0.164,
+  "text_area": 0.483,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#565650"
+ },
+ "B": {
+  "ocr_blocks": 48,
+  "ocr_chars": 1399,
+  "ocr_zh": 0,
+  "ocr_latin": 1312,
+  "zh_share": 0.0,
+  "headline_h": 0.0853,
+  "median_h": 0.0145,
+  "type_ratio": 5.87,
+  "text_coverage": 0.167,
+  "ocr_text": "irise Optical GUCCI TATION JEUaI Orssa cal UCC CI lik SSUBDMIDED INALANE by Cererd Dubchr Backgrouna The world's top luxury housing market, Hong Kong, has developed the world's unique housing solution for the poor - subdivided flat, as small as 20 ft2 without kitchen nor bathroom. The Hong Kong government has completely failed on the land management, as only 3.7% is zoned for urban housing. Over 200,000 people has lived in subdivided flats for years, while Hong Kong people get used to the “norm”. Immediate action has to be taken to ease the deteriorating housing problems. Therefore, we called out to defend housing equality. EXeCutIOn： The use of creative media built up a great impact on the pedestrians: collaborating with a multimedia artist Mr. Hiroyasu Shimo, set up an outdoor screen in a lane between buildings in the busiest Hong Kong district. By using a narrow video format interrelated with the lane, we projected a larger than life living scene of a 20 ft2 subdivided flat, dramatizing a man living inside that struggled to make his life. DEFEND HDUSING EQUALITY Result： It shocked all pedestrians and created a big impact. The event was viral that created a great social buzz in t",
+  "blocks": [
+   {
+    "t": "TATION",
+    "h": 0.08525964355468751,
+    "x": 0.19339028448064877,
+    "y": 0.3511490988175887,
+    "w": 0.07139267843720931
+   },
+   {
+    "t": "irise Optical",
+    "h": 0.07588244247436526,
+    "x": 0.00800547736268088,
+    "y": 0.7409618646012059,
+    "w": 0.26449894246102057
+   },
+   {
+    "t": "DEFEND HDUSING EQUALITY",
+    "h": 0.06254896736145021,
+    "x": 0.5530187791494549,
+    "y": 0.24807608453490115,
+    "w": 0.1703712036219326
+   },
+   {
+    "t": "INALANE",
+    "h": 0.05923631095886228,
+    "x": 0.8348218046112628,
+    "y": 0.8226624529630099,
+    "w": 0.12943026125642265
+   },
+   {
+    "t": "SSUBDMIDED",
+    "h": 0.05680934143066407,
+    "x": 0.7179311457049347,
+    "y": 0.8927018866820623,
+    "w": 0.22111445264052532
+   },
+   {
+    "t": "SoCo",
+    "h": 0.041770980834961,
+    "x": 0.8906803369895234,
+    "y": 0.08259811618903412,
+    "w": 0.08782537231877885
+   },
+   {
+    "t": "f",
+    "h": 0.034836063385009775,
+    "x": 0.7412790694965141,
+    "y": 0.08811475536692137,
+    "w": 0.02470930276569283
+   },
+   {
+    "t": "GUCCI",
+    "h": 0.03321105957031245,
+    "x": 0.14664621331838731,
+    "y": 0.6299108637233996,
+    "w": 0.11804478224248097
+   },
+   {
+    "t": "20,000 + reactions",
+    "h": 0.031000000000000028,
+    "x": 0.8633720925994213,
+    "y": 0.1554999995748909,
+    "w": 0.12645348887507757
+   },
+   {
+    "t": "430,000 + Wiews",
+    "h": 0.029247100830078088,
+    "x": 0.7354303395720719,
+    "y": 0.15545841682513695,
+    "w": 0.11489513459398248
+   },
+   {
+    "t": "Result：",
+    "h": 0.023362364768981903,
+    "x": 0.7350706407902744,
+    "y": 0.3910168671284284,
+    "w": 0.05166265864814956
+   },
+   {
+    "t": "Backgrouna",
+    "h": 0.022813789367675752,
+    "x": 0.7352778629395035,
+    "y": 0.775932503389093,
+    "w": 0.0860588565775049
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual exaggeration of housing inequality, creating viral social impact and pressuring government for change."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "SUBDIVIDED FLAT IN A LANE",
+   "why_it_won": "Effectively dramatizes the housing crisis, creating public awareness and pressure for change."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual of a man struggling in a tiny subdivided flat, juxtaposed with luxury, highlights housing inequality effectively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocked public with visceral housing inequality imagery, drove viral social impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "SUBDIVIDED FLAT IN A LANE",
+   "why_it_won": "Shocking visual contrast exposed housing crisis, drove viral social impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Exposed housing crisis via street projection, sparking viral social impact."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual commentary on housing inequality."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "SUBDIVIDED FLAT IN A LANE",
+   "why_it_won": "Powerful visual commentary on housing inequality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlighted housing inequality in a creative way."
+  }
+ }
+}

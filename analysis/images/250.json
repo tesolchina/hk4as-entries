@@ -1,0 +1,155 @@
+{
+ "id": "250",
+ "year": 1992,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Lintas Hong Kong ",
+ "advertiser": "Time Warner Inc",
+ "title": "Great Wall",
+ "md5": "99294249e8c4f3113e1d41d5f6b16211",
+ "px": 1850,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/127.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:06:33",
+ "A": {
+  "px_w": 1850,
+  "px_h": 2137,
+  "aspect": 0.866,
+  "white_share": 0.216,
+  "dark_share": 0.282,
+  "saturation": 0.409,
+  "edge_density": 0.035,
+  "text_area": 0.134,
+  "h_seams": 24,
+  "v_seams": 8,
+  "dominant": "#9F7D69"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 47,
+  "ocr_zh": 0,
+  "ocr_latin": 46,
+  "zh_share": 0.0,
+  "headline_h": 0.0787,
+  "median_h": 0.0577,
+  "type_ratio": 1.36,
+  "text_coverage": 0.05,
+  "ocr_text": "Freecom ONLY TME WILL TEL. TIME THE WEEKLY NEWSMAGAZINE",
+  "blocks": [
+   {
+    "t": "TIME",
+    "h": 0.07869096333117431,
+    "x": 0.6057047021049734,
+    "y": 0.1407857802315432,
+    "w": 0.24664428710937503
+   },
+   {
+    "t": "Freecom",
+    "h": 0.07459284726206228,
+    "x": 0.12342932455015972,
+    "y": 0.40432407720857577,
+    "w": 0.22393722946579392
+   },
+   {
+    "t": "ONLY TME WILL TEL.",
+    "h": 0.040885309731436226,
+    "x": 0.10906040274106286,
+    "y": 0.15388213200458167,
+    "w": 0.25
+   },
+   {
+    "t": "THE WEEKLY NEWSMAGAZINE",
+    "h": 0.013180651544297928,
+    "x": 0.6090604006078673,
+    "y": 0.11918604650555742,
+    "w": 0.2583892657305743
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful imagery of graffiti on the Great Wall, combined with the tagline, creates a compelling and thought-provoking message for TIME magazine."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "ONLY TIME WILL TELL.",
+   "why_it_won": "Powerful visual metaphor for freedom and the magazine's role in reporting it."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses powerful imagery of graffiti on the Great Wall, symbolizing a struggle for freedom, paired with a compelling tagline."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor on freedom with iconic landmark."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "ONLY TIME WILL TELL.",
+   "why_it_won": "Powerful visual metaphor for censorship and hope, layered with irony and historical weight."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Graffiti on Great Wall critiques freedom; bold, ironic, globally resonant."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful commentary on freedom and time."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "ONLY TIME WILL TELL.",
+   "why_it_won": "Powerful commentary on freedom and time."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Commentary on freedom and time through visual elements."
+  }
+ }
+}

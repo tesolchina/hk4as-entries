@@ -1,0 +1,205 @@
+{
+ "id": "3691",
+ "year": 2019,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "McDonald's Hong Kong",
+ "title": "Golden Arches in Neighborhood - Eastern",
+ "md5": "d1f11955f20dcd7dde9185f382a891d4",
+ "px": 4961,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/B-21-0311_1__McD%20MyNeighborhood%20%E2%80%93%20Eastern%20District.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:37:49",
+ "A": {
+  "px_w": 4961,
+  "px_h": 2797,
+  "aspect": 1.774,
+  "white_share": 0.736,
+  "dark_share": 0.079,
+  "saturation": 0.12,
+  "edge_density": 0.086,
+  "text_area": 0.303,
+  "h_seams": 3,
+  "v_seams": 7,
+  "dominant": "#E7DCCE"
+ },
+ "B": {
+  "ocr_blocks": 23,
+  "ocr_chars": 916,
+  "ocr_zh": 0,
+  "ocr_latin": 877,
+  "zh_share": 0.0,
+  "headline_h": 0.0784,
+  "median_h": 0.0208,
+  "type_ratio": 3.77,
+  "text_coverage": 0.18,
+  "ocr_text": "GOLDEN ARCHESIN NEIGHBORHOOD EASTERN DISTRICT The Background In 1975, McDonalds launched its first ever store in Hong Kong. 44 years later, it now has over 240 stores throughout all 18 districts in the city. Everyturn, every corner; you will see the Golden Arches everywhere. A part of the community, McDonald's is truly Hong Kong's neighborhood store. And though they all sell the same products, each McDonald's in Hong Kong is unique because of the environmentitis in. The ldea Being everywhere in Hong Kong, we wanted to celebrate every corner of this city's distinct characters and flavors. So we created a series of tailor-made poster designs utilizing our Golden Arches design. These images were placed in different stores to showcase the unmistakable landmarks and characteristics of Hong Kong's 18 individual districts, each iconic to everyone in Hong Kong. ASTERNDISTRICT ▶ NEIGHBORHOOD MOST ICONIC FEATURE STORE POSTER CHINESE OPERA Trying to watch a Chinese Opera Show? Look no further than Eastern District. #MyNeighborhood Eastern District Sunbeam Chinese Opera Theatre",
+  "blocks": [
+   {
+    "t": "NEIGHBORHOOD",
+    "h": 0.07839223011187957,
+    "x": 0.21618893866795102,
+    "y": 0.8229345557112433,
+    "w": 0.3383147527301122
+   },
+   {
+    "t": "GOLDEN ARCHESIN",
+    "h": 0.07412302022244499,
+    "x": 0.21621632348319925,
+    "y": 0.8816587504832674,
+    "w": 0.3383946191696893
+   },
+   {
+    "t": "EASTERN DISTRICT",
+    "h": 0.051655196472543685,
+    "x": 0.21802325472158865,
+    "y": 0.7730870711990945,
+    "w": 0.3328488365052238
+   },
+   {
+    "t": "ASTERNDISTRICT ▶ NEIGHBORHOOD",
+    "h": 0.044117648242960494,
+    "x": 0.07499999979166663,
+    "y": 0.37499999942711304,
+    "w": 0.47916666666666674
+   },
+   {
+    "t": "#MyNeighborhood",
+    "h": 0.03351195443588706,
+    "x": 0.6991279070142508,
+    "y": 0.11081794244049736,
+    "w": 0.1555232547578358
+   },
+   {
+    "t": "Sunbeam Chinese Opera Theatre",
+    "h": 0.026704103776836075,
+    "x": 0.6931884817726576,
+    "y": 0.06787086044979673,
+    "w": 0.17176317790197948
+   },
+   {
+    "t": "The Background",
+    "h": 0.02594547053649965,
+    "x": 0.059593022831100295,
+    "y": 0.6622691289774205,
+    "w": 0.10465116349477616
+   },
+   {
+    "t": "CHINESE OPERA",
+    "h": 0.025945470536499537,
+    "x": 0.41424418611101366,
+    "y": 0.11081794194013661,
+    "w": 0.1351744182526119
+   },
+   {
+    "t": "The ldea",
+    "h": 0.02375657493436978,
+    "x": 0.059555995978956736,
+    "y": 0.5358021253653011,
+    "w": 0.05530661249917651
+   },
+   {
+    "t": "MOST ICONIC FEATURE",
+    "h": 0.023397618464031322,
+    "x": 0.059593026880271176,
+    "y": 0.35567010341556027,
+    "w": 0.15116278330485025
+   },
+   {
+    "t": "STORE POSTER",
+    "h": 0.02339761846403121,
+    "x": 0.30813953489178886,
+    "y": 0.3556701034234072,
+    "w": 0.09883720912630595
+   },
+   {
+    "t": "Trying to watch a Chinese",
+    "h": 0.020806698392332956,
+    "x": 0.4156976745007531,
+    "y": 0.07989690750751888,
+    "w": 0.1351744182526119
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly integrates the Golden Arches into local cultural icons, creating a strong sense of community and belonging."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "GOLDEN ARCHES IN NEIGHBORHOOD EASTERN DISTRICT",
+   "why_it_won": "Cleverly integrates the McDonald's arches into local cultural symbols, creating a strong sense of community connection."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun merges McDonald’s arches with Chinese opera mask."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "GOLDEN ARCHES IN NEIGHBORHOOD EASTERN DISTRICT",
+   "why_it_won": "Clever visual pun merges brand icon with local culture, celebrating community identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly merges McDonald’s arches with Chinese opera mask, celebrating local culture."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Celebrates local culture through iconic design."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Golden Arches in Neighborhood Eastern District",
+   "why_it_won": "Celebrates local culture through iconic branding."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Celebrates local culture through iconic imagery."
+  }
+ }
+}

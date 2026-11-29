@@ -1,0 +1,155 @@
+{
+ "id": "24",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Salvation Army",
+ "title": "Boxes",
+ "md5": "389fa5b11244caf57d8a96ba7a66f5bf",
+ "px": 977,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/021b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:52:20",
+ "A": {
+  "px_w": 977,
+  "px_h": 1503,
+  "aspect": 0.65,
+  "white_share": 0.559,
+  "dark_share": 0.098,
+  "saturation": 0.304,
+  "edge_density": 0.025,
+  "text_area": 0.076,
+  "h_seams": 50,
+  "v_seams": 9,
+  "dominant": "#C29397"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 90,
+  "ocr_zh": 0,
+  "ocr_latin": 74,
+  "zh_share": 0.0,
+  "headline_h": 0.041,
+  "median_h": 0.0357,
+  "type_ratio": 1.15,
+  "text_coverage": 0.09,
+  "ocr_text": "AANY HONG KUNG RESIDENTS WILL TELL YOU THEY'RE LIVING INA BOX. 10,000 PECPLE ARF TELLING TAE TAUTH. 3324531",
+  "blocks": [
+   {
+    "t": "AANY HONG KUNG RESIDENTS WILL TELL",
+    "h": 0.040966337203979464,
+    "x": 0.10256487989164943,
+    "y": 0.21497755372680505,
+    "w": 0.8285611666165865
+   },
+   {
+    "t": "10,000 PECPLE ARF TELLING TAE TAUTH.",
+    "h": 0.03649999999999998,
+    "x": 0.11409395434010426,
+    "y": 0.12200000071866113,
+    "w": 0.8120805476262019
+   },
+   {
+    "t": "YOU THEY'RE LIVING INA BOX.",
+    "h": 0.03499999999999992,
+    "x": 0.1722595141242071,
+    "y": 0.17149999931767357,
+    "w": 0.6711409348707933
+   },
+   {
+    "t": "3324531",
+    "h": 0.02727981472015384,
+    "x": 0.43370677607734975,
+    "y": 0.0677554421798372,
+    "w": 0.1146893545297476
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for homelessness, combined with stark statistics and a direct call to action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "MANY HONG KONG RESIDENTS WILL TELL YOU THEY'RE LIVING IN A BOX. 10,000 PEOPLE ARE TELLING THE TRUTH.",
+   "why_it_won": "Powerful visual and direct copy create an urgent call to action for homelessness."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The image powerfully illustrates the harsh reality of homelessness, making the message clear and impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun exposes homelessness with stark irony and emotional pull."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Many Hong Kong residents will tell you they're living in a box.",
+   "why_it_won": "Visual pun + direct gaze forces empathy; text reveals grim truth with urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for homelessness, urgent call to action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful depiction of homelessness in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Many Hong Kong residents will tell you...",
+   "why_it_won": "Powerful visual commentary on homelessness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the harsh reality of homelessness."
+  }
+ }
+}

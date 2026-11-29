@@ -1,0 +1,141 @@
+{
+ "id": "1674",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "TBWA\\CHINA",
+ "advertiser": "adidas",
+ "title": "adidas Olympic Print- Sui FeiFei",
+ "md5": "840d755f986248191176b2a0725e2ff9",
+ "px": 598,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/096.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:48:50",
+ "A": {
+  "px_w": 598,
+  "px_h": 421,
+  "aspect": 1.42,
+  "white_share": 0.003,
+  "dark_share": 0.0,
+  "saturation": 0.118,
+  "edge_density": 0.06,
+  "text_area": 0.232,
+  "h_seams": 4,
+  "v_seams": 3,
+  "dominant": "#B4AEA0"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 22,
+  "ocr_zh": 4,
+  "ocr_latin": 8,
+  "zh_share": 0.333,
+  "headline_h": 0.0193,
+  "median_h": 0.018,
+  "type_ratio": 1.07,
+  "text_coverage": 0.003,
+  "ocr_text": "旅画＋13亿人 30C2SRF15K3T8NR",
+  "blocks": [
+   {
+    "t": "旅画＋13亿人",
+    "h": 0.019298884001645256,
+    "x": 0.7891557282530607,
+    "y": 0.8688453461745469,
+    "w": 0.08448330688476569
+   },
+   {
+    "t": "30C2SRF15K3T8NR",
+    "h": 0.016616389832713407,
+    "x": 0.7892441875328965,
+    "y": 0.8473011361941267,
+    "w": 0.0843023223876953
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually striking exaggeration of support, creating a powerful and memorable image for the brand's message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Visually striking and effectively conveys the idea of collective support and aspiration."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The image uses exaggeration to convey a powerful message of collective support and aspiration, making it highly impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Dramatic scale contrast elevates athlete above crowd, symbolizing triumph."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "梅卓華+13億人",
+   "why_it_won": "Visual metaphor of collective support elevates athlete; powerful, symbolic, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for collective support lifting individual achievement."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the spirit of aspiration and determination."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Reach for greatness",
+   "why_it_won": "Powerful visual metaphor for ambition and determination."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the spirit of aspiration and determination."
+  }
+ }
+}

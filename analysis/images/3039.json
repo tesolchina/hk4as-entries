@@ -1,0 +1,141 @@
+{
+ "id": "3039",
+ "year": 2010,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Grey Hong Kong",
+ "advertiser": "Thinking Group Ltd.",
+ "title": "5 Line Staff - High Key",
+ "md5": "66ec6333208427f735c5829825c82962",
+ "px": 2511,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/A-3-0408_1__westone-5%20line%20staff-high%20key.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:11:23",
+ "A": {
+  "px_w": 2511,
+  "px_h": 2000,
+  "aspect": 1.256,
+  "white_share": 0.965,
+  "dark_share": 0.001,
+  "saturation": 0.0,
+  "edge_density": 0.034,
+  "text_area": 0.077,
+  "h_seams": 27,
+  "v_seams": 12,
+  "dominant": "#FCFCFC"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 23,
+  "ocr_zh": 0,
+  "ocr_latin": 21,
+  "zh_share": 0.0,
+  "headline_h": 0.0257,
+  "median_h": 0.0221,
+  "type_ratio": 1.16,
+  "text_coverage": 0.006,
+  "ocr_text": "more can be heard 3Westone®",
+  "blocks": [
+   {
+    "t": "3Westone®",
+    "h": 0.025708029747009253,
+    "x": 0.4404069810509837,
+    "y": 0.8939999996838498,
+    "w": 0.11337208596004805
+   },
+   {
+    "t": "more can be heard",
+    "h": 0.01849999999999996,
+    "x": 0.44040697649009547,
+    "y": 0.9250000002833094,
+    "w": 0.1584302331231962
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses musical notation to visually represent the extended range of sound captured by Westone in-ear monitors."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "more can be heard",
+   "why_it_won": "Clever visual metaphor for extended audio range, effectively linking product benefit to musical notation."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the extended musical note effectively conveys the idea of hearing more, directly linking to the product's benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: ruler as musical staff implies precision in sound."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "more can be heard",
+   "why_it_won": "Visual pun: ruler as musical staff, implying precision in sound."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns musical staff into ruler, implying precision in sound."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of sound through visual elements."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "more can be heard",
+   "why_it_won": "Clever use of music notation to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of space and music notation."
+  }
+ }
+}

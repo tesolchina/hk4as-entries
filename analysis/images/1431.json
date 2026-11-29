@@ -1,0 +1,190 @@
+{
+ "id": "1431",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "M&C Saatchi ",
+ "advertiser": "Wing Tai Asia ",
+ "title": "Dance",
+ "md5": "fc2b16742d86d3ead02bf5f9306634f0",
+ "px": 1590,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/102.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:32:01",
+ "A": {
+  "px_w": 1590,
+  "px_h": 2364,
+  "aspect": 0.673,
+  "white_share": 0.066,
+  "dark_share": 0.181,
+  "saturation": 0.164,
+  "edge_density": 0.074,
+  "text_area": 0.243,
+  "h_seams": 4,
+  "v_seams": 0,
+  "dominant": "#6B645C"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 101,
+  "ocr_zh": 68,
+  "ocr_latin": 14,
+  "zh_share": 0.829,
+  "headline_h": 0.0177,
+  "median_h": 0.0133,
+  "type_ratio": 1.33,
+  "text_coverage": 0.02,
+  "ocr_text": "私家學靜生活 唯74伏大戶尊享 現正變售 即買即住 千餘呎三房單位由400餘萬元起 請即致電：21997898 示範單位開放時間：下午2時至8時 九龍塘街前圍道51號 大戶芳華 九龍塘陶源 再現 THE BLOONSVILLE",
+  "blocks": [
+   {
+    "t": "千餘呎三房單位由400餘萬元起",
+    "h": 0.017665950174864165,
+    "x": 0.053764286942771,
+    "y": 0.08551401223650446,
+    "w": 0.21428109414922367
+   },
+   {
+    "t": "請即致電：21997898",
+    "h": 0.017414817551872686,
+    "x": 0.0515571122058595,
+    "y": 0.06705582360533713,
+    "w": 0.1473987507370283
+   },
+   {
+    "t": "私家學靜生活 唯74伏大戶尊享",
+    "h": 0.014805414551607443,
+    "x": 0.053995677211400625,
+    "y": 0.12055837556687954,
+    "w": 0.21598272743465013
+   },
+   {
+    "t": "現正變售 即買即住",
+    "h": 0.014534884096200407,
+    "x": 0.05183585473375728,
+    "y": 0.10319767424269122,
+    "w": 0.13822893826466687
+   },
+   {
+    "t": "大戶芳華",
+    "h": 0.013270767005365225,
+    "x": 0.3650107991006231,
+    "y": 0.12209302310415482,
+    "w": 0.0907127428354707
+   },
+   {
+    "t": "示範單位開放時間：下午2時至8時",
+    "h": 0.013241254738744712,
+    "x": 0.05183585632199324,
+    "y": 0.05232558123775444,
+    "w": 0.1987040969560731
+   },
+   {
+    "t": "九龍塘陶源 再現",
+    "h": 0.013194526714318533,
+    "x": 0.3887688968859363,
+    "y": 0.1074450083493601,
+    "w": 0.13390929024174525
+   },
+   {
+    "t": "九龍塘街前圍道51號",
+    "h": 0.013155176756547426,
+    "x": 0.05183585152103156,
+    "y": 0.036337209145566374,
+    "w": 0.12095032697953517
+   },
+   {
+    "t": "THE BLOONSVILLE",
+    "h": 0.008925058313230982,
+    "x": 0.6868250539789241,
+    "y": 0.03633720919797179,
+    "w": 0.11663066935989097
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes a sense of legacy and refined living through a narrative of father-son interaction."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "大戶的芳華 九龍塘陶源 再現",
+   "why_it_won": "Evokes a sense of heritage and sophisticated lifestyle, appealing to a high-end property market."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The ad uses a series of photographs to tell a story, creating a sense of narrative and emotional connection with the viewer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional narrative elevates luxury real estate through cinematic storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "爸，可以開你的車去嗎？",
+   "why_it_won": "Emotional narrative elevates real estate into generational legacy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "narrative",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through cinematic photo grid, blending luxury and family bonds."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of human connection and interaction."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "大門的芳華 九龍海逸源 再現",
+   "why_it_won": "Creative storytelling through sequential imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of human connection and interaction."
+  }
+ }
+}

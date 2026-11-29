@@ -1,0 +1,148 @@
+{
+ "id": "1709",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "Diageo Greater China Ltd",
+ "title": "Guinness Passport to Greatness",
+ "md5": "c157428e3a29ec7802e75eb75a48c794",
+ "px": 594,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/306.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:51:43",
+ "A": {
+  "px_w": 594,
+  "px_h": 454,
+  "aspect": 1.308,
+  "white_share": 0.02,
+  "dark_share": 0.0,
+  "saturation": 0.139,
+  "edge_density": 0.038,
+  "text_area": 0.12,
+  "h_seams": 5,
+  "v_seams": 16,
+  "dominant": "#92887B"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 53,
+  "ocr_zh": 0,
+  "ocr_latin": 53,
+  "zh_share": 0.0,
+  "headline_h": 0.0221,
+  "median_h": 0.0173,
+  "type_ratio": 1.28,
+  "text_coverage": 0.007,
+  "ocr_text": "EWiy are yo maing fhel ad good ksokig oet DTale me h e her lt ef Gden",
+  "blocks": [
+   {
+    "t": "EWiy are yo maing fhel",
+    "h": 0.022109658306181723,
+    "x": 0.18586731775999596,
+    "y": 0.3529697495491474,
+    "w": 0.1253573532104492
+   },
+   {
+    "t": "ad good ksokig oet",
+    "h": 0.017316803882259313,
+    "x": 0.19767441879925393,
+    "y": 0.1692015207004679,
+    "w": 0.09738372039794921
+   },
+   {
+    "t": "DTale me h e her lt ef Gden",
+    "h": 0.017150080640902732,
+    "x": 0.1889534856238446,
+    "y": 0.13874345571732793,
+    "w": 0.15116279602050783
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Effectively showcases a mobile app for an event, highlighting its features and user interaction in a real-world setting."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "Showcases a mobile app for an event, offering practical tools and social interaction features."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "It effectively demonstrates the utility and fun of the Guinness mobile app in a real-world, engaging context."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever phone interface parodying bar culture with Guinness branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun: phone becomes bar menu, blending tech and pub culture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever phone interface parodying dating app for beer lovers."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging visual storytelling with a humorous twist."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Guinness Hong Kong Seven 2002",
+   "why_it_won": "Engaging visual storytelling with interactive elements."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of mobile phone in advertising."
+  }
+ }
+}

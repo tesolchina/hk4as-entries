@@ -1,0 +1,141 @@
+{
+ "id": "6",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "WWF",
+ "title": "Three Minutes",
+ "md5": "dbd3b43e1bf371638815cae3721f0590",
+ "px": 1488,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/004b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:55:42",
+ "A": {
+  "px_w": 1488,
+  "px_h": 882,
+  "aspect": 1.687,
+  "white_share": 0.225,
+  "dark_share": 0.343,
+  "saturation": 0.574,
+  "edge_density": 0.015,
+  "text_area": 0.067,
+  "h_seams": 22,
+  "v_seams": 41,
+  "dominant": "#8B5448"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 15,
+  "ocr_zh": 0,
+  "ocr_latin": 14,
+  "zh_share": 0.0,
+  "headline_h": 0.0333,
+  "median_h": 0.0303,
+  "type_ratio": 1.1,
+  "text_coverage": 0.003,
+  "ocr_text": "Thret -Tou Turn Th",
+  "blocks": [
+   {
+    "t": "Thret",
+    "h": 0.03332935416879379,
+    "x": 0.2807019609871832,
+    "y": 0.03726693751116805,
+    "w": 0.03584874725341797
+   },
+   {
+    "t": "-Tou Turn Th",
+    "h": 0.02731210505982473,
+    "x": 0.3938953504184863,
+    "y": 0.041315346126380215,
+    "w": 0.0843023223876953
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual and text create urgency about elephant extinction, making the threat tangible and immediate."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Three Minutes After You Turn The Page, One Of Them Will Disappear.",
+   "why_it_won": "Powerful visual and urgent headline effectively convey the threat of extinction for elephants."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful image and text create an urgent message about elephant conservation, making a strong emotional impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Silent elephants vanish; urgency of extinction hits hard."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Three Minutes After You Turn The Page, One Of Them Will Disappear.",
+   "why_it_won": "Silent urgency: elephants vanish as you read, merging image and message powerfully."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message on extinction with haunting visual simplicity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message about wildlife conservation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Three Minutes After You Turn The Page",
+   "why_it_won": "Powerful message about endangered species."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the beauty and fragility of wildlife."
+  }
+ }
+}

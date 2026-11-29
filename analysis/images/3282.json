@@ -1,0 +1,134 @@
+{
+ "id": "3282",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Caltex",
+ "title": "Roller Coaster",
+ "md5": "cc4dee0f8b2207e62b110bb7538fe59f",
+ "px": 1027,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/018.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:53:17",
+ "A": {
+  "px_w": 1027,
+  "px_h": 1416,
+  "aspect": 0.725,
+  "white_share": 0.055,
+  "dark_share": 0.267,
+  "saturation": 0.233,
+  "edge_density": 0.154,
+  "text_area": 0.581,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#566265"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 33,
+  "ocr_zh": 0,
+  "ocr_latin": 33,
+  "zh_share": 0.0,
+  "headline_h": 0.0132,
+  "median_h": 0.0132,
+  "type_ratio": 1.0,
+  "text_coverage": 0.005,
+  "ocr_text": "Nenv Supcron Unleaded gasoline CAITEX",
+  "blocks": [
+   {
+    "t": "Nenv Supcron Unleaded gasoline CAITEX",
+    "h": 0.013151162624359114,
+    "x": 0.6112224437562289,
+    "y": 0.0290000000703603,
+    "w": 0.3466933888402478
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses exaggerated exhaust pipes as seats to visually communicate the power of the new gasoline."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "New Superon unleaded gasoline CALTEX",
+   "why_it_won": "Cleverly visualizes engine power and performance through an exaggerated, humorous car interior."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated exhaust pipes cleverly visualize the power of the gasoline, making a strong, memorable statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: exhaust pipes as car seats, cleverly links fuel to performance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun: exhaust pipes as seats. Clever, memorable, brand-relevant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Bold color blocks disrupt car's realism, creating ironic visual tension."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a message about fuel efficiency."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "New Superron unleaded gasoline",
+   "why_it_won": "Clever use of imagery to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of car design to convey a message."
+  }
+ }
+}

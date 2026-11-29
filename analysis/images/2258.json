@@ -1,0 +1,205 @@
+{
+ "id": "2258",
+ "year": 2015,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "BBDO / Proximity Hong Kong",
+ "advertiser": "Mars Foods Inc.",
+ "title": "Hungry Slip-Ups",
+ "md5": "35da0e46c6ca3dfa896f48c3a3bc39d6",
+ "px": 2250,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2015/C-44-0430_2__PresentationBoard_RESTINPIECE.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:27:53",
+ "A": {
+  "px_w": 2250,
+  "px_h": 2000,
+  "aspect": 1.125,
+  "white_share": 0.027,
+  "dark_share": 0.392,
+  "saturation": 0.609,
+  "edge_density": 0.149,
+  "text_area": 0.454,
+  "h_seams": 11,
+  "v_seams": 0,
+  "dominant": "#704F3B"
+ },
+ "B": {
+  "ocr_blocks": 60,
+  "ocr_chars": 554,
+  "ocr_zh": 14,
+  "ocr_latin": 502,
+  "zh_share": 0.027,
+  "headline_h": 0.0615,
+  "median_h": 0.016,
+  "type_ratio": 3.84,
+  "text_coverage": 0.09,
+  "ocr_text": "SMIGKERS PRESENTS HUNGRY Slip-Ups Rest in Piece - ShigaLin, Singer PASM SMIGKERR SNIGKERS T SMICERSS WNIEKERA SMIGKERSS TESWIGKCRST 明徒 ISIGKERS： “ Rest In Piece” OD*SWIEKERSA 十撇九踏 全國肚酸71 砂殺的服 OSWIBKERS SIGKERS： MIGKERSA ISWIGKERS SMIBTERS AAM SWIBTERR IAXNIGKERS ASIIGKERS： TSMBKERS TSIIGNERS OIWGKERS： SHGKERS TGKES SSSHIGKERE TSWIGTER TSWIGKERSA B SMTUTERSS SIIBKES SMDKERS ESWIGKERS TSWIGKERS： SWEKERS VSMIBKERS： BSNGKEDS SHIGKERS SHIGKSS O SVIBIERS FSWIGKERS： • SMIBNERS 723,692 Views, Likes and Shares within 4 Days SWIBKERS： Psmmien 17%↑ Growth in sales compare to last year SWIGKERS $790,382 Earned media is an equivalent of paid media",
+  "blocks": [
+   {
+    "t": "SMDKERS",
+    "h": 0.06149124526977534,
+    "x": 0.7659779435409916,
+    "y": 0.28236096907513775,
+    "w": 0.06105902777777772
+   },
+   {
+    "t": "723,692",
+    "h": 0.04749999999999999,
+    "x": 0.1322674436819509,
+    "y": 0.1110000008488139,
+    "w": 0.14389534505208332
+   },
+   {
+    "t": "$790,382",
+    "h": 0.044348035812378006,
+    "x": 0.7803313339247043,
+    "y": 0.1118129111714331,
+    "w": 0.16026756456163194
+   },
+   {
+    "t": "Rest in Piece",
+    "h": 0.04357454299926766,
+    "x": 0.48244786483359164,
+    "y": 0.7559905063050465,
+    "w": 0.16446473524305555
+   },
+   {
+    "t": "17%↑",
+    "h": 0.03763071823120123,
+    "x": 0.45348837304489503,
+    "y": 0.12250000088005841,
+    "w": 0.10319767252604167
+   },
+   {
+    "t": "SMIGKERS",
+    "h": 0.03749999999999998,
+    "x": 0.28333333315000003,
+    "y": 0.8784999993973902,
+    "w": 0.11666666666666664
+   },
+   {
+    "t": "Slip-Ups",
+    "h": 0.03642451095581056,
+    "x": 0.6060402449435454,
+    "y": 0.8804805550159825,
+    "w": 0.10477997504340275
+   },
+   {
+    "t": "TGKES",
+    "h": 0.035961395263671814,
+    "x": 0.736918603035699,
+    "y": 0.5761369497519963,
+    "w": 0.023837212456597312
+   },
+   {
+    "t": "- ShigaLin, Singer",
+    "h": 0.03233991432189942,
+    "x": 0.4343477746836204,
+    "y": 0.6684705663774256,
+    "w": 0.13130445692274306
+   },
+   {
+    "t": "T SMICERSS",
+    "h": 0.029418600082397495,
+    "x": 0.6095930233690519,
+    "y": 0.5571861246991572,
+    "w": 0.03662790595160592
+   },
+   {
+    "t": "WNIEKERA",
+    "h": 0.028228290557861357,
+    "x": 0.5257375323009156,
+    "y": 0.491751082827667,
+    "w": 0.06067203776041674
+   },
+   {
+    "t": "PRESENTS HUNGRY",
+    "h": 0.027777778625488247,
+    "x": 0.4084302296967071,
+    "y": 0.8872549015556979,
+    "w": 0.19040698242187498
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 165 (char 164)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Rest in Piece",
+   "why_it_won": "Cleverly uses a typo to create a memorable and shareable campaign, linking hunger to mistakes."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The campaign cleverly uses a visual pun with the Snickers bar covering mouths, creating a humorous and relatable message about hunger."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "User-generated content drove viral engagement and sales spike."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Rest in Piece",
+   "why_it_won": "User-generated visual pun drove viral engagement and sales lift."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "User-generated content drove viral engagement and sales surge."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to engage audience and boost sales."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Rest in Piece",
+   "why_it_won": "Clever wordplay and strong engagement metrics."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging and humorous campaign that resonated with the audience."
+  }
+ }
+}

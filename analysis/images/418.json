@@ -1,0 +1,197 @@
+{
+ "id": "418",
+ "year": 1994,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "Tree",
+ "md5": "f9c2a695564a4cbd90ed41a12480d44c",
+ "px": 1458,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/052.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:16:54",
+ "A": {
+  "px_w": 1458,
+  "px_h": 3232,
+  "aspect": 0.451,
+  "white_share": 0.688,
+  "dark_share": 0.292,
+  "saturation": 0.14,
+  "edge_density": 0.033,
+  "text_area": 0.161,
+  "h_seams": 42,
+  "v_seams": 23,
+  "dominant": "#B3B3B3"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 170,
+  "ocr_zh": 16,
+  "ocr_latin": 149,
+  "zh_share": 0.097,
+  "headline_h": 0.1163,
+  "median_h": 0.0472,
+  "type_ratio": 2.46,
+  "text_coverage": 0.134,
+  "ocr_text": "森 The first and second characters mean Forest， the third means Wood' and the Cross signify death. If the previous generation wasted a lot of wood， the next generation will surely suffer. 木 上一代 濫用木材 下一代 等着受害",
+  "blocks": [
+   {
+    "t": "森",
+    "h": 0.11627907328086318,
+    "x": 0.11575562907025272,
+    "y": 0.8662790683167287,
+    "w": 0.2604501564643347
+   },
+   {
+    "t": "木",
+    "h": 0.07703488416010795,
+    "x": 0.23472668807824157,
+    "y": 0.5232558139173159,
+    "w": 0.1511254016263985
+   },
+   {
+    "t": "下一代",
+    "h": 0.053872611263010683,
+    "x": 0.05466237384409358,
+    "y": 0.07267441936669417,
+    "w": 0.37620580016503774
+   },
+   {
+    "t": "上一代",
+    "h": 0.05377906855970327,
+    "x": 0.05466237645006219,
+    "y": 0.24273255891146384,
+    "w": 0.37299036096643523
+   },
+   {
+    "t": "濫用木材",
+    "h": 0.047763645058811366,
+    "x": 0.051073002115370275,
+    "y": 0.19704841008057716,
+    "w": 0.3801691084078146
+   },
+   {
+    "t": "等着受害",
+    "h": 0.04672029702970304,
+    "x": 0.05466237299938537,
+    "y": 0.027537129568629082,
+    "w": 0.37620580016503774
+   },
+   {
+    "t": "If the previous generation wasted a lot of wood，",
+    "h": 0.011771816428345017,
+    "x": 0.5337620678137356,
+    "y": 0.779069767624965,
+    "w": 0.408360108426569
+   },
+   {
+    "t": "the third means Wood' and the Cross signify death.",
+    "h": 0.010210396039603942,
+    "x": 0.5337620581236788,
+    "y": 0.8022896038834622,
+    "w": 0.44694533694755234
+   },
+   {
+    "t": "the next generation will surely suffer.",
+    "h": 0.010210396039603942,
+    "x": 0.5337620610399713,
+    "y": 0.7688737626012384,
+    "w": 0.3247588357807678
+   },
+   {
+    "t": "The first and second characters mean Forest，",
+    "h": 0.008756907564578698,
+    "x": 0.5369774911922619,
+    "y": 0.8139534883619723,
+    "w": 0.39549839349440585
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of Chinese characters to visually represent the consequences of deforestation across generations."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "上一代濫用木材, 下一代等着受害",
+   "why_it_won": "Clever visual wordplay effectively conveys a powerful message about environmental impact across generations."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of typography to convey a powerful message about deforestation and its consequences across generations."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful typographic decay visualizes environmental consequence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "上一代濫用木材 下一代等着受害",
+   "why_it_won": "Visual deconstruction of Chinese characters delivers ecological warning with stark typographic power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful typographic decay visualizes deforestation’s generational cost."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of environmental issues."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "The cost of our actions on future generations",
+   "why_it_won": "Strong visual metaphor highlighting environmental issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Conveys a powerful message about environmental responsibility."
+  }
+ }
+}

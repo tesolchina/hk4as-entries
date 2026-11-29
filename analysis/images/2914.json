@@ -1,0 +1,211 @@
+{
+ "id": "2914",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "JWT HK",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "The sticky poster",
+ "md5": "0ea1caf81b73dd7bc204257e71304eee",
+ "px": 2822,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/E-27-0625_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:46:18",
+ "A": {
+  "px_w": 2822,
+  "px_h": 2000,
+  "aspect": 1.411,
+  "white_share": 0.549,
+  "dark_share": 0.013,
+  "saturation": 0.089,
+  "edge_density": 0.102,
+  "text_area": 0.356,
+  "h_seams": 5,
+  "v_seams": 1,
+  "dominant": "#CDD6CF"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 282,
+  "ocr_zh": 0,
+  "ocr_latin": 263,
+  "zh_share": 0.0,
+  "headline_h": 0.0412,
+  "median_h": 0.0186,
+  "type_ratio": 2.22,
+  "text_coverage": 0.049,
+  "ocr_text": "Friends Of The Earth 'The Sticky Poster' Polluted air ▶ DAY 1 ▶ DAY 5 ▶ DAY 11 Pollutea air poliutes， ▶ DAY 16 The poster is blank with a clear sticky coating over the headline and visual. Over time, dust and dirty particles on the street get stuck on the poster， gradually revealing the message. In doing so, we let polluted air speak for itself.",
+  "blocks": [
+   {
+    "t": "Friends Of The Earth 'The Sticky Poster'",
+    "h": 0.041221311569213825,
+    "x": 0.04069767996420123,
+    "y": 0.9055000007642781,
+    "w": 0.4680232447482947
+   },
+   {
+    "t": "▶ DAY 1",
+    "h": 0.027018178939819282,
+    "x": 0.024499665927736423,
+    "y": 0.2692777958057818,
+    "w": 0.06873322614619784
+   },
+   {
+    "t": "▶ DAY 16",
+    "h": 0.02593334293365479,
+    "x": 0.7324604785948134,
+    "y": 0.2698202142824321,
+    "w": 0.08304415891391859
+   },
+   {
+    "t": "▶ DAY 5",
+    "h": 0.025043977737426726,
+    "x": 0.2630423221832225,
+    "y": 0.27026489640404705,
+    "w": 0.071299076418265
+   },
+   {
+    "t": "▶ DAY 11",
+    "h": 0.0249577808380127,
+    "x": 0.49851877265211647,
+    "y": 0.27030799484999213,
+    "w": 0.08145082664354569
+   },
+   {
+    "t": "gradually revealing the message. In doing so, we let",
+    "h": 0.020597646713256812,
+    "x": 0.6990807871422762,
+    "y": 0.11235922517069341,
+    "w": 0.2631823825633416
+   },
+   {
+    "t": "the headline and visual. Over time, dust and dirty",
+    "h": 0.01656557369232181,
+    "x": 0.6991279046402359,
+    "y": 0.16393442646857193,
+    "w": 0.2630813998756977
+   },
+   {
+    "t": "The poster is blank with a clear sticky coating over",
+    "h": 0.01649999999999996,
+    "x": 0.6991279046410432,
+    "y": 0.19050000020779578,
+    "w": 0.26308139987569756
+   },
+   {
+    "t": "particles on the street get stuck on the poster，",
+    "h": 0.016393442153930682,
+    "x": 0.6991279046424912,
+    "y": 0.1393442625348128,
+    "w": 0.2630813998756977
+   },
+   {
+    "t": "polluted air speak for itself.",
+    "h": 0.014508196830749553,
+    "x": 0.6991279046465549,
+    "y": 0.08999999981291462,
+    "w": 0.13808139987569767
+   },
+   {
+    "t": "Pollutea air poliutes，",
+    "h": 0.012295082092285137,
+    "x": 0.8023255801898904,
+    "y": 0.6639344261760127,
+    "w": 0.10029069993784878
+   },
+   {
+    "t": "Polluted air",
+    "h": 0.012295081138610886,
+    "x": 0.5712209303422093,
+    "y": 0.6639344268487273,
+    "w": 0.05668604449968995
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative use of environment to reveal message, demonstrating air pollution's tangible impact over time."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Polluted air pollutes.",
+   "why_it_won": "Innovative use of environment to reveal message, demonstrating the impact of pollution directly and powerfully."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The poster effectively uses the environment to reveal its message, making the invisible threat of air pollution tangible and impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Pollution reveals lungs on poster; real-time environmental proof."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Polluted air pollutes.",
+   "why_it_won": "Pollution visibly stains poster, making air quality undeniable and visceral."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Polluted air reveals lungs on poster—powerful, self-evident environmental message."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative approach to raising awareness about air pollution."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Polluted air pollutes.",
+   "why_it_won": "Innovative approach to raising awareness about air pollution."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative approach to raise awareness about air pollution."
+  }
+ }
+}

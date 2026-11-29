@@ -1,0 +1,197 @@
+{
+ "id": "1372",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "HSBC",
+ "title": "Grandpa",
+ "md5": "7176f8290507e595de9c6e2250a74f10",
+ "px": 1155,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/043.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:27:16",
+ "A": {
+  "px_w": 1155,
+  "px_h": 705,
+  "aspect": 1.638,
+  "white_share": 0.178,
+  "dark_share": 0.0,
+  "saturation": 0.163,
+  "edge_density": 0.056,
+  "text_area": 0.231,
+  "h_seams": 7,
+  "v_seams": 3,
+  "dominant": "#8E857C"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 130,
+  "ocr_zh": 102,
+  "ocr_latin": 12,
+  "zh_share": 0.895,
+  "headline_h": 0.037,
+  "median_h": 0.0227,
+  "type_ratio": 1.63,
+  "text_coverage": 0.038,
+  "ocr_text": "女角獨白：記得細個嗰陣，我好唔鍾意中葯。 有一個做中醫嘅爺爺，我淨係资得好煩… 原來佢既經驗同知識， 真係可以保護到我。 HSBCX ▶滙豐 VO. 保障，梗係季自最親近既人。 正如匯豐，一直孫你身邊，為你提供可靠、全面嘅保險服務。 SUPER：匯豊保險服務 匯豐 環球金融 地方智慧",
+  "blocks": [
+   {
+    "t": "▶滙豐",
+    "h": 0.0369761482613985,
+    "x": 0.8715415934501435,
+    "y": 0.17610691989675265,
+    "w": 0.06958463287353522
+   },
+   {
+    "t": "HSBCX",
+    "h": 0.033723651385698106,
+    "x": 0.7819767427617036,
+    "y": 0.17857142989147334,
+    "w": 0.0944767456054687
+   },
+   {
+    "t": "VO. 保障，梗係季自最親近既人。",
+    "h": 0.02899345335413206,
+    "x": -0.0002571540326190842,
+    "y": 0.052256465470482794,
+    "w": 0.17483097839355466
+   },
+   {
+    "t": "正如匯豐，一直孫你身邊，為你提供可靠、全面嘅保險服務。",
+    "h": 0.024712790817510877,
+    "x": 0.33861060367694157,
+    "y": 0.054591093724504436,
+    "w": 0.30388519287109367
+   },
+   {
+    "t": "有一個做中醫嘅爺爺，我淨係资得好煩…",
+    "h": 0.023887587375328145,
+    "x": 0.0581395329556438,
+    "y": 0.5285714286735617,
+    "w": 0.20494186401367184
+   },
+   {
+    "t": "女角獨白：記得細個嗰陣，我好唔鍾意中葯。",
+    "h": 0.021545667335635343,
+    "x": 0.007267442494431066,
+    "y": 0.5571428573737454,
+    "w": 0.21802325439453124
+   },
+   {
+    "t": "原來佢既經驗同知識，",
+    "h": 0.021545667335635343,
+    "x": 0.6715116291575295,
+    "y": 0.5571428573819563,
+    "w": 0.11191860198974601
+   },
+   {
+    "t": "SUPER：匯豊保險服務",
+    "h": 0.021467602839235433,
+    "x": 0.6700581408040983,
+    "y": 0.05476190500173106,
+    "w": 0.11191860198974612
+   },
+   {
+    "t": "真係可以保護到我。",
+    "h": 0.021428570981885553,
+    "x": 0.6715116290691485,
+    "y": 0.528571428812336,
+    "w": 0.10029069519042966
+   },
+   {
+    "t": "匯豐 環球金融 地方智慧",
+    "h": 0.021428570981885553,
+    "x": 0.7122093012770543,
+    "y": 0.028571428807837806,
+    "w": 0.12209302520751952
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Evokes nostalgia and trust through a personal narrative, connecting family protection to HSBC's insurance services."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "The ad uses a narrative approach to connect personal experience with the brand's protective services, creating an emotional appeal."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a narrative approach with a personal story to connect emotionally with the audience, highlighting the value of experience and protection."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling links heritage to modern insurance trust."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Emotional storytelling ties local heritage to global trust in HSBC."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotionally resonant storytelling with cultural authenticity and brand integration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating storytelling through relatable imagery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Memories of Home and Family",
+   "why_it_won": "Captures emotional connections through relatable imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of everyday life beautifully."
+  }
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "id": "929",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "DMB&B",
+ "advertiser": "Earthcare Animal ",
+ "title": "Dial-A-Tail",
+ "md5": "c5c447ec5a133d9303357ffaba3ac2c9",
+ "px": 1233,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/091.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:51:10",
+ "A": {
+  "px_w": 1233,
+  "px_h": 1804,
+  "aspect": 0.683,
+  "white_share": 0.695,
+  "dark_share": 0.092,
+  "saturation": 0.116,
+  "edge_density": 0.039,
+  "text_area": 0.131,
+  "h_seams": 39,
+  "v_seams": 3,
+  "dominant": "#DAD3CB"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 240,
+  "ocr_zh": 0,
+  "ocr_latin": 198,
+  "zh_share": 0.0,
+  "headline_h": 0.0249,
+  "median_h": 0.0161,
+  "type_ratio": 1.54,
+  "text_coverage": 0.055,
+  "ocr_text": "1.SFX: Heavy, desperate breathing of a dog. Ascpticn Hctine: 2.5790434 5. SFX: Phone ring. FVO: Hello, Earthcare Animal Orphanage， can I help you？ Adcpticn Hctine:25790434 2.MVO: To activate, please dial this Hot line number. FarthCare Animal Orphanage 6. SFX: Dog-bark excitedly.",
+  "blocks": [
+   {
+    "t": "Adcpticn Hctine:25790434",
+    "h": 0.02487143325805663,
+    "x": 0.5827818543531706,
+    "y": 0.9197096962526914,
+    "w": 0.34935319266591547
+   },
+   {
+    "t": "Ascpticn Hctine: 2.5790434",
+    "h": 0.02485264396667486,
+    "x": 0.09766473631391634,
+    "y": 0.5899004698537913,
+    "w": 0.3472202462996431
+   },
+   {
+    "t": "FarthCare Animal Orphanage",
+    "h": 0.021771160125732436,
+    "x": 0.5868727909347827,
+    "y": 0.19639019063218732,
+    "w": 0.33902902449556194
+   },
+   {
+    "t": "can I help you？",
+    "h": 0.02044241714477546,
+    "x": 0.044150028495455566,
+    "y": 0.017666853575876496,
+    "w": 0.14382177216067668
+   },
+   {
+    "t": "5. SFX: Phone ring.",
+    "h": 0.016139534473419204,
+    "x": 0.023404252871984957,
+    "y": 0.06686046527023748,
+    "w": 0.17446808933688118
+   },
+   {
+    "t": "6. SFX: Dog-bark excitedly.",
+    "h": 0.016139534473419204,
+    "x": 0.5085106327918011,
+    "y": 0.06686046525986655,
+    "w": 0.253191499724046
+   },
+   {
+    "t": "FVO: Hello, Earthcare Animal Orphanage，",
+    "h": 0.01609302282333369,
+    "x": 0.044680850729956235,
+    "y": 0.04350000031660106,
+    "w": 0.38085106421005666
+   },
+   {
+    "t": "2.MVO: To activate, please dial this Hot line number.",
+    "h": 0.016069767475128227,
+    "x": 0.5106383024769076,
+    "y": 0.7209302326851807,
+    "w": 0.4787233947485817
+   },
+   {
+    "t": "1.SFX: Heavy, desperate breathing of a dog.",
+    "h": 0.016069767475128116,
+    "x": 0.025531920552794296,
+    "y": 0.7209302328400048,
+    "w": 0.40638297263909223
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses sound and minimal visuals to create an emotional connection, leading to a clear call to action for animal adoption."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Innovative use of visual and auditory cues to convey a powerful message about animal adoption."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses sound and text to create a narrative, building suspense and emotional connection to the dog's plight and eventual rescue."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun of dog’s breath forming hotline number, urgent call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun of dog’s breath forming hotline number, urgent call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun: dog’s breath forms adoption hotline number."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Effectively raised awareness for animal adoption."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Adoption Hotline: 25780434",
+   "why_it_won": "Effective emotional appeal for animal adoption."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the importance of animal adoption."
+  }
+ }
+}

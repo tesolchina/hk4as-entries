@@ -1,0 +1,162 @@
+{
+ "id": "3318",
+ "year": 1999,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Shell",
+ "title": "Rubber",
+ "md5": "ed841637217b3c1b28061c5864381ca4",
+ "px": 1321,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/079.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:56:09",
+ "A": {
+  "px_w": 1321,
+  "px_h": 905,
+  "aspect": 1.46,
+  "white_share": 0.407,
+  "dark_share": 0.076,
+  "saturation": 0.206,
+  "edge_density": 0.025,
+  "text_area": 0.098,
+  "h_seams": 19,
+  "v_seams": 27,
+  "dominant": "#969DA8"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 53,
+  "ocr_zh": 38,
+  "ocr_latin": 14,
+  "zh_share": 0.731,
+  "headline_h": 0.1161,
+  "median_h": 0.1047,
+  "type_ratio": 1.11,
+  "text_coverage": 0.107,
+  "ocr_text": "一钻不染的天地 Shell率先带給您 shel 全灣Shell油站單已事先停止供他 含船汽油：以方動带過的薄豚报地",
+  "blocks": [
+   {
+    "t": "Shell率先带給您",
+    "h": 0.11612450258575213,
+    "x": 0.4258781545074545,
+    "y": 0.4179030663086051,
+    "w": 0.24581892395019533
+   },
+   {
+    "t": "一钻不染的天地",
+    "h": 0.11497975370309654,
+    "x": 0.40200199274340004,
+    "y": 0.4586838056662945,
+    "w": 0.2464896392822265
+   },
+   {
+    "t": "含船汽油：以方動带過的薄豚报地",
+    "h": 0.10469585892057764,
+    "x": 0.4727960669421577,
+    "y": 0.2940287345979463,
+    "w": 0.2306431884765625
+   },
+   {
+    "t": "全灣Shell油站單已事先停止供他",
+    "h": 0.1022305453780793,
+    "x": 0.47841689314168284,
+    "y": 0.32306505656891915,
+    "w": 0.23170034790039068
+   },
+   {
+    "t": "shel",
+    "h": 0.045713108647478684,
+    "x": 0.4181467389046907,
+    "y": 0.26536528499154155,
+    "w": 0.05466402816772459
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses an eraser to symbolize Shell's lead-free gasoline, promising a cleaner environment."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "一鉛不染的天地 Shell率先帶給您",
+   "why_it_won": "Clever visual pun of an eraser representing lead-free fuel, effectively communicating the brand's environmental initiative."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of an eraser for lead-free fuel is clever and directly communicates the benefit of a cleaner environment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Erasers symbolize cleaning pollution; clever, simple, memorable environmental message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "一鉛不染的天地 Shell率先帶給您",
+   "why_it_won": "Clever visual pun: eraser = clean environment, ties brand to eco-action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Eraser symbolizes cleaning pollution; clever, eco-friendly brand message."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of an eraser to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "一瓶不染的天地",
+   "why_it_won": "Clever use of eraser to convey environmental message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of an eraser to convey a message."
+  }
+ }
+}

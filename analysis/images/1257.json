@@ -1,0 +1,169 @@
+{
+ "id": "1257",
+ "year": 2002,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi Beijing ",
+ "advertiser": "IKEA (Beijing)",
+ "title": "Sofa",
+ "md5": "d5ce5e5fe898fe58b0e4246b90c2ae4f",
+ "px": 1913,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/051.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:19:02",
+ "A": {
+  "px_w": 1913,
+  "px_h": 2472,
+  "aspect": 0.774,
+  "white_share": 0.507,
+  "dark_share": 0.022,
+  "saturation": 0.065,
+  "edge_density": 0.056,
+  "text_area": 0.169,
+  "h_seams": 22,
+  "v_seams": 2,
+  "dominant": "#B2B6B7"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 29,
+  "ocr_zh": 21,
+  "ocr_latin": 4,
+  "zh_share": 0.84,
+  "headline_h": 0.0264,
+  "median_h": 0.0147,
+  "type_ratio": 1.8,
+  "text_coverage": 0.011,
+  "ocr_text": "® IKEA 宜家家居 好生活 宜家有办法 改变不了没你的位置？ 6.",
+  "blocks": [
+   {
+    "t": "宜家家居",
+    "h": 0.026406831340110903,
+    "x": 0.7260429846949895,
+    "y": 0.16121518900017884,
+    "w": 0.14828926493007932
+   },
+   {
+    "t": "IKEA",
+    "h": 0.021055084216170417,
+    "x": 0.7447338977183102,
+    "y": 0.2045887371040307,
+    "w": 0.11090744002610298
+   },
+   {
+    "t": "改变不了没你的位置？",
+    "h": 0.014699518487677254,
+    "x": 0.2363977460273158,
+    "y": 0.12338187696205938,
+    "w": 0.1538461587521225
+   },
+   {
+    "t": "好生活 宜家有办法",
+    "h": 0.014680702709457205,
+    "x": 0.7242026288515496,
+    "y": 0.14389534875980836,
+    "w": 0.15009380408339867
+   },
+   {
+    "t": "6.",
+    "h": 0.01310491407573422,
+    "x": 0.4953095683832668,
+    "y": 0.04069767483265996,
+    "w": 0.015009380806949801
+   },
+   {
+    "t": "®",
+    "h": 0.010174418730257373,
+    "x": 0.87429643532033,
+    "y": 0.2281976744575458,
+    "w": 0.009380862755212438
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a visual pun to highlight IKEA's ability to transform small spaces, making it relatable and memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "改变不了没你的位置?",
+   "why_it_won": "Cleverly uses a sequence of images to illustrate the problem of a fixed, unchangeable environment, leading to the solution of IKEA."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a compelling narrative to highlight the problem and then offers IKEA as the solution, creating a strong emotional connection."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun reveals hidden camera, critiquing surveillance with humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "改变不了没你的位置？",
+   "why_it_won": "Visual pun on space and absence, ironic twist with IKEA solution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun reveals ad-making, questioning authenticity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative depiction of changing perspectives on living spaces."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "改變不了你的位置？",
+   "why_it_won": "Clever use of irony to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative storytelling through visual contrast."
+  }
+ }
+}

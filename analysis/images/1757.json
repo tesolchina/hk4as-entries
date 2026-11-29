@@ -1,0 +1,155 @@
+{
+ "id": "1757",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Nike ",
+ "title": "Product as hero",
+ "md5": "3405e1acdef625cce9082a2e3a97907d",
+ "px": 570,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/386.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:55:26",
+ "A": {
+  "px_w": 570,
+  "px_h": 416,
+  "aspect": 1.37,
+  "white_share": 0.007,
+  "dark_share": 0.0,
+  "saturation": 0.157,
+  "edge_density": 0.032,
+  "text_area": 0.081,
+  "h_seams": 8,
+  "v_seams": 24,
+  "dominant": "#999187"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 17,
+  "ocr_zh": 0,
+  "ocr_latin": 13,
+  "zh_share": 0.0,
+  "headline_h": 0.2811,
+  "median_h": 0.024,
+  "type_ratio": 11.69,
+  "text_coverage": 0.061,
+  "ocr_text": "（90. TTOP CORNE ESND",
+  "blocks": [
+   {
+    "t": "（90.",
+    "h": 0.2811166319128585,
+    "x": 0.440406974794829,
+    "y": 0.5356164364962192,
+    "w": 0.20494186401367193
+   },
+   {
+    "t": "TTOP",
+    "h": 0.02407902626142111,
+    "x": 0.9171511634720914,
+    "y": 0.6772908367574004,
+    "w": 0.036337207794189474
+   },
+   {
+    "t": "CORNE",
+    "h": 0.024010805887718645,
+    "x": 0.9171511625782812,
+    "y": 0.6533864543100161,
+    "w": 0.05668604660034171
+   },
+   {
+    "t": "ESND",
+    "h": 0.019920319073820747,
+    "x": 0.9215116281835674,
+    "y": 0.6314741034496051,
+    "w": 0.04651162719726565
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of augmented reality to showcase product in a dynamic and engaging way, blurring digital and physical experiences."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "TOP CORNER IS NEXT LEVEL",
+   "why_it_won": "It effectively demonstrates an innovative use of augmented reality for product display and engagement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of AR technology to engage consumers with product visualization in real-world settings."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merges tech and sport, driving brand engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Smart visual pun merges tech and sport, driving engagement through layered meaning."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merging tech and sport, driving engagement."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of augmented reality in advertising."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "TOP CORNER IS NEXT LEVEL",
+   "why_it_won": "Innovative use of augmented reality in advertising."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of augmented reality in advertising."
+  }
+ }
+}

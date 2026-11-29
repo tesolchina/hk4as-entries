@@ -1,0 +1,155 @@
+{
+ "id": "2890",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Grey Hong Kong",
+ "advertiser": "Audio Supplies Company",
+ "title": "High Heel",
+ "md5": "3078c557ec4e98ac5942349a7d35f5df",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/A-7-0194_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:45:44",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2564,
+  "aspect": 1.326,
+  "white_share": 0.889,
+  "dark_share": 0.009,
+  "saturation": 0.005,
+  "edge_density": 0.057,
+  "text_area": 0.167,
+  "h_seams": 14,
+  "v_seams": 3,
+  "dominant": "#F5F5F6"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 55,
+  "ocr_zh": 0,
+  "ocr_latin": 54,
+  "zh_share": 0.0,
+  "headline_h": 0.206,
+  "median_h": 0.0841,
+  "type_ratio": 2.45,
+  "text_coverage": 0.13,
+  "ocr_text": "pPPPRDEDD JSSSLLS HaliaeFust never miss a detail. LOUDSPEAKERS",
+  "blocks": [
+   {
+    "t": "pPPPRDEDD",
+    "h": 0.2060223607674776,
+    "x": 0.5410015191134712,
+    "y": 0.3559485087179869,
+    "w": 0.375976167566636
+   },
+   {
+    "t": "JSSSLLS",
+    "h": 0.13756716009607184,
+    "x": 0.36709061084065064,
+    "y": 0.5922002737001849,
+    "w": 0.31733419979319855
+   },
+   {
+    "t": "HaliaeFust never miss a detail.",
+    "h": 0.03064089074335674,
+    "x": 0.06077548913047167,
+    "y": 0.019541813019132825,
+    "w": 0.24334939395680147
+   },
+   {
+    "t": "LOUDSPEAKERS",
+    "h": 0.00981426536571961,
+    "x": 0.0741279083663578,
+    "y": 0.017160686571750294,
+    "w": 0.09593022963579964
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a visual pun of musical instruments and unrelated objects to highlight the product's detail-capturing ability."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "never miss a detail.",
+   "why_it_won": "Cleverly uses musical instruments and other objects to form a sound wave, illustrating detail."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a visual pun with musical instruments and other objects to represent sound details, effectively conveying the product's benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun of orchestra forming speaker shape, highlighting audio precision."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "never miss a detail.",
+   "why_it_won": "Visual pun of orchestra as speaker cone; elegant, precise, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: instruments form a high heel, showcasing detail obsession."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of musical instruments to convey sound quality."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "never miss a detail.",
+   "why_it_won": "Clever use of musical instruments to represent sound quality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative arrangement of musical instruments."
+  }
+ }
+}

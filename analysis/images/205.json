@@ -1,0 +1,149 @@
+{
+ "id": "205",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "WWF",
+ "advertiser": "WWF",
+ "title": "A Miner In Macoa",
+ "md5": "b7e6ab4b4d2d113e8f48816ae6a5383a",
+ "px": 1601,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/084.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:04:11",
+ "A": {
+  "px_w": 1601,
+  "px_h": 1313,
+  "aspect": 1.219,
+  "white_share": 0.451,
+  "dark_share": 0.109,
+  "saturation": 0.307,
+  "edge_density": 0.06,
+  "text_area": 0.233,
+  "h_seams": 1,
+  "v_seams": 14,
+  "dominant": "#C7AA8F"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 64,
+  "ocr_zh": 0,
+  "ocr_latin": 62,
+  "zh_share": 0.0,
+  "headline_h": 0.1684,
+  "median_h": 0.029,
+  "type_ratio": 5.8,
+  "text_coverage": 0.007,
+  "ocr_text": "Hade under the autority of Woridwice Brandr.Inc. A miner in Macoa wapl DENIM",
+  "blocks": [
+   {
+    "t": "Hade under the autority of Woridwice Brandr.Inc.",
+    "h": 0.16843970694193022,
+    "x": 0.03343022636019684,
+    "y": 0.7996453968614816,
+    "w": 0.007267454385757446
+   },
+   {
+    "t": "wapl",
+    "h": 0.03631072160674309,
+    "x": 0.9053763383724576,
+    "y": 0.05099357544565941,
+    "w": 0.06860778808593748
+   },
+   {
+    "t": "DENIM",
+    "h": 0.02176885139651419,
+    "x": 0.9093794627857752,
+    "y": 0.03077774111007414,
+    "w": 0.061951732635498025
+   },
+   {
+    "t": "A miner in Macoa",
+    "h": 0.014318456882383757,
+    "x": 0.7616279087428367,
+    "y": 0.6631205676824041,
+    "w": 0.11918604278564449
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 188 (char 187)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "A miner in Macoa",
+   "why_it_won": "The illustration style and strong figure evoke a rugged, aspirational image for denim wearers."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustration is striking and the text is minimal, creating a clear, focused message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Irony in 'miner in Macao' contrasts labor with luxury denim branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "A miner in Macoa",
+   "why_it_won": "Irony between rugged miner image and Macao luxury context"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Irony in 'miner' label vs. stylish denim ad aesthetic."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual impact and unique representation of a miner."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "A miner in Macao",
+   "why_it_won": "Strong visual impact and unique representation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of labor with bold colors."
+  }
+ }
+}

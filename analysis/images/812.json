@@ -1,0 +1,126 @@
+{
+ "id": "812",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "",
+ "advertiser": "Aids Concern ",
+ "title": "Honey, I'm Busy Tonight!",
+ "md5": "90f1b54c118021cc6a87c54733c17bf5",
+ "px": 1600,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/017.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:43:38",
+ "A": {
+  "px_w": 1600,
+  "px_h": 1225,
+  "aspect": 1.306,
+  "white_share": 0.845,
+  "dark_share": 0.024,
+  "saturation": 0.015,
+  "edge_density": 0.141,
+  "text_area": 0.343,
+  "h_seams": 4,
+  "v_seams": 7,
+  "dominant": "#EDEDEC"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses humorous, exaggerated illustrations to depict various scenarios, making the serious topic of AIDS approachable and memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The humorous, exaggerated illustrations effectively convey the message of safe sex in various everyday scenarios, making it relatable and memorable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The board effectively uses a series of illustrations to depict various scenarios, creating a cohesive and engaging visual narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns expose hypocrisy in relationships with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual puns + repetition make safe sex memorable without being preachy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns expose hypocrisy in relationships with dark humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to convey social messages."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Humor in Everyday Situations",
+   "why_it_won": "Clever use of irony and humor to engage viewers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  }
+ }
+}

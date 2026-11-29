@@ -1,0 +1,134 @@
+{
+ "id": "3313",
+ "year": 1999,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Caltex",
+ "title": "Roller Coaster",
+ "md5": "c92e01edea3ff9601dc2e2668142b00e",
+ "px": 1020,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/061.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:55:40",
+ "A": {
+  "px_w": 1020,
+  "px_h": 1410,
+  "aspect": 0.723,
+  "white_share": 0.042,
+  "dark_share": 0.284,
+  "saturation": 0.181,
+  "edge_density": 0.119,
+  "text_area": 0.448,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#525B57"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 33,
+  "ocr_zh": 0,
+  "ocr_latin": 33,
+  "zh_share": 0.0,
+  "headline_h": 0.0166,
+  "median_h": 0.0166,
+  "type_ratio": 1.0,
+  "text_coverage": 0.006,
+  "ocr_text": "NetuSuperon unleaded gasoline CALTEX",
+  "blocks": [
+   {
+    "t": "NetuSuperon unleaded gasoline CALTEX",
+    "h": 0.01661101531982423,
+    "x": 0.6143390832744346,
+    "y": 0.02575862272799523,
+    "w": 0.34965213337709633
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly visualizes the power of the gasoline by showing a car with multiple exhaust pipes."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual exaggeration of a car's exhaust system to imply powerful performance from the fuel."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses exaggeration to show the power of the gasoline, implying it's so strong it needs multiple exhaust pipes."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: exhaust pipes as car seats, cleverly links fuel to performance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "New Supercron unleaded gasoline CALTEX",
+   "why_it_won": "Visual pun: exhaust pipes as car seats. Clever, memorable, brand-relevant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Exaggerated exhaust pipes mimic car seats, humorously implying power."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a message about gasoline."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "New Superon unleaded gasoline",
+   "why_it_won": "Clever use of imagery to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of car design to convey a message."
+  }
+ }
+}

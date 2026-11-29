@@ -1,0 +1,176 @@
+{
+ "id": "3032",
+ "year": 2010,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Organic Town",
+ "title": "Organic Poo - Grandma's Turkey Dinner Flavor",
+ "md5": "8d0703a9cc5f84ea452511359d57167a",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/A-2-0276_1__Organic%20Town%20Grandmas%20Turkey.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:10:56",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2403,
+  "aspect": 1.415,
+  "white_share": 0.002,
+  "dark_share": 0.004,
+  "saturation": 0.064,
+  "edge_density": 0.019,
+  "text_area": 0.052,
+  "h_seams": 19,
+  "v_seams": 27,
+  "dominant": "#B7BCB5"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 104,
+  "ocr_zh": 2,
+  "ocr_latin": 97,
+  "zh_share": 0.02,
+  "headline_h": 0.0371,
+  "median_h": 0.0186,
+  "type_ratio": 1.99,
+  "text_coverage": 0.01,
+  "ocr_text": "機堂 ORGANIC TOwN Shop B4, Basement One, Laguna Plazo m•ORGANIC BABY FOOD Q PREMIUM ORGANIC BABY FOOD Grandmd's Turkey Dinner",
+  "blocks": [
+   {
+    "t": "機堂",
+    "h": 0.03708569182334043,
+    "x": 0.03343023206940185,
+    "y": 0.940451745439389,
+    "w": 0.05087209364947151
+   },
+   {
+    "t": "Turkey Dinner",
+    "h": 0.02852902594897988,
+    "x": 0.8801204090073037,
+    "y": 0.026141368644700957,
+    "w": 0.07409840303308823
+   },
+   {
+    "t": "ORGANIC TOwN",
+    "h": 0.018718801996672196,
+    "x": 0.017441861517460855,
+    "y": 0.9217970046606876,
+    "w": 0.08430232328527112
+   },
+   {
+    "t": "Grandmd's",
+    "h": 0.01863829347734247,
+    "x": 0.8950976537517457,
+    "y": 0.04862646573254781,
+    "w": 0.057117511524873654
+   },
+   {
+    "t": "m•ORGANIC BABY FOOD Q",
+    "h": 0.016638935108153063,
+    "x": 0.8779069778111882,
+    "y": 0.1559900162555835,
+    "w": 0.0843023232852711
+   },
+   {
+    "t": "PREMIUM ORGANIC BABY FOOD",
+    "h": 0.01441826717230732,
+    "x": 0.8864710779524303,
+    "y": 0.09469011843136543,
+    "w": 0.07299632352941177
+   },
+   {
+    "t": "Shop B4, Basement One, Laguna Plazo",
+    "h": 0.012320328869557806,
+    "x": 0.015988372641079655,
+    "y": 0.911704311962881,
+    "w": 0.08575581270105698
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a diaper as a landscape to represent organic baby food, highlighting natural ingredients."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a diaper as a landscape to convey organic, natural ingredients for baby food."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a diaper as a landscape to convey the natural, organic quality of baby food."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Diaper as organic farm landscape—clever, clean, memorable visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Genius visual metaphor: diaper as organic farm, pure ingredients implied."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Diaper as organic farm landscape, cleverly linking purity and baby food."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative use of materials to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Grandma's Turkey Dinner in Every Bite",
+   "why_it_won": "Creative use of materials to convey freshness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of materials to convey a message."
+  }
+ }
+}

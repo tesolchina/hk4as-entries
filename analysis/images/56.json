@@ -1,0 +1,155 @@
+{
+ "id": "56",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Backer Spielvogel Bates Ltd",
+ "advertiser": "RSPCA",
+ "title": "Guard Dog",
+ "md5": "0dad55dd1345dbc7665ea2c68ade19b8",
+ "px": 1038,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/057a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:55:23",
+ "A": {
+  "px_w": 1038,
+  "px_h": 1098,
+  "aspect": 0.945,
+  "white_share": 0.409,
+  "dark_share": 0.167,
+  "saturation": 0.034,
+  "edge_density": 0.066,
+  "text_area": 0.223,
+  "h_seams": 5,
+  "v_seams": 6,
+  "dominant": "#A4A2A2"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 69,
+  "ocr_zh": 48,
+  "ocr_latin": 5,
+  "zh_share": 0.906,
+  "headline_h": 0.0593,
+  "median_h": 0.0255,
+  "type_ratio": 2.33,
+  "text_coverage": 0.046,
+  "ocr_text": "保安主任 品格長好，體魄强健，日夜更工作，忠心耿耿，無不耳好（哨胃頭除 外），無犯罪紀錄。有意領養者請電7139104愛護動物協會。 RSPCA",
+  "blocks": [
+   {
+    "t": "保安主任",
+    "h": 0.05930252838134764,
+    "x": 0.4243851199108014,
+    "y": 0.19273245677204587,
+    "w": 0.16353745233444938
+   },
+   {
+    "t": "品格長好，體魄强健，日夜更工作，忠心耿耿，無不耳好（哨胃頭除",
+    "h": 0.026162790298461913,
+    "x": 0.14153845108858437,
+    "y": 0.12645348857972472,
+    "w": 0.7276923285590278
+   },
+   {
+    "t": "外），無犯罪紀錄。有意領養者請電7139104愛護動物協會。",
+    "h": 0.02474418640136722,
+    "x": 0.14153846543320833,
+    "y": 0.08575581366831986,
+    "w": 0.6323076843584656
+   },
+   {
+    "t": "RSPCA",
+    "h": 0.02079234504699712,
+    "x": 0.790693556330473,
+    "y": 0.08553406006906561,
+    "w": 0.06630519483455277
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a dog in a police hat to advertise adoption, highlighting desirable traits with humor."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "保安主任",
+   "why_it_won": "Cleverly uses personification and humor to promote dog adoption, making a strong emotional connection with the audience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The dog in a police hat is a clever visual pun, personifying the animal as a security chief. The text reinforces the humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Personified dog as security guard, ironic twist wins hearts."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "保安主任",
+   "why_it_won": "Personifies dog as security chief; ironic, memorable, drives adoption."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Personified dog as security guard, ironic text, high-impact adoption ad."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote animal welfare."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "保安主任",
+   "why_it_won": "Clever use of humor to convey a serious message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "A humorous take on a dog's role in society."
+  }
+ }
+}

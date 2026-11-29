@@ -1,0 +1,211 @@
+{
+ "id": "1419",
+ "year": 2003,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "e-Crusade Marketing Co Ltd",
+ "advertiser": "Nestle Hong Kong Limited",
+ "title": "Nestle Gugule Vanilla Campaign",
+ "md5": "400141001da13188518ca264a3bc638e",
+ "px": 1956,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/089.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:30:42",
+ "A": {
+  "px_w": 1956,
+  "px_h": 1638,
+  "aspect": 1.194,
+  "white_share": 0.408,
+  "dark_share": 0.129,
+  "saturation": 0.264,
+  "edge_density": 0.103,
+  "text_area": 0.371,
+  "h_seams": 1,
+  "v_seams": 3,
+  "dominant": "#AAA593"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 108,
+  "ocr_zh": 63,
+  "ocr_latin": 29,
+  "zh_share": 0.685,
+  "headline_h": 0.0472,
+  "median_h": 0.0161,
+  "type_ratio": 2.93,
+  "text_coverage": 0.02,
+  "ocr_text": "古古叻村 •西班牙 愛督 就可以備到路線圖生好！ ●墨西哥 • 印度尼西亞 88 “對不起”嘅西班牙文保…. con persio con perriso con permosi 小朋友， 你有冇迷宮路線圖密碼呀？ 我有！！ 我有. 想得到蜜礁7快嚇去冒",
+  "blocks": [
+   {
+    "t": "88",
+    "h": 0.04719235364396657,
+    "x": 0.40843023203796863,
+    "y": 0.2897252092753603,
+    "w": 0.05523255920410153
+   },
+   {
+    "t": "愛督",
+    "h": 0.03993055555555558,
+    "x": 0.10755813963134137,
+    "y": 0.5815972224440586,
+    "w": 0.04651162719726562
+   },
+   {
+    "t": "●墨西哥",
+    "h": 0.02441857906510181,
+    "x": 0.3819063969140531,
+    "y": 0.8380888502176198,
+    "w": 0.0646277084350586
+   },
+   {
+    "t": "就可以備到路線圖生好！",
+    "h": 0.021360235544658157,
+    "x": 0.35837008957280325,
+    "y": 0.9417145180252794,
+    "w": 0.09561948394775388
+   },
+   {
+    "t": "• 印度尼西亞",
+    "h": 0.01760379330943851,
+    "x": 0.23546511455716865,
+    "y": 0.7514934289356273,
+    "w": 0.09156977081298825
+   },
+   {
+    "t": "古古叻村",
+    "h": 0.017454450418160072,
+    "x": 0.030523257000817594,
+    "y": 0.904420549755451,
+    "w": 0.061046508789062495
+   },
+   {
+    "t": "小朋友，",
+    "h": 0.017417114695340574,
+    "x": 0.654069767265185,
+    "y": 0.609318996473641,
+    "w": 0.045058139801025354
+   },
+   {
+    "t": "“對不起”嘅西班牙文保….",
+    "h": 0.01653133868601442,
+    "x": 0.6219424967304914,
+    "y": 0.9321362272326734,
+    "w": 0.11224879455566406
+   },
+   {
+    "t": "•西班牙",
+    "h": 0.015643667861409805,
+    "x": 0.11337209292958408,
+    "y": 0.8697729988331586,
+    "w": 0.056686046600341794
+   },
+   {
+    "t": "你有冇迷宮路線圖密碼呀？",
+    "h": 0.015625,
+    "x": 0.6002907011581143,
+    "y": 0.5954861111195117,
+    "w": 0.15261627197265626
+   },
+   {
+    "t": "想得到蜜礁7快嚇去冒",
+    "h": 0.012544802867383575,
+    "x": 0.6017441844048573,
+    "y": 0.5310633214000331,
+    "w": 0.11482558441162116
+   },
+   {
+    "t": "我有！！",
+    "h": 0.012544802867383464,
+    "x": 0.6293604647960078,
+    "y": 0.5675029868882076,
+    "w": 0.03052325630187991
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging and interactive, the campaign uses a game-like format to promote the product effectively."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "empty",
+   "why_it_won": "Engaging interactive game design for product promotion, appealing to a younger audience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The image is a collection of illustrations, likely from a game or educational material, depicting various scenes and characters."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging educational game with cute characters drives brand interaction."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "尋找吃吃拿拿密碼",
+   "why_it_won": "Engaging gamified narrative with charming characters drives brand interaction."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging educational game with cute characters and global theme."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of characters to engage audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Interactive Game for Brand Engagement",
+   "why_it_won": "Creative use of illustrations to engage audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of various game elements."
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "generated": "2026-11-30T03:02:15",
+ "collection": 2012,
+ "analysed": 2005,
+ "downloaded": 2012,
+ "panel": [
+  "gemini-2.5-flash",
+  "qwen3-vl-235b-a22b-instruct",
+  "gpt-4o-mini"
+ ],
+ "prompts": [
+  "v1_schema",
+  "v2_grammar",
+  "v3_blind"
+ ],
+ "calls": {
+  "attempted": 18045,
+  "ok": 17920,
+  "boards_with_no_model_output": 0
+ },
+ "routes": {
+  "A": "layout (Pillow+NumPy)",
+  "B": "OCR (macOS Vision, zh-Hant+en)",
+  "C": "vision panel"
+ },
+ "schema": "hk4as analysis/full-1"
+}

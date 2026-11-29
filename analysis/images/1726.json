@@ -1,0 +1,155 @@
+{
+ "id": "1726",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Lea & Perrins",
+ "title": "Tasty Relationship",
+ "md5": "b4fcc05b4e4c06548b8b60035a20c4b5",
+ "px": 1283,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/202.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:53:02",
+ "A": {
+  "px_w": 1283,
+  "px_h": 608,
+  "aspect": 2.11,
+  "white_share": 0.047,
+  "dark_share": 0.0,
+  "saturation": 0.161,
+  "edge_density": 0.072,
+  "text_area": 0.251,
+  "h_seams": 0,
+  "v_seams": 5,
+  "dominant": "#B4A596"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 17,
+  "ocr_zh": 11,
+  "ocr_latin": 5,
+  "zh_share": 0.688,
+  "headline_h": 0.2239,
+  "median_h": 0.101,
+  "type_ratio": 2.22,
+  "text_coverage": 0.022,
+  "ocr_text": "vodka 李派織 茄汁 ◎李派林美味開",
+  "blocks": [
+   {
+    "t": "李派織",
+    "h": 0.22392638323176262,
+    "x": 0.8284883679726861,
+    "y": 0.42024539820242923,
+    "w": 0.03343024063110356
+   },
+   {
+    "t": "茄汁",
+    "h": 0.14765947881127206,
+    "x": 0.7097980773021731,
+    "y": 0.4798008180406216,
+    "w": 0.0337289505004883
+   },
+   {
+    "t": "vodka",
+    "h": 0.05433183179122991,
+    "x": 0.7730862814508737,
+    "y": 0.7166991152083825,
+    "w": 0.07446697235107425
+   },
+   {
+    "t": "◎李派林美味開",
+    "h": 0.053369345041267,
+    "x": 0.25702726009256815,
+    "y": 0.05613741377397996,
+    "w": 0.09495710754394532
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of multiple panels to tell a story and showcase product versatility."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "李派林·美味關係",
+   "why_it_won": "Effective use of split narratives to showcase product versatility and emotional connection in everyday life."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a split-screen narrative to show how different products (sauce, vodka) can enhance various life situations, from cooking to social gatherings."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns link food, drink, and relationships with humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "李派林 美味關係",
+   "why_it_won": "Emotional storytelling through domestic scenes elevates sauce to relationship catalyst."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Real-life scenes show product integration naturally in daily life."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative portrayal of social situations with humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Vodka: The Unexpected Companion",
+   "why_it_won": "Clever use of irony to convey brand message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of irony to convey a message."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "2037",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Siemens",
+ "title": "Keyboard / Lamp / Hi-Fi",
+ "md5": "b7047b3ece6c3ace06e6bb7f3b8bba56",
+ "px": 2127,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/034.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:05:48",
+ "A": {
+  "px_w": 2127,
+  "px_h": 1551,
+  "aspect": 1.371,
+  "white_share": 0.896,
+  "dark_share": 0.0,
+  "saturation": 0.006,
+  "edge_density": 0.077,
+  "text_area": 0.263,
+  "h_seams": 16,
+  "v_seams": 10,
+  "dominant": "#F8F8F8"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 40,
+  "ocr_zh": 0,
+  "ocr_latin": 40,
+  "zh_share": 0.0,
+  "headline_h": 0.0166,
+  "median_h": 0.0153,
+  "type_ratio": 1.09,
+  "text_coverage": 0.003,
+  "ocr_text": "finds its way into every nook and crannu SIEMENS",
+  "blocks": [
+   {
+    "t": "SIEMENS",
+    "h": 0.01661348773032123,
+    "x": 0.8967539207422845,
+    "y": 0.11918329630283797,
+    "w": 0.05823634441633874
+   },
+   {
+    "t": "finds its way into every nook and crannu",
+    "h": 0.013944222755038926,
+    "x": 0.707848840121667,
+    "y": 0.1215139444081984,
+    "w": 0.14389534283401373
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly illustrates the vacuum cleaner's ability to reach every corner by forming a keyboard out of its path."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun illustrating thorough cleaning in a relatable, minimalist way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly illustrates the vacuum cleaner's ability to reach tight spaces by forming a keyboard out of its hose."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever maze-keyboard visual pun on Siemens' pervasive tech reach."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "finds its way into every nook and cranny",
+   "why_it_won": "Clever visual pun: keyboard as maze, mouse as explorer. Minimal, smart, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun: keyboard as maze, implying tech complexity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever design that creatively represents connectivity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "finds its way into every nook and cranny",
+   "why_it_won": "Clever visual pun enhances the message effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever design that plays with the concept of a keyboard."
+  }
+ }
+}

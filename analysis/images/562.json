@@ -1,0 +1,126 @@
+{
+ "id": "562",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Channel {V}, Star TV",
+ "advertiser": "Channel {V}, Star TV",
+ "title": "The Legend of The Quick Gun Murugun-Vendetta",
+ "md5": "774ebd623820fa1a9680fdef7c152ae1",
+ "px": 1182,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/105a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:28:33",
+ "A": {
+  "px_w": 1182,
+  "px_h": 682,
+  "aspect": 1.733,
+  "white_share": 0.355,
+  "dark_share": 0.117,
+  "saturation": 0.213,
+  "edge_density": 0.029,
+  "text_area": 0.082,
+  "h_seams": 4,
+  "v_seams": 18,
+  "dominant": "#9B9D97"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The image is a low-quality photograph of a man in a cowboy hat, vest, and red scarf."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "The image is a vibrant, somewhat kitschy portrait of a man in a cowboy hat, likely from a film still."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The image captures a person in a cowboy hat and polka-dotted vest, pointing, with a direct gaze."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Charismatic cowboy persona commands attention with bold styling and confident pose."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Bold character styling creates memorable, ironic visual punch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Charismatic pose, bold colors, and confident expression capture cultural vibrancy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique character portrayal with humor and style."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Bold Choices in Fashion",
+   "why_it_won": "Unique character portrayal with humor and style."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of expression and character."
+  }
+ }
+}

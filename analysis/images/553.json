@@ -1,0 +1,134 @@
+{
+ "id": "553",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Nike ",
+ "title": "Not Slippery When Wet",
+ "md5": "9b9ae7dcf69429f0c15b5ad254e33118",
+ "px": 1098,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/098b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:27:57",
+ "A": {
+  "px_w": 1098,
+  "px_h": 1446,
+  "aspect": 0.759,
+  "white_share": 0.594,
+  "dark_share": 0.311,
+  "saturation": 0.206,
+  "edge_density": 0.074,
+  "text_area": 0.304,
+  "h_seams": 7,
+  "v_seams": 7,
+  "dominant": "#9E9E9D"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 18,
+  "ocr_zh": 4,
+  "ocr_latin": 14,
+  "zh_share": 0.222,
+  "headline_h": 0.1817,
+  "median_h": 0.1817,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "NIKE Air Nehalen 嫚霸涼鞋",
+  "blocks": [
+   {
+    "t": "NIKE Air Nehalen 嫚霸涼鞋",
+    "h": 0.18168605041503905,
+    "x": 0.5613026719215752,
+    "y": 0.2790697673070154,
+    "w": 0.01915710873911658
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear product focus with a strong, direct headline. The visual reinforces the product's key benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "CAN YOU FIND THE BOOK IN THIS PICTURE?",
+   "why_it_won": "Charming illustrations and a playful headline effectively convey the book search service's comprehensive nature."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively highlights the shoe's grip and comfort, using a clear visual and text to convey its benefits."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold type + sole close-up visually puns 'no slip' with grip tech."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "不需小心地滑",
+   "why_it_won": "Bold type + sole close-up visually puns safety, making function unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: shoe sole mimics 'no slip' text, reinforcing grip claim."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "不需小心地滑",
+   "why_it_won": "Strong visual impact with clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of footwear to convey a message."
+  }
+ }
+}

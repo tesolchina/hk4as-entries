@@ -1,0 +1,134 @@
+{
+ "id": "671",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "HSBC",
+ "title": "Grandson",
+ "md5": "b002fc400c88b5b6b847e12ba3886315",
+ "px": 522,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/101.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:36:40",
+ "A": {
+  "px_w": 522,
+  "px_h": 2214,
+  "aspect": 0.236,
+  "white_share": 0.23,
+  "dark_share": 0.195,
+  "saturation": 0.213,
+  "edge_density": 0.195,
+  "text_area": 0.589,
+  "h_seams": 7,
+  "v_seams": 1,
+  "dominant": "#8A8C87"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 5,
+  "ocr_zh": 0,
+  "ocr_latin": 2,
+  "zh_share": 0.0,
+  "headline_h": 0.0063,
+  "median_h": 0.0063,
+  "type_ratio": 1.0,
+  "text_coverage": 0.001,
+  "ocr_text": "AK248",
+  "blocks": [
+   {
+    "t": "AK248",
+    "h": 0.006323396567298967,
+    "x": 0.24166666572754839,
+    "y": 0.3563685636375189,
+    "w": 0.12083333479490319
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of photographs effectively tells a story of a man's life journey, evoking a sense of nostalgia and personal connection."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The series of photographs effectively tells a story of progression and aspiration over time, creating an emotional connection."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of photographs effectively documents a life's journey, creating a compelling narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional narrative arc through sequential black-and-white portraits."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Emotional narrative through sequential black-and-white photos, humanizing urban life."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Captures life’s quiet moments with emotional depth and timeless composition."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of Hong Kong's evolving identity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Capturing the Essence of Everyday Life",
+   "why_it_won": "Strong emotional connection through relatable imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of everyday life with emotional depth."
+  }
+ }
+}

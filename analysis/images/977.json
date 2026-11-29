@@ -1,0 +1,126 @@
+{
+ "id": "977",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Brush",
+ "md5": "16986ab9d915927c1f2fd21a5348ed5f",
+ "px": 1077,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/029.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:07:15",
+ "A": {
+  "px_w": 1077,
+  "px_h": 1459,
+  "aspect": 0.738,
+  "white_share": 0.662,
+  "dark_share": 0.251,
+  "saturation": 0.13,
+  "edge_density": 0.022,
+  "text_area": 0.108,
+  "h_seams": 35,
+  "v_seams": 29,
+  "dominant": "#A7A5A5"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Striking visual metaphor for black, shiny hair, effectively linking product to desired outcome."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "烏黑如墨",
+   "why_it_won": "Visually striking, simple, and effectively communicates the product benefit of dark, lustrous hair."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a striking visual metaphor of flowing black hair, emphasizing the product's benefit with minimalist elegance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Hair shaped like ink brush stroke, elegant cultural metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "烏黑如墨",
+   "why_it_won": "Visual pun on hair and ink; elegant, minimal, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Hair shaped like ink brush stroke, elegant and culturally resonant."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative representation of hair care product."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Hair as Black as Ink",
+   "why_it_won": "Strong visual impact and clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of hair product."
+  }
+ }
+}

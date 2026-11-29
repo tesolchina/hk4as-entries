@@ -1,0 +1,211 @@
+{
+ "id": "936",
+ "year": 1998,
+ "group": "Radio / Audio",
+ "medal": "Silver",
+ "agency": "DMB&B",
+ "advertiser": "Sing Tao Daily ",
+ "title": "Baby",
+ "md5": "0406ba99968c190cc7089457cf4b076b",
+ "px": 1149,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/099.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:51:47",
+ "A": {
+  "px_w": 1149,
+  "px_h": 1729,
+  "aspect": 0.665,
+  "white_share": 0.951,
+  "dark_share": 0.006,
+  "saturation": 0.005,
+  "edge_density": 0.052,
+  "text_area": 0.185,
+  "h_seams": 29,
+  "v_seams": 11,
+  "dominant": "#F9F9F8"
+ },
+ "B": {
+  "ocr_blocks": 33,
+  "ocr_chars": 384,
+  "ocr_zh": 136,
+  "ocr_latin": 177,
+  "zh_share": 0.435,
+  "headline_h": 0.0485,
+  "median_h": 0.0161,
+  "type_ratio": 3.0,
+  "text_coverage": 0.113,
+  "ocr_text": "DMB&B Copy Client. Product Title Sing Tao Daily Property Expo “嬰兒” Job No._ Date_ Media Nov. 3, 1997 Radio 45” 媽媽：BB... BB...叫媽媽啦！ BB： ⋯媽⋯媽 媽媽：乖嘞！BB，仲識講啲咩呀？ BB： …對於來年樓市， 我個人認為 供應量增加， 樓價靠穩， 最好趁低吸納筍盤。 當然，國內、海外物業市塲 不容忽視⋯⋯ 媽媽：（驚叫）呀！爸爸⋯爸爸… 男旁白：一次過睇哂全盤樓市最新概況， 咩人都可以變得更在行！ 九八房地產博覽 星島日報主辦 11月13至16號 香港會議展覽中心新翼舉行。 D'Arcy Masius Benton & Bowles （H. K.） Ltd. 達美高廣告（香港）有限公司 D'Arcy Masius Benton & Bowles/International Division/Worldwide Communications",
+  "blocks": [
+   {
+    "t": "Copy",
+    "h": 0.04846261978149413,
+    "x": 0.8362695710780841,
+    "y": 0.9097422730865061,
+    "w": 0.1233050583000469
+   },
+   {
+    "t": "DMB&B",
+    "h": 0.031866064071655265,
+    "x": 0.05434573839112083,
+    "y": 0.9252006890497171,
+    "w": 0.1904351600130698
+   },
+   {
+    "t": "媽媽：BB... BB...叫媽媽啦！",
+    "h": 0.020511628150939987,
+    "x": 0.08296943636646502,
+    "y": 0.7034883722551939,
+    "w": 0.32969431482759637
+   },
+   {
+    "t": "當然，國內、海外物業市塲",
+    "h": 0.019519636154174846,
+    "x": 0.18096983156096255,
+    "y": 0.4409227528655151,
+    "w": 0.28652811839168235
+   },
+   {
+    "t": "香港會議展覽中心新翼舉行。",
+    "h": 0.019127905845642057,
+    "x": 0.18122271504091253,
+    "y": 0.17587209383320646,
+    "w": 0.31222706271293466
+   },
+   {
+    "t": "“嬰兒”",
+    "h": 0.01904651165008553,
+    "x": 0.17467248976286545,
+    "y": 0.8139534880649502,
+    "w": 0.08515283684981498
+   },
+   {
+    "t": "男旁白：一次過睇哂全盤樓市最新概況，",
+    "h": 0.019000000000000017,
+    "x": 0.0851528443523392,
+    "y": 0.29650000038594704,
+    "w": 0.4344978045700188
+   },
+   {
+    "t": "咩人都可以變得更在行！",
+    "h": 0.018895349502563552,
+    "x": 0.18122270622573888,
+    "y": 0.27180232525771597,
+    "w": 0.2620087358288299
+   },
+   {
+    "t": "供應量增加，",
+    "h": 0.0181256027221679,
+    "x": 0.1789473107281706,
+    "y": 0.514193012608894,
+    "w": 0.14428878439996473
+   },
+   {
+    "t": "我個人認為",
+    "h": 0.017789432525634807,
+    "x": 0.18116604947002599,
+    "y": 0.537616911660608,
+    "w": 0.12020065192889448
+   },
+   {
+    "t": "Sing Tao Daily",
+    "h": 0.017627906799316473,
+    "x": 0.12882096337003904,
+    "y": 0.8690000000571818,
+    "w": 0.1572052346136337
+   },
+   {
+    "t": "樓價靠穩，",
+    "h": 0.017606241226196362,
+    "x": 0.1811952822741716,
+    "y": 0.48974339103576137,
+    "w": 0.11795878015962757
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a baby's voice to deliver complex real estate analysis, creating a humorous and memorable ad."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "“嬰兒”",
+   "why_it_won": "Cleverly uses a baby's voice to deliver complex market analysis, creating a humorous and memorable ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a dialogue between a mother and child to discuss property market insights, making it relatable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Baby talk masks savvy property analysis, clever irony wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "“嬰兒”",
+   "why_it_won": "Uses baby talk to mock property market jargon, clever irony wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty baby talk masks complex property market advice, cleverly engaging listeners."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to property advertising."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Property Expo: A New Perspective",
+   "why_it_won": "Clever use of dialogue to engage audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging content for a property expo."
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "3631",
+ "year": 2018,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group, HK",
+ "advertiser": "Birdland (Hong Kong) Ltd",
+ "title": "Hot & Spicy",
+ "md5": "79b1d14372e227b9524adab404ab71b4",
+ "px": 2829,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2018/B-34-0107_1__KFC_Dragster%20outdoor.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:36:09",
+ "A": {
+  "px_w": 2829,
+  "px_h": 2000,
+  "aspect": 1.415,
+  "white_share": 0.006,
+  "dark_share": 0.322,
+  "saturation": 0.429,
+  "edge_density": 0.059,
+  "text_area": 0.197,
+  "h_seams": 5,
+  "v_seams": 0,
+  "dominant": "#654940"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 16,
+  "ocr_zh": 0,
+  "ocr_latin": 15,
+  "zh_share": 0.0,
+  "headline_h": 0.0909,
+  "median_h": 0.075,
+  "type_ratio": 1.21,
+  "text_coverage": 0.026,
+  "ocr_text": "SNaL HOT& KFC SPICY",
+  "blocks": [
+   {
+    "t": "SPICY",
+    "h": 0.09091839599609375,
+    "x": 0.8609956349453868,
+    "y": 0.030770773934737927,
+    "w": 0.11645715935912648
+   },
+   {
+    "t": "HOT&",
+    "h": 0.08271604919433595,
+    "x": 0.8642390637363336,
+    "y": 0.10379867099471496,
+    "w": 0.10399056694111641
+   },
+   {
+    "t": "SNaL",
+    "h": 0.06719195556640623,
+    "x": 0.4370361625194199,
+    "y": 0.7051554879835384,
+    "w": 0.09226259696609984
+   },
+   {
+    "t": "KFC",
+    "h": 0.018578188896179126,
+    "x": 0.824127907571455,
+    "y": 0.0329218107734901,
+    "w": 0.03924418472990976
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually striking exaggeration of 'hot' and 'spicy' using fried chicken as rocket exhaust. Clear product association."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Visually striking exaggeration of 'hot' and 'spicy' using fried chicken as rocket fuel, creating an immediate, impactful message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The visual exaggeration of fried chicken as jet fuel creates a powerful, memorable, and humorous image for \"Hot & Spicy\" KFC."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Fried chicken exhaust visual pun sells spicy speed"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Visual pun merges speed and flavor; bold, memorable, on-brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Fried chicken exhaust humorously implies extreme spice speed."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of food to convey speed and excitement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Hot & Spicy",
+   "why_it_won": "Creative visual pun linking speed and flavor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of food to convey speed and excitement."
+  }
+ }
+}

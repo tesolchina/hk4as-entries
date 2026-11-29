@@ -1,0 +1,183 @@
+{
+ "id": "592",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Times Square ",
+ "title": "Egg",
+ "md5": "0a48f1dc1a1a94185e293e380ed5c97a",
+ "px": 1110,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/009.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:30:51",
+ "A": {
+  "px_w": 1110,
+  "px_h": 1373,
+  "aspect": 0.808,
+  "white_share": 0.844,
+  "dark_share": 0.038,
+  "saturation": 0.072,
+  "edge_density": 0.069,
+  "text_area": 0.274,
+  "h_seams": 11,
+  "v_seams": 6,
+  "dominant": "#E8E4E1"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 140,
+  "ocr_zh": 3,
+  "ocr_latin": 129,
+  "zh_share": 0.023,
+  "headline_h": 0.2739,
+  "median_h": 0.1455,
+  "type_ratio": 1.88,
+  "text_coverage": 0.654,
+  "ocr_text": "Ahenis oniyan-99s Way mhtking anothersegg. Eggsplore the world of difference m 18 choice ristaarants on flereks Were' Only at Food Foram, Times Sqsure 食通天 TOOD FORUN",
+  "blocks": [
+   {
+    "t": "Ahenis",
+    "h": 0.27388613891601554,
+    "x": 0.09715148525204269,
+    "y": 0.709942241097695,
+    "w": 0.8317253943717126
+   },
+   {
+    "t": "oniyan-99s",
+    "h": 0.20571006774902345,
+    "x": 0.07466884902607399,
+    "y": 0.5354453728810431,
+    "w": 0.8613149812906096
+   },
+   {
+    "t": "anothersegg.",
+    "h": 0.17390556335449225,
+    "x": 0.08352930451701095,
+    "y": 0.18604558771058166,
+    "w": 0.8595292497389388
+   },
+   {
+    "t": "mhtking",
+    "h": 0.159945816040039,
+    "x": 0.5524847106411449,
+    "y": 0.33749246800391375,
+    "w": 0.3924945038143951
+   },
+   {
+    "t": "Way",
+    "h": 0.1309999999999999,
+    "x": 0.08812949781470902,
+    "y": 0.3705000029272324,
+    "w": 0.1870503567232944
+   },
+   {
+    "t": "食通天",
+    "h": 0.025000000000000022,
+    "x": 0.7895683471778066,
+    "y": 0.07099999989050865,
+    "w": 0.09172661469714471
+   },
+   {
+    "t": "TOOD FORUN",
+    "h": 0.013220930099487327,
+    "x": 0.7787769781575123,
+    "y": 0.053779069877464725,
+    "w": 0.11510791400871645
+   },
+   {
+    "t": "Eggsplore the world of difference m 18 choice ristaarants on flereks Were' Only at Food Foram, Times Sqsure",
+    "h": 0.013093023300170925,
+    "x": 0.11151078610980096,
+    "y": 0.06540697684590169,
+    "w": 0.649280585864983
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses food items to form words, creating a playful and engaging visual pun that highlights variety."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "\"A hen is only an egg's way of making another egg.\"",
+   "why_it_won": "Clever visual integration of food items into typography, creating an engaging and memorable message about variety."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns and engaging typography make the ad memorable and effectively convey the message of diverse egg dishes."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay with egg-themed typography and food visuals."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "A hen is only an egg's way of making another egg.",
+   "why_it_won": "Clever visual pun merges typography and food, turning cliché into memorable brand experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun merges text and food imagery for memorable brand message."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of wordplay and visuals to engage viewers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "A hen is only an egg's way of making another egg.",
+   "why_it_won": "Clever wordplay and visual elements engage the audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of words and visuals to convey a message."
+  }
+ }
+}

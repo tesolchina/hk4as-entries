@@ -1,0 +1,126 @@
+{
+ "id": "726",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "CMCD Company ",
+ "title": "Cactus",
+ "md5": "53a4efb36baef90e45b91e36d3d39091",
+ "px": 284,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/070.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:39:46",
+ "A": {
+  "px_w": 284,
+  "px_h": 677,
+  "aspect": 0.419,
+  "white_share": 0.145,
+  "dark_share": 0.508,
+  "saturation": 0.213,
+  "edge_density": 0.182,
+  "text_area": 0.48,
+  "h_seams": 0,
+  "v_seams": 1,
+  "dominant": "#55574B"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun connecting a cactus to a phone jack, implying a painful or difficult call experience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun effectively communicates the product's benefit of pain relief with a simple, striking image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun connecting a cactus to a phone, implying a 'prickly' conversation or a 'sharp' connection."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cactus as phone: absurd fusion of nature and tech, witty and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "何不致电23285028，查询免费电话服务？",
+   "why_it_won": "Cactus with phone cord visually puns on 'prickly call'—clever, memorable, and culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cactus with phone cord: absurd fusion of nature and tech"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cactus with a Twist",
+   "why_it_won": "Clever use of visual pun and irony."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique representation of a cactus with a twist."
+  }
+ }
+}

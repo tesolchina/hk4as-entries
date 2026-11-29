@@ -1,0 +1,126 @@
+{
+ "id": "3321",
+ "year": 1999,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Gallery",
+ "advertiser": "Hiap Moh (HK) Ltd",
+ "title": "No Good",
+ "md5": "0d385a5bb33f94c573cd1cdc3e06c637",
+ "px": 1302,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/086.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:56:29",
+ "A": {
+  "px_w": 1302,
+  "px_h": 1182,
+  "aspect": 1.102,
+  "white_share": 0.626,
+  "dark_share": 0.111,
+  "saturation": 0.091,
+  "edge_density": 0.041,
+  "text_area": 0.138,
+  "h_seams": 1,
+  "v_seams": 4,
+  "dominant": "#CEC8C0"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean, minimalist product photography effectively showcases the design and form of everyday objects."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clean, minimalist presentation of everyday objects, highlighting their design and form. Effective use of white space."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The clean, minimalist presentation of everyday objects creates a striking visual impact, highlighting their form and function."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean grid of iconic objects with minimalist elegance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist grid of iconic objects, clean composition, strong visual rhythm."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean grid of everyday objects with minimalist aesthetic and strong visual rhythm."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of everyday objects to create visual puns."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Everyday objects reimagined",
+   "why_it_won": "Clever use of visual puns to engage viewers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of everyday objects to convey humor."
+  }
+ }
+}

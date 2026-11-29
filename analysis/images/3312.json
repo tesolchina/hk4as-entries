@@ -1,0 +1,141 @@
+{
+ "id": "3312",
+ "year": 1999,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "SmarTone Extra",
+ "title": "Underwater",
+ "md5": "bb2777f1f5c70c2668c4b22f805d6089",
+ "px": 1069,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/058.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:55:36",
+ "A": {
+  "px_w": 1069,
+  "px_h": 1437,
+  "aspect": 0.744,
+  "white_share": 0.381,
+  "dark_share": 0.01,
+  "saturation": 0.208,
+  "edge_density": 0.015,
+  "text_area": 0.044,
+  "h_seams": 45,
+  "v_seams": 27,
+  "dominant": "#E8D3B5"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 26,
+  "ocr_zh": 17,
+  "ocr_latin": 5,
+  "zh_share": 0.773,
+  "headline_h": 0.0288,
+  "median_h": 0.0239,
+  "type_ratio": 1.2,
+  "text_coverage": 0.011,
+  "ocr_text": "喂，係我呀！ 青音水时，不如够用接收清販境 EXTRA！",
+  "blocks": [
+   {
+    "t": "喂，係我呀！",
+    "h": 0.0288060131072998,
+    "x": 0.43143931690410503,
+    "y": 0.19562606339282318,
+    "w": 0.14493386463452412
+   },
+   {
+    "t": "青音水时，不如够用接收清販境 EXTRA！",
+    "h": 0.019069767951965355,
+    "x": 0.3261718758544922,
+    "y": 0.03343023230419295,
+    "w": 0.35742187500000006
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a distorted face to visualize the feeling of being underwater, linking it to clear sound."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "喂,係我呀!",
+   "why_it_won": "The visual of a face underwater with bubbles effectively conveys the product's refreshing quality."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The image of a face underwater with bubbles effectively conveys the feeling of being submerged, linking to the product's message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on underwater call with soap bubbles, clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "喂,係我呀!",
+   "why_it_won": "Visual pun on underwater call + clear reception message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Underwater face with bubbles + urgent text creates memorable, humorous ad."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique underwater perspective captures attention."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "喔，係我呀！",
+   "why_it_won": "Unique underwater perspective captures attention."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique underwater perspective creates a captivating visual."
+  }
+ }
+}

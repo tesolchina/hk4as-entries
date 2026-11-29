@@ -1,0 +1,155 @@
+{
+ "id": "2724",
+ "year": 2012,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Hong Kong",
+ "advertiser": "Casablanca",
+ "title": "Dominos",
+ "md5": "b0eec574834f7cadcf38569ab2d2bfd4",
+ "px": 5400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/B-16-0296_1__Casablanca%20Dominos.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:15:49",
+ "A": {
+  "px_w": 5400,
+  "px_h": 2665,
+  "aspect": 2.026,
+  "white_share": 0.674,
+  "dark_share": 0.013,
+  "saturation": 0.028,
+  "edge_density": 0.064,
+  "text_area": 0.208,
+  "h_seams": 12,
+  "v_seams": 4,
+  "dominant": "#D3D5D5"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 46,
+  "ocr_zh": 0,
+  "ocr_latin": 36,
+  "zh_share": 0.0,
+  "headline_h": 0.0249,
+  "median_h": 0.0148,
+  "type_ratio": 1.68,
+  "text_coverage": 0.003,
+  "ocr_text": "SCASABLANCA® I-Pillow 100% Cotton Shell 100% Comfort",
+  "blocks": [
+   {
+    "t": "SCASABLANCA®",
+    "h": 0.02490869455002065,
+    "x": 0.9082945891615334,
+    "y": 0.9415095510991734,
+    "w": 0.06126512799944195
+   },
+   {
+    "t": "100% Comfort",
+    "h": 0.01480934056804406,
+    "x": 0.9098837211081294,
+    "y": 0.8557788946969263,
+    "w": 0.0465116273789179
+   },
+   {
+    "t": "I-Pillow",
+    "h": 0.014794561012306362,
+    "x": 0.9258720928346197,
+    "y": 0.9088235295247062,
+    "w": 0.02616279087369411
+   },
+   {
+    "t": "100% Cotton Shell",
+    "h": 0.014794561012306362,
+    "x": 0.909883721508363,
+    "y": 0.8763819095930779,
+    "w": 0.05668604563152979
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly visualizes the discomfort of a bad pillow through the precariousness of dominoes, creating an impactful and memorable image."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visually striking metaphor for restless sleep, effectively communicating the product's benefit of comfort."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually represents the idea of comfort and undisturbed sleep despite surrounding chaos, using dominoes as a metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Dominoes form cityscape around sleepers, visualizing comfort's power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun of dominoes as spine support wins for clever, silent storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Dominoes form cityscape around sleeping couple, symbolizing comfort amid chaos."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative representation of comfort through visual metaphor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Sleep Better with I-Pillow",
+   "why_it_won": "Creative representation of comfort and sleep."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of comfort and sleep."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "972",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nicole Chan ",
+ "title": "Gear",
+ "md5": "122d80f222dd7245dd03f6eef4b07be2",
+ "px": 1026,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/023.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:06:44",
+ "A": {
+  "px_w": 1026,
+  "px_h": 1455,
+  "aspect": 0.705,
+  "white_share": 0.82,
+  "dark_share": 0.155,
+  "saturation": 0.057,
+  "edge_density": 0.041,
+  "text_area": 0.277,
+  "h_seams": 44,
+  "v_seams": 7,
+  "dominant": "#D6D7D6"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 3,
+  "ocr_zh": 0,
+  "ocr_latin": 1,
+  "zh_share": 0.0,
+  "headline_h": 0.0189,
+  "median_h": 0.0189,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "6 R 5",
+  "blocks": [
+   {
+    "t": "6",
+    "h": 0.018895353317260777,
+    "x": 0.826804121084082,
+    "y": 0.2630813931814858,
+    "w": 0.03505155144008343
+   },
+   {
+    "t": "R",
+    "h": 0.018895353317260777,
+    "x": 0.12577319363587272,
+    "y": 0.16569767227305565,
+    "w": 0.030927839346811287
+   },
+   {
+    "t": "5",
+    "h": 0.01744186401367187,
+    "x": 0.12577319405180604,
+    "y": 0.26744185886525706,
+    "w": 0.03298969404071783
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the gear shift pattern to represent the car's 6-speed manual transmission."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses the gear shift pattern to represent the car model, engaging the viewer."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the gear shift pattern to form the number '6', linking directly to the car model."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Gear shift visually spells '98 Skyline' with clever minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "98'SKYLINE6前速棍波有意請電93136133陳先生",
+   "why_it_won": "Visual pun: gear shift forms '6'—clever, minimal, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Gear shift pattern mimics car model name, clever visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of minimalism to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Skyline 6",
+   "why_it_won": "Clever use of visual elements to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of minimalistic design."
+  }
+ }
+}

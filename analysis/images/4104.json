@@ -1,0 +1,126 @@
+{
+ "id": "4104",
+ "year": 2023,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "mSix",
+ "advertiser": "New Balance",
+ "title": "New Balance - Live Life to the Fullest",
+ "md5": "ee5eb054f0091cfb6051c4553490a047",
+ "px": 6192,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/M-183-0268_1__NB0464-min.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:54:09",
+ "A": {
+  "px_w": 6192,
+  "px_h": 8256,
+  "aspect": 0.75,
+  "white_share": 0.0,
+  "dark_share": 0.689,
+  "saturation": 0.249,
+  "edge_density": 0.012,
+  "text_area": 0.043,
+  "h_seams": 40,
+  "v_seams": 33,
+  "dominant": "#2A3034"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the joy of achievement and active lifestyle, effectively showcasing the brand's spirit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Captures the joy and achievement of running with an energetic, relatable figure."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic pose and expression convey excitement and achievement, effectively showcasing the product in an aspirational context."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Joyful athlete celebrates victory with dynamic pose and medals."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Joyful triumph, medals flying, embodies athletic spirit and brand energy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Joyful athlete celebrates wins with dynamic pose and medals."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrates athletic achievement with vibrant energy."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Celebrate Your Achievements",
+   "why_it_won": "Captures joy and accomplishment effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Celebrates achievement and joy in sports."
+  }
+ }
+}

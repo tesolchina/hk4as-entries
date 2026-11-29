@@ -1,0 +1,155 @@
+{
+ "id": "2033",
+ "year": 2009,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Respect Magazine",
+ "title": "Music Everyone",
+ "md5": "0c15c6e0b4afae71625fa70126702050",
+ "px": 1854,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/136.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:05:22",
+ "A": {
+  "px_w": 1854,
+  "px_h": 2465,
+  "aspect": 0.752,
+  "white_share": 0.287,
+  "dark_share": 0.069,
+  "saturation": 0.167,
+  "edge_density": 0.076,
+  "text_area": 0.311,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#9A958D"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 32,
+  "ocr_zh": 5,
+  "ocr_latin": 21,
+  "zh_share": 0.192,
+  "headline_h": 0.0698,
+  "median_h": 0.0263,
+  "type_ratio": 2.66,
+  "text_coverage": 0.013,
+  "ocr_text": "ATIES 0909 erspec 原康積统60g日 Hrerspect",
+  "blocks": [
+   {
+    "t": "Hrerspect",
+    "h": 0.06981510431517068,
+    "x": 0.7549607625829549,
+    "y": 0.1154212699036643,
+    "w": 0.08347046079501874
+   },
+   {
+    "t": "ATIES 0909",
+    "h": 0.03987561525219552,
+    "x": 0.34665721005498723,
+    "y": 0.6935045759533627,
+    "w": 0.14966615349729467
+   },
+   {
+    "t": "erspec",
+    "h": 0.012692276675432379,
+    "x": 0.459044588647763,
+    "y": 0.4787864643206232,
+    "w": 0.06836050665237114
+   },
+   {
+    "t": "原康積统60g日",
+    "h": 0.008655111865115583,
+    "x": 0.6926702335337793,
+    "y": 0.7118939226964832,
+    "w": 0.05477026288177589
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures genuine reactions of people interacting with the product in various real-life settings."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Shows diverse people interacting with the product, suggesting broad appeal and engagement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The board documents people interacting with a musical instrument, showing a range of expressions and settings. The repetition of the instrument creates a cohesive narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic street moments capture real human connection and brand interaction."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Authentic street moments capture raw human connection and joy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic street moments, raw human expressions captured candidly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures genuine reactions of people engaging with the brand."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Celebrating Diversity in Hong Kong",
+   "why_it_won": "Authentic representation of local culture and community."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures genuine emotions of people in everyday situations."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "1714",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Silver",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "Diageo Greater China Ltd",
+ "title": "Guinness Passport to Greatness",
+ "md5": "f019a7ae85d0323b6f0474d4ef739035",
+ "px": 569,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/462.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:52:09",
+ "A": {
+  "px_w": 569,
+  "px_h": 400,
+  "aspect": 1.423,
+  "white_share": 0.019,
+  "dark_share": 0.0,
+  "saturation": 0.118,
+  "edge_density": 0.046,
+  "text_area": 0.154,
+  "h_seams": 2,
+  "v_seams": 13,
+  "dominant": "#847C72"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Showcases a mobile app for Guinness at a rugby event, offering interactive features and social engagement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Showcases a practical, engaging mobile app for a specific event, enhancing user experience and brand interaction."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad effectively uses a mobile phone interface to engage users with Guinness, offering interactive content and a playful tone."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever phone interface mimics dating app for beer, blending tech and humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "You're as beautiful as a Guinness",
+   "why_it_won": "Clever visual pun merging phone UI with beer culture, aspirational tone"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever phone ad blends tech with beer humor, wins with wit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of humor to promote brand identity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "You're as beautiful as a Guinness",
+   "why_it_won": "Clever use of humor and relatable scenarios."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of humor and visual storytelling."
+  }
+ }
+}

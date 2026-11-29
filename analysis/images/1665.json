@@ -1,0 +1,162 @@
+{
+ "id": "1665",
+ "year": 2005,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Chan Tsang Wong Chu & Mee Advertising Firm",
+ "advertiser": "Kowloon Motor Bus",
+ "title": "Passenger's Rules - Prisoners",
+ "md5": "90c5617e1ff53d599a90f700dcf02ea8",
+ "px": 1742,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/093.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:42:49",
+ "A": {
+  "px_w": 1742,
+  "px_h": 903,
+  "aspect": 1.929,
+  "white_share": 0.282,
+  "dark_share": 0.021,
+  "saturation": 0.065,
+  "edge_density": 0.119,
+  "text_area": 0.428,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#8F8B8A"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 35,
+  "ocr_zh": 28,
+  "ocr_latin": 3,
+  "zh_share": 0.903,
+  "headline_h": 0.0423,
+  "median_h": 0.0364,
+  "type_ratio": 1.16,
+  "text_coverage": 0.017,
+  "ocr_text": "九巴 乘客之道 巴土呀，返屋企業 行李勿逾0.1立方米 炭KIB 活片田丸巴蜂助",
+  "blocks": [
+   {
+    "t": "九巴 乘客之道",
+    "h": 0.04232979557228822,
+    "x": 0.039091931213210473,
+    "y": 0.9339917273968535,
+    "w": 0.11655809020996094
+   },
+   {
+    "t": "炭KIB",
+    "h": 0.03955920598681828,
+    "x": 0.9025873747248658,
+    "y": 0.40879182586024265,
+    "w": 0.06255780792236332
+   },
+   {
+    "t": "行李勿逾0.1立方米",
+    "h": 0.03641456618732464,
+    "x": 0.704941859151189,
+    "y": 0.4089635852722555,
+    "w": 0.14970930480957023
+   },
+   {
+    "t": "活片田丸巴蜂助",
+    "h": 0.02698264803205208,
+    "x": 0.8996204392224287,
+    "y": 0.37726497883930665,
+    "w": 0.06558470153808593
+   },
+   {
+    "t": "巴土呀，返屋企業",
+    "h": 0.025323643187298295,
+    "x": 0.796511626050747,
+    "y": 0.5965250963894684,
+    "w": 0.07994186401367187
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous exaggeration of luggage size limits for public transport, using a visual pun with striped clothing."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "行李勿逾0.1立方米",
+   "why_it_won": "Cleverly uses a visual metaphor of stripping down to highlight luggage restrictions, creating a memorable and humorous message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The ad uses a narrative sequence to illustrate the importance of following bus rules, making it relatable and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on luggage size using human bodies as props"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "行李勿逾0.1立方米",
+   "why_it_won": "Visual pun on luggage size using human bodies, ironic text-image clash."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun on luggage space using human bodies."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "行李勿逾0.1立方米",
+   "why_it_won": "Clever visual pun on luggage restrictions."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual storytelling."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "939",
+ "year": 1998,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "DMB&B",
+ "advertiser": "SPCA",
+ "title": "Removal Notice",
+ "md5": "1dc15620ef32c93614267c58ab25b56e",
+ "px": 1200,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/102.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:52:07",
+ "A": {
+  "px_w": 1200,
+  "px_h": 1698,
+  "aspect": 0.707,
+  "white_share": 0.954,
+  "dark_share": 0.005,
+  "saturation": 0.004,
+  "edge_density": 0.049,
+  "text_area": 0.151,
+  "h_seams": 29,
+  "v_seams": 9,
+  "dominant": "#F8F8F8"
+ },
+ "B": {
+  "ocr_blocks": 32,
+  "ocr_chars": 350,
+  "ocr_zh": 124,
+  "ocr_latin": 169,
+  "zh_share": 0.423,
+  "headline_h": 0.0474,
+  "median_h": 0.017,
+  "type_ratio": 2.78,
+  "text_coverage": 0.09,
+  "ocr_text": "DMB&B Chient_ Product Title SPCA Donation 搬遷啟事 Copy Job No.. Date_ Media 2 April, 1998 Radio 30\"/ Cant. Anncr •• VIO 各位貓朋狗友， 請記低我嘅新地址： 花園道橋底、 紅棉路橋底、 堅拿道橋底、 東區走廊橋底、 窩打老道浸會橋底、 龍翔道大老山橋底、 青馬大橋底⋯・⋯ 有緣嘅話，橋底見—貓女上。 愛護動物協會嘅九龍分會已經拆緊㗎啦， 再冇你嘅捐助， 好多貓狗真係要瞓橋底。 請打2802 0501捐助佢哋重建居所。 D'Arcy Masius Benton & Bowles （H. K.） Lid. 逢美高廣告（香港）有限公司 D'Arcy Masius Benton & Bowles /International Division/Worldwide Communications",
+  "blocks": [
+   {
+    "t": "Copy",
+    "h": 0.047426115036010685,
+    "x": 0.8298283041609235,
+    "y": 0.9034351709510792,
+    "w": 0.11439240602657852
+   },
+   {
+    "t": "DMB&B",
+    "h": 0.03049978446960455,
+    "x": 0.10038545460605008,
+    "y": 0.9193431310404561,
+    "w": 0.1770524992126724
+   },
+   {
+    "t": "愛護動物協會嘅九龍分會已經拆緊㗎啦，",
+    "h": 0.021189144134521554,
+    "x": 0.2482776848629512,
+    "y": 0.4195779788441182,
+    "w": 0.4028102329799107
+   },
+   {
+    "t": "龍翔道大老山橋底、",
+    "h": 0.02047860717773442,
+    "x": 0.24821112611206256,
+    "y": 0.5167820021082774,
+    "w": 0.20179757168134496
+   },
+   {
+    "t": "有緣嘅話，橋底見—貓女上。",
+    "h": 0.02041371536254888,
+    "x": 0.24826541966666527,
+    "y": 0.46822001018884585,
+    "w": 0.31454480722904876
+   },
+   {
+    "t": "請記低我嘅新地址：",
+    "h": 0.020060255050659226,
+    "x": 0.2502861230958556,
+    "y": 0.6603625124040355,
+    "w": 0.20172593954428925
+   },
+   {
+    "t": "東區走廊橋底、",
+    "h": 0.01991576004028328,
+    "x": 0.25039108654374975,
+    "y": 0.5648967711625104,
+    "w": 0.1542486274427875
+   },
+   {
+    "t": "請打2802 0501捐助佢哋重建居所。",
+    "h": 0.019850152969360324,
+    "x": 0.24625966470233487,
+    "y": 0.3485259116032874,
+    "w": 0.3534799060524775
+   },
+   {
+    "t": "Radio 30\"/ Cant.",
+    "h": 0.019526011466979964,
+    "x": 0.6360896210563806,
+    "y": 0.8078940701379503,
+    "w": 0.16331809986767376
+   },
+   {
+    "t": "好多貓狗真係要瞓橋底。",
+    "h": 0.019000000000000017,
+    "x": 0.2464065748131172,
+    "y": 0.3734999996693692,
+    "w": 0.25051333846937984
+   },
+   {
+    "t": "堅拿道橋底、",
+    "h": 0.018710578918456955,
+    "x": 0.25030696259753077,
+    "y": 0.5897679508242952,
+    "w": 0.1318540991280001
+   },
+   {
+    "t": "花園道橋底、",
+    "h": 0.017886861801147402,
+    "x": 0.25045575456451535,
+    "y": 0.6378588946975117,
+    "w": 0.13358541054300743
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a clever, relatable analogy of homeless animals living under bridges to urge donations for a new shelter."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "搬遷啟事",
+   "why_it_won": "Cleverly uses a list of bridge underpasses as a new address to highlight the plight of homeless animals."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the phrase \"under the bridge\" to highlight the plight of homeless animals, creating a strong emotional appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, compassionate call to action for animal shelter relocation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever use of Cantonese voiceover text to humanize animal shelter relocation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, direct appeal using local dialect for emotional connection."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective call to action for animal welfare donations."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Help stray cats find a home",
+   "why_it_won": "Effective call to action for donations."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "document",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective communication for a charitable cause."
+  }
+ }
+}

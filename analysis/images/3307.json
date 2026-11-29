@@ -1,0 +1,176 @@
+{
+ "id": "3307",
+ "year": 1999,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "Saatchi & Saatchi China",
+ "advertiser": "Procter & Gamble China",
+ "title": "Safeguard Thinking Bubble-Newspaper Board",
+ "md5": "39e4427ec6764c8e9b5d0a5811ebd3a8",
+ "px": 1281,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/053.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:55:08",
+ "A": {
+  "px_w": 1281,
+  "px_h": 867,
+  "aspect": 1.478,
+  "white_share": 0.091,
+  "dark_share": 0.198,
+  "saturation": 0.333,
+  "edge_density": 0.128,
+  "text_area": 0.477,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#866F60"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 45,
+  "ocr_zh": 39,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0494,
+  "median_h": 0.0317,
+  "type_ratio": 1.56,
+  "text_coverage": 0.028,
+  "ocr_text": "《招工 招聘局示 想看越不对动， 细面真事，还是别痛得太近， 地回家用區腐了！ 座印見載 广然按發選】",
+  "blocks": [
+   {
+    "t": "《招工",
+    "h": 0.04935622109620219,
+    "x": 0.8008720921196001,
+    "y": 0.9184549367182859,
+    "w": 0.133720932006836
+   },
+   {
+    "t": "细面真事，还是别痛得太近，",
+    "h": 0.045117951566394754,
+    "x": 0.5980030121513271,
+    "y": 0.8506642771684697,
+    "w": 0.20769798278808593
+   },
+   {
+    "t": "地回家用區腐了！",
+    "h": 0.04256668259861551,
+    "x": 0.6346826520924629,
+    "y": 0.8080876940121916,
+    "w": 0.1464214324951172
+   },
+   {
+    "t": "想看越不对动，",
+    "h": 0.031712682771893985,
+    "x": 0.6303701613386918,
+    "y": 0.8970781043055635,
+    "w": 0.11406307983398434
+   },
+   {
+    "t": "招聘局示",
+    "h": 0.021882796745356647,
+    "x": 0.3182809047860233,
+    "y": 0.8924920780501758,
+    "w": 0.06256609725952145
+   },
+   {
+    "t": "座印見載",
+    "h": 0.01937353029913169,
+    "x": 0.43459302249053244,
+    "y": 0.6416309011423498,
+    "w": 0.03779069900512699
+   },
+   {
+    "t": "广然按發選】",
+    "h": 0.013293943870014702,
+    "x": 0.5261627909087238,
+    "y": 0.6521418020867152,
+    "w": 0.04069767379760747
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a common street scene to highlight the unsanitary nature of public spaces, promoting hygiene products."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "越看越不对劲, 细菌真多, 还是别靠得太近, 快回家用肤佳!",
+   "why_it_won": "Cleverly uses a common urban scene to create an urgent, relatable message about hygiene."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The thought bubble creates an ironic contrast with the scene, making the ad memorable and humorous."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Real-world context + ironic warning creates memorable public health message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "越看越不对劲，细菌真多，还是别靠得太近，快回家用舒肤佳！",
+   "why_it_won": "Visual pun on public notice boards as germ sources, ironic text-image clash, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Irony in public ads: hygiene warning amid grime."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of urban life and communication."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Find your dream job here!",
+   "why_it_won": "Captures the essence of job searching in a relatable way."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of curiosity and engagement with public information."
+  }
+ }
+}

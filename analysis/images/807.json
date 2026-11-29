@@ -1,0 +1,162 @@
+{
+ "id": "807",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Just Gold ",
+ "title": "Flower",
+ "md5": "efbab9ae9b1b73729a65c6828ac879b0",
+ "px": 1207,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/015.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:43:21",
+ "A": {
+  "px_w": 1207,
+  "px_h": 1546,
+  "aspect": 0.781,
+  "white_share": 0.121,
+  "dark_share": 0.008,
+  "saturation": 0.596,
+  "edge_density": 0.065,
+  "text_area": 0.216,
+  "h_seams": 3,
+  "v_seams": 0,
+  "dominant": "#E6DC58"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 69,
+  "ocr_zh": 38,
+  "ocr_latin": 5,
+  "zh_share": 0.884,
+  "headline_h": 0.035,
+  "median_h": 0.0116,
+  "type_ratio": 3.01,
+  "text_coverage": 0.013,
+  "ocr_text": "A祝頭將展國人生訴能段的具文人，城戴炸好二師 系R｜：1员由HKS700起/下户多8： （852） 28957128 黄飞六入八的百野这生店 904",
+  "blocks": [
+   {
+    "t": "904",
+    "h": 0.03498981094360354,
+    "x": 0.7941127650654809,
+    "y": 0.08528369750862597,
+    "w": 0.05737998757258567
+   },
+   {
+    "t": "黄飞六入八的百野这生店",
+    "h": 0.011674418449401869,
+    "x": 0.505576207396353,
+    "y": 0.0610000000717732,
+    "w": 0.2118959121606414
+   },
+   {
+    "t": "A祝頭將展國人生訴能段的具文人，城戴炸好二師",
+    "h": 0.011627906799316357,
+    "x": 0.35687733030011315,
+    "y": 0.0944767442777884,
+    "w": 0.35873604553457106
+   },
+   {
+    "t": "（852） 28957128",
+    "h": 0.010220930099487324,
+    "x": 0.3531598508718762,
+    "y": 0.0610000000667511,
+    "w": 0.11152416429507445
+   },
+   {
+    "t": "系R｜：1员由HKS700起/下户多8：",
+    "h": 0.010174418449401812,
+    "x": 0.4219330876967707,
+    "y": 0.07848837217386773,
+    "w": 0.29739776494103115
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant design and aspirational copy for a jewelry brand, celebrating new life stages."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "是向青春從此消道致祭? 還是人生新階段的嘉許禮?",
+   "why_it_won": "Elegant design and aspirational copy effectively position gold jewelry for a new life stage."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a beautiful illustration of flowers and a gold chain to symbolize a new phase of life, making it aspirational and elegant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant floral-gold visual pun elevates wedding jewelry with cultural warmth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Elegant floral metaphor for life transitions, culturally rich framing, subtle luxury cues."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant floral and gold chain contrast against bold yellow, evoking luxury and celebration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of color and symbolism to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "是向青春致此清烈？",
+   "why_it_won": "Strong visual appeal with cultural resonance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Vibrant colors and simplicity create a striking visual impact."
+  }
+ }
+}

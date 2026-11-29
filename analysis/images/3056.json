@@ -1,0 +1,126 @@
+{
+ "id": "3056",
+ "year": 2010,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "AGENDA (Hong Kong) Limited",
+ "advertiser": "Sony Computer Entertainment Hong Kong Limited",
+ "title": "Kung Fu Rider Viral Video Campaign",
+ "md5": "f1a60231a9ab941cc16d058030d13d84",
+ "px": 720,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/E-36A-0441_1__ps3_part2_t-06_f01.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:12:36",
+ "A": {
+  "px_w": 720,
+  "px_h": 405,
+  "aspect": 1.778,
+  "white_share": 0.002,
+  "dark_share": 0.0,
+  "saturation": 0.131,
+  "edge_density": 0.057,
+  "text_area": 0.181,
+  "h_seams": 0,
+  "v_seams": 5,
+  "dominant": "#8C8B92"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures a dynamic, everyday street scene in Hong Kong, showcasing urban life and transportation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Captures a busy Hong Kong street scene with a clear, unposed perspective."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a busy street scene with multiple vehicles and pedestrians from an elevated perspective, offering a clear, objective view."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures urban chaos with striking overhead symmetry and color contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Captures urban chaos with striking overhead symmetry and color contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures urban chaos with precise timing and layered street life."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the vibrant urban life of Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Life in the Heart of Hong Kong",
+   "why_it_won": "Captures the vibrant urban life and movement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the hustle of urban life in a vibrant city."
+  }
+ }
+}

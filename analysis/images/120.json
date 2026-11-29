@@ -1,0 +1,211 @@
+{
+ "id": "120",
+ "year": 1991,
+ "group": "Radio / Audio",
+ "medal": "Silver",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Star Ferry ",
+ "title": "Hiccups",
+ "md5": "64d2a41724be6ee2151c39636e5475b6",
+ "px": 536,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/076a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:50:58",
+ "A": {
+  "px_w": 536,
+  "px_h": 948,
+  "aspect": 0.565,
+  "white_share": 0.841,
+  "dark_share": 0.057,
+  "saturation": 0.012,
+  "edge_density": 0.067,
+  "text_area": 0.2,
+  "h_seams": 13,
+  "v_seams": 13,
+  "dominant": "#DDDEDE"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 180,
+  "ocr_zh": 0,
+  "ocr_latin": 173,
+  "zh_share": 0.0,
+  "headline_h": 0.082,
+  "median_h": 0.0251,
+  "type_ratio": 3.27,
+  "text_coverage": 0.143,
+  "ocr_text": "S｜L KONG KO 44' Advertiser STAR FERRY Product/Seroice TRANSPORT Entry Title HICCUPS Agency SAATCHI & SAATCHI ADVERTISING Creative Director ALAN JARVIE/MATTHEW THEOKRITOFF Writer CYNTHIA LAU Director RAY CHAN",
+  "blocks": [
+   {
+    "t": "KONG KO",
+    "h": 0.08198714828491216,
+    "x": 0.3106588077142531,
+    "y": 0.798910479501131,
+    "w": 0.29186644427544245
+   },
+   {
+    "t": "44'",
+    "h": 0.05902951431274417,
+    "x": 0.645490902177803,
+    "y": 0.75188506504769,
+    "w": 0.07983883883045839
+   },
+   {
+    "t": "Agency",
+    "h": 0.034686737060546924,
+    "x": 0.42866742919896517,
+    "y": 0.31017694766933024,
+    "w": 0.1500562009558214
+   },
+   {
+    "t": "ALAN JARVIE/MATTHEW THEOKRITOFF",
+    "h": 0.02905139923095701,
+    "x": 0.09242305661901283,
+    "y": 0.18568482887708881,
+    "w": 0.825474129735896
+   },
+   {
+    "t": "CYNTHIA LAU",
+    "h": 0.02816374206542971,
+    "x": 0.35433063781239377,
+    "y": 0.11424159252952404,
+    "w": 0.30417421053996135
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.027118215560912984,
+    "x": 0.4059775055338031,
+    "y": 0.3890571713091786,
+    "w": 0.20089845910536497
+   },
+   {
+    "t": "RAY CHAN",
+    "h": 0.025506130218505896,
+    "x": 0.3906140925146684,
+    "y": 0.0417527488620103,
+    "w": 0.2316252851908186
+   },
+   {
+    "t": "Writer",
+    "h": 0.025377748489379903,
+    "x": 0.44708886559752303,
+    "y": 0.1450146142371871,
+    "w": 0.12124643241409705
+   },
+   {
+    "t": "Director",
+    "h": 0.02512955570220954,
+    "x": 0.42920113200226856,
+    "y": 0.07246429254541531,
+    "w": 0.1544512048231817
+   },
+   {
+    "t": "ADVERTISING",
+    "h": 0.025000000000000022,
+    "x": 0.35732647542862755,
+    "y": 0.2615000000950184,
+    "w": 0.29820051615217086
+   },
+   {
+    "t": "SAATCHI & SAATCHI",
+    "h": 0.02499999999999991,
+    "x": 0.2802056437180911,
+    "y": 0.28900000031857365,
+    "w": 0.4550128767975663
+   },
+   {
+    "t": "Product/Seroice",
+    "h": 0.023499999999999965,
+    "x": 0.37017994404567095,
+    "y": 0.464999999666286,
+    "w": 0.27506427596100663
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Silver award."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It presents award details clearly."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an entry board, not an advertisement. It clearly presents award details and credits."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on ferry motion as hiccups"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "Clever visual pun on award medal and hiccups, minimalist execution"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on ferry motion as hiccups, minimalist design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative concept effectively captured attention."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Hiccups",
+   "why_it_won": "Creative representation of transport concept."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative execution in advertising for transport."
+  }
+ }
+}

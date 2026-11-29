@@ -1,0 +1,170 @@
+{
+ "id": "1293",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Bounceback Hong Kong Coalition",
+ "title": "Lorry",
+ "md5": "b838863f4efad4662dc7329b0e0a15de",
+ "px": 764,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/117.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:21:13",
+ "A": {
+  "px_w": 764,
+  "px_h": 1125,
+  "aspect": 0.679,
+  "white_share": 0.041,
+  "dark_share": 0.001,
+  "saturation": 0.165,
+  "edge_density": 0.052,
+  "text_area": 0.175,
+  "h_seams": 30,
+  "v_seams": 3,
+  "dominant": "#746C66"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 71,
+  "ocr_zh": 29,
+  "ocr_latin": 36,
+  "zh_share": 0.446,
+  "headline_h": 0.1099,
+  "median_h": 0.024,
+  "type_ratio": 4.58,
+  "text_coverage": 0.097,
+  "ocr_text": "身怨液怨， 原多兩報 化怨氮為力量 香港 典造/ Bounceback Hong Kong！ 踏出再造第一步，請即登入www.bouncebackhk.com",
+  "blocks": [
+   {
+    "t": "原多兩報",
+    "h": 0.10987073516845713,
+    "x": 0.1631559842145757,
+    "y": 0.5247967075827735,
+    "w": 0.5734426866399347
+   },
+   {
+    "t": "身怨液怨，",
+    "h": 0.04472266769409183,
+    "x": 0.3146065762993035,
+    "y": 0.6785399829401804,
+    "w": 0.32998612281675715
+   },
+   {
+    "t": "典造/",
+    "h": 0.031023910522460896,
+    "x": 0.8029100946339028,
+    "y": 0.09998080151937361,
+    "w": 0.09204199317628747
+   },
+   {
+    "t": "香港",
+    "h": 0.023982652664184534,
+    "x": 0.728952228510945,
+    "y": 0.09928824469942765,
+    "w": 0.07325555298570674
+   },
+   {
+    "t": "化怨氮為力量",
+    "h": 0.019371147155761714,
+    "x": 0.5481190557154662,
+    "y": 0.12621558922702247,
+    "w": 0.15857987551345043
+   },
+   {
+    "t": "踏出再造第一步，請即登入www.bouncebackhk.com",
+    "h": 0.01901162815094004,
+    "x": 0.05781585316513602,
+    "y": 0.027500000100523447,
+    "w": 0.5096359590016338
+   },
+   {
+    "t": "Bounceback Hong Kong！",
+    "h": 0.011651162624359168,
+    "x": 0.7473233428744036,
+    "y": 0.0930000002229735,
+    "w": 0.16916487950815196
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 233 (char 232)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Bounceback Hong Kong!",
+   "why_it_won": "Captures the spirit of hard work and resilience, aligning with the campaign's message of bouncing back."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "It captures the essence of hard work and resilience, aligning with the \"Bounceback Hong Kong\" message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Turns hardship into hope with bold visual wordplay and gritty realism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "化怨氣為力量",
+   "why_it_won": "Turns street hardship into hopeful metaphor with bold visual irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Turns labor struggle into hopeful call for renewal."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of Hong Kong's bustling life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Bounce Back Hong Kong!",
+   "why_it_won": "Captures resilience in everyday life."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of daily life and labor."
+  }
+ }
+}

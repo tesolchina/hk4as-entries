@@ -1,0 +1,183 @@
+{
+ "id": "879",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Just Gold ",
+ "title": "Mother",
+ "md5": "ad76e6037ae85421aadb031b68682475",
+ "px": 1260,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/067.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:48:48",
+ "A": {
+  "px_w": 1260,
+  "px_h": 1685,
+  "aspect": 0.748,
+  "white_share": 0.364,
+  "dark_share": 0.263,
+  "saturation": 0.165,
+  "edge_density": 0.105,
+  "text_area": 0.369,
+  "h_seams": 7,
+  "v_seams": 3,
+  "dominant": "#8A8A8C"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 133,
+  "ocr_zh": 68,
+  "ocr_latin": 34,
+  "zh_share": 0.667,
+  "headline_h": 0.0392,
+  "median_h": 0.0191,
+  "type_ratio": 2.06,
+  "text_coverage": 0.043,
+  "ocr_text": "1. Super：最原始角色！？ 3.FVO2 女主角：也真喺咁辛苦嘅咩？ 最 5. Super：最純具。 2.FVO1:BB 仔呢有時好困身㗎嘛，咁依家俾我再 揀一次呢，我情願唔生住。 4.FVO3：嘩！你婚都未結你咁快想生BB呀？你真喺呀！ 6.FVO：真女人 真的首飾 Just Gold",
+  "blocks": [
+   {
+    "t": "最",
+    "h": 0.039244186401367176,
+    "x": 0.16116504882652655,
+    "y": 0.19040697673027573,
+    "w": 0.058252426392254364
+   },
+   {
+    "t": "6.FVO：真女人 真的首飾 Just Gold",
+    "h": 0.021091684341430605,
+    "x": 0.4988098303229837,
+    "y": 0.011451327125345356,
+    "w": 0.3421561297248393
+   },
+   {
+    "t": "4.FVO3：嘩！你婚都未結你咁快想生BB呀？你真喺呀！",
+    "h": 0.019166807174682554,
+    "x": 0.4989332903945601,
+    "y": 0.3630565179487941,
+    "w": 0.4681552336177724
+   },
+   {
+    "t": "2.FVO1:BB 仔呢有時好困身㗎嘛，咁依家俾我再",
+    "h": 0.019104651451110843,
+    "x": 0.5009708724942106,
+    "y": 0.7120000000510103,
+    "w": 0.41941747818401154
+   },
+   {
+    "t": "揀一次呢，我情願唔生住。",
+    "h": 0.018999999999999906,
+    "x": 0.5203883447981297,
+    "y": 0.6874999996764954,
+    "w": 0.22135923253023693
+   },
+   {
+    "t": "1. Super：最原始角色！？",
+    "h": 0.018718270301818718,
+    "x": 0.023145860754103555,
+    "y": 0.713216319980212,
+    "w": 0.23333562759154622
+   },
+   {
+    "t": "5. Super：最純具。",
+    "h": 0.017569766998290937,
+    "x": 0.02135922291873746,
+    "y": 0.011500000322283821,
+    "w": 0.15922330152542197
+   },
+   {
+    "t": "3.FVO2 女主角：也真喺咁辛苦嘅咩？",
+    "h": 0.016174417972564692,
+    "x": 0.02135922999909098,
+    "y": 0.36482558167721413,
+    "w": 0.3223300872639539
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic portrayal of women's lives, connecting with the target audience through relatable scenarios and emotions."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "真的女人 真的首飾 Just Gold",
+   "why_it_won": "The campaign effectively uses a narrative to connect with the target audience, culminating in a clear product reveal."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image captures a genuine, relatable moment of a woman on the phone, conveying authenticity and emotion."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling with cultural nuance and visual irony"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "真的女人 真的首飾 Just Gold",
+   "why_it_won": "Emotional storytelling elevates jewelry into life milestones, resonating culturally."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional irony in motherhood roles, sharp cultural commentary."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captivating portrayal of everyday life and emotions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "最原始的颜色！？",
+   "why_it_won": "Strong visual storytelling with relatable themes."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of everyday life with a unique perspective."
+  }
+ }
+}

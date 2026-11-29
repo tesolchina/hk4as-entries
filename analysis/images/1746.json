@@ -1,0 +1,126 @@
+{
+ "id": "1746",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "MTRC",
+ "title": "Flirting with Sound",
+ "md5": "ce5f7c43a9ba8922a28f7b6ea64fdcf0",
+ "px": 590,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/342.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:54:34",
+ "A": {
+  "px_w": 590,
+  "px_h": 252,
+  "aspect": 2.341,
+  "white_share": 0.0,
+  "dark_share": 0.0,
+  "saturation": 0.184,
+  "edge_density": 0.016,
+  "text_area": 0.015,
+  "h_seams": 10,
+  "v_seams": 26,
+  "dominant": "#9A998F"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The stark contrast between the natural ripples and industrial silhouettes effectively highlights environmental concerns."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The stark contrast between the natural ripple effect and industrial silhouettes creates a thought-provoking visual narrative."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The stark contrast between the natural ripples and industrial silhouettes creates a powerful environmental statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Silhouetted figures with thought bubbles imply hidden inner worlds."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Visual metaphor for digital overload; silhouettes + data swirls create tension."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Evokes mystery through silhouette and surreal light patterns"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the interaction between art and audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Captures the interaction between art and audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the interaction between art and audience."
+  }
+ }
+}

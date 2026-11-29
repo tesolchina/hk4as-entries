@@ -1,0 +1,176 @@
+{
+ "id": "1003",
+ "year": 2000,
+ "group": "Promo & Direct",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "DCH Food Co. Shanghai ",
+ "title": "Feather",
+ "md5": "0e7cd31d3a770426c167de0b8025c99a",
+ "px": 1132,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/052.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:59:49",
+ "A": {
+  "px_w": 1132,
+  "px_h": 1312,
+  "aspect": 0.863,
+  "white_share": 0.5,
+  "dark_share": 0.01,
+  "saturation": 0.222,
+  "edge_density": 0.043,
+  "text_area": 0.151,
+  "h_seams": 18,
+  "v_seams": 9,
+  "dominant": "#B0A9B7"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 85,
+  "ocr_zh": 59,
+  "ocr_latin": 13,
+  "zh_share": 0.819,
+  "headline_h": 0.0517,
+  "median_h": 0.0251,
+  "type_ratio": 2.06,
+  "text_coverage": 0.045,
+  "ocr_text": "ご立方風 SJIANGNANFENG 本地良种黃鸡 都说从小半散养长大， 难怪每一只都惯了自由走动！ 如欲进一步查询我们的黄鸡健康状况。 请致电江商風批发及订购熟线：64270776",
+  "blocks": [
+   {
+    "t": "ご立方風",
+    "h": 0.051730464935302756,
+    "x": 0.4045687368203389,
+    "y": 0.3169078737741293,
+    "w": 0.16689899042335055
+   },
+   {
+    "t": "本地良种黃鸡",
+    "h": 0.03227255249023431,
+    "x": 0.3717720858891216,
+    "y": 0.282932670954938,
+    "w": 0.23441182973072672
+   },
+   {
+    "t": "都说从小半散养长大，",
+    "h": 0.02618604660034174,
+    "x": 0.3686868721387261,
+    "y": 0.21799999974358575,
+    "w": 0.25084174411459836
+   },
+   {
+    "t": "请致电江商風批发及订购熟线：64270776",
+    "h": 0.025126646041870093,
+    "x": 0.3516958152076983,
+    "y": 0.1465097773356132,
+    "w": 0.28475259049328294
+   },
+   {
+    "t": "难怪每一只都惯了自由走动！",
+    "h": 0.024232933044433524,
+    "x": 0.33148171730135223,
+    "y": 0.1919402207594335,
+    "w": 0.3252859811793888
+   },
+   {
+    "t": "如欲进一步查询我们的黄鸡健康状况。",
+    "h": 0.019070148468017578,
+    "x": 0.36017463022183205,
+    "y": 0.1685326412092929,
+    "w": 0.26789033785894045
+   },
+   {
+    "t": "SJIANGNANFENG",
+    "h": 0.015275952816009575,
+    "x": 0.449194856690283,
+    "y": 0.31574408680433497,
+    "w": 0.11840326125762696
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative packaging uses chicken feathers to symbolize natural, free-range poultry, creating a memorable and authentic brand experience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "本地良种黄鸡",
+   "why_it_won": "Clever use of packaging to demonstrate product benefit and quality."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The box design is playful and engaging, using illustration to convey a natural, healthy product. The feathers inside add a tactile, authentic touch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Whimsical packaging personifies chickens, blending charm with product storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "本地良种黄鸡",
+   "why_it_won": "Packaging tells story of free-range chickens with charm and clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Whimsical chicken art + clever copy sells free-range appeal."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative packaging design that engages and delights consumers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "本地良种鸡",
+   "why_it_won": "Creative packaging design with local cultural elements."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative packaging design with vibrant colors."
+  }
+ }
+}

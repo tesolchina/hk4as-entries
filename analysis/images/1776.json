@@ -1,0 +1,126 @@
+{
+ "id": "1776",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "TBWA\\Hong Kong",
+ "advertiser": "Standard Chartered Bank",
+ "title": "2008 Standard Chartered Marathon",
+ "md5": "6ebde483c2c57528bd58ae42df478b0c",
+ "px": 569,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/454.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:57:05",
+ "A": {
+  "px_w": 569,
+  "px_h": 402,
+  "aspect": 1.415,
+  "white_share": 0.006,
+  "dark_share": 0.0,
+  "saturation": 0.155,
+  "edge_density": 0.055,
+  "text_area": 0.141,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#958F89"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of multiple outdoor media to create an immersive and engaging campaign."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Showcases a comprehensive outdoor advertising campaign across various urban touchpoints, demonstrating broad reach and integration."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The campaign effectively used various public spaces to create an immersive and engaging experience for the audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative integration of transit ads with public spaces"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Strong real-world execution across multiple public touchpoints."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Real-world integration of ads into urban transit scenes."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging visuals that promote community spirit and participation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Join the Movement for a Greener Future",
+   "why_it_won": "Effective use of urban space to promote sustainability."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of public transport for advertising."
+  }
+ }
+}

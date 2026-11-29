@@ -1,0 +1,204 @@
+{
+ "id": "1066",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Renren.com ",
+ "title": "End Credits",
+ "md5": "c9ead0ee6d8742628430886fd710ea2f",
+ "px": 897,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/086.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:02:57",
+ "A": {
+  "px_w": 897,
+  "px_h": 1036,
+  "aspect": 0.866,
+  "white_share": 0.461,
+  "dark_share": 0.386,
+  "saturation": 0.314,
+  "edge_density": 0.035,
+  "text_area": 0.15,
+  "h_seams": 25,
+  "v_seams": 17,
+  "dominant": "#858284"
+ },
+ "B": {
+  "ocr_blocks": 24,
+  "ocr_chars": 282,
+  "ocr_zh": 0,
+  "ocr_latin": 270,
+  "zh_share": 0.0,
+  "headline_h": 0.0745,
+  "median_h": 0.0161,
+  "type_ratio": 4.64,
+  "text_coverage": 0.059,
+  "ocr_text": "END Where have all the Chinese gone？ 3 2 4 Shadow Kick Fighter Dragon Fis! Hung Yuen Ming mei wnprLeane Shaoln Tige: Fis! Mastsr Shaolin Crane Fis! Maste Ma Fei Thousand•Hand Buddha Liz Wrippennecke KUM E. Lomax Bil Hawkes Davs BamDSTES1 Nel Cunninghar DRK HOltes John Mahaney Blly Bob Mebut Bobby Wore no renren.com For Cinese everywnere",
+  "blocks": [
+   {
+    "t": "END",
+    "h": 0.07448949813842765,
+    "x": 0.15573589681458366,
+    "y": 0.7272705046084427,
+    "w": 0.19183976875992353
+   },
+   {
+    "t": "renren.com",
+    "h": 0.026405382156372115,
+    "x": 0.6491644877891496,
+    "y": 0.278221727540204,
+    "w": 0.16475827258949194
+   },
+   {
+    "t": "Where have all the Chinese gone？",
+    "h": 0.020348836898803735,
+    "x": 0.09395973133438121,
+    "y": 0.3168604652842464,
+    "w": 0.3154362420837543
+   },
+   {
+    "t": "2",
+    "h": 0.01889534950256344,
+    "x": 0.500000000125849,
+    "y": 0.6337209300348479,
+    "w": 0.01677852304648031
+   },
+   {
+    "t": "Shaoln Tige: Fis! Mastsr",
+    "h": 0.018561717987060633,
+    "x": 0.5467060436889831,
+    "y": 0.7745576916874449,
+    "w": 0.17332410922501984
+   },
+   {
+    "t": "3",
+    "h": 0.017441860198974646,
+    "x": 0.01845637597556037,
+    "y": 0.1453488375603964,
+    "w": 0.015100670741832283
+   },
+   {
+    "t": "For Cinese everywnere",
+    "h": 0.01697869491577153,
+    "x": 0.6374295255613175,
+    "y": 0.25234566294828775,
+    "w": 0.19160123124684258
+   },
+   {
+    "t": "Davs BamDSTES1",
+    "h": 0.01691811180114744,
+    "x": 0.7429755767154268,
+    "y": 0.8422993930231335,
+    "w": 0.11802151792319204
+   },
+   {
+    "t": "John Mahaney",
+    "h": 0.016914161682128892,
+    "x": 0.7446069892967183,
+    "y": 0.7424751888088111,
+    "w": 0.10320468752819179
+   },
+   {
+    "t": "Liz Wrippennecke",
+    "h": 0.016322902679443363,
+    "x": 0.7430953177701048,
+    "y": 0.9434969709013316,
+    "w": 0.1346291768908776
+   },
+   {
+    "t": "Blly Bob Mebut",
+    "h": 0.016197674274444518,
+    "x": 0.7449664410953172,
+    "y": 0.7093023257153086,
+    "w": 0.11577181562815753
+   },
+   {
+    "t": "Nel Cunninghar",
+    "h": 0.016080373764038036,
+    "x": 0.7429974921259436,
+    "y": 0.8102583186251546,
+    "w": 0.12135031261840534
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses movie credits to highlight the absence of Chinese names, then offers a solution with renren.com."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Where have all the Chinese gone?",
+   "why_it_won": "Cleverly uses a cultural reference to highlight the need for a Chinese-centric platform."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a humorous, self-aware narrative to highlight the need for a Chinese social network, effectively engaging the audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Ironic twist on martial arts credits to promote Chinese social network."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Where have all the Chinese gone?",
+   "why_it_won": "Subversive twist on movie credits to highlight diaspora identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Irony in text and branding critiques cultural erasure."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of irony to address cultural identity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Thought-provoking commentary on cultural identity."
+  }
+ }
+}

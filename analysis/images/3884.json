@@ -1,0 +1,211 @@
+{
+ "id": "3884",
+ "year": 2021,
+ "group": "Media / Integrated",
+ "medal": "Silver",
+ "agency": "Saatchi & Saatchi Hong Kong",
+ "advertiser": "New World Development",
+ "title": "Mask to Go",
+ "md5": "c8b72fbc00c49291784e3c6401e765d0",
+ "px": 3573,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/I-104-0073_2__Mask_CaseBoard.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:43:56",
+ "A": {
+  "px_w": 3573,
+  "px_h": 2526,
+  "aspect": 1.414,
+  "white_share": 0.212,
+  "dark_share": 0.005,
+  "saturation": 0.044,
+  "edge_density": 0.089,
+  "text_area": 0.29,
+  "h_seams": 8,
+  "v_seams": 4,
+  "dominant": "#CDCDCE"
+ },
+ "B": {
+  "ocr_blocks": 53,
+  "ocr_chars": 1326,
+  "ocr_zh": 13,
+  "ocr_latin": 1245,
+  "zh_share": 0.01,
+  "headline_h": 0.1273,
+  "median_h": 0.0206,
+  "type_ratio": 6.18,
+  "text_coverage": 0.164,
+  "ocr_text": "“Truly embodying fashion's pivot to PPE production” VOGUEBUSINESS “20,000 masks produced daily， 37 vending machines installed across 18 districts of Hong Kong” TATLER “New World Development donates 15 million fashionable masks globally” FASHION NETWORK “These new vending machines in Hong Kong offer free medical-grade masks to people in need” FAST CMPANY New World Development Presents： S MedicalBY FaceMask 提取口罩 babaoco Nithoutborders FaceMva- Medicall With COVID, global mask shortages coupled with the qovernment's inability to source supply led to high-priced, low quality protective gear, throwing Hong Kong into chaos. So New World, Hong Kong's leading community retail developer， decided to develop a solution for the wellbeing of the community. NWD produced antiviral masks from local raw materials. Because the city had no logistics plan to maintain constant supply - locals queue, stole and fought for supplies daily. Results Over 500 media coverage globally Over 1M people reached So to scale up the community distribution channels, New World pioneered the usage of 37 sleek “Mask-to-go\" electronic dispensers in partnership with 37 NGOs across 18 districts. Then New World turned a state",
+  "blocks": [
+   {
+    "t": "Nithoutborders",
+    "h": 0.12731005743393697,
+    "x": 0.21802325038592885,
+    "y": 0.17248460485592665,
+    "w": 0.005813962598052447
+   },
+   {
+    "t": "S",
+    "h": 0.10061601410757803,
+    "x": 0.2790697676924695,
+    "y": 0.44763860519124865,
+    "w": 0.058139534188704434
+   },
+   {
+    "t": "Medicall",
+    "h": 0.05323143337609182,
+    "x": 0.45358473504849256,
+    "y": 0.2819086793651958,
+    "w": 0.039854494766209725
+   },
+   {
+    "t": "MedicalBY",
+    "h": 0.04853199968617394,
+    "x": 0.39099441881260083,
+    "y": 0.3674871477649089,
+    "w": 0.035735866245639125
+   },
+   {
+    "t": "FaceMva-",
+    "h": 0.04730400695559156,
+    "x": 0.4488372077584101,
+    "y": 0.2801927887755552,
+    "w": 0.03555533521723736
+   },
+   {
+    "t": "FaceMask",
+    "h": 0.045726175074150666,
+    "x": 0.3869982477763932,
+    "y": 0.3629741600480523,
+    "w": 0.03377668085082258
+   },
+   {
+    "t": "TATLER",
+    "h": 0.0378341221752756,
+    "x": 0.73683396428876,
+    "y": 0.8106517274470262,
+    "w": 0.0946460247840305
+   },
+   {
+    "t": "New World Development Presents：",
+    "h": 0.03710370429998722,
+    "x": 0.3065014673802531,
+    "y": 0.5602057750787219,
+    "w": 0.3608445913083206
+   },
+   {
+    "t": "Over 1M",
+    "h": 0.034084401617707094,
+    "x": 0.3892951517118307,
+    "y": 0.0681734049682583,
+    "w": 0.10077016154813845
+   },
+   {
+    "t": "3 times",
+    "h": 0.032211225181935976,
+    "x": 0.5275018247812683,
+    "y": 0.06910999341922253,
+    "w": 0.09325216386194135
+   },
+   {
+    "t": "Over 500",
+    "h": 0.030940639529073444,
+    "x": 0.24709302325107785,
+    "y": 0.06967537632663967,
+    "w": 0.11482558119677272
+   },
+   {
+    "t": "Over 800K",
+    "h": 0.030940639529073444,
+    "x": 0.6627906975033013,
+    "y": 0.06967537631435017,
+    "w": 0.13517441880322723
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Successfully positioned mask-wearing as a fashion statement, leveraging celebrity endorsement and strong PR to drive community engagement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "New World Development Presents: MASK TO GO",
+   "why_it_won": "Innovative solution to a public health crisis, combining social impact with fashion appeal."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "It effectively combines a human element with data and testimonials to showcase a successful community initiative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turned crisis into fashion statement with viral community impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "MASK TO GO",
+   "why_it_won": "Turned public health into high-fashion statement with viral visual impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turned pandemic crisis into fashion statement with global impact."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative approach to community health and fashion."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "MASK TO GO",
+   "why_it_won": "Innovative approach to mask distribution during COVID-19."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative approach to mask distribution during a pandemic."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "3247",
+ "year": 2014,
+ "group": "Design & Craft",
+ "medal": "Gold",
+ "agency": "Leo Burnett Hong Kong",
+ "advertiser": "The Salvation Army / Crown Relocations",
+ "title": "Gift Box",
+ "md5": "1aaec020083aa3424b4d999e2c8a2122",
+ "px": 2033,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/D-68-0169_2__Salvation%20Army%20&%20Crown%20Gift%20Box.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:27:42",
+ "A": {
+  "px_w": 2033,
+  "px_h": 1448,
+  "aspect": 1.404,
+  "white_share": 0.015,
+  "dark_share": 0.004,
+  "saturation": 0.358,
+  "edge_density": 0.061,
+  "text_area": 0.222,
+  "h_seams": 6,
+  "v_seams": 1,
+  "dominant": "#BE9483"
+ },
+ "B": {
+  "ocr_blocks": 30,
+  "ocr_chars": 662,
+  "ocr_zh": 2,
+  "ocr_latin": 641,
+  "zh_share": 0.003,
+  "headline_h": 0.2136,
+  "median_h": 0.0138,
+  "type_ratio": 15.51,
+  "text_coverage": 0.106,
+  "ocr_text": "THE GIFT BOX KEER 。～ HBcOKS GFF BACKGROUND Hong Kong people's busy lives makes the act of packing and taking goods to donate by themselves a burden. This lowered the recycling rate and created huge wastage. IDEA We collaborated with Crown Loqistic in creating the \"Gift Box\" idea. We printed two different desians with the words \"Keep\" and \"Gift\" on traditional movinga boxes. For the thinas you want to be delivered to vour new address you fold the cover to the Keep side. If you want to donate vour goods, you fold the cover to the Gift side. The logistic company will deliver them to Salvation Army. KEERP THE ASALIATION AeMY 救 世 CROWN RELOCATIONS HOME PDF We invited every loaistic company to participate together. What they need to do is just download the file and print it on their existing boxes.",
+  "blocks": [
+   {
+    "t": "KEER",
+    "h": 0.2136454081667063,
+    "x": 0.13007906761509808,
+    "y": 0.5832932112888236,
+    "w": 0.20484883806346793
+   },
+   {
+    "t": "THE GIFT BOX",
+    "h": 0.05626327029907907,
+    "x": 0.01730539794830645,
+    "y": 0.9133464995794973,
+    "w": 0.33604567686247855
+   },
+   {
+    "t": "ASALIATION",
+    "h": 0.04976250453548536,
+    "x": 0.7858831940930563,
+    "y": 0.9292416545148195,
+    "w": 0.045930236021208826
+   },
+   {
+    "t": "GFF",
+    "h": 0.047141243739681316,
+    "x": 0.5792151170072716,
+    "y": 0.25596530221459635,
+    "w": 0.04575501688579309
+   },
+   {
+    "t": "KEERP",
+    "h": 0.046375569717660214,
+    "x": 0.6655709943035678,
+    "y": 0.11243756569990837,
+    "w": 0.042584542093492606
+   },
+   {
+    "t": "HBcOKS",
+    "h": 0.039280712275215235,
+    "x": 0.6860857957031194,
+    "y": 0.29362494934529726,
+    "w": 0.031898175955053065
+   },
+   {
+    "t": "AeMY",
+    "h": 0.03909835499294556,
+    "x": 0.7980769232720685,
+    "y": 0.921031670338243,
+    "w": 0.03197674296481301
+   },
+   {
+    "t": "。～",
+    "h": 0.03285335835830938,
+    "x": 0.35531805809021033,
+    "y": 0.38474979179223234,
+    "w": 0.024846100408653482
+   },
+   {
+    "t": "CROWN",
+    "h": 0.023054436425477776,
+    "x": 0.8807661738749801,
+    "y": 0.9323503328314382,
+    "w": 0.07131648931062562
+   },
+   {
+    "t": "PDF",
+    "h": 0.022790055248618768,
+    "x": 0.8968023257412898,
+    "y": 0.11809392315599887,
+    "w": 0.029069767354629517
+   },
+   {
+    "t": "THE",
+    "h": 0.022448979688612813,
+    "x": 0.796511628471561,
+    "y": 0.9551020409550133,
+    "w": 0.017441859287498196
+   },
+   {
+    "t": "救",
+    "h": 0.022448979688612813,
+    "x": 0.8328488371480536,
+    "y": 0.9387755103160434,
+    "w": 0.014534883677314814
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever design solves a real-world problem with a simple, elegant solution, promoting donation and sustainability."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE GIFT BOX",
+   "why_it_won": "Clear, practical design solving a real-world problem with a simple, elegant solution."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever design transforms a moving box into a donation box, simplifying the process of giving to charity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Smart box design turns moving into donating, boosting charity participation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE GIFT BOX",
+   "why_it_won": "Smart dual-use box design turns moving into donating, boosting charity participation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever dual-use box turns moving waste into charity donations."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative solution to encourage donations."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE GIFT BOX",
+   "why_it_won": "Clever design encourages recycling and donation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative design encourages recycling and donating."
+  }
+ }
+}

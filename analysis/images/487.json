@@ -1,0 +1,155 @@
+{
+ "id": "487",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "8 Metres",
+ "md5": "731321852d153ee75261f10d4d6e519f",
+ "px": 638,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/030a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:21:48",
+ "A": {
+  "px_w": 638,
+  "px_h": 1107,
+  "aspect": 0.576,
+  "white_share": 0.988,
+  "dark_share": 0.0,
+  "saturation": 0.004,
+  "edge_density": 0.003,
+  "text_area": 0.006,
+  "h_seams": 64,
+  "v_seams": 39,
+  "dominant": "#FDFDFD"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 98,
+  "ocr_zh": 0,
+  "ocr_latin": 91,
+  "zh_share": 0.0,
+  "headline_h": 0.0175,
+  "median_h": 0.0168,
+  "type_ratio": 1.04,
+  "text_coverage": 0.028,
+  "ocr_text": "Tnis paper Way 8 metresrall， Weighed To tons and supported 500 different life forms. ON ENOHSN TO LsE TECYKIed piper7",
+  "blocks": [
+   {
+    "t": "Tnis paper Way 8 metresrall，",
+    "h": 0.01754143142700193,
+    "x": 0.27693398139879477,
+    "y": 0.8894850976647755,
+    "w": 0.4688020812140571
+   },
+   {
+    "t": "Weighed To tons and supported",
+    "h": 0.017410573005676167,
+    "x": 0.24418877706102926,
+    "y": 0.8481158006233762,
+    "w": 0.5292544364929199
+   },
+   {
+    "t": "500 different life forms.",
+    "h": 0.016260763168335024,
+    "x": 0.3121454022202658,
+    "y": 0.8064913986510669,
+    "w": 0.3958810170491536
+   },
+   {
+    "t": "ON ENOHSN TO LsE TECYKIed piper7",
+    "h": 0.010174418449401812,
+    "x": 0.3702770820094968,
+    "y": 0.020348837290364408,
+    "w": 0.4105793370140923
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses text to evoke the image of a tree, highlighting the environmental cost of paper and promoting recycling."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "This paper was 8 metres tall, weighed 10 tons and supported 500 different life forms.",
+   "why_it_won": "Cleverly uses text to evoke the image of a tree, making a powerful, concise argument for recycled paper."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses an impactful exaggeration to highlight the environmental cost of paper, making a strong case for recycling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Massive scale stats shock into eco-action with stark irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Powerful minimalism turns paper into a forest’s legacy, urging eco-action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful irony: paper’s scale implies forest loss, urging recycling."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to environmental awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Isn't it reason enough to use recycled paper?",
+   "why_it_won": "Effective use of irony to promote sustainability."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the irony of paper consumption."
+  }
+ }
+}

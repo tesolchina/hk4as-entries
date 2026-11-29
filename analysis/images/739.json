@@ -1,0 +1,134 @@
+{
+ "id": "739",
+ "year": 1997,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Alan Chan Design Co ",
+ "advertiser": "Japan Green Tea Co Ltd, Japan ",
+ "title": "Tea vs Wine/ The Pleasure of Drinking Tea/For Tea Lovers",
+ "md5": "8c792bce071300ebd522d852092542f7",
+ "px": 440,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/148.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:40:38",
+ "A": {
+  "px_w": 440,
+  "px_h": 618,
+  "aspect": 0.712,
+  "white_share": 0.844,
+  "dark_share": 0.0,
+  "saturation": 0.039,
+  "edge_density": 0.006,
+  "text_area": 0.009,
+  "h_seams": 34,
+  "v_seams": 26,
+  "dominant": "#F1F4F5"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 2,
+  "ocr_zh": 2,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0351,
+  "median_h": 0.0351,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "蔡語",
+  "blocks": [
+   {
+    "t": "蔡語",
+    "h": 0.035104650497436496,
+    "x": 0.8653061218196867,
+    "y": 0.07100000054456135,
+    "w": 0.07142857219396004
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist illustration of a tea cup with steam, evoking tranquility and tradition. Effective use of negative space."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist design effectively conveys the essence of tea, using steam to suggest aroma and warmth."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist design effectively conveys the essence of tea, with steam forming elegant lines. The subtle color palette adds to its serene appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant visual pun merges tea and bird, evoking calm and culture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Elegant visual pun merges tea culture with flight, evoking freedom and tradition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant visual pun merging teapot and bird in minimalist design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a deeper message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "A Taste of Tradition",
+   "why_it_won": "Elegant simplicity captures cultural essence."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design evokes tranquility and contemplation."
+  }
+ }
+}

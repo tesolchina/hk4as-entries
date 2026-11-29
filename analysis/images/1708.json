@@ -1,0 +1,155 @@
+{
+ "id": "1708",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Kam Fan",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "Diageo Greater China Ltd",
+ "title": "Guinness Passport to Greatness",
+ "md5": "b01b33d9ea20b6c454fd3e134c08eefe",
+ "px": 578,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/074.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:51:42",
+ "A": {
+  "px_w": 578,
+  "px_h": 424,
+  "aspect": 1.363,
+  "white_share": 0.019,
+  "dark_share": 0.0,
+  "saturation": 0.145,
+  "edge_density": 0.045,
+  "text_area": 0.151,
+  "h_seams": 4,
+  "v_seams": 14,
+  "dominant": "#867E70"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 69,
+  "ocr_zh": 0,
+  "ocr_latin": 69,
+  "zh_share": 0.0,
+  "headline_h": 0.0228,
+  "median_h": 0.021,
+  "type_ratio": 1.09,
+  "text_coverage": 0.011,
+  "ocr_text": "W RTyow Waig soat Sfie if ye hte tefendt DD yed nant he tadle eT CTeme se ter Nl ef Ginen",
+  "blocks": [
+   {
+    "t": "Sfie if ye hte tefendt",
+    "h": 0.02277010208254615,
+    "x": 0.1814944684748369,
+    "y": 0.2634296531405148,
+    "w": 0.14279237365722658
+   },
+   {
+    "t": "W RTyow Waig soat",
+    "h": 0.021850973124075357,
+    "x": 0.18168604590478246,
+    "y": 0.32079207900851936,
+    "w": 0.11773255920410156
+   },
+   {
+    "t": "CTeme se ter Nl ef Ginen",
+    "h": 0.020073111115749276,
+    "x": 0.16715116232323465,
+    "y": 0.09504950498043752,
+    "w": 0.15697674560546873
+   },
+   {
+    "t": "DD yed nant he tadle eT",
+    "h": 0.01791350783054446,
+    "x": 0.17151162979228843,
+    "y": 0.20980926451428683,
+    "w": 0.13081394958496093
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Showcases a mobile app for an event, demonstrating utility and engagement in a real-world setting."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "Showcases a mobile app's features and its practical use in a social setting."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The ad effectively uses a mobile phone interface to engage users with interactive content related to Guinness and social interactions."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever phone interface parody ties beer to social desires."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "You're as beautiful as a Guinness",
+   "why_it_won": "Clever visual pun merging phone UI with beer branding, ironic tone"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever phone interface mimics Guinness ads, blending tech and brand humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of humor to engage the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "You're as beautiful as a Guinness",
+   "why_it_won": "Clever use of humor to engage the audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of mobile phone for advertising."
+  }
+ }
+}

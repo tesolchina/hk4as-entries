@@ -1,0 +1,211 @@
+{
+ "id": "2755",
+ "year": 2012,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "JWT Hong Kong",
+ "advertiser": "HKUSPACE",
+ "title": "Ark on the Road",
+ "md5": "3cf416a7877a939b949fd0c54fa87b19",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/G-147-0486_2__Ark%20on%20the%20Road.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:16:49",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2000,
+  "aspect": 1.7,
+  "white_share": 0.137,
+  "dark_share": 0.067,
+  "saturation": 0.275,
+  "edge_density": 0.125,
+  "text_area": 0.448,
+  "h_seams": 0,
+  "v_seams": 2,
+  "dominant": "#8AA0A9"
+ },
+ "B": {
+  "ocr_blocks": 20,
+  "ocr_chars": 596,
+  "ocr_zh": 6,
+  "ocr_latin": 554,
+  "zh_share": 0.011,
+  "headline_h": 0.0867,
+  "median_h": 0.0214,
+  "type_ratio": 4.05,
+  "text_coverage": 0.179,
+  "ocr_text": "HKUSPACE COMMUNITY COLLEGE HELPS UNIVERSITY CANDIDATES EMBARK ON THEIR JOURNEY TO EDUCATION. Creative Solution When the Hong Kong public examination results are announced， students scramble to different institutions to secure a place to study. Bus, one of their most preferred vehicles, were transformed into “arks on the road\" for HKUSPACE Community College as a 360 degree solution on-the-go: 2D & 3D messages, informational video， QR CODE. Through this journey, we provided students a path to a promising future. Result The bus body campaign generated a 43% awareness in a post- campaign study and applications increased 129% from June - Aug 2012 compared to the same period last year. 4 新巴 FIRST BUS 理想 步 步",
+  "blocks": [
+   {
+    "t": "HKUSPACE COMMUNITY COLLEGE",
+    "h": 0.0867383422851562,
+    "x": 0.05951115242384169,
+    "y": 0.889034857858161,
+    "w": 0.7966761690027574
+   },
+   {
+    "t": "HELPS UNIVERSITY CANDIDATES EMBARK ON",
+    "h": 0.056737586975097676,
+    "x": 0.0583333331163912,
+    "y": 0.836879433486251,
+    "w": 0.575
+   },
+   {
+    "t": "THEIR JOURNEY TO EDUCATION.",
+    "h": 0.049598037719726595,
+    "x": 0.0595183528729239,
+    "y": 0.7949735468067122,
+    "w": 0.3998933320886949
+   },
+   {
+    "t": "理想",
+    "h": 0.029999999999999916,
+    "x": 0.10755813929472463,
+    "y": 0.18749999977601128,
+    "w": 0.03197674470789291
+   },
+   {
+    "t": "步",
+    "h": 0.027160493850707956,
+    "x": 0.33430232541739785,
+    "y": 0.11358024712814407,
+    "w": 0.017441860647762486
+   },
+   {
+    "t": "promising future.",
+    "h": 0.023674852371215804,
+    "x": 0.6567073169288749,
+    "y": 0.6074892826392333,
+    "w": 0.07895207124597892
+   },
+   {
+    "t": "campaign study and applications increased 129% from June - Aug",
+    "h": 0.02255733013153083,
+    "x": 0.6569382295960925,
+    "y": 0.5036367549955404,
+    "w": 0.30822509765624995
+   },
+   {
+    "t": "QR CODE. Through this journey, we provided students a path to a",
+    "h": 0.022377262115478525,
+    "x": 0.6583746427667718,
+    "y": 0.6299259945890936,
+    "w": 0.3024392879710478
+   },
+   {
+    "t": "步",
+    "h": 0.022222221374511686,
+    "x": 0.338662790465782,
+    "y": 0.06666666724925197,
+    "w": 0.014534884060130426
+   },
+   {
+    "t": "2012 compared to the same period last year.",
+    "h": 0.022098436355590723,
+    "x": 0.6583365653056023,
+    "y": 0.4816875686886928,
+    "w": 0.20655987907858453
+   },
+   {
+    "t": "students scramble to different institutions to secure a place to study.",
+    "h": 0.02075009918212889,
+    "x": 0.6569418462763363,
+    "y": 0.7184472947138036,
+    "w": 0.3125862031824448
+   },
+   {
+    "t": "“arks on the road\" for HKUSPACE Community College as a 360",
+    "h": 0.020575983047485313,
+    "x": 0.6569299550889155,
+    "y": 0.6757835589306719,
+    "w": 0.2922426470588235
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The bus transformed into an 'ark' visually represents a journey to education, effectively engaging the target audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "HKUSPACE COMMUNITY COLLEGE HELPS UNIVERSITY CANDIDATES EMBARK ON THEIR JOURNEY TO EDUCATION.",
+   "why_it_won": "Innovative use of a bus as a mobile educational journey, creating an immersive and engaging experience for students."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign cleverly transformed buses into 'arks' to symbolize a journey to education, creating an immersive and engaging experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative bus wrap as ark metaphor drove 129% application surge."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "HKUSPACE COMMUNITY COLLEGE HELPS UNIVERSITY CANDIDATES EMBARK ON THEIR JOURNEY TO EDUCATION.",
+   "why_it_won": "Creative bus wrap as ark visual pun drove 129% application surge."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative bus wrap as ark symbolizes educational journey, boosting awareness and applications."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of bus design to promote education."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "HKUSPACE COMMUNITY COLLEGE HELPS UNIVERSITY CANDIDATES EMBARK ON THEIR JOURNEY TO EDUCATION.",
+   "why_it_won": "Innovative use of bus design to promote education."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of a bus to promote education."
+  }
+ }
+}

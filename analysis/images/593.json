@@ -1,0 +1,176 @@
+{
+ "id": "593",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "HSBC",
+ "title": "Extra Large Heart",
+ "md5": "a82a81d15e1dc5fac794d55c86aae66c",
+ "px": 1392,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/012.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:31:08",
+ "A": {
+  "px_w": 1392,
+  "px_h": 1033,
+  "aspect": 1.348,
+  "white_share": 0.323,
+  "dark_share": 0.005,
+  "saturation": 0.159,
+  "edge_density": 0.059,
+  "text_area": 0.2,
+  "h_seams": 2,
+  "v_seams": 3,
+  "dominant": "#CBB7B9"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 133,
+  "ocr_zh": 58,
+  "ocr_latin": 33,
+  "zh_share": 0.637,
+  "headline_h": 0.4889,
+  "median_h": 0.0254,
+  "type_ratio": 19.22,
+  "text_coverage": 0.404,
+  "ocr_text": "XK THE COAMLSITY CREST ※*公、請支持9月8日（星期五）公益金便服日 公兰金便服日 press CasualDay 將你加大碼的愛心慷慨示 眾 滙豐銀行 食森請成公盛全：23996111歲在使製目21小鶏詢27087183（協米減然：28681海克：23661201",
+  "blocks": [
+   {
+    "t": "XK",
+    "h": 0.4888624823639657,
+    "x": 0.12083332217523042,
+    "y": 0.29213482431347904,
+    "w": 0.7541666870117187
+   },
+   {
+    "t": "※*公、請支持9月8日（星期五）公益金便服日",
+    "h": 0.030067393721917246,
+    "x": 0.04060921574391057,
+    "y": 0.062102614831002434,
+    "w": 0.3940659790039062
+   },
+   {
+    "t": "將你加大碼的愛心慷慨示 眾 滙豐銀行",
+    "h": 0.029670129246467614,
+    "x": 0.555175465891862,
+    "y": 0.0622292921780625,
+    "w": 0.4012944946289062
+   },
+   {
+    "t": "公兰金便服日",
+    "h": 0.02544031374538036,
+    "x": 0.45348837272613285,
+    "y": 0.08806262204528104,
+    "w": 0.08139534759521483
+   },
+   {
+    "t": "press CasualDay",
+    "h": 0.017760218314404774,
+    "x": 0.45348837024746863,
+    "y": 0.06849315087793173,
+    "w": 0.07994186401367193
+   },
+   {
+    "t": "食森請成公盛全：23996111歲在使製目21小鶏詢27087183（協米減然：28681海克：23661201",
+    "h": 0.0121293800539084,
+    "x": 0.20203488293854463,
+    "y": 0.033018868137241864,
+    "w": 0.5944767456054687
+   },
+   {
+    "t": "THE COAMLSITY CREST",
+    "h": 0.01174168316823132,
+    "x": 0.042151162786751684,
+    "y": 0.08414872790218575,
+    "w": 0.07412790679931641
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses 'XL' to represent both clothing size and 'extra large' love for a charity event, making it memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "XL",
+   "why_it_won": "Clever visual pun on 'XL' and a heart, effectively communicating a large donation for Dress Casual Day."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on \"XL\" (extra large) and a heart, promoting a charity event with a clear, engaging message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever XL = extra love visual pun for charity drive"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "公益金便服日 Dress Casual Day",
+   "why_it_won": "Clever visual pun: XL shirt = big heart. Simple, memorable, emotionally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever XL = extra love visual pun for charity, simple yet powerful."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey a strong message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Dress Casual Day",
+   "why_it_won": "Clever use of imagery to convey a serious message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a message."
+  }
+ }
+}

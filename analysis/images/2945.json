@@ -1,0 +1,170 @@
+{
+ "id": "2945",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "TBWA\\ TEQUILA\\ HONG KONG",
+ "advertiser": "TBWA\\Tequila Hong Kong",
+ "title": "Hand-stitched",
+ "md5": "d608dad8dab2a28f5b842769221d8549",
+ "px": 2000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/G-40-1210_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:47:44",
+ "A": {
+  "px_w": 2000,
+  "px_h": 3400,
+  "aspect": 0.588,
+  "white_share": 0.64,
+  "dark_share": 0.282,
+  "saturation": 0.03,
+  "edge_density": 0.047,
+  "text_area": 0.232,
+  "h_seams": 39,
+  "v_seams": 7,
+  "dominant": "#B6B9B9"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 142,
+  "ocr_zh": 5,
+  "ocr_latin": 120,
+  "zh_share": 0.04,
+  "headline_h": 0.0734,
+  "median_h": 0.0595,
+  "type_ratio": 1.23,
+  "text_coverage": 0.143,
+  "ocr_text": "点T TELE9 THE4 ITEA0S 呵回品品 TO APPLY、 GO TO HTTP:IICLIEnT.TEQUILA-HM.COmHK/UnInTERN SUBMISSION DEADLINE: I0 mAY 2007 TBUAI TEQUILAI This type has been hana-stitchea.",
+  "blocks": [
+   {
+    "t": "点T TELE9",
+    "h": 0.07340220731847436,
+    "x": 0.12334127187801709,
+    "y": 0.75690354752378,
+    "w": 0.6594902954101562
+   },
+   {
+    "t": "呵回品品",
+    "h": 0.06676470588235284,
+    "x": 0.5248227019354026,
+    "y": 0.2832352949636662,
+    "w": 0.36879431152343756
+   },
+   {
+    "t": "ITEA0S",
+    "h": 0.06243288825539972,
+    "x": 0.3180719442245463,
+    "y": 0.48113820706205246,
+    "w": 0.5366956176757812
+   },
+   {
+    "t": "THE4",
+    "h": 0.05945563372443696,
+    "x": 0.18733036079290902,
+    "y": 0.5778303227093562,
+    "w": 0.3389195251464844
+   },
+   {
+    "t": "This type has been hana-stitchea.",
+    "h": 0.020348836113424862,
+    "x": 0.02716049897467255,
+    "y": 0.10319767497259946,
+    "w": 0.4320987548828125
+   },
+   {
+    "t": "TO APPLY、 GO TO HTTP:IICLIEnT.TEQUILA-HM.COmHK/UnInTERN SUBMISSION DEADLINE: I0 mAY 2007 TBUAI",
+    "h": 0.008720930323881326,
+    "x": 0.08641974881900256,
+    "y": 0.16133720925808437,
+    "w": 0.7604938354492187
+   },
+   {
+    "t": "TEQUILAI",
+    "h": 0.007411080809200499,
+    "x": 0.8567901246048991,
+    "y": 0.16264705882501806,
+    "w": 0.06666666412353517
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The hand-stitched typography visually reinforces the message of doing \"actual work\" in a clever, tactile way."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "AT TEQUILA, THEY LET INTERNS DO ACTUAL WORK",
+   "why_it_won": "Cleverly uses the medium to reinforce the message of hands-on work, demonstrating creativity and craft."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 235 (char 234)"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Hand-stitched type visually proves interns do real work."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "AT TEQUILA, THEY LET INTERNS DO ACTUAL WORK",
+   "why_it_won": "Hand-stitched type visually proves interns do real work, clever and tactile."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Hand-stitched type visually puns intern labor with craft."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of hand-stitching to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "AT TBUA, TEQUILA THEY LET INTERNS DO ACTUAL WORK",
+   "why_it_won": "Creative use of hand-stitching to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of hand-stitching to convey a message."
+  }
+ }
+}

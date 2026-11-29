@@ -1,0 +1,141 @@
+{
+ "id": "1391",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "WWF",
+ "title": "Elephant",
+ "md5": "a3ba2f8589ce575f7e254075d2d8e865",
+ "px": 2117,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/060.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:28:34",
+ "A": {
+  "px_w": 2117,
+  "px_h": 1613,
+  "aspect": 1.312,
+  "white_share": 0.384,
+  "dark_share": 0.235,
+  "saturation": 0.092,
+  "edge_density": 0.043,
+  "text_area": 0.149,
+  "h_seams": 18,
+  "v_seams": 8,
+  "dominant": "#93918C"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 36,
+  "ocr_zh": 0,
+  "ocr_latin": 35,
+  "zh_share": 0.0,
+  "headline_h": 0.0152,
+  "median_h": 0.0152,
+  "type_ratio": 1.0,
+  "text_coverage": 0.005,
+  "ocr_text": "WwF mindle ss def oresta tion wrecks homes.",
+  "blocks": [
+   {
+    "t": "WwF",
+    "h": 0.015238095393411366,
+    "x": 0.024709303055656447,
+    "y": 0.8876190475776707,
+    "w": 0.03343023096648334
+   },
+   {
+    "t": "mindle ss def oresta tion wrecks homes.",
+    "h": 0.015238095393411366,
+    "x": 0.4491278998582434,
+    "y": 0.11619047611732658,
+    "w": 0.29651164198056834
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful, stark image of an elephant in a destroyed environment effectively conveys the impact of deforestation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "mindless deforestation wrecks homes.",
+   "why_it_won": "Powerful visual of a baby elephant in a destroyed environment effectively conveys the impact of deforestation."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The image powerfully depicts the devastating impact of deforestation on wildlife, evoking empathy and urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for habitat loss, emotionally compelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "mindless deforestation wrecks homes.",
+   "why_it_won": "Powerful image + concise text exposes environmental destruction with emotional impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Elephant in trash shows deforestation’s human cost."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful depiction of environmental destruction."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "mindless deforestation wrecks homes.",
+   "why_it_won": "Powerful imagery highlighting environmental impact."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the impact of deforestation on wildlife."
+  }
+ }
+}

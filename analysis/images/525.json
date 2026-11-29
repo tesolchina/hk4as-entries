@@ -1,0 +1,141 @@
+{
+ "id": "525",
+ "year": 1995,
+ "group": "Special categories",
+ "medal": "Gold",
+ "agency": "Asia Television Ltd",
+ "advertiser": "Asia Television Ltd",
+ "title": "\"World Cup\" Generic Promotion",
+ "md5": "dcb3b2d5d2de64e85e33f503d1c7e260",
+ "px": 1655,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/074.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:25:23",
+ "A": {
+  "px_w": 1655,
+  "px_h": 2171,
+  "aspect": 0.762,
+  "white_share": 0.229,
+  "dark_share": 0.147,
+  "saturation": 0.396,
+  "edge_density": 0.039,
+  "text_area": 0.121,
+  "h_seams": 20,
+  "v_seams": 5,
+  "dominant": "#B68978"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 10,
+  "ocr_zh": 10,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0315,
+  "median_h": 0.0275,
+  "type_ratio": 1.15,
+  "text_coverage": 0.01,
+  "ocr_text": "打你個蘭天尺 亞洲電視",
+  "blocks": [
+   {
+    "t": "打你個蘭天尺",
+    "h": 0.03152779145354945,
+    "x": 0.6513044809962215,
+    "y": 0.34688145312599716,
+    "w": 0.20977199020017168
+   },
+   {
+    "t": "亞洲電視",
+    "h": 0.023480662983425327,
+    "x": 0.8342857127413446,
+    "y": 0.12200736666623724,
+    "w": 0.12571428824162134
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The series of images tells a story, likely from a TV program, creating an emotional connection."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "一個球迷的故事",
+   "why_it_won": "Captures authentic human emotion and narrative through a series of candid, warm-toned images."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "The series of images tells a story, creating an emotional connection with the viewer through its narrative progression."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through authentic street life moments"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "一個球迷的故事",
+   "why_it_won": "Emotional storytelling through intimate, warm documentary photography."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through intimate, warm documentary visuals."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Powerful storytelling through emotional imagery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "A story of resilience in the city",
+   "why_it_won": "Powerful imagery evokes strong emotional response"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of human emotion and resilience."
+  }
+ }
+}

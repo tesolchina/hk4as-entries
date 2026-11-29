@@ -1,0 +1,211 @@
+{
+ "id": "82",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "The Samaritans ",
+ "title": "Treadmill",
+ "md5": "d9566ecd97d2fac844064e11d9215198",
+ "px": 498,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/068b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:57:42",
+ "A": {
+  "px_w": 498,
+  "px_h": 1302,
+  "aspect": 0.382,
+  "white_share": 0.859,
+  "dark_share": 0.054,
+  "saturation": 0.04,
+  "edge_density": 0.066,
+  "text_area": 0.198,
+  "h_seams": 20,
+  "v_seams": 13,
+  "dominant": "#E3E2E1"
+ },
+ "B": {
+  "ocr_blocks": 27,
+  "ocr_chars": 292,
+  "ocr_zh": 0,
+  "ocr_latin": 287,
+  "zh_share": 0.0,
+  "headline_h": 0.0532,
+  "median_h": 0.0203,
+  "type_ratio": 2.61,
+  "text_coverage": 0.175,
+  "ocr_text": "GOLD AAS Advertiser THE SAMARITANS Product/ Service PUBLIC SERVICE Entry Title TREADMILL Agency DDB NEEDHAM WORLDWIDE DIK LTD. Creative Director HANS EBERT Writer HANS EBERT Art Director HANS EBERT Agency Producer HANS EBERT/YVONNE HO Production House SHOOTING GALLERY LTD. Director LARRY SHIU Editor PETER JONES Music ROMEO DIAZ/HANS EBERT",
+  "blocks": [
+   {
+    "t": "AAS",
+    "h": 0.05319766998291009,
+    "x": 0.6501838932643493,
+    "y": 0.815843024792273,
+    "w": 0.08594400595620044
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.02374251842498787,
+    "x": 0.3306861230225645,
+    "y": 0.2730124622153076,
+    "w": 0.34243003485714574
+   },
+   {
+    "t": "HANS EBERT/YVONNE HO",
+    "h": 0.023612230300903314,
+    "x": 0.20881877723349235,
+    "y": 0.2541226921988532,
+    "w": 0.5861672606143651
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.022338102340698107,
+    "x": 0.3946023913416127,
+    "y": 0.5606651800675895,
+    "w": 0.2184183210602606
+   },
+   {
+    "t": "ROMEO DIAZ/HANS EBERT",
+    "h": 0.02200000000000002,
+    "x": 0.20532319077059374,
+    "y": 0.04349999958286732,
+    "w": 0.5969581803726276
+   },
+   {
+    "t": "PETER JONES",
+    "h": 0.021846607208252045,
+    "x": 0.35327210676443443,
+    "y": 0.09518134757447383,
+    "w": 0.29725806750552186
+   },
+   {
+    "t": "Agency",
+    "h": 0.020871944427490297,
+    "x": 0.42488846541949604,
+    "y": 0.50776410017691,
+    "w": 0.15420565180753537
+   },
+   {
+    "t": "HANS EBERT",
+    "h": 0.020708728790283182,
+    "x": 0.357329360259077,
+    "y": 0.306506100734656,
+    "w": 0.2929458418441693
+   },
+   {
+    "t": "Director",
+    "h": 0.020623140335083057,
+    "x": 0.4214117437578218,
+    "y": 0.17064773222199447,
+    "w": 0.16858335564897947
+   },
+   {
+    "t": "WORLDWIDE DIK LTD.",
+    "h": 0.020499999999999963,
+    "x": 0.2547528642205711,
+    "y": 0.4664999997904934,
+    "w": 0.5019011172948709
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.020499999999999963,
+    "x": 0.33460076812149353,
+    "y": 0.4345000001300894,
+    "w": 0.3422053072465028
+   },
+   {
+    "t": "SHOOTING GALLERY LTD.",
+    "h": 0.020499999999999963,
+    "x": 0.2091254689246249,
+    "y": 0.2020000003844068,
+    "w": 0.5931559058384122
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It won for its content, not its design."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It displays award details and credits."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "This is an entry board, not an advertisement. It provides details about the ad campaign, not the ad itself."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun on charity treadmills, award-winning concept."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist trophy design conveys prestige without clutter."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for public service struggle"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective portrayal of mental health awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "TREADMILL",
+   "why_it_won": "Effective visual metaphor for mental health awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective communication of a serious message."
+  }
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "id": "1067",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Just Gold ",
+ "title": "Park",
+ "md5": "e373676d8ac3d9a700eb811d44868629",
+ "px": 908,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/087.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:03:11",
+ "A": {
+  "px_w": 908,
+  "px_h": 1505,
+  "aspect": 0.603,
+  "white_share": 0.443,
+  "dark_share": 0.267,
+  "saturation": 0.236,
+  "edge_density": 0.045,
+  "text_area": 0.166,
+  "h_seams": 26,
+  "v_seams": 1,
+  "dominant": "#9C908B"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 71,
+  "ocr_zh": 21,
+  "ocr_latin": 31,
+  "zh_share": 0.404,
+  "headline_h": 0.0432,
+  "median_h": 0.0147,
+  "type_ratio": 2.94,
+  "text_coverage": 0.028,
+  "ocr_text": "3| MVO：一諗起啲開心嘢，女人就 失晒魂… 5 2 ★67日4 SA LE 4| MVO / SUPER：邁向9週年大減價 6 MVO / SUPER :JUST GOLD",
+  "blocks": [
+   {
+    "t": "★67日4",
+    "h": 0.04321297454833983,
+    "x": 0.6646882811506252,
+    "y": 0.5198179315641192,
+    "w": 0.16459934114421382
+   },
+   {
+    "t": "4| MVO / SUPER：邁向9週年大減價",
+    "h": 0.016151162624359117,
+    "x": 0.5156626479147071,
+    "y": 0.3953488373419428,
+    "w": 0.4144578367521119
+   },
+   {
+    "t": "失晒魂…",
+    "h": 0.016034883975982628,
+    "x": 0.08192771139002529,
+    "y": 0.37349999965371283,
+    "w": 0.09397590219677977
+   },
+   {
+    "t": "SA LE",
+    "h": 0.014720930099487273,
+    "x": 0.6674698786506418,
+    "y": 0.49400000003353384,
+    "w": 0.1590361460722105
+   },
+   {
+    "t": "3| MVO：一諗起啲開心嘢，女人就",
+    "h": 0.014697674274444572,
+    "x": 0.040963855513846424,
+    "y": 0.3968023256969464,
+    "w": 0.38313252969365413
+   },
+   {
+    "t": "6 MVO / SUPER :JUST GOLD",
+    "h": 0.013127906799316413,
+    "x": 0.5132530124460016,
+    "y": 0.06100000008207418,
+    "w": 0.3590361435417314
+   },
+   {
+    "t": "5",
+    "h": 0.013081395149230901,
+    "x": 0.038554216691728996,
+    "y": 0.06250000023061719,
+    "w": 0.016867469990035987
+   },
+   {
+    "t": "2",
+    "h": 0.013081395149230901,
+    "x": 0.5180722894248629,
+    "y": 0.7340116281157916,
+    "w": 0.01927710765629853
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses a child in a stroller to represent the passage of time, subtly linking it to a 9-year anniversary sale."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "一諗起啲開心嘢,女人就失晒魂...",
+   "why_it_won": "Cleverly uses a visual pun of a baby's pacifier as a gold chain to represent desire for luxury."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The visual pun of the baby stroller transforming into a necklace is clever and unexpected, creating a memorable and humorous ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on '9' as spine + sale, ironic twist on aging"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "邁向9週年 SALE",
+   "why_it_won": "Visual pun on '9' as spine + sale, ironic contrast with serene park scene."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on '9' as spine, merging sale with aging humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative visual storytelling with emotional depth."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "9 SALE",
+   "why_it_won": "Effective visual storytelling with a clear message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Evokes nostalgia and reflection on time."
+  }
+ }
+}

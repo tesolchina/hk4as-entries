@@ -1,0 +1,134 @@
+{
+ "id": "1773",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Kitchen",
+ "advertiser": "PCCW",
+ "title": "PCCW Wireless Skinner",
+ "md5": "6b37799db0755f3b79c3d5030bc61377",
+ "px": 595,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/296.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:56:59",
+ "A": {
+  "px_w": 595,
+  "px_h": 405,
+  "aspect": 1.469,
+  "white_share": 0.295,
+  "dark_share": 0.0,
+  "saturation": 0.128,
+  "edge_density": 0.034,
+  "text_area": 0.102,
+  "h_seams": 8,
+  "v_seams": 13,
+  "dominant": "#D8D2C3"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 3,
+  "ocr_zh": 0,
+  "ocr_latin": 3,
+  "zh_share": 0.0,
+  "headline_h": 0.0149,
+  "median_h": 0.0149,
+  "type_ratio": 1.0,
+  "text_coverage": 0.001,
+  "ocr_text": "COm",
+  "blocks": [
+   {
+    "t": "COm",
+    "h": 0.014925372758100686,
+    "x": 0.2601744183954283,
+    "y": 0.7334754799788921,
+    "w": 0.03924418640136723
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly juxtaposes the digital world with real-life scenarios, highlighting the convenience and accessibility of the internet."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "atnext.com",
+   "why_it_won": "Cleverly integrates a person into a web page layout, suggesting immersive digital experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Cleverly integrates a person into a webpage layout, creating a dynamic and engaging visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean layout, intuitive info hierarchy, seamless ad integration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Clever layout mimics news site; visual humor in floating man"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clean layout, balanced sections, functional design"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative layout and effective use of space."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Relax in Style with Our Furniture",
+   "why_it_won": "Strong visual appeal and effective communication of lifestyle."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative layout and visual appeal."
+  }
+ }
+}

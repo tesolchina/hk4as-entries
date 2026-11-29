@@ -1,0 +1,126 @@
+{
+ "id": "4243",
+ "year": 2025,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy Hong Kong",
+ "advertiser": "Coca-Cola Beverages (Shanghai) Company Limited",
+ "title": "Year of the Snake",
+ "md5": "8962bfcfe2721a18c2cdbba889728d5a",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2025/B-19-0038_1__bYear%20of%20the%20Snake%20-%20Red.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:58:45",
+ "A": {
+  "px_w": 3400,
+  "px_h": 1692,
+  "aspect": 2.009,
+  "white_share": 0.069,
+  "dark_share": 0.449,
+  "saturation": 0.81,
+  "edge_density": 0.211,
+  "text_area": 0.833,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#741925"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold, festive design for Chinese New Year, effectively integrating cultural symbolism with brand identity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "蛇來運轉",
+   "why_it_won": "Cleverly integrates snake skin pattern with Coca-Cola branding for Chinese New Year, creating a visually striking and culturally relevant ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold, striking visual with strong brand integration. The snake skin texture creates a unique and memorable aesthetic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Snake-skin Coke bottle visual pun ties lunar year to brand"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "蛇來運轉",
+   "why_it_won": "Bold visual pun merges brand with lunar zodiac, culturally resonant and graphically striking."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Snake-skin Coke bottle visual pun with cultural text, bold and memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of color and texture to convey brand identity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Coca-Cola: Refreshing Your World",
+   "why_it_won": "Strong visual impact and brand recognition."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of color and pattern to convey brand identity."
+  }
+ }
+}

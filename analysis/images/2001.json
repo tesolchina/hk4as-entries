@@ -1,0 +1,148 @@
+{
+ "id": "2001",
+ "year": 2009,
+ "group": "Media / Integrated",
+ "medal": "Gold",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Jet Li One Foundation",
+ "title": "One Walk",
+ "md5": "d19467ece39483c15b8088ddde63ea4a",
+ "px": 1428,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/192.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:02:17",
+ "A": {
+  "px_w": 1428,
+  "px_h": 2711,
+  "aspect": 0.527,
+  "white_share": 0.376,
+  "dark_share": 0.144,
+  "saturation": 0.171,
+  "edge_density": 0.075,
+  "text_area": 0.279,
+  "h_seams": 22,
+  "v_seams": 2,
+  "dominant": "#B0B6B6"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 17,
+  "ocr_zh": 7,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0292,
+  "median_h": 0.0116,
+  "type_ratio": 2.51,
+  "text_coverage": 0.004,
+  "ocr_text": "淘宝网 食格格：33533.00 1上",
+  "blocks": [
+   {
+    "t": "1上",
+    "h": 0.02919839476413777,
+    "x": 0.28374655917078123,
+    "y": 0.10465116248657069,
+    "w": 0.09917354850875892
+   },
+   {
+    "t": "淘宝网",
+    "h": 0.011627906894965179,
+    "x": 0.548209367092382,
+    "y": 0.3604651163423206,
+    "w": 0.07713498454801848
+   },
+   {
+    "t": "食格格：33533.00",
+    "h": 0.007374631268436627,
+    "x": 0.7245179068275314,
+    "y": 0.3443952801932777,
+    "w": 0.07438016405292591
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The top panel shows people, likely participants or organizers, in a documentary style, suggesting a real-world event or campaign."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The dominant image is a documentary-style photograph of people, likely from an event."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The image is a documentary-style photograph capturing a moment of people speaking into a microphone, likely at an event."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic human moments elevate e-commerce storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Authentic human moments elevate e-commerce into shared cultural experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic human emotion captured in real-time digital interaction."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging visuals showcasing teamwork and community spirit."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Connecting People Through Technology",
+   "why_it_won": "Effective visual storytelling and user engagement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcases creativity in digital design and user interaction."
+  }
+ }
+}

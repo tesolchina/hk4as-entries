@@ -1,0 +1,211 @@
+{
+ "id": "502",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Carrier Hong Kong Ltd ",
+ "title": "Snail",
+ "md5": "e5478ef16eea7052cd2c8071e449bc11",
+ "px": 1680,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/048.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:23:15",
+ "A": {
+  "px_w": 1680,
+  "px_h": 1932,
+  "aspect": 0.87,
+  "white_share": 0.859,
+  "dark_share": 0.016,
+  "saturation": 0.031,
+  "edge_density": 0.057,
+  "text_area": 0.145,
+  "h_seams": 23,
+  "v_seams": 12,
+  "dominant": "#EDEBEB"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 225,
+  "ocr_zh": 5,
+  "ocr_latin": 202,
+  "zh_share": 0.024,
+  "headline_h": 0.0375,
+  "median_h": 0.0213,
+  "type_ratio": 1.76,
+  "text_coverage": 0.06,
+  "ocr_text": "3 Carrier Carrier ® 開利 做 得 到 2 4 Snail :What a hot day!Id rather go home！ Wha! How come even my home is so hot！ MVO : No matter how small your home is, if you don't want to torture yourself, you just need Carrier, the expert of air-conaitioners. The sizes just fit. Carrier man can.",
+  "blocks": [
+   {
+    "t": "Carrier",
+    "h": 0.03750612640380857,
+    "x": 0.647606970122713,
+    "y": 0.4747062392339415,
+    "w": 0.19894298685008083
+   },
+   {
+    "t": "®",
+    "h": 0.023255813598632824,
+    "x": 0.8514190312609076,
+    "y": 0.43895348867871986,
+    "w": 0.028380635140956123
+   },
+   {
+    "t": "開利 做 得 到",
+    "h": 0.02200000000000002,
+    "x": 0.6277128595788906,
+    "y": 0.40250000026662325,
+    "w": 0.2387312088889637
+   },
+   {
+    "t": "Snail :What a hot day!Id rather go home！",
+    "h": 0.02180232620239253,
+    "x": 0.011686148514123043,
+    "y": 0.2078488369046645,
+    "w": 0.35559264435165233
+   },
+   {
+    "t": "MVO : No matter how small your home is, if you don't want to torture yourself, you just need Carrier, the expert",
+    "h": 0.02180232620239253,
+    "x": 0.011686160348218415,
+    "y": 0.13081395317993816,
+    "w": 0.9582637392241379
+   },
+   {
+    "t": "The sizes just fit.",
+    "h": 0.021469522476196268,
+    "x": 0.07507683077641217,
+    "y": 0.07825795875869468,
+    "w": 0.13859894851158405
+   },
+   {
+    "t": "of air-conaitioners.",
+    "h": 0.021278578758239686,
+    "x": 0.07480004813669072,
+    "y": 0.1055174894367995,
+    "w": 0.15769109616334412
+   },
+   {
+    "t": "Wha! How come even my home is so hot！",
+    "h": 0.020500000000000074,
+    "x": 0.07679466306018,
+    "y": 0.18300000009427364,
+    "w": 0.3338898055854885
+   },
+   {
+    "t": "Carrier",
+    "h": 0.01979690742492679,
+    "x": 0.22524361641863938,
+    "y": 0.5097236394514248,
+    "w": 0.08373647229424835
+   },
+   {
+    "t": "Carrier man can.",
+    "h": 0.01789185810089111,
+    "x": 0.07500172223235961,
+    "y": 0.02959063087253977,
+    "w": 0.13718690543339168
+   },
+   {
+    "t": "2",
+    "h": 0.014534883499145446,
+    "x": 0.015025041589245202,
+    "y": 0.26308139570197775,
+    "w": 0.010016694562188509
+   },
+   {
+    "t": "3",
+    "h": 0.013081395149231012,
+    "x": 0.5058430716671529,
+    "y": 0.6453488374726228,
+    "w": 0.010016694562188455
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a snail's discomfort in its own shell to highlight the need for air conditioning in small spaces."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Snail: What a hot day! I'd rather go home! Wha! How come even my home is so hot?",
+   "why_it_won": "Cleverly uses a snail's discomfort to highlight the need for air conditioning in small spaces."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a relatable scenario (hot home) and personification of a snail to effectively convey the product's benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Snail’s shell mimics AC unit; clever visual pun on cooling needs."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Snail’s shell = AC unit; visual pun on home cooling, clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Snail's shell mimics AC unit; clever visual pun on cooling."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey product benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "What a hot day! I'd rather go home!",
+   "why_it_won": "Clever use of humor to convey product benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of humor to convey the message."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "3990",
+ "year": 2022,
+ "group": "Design & Craft",
+ "medal": "Gold",
+ "agency": "M&C Saatchi Spencer",
+ "advertiser": "The Chairman Restaurant Group",
+ "title": "Beasts From Feasts",
+ "md5": "5b9d3423158fe4889480524c71cfd1bd",
+ "px": 2828,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2022/H-117-0224_1__bH117_%20Digital%20Craft_Beasts%20for%20Feasts.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:48:29",
+ "A": {
+  "px_w": 2828,
+  "px_h": 2000,
+  "aspect": 1.414,
+  "white_share": 0.334,
+  "dark_share": 0.065,
+  "saturation": 0.245,
+  "edge_density": 0.114,
+  "text_area": 0.441,
+  "h_seams": 1,
+  "v_seams": 1,
+  "dominant": "#B4A493"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 402,
+  "ocr_zh": 0,
+  "ocr_latin": 394,
+  "zh_share": 0.0,
+  "headline_h": 0.0247,
+  "median_h": 0.0206,
+  "type_ratio": 1.2,
+  "text_coverage": 0.055,
+  "ocr_text": "BEASTS FROM FEASTS BEASTS FROM FEASTS elevates appetising food photography to another level as surrealistic portraits. All manually re-imagined and NOTHING from A.l. or computer random generated characterization process. Each copy of the poster， which is displayed in the format of physical posters and NFT digital images, attached with a privilege of seat booking for the restaurants where the food subjects are picking from. laste Cibrar BURGERS URBAN ROSEWOOD HONG KONG",
+  "blocks": [
+   {
+    "t": "URBAN",
+    "h": 0.024718686103820775,
+    "x": 0.22819767594349166,
+    "y": 0.0492813142444154,
+    "w": 0.0479651131420864
+   },
+   {
+    "t": "characterization process. Each copy of the poster，",
+    "h": 0.023664944648742692,
+    "x": 0.12781634049310053,
+    "y": 0.25453456879199676,
+    "w": 0.27201316650045304
+   },
+   {
+    "t": "BEASTS FROM FEASTS elevates appetising",
+    "h": 0.022852321624755922,
+    "x": 0.1292620601351263,
+    "y": 0.37920433488490946,
+    "w": 0.24874925411067894
+   },
+   {
+    "t": "portraits. All manually re-imagined and NOTHING",
+    "h": 0.022813293457031203,
+    "x": 0.12782235740979986,
+    "y": 0.31658432868020603,
+    "w": 0.27051312178162573
+   },
+   {
+    "t": "and NFT digital images, attached with a privilege",
+    "h": 0.022587268829345697,
+    "x": 0.1279069769205948,
+    "y": 0.19096509249199733,
+    "w": 0.2601744181027338
+   },
+   {
+    "t": "ROSEWOOD",
+    "h": 0.022077656745910668,
+    "x": 0.3234963858924718,
+    "y": 0.05302688060299032,
+    "w": 0.07946071058216664
+   },
+   {
+    "t": "BEASTS",
+    "h": 0.021577867507934556,
+    "x": 0.042076061951095436,
+    "y": 0.3731946393963359,
+    "w": 0.06991764376153366
+   },
+   {
+    "t": "of seat booking for the restaurants where the food",
+    "h": 0.02100000000000002,
+    "x": 0.127906980180969,
+    "y": 0.16199999952840605,
+    "w": 0.26744185343827354
+   },
+   {
+    "t": "which is displayed in the format of physical posters",
+    "h": 0.020680697441101126,
+    "x": 0.12790697413657343,
+    "y": 0.2238193021908712,
+    "w": 0.27325581897266177
+   },
+   {
+    "t": "subjects are picking from.",
+    "h": 0.020583161354065016,
+    "x": 0.12790697865838377,
+    "y": 0.1314168383225427,
+    "w": 0.13953488146230222
+   },
+   {
+    "t": "food photography to another level as surrealistic",
+    "h": 0.01955560493469244,
+    "x": 0.12787242065142013,
+    "y": 0.35027410503386314,
+    "w": 0.27189141992463756
+   },
+   {
+    "t": "FEASTS",
+    "h": 0.01858418941497808,
+    "x": 0.0406976745968889,
+    "y": 0.3429158107413509,
+    "w": 0.07267441810273383
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Transforms food into surrealistic portraits, offering a unique dining experience and collectible art."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "BEASTS FROM FEASTS",
+   "why_it_won": "Innovative use of food photography to create surreal, engaging art that doubles as a booking incentive."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Transforms food into surrealistic portraits, offering a unique visual experience and exclusive dining perks."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Surreal food portraits blend art and appetite, sparking curiosity and engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "BEASTS FROM FEASTS",
+   "why_it_won": "Surreal food portraits blend art and appetite, elevating culinary photography into collectible art."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Surreal food portraits blend art and cuisine with clever symmetry."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Unique surrealistic food photography that captivates and engages."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "BEASTS FROM FEASTS",
+   "why_it_won": "Unique approach to food photography captivates and intrigues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique surrealistic food photography that captivates and intrigues."
+  }
+ }
+}

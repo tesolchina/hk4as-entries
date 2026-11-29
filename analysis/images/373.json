@@ -1,0 +1,211 @@
+{
+ "id": "373",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Live Communications Ltd",
+ "advertiser": "Modern Point Ltd ",
+ "title": "Real Life Objects \"Chop\"",
+ "md5": "e8e5101872469b0045b0550eed3fe3fd",
+ "px": 1425,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/016.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:14:02",
+ "A": {
+  "px_w": 1425,
+  "px_h": 1836,
+  "aspect": 0.776,
+  "white_share": 0.545,
+  "dark_share": 0.198,
+  "saturation": 0.184,
+  "edge_density": 0.064,
+  "text_area": 0.22,
+  "h_seams": 4,
+  "v_seams": 10,
+  "dominant": "#BBA7A6"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 172,
+  "ocr_zh": 52,
+  "ocr_latin": 86,
+  "zh_share": 0.377,
+  "headline_h": 0.1491,
+  "median_h": 0.0734,
+  "type_ratio": 2.03,
+  "text_coverage": 0.154,
+  "ocr_text": "看不起這個遊戲 經體體含段環樂體了不起 否興皆不能 CONSUME BEFORE 此日期前食用 07.11.93 0319 04.11.93 32.00 PACKED BY MODERN ROINT UMITED TEL 7231311 KREP IN REFRIGERATOR DIESEL JEANS AND WORKWEAR ［XESEL商標已作正式註用、性刊醇醬成模访肉費員土法律貴性",
+  "blocks": [
+   {
+    "t": "經體體含段環樂體了不起 否興皆不能",
+    "h": 0.14911024475097656,
+    "x": 0.49091111120092057,
+    "y": 0.603768858318106,
+    "w": 0.20292486603727056
+   },
+   {
+    "t": "看不起這個遊戲",
+    "h": 0.1429981994628906,
+    "x": 0.47081657610465827,
+    "y": 0.6272636593421186,
+    "w": 0.19797243531217285
+   },
+   {
+    "t": "PACKED BY MODERN ROINT UMITED TEL 7231311",
+    "h": 0.13951992034912108,
+    "x": 0.5802894939778661,
+    "y": 0.5646557680343065,
+    "w": 0.19342922918575334
+   },
+   {
+    "t": "CONSUME BEFORE 此日期前食用",
+    "h": 0.10819245910644537,
+    "x": 0.5294996334905965,
+    "y": 0.6091928576217982,
+    "w": 0.15127093521590096
+   },
+   {
+    "t": "DIESEL",
+    "h": 0.08036679077148445,
+    "x": 0.38191430491453604,
+    "y": 0.2628689304448496,
+    "w": 0.2605159602214381
+   },
+   {
+    "t": "KREP IN REFRIGERATOR",
+    "h": 0.0759478378295898,
+    "x": 0.6305197423101168,
+    "y": 0.5897491895594992,
+    "w": 0.10472274072391474
+   },
+   {
+    "t": "32.00",
+    "h": 0.0708736343383789,
+    "x": 0.6813089428741311,
+    "y": 0.6787018945543615,
+    "w": 0.09464239336780667
+   },
+   {
+    "t": "04.11.93",
+    "h": 0.05651422500610348,
+    "x": 0.5415832667044311,
+    "y": 0.572154322421665,
+    "w": 0.0757223183346778
+   },
+   {
+    "t": "07.11.93",
+    "h": 0.05512110137939452,
+    "x": 0.5293363893151292,
+    "y": 0.5837822314155393,
+    "w": 0.07392704363950753
+   },
+   {
+    "t": "0319",
+    "h": 0.030581395149230972,
+    "x": 0.6456150194859447,
+    "y": 0.6707558142819675,
+    "w": 0.04397595051637626
+   },
+   {
+    "t": "JEANS AND WORKWEAR",
+    "h": 0.013220930099487327,
+    "x": 0.3895131125443576,
+    "y": 0.24550000004045536,
+    "w": 0.24531834395890384
+   },
+   {
+    "t": "［XESEL商標已作正式註用、性刊醇醬成模访肉費員土法律貴性",
+    "h": 0.010186046600341725,
+    "x": 0.6591760254406583,
+    "y": 0.29649999986757625,
+    "w": 0.3108614302173103
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a meat label to create a visual pun about the 'price' of playing the game of fashion."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "看不起這個遊戲",
+   "why_it_won": "Clever visual pun connecting meat and fashion, creating an unexpected and memorable ad for Diesel."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a raw meat cut with a price tag to ironically suggest Diesel's products are so desirable, they're like a fresh, premium cut."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Meat price tag mocks luxury fashion pricing, sharp visual irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "看不起這個遊戲",
+   "why_it_won": "Visual pun on meat price tag mocks luxury pricing with bold irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Meat price tag mocks luxury fashion cost, sharp visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey brand identity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Beef Up Your Style",
+   "why_it_won": "Clever juxtaposition of meat and fashion."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever juxtaposition of meat and fashion."
+  }
+ }
+}

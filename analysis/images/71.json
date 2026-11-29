@@ -1,0 +1,211 @@
+{
+ "id": "71",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "The Ball Partnership",
+ "advertiser": "City Chain Co. Ltd.",
+ "title": "Winter Nostalgia",
+ "md5": "0c637b21a5b56be9d80f077f96449d26",
+ "px": 486,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/065c.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:56:44",
+ "A": {
+  "px_w": 486,
+  "px_h": 1433,
+  "aspect": 0.339,
+  "white_share": 0.861,
+  "dark_share": 0.046,
+  "saturation": 0.043,
+  "edge_density": 0.064,
+  "text_area": 0.203,
+  "h_seams": 28,
+  "v_seams": 12,
+  "dominant": "#E5E4E3"
+ },
+ "B": {
+  "ocr_blocks": 30,
+  "ocr_chars": 322,
+  "ocr_zh": 0,
+  "ocr_latin": 320,
+  "zh_share": 0.0,
+  "headline_h": 0.022,
+  "median_h": 0.0185,
+  "type_ratio": 1.19,
+  "text_coverage": 0.177,
+  "ocr_text": "GOLD C Advertiser CITY CHAIN CO LTD Product/ Sereice SOLVIL ET TITUS Entry Title WINTER NOSTALGIA Agency THE BALL PARTNERSHIP Creative Director MIKE CHU Writer IRIS LO Art Director KINSON CHAN Client Sereice FLORINE YUN Agency Producer ANGELA LEE Production House MOVIOLA PRODUCTION LTD Director DAVID TSUI Cameraman RICHARD WONG Editor ADRIAN BRADY - TOUCHES LTD Music ROMEO DIAZ",
+  "blocks": [
+   {
+    "t": "Agency Producer",
+    "h": 0.022015165328979402,
+    "x": 0.3369202582545094,
+    "y": 0.30620948566984263,
+    "w": 0.34697367800372186
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.02074338340759274,
+    "x": 0.39965465840360054,
+    "y": 0.5944177633724337,
+    "w": 0.22969683081702846
+   },
+   {
+    "t": "Product/ Sereice",
+    "h": 0.020407232284545884,
+    "x": 0.3581616931188818,
+    "y": 0.6437511862102205,
+    "w": 0.312843277742729
+   },
+   {
+    "t": "Director",
+    "h": 0.020211502075195287,
+    "x": 0.4222529513878788,
+    "y": 0.2109456968471407,
+    "w": 0.17577432953150923
+   },
+   {
+    "t": "Agency",
+    "h": 0.020000000000000018,
+    "x": 0.43333333357319614,
+    "y": 0.5465000000481557,
+    "w": 0.15833333108277448
+   },
+   {
+    "t": "MOVIOLA PRODUCTION LTD",
+    "h": 0.020000000000000018,
+    "x": 0.17499999863425927,
+    "y": 0.24149999962388857,
+    "w": 0.6666666666666667
+   },
+   {
+    "t": "Production House",
+    "h": 0.01977401161193848,
+    "x": 0.32916666988944765,
+    "y": 0.2612994350367803,
+    "w": 0.3583333288322156
+   },
+   {
+    "t": "ROMEO DIAZ",
+    "h": 0.0195525369644165,
+    "x": 0.3497011118254672,
+    "y": 0.05025198061264968,
+    "w": 0.30893110877293045
+   },
+   {
+    "t": "Editor",
+    "h": 0.01912915229797363,
+    "x": 0.44000512040974343,
+    "y": 0.11703708684190295,
+    "w": 0.1362765939538106
+   },
+   {
+    "t": "Client Sereice",
+    "h": 0.019049488067626963,
+    "x": 0.3664761970189734,
+    "y": 0.3570006797200119,
+    "w": 0.28371427192800514
+   },
+   {
+    "t": "Art Director",
+    "h": 0.01869104576110847,
+    "x": 0.3827901853058419,
+    "y": 0.4053050444759069,
+    "w": 0.2555158496957965
+   },
+   {
+    "t": "ANGELA LEE",
+    "h": 0.018657278060913107,
+    "x": 0.3582562694962736,
+    "y": 0.28940017454599276,
+    "w": 0.3043207939395511
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. The image is a gold medal, indicating an award."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "GOLD",
+   "why_it_won": "This is an award entry board, not an advertisement. It won because it was judged to be the best in its category."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "This is an entry board, not an advertisement. It lists credits for a campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean layout, elegant typography, award medal as focal point"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist trophy design conveys prestige without clutter."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design honors award with elegant typography and symbolic coin."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating visuals evoke nostalgia and emotional connection."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Winter Nostalgia",
+   "why_it_won": "Strong emotional connection and visual appeal."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative execution and emotional resonance."
+  }
+ }
+}

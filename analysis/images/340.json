@@ -1,0 +1,126 @@
+{
+ "id": "340",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "",
+ "advertiser": "M. Mirfin",
+ "title": "Love In The Big",
+ "md5": "159f6c0cd6f298045020c4ab03a5105e",
+ "px": 1305,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/222.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:12:59",
+ "A": {
+  "px_w": 1305,
+  "px_h": 983,
+  "aspect": 1.328,
+  "white_share": 0.89,
+  "dark_share": 0.001,
+  "saturation": 0.023,
+  "edge_density": 0.049,
+  "text_area": 0.17,
+  "h_seams": 19,
+  "v_seams": 21,
+  "dominant": "#F2F1F1"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The surreal, eye-like figures and abstract cityscapes create a unique, thought-provoking visual narrative about connection and perception."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The surreal, minimalist illustrations effectively convey abstract concepts of connection and observation, standing out with unique visual storytelling."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustrations are whimsical and thought-provoking, using simple forms to convey complex ideas about connection and perception."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Surreal eye motifs critique urban alienation with poetic irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Surreal cityscape with symbolic eyes and heart, evoking urban isolation and watchfulness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Surreal eye motifs critique urban isolation with poetic irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of personification to convey emotions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Love in the City",
+   "why_it_won": "Unique visual storytelling with emotional resonance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey emotion."
+  }
+ }
+}

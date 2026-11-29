@@ -1,0 +1,135 @@
+{
+ "id": "1681",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "TBWA\\CHINA",
+ "advertiser": "adidas",
+ "title": "adidas Olympic Print Craft- Hu Jia",
+ "md5": "9bb88b62d6605b1f321bea8ad177b35a",
+ "px": 580,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/148.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:49:22",
+ "A": {
+  "px_w": 580,
+  "px_h": 413,
+  "aspect": 1.404,
+  "white_share": 0.01,
+  "dark_share": 0.0,
+  "saturation": 0.101,
+  "edge_density": 0.071,
+  "text_area": 0.257,
+  "h_seams": 7,
+  "v_seams": 2,
+  "dominant": "#BBB6A9"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 18,
+  "ocr_zh": 4,
+  "ocr_latin": 8,
+  "zh_share": 0.333,
+  "headline_h": 0.0206,
+  "median_h": 0.0185,
+  "type_ratio": 1.11,
+  "text_coverage": 0.003,
+  "ocr_text": "胡佳＋13亿人 MPCSRR3RT18",
+  "blocks": [
+   {
+    "t": "胡佳＋13亿人",
+    "h": 0.020646067147844338,
+    "x": 0.789244186151265,
+    "y": 0.9000000001962324,
+    "w": 0.08575581359863282
+   },
+   {
+    "t": "MPCSRR3RT18",
+    "h": 0.016409653626131226,
+    "x": 0.790697674522105,
+    "y": 0.8775510204304384,
+    "w": 0.08575581359863271
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 237 (char 236)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "胡佳+13亿人 IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Visually striking image of collective effort and individual achievement, reinforcing the brand's aspirational message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The image powerfully conveys the idea of collective support and aspiration, with one person elevated by many, symbolizing achievement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual metaphor of triumph over mass, powerful and iconic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "酷性+13亿人",
+   "why_it_won": "Visual metaphor of collective power elevates brand message with cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Unity and human potential through collective support"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the spirit of determination and community."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Impossible is nothing",
+   "why_it_won": "Powerful imagery of determination and community support."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the spirit of unity and achievement."
+  }
+ }
+}

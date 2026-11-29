@@ -1,0 +1,169 @@
+{
+ "id": "1011",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "DBS Kwong On Bank ",
+ "title": "Lousy Busker",
+ "md5": "a8e982cb50e0970e7ce6524b7f416c9f",
+ "px": 977,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/059.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:00:25",
+ "A": {
+  "px_w": 977,
+  "px_h": 1480,
+  "aspect": 0.66,
+  "white_share": 0.252,
+  "dark_share": 0.145,
+  "saturation": 0.359,
+  "edge_density": 0.068,
+  "text_area": 0.281,
+  "h_seams": 5,
+  "v_seams": 0,
+  "dominant": "#AC8079"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 142,
+  "ocr_zh": 118,
+  "ocr_latin": 3,
+  "zh_share": 0.975,
+  "headline_h": 0.0777,
+  "median_h": 0.0564,
+  "type_ratio": 1.38,
+  "text_coverage": 0.11,
+  "ocr_text": "為咗還番其他 嘅私人貸款要咁 辛苦早知就揀 DBS廣安銀行啦！ 不葵再皱信利食拖累：在低利軍前降後，技往降蘑了各色各糕的附别货，每月的经就商關所交怀大先辩解。因此，戰變熊行的 蘋软計圈，為你列呀一切詳情，讓你摩有特惠利率六館，好月選款速覺媛第藥法，摄聯欽罐21978468，5自當知短一兩二楚，",
+  "blocks": [
+   {
+    "t": "DBS廣安銀行啦！",
+    "h": 0.07773833465576174,
+    "x": 0.4585994330911398,
+    "y": 0.40141987910993016,
+    "w": 0.3395146225437974
+   },
+   {
+    "t": "為咗還番其他",
+    "h": 0.07647692108154303,
+    "x": 0.4482379085829023,
+    "y": 0.5031859577558584,
+    "w": 0.2907488736239347
+   },
+   {
+    "t": "辛苦早知就揀",
+    "h": 0.05884495544433599,
+    "x": 0.46047600481633233,
+    "y": 0.4443489626156035,
+    "w": 0.2822493119673296
+   },
+   {
+    "t": "嘅私人貸款要咁",
+    "h": 0.053865657806396516,
+    "x": 0.45411523286517763,
+    "y": 0.4800252066066648,
+    "w": 0.2916430386629971
+   },
+   {
+    "t": "不葵再皱信利食拖累：在低利軍前降後，技往降蘑了各色各糕的附别货，每月的经就商關所交怀大先辩解。因此，戰變熊行的",
+    "h": 0.016391355514526307,
+    "x": 0.043974528974669365,
+    "y": 0.10727726981901997,
+    "w": 0.9032301469282671
+   },
+   {
+    "t": "蘋软計圈，為你列呀一切詳情，讓你摩有特惠利率六館，好月選款速覺媛第藥法，摄聯欽罐21978468，5自當知短一兩二楚，",
+    "h": 0.01632042503356934,
+    "x": 0.04398788231645457,
+    "y": 0.0911895705086887,
+    "w": 0.9032114664713542
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous portrayal of loan struggles, highlighting the bank's transparent and easy loan process."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Why suffer for other loans? Should've chosen DBS Bank!",
+   "why_it_won": "Humorous portrayal of loan regret, effectively highlighting the bank's solution with relatable, exaggerated scenario."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses humor and irony to highlight the struggles of bad loans, making the bank's solution appealing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorously contrasts serenade with loan ads, making finance memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "為咗還番其他嘅私人貸款要咁辛苦,早知就揀DBS廣安銀行啦!",
+   "why_it_won": "Visual pun + irony: serenader as debt reminder, cleverly mocks loan stress."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorously contrasts serenade with loan ads, making finance memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous take on dining experience with a clever twist."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "DBS廣告就行啦！",
+   "why_it_won": "Humorous depiction of customer service."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous depiction of a restaurant scenario."
+  }
+ }
+}

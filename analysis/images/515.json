@@ -1,0 +1,211 @@
+{
+ "id": "515",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "Vacuum Cleaner/Littering/Air Pollution",
+ "md5": "a8240ecbe9f0a1b83be311754a310063",
+ "px": 1686,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/063.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:24:25",
+ "A": {
+  "px_w": 1686,
+  "px_h": 3107,
+  "aspect": 0.543,
+  "white_share": 0.301,
+  "dark_share": 0.399,
+  "saturation": 0.302,
+  "edge_density": 0.074,
+  "text_area": 0.322,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#857C78"
+ },
+ "B": {
+  "ocr_blocks": 25,
+  "ocr_chars": 253,
+  "ocr_zh": 0,
+  "ocr_latin": 221,
+  "zh_share": 0.0,
+  "headline_h": 0.0412,
+  "median_h": 0.0149,
+  "type_ratio": 2.76,
+  "text_coverage": 0.078,
+  "ocr_text": "Vacuum Cleaner Who says we arent helping To clean Up ine enrironrrani2 We treatne In 199 tonnes polletion a eay. Clean up your act Call 25285588 Friends of the Earth Stop polluting. Swaliow the consequences. Clean up your act Call 25285588 Air Pollution Pollution stinks. Clean up your act Call 25285588",
+  "blocks": [
+   {
+    "t": "polluting.",
+    "h": 0.041210989540915066,
+    "x": 0.7235315038402297,
+    "y": 0.5701514425006374,
+    "w": 0.24822516571443132
+   },
+   {
+    "t": "Stop",
+    "h": 0.037863384035716874,
+    "x": 0.7901945676186451,
+    "y": 0.5973257907235048,
+    "w": 0.12550102405842223
+   },
+   {
+    "t": "stinks.",
+    "h": 0.03602126574424247,
+    "x": 0.44797350284182935,
+    "y": 0.04116771916121098,
+    "w": 0.1748777776426268
+   },
+   {
+    "t": "Pollution",
+    "h": 0.02676531277414762,
+    "x": 0.3746769441432337,
+    "y": 0.08521146595360762,
+    "w": 0.21586788082462194
+   },
+   {
+    "t": "To clean Up",
+    "h": 0.02477802487720704,
+    "x": 0.10376561293995905,
+    "y": 0.8947001940170316,
+    "w": 0.13169415565572173
+   },
+   {
+    "t": "helping",
+    "h": 0.018756330703676438,
+    "x": 0.14542583244328897,
+    "y": 0.9191659576085951,
+    "w": 0.09003635827332629
+   },
+   {
+    "t": "Who says we arent",
+    "h": 0.01826305340309098,
+    "x": 0.06367781537780881,
+    "y": 0.9384060308304129,
+    "w": 0.2184027584704923
+   },
+   {
+    "t": "ine enrironrrani2",
+    "h": 0.017646264232110243,
+    "x": 0.08792834548050818,
+    "y": 0.8794062040418668,
+    "w": 0.20222129233508487
+   },
+   {
+    "t": "polletion a eay.",
+    "h": 0.01751881063061167,
+    "x": 0.7477059751431211,
+    "y": 0.8818941763919834,
+    "w": 0.1883694794678603
+   },
+   {
+    "t": "consequences.",
+    "h": 0.017451213286803657,
+    "x": 0.7024128669204449,
+    "y": 0.5218023258681477,
+    "w": 0.26005362333069204
+   },
+   {
+    "t": "Swaliow the",
+    "h": 0.015988372007392115,
+    "x": 0.7506702416883534,
+    "y": 0.5436046512255917,
+    "w": 0.1903485244986285
+   },
+   {
+    "t": "199 tonnes",
+    "h": 0.015197706652117171,
+    "x": 0.7505530132617506,
+    "y": 0.9211802167812102,
+    "w": 0.13696367800023634
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on vacuuming pollution, making an abstract problem tangible and urgent."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Stop polluting. Or swallow the consequences.",
+   "why_it_won": "Visually striking and impactful, using a strong metaphor to convey the urgency of environmental issues."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses shocking imagery and direct language to convey the severe consequences of pollution, creating a strong emotional impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphors shock viewers into environmental action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Pollution stinks.",
+   "why_it_won": "Visceral visuals + sharp irony force behavioral reflection."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphors link daily acts to environmental harm."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful imagery highlighting pollution's impact."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Stop polluting or swallow the consequences.",
+   "why_it_won": "Strong visual impact and urgent message about pollution."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast|exaggeration|visual_pun|personification",
+   "gaze": "observed",
+   "division": "irony|no_text",
+   "tone": "urgent|neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about pollution and environmental issues."
+  }
+ }
+}

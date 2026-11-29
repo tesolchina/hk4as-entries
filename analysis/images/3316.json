@@ -1,0 +1,169 @@
+{
+ "id": "3316",
+ "year": 1999,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "McDonald's Restaurants (Hong Kong) Limited",
+ "title": "Bridge",
+ "md5": "c372e745457021e9196e03de8f10c773",
+ "px": 1270,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/064.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:56:00",
+ "A": {
+  "px_w": 1270,
+  "px_h": 266,
+  "aspect": 4.774,
+  "white_share": 0.18,
+  "dark_share": 0.0,
+  "saturation": 0.587,
+  "edge_density": 0.059,
+  "text_area": 0.183,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#E06C60"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 70,
+  "ocr_zh": 12,
+  "ocr_latin": 55,
+  "zh_share": 0.179,
+  "headline_h": 0.0747,
+  "median_h": 0.0593,
+  "type_ratio": 1.26,
+  "text_coverage": 0.03,
+  "ocr_text": "Tsuen Wan 荃灣 青衣北獎Tsing Wi Norh Bricge Maritime Square McDonold's. 青衣就麥當旁. Shop Gol",
+  "blocks": [
+   {
+    "t": "青衣北獎Tsing Wi Norh Bricge",
+    "h": 0.07465012335891363,
+    "x": 0.42427154974942405,
+    "y": 0.7870386531054974,
+    "w": 0.14272587585449215
+   },
+   {
+    "t": "Tsuen Wan",
+    "h": 0.06515137886886957,
+    "x": 0.02151001236663464,
+    "y": 0.796921748123389,
+    "w": 0.05422595977783203
+   },
+   {
+    "t": "Maritime Square McDonold's.",
+    "h": 0.06263290752064099,
+    "x": 0.8299418629067118,
+    "y": 0.7986111111631945,
+    "w": 0.13808139038085931
+   },
+   {
+    "t": "荃灣",
+    "h": 0.05598750639189942,
+    "x": 0.02180232569099367,
+    "y": 0.7430555567547485,
+    "w": 0.02325581359863281
+   },
+   {
+    "t": "青衣就麥當旁.",
+    "h": 0.05598750639189942,
+    "x": 0.89970930278012,
+    "y": 0.7430555566341628,
+    "w": 0.06976744079589847
+   },
+   {
+    "t": "Shop Gol",
+    "h": 0.04930394916443159,
+    "x": 0.9287596789138184,
+    "y": 0.6940980255249667,
+    "w": 0.037829479217529216
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly integrates McDonald's arches into a local landmark, creating a strong visual pun that connects the brand to the community."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "Tsing Yi North Bridge",
+   "why_it_won": "Cleverly integrates the McDonald's arches into a recognizable local landmark, creating a strong visual identity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the McDonald's arches to form a bridge, integrating brand identity with local landmarks."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "McDonald’s arches mimic bridge structure, clever local integration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "McDonald's arches mimic bridge structure—clever, iconic, location-specific visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever fusion of bridge and McDonald’s arches, witty brand integration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of color and design to attract attention."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Tsuen Wan Tsing Yi North Bridge",
+   "why_it_won": "Strong visual identity and clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Bold colors and simple design create a striking visual impact."
+  }
+ }
+}

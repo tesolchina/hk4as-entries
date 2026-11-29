@@ -1,0 +1,155 @@
+{
+ "id": "1156",
+ "year": 2001,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Advertising",
+ "advertiser": "Part-time.com Ltd ",
+ "title": "Fire",
+ "md5": "d0b6b12deb784df8d82ad1c14865b7e8",
+ "px": 1032,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/091.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:13:21",
+ "A": {
+  "px_w": 1032,
+  "px_h": 1177,
+  "aspect": 0.877,
+  "white_share": 0.113,
+  "dark_share": 0.0,
+  "saturation": 0.103,
+  "edge_density": 0.029,
+  "text_area": 0.078,
+  "h_seams": 29,
+  "v_seams": 7,
+  "dominant": "#999D8F"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 45,
+  "ocr_zh": 9,
+  "ocr_latin": 30,
+  "zh_share": 0.231,
+  "headline_h": 0.0378,
+  "median_h": 0.0294,
+  "type_ratio": 1.29,
+  "text_coverage": 0.029,
+  "ocr_text": "Fowered oySg1 $網上莱職站 PART TIME.COM 温PART-TIME，話明易：",
+  "blocks": [
+   {
+    "t": "$網上莱職站",
+    "h": 0.037808486938476604,
+    "x": 0.658473645428624,
+    "y": 0.17549663184199982,
+    "w": 0.25418165635355794
+   },
+   {
+    "t": "PART TIME.COM",
+    "h": 0.03052325630187991,
+    "x": 0.6423841100566746,
+    "y": 0.12499999978328968,
+    "w": 0.2764900581594748
+   },
+   {
+    "t": "温PART-TIME，話明易：",
+    "h": 0.028234878540039032,
+    "x": 0.6389232955314904,
+    "y": 0.08144368454567419,
+    "w": 0.2983735279183296
+   },
+   {
+    "t": "Fowered oySg1",
+    "h": 0.02470930290222162,
+    "x": 0.8245033113301495,
+    "y": 0.28197674401004136,
+    "w": 0.11258278197546234
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The ad uses historical footage to evoke a sense of nostalgia and the enduring need for flexible work."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "PART TIME.COM",
+   "why_it_won": "The ad uses a collage of vintage-style images to evoke a sense of nostalgia and aspiration for flexible work."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The collage of documentary-style photos and a clear, modern ad creates a striking contrast, making the ad stand out."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Real-life scenes show part-time work diversity effectively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "搵 PART-TIME, 話咁易!",
+   "why_it_won": "Authentic street scenes make part-time work feel accessible and real."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures urban life with layered storytelling and nostalgic tone."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures historical essence with a modern twist."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Find Your Perfect Part-Time Job",
+   "why_it_won": "Creative use of historical imagery to attract attention."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of historical significance."
+  }
+ }
+}

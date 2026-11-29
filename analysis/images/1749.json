@@ -1,0 +1,148 @@
+{
+ "id": "1749",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "",
+ "advertiser": "",
+ "title": "VXR WORLD",
+ "md5": "161b5046d6e06979d1d624bc5b452489",
+ "px": 585,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/314.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:54:56",
+ "A": {
+  "px_w": 585,
+  "px_h": 434,
+  "aspect": 1.348,
+  "white_share": 0.014,
+  "dark_share": 0.0,
+  "saturation": 0.17,
+  "edge_density": 0.113,
+  "text_area": 0.438,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#A79A8A"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 10,
+  "ocr_zh": 3,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0352,
+  "median_h": 0.0259,
+  "type_ratio": 1.36,
+  "text_coverage": 0.005,
+  "ocr_text": "家設定 1070 075",
+  "blocks": [
+   {
+    "t": "家設定",
+    "h": 0.035234279067047236,
+    "x": 0.04505813821871027,
+    "y": 0.4344422704989013,
+    "w": 0.0755813980102539
+   },
+   {
+    "t": "1070",
+    "h": 0.025927394548195037,
+    "x": 0.7368408357318582,
+    "y": 0.852985422354399,
+    "w": 0.04376018905639645
+   },
+   {
+    "t": "075",
+    "h": 0.023612598203263224,
+    "x": 0.8008720926258689,
+    "y": 0.8530997308879948,
+    "w": 0.030523256301879798
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Showcases a digital football game interface, highlighting interactive elements and branding for Nike Hong Kong."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "NIKE HONG KONG FOOTBALL 5",
+   "why_it_won": "Showcases a comprehensive digital football experience with clear UI elements and engaging visuals."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "This entry board effectively showcases the UI/UX of a Nike Hong Kong Football 5 game, highlighting its interactive elements."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Seamless UI design blends football passion with digital interactivity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Clean UI design for football app, strong brand integration, intuitive navigation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean UI, consistent theme, intuitive layout for football fans."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative design engaging football fans online."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Nike Hong Kong Zone 5 Football",
+   "why_it_won": "Innovative design for engaging football experience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative design showcasing football strategy and gameplay."
+  }
+ }
+}

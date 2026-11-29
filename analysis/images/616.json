@@ -1,0 +1,211 @@
+{
+ "id": "616",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "DMB&B",
+ "advertiser": "Oriental Press Group ",
+ "title": "Cuddle, Bend, Corner",
+ "md5": "4dcf4a4676d766b5fea7900da3848cd7",
+ "px": 1524,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/036.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:32:49",
+ "A": {
+  "px_w": 1524,
+  "px_h": 1134,
+  "aspect": 1.344,
+  "white_share": 0.734,
+  "dark_share": 0.001,
+  "saturation": 0.038,
+  "edge_density": 0.053,
+  "text_area": 0.162,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#F1EEE9"
+ },
+ "B": {
+  "ocr_blocks": 36,
+  "ocr_chars": 307,
+  "ocr_zh": 101,
+  "ocr_latin": 173,
+  "zh_share": 0.369,
+  "headline_h": 0.0485,
+  "median_h": 0.0137,
+  "type_ratio": 3.54,
+  "text_coverage": 0.051,
+  "ocr_text": "CEAN PEA JHS MATCH MAKINGISOUR BISNESS 急聘兼臘 行政部主餃 微鮮分行） 新8 信差一含 C急取！！ 蜜戶級務群女文员 大陸廠長 入發 女秘寄 金計空 WNEPER NOR It's where stper careers begin. FIHANICIAL PEARRER MASAGEMENY FHASREE Bccoimlins Managa SENIOR CLERK 1.最泳酒生線 競𠸑秘袋 保鮮帶護公司 地紧助經 這繩工程師 行政女助理 Part-Tire Fax Otarator 00 pm.•Yaepmf EEMNPEA JIS 日營理員（新金大枚 ShoC Eis 28202952 日騒體時女包裝］ 浓稅饰質號貨倉物斑 茄人印機 舌散程摩炎 5660/8886",
+  "blocks": [
+   {
+    "t": "WNEPER NOR",
+    "h": 0.048468589782714844,
+    "x": 0.326730290930247,
+    "y": 0.060314247468732374,
+    "w": 0.1561231079101562
+   },
+   {
+    "t": "信差一含",
+    "h": 0.03802409223330916,
+    "x": 0.40539266632235554,
+    "y": 0.708527016423641,
+    "w": 0.07148210906982422
+   },
+   {
+    "t": "MATCH MAKINGISOUR BISNESS",
+    "h": 0.033203125,
+    "x": 0.031976736976559124,
+    "y": 0.9199218750153718,
+    "w": 0.2572674560546875
+   },
+   {
+    "t": "這繩工程師",
+    "h": 0.033203125,
+    "x": 0.6133720926138945,
+    "y": 0.23046875006917322,
+    "w": 0.07848837280273435
+   },
+   {
+    "t": "5660/8886",
+    "h": 0.022046819809944385,
+    "x": 0.8047178993504154,
+    "y": 0.1058563021194987,
+    "w": 0.06637408447265625
+   },
+   {
+    "t": "C急取！！",
+    "h": 0.021897944070959685,
+    "x": 0.4069358262956339,
+    "y": 0.5896369656468348,
+    "w": 0.05967485809326167
+   },
+   {
+    "t": "It's where stper careers begin.",
+    "h": 0.021757392473118253,
+    "x": 0.30959302603299876,
+    "y": 0.032930107741725445,
+    "w": 0.17005813598632813
+   },
+   {
+    "t": "蜜戶級務群女文员",
+    "h": 0.020765266751730405,
+    "x": 0.40253229183259265,
+    "y": 0.5618829919759818,
+    "w": 0.07720285797119142
+   },
+   {
+    "t": "急聘兼臘",
+    "h": 0.02008844383301267,
+    "x": 0.40838374897998064,
+    "y": 0.892299528428996,
+    "w": 0.06404645538330078
+   },
+   {
+    "t": "CEAN PEA JHS",
+    "h": 0.020084767572341455,
+    "x": 0.22365103244606094,
+    "y": 0.951871679060239,
+    "w": 0.06141886520385742
+   },
+   {
+    "t": "行政女助理",
+    "h": 0.01869392523201563,
+    "x": 0.6220024321962985,
+    "y": 0.17522334990851585,
+    "w": 0.05832071685791018
+   },
+   {
+    "t": "大陸廠長",
+    "h": 0.01814516129032262,
+    "x": 0.3226744188893383,
+    "y": 0.5329301075571888,
+    "w": 0.04651162719726565
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a classifieds layout to highlight the breadth of job opportunities available."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "MATCH MAKING Is Our BUSINESS",
+   "why_it_won": "The ad effectively uses the newspaper classifieds format to highlight its job matching service, making it highly relevant."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "This is a documentary image of a newspaper classifieds section, with no specific artistic elements."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Masterful typographic chaos mimics job market overload"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "MATCH MAKING IS OUR BUSINESS",
+   "why_it_won": "Masterful typographic chaos mimics job market; clarity emerges from clutter."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Dense job ads mimic newspaper chaos, highlighting employment urgency."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative layout for job advertisements."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "MATCH MAKING IS OUR BUSINESS",
+   "why_it_won": "Effective layout for job advertisements."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "A unique representation of job advertisements."
+  }
+ }
+}

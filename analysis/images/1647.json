@@ -1,0 +1,126 @@
+{
+ "id": "1647",
+ "year": 2005,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Young & Rubicam,Shanghai",
+ "advertiser": "Green House Organic, China",
+ "title": "Potato",
+ "md5": "eae0ce16c90ac447e8482cf125b31d9c",
+ "px": 1750,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/134.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:41:08",
+ "A": {
+  "px_w": 1750,
+  "px_h": 1245,
+  "aspect": 1.406,
+  "white_share": 0.622,
+  "dark_share": 0.002,
+  "saturation": 0.099,
+  "edge_density": 0.029,
+  "text_area": 0.146,
+  "h_seams": 24,
+  "v_seams": 17,
+  "dominant": "#C5C0B5"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Simple, direct visual metaphor for GMO concerns. The sprouting potato implies unnatural growth, prompting scrutiny."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "转基因食品 你不该看得更仔细吗?",
+   "why_it_won": "The ad uses a simple, unappealing image of a potato to highlight the importance of scrutinizing genetically modified food."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image of a sprouting potato subtly questions the naturalness of genetically modified food, prompting viewers to look closer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Potato face mocks GMOs; text challenges consumer awareness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "你不该看得更仔细吗？",
+   "why_it_won": "Potato face visually mocks GMOs; text challenges denial with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Potato face mocks GMOs; text challenges consumer awareness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "你不觉得它要细腻吗？",
+   "why_it_won": "Clever use of humor to convey organic message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "It humorously anthropomorphizes a potato."
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "1134",
+ "year": 2001,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "SmarTone ",
+ "title": "Comics",
+ "md5": "04031944061fb46c530dff616091e1a1",
+ "px": 912,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/057.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:11:40",
+ "A": {
+  "px_w": 912,
+  "px_h": 1204,
+  "aspect": 0.757,
+  "white_share": 0.216,
+  "dark_share": 0.001,
+  "saturation": 0.172,
+  "edge_density": 0.094,
+  "text_area": 0.349,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#B2AC94"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 11,
+  "ocr_zh": 9,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0132,
+  "median_h": 0.0132,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "商「全清然】防音提升校",
+  "blocks": [
+   {
+    "t": "商「全清然】防音提升校",
+    "h": 0.01323255825042724,
+    "x": 0.055662190788671476,
+    "y": 0.041999999798648324,
+    "w": 0.24760076202836034
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic comic art effectively conveys enhanced audio clarity by visually representing sound power and noise reduction."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "有「全清晰」瑟音提升技術、環境雜音一律自動收細。",
+   "why_it_won": "Dynamic comic art effectively visualizes sound clarity and noise reduction, making a technical feature engaging."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic comic-book style, vibrant colors, and exaggerated expressions create an impactful and engaging visual narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic comic style merges martial arts drama with tech ad punch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Dynamic comic style conveys tech power with visceral impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic comic-style clash with explosive energy and intense expressions."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic visuals capture attention and convey urgency."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Powerful Moves for a Stronger Impact",
+   "why_it_won": "Dynamic visuals effectively convey the message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Dynamic composition and expressive characters convey intense emotion."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "1427",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "HK4As",
+ "title": "Nothing But Passion",
+ "md5": "bf82ee897e80a2f62bfc8a15ba45fc85",
+ "px": 1644,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/098.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:31:31",
+ "A": {
+  "px_w": 1644,
+  "px_h": 2400,
+  "aspect": 0.685,
+  "white_share": 0.185,
+  "dark_share": 0.027,
+  "saturation": 0.233,
+  "edge_density": 0.251,
+  "text_area": 0.619,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#A69E92"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses visual puns and irony to convey its message about fame and advertising, creating a memorable and thought-provoking piece."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "ADVERTISING WON'T MAKE YOU FAMOUS",
+   "why_it_won": "The ad uses visual irony and a provocative headline to challenge conventional notions of fame and advertising's role."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The juxtaposition of religious figures with consumerism creates a strong ironic statement, making it memorable and thought-provoking."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual pun on fame vs. faith, layered irony wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "ADVERTISING WON'T MAKE YOU FAMOUS",
+   "why_it_won": "Sharp visual puns critique fame culture with layered irony and bold design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Satirical blend of celebrity, faith, and consumerism critiques fame culture."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of imagery to convey deeper social commentary."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Anything won't make you famous",
+   "why_it_won": "Clever use of imagery to critique fame."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Challenges perceptions of fame and identity."
+  }
+ }
+}

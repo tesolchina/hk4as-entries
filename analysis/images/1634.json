@@ -1,0 +1,126 @@
+{
+ "id": "1634",
+ "year": 2005,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Cathay Pacific Airways",
+ "title": "I Scream",
+ "md5": "62c5f6b5f6258ed9c0b2198c735c22a2",
+ "px": 1750,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/221.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:40:09",
+ "A": {
+  "px_w": 1750,
+  "px_h": 902,
+  "aspect": 1.94,
+  "white_share": 0.19,
+  "dark_share": 0.003,
+  "saturation": 0.089,
+  "edge_density": 0.068,
+  "text_area": 0.274,
+  "h_seams": 4,
+  "v_seams": 0,
+  "dominant": "#747078"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the joy of travel through a child's perspective, creating an emotional connection."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Captures the joy of travel through a child's perspective, effectively showcasing the airline's family-friendly experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad effectively uses a child's joy to evoke positive emotions associated with travel and the airline."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through child’s journey, humanizing airline service."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Emotional storytelling through candid child moments in travel context"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional journey from child’s joy to family travel comfort"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures joyful moments of travel through a child's perspective."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Joy of Travel Captured",
+   "why_it_won": "Evokes emotional connection through relatable imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the joy and innocence of childhood."
+  }
+ }
+}

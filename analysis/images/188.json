@@ -1,0 +1,211 @@
+{
+ "id": "188",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Shopping",
+ "md5": "0bc0a811d18c21dc796bea892dab4bd5",
+ "px": 1758,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/058.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:02:35",
+ "A": {
+  "px_w": 1758,
+  "px_h": 954,
+  "aspect": 1.843,
+  "white_share": 0.876,
+  "dark_share": 0.028,
+  "saturation": 0.016,
+  "edge_density": 0.128,
+  "text_area": 0.388,
+  "h_seams": 4,
+  "v_seams": 4,
+  "dominant": "#EDEBEB"
+ },
+ "B": {
+  "ocr_blocks": 31,
+  "ocr_chars": 74,
+  "ocr_zh": 69,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.115,
+  "median_h": 0.0444,
+  "type_ratio": 2.59,
+  "text_coverage": 0.144,
+  "ocr_text": "影磁飛鳔古鑽朱義盛耳環 不碟鐵、 求甲機 玉石盆 景高爾 電戒磨 泰 腳室內 指 迴 立 永棒 非 南 指 甲 印 1 碗 牛公 色 墨仔1 皮 波 盒 手褲斯 飛機恤 袋招 財 板 セ 車譜膜 手巾 仔搭：米 就得",
+  "blocks": [
+   {
+    "t": "南",
+    "h": 0.11497326143099673,
+    "x": 0.0886627908024278,
+    "y": 0.33422460018913613,
+    "w": 0.02325581359863281
+   },
+   {
+    "t": "色",
+    "h": 0.10962566705918009,
+    "x": 0.5406976745011796,
+    "y": 0.4438502694450088,
+    "w": 0.020348836898803735
+   },
+   {
+    "t": "波",
+    "h": 0.0721925134816882,
+    "x": 0.5901162791890556,
+    "y": 0.3368983963874982,
+    "w": 0.023255813598632824
+   },
+   {
+    "t": "1",
+    "h": 0.07219251348168809,
+    "x": 0.3415697675167918,
+    "y": 0.33957219317894194,
+    "w": 0.01744186019897459
+   },
+   {
+    "t": "碗",
+    "h": 0.06951871278316712,
+    "x": 0.3880813959415169,
+    "y": 0.3342246015228548,
+    "w": 0.024709300994873062
+   },
+   {
+    "t": "皮",
+    "h": 0.06951871278316712,
+    "x": 0.5406976749891059,
+    "y": 0.3342246015228548,
+    "w": 0.02180232429504403
+   },
+   {
+    "t": "セ",
+    "h": 0.06951871278316712,
+    "x": 0.7906976740354317,
+    "y": 0.1978609648502464,
+    "w": 0.02180232620239253
+   },
+   {
+    "t": "盒",
+    "h": 0.06417111841135048,
+    "x": 0.44040697731468736,
+    "y": 0.22994652699753326,
+    "w": 0.021802324295043973
+   },
+   {
+    "t": "板",
+    "h": 0.06149732473805458,
+    "x": 0.638081395465387,
+    "y": 0.33155080331088105,
+    "w": 0.026162790298461913
+   },
+   {
+    "t": "影磁飛鳔古鑽朱義盛耳環",
+    "h": 0.05660767669396727,
+    "x": 0.036337206008130465,
+    "y": 0.8743315504068314,
+    "w": 0.5348837280273437
+   },
+   {
+    "t": "泰",
+    "h": 0.05614973036623794,
+    "x": 0.3909883721977766,
+    "y": 0.6604278090815869,
+    "w": 0.02325581359863277
+   },
+   {
+    "t": "印",
+    "h": 0.05080214301964636,
+    "x": 0.1874999986853311,
+    "y": 0.22192513206160536,
+    "w": 0.024709304809570315
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a word search puzzle to highlight the brand name and product, engaging the audience directly."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "朱義盛耳環, 無線電話, 涼頭, 搭乜就得",
+   "why_it_won": "Clever use of Chinese character grid to highlight product names and a catchy slogan."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The image is a word search puzzle. The red circles highlight words that form a phrase, creating a visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay reveals hidden message through red circling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever typographic puzzle reveals hidden message through red annotations."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using Chinese characters to form hidden phrases."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative design showcasing cultural elements."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Creative Typography in Modern Design",
+   "why_it_won": "Innovative use of text to convey complex ideas."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique visual representation of text."
+  }
+ }
+}

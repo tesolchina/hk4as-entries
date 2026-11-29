@@ -1,0 +1,148 @@
+{
+ "id": "496",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership ",
+ "advertiser": "Vitasoy ",
+ "title": "Country Visit",
+ "md5": "a3bbc84679cab40707750c7c6975a7f8",
+ "px": 1649,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/040.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:22:37",
+ "A": {
+  "px_w": 1649,
+  "px_h": 2530,
+  "aspect": 0.652,
+  "white_share": 0.364,
+  "dark_share": 0.159,
+  "saturation": 0.299,
+  "edge_density": 0.105,
+  "text_area": 0.364,
+  "h_seams": 18,
+  "v_seams": 0,
+  "dominant": "#A69381"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 167,
+  "ocr_zh": 0,
+  "ocr_latin": 158,
+  "zh_share": 0.0,
+  "headline_h": 0.0204,
+  "median_h": 0.019,
+  "type_ratio": 1.07,
+  "text_coverage": 0.031,
+  "ocr_text": "VO : During this holiday, I can at last see that my grandfather is as serious as my father described him. VO :I'm going to miss this holiday forever. From the beginning to the end, it'll always be Vitasoy！",
+  "blocks": [
+   {
+    "t": "VO :I'm going to miss this holiday forever.",
+    "h": 0.020393813363177027,
+    "x": 0.010931400286199622,
+    "y": 0.045081203274744075,
+    "w": 0.35670524828361744
+   },
+   {
+    "t": "VO : During this holiday, I can at last see that my grandfather is as serious as my father described him.",
+    "h": 0.01898726889267266,
+    "x": 0.011135860418134226,
+    "y": 0.08575581387536957,
+    "w": 0.837416474313447
+   },
+   {
+    "t": "From the beginning to the end, it'll always be Vitasoy！",
+    "h": 0.017480926362893334,
+    "x": 0.053452107787458604,
+    "y": 0.014534883763781536,
+    "w": 0.44988865707859843
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes nostalgia and warmth, connecting Vitasoy to cherished family memories and holiday experiences."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "From the beginning to the end, it'll always be Vitasoy!",
+   "why_it_won": "Effectively uses a narrative sequence to evoke nostalgia and connect the product with cherished memories."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The images evoke a sense of nostalgia and family, complemented by the text about holidays and Vitasoy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional family narrative with nostalgic warmth and cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "From the beginning to the end, it'll always be Vitasoy!",
+   "why_it_won": "Emotional storytelling through nostalgic visuals and generational bonding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Nostalgic family moments captured with emotional depth and warmth."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of family connections and nostalgia."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "A Journey Through Generations",
+   "why_it_won": "Captures emotional connections across generations."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of family and nostalgia beautifully."
+  }
+ }
+}

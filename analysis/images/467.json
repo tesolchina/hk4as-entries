@@ -1,0 +1,162 @@
+{
+ "id": "467",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DMB&B",
+ "advertiser": "Riche Monde ",
+ "title": "Fortune",
+ "md5": "b579b04e86bfd936196131e11e0b2a88",
+ "px": 1056,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/011a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:19:57",
+ "A": {
+  "px_w": 1056,
+  "px_h": 1488,
+  "aspect": 0.71,
+  "white_share": 0.934,
+  "dark_share": 0.003,
+  "saturation": 0.038,
+  "edge_density": 0.018,
+  "text_area": 0.067,
+  "h_seams": 46,
+  "v_seams": 37,
+  "dominant": "#F9F4F1"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 50,
+  "ocr_zh": 37,
+  "ocr_latin": 4,
+  "zh_share": 0.902,
+  "headline_h": 0.0291,
+  "median_h": 0.019,
+  "type_ratio": 1.53,
+  "text_coverage": 0.018,
+  "ocr_text": "豬 豬年財 今年運程， 早早編定？ 一年流流長，何妨自编好氣象？世事無絕對，只有真情趣。軒尼詩V.S.O.P",
+  "blocks": [
+   {
+    "t": "豬",
+    "h": 0.029069766998291002,
+    "x": 0.44989774980619446,
+    "y": 0.7688953491708008,
+    "w": 0.04703476596886008
+   },
+   {
+    "t": "早早編定？",
+    "h": 0.020248941421508793,
+    "x": 0.44555718999366717,
+    "y": 0.2329810101625177,
+    "w": 0.09863513355523773
+   },
+   {
+    "t": "今年運程，",
+    "h": 0.01904859733581543,
+    "x": 0.4457785581228011,
+    "y": 0.25428384089376865,
+    "w": 0.09821793462189154
+   },
+   {
+    "t": "一年流流長，何妨自编好氣象？世事無絕對，只有真情趣。軒尼詩V.S.O.P",
+    "h": 0.017511628150939984,
+    "x": 0.08179959781509047,
+    "y": 0.0289999996301733,
+    "w": 0.6482617445395026
+   },
+   {
+    "t": "豬年財",
+    "h": 0.017441860198974535,
+    "x": 0.4478527619693275,
+    "y": 0.6468023257937474,
+    "w": 0.06543967018664715
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses traditional fortune-telling books to question fate, then offers Hennessy as a choice for self-determination."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "今年運程, 早早編定?",
+   "why_it_won": "Cleverly links fortune-telling books with the idea of shaping one's own destiny, subtly promoting the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a series of fortune-telling books to subtly suggest that Hennessy can influence one's fortune."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on fortune-telling red packets with brand twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "今年運程，早早編定？",
+   "why_it_won": "Clever visual pun on fortune-telling red packets with brand twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on fortune-telling with luxury brand."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of cultural references and humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "今年運程，早早編定？",
+   "why_it_won": "Clever use of traditional symbols to convey a modern message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey a deeper message."
+  }
+ }
+}

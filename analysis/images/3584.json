@@ -1,0 +1,211 @@
+{
+ "id": "3584",
+ "year": 2017,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Birdland (Hong Kong) Ltd",
+ "title": "200% Edible",
+ "md5": "73d35a255f59ad785558241f41285c01",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2017/G-90-0393_1__KFC%20200%20EDIBLE%20FINAL%20RGB.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:34:20",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2404,
+  "aspect": 1.414,
+  "white_share": 0.461,
+  "dark_share": 0.011,
+  "saturation": 0.06,
+  "edge_density": 0.089,
+  "text_area": 0.3,
+  "h_seams": 5,
+  "v_seams": 11,
+  "dominant": "#D0CBC9"
+ },
+ "B": {
+  "ocr_blocks": 32,
+  "ocr_chars": 582,
+  "ocr_zh": 30,
+  "ocr_latin": 527,
+  "zh_share": 0.054,
+  "headline_h": 0.0612,
+  "median_h": 0.0274,
+  "type_ratio": 2.24,
+  "text_coverage": 0.125,
+  "ocr_text": "CR HAN 200% M0A THE 200% EDIBLE WRAPPER KFC DOUBLE DOWN KFC DOUBLE DOWN PACKAGING YOU CAN EAT SIS WRAR The Double Down is a legend in its own lunchtime - all meat, no buns. We neeaed to tell the public this limited time item was back on the menu. With no bread to soak up all the juicy goodness, the Double Down can be a bit messy to munch. So we created a unique collection of delicious rice paper wrappers, each printed with edible ink in KFC's signature Zinger flavour. Our new wrapper added to the Double Down legend, making it more popular than ever. A hrappu cow can ea. Wht Word SOmy TPauS are still mot Eulibeo This nirapper is Flihe. Soit you eat it Youre Pevcing Sorto 滋味係 物完手梅， 食理張紙. 疊停得口 就食到 一紙不留0 紙有雞味 雞又好味",
+  "blocks": [
+   {
+    "t": "THE 200% EDIBLE WRAPPER",
+    "h": 0.06119246649464438,
+    "x": 0.4213442887841551,
+    "y": 0.7993306580949172,
+    "w": 0.5294266285615808
+   },
+   {
+    "t": "Eulibeo",
+    "h": 0.05238060784617593,
+    "x": 0.6526809139474503,
+    "y": 0.44240714211878396,
+    "w": 0.06600528043859155
+   },
+   {
+    "t": "DOUBLE",
+    "h": 0.04369439618559723,
+    "x": 0.9517126973260699,
+    "y": 0.8133024622672459,
+    "w": 0.05072198755600876
+   },
+   {
+    "t": "KFC DOUBLE DOWN PACKAGING YOU CAN EAT",
+    "h": 0.043274395477751915,
+    "x": 0.42720848427228714,
+    "y": 0.7515048735743275,
+    "w": 0.524951530905331
+   },
+   {
+    "t": "CR",
+    "h": 0.043261231281197965,
+    "x": 0.1875000000683345,
+    "y": 0.4455074870467838,
+    "w": 0.04360465105842143
+   },
+   {
+    "t": "Sorto",
+    "h": 0.035483261908151986,
+    "x": 0.8485961429975762,
+    "y": 0.46275118379062075,
+    "w": 0.04117980283849376
+   },
+   {
+    "t": "就食到",
+    "h": 0.03494261743225002,
+    "x": 0.6584302328507576,
+    "y": 0.2258726905175844,
+    "w": 0.055232557408949834
+   },
+   {
+    "t": "cow can ea.",
+    "h": 0.03388248862522014,
+    "x": 0.4778479742347682,
+    "y": 0.49355136626054363,
+    "w": 0.05651623445398668
+   },
+   {
+    "t": "DOWN",
+    "h": 0.03370929756101071,
+    "x": 0.9528749735607958,
+    "y": 0.799254087462573,
+    "w": 0.03664390788358807
+   },
+   {
+    "t": "Wht Word",
+    "h": 0.033599072803871866,
+    "x": 0.4738815717544328,
+    "y": 0.4753675438479604,
+    "w": 0.06422356100643378
+   },
+   {
+    "t": "Flihe. Soit",
+    "h": 0.03355578455869446,
+    "x": 0.8326524190044915,
+    "y": 0.5088617104573274,
+    "w": 0.057314583273495034
+   },
+   {
+    "t": "疊停得口",
+    "h": 0.03289862678769029,
+    "x": 0.654069767160145,
+    "y": 0.2545757063890599,
+    "w": 0.05668604682473577
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative edible packaging for KFC's Double Down, enhancing brand experience and addressing messiness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE 200% EDIBLE WRAPPER KFC DOUBLE DOWN PACKAGING YOU CAN EAT",
+   "why_it_won": "Innovative edible packaging solves a messy problem, enhancing the product experience and brand legend."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative edible packaging solves a messy eating problem, enhancing the product's unique appeal and creating buzz."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Edible wrapper with witty copy turns waste into clever branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE 200% EDIBLE WRAPPER",
+   "why_it_won": "Edible wrapper + witty copy turns waste into delight, cleverly solving messiness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Edible wrapper solves mess, cleverly markets limited item with humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative concept of edible packaging engages consumers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE 200% EDIBLE WRAPPER",
+   "why_it_won": "Clever concept that engages and entertains."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative packaging that engages and entertains consumers."
+  }
+ }
+}

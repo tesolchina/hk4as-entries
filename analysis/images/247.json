@@ -1,0 +1,141 @@
+{
+ "id": "247",
+ "year": 1992,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "WWF",
+ "title": "Toilet/Mussel/Slide",
+ "md5": "aa3b7f6cfc5c780af692009ae0c5ffac",
+ "px": 1815,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/122.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:06:19",
+ "A": {
+  "px_w": 1815,
+  "px_h": 1432,
+  "aspect": 1.267,
+  "white_share": 0.23,
+  "dark_share": 0.328,
+  "saturation": 0.217,
+  "edge_density": 0.039,
+  "text_area": 0.155,
+  "h_seams": 21,
+  "v_seams": 9,
+  "dominant": "#818183"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 33,
+  "ocr_zh": 0,
+  "ocr_latin": 25,
+  "zh_share": 0.0,
+  "headline_h": 0.0501,
+  "median_h": 0.0399,
+  "type_ratio": 1.25,
+  "text_coverage": 0.023,
+  "ocr_text": "THE MARIE CONSERVATON SOCETY. 526 1011",
+  "blocks": [
+   {
+    "t": "THE MARIE CONSERVATON SOCETY.",
+    "h": 0.050063371356147024,
+    "x": 0.5508721005629637,
+    "y": 0.2262357416087457,
+    "w": 0.41424417114257805
+   },
+   {
+    "t": "526 1011",
+    "h": 0.02978453738910014,
+    "x": 0.7122093017445174,
+    "y": 0.15462610951140088,
+    "w": 0.09011627960205082
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking imagery effectively conveys the urgency of marine conservation, prompting immediate action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "The sequential imagery powerfully conveys the threat to marine life, making a clear and urgent call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The sequential images powerfully illustrate the danger of pollution, culminating in a stark call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun links fish to toilet, drives marine conservation message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE MARINE CONSERVATION SOCIETY.",
+   "why_it_won": "Shocking visual pun links toilet to ocean pollution, drives conservation urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Fish in toilet bowl highlights marine pollution with stark visual irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message about marine conservation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Save Our Fish, Don't Flush Them",
+   "why_it_won": "Strong visual impact with a critical message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the plight of marine life in a striking way."
+  }
+ }
+}

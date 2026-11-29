@@ -1,0 +1,162 @@
+{
+ "id": "7",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Backer Spielvogel Bates Ltd",
+ "advertiser": "RSPCA",
+ "title": "Newspaper Boy",
+ "md5": "d9e5ea4c71bc388ce03e8c3928089feb",
+ "px": 963,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/005a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:56:38",
+ "A": {
+  "px_w": 963,
+  "px_h": 1188,
+  "aspect": 0.811,
+  "white_share": 0.33,
+  "dark_share": 0.133,
+  "saturation": 0.078,
+  "edge_density": 0.069,
+  "text_area": 0.283,
+  "h_seams": 7,
+  "v_seams": 0,
+  "dominant": "#9A9694"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 191,
+  "ocr_zh": 0,
+  "ocr_latin": 173,
+  "zh_share": 0.0,
+  "headline_h": 0.0823,
+  "median_h": 0.0312,
+  "type_ratio": 2.64,
+  "text_coverage": 0.129,
+  "ocr_text": "Ihe llowgaorg Standard Newsvaner Boy Prompt, dedicated, willing to deliver your newspaper, magazines， and old slippers direct to your living room chair, come rain， RSPCA hail or shine. Contact Inky, c/o: the RSPCA on 713 9104.",
+  "blocks": [
+   {
+    "t": "Ihe llowgaorg Standard",
+    "h": 0.08231131744384768,
+    "x": 0.19159490835978266,
+    "y": 0.3452275147286127,
+    "w": 0.5655916451525894
+   },
+   {
+    "t": "Newsvaner Boy",
+    "h": 0.06363190460205082,
+    "x": 0.3861768309774956,
+    "y": 0.1827873410097718,
+    "w": 0.2202654178868681
+   },
+   {
+    "t": "and old slippers direct to your living room chair, come rain，",
+    "h": 0.03137781524658212,
+    "x": 0.07871573900838574,
+    "y": 0.08526003750956734,
+    "w": 0.7064089322354732
+   },
+   {
+    "t": "hail or shine. Contact Inky, c/o: the RSPCA on 713 9104.",
+    "h": 0.03099947643280032,
+    "x": 0.07693398358408607,
+    "y": 0.059289858216166946,
+    "w": 0.7081674371194897
+   },
+   {
+    "t": "Prompt, dedicated, willing to deliver your newspaper, magazines，",
+    "h": 0.027674418449401883,
+    "x": 0.08064514256236911,
+    "y": 0.11482558113757568,
+    "w": 0.8369175996792155
+   },
+   {
+    "t": "RSPCA",
+    "h": 0.020511628150939987,
+    "x": 0.8225806450399514,
+    "y": 0.07848837229451988,
+    "w": 0.07526881715372369
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It clearly lists credits for a Silver award."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a cute dog to personify a newspaper delivery boy, creating an ironic and endearing appeal for adoption."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Personified dog as paperboy, charming & memorable RSPCA appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Newspaper Boy",
+   "why_it_won": "Personifies dog as loyal paperboy, blending charm with RSPCA’s mission."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Charming dog as paperboy evokes warmth and service, cleverly promoting RSPCA."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of a dog to promote newspaper delivery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Newspaper Boy",
+   "why_it_won": "Charming portrayal of a pet as a newspaper delivery dog."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of a dog as a newspaper delivery service."
+  }
+ }
+}

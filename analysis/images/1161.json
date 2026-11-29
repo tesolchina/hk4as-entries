@@ -1,0 +1,162 @@
+{
+ "id": "1161",
+ "year": 2001,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Advertising",
+ "advertiser": "The Economist ",
+ "title": "Ignore Obstacles",
+ "md5": "8dd68e9bd9df277cd523d64324e41f01",
+ "px": 1460,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/097.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:13:45",
+ "A": {
+  "px_w": 1460,
+  "px_h": 949,
+  "aspect": 1.538,
+  "white_share": 0.192,
+  "dark_share": 0.0,
+  "saturation": 0.177,
+  "edge_density": 0.064,
+  "text_area": 0.204,
+  "h_seams": 1,
+  "v_seams": 1,
+  "dominant": "#C098A0"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 45,
+  "ocr_zh": 0,
+  "ocr_latin": 44,
+  "zh_share": 0.0,
+  "headline_h": 0.1711,
+  "median_h": 0.0299,
+  "type_ratio": 5.73,
+  "text_coverage": 0.097,
+  "ocr_text": "Igrore obst cles. The Economist PORE EXCHANGE LVITED",
+  "blocks": [
+   {
+    "t": "Igrore",
+    "h": 0.17111366858849164,
+    "x": 0.36020896685428627,
+    "y": 0.5857750765726149,
+    "w": 0.27880215454101565
+   },
+   {
+    "t": "obst cles.",
+    "h": 0.12326279860276446,
+    "x": 0.32034475525300143,
+    "y": 0.4656192677857145,
+    "w": 0.3683127746582032
+   },
+   {
+    "t": "Economist",
+    "h": 0.029875505887545062,
+    "x": 0.6950044188650364,
+    "y": 0.3943397335963279,
+    "w": 0.05474210739135743
+   },
+   {
+    "t": "The",
+    "h": 0.02013422745924731,
+    "x": 0.7151162790782537,
+    "y": 0.4161073830584876,
+    "w": 0.017441860198974535
+   },
+   {
+    "t": "PORE EXCHANGE LVITED",
+    "h": 0.015732232607327923,
+    "x": 0.32412790882625137,
+    "y": 0.24153846120441258,
+    "w": 0.13081394958496095
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of physical obstruction to reinforce the ad's message, creating an immediate and memorable visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Ignore obstacles.",
+   "why_it_won": "Cleverly uses the environment to create a visual pun that reinforces the brand's message of overcoming challenges."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad cleverly uses a physical obstacle (the pole) to illustrate its message, creating a memorable visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typographic pun on 'ignore obstacles' against financial backdrop."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Ignore obstacles.",
+   "why_it_won": "Bold typographic pun visually splits 'Ignore obstacles'—clever, memorable, and contextually sharp."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'ignore obstacles' using architecture."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual impact with a clear, motivational message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Ignore obstacles.",
+   "why_it_won": "Strong visual impact with a clear, motivational message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Strong visual message encouraging resilience."
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "id": "367",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "Tree",
+ "md5": "22a1e054aa640d1492c4466d6f4f897e",
+ "px": 1577,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/013.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:13:54",
+ "A": {
+  "px_w": 1577,
+  "px_h": 1894,
+  "aspect": 0.833,
+  "white_share": 0.503,
+  "dark_share": 0.416,
+  "saturation": 0.214,
+  "edge_density": 0.04,
+  "text_area": 0.218,
+  "h_seams": 14,
+  "v_seams": 8,
+  "dominant": "#8E8D8B"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 25,
+  "ocr_zh": 23,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.2792,
+  "median_h": 0.1497,
+  "type_ratio": 1.86,
+  "text_coverage": 0.315,
+  "ocr_text": "森 林 前一代 木 這一代. 上一代濫用木材 下一代等着受害 ◎",
+  "blocks": [
+   {
+    "t": "林",
+    "h": 0.27916665649414063,
+    "x": 0.5750000011124888,
+    "y": 0.6333333392406748,
+    "w": 0.31999999706914006
+   },
+   {
+    "t": "森",
+    "h": 0.275,
+    "x": 0.10499999361744695,
+    "y": 0.6250000005729167,
+    "w": 0.4700000117234394
+   },
+   {
+    "t": "木",
+    "h": 0.26744186401367187,
+    "x": 0.12739965388900854,
+    "y": 0.1627906964815361,
+    "w": 0.3106457182482368
+   },
+   {
+    "t": "上一代濫用木材 下一代等着受害 ◎",
+    "h": 0.032023255348205604,
+    "x": 0.551483431467894,
+    "y": 0.06100000039943332,
+    "w": 0.35602092399459784
+   },
+   {
+    "t": "前一代",
+    "h": 0.01909302330017093,
+    "x": 0.21815008772296002,
+    "y": 0.5405000003178442,
+    "w": 0.06457242473405378
+   },
+   {
+    "t": "這一代.",
+    "h": 0.016186046123504605,
+    "x": 0.22164048870075723,
+    "y": 0.06831395363791992,
+    "w": 0.06806282693741558
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the evolution of Chinese characters to illustrate deforestation and its dire consequences."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "上一代濫用木材 下一代等着受害",
+   "why_it_won": "Cleverly uses Chinese characters to illustrate deforestation and its consequences across generations."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual progression of the characters from 'forest' to 'tree' to 'cross' powerfully illustrates deforestation and its consequences."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful typographic decay visualizes deforestation’s generational cost."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "上一代濫用木材 下一代等着受害",
+   "why_it_won": "Type deconstruction delivers ecological warning with brutal clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shows deforestation through character decomposition, powerful and clear."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of typography to convey environmental message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Innovative Use of Wood Materials",
+   "why_it_won": "Clever visual play on words and concepts."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of typography to convey meaning."
+  }
+ }
+}

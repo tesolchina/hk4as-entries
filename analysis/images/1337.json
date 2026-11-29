@@ -1,0 +1,126 @@
+{
+ "id": "1337",
+ "year": 2003,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi Guangzhou ",
+ "advertiser": "Crest Whitening Toothpaste ",
+ "title": "Whitening",
+ "md5": "973e5139365e3c63e3f5f51c7c8b839a",
+ "px": 2298,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/020.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:25:13",
+ "A": {
+  "px_w": 2298,
+  "px_h": 1650,
+  "aspect": 1.393,
+  "white_share": 0.071,
+  "dark_share": 0.001,
+  "saturation": 0.133,
+  "edge_density": 0.014,
+  "text_area": 0.062,
+  "h_seams": 26,
+  "v_seams": 39,
+  "dominant": "#A7ACB3"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual contrast between the toothbrush and the tiny toothpaste tube effectively highlights the product's power."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The ad effectively uses visual contrast to highlight the toothbrush's clean bristles, implying the toothpaste's effectiveness."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated size of the toothbrush effectively highlights the product's cleaning power and freshness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Toothbrush morphs into toothpaste tube—clever visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Toothbrush handle morphs into toothpaste tube—clever visual metaphor for product synergy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Toothbrush handle mimics toothpaste tube shape, clever visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Simple yet effective representation of dental hygiene."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Essential Tool for Oral Care",
+   "why_it_won": "Simplicity and clarity in conveying the product's purpose."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Simple yet effective representation of dental hygiene."
+  }
+ }
+}

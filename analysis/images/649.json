@@ -1,0 +1,148 @@
+{
+ "id": "649",
+ "year": 1996,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Government Info Services Dept.",
+ "title": "Traps",
+ "md5": "663c6aa0b10d308b2ca88af1d20f1a7e",
+ "px": 950,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/080.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:35:30",
+ "A": {
+  "px_w": 950,
+  "px_h": 1278,
+  "aspect": 0.743,
+  "white_share": 0.59,
+  "dark_share": 0.093,
+  "saturation": 0.166,
+  "edge_density": 0.022,
+  "text_area": 0.081,
+  "h_seams": 43,
+  "v_seams": 18,
+  "dominant": "#BCB7C1"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 63,
+  "ocr_zh": 0,
+  "ocr_latin": 59,
+  "zh_share": 0.0,
+  "headline_h": 0.0161,
+  "median_h": 0.0147,
+  "type_ratio": 1.09,
+  "text_coverage": 0.015,
+  "ocr_text": "AND YOU TOOK DRUGS TO ESGAPE： DRUGS. FT'S WHERE YOUR PROBLEMS REALLY BEGIN.",
+  "blocks": [
+   {
+    "t": "DRUGS. FT'S WHERE YOUR PROBLEMS REALLY BEGIN.",
+    "h": 0.01612790727615354,
+    "x": 0.2093933410068861,
+    "y": 0.05087209314890451,
+    "w": 0.5772994235258244
+   },
+   {
+    "t": "AND YOU TOOK DRUGS",
+    "h": 0.01473255777359006,
+    "x": 0.3150684935234169,
+    "y": 0.8822674420319195,
+    "w": 0.24070450178225944
+   },
+   {
+    "t": "TO ESGAPE：",
+    "h": 0.013127906799316413,
+    "x": 0.36594911871327945,
+    "y": 0.8633720931326776,
+    "w": 0.13698630249516314
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a Venus flytrap shaped like a heart to symbolize drugs trapping users, effectively conveying danger."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "AND YOU TOOK DRUGS TO ESCAPE?",
+   "why_it_won": "The visual metaphor of the Venus flytrap as a heart, trapping drugs, is striking and memorable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of the Venus flytrap as a heart, filled with pills, powerfully conveys the danger of drugs."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun links drugs to danger, unforgettable impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "AND YOU TOOK DRUGS TO ESCAPE?",
+   "why_it_won": "Shocking visual metaphor makes drug consequences unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Heart-shaped trap with pills shows drugs worsen problems, not escape them."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for the dangers of drug use."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "AND YOU TOOK DRUGS TO ESCAPE?",
+   "why_it_won": "Strong visual metaphor highlighting the dangers of drug use."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a serious message."
+  }
+ }
+}

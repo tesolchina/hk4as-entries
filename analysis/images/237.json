@@ -1,0 +1,141 @@
+{
+ "id": "237",
+ "year": 1992,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Hakka Woman",
+ "md5": "bb0748aad70a02e262d52da73c8db994",
+ "px": 923,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/110.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:05:49",
+ "A": {
+  "px_w": 923,
+  "px_h": 2165,
+  "aspect": 0.426,
+  "white_share": 0.235,
+  "dark_share": 0.186,
+  "saturation": 0.282,
+  "edge_density": 0.038,
+  "text_area": 0.134,
+  "h_seams": 36,
+  "v_seams": 2,
+  "dominant": "#907B78"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 5,
+  "ocr_zh": 1,
+  "ocr_latin": 4,
+  "zh_share": 0.2,
+  "headline_h": 0.077,
+  "median_h": 0.0647,
+  "type_ratio": 1.19,
+  "text_coverage": 0.036,
+  "ocr_text": "STOP 停",
+  "blocks": [
+   {
+    "t": "停",
+    "h": 0.07703488421242,
+    "x": 0.1938775522453197,
+    "y": 0.0988372093133636,
+    "w": 0.20408163029394108
+   },
+   {
+    "t": "STOP",
+    "h": 0.05240181652572784,
+    "x": 0.11169426240108299,
+    "y": 0.20563048714640608,
+    "w": 0.38545501180541464
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "The genuine smile of the woman holding the stop sign creates a memorable and endearing image."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "STOP \n停",
+   "why_it_won": "Clever visual pun using a traditional hat to mimic a stop sign, creating a memorable and culturally relevant image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The woman's hat visually puns with the stop sign, creating a humorous and memorable image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Joyful elder redefines stop sign with cultural warmth"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Joyful elder reclaims stop sign, turning command into celebration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Joyful woman contrasts stop sign, blending culture and humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of humor and cultural context."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "A smile that stops you in your tracks",
+   "why_it_won": "Clever use of humor and cultural context."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures humor and cultural context in a unique way."
+  }
+ }
+}

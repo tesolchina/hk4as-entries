@@ -1,0 +1,142 @@
+{
+ "id": "3682",
+ "year": 2019,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy Hong Kong",
+ "advertiser": "KFC Hong Kong, Jardine Restaurant Group",
+ "title": "Expedition Volcano (BBC)",
+ "md5": "cc9ba740de688f89e8a8999579abf717",
+ "px": 2821,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/A-8-0058_1__Hot%20&%20Spicy%20(Season%202)_Expedition%20Volcano%20(BBC).jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:37:25",
+ "A": {
+  "px_w": 2821,
+  "px_h": 2000,
+  "aspect": 1.411,
+  "white_share": 0.004,
+  "dark_share": 0.498,
+  "saturation": 0.536,
+  "edge_density": 0.081,
+  "text_area": 0.295,
+  "h_seams": 7,
+  "v_seams": 1,
+  "dominant": "#6D3A23"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 12,
+  "ocr_zh": 0,
+  "ocr_latin": 11,
+  "zh_share": 0.0,
+  "headline_h": 0.0885,
+  "median_h": 0.0735,
+  "type_ratio": 1.2,
+  "text_coverage": 0.018,
+  "ocr_text": "HOT& KFC SPICY",
+  "blocks": [
+   {
+    "t": "SPICY",
+    "h": 0.08849287033081055,
+    "x": 0.8684413380585616,
+    "y": 0.03494807534534583,
+    "w": 0.1120982234314094
+   },
+   {
+    "t": "HOT&",
+    "h": 0.07349942779541019,
+    "x": 0.8752315219099472,
+    "y": 0.10672917921335034,
+    "w": 0.09769243420141971
+   },
+   {
+    "t": "KFC",
+    "h": 0.020663933753967356,
+    "x": 0.8328488378407338,
+    "y": 0.03483606631024461,
+    "w": 0.03633720835922971
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 172 (char 171)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Visually striking and memorable, it effectively communicates the product's key attribute with a clever visual metaphor."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of fried chicken as lava is brilliantly executed, making the \"Hot & Spicy\" message unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Whimsical exaggeration turns candy into sweet escape fantasy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Volcanic fried chicken visual pun delivers bold flavor message memorably."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Volcanic lava = fried chicken. Bold, funny, unforgettable visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of spicy chicken as a volcano."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Hot & Spicy",
+   "why_it_won": "Creative visual pun on spicy food."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of spicy food."
+  }
+ }
+}

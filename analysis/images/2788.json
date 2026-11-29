@@ -1,0 +1,211 @@
+{
+ "id": "2788",
+ "year": 2012,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Starcom MediaVest Group",
+ "advertiser": "Samsung Electronics",
+ "title": "Samsung Olympic Torch Relay",
+ "md5": "8efdf086b41a8dfd5f19bb763a6b1703",
+ "px": 3648,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/G-145-0380_2__Rign%203-pig%20004.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:18:38",
+ "A": {
+  "px_w": 3648,
+  "px_h": 2736,
+  "aspect": 1.333,
+  "white_share": 0.001,
+  "dark_share": 0.058,
+  "saturation": 0.212,
+  "edge_density": 0.039,
+  "text_area": 0.112,
+  "h_seams": 9,
+  "v_seams": 10,
+  "dominant": "#989488"
+ },
+ "B": {
+  "ocr_blocks": 26,
+  "ocr_chars": 127,
+  "ocr_zh": 9,
+  "ocr_latin": 62,
+  "zh_share": 0.127,
+  "headline_h": 0.0274,
+  "median_h": 0.0204,
+  "type_ratio": 1.34,
+  "text_coverage": 0.016,
+  "ocr_text": "ISAXWYA 五ONO+ 。。。。 ）... に HOnO+ 1100 100 IISAXY FONO+ 15AXYO KONC+ 1000 10000 1000 壓蘭算王 ISAY7M9 Isules 酸首漿委 （サフマク 0001 •01 ■SAXがめ I5AXVN2 KOnO+ ■SAXVNNO",
+  "blocks": [
+   {
+    "t": "五ONO+",
+    "h": 0.02743250305889644,
+    "x": 0.8727896945620212,
+    "y": 0.42694466732702574,
+    "w": 0.0466369285918119
+   },
+   {
+    "t": "10000",
+    "h": 0.026797651547437518,
+    "x": 0.5637028871734292,
+    "y": 0.6297113049367085,
+    "w": 0.03287890919467862
+   },
+   {
+    "t": "1000",
+    "h": 0.02506014896415132,
+    "x": 0.5659081782832537,
+    "y": 0.6484897062461352,
+    "w": 0.029621092896712442
+   },
+   {
+    "t": "■SAXがめ",
+    "h": 0.02494906821446119,
+    "x": 0.24740554797503023,
+    "y": 0.46505675124992485,
+    "w": 0.04311850196436834
+   },
+   {
+    "t": "HOnO+",
+    "h": 0.023255822254203196,
+    "x": 0.7718023258406579,
+    "y": 0.4302325541345263,
+    "w": 0.036337208329585535
+   },
+   {
+    "t": "FONO+",
+    "h": 0.023255822254203196,
+    "x": 0.6555232540563162,
+    "y": 0.5406976703845263,
+    "w": 0.036337212512367656
+   },
+   {
+    "t": "KOnO+",
+    "h": 0.023255822254203196,
+    "x": 0.15843023203012568,
+    "y": 0.4457364301035186,
+    "w": 0.04069767500224866
+   },
+   {
+    "t": "。。。。",
+    "h": 0.022685819899129656,
+    "x": 0.7777017775250001,
+    "y": 0.22927496501493405,
+    "w": 0.03772229897348511
+   },
+   {
+    "t": "0001",
+    "h": 0.022421208738583553,
+    "x": 0.4220845346935821,
+    "y": 0.6544870696924691,
+    "w": 0.02647046457257185
+   },
+   {
+    "t": "ISAY7M9",
+    "h": 0.02233642862554186,
+    "x": 0.4670311137231776,
+    "y": 0.4732584595300928,
+    "w": 0.03848023581923099
+   },
+   {
+    "t": "KONC+",
+    "h": 0.021317834742585084,
+    "x": 0.5247093007159964,
+    "y": 0.5794573617695342,
+    "w": 0.026162793761805525
+   },
+   {
+    "t": "に",
+    "h": 0.02131783195406378,
+    "x": 0.8255813941696243,
+    "y": 0.33139534776650814,
+    "w": 0.010174420841953191
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly transforms phones into Olympic torches, linking the product to a major event and aspirational themes."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly transforms phones into Olympic torches, creating an aspirational and engaging display."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The display cleverly uses phones as Olympic torches, creating an aspirational and engaging visual pun for the Samsung Galaxy SIII."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever torch-phone fusion celebrates tech and Olympic spirit"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun merging phone and torch; strong brand integration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever torch-phone fusion celebrates tech and Olympic spirit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of innovation and excitement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Ignite Your Passion with Galaxy S III",
+   "why_it_won": "Clever use of imagery to convey excitement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of technology and tradition."
+  }
+ }
+}

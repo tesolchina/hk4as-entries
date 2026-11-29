@@ -1,0 +1,183 @@
+{
+ "id": "190",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Government Info Services Dept.",
+ "title": "Vehicles Emission - Taxi/Lorry/Minibus",
+ "md5": "59ea4ebdcaf2b28c869c211426cce21a",
+ "px": 1529,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/060.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:02:46",
+ "A": {
+  "px_w": 1529,
+  "px_h": 1931,
+  "aspect": 0.792,
+  "white_share": 0.539,
+  "dark_share": 0.265,
+  "saturation": 0.215,
+  "edge_density": 0.035,
+  "text_area": 0.131,
+  "h_seams": 34,
+  "v_seams": 20,
+  "dominant": "#A49A99"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 124,
+  "ocr_zh": 110,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.1572,
+  "median_h": 0.0148,
+  "type_ratio": 10.62,
+  "text_coverage": 0.124,
+  "ocr_text": "開我車事？ 油渣車噴黑煙、唔止關車事、更加關你事！ 黑煙是由於油渣未能完全燃燒所致，不僅危害人體 健康，而且破壞環境。因此，你身爲司機或車主， 便應密切檢查車輛，注意定期維修，駕駛時用適當 波檔行車，使車輛保持最佳狀態，防止黑煙，減少 空氣汚染 制止黑煙車主有責",
+  "blocks": [
+   {
+    "t": "開我車事？",
+    "h": 0.1571627883911132,
+    "x": 0.08623852498941133,
+    "y": 0.5565000033730376,
+    "w": 0.5082568929652975
+   },
+   {
+    "t": "制止黑煙車主有責",
+    "h": 0.019726724624633762,
+    "x": 0.08614899629576409,
+    "y": 0.3715620545623983,
+    "w": 0.46622386123194837
+   },
+   {
+    "t": "黑煙是由於油渣未能完全燃燒所致，不僅危害人體",
+    "h": 0.015000000000000013,
+    "x": 0.08623852582146282,
+    "y": 0.5084999997703276,
+    "w": 0.4678899206296362
+   },
+   {
+    "t": "空氣汚染",
+    "h": 0.014912874221801764,
+    "x": 0.08618612955467099,
+    "y": 0.41696216755931625,
+    "w": 0.08267361226707996
+   },
+   {
+    "t": "便應密切檢查車輛，注意定期維修，駕駛時用適當",
+    "h": 0.014697674274444572,
+    "x": 0.08623852885462895,
+    "y": 0.4635000000514362,
+    "w": 0.4660550512448706
+   },
+   {
+    "t": "波檔行車，使車輛保持最佳狀態，防止黑煙，減少",
+    "h": 0.014593023300170871,
+    "x": 0.08623852930787038,
+    "y": 0.4404069768590936,
+    "w": 0.46605505124487057
+   },
+   {
+    "t": "健康，而且破壞環境。因此，你身爲司機或車主，",
+    "h": 0.014581395149230847,
+    "x": 0.08623853078067906,
+    "y": 0.4869186049437413,
+    "w": 0.46238531247533937
+   },
+   {
+    "t": "油渣車噴黑煙、唔止關車事、更加關你事！",
+    "h": 0.014569766998290934,
+    "x": 0.08623853592664267,
+    "y": 0.5334302328143807,
+    "w": 0.39999998458708175
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for pollution's impact, with clear, urgent messaging."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "關我車事?",
+   "why_it_won": "The visual metaphor of a car exhaust as a gun effectively conveys the danger of pollution, creating an urgent and impactful message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the car exhaust forming the question mark is clever and immediately grabs attention."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun links car exhaust to public health crisis."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "關我車事？",
+   "why_it_won": "Visual pun + bold type shocks into environmental responsibility."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Glitch art aesthetic, bold color contrast, digital decay theme."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for environmental awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "關我車事?",
+   "why_it_won": "Strong visual impact highlighting environmental issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about vehicle emissions creatively."
+  }
+ }
+}

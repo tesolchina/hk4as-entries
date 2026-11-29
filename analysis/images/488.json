@@ -1,0 +1,141 @@
+{
+ "id": "488",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Hong Kong Language Learning Centre ",
+ "title": "Tongue In Cheek",
+ "md5": "2b8b2fdff0fed2f4951d6abba077a9f6",
+ "px": 1122,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/030b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:21:55",
+ "A": {
+  "px_w": 1122,
+  "px_h": 1542,
+  "aspect": 0.728,
+  "white_share": 0.052,
+  "dark_share": 0.5,
+  "saturation": 0.314,
+  "edge_density": 0.035,
+  "text_area": 0.121,
+  "h_seams": 38,
+  "v_seams": 20,
+  "dominant": "#58494A"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 34,
+  "ocr_zh": 0,
+  "ocr_latin": 33,
+  "zh_share": 0.0,
+  "headline_h": 0.052,
+  "median_h": 0.0466,
+  "type_ratio": 1.12,
+  "text_coverage": 0.063,
+  "ocr_text": "SHE WANTS TO PUT HER TONGUE IN YOUR MOUTH.",
+  "blocks": [
+   {
+    "t": "IN YOUR MOUTH.",
+    "h": 0.05197466087341307,
+    "x": 0.26042441090668556,
+    "y": 0.05469905875691372,
+    "w": 0.4854257185380537
+   },
+   {
+    "t": "SHE WANTS TO PUT HER TONGUE",
+    "h": 0.04122295570373535,
+    "x": 0.037667601481959,
+    "y": 0.11399393788981593,
+    "w": 0.9246807727184925
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a provocative headline with an innocent image to create a memorable and humorous impact."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "SHE WANTS TO PUT HER TONGUE IN YOUR MOUTH.",
+   "why_it_won": "The provocative headline creates a strong, memorable, and humorous contrast with the demure image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The provocative text juxtaposed with the woman's innocent smile creates a strong, memorable, and unsettling irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Provocative visual pun with bold text, high contrast, and direct gaze."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "SHE WANTS TO PUT HER TONGUE IN YOUR MOUTH.",
+   "why_it_won": "Bold visual pun + ironic text creates unforgettable, provocative impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking text + innocent gaze creates unforgettable irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Bold and provocative messaging captured attention."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "SHE WANTS TO PUT HER TONGUE IN YOUR MOUTH.",
+   "why_it_won": "Bold and provocative use of imagery and text."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provocative and humorous visual pun."
+  }
+ }
+}

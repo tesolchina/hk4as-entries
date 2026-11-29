@@ -1,0 +1,176 @@
+{
+ "id": "3504",
+ "year": 2011,
+ "group": "Media / Integrated",
+ "medal": "Silver",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Coca Cola China ",
+ "title": "Coca-Cola Teens Recruitment Campaign",
+ "md5": "cdbccc9687f7634b093f2d87ebc15a99",
+ "px": 2231,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2011/086.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:14:34",
+ "A": {
+  "px_w": 2231,
+  "px_h": 1723,
+  "aspect": 1.295,
+  "white_share": 0.151,
+  "dark_share": 0.298,
+  "saturation": 0.19,
+  "edge_density": 0.076,
+  "text_area": 0.297,
+  "h_seams": 7,
+  "v_seams": 0,
+  "dominant": "#898072"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 40,
+  "ocr_zh": 0,
+  "ocr_latin": 40,
+  "zh_share": 0.0,
+  "headline_h": 0.0769,
+  "median_h": 0.0623,
+  "type_ratio": 1.24,
+  "text_coverage": 0.047,
+  "ocr_text": "FLASH MOB EVENT TV MOBILE Coe Golr CHOK Woodwind",
+  "blocks": [
+   {
+    "t": "CHOK",
+    "h": 0.076919316692308,
+    "x": 0.6431100060531711,
+    "y": 0.7002792298050955,
+    "w": 0.14110509127271642
+   },
+   {
+    "t": "MOBILE",
+    "h": 0.07629304695571926,
+    "x": 0.3492549065732729,
+    "y": 0.7008303498456125,
+    "w": 0.1499970001986377
+   },
+   {
+    "t": "Coe Golr",
+    "h": 0.06919951118062095,
+    "x": 0.6386627952467139,
+    "y": 0.814272427025553,
+    "w": 0.072093020203293
+   },
+   {
+    "t": "TV",
+    "h": 0.06227866568864082,
+    "x": 0.223837209398014,
+    "y": 0.7140371239516393,
+    "w": 0.05959302293784302
+   },
+   {
+    "t": "EVENT",
+    "h": 0.04541555302878819,
+    "x": 0.04936857490445771,
+    "y": 0.6953373374996751,
+    "w": 0.08149540808893019
+   },
+   {
+    "t": "FLASH MOB",
+    "h": 0.04466078508204496,
+    "x": 0.021672139633600433,
+    "y": 0.7417673518776573,
+    "w": 0.13979525549010136
+   },
+   {
+    "t": "Woodwind",
+    "h": 0.04376104757570054,
+    "x": 0.050548662854498244,
+    "y": 0.2516157171425183,
+    "w": 0.14890267430240536
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively showcases a multi-platform campaign for Coca-Cola, highlighting engagement across events, TV, and mobile."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "FLASH MOB EVENT TV MOBILE",
+   "why_it_won": "Effectively showcases a multi-platform campaign with clear visual examples of each component."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The board effectively documents a multi-platform campaign, showcasing engagement across various media and real-world events."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends digital and physical with sand bottle illusion"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever sand bottle visual pun bridges digital and physical worlds."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever sand bottle illusion ties digital and physical Coca-Cola experiences."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of visual puns to engage audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Coca-Cola Interactive Experience",
+   "why_it_won": "Innovative use of mobile engagement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of modern communication."
+  }
+ }
+}

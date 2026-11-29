@@ -1,0 +1,190 @@
+{
+ "id": "720",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "DMB&B",
+ "advertiser": "Orbis",
+ "title": "Kettle/ Snake/ Razor",
+ "md5": "f97510e508d50bbd567787082234d4e8",
+ "px": 429,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/056.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:39:12",
+ "A": {
+  "px_w": 429,
+  "px_h": 588,
+  "aspect": 0.73,
+  "white_share": 0.084,
+  "dark_share": 0.249,
+  "saturation": 0.187,
+  "edge_density": 0.058,
+  "text_area": 0.199,
+  "h_seams": 14,
+  "v_seams": 5,
+  "dominant": "#5B6556"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 48,
+  "ocr_zh": 18,
+  "ocr_latin": 8,
+  "zh_share": 0.692,
+  "headline_h": 0.0826,
+  "median_h": 0.0162,
+  "type_ratio": 5.11,
+  "text_coverage": 0.058,
+  "ocr_text": "他 捧起時， 以為是 一碗飯。 WGX り一ロ・※すにえA4ち・さめ 新款各身：1836836 貝以系 ORES",
+  "blocks": [
+   {
+    "t": "捧起時，",
+    "h": 0.08260830688476561,
+    "x": 0.41419191673220457,
+    "y": 0.7298850673874001,
+    "w": 0.23510999287644474
+   },
+   {
+    "t": "一碗飯。",
+    "h": 0.058330959320068376,
+    "x": 0.4335663245899781,
+    "y": 0.640389399757359,
+    "w": 0.24713473385327478
+   },
+   {
+    "t": "以為是",
+    "h": 0.05449999999999999,
+    "x": 0.40571429047426866,
+    "y": 0.6915000000967262,
+    "w": 0.21142856127595244
+   },
+   {
+    "t": "他",
+    "h": 0.04651162719726565,
+    "x": 0.4203187240631372,
+    "y": 0.8023255819616208,
+    "w": 0.06972111741157427
+   },
+   {
+    "t": "新款各身：1836836",
+    "h": 0.016174418926239054,
+    "x": 0.6494023923806873,
+    "y": 0.05649999956350504,
+    "w": 0.23705178874812716
+   },
+   {
+    "t": "り一ロ・※すにえA4ち・さめ",
+    "h": 0.014534883499145557,
+    "x": 0.6235059740590274,
+    "y": 0.07848837221737393,
+    "w": 0.26294821125187295
+   },
+   {
+    "t": "WGX",
+    "h": 0.013220930099487327,
+    "x": 0.3346613553922001,
+    "y": 0.05800000007687245,
+    "w": 0.06374501790085879
+   },
+   {
+    "t": "貝以系",
+    "h": 0.013220930099487327,
+    "x": 0.9223107574081418,
+    "y": 0.053779069898391096,
+    "w": 0.0438247001334412
+   },
+   {
+    "t": "ORES",
+    "h": 0.011732558250427183,
+    "x": 0.9223107558835991,
+    "y": 0.04349999982807917,
+    "w": 0.045816735045550616
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor and poignant copy effectively convey the desperation of blindness, urging immediate action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "He picked it up, thinking it was a bowl of rice.",
+   "why_it_won": "Powerful visual metaphor for blindness, effectively conveying the danger and confusion faced by visually impaired individuals."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of steam resembling rice highlights the desperation of the visually impaired, making a powerful emotional appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual pun on blindness and daily struggle, emotionally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "他捧起時，以為是一碗飯。",
+   "why_it_won": "Visual pun on steam as food, evokes empathy and social awareness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual pun on blindness and daily struggle, evokes empathy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Strong visual metaphor for nourishment."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "他捨不得時，以為是一碗飯。",
+   "why_it_won": "Strong visual metaphor for sacrifice."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Evokes emotion through simplicity and contrast."
+  }
+ }
+}

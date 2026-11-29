@@ -1,0 +1,176 @@
+{
+ "id": "3810",
+ "year": 2021,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Chupa Chups (Snacks to Home Limited)",
+ "title": "Joy Sticks: Racing Car",
+ "md5": "153da60b567b57b4da4031b1d2f4a4e1",
+ "px": 4797,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/A-2-0083_1__Joy%20Stick%20-%20Racing%20Car.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:41:12",
+ "A": {
+  "px_w": 4797,
+  "px_h": 3392,
+  "aspect": 1.414,
+  "white_share": 0.003,
+  "dark_share": 0.103,
+  "saturation": 0.443,
+  "edge_density": 0.094,
+  "text_area": 0.287,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#67688C"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 36,
+  "ocr_zh": 2,
+  "ocr_latin": 19,
+  "zh_share": 0.095,
+  "headline_h": 0.0589,
+  "median_h": 0.0449,
+  "type_ratio": 1.31,
+  "text_coverage": 0.026,
+  "ocr_text": "Joy 嗯2 0:22.82一0.2ヨ1 Chupa Chiips 6® Stick",
+  "blocks": [
+   {
+    "t": "Joy",
+    "h": 0.058906030855539915,
+    "x": 0.3541666655228775,
+    "y": 0.49999999979073206,
+    "w": 0.07083333484710208
+   },
+   {
+    "t": "嗯2",
+    "h": 0.05154277699859744,
+    "x": 0.20348837224922256,
+    "y": 0.4393408125207515,
+    "w": 0.07267441825261195
+   },
+   {
+    "t": "Chiips",
+    "h": 0.04669550592066696,
+    "x": 0.8811667135144005,
+    "y": 0.8498277546475622,
+    "w": 0.0813122628227112
+   },
+   {
+    "t": "Stick",
+    "h": 0.044911260190217406,
+    "x": 0.5812397148918047,
+    "y": 0.5153273172677005,
+    "w": 0.07906800981551876
+   },
+   {
+    "t": "Chupa",
+    "h": 0.03800362189722262,
+    "x": 0.8846312686783718,
+    "y": 0.8919977900244925,
+    "w": 0.07805237694392131
+   },
+   {
+    "t": "0:22.82一0.2ヨ1",
+    "h": 0.035063113604488105,
+    "x": 0.5959302314244203,
+    "y": 0.8993688644340712,
+    "w": 0.18895349048432852
+   },
+   {
+    "t": "6®",
+    "h": 0.030930417450079517,
+    "x": 0.9069767446091311,
+    "y": 0.8316221770728474,
+    "w": 0.030523254757835794
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly transforms a lollipop into a joystick, linking the joy of gaming with the product in a dynamic visual."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Joy Stick",
+   "why_it_won": "Clever visual pun combining a lollipop with a racing game shifter, creating an engaging and memorable image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever visual pun combining a lollipop with a car's gear stick, creating a \"joystick\" for a fun, engaging ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Joy Stick lollipop merges gaming and driving for playful brand twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Joy Stick",
+   "why_it_won": "Clever visual pun merges gaming, driving, and candy into one aspirational thrill."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun merges candy with gaming, sparking joy and nostalgia."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever play on words and visuals engages the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Joy Stick",
+   "why_it_won": "Clever visual pun engages and entertains."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever play on words with visual elements."
+  }
+ }
+}

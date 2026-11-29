@@ -1,0 +1,134 @@
+{
+ "id": "1792",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Gold",
+ "agency": "TBWA\\Tequila Hong Kong",
+ "advertiser": "THE DISRUPTION CONSULTANCY",
+ "title": "OUR WORLD",
+ "md5": "27ec7fbf35d5327c1c498f49c55035f2",
+ "px": 583,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/362.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:58:38",
+ "A": {
+  "px_w": 583,
+  "px_h": 414,
+  "aspect": 1.408,
+  "white_share": 0.438,
+  "dark_share": 0.0,
+  "saturation": 0.121,
+  "edge_density": 0.027,
+  "text_area": 0.08,
+  "h_seams": 11,
+  "v_seams": 18,
+  "dominant": "#E3D9CA"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 4,
+  "ocr_zh": 0,
+  "ocr_latin": 4,
+  "zh_share": 0.0,
+  "headline_h": 0.0206,
+  "median_h": 0.0206,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "OFGF",
+  "blocks": [
+   {
+    "t": "OFGF",
+    "h": 0.02057374900495501,
+    "x": 0.18895349021654706,
+    "y": 0.834355828498149,
+    "w": 0.07558139038085937
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses architectural illustrations to represent different aspects of an agency's services and clients."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHAT WE DO",
+   "why_it_won": "Cleverly uses isometric illustrations to represent complex business functions in an engaging, clear way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses architectural elements to represent business functions, creating a unique and engaging visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever mechanical metaphors for business services, clean execution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever object metaphors convey complex services with minimalist precision."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean, systematic layout conveys complex industrial processes with clarity and order."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of company services."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "What We Do",
+   "why_it_won": "Effective visual representation of services offered."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of information."
+  }
+ }
+}

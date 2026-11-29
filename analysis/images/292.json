@@ -1,0 +1,155 @@
+{
+ "id": "292",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Man On Toshiba",
+ "title": "Incomplete Character",
+ "md5": "f011e3cd5e73eabd5939172919f582e5",
+ "px": 669,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/106.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:09:50",
+ "A": {
+  "px_w": 669,
+  "px_h": 1012,
+  "aspect": 0.661,
+  "white_share": 0.685,
+  "dark_share": 0.001,
+  "saturation": 0.091,
+  "edge_density": 0.037,
+  "text_area": 0.093,
+  "h_seams": 17,
+  "v_seams": 23,
+  "dominant": "#EBD9E9"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 28,
+  "ocr_zh": 17,
+  "ocr_latin": 9,
+  "zh_share": 0.654,
+  "headline_h": 0.0135,
+  "median_h": 0.0116,
+  "type_ratio": 1.16,
+  "text_coverage": 0.005,
+  "ocr_text": "万頭芝冷鑽胸學 雞軽會腄眠系足 四 n動 行れ TOSHIBAN：",
+  "blocks": [
+   {
+    "t": "雞軽會腄眠系足",
+    "h": 0.013500000000000068,
+    "x": 0.8043956061702036,
+    "y": 0.8995000000148652,
+    "w": 0.12307691934790443
+   },
+   {
+    "t": "万頭芝冷鑽胸學",
+    "h": 0.013127906799316413,
+    "x": 0.802197803950348,
+    "y": 0.9258720931353999,
+    "w": 0.12307691934790443
+   },
+   {
+    "t": "TOSHIBAN：",
+    "h": 0.011627906799316357,
+    "x": 0.7890109903348348,
+    "y": 0.06395348847157345,
+    "w": 0.13626373337184428
+   },
+   {
+    "t": "四 n動",
+    "h": 0.010174418449401812,
+    "x": 0.8197802193882234,
+    "y": 0.7500000001793689,
+    "w": 0.043956043860915894
+   },
+   {
+    "t": "行れ",
+    "h": 0.007500000000000062,
+    "x": 0.7956043955743117,
+    "y": 0.2310000000509661,
+    "w": 0.019780219593134585
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of negative space to form a character, creating a strong visual impact and brand association."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "冇東芝冷氣胸屋 難怪會睡眠不足",
+   "why_it_won": "Clever use of negative space to form Chinese characters, creating a strong visual pun with the headline."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The bold, abstract typography creates a strong visual impact, making the ad memorable and distinct."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typography as visual pun wins for conceptual clarity and impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "方泰芝冷氣機屋 這樣會睡眠不足",
+   "why_it_won": "Bold typographic form commands attention; text and image fuse as one."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typography dominates, merging form and function seamlessly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of typography and color."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of typography and color."
+  }
+ }
+}

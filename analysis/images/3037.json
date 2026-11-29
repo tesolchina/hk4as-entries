@@ -1,0 +1,148 @@
+{
+ "id": "3037",
+ "year": 2010,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Zhe Jiang Supor Co. Ltd.",
+ "title": "Fish",
+ "md5": "e2870c5f02c850b432e30623897e42cd",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/A-4-0295_1__Supor%20Fish.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:11:22",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2615,
+  "aspect": 1.3,
+  "white_share": 0.011,
+  "dark_share": 0.706,
+  "saturation": 0.189,
+  "edge_density": 0.132,
+  "text_area": 0.329,
+  "h_seams": 7,
+  "v_seams": 8,
+  "dominant": "#292D2E"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 40,
+  "ocr_zh": 0,
+  "ocr_latin": 37,
+  "zh_share": 0.0,
+  "headline_h": 0.0415,
+  "median_h": 0.0172,
+  "type_ratio": 2.41,
+  "text_coverage": 0.011,
+  "ocr_text": "DON'T LET YOUR FOOD STICK. NON-STICK PANS SUPOR",
+  "blocks": [
+   {
+    "t": "SUPOR",
+    "h": 0.04150943289473885,
+    "x": 0.8386627924360233,
+    "y": 0.03962264227380463,
+    "w": 0.13081394868738505
+   },
+   {
+    "t": "DON'T LET YOUR FOOD STICK.",
+    "h": 0.017201834862385246,
+    "x": 0.5523255804870281,
+    "y": 0.2866972479511247,
+    "w": 0.17732558306525736
+   },
+   {
+    "t": "NON-STICK PANS",
+    "h": 0.017201834862385246,
+    "x": 0.7020348817777973,
+    "y": 0.04510703384094572,
+    "w": 0.11773256189682912
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using nails to represent sticking food, effectively communicating the product benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "DON'T LET YOUR FOOD STICK.",
+   "why_it_won": "Clever visual pun using nails to represent a fish sticking, effectively communicating the product benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a fish made of nails in a pan cleverly illustrates the problem of food sticking, highlighting the product's benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Nails as fish visually scream non-stick without words."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "DON'T LET YOUR FOOD STICK.",
+   "why_it_won": "Visual pun powerfully demonstrates non-stick feature with nails as fish."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Nails as fish show non-stick pan’s power visually and cleverly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of visual pun to convey product benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "DON'T LET YOUR FOOD STICK.",
+   "why_it_won": "Clever use of visual pun to convey product benefit."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of materials to convey a message."
+  }
+ }
+}

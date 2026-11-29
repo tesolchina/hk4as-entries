@@ -1,0 +1,155 @@
+{
+ "id": "1969",
+ "year": 2009,
+ "group": "Design & Craft",
+ "medal": "Best",
+ "agency": "DRAFTFCB",
+ "advertiser": "Chinese Medicines (HK) Co Ltd",
+ "title": "Old Inside (Walking Stick)",
+ "md5": "2596be7fe4418f9d0f9f4d389d181dae",
+ "px": 1458,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/198.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:59:03",
+ "A": {
+  "px_w": 1458,
+  "px_h": 1668,
+  "aspect": 0.874,
+  "white_share": 0.627,
+  "dark_share": 0.007,
+  "saturation": 0.141,
+  "edge_density": 0.031,
+  "text_area": 0.127,
+  "h_seams": 26,
+  "v_seams": 5,
+  "dominant": "#E3D3CC"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 59,
+  "ocr_zh": 3,
+  "ocr_latin": 52,
+  "zh_share": 0.055,
+  "headline_h": 0.0536,
+  "median_h": 0.0211,
+  "type_ratio": 2.53,
+  "text_coverage": 0.021,
+  "ocr_text": "癌，您活 - DM box design A DM puzzie design Forming new Chinese words “live”",
+  "blocks": [
+   {
+    "t": "癌，您活",
+    "h": 0.05355545806884765,
+    "x": 0.6515232696504379,
+    "y": 0.8372751594291217,
+    "w": 0.13551616886933282
+   },
+   {
+    "t": "A DM puzzie design",
+    "h": 0.021193090438842765,
+    "x": 0.5329392122154588,
+    "y": 0.6452199975347539,
+    "w": 0.18821002253133046
+   },
+   {
+    "t": "Forming new Chinese words “live”",
+    "h": 0.021065746307373123,
+    "x": 0.08962537790198327,
+    "y": 0.035912873848153226,
+    "w": 0.3125092879585598
+   },
+   {
+    "t": "- DM box design",
+    "h": 0.017441860198974535,
+    "x": 0.06976744323112014,
+    "y": 0.6482558140993842,
+    "w": 0.16112956520621782
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative use of a puzzle to form Chinese characters, demonstrating creativity and engagement with the product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clearly demonstrates the product's design and its interactive, educational purpose."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The image clearly shows the product and its use, demonstrating its innovative design and cultural relevance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever tactile wordplay using blocks to form Chinese characters."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever tactile puzzle reassembles Chinese characters to symbolize life’s reconstruction."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Striking vascular form merges body and nature, evoking fragility and connection."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative design encourages learning through play."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Forming new Chinese words 'live'",
+   "why_it_won": "Innovative design encourages engagement with language."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of language learning through play."
+  }
+ }
+}

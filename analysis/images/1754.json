@@ -1,0 +1,155 @@
+{
+ "id": "1754",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Gold",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Nike ",
+ "title": "Product as hero",
+ "md5": "91728005cdad6d4503b2fc30a8b7e50c",
+ "px": 596,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/304.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:55:10",
+ "A": {
+  "px_w": 596,
+  "px_h": 415,
+  "aspect": 1.436,
+  "white_share": 0.007,
+  "dark_share": 0.0,
+  "saturation": 0.142,
+  "edge_density": 0.031,
+  "text_area": 0.078,
+  "h_seams": 9,
+  "v_seams": 26,
+  "dominant": "#9F9990"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 19,
+  "ocr_zh": 0,
+  "ocr_latin": 19,
+  "zh_share": 0.0,
+  "headline_h": 0.0306,
+  "median_h": 0.0242,
+  "type_ratio": 1.26,
+  "text_coverage": 0.005,
+  "ocr_text": "TOP CORNE IS NEX LAEVES",
+  "blocks": [
+   {
+    "t": "LAEVES",
+    "h": 0.03055790786085444,
+    "x": 0.9076070208005995,
+    "y": 0.5993403673105733,
+    "w": 0.049727306365966895
+   },
+   {
+    "t": "TOP",
+    "h": 0.02532364993259817,
+    "x": 0.9084302322128083,
+    "y": 0.6722338210193606,
+    "w": 0.033430233001709
+   },
+   {
+    "t": "CORNE",
+    "h": 0.02314448151095161,
+    "x": 0.9069767449772553,
+    "y": 0.6492693112808521,
+    "w": 0.05377906799316401
+   },
+   {
+    "t": "IS NEX",
+    "h": 0.02312048481798723,
+    "x": 0.9113372090939849,
+    "y": 0.6263048018813592,
+    "w": 0.045058139801025354
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of AR to engage consumers with product, creating an interactive and memorable brand experience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "TOP CORNER IS NEXT LEVEL",
+   "why_it_won": "Innovative use of AR to engage consumers and showcase product in a dynamic way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of AR to engage consumers and showcase products in a dynamic, interactive way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Smart visual pun linking phone, sneaker, and 90° angle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Smart visual pun merges digital and physical Nike branding seamlessly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends tech, sport, and street art to celebrate performance"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of augmented reality in advertising."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "TOP CORNER IS NEXT LEVEL",
+   "why_it_won": "Innovative use of augmented reality in advertising."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of augmented reality in advertising."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "194",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Lintas Hong Kong ",
+ "advertiser": "Pearl & Dean/MTR",
+ "title": "Baby",
+ "md5": "5772e48ff7408f00a1b4db336be98955",
+ "px": 1288,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/066.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:03:07",
+ "A": {
+  "px_w": 1288,
+  "px_h": 1873,
+  "aspect": 0.688,
+  "white_share": 0.207,
+  "dark_share": 0.216,
+  "saturation": 0.345,
+  "edge_density": 0.026,
+  "text_area": 0.113,
+  "h_seams": 49,
+  "v_seams": 13,
+  "dominant": "#8F7369"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 34,
+  "ocr_zh": 32,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0804,
+  "median_h": 0.0744,
+  "type_ratio": 1.08,
+  "text_coverage": 0.12,
+  "ocr_text": "放過下一代 放棄濫用膠袋 膠袋破壞大自然循環不息的規律，禍害延及下一代！",
+  "blocks": [
+   {
+    "t": "放過下一代",
+    "h": 0.08038771057128902,
+    "x": 0.2229098433090207,
+    "y": 0.6980725963732836,
+    "w": 0.6048286349274392
+   },
+   {
+    "t": "放棄濫用膠袋",
+    "h": 0.07435073089599609,
+    "x": 0.15959186668315614,
+    "y": 0.613624621379117,
+    "w": 0.7249290998591933
+   },
+   {
+    "t": "膠袋破壞大自然循環不息的規律，禍害延及下一代！",
+    "h": 0.02367103767395018,
+    "x": 0.16025895896537004,
+    "y": 0.03597054162778002,
+    "w": 0.7195778780205306
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor of a baby suffocating in a plastic bag, combined with urgent text, creates a strong emotional impact."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "放過下一代 放棄濫用膠袋",
+   "why_it_won": "Powerful visual metaphor of a baby in a plastic bag effectively conveys the urgent message about plastic pollution's impact on future generations."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The image powerfully conveys the danger of plastic bags by showing a baby trapped inside, creating an urgent call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for environmental harm to future generations."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "放過下一代 放棄濫用膠袋",
+   "why_it_won": "Powerful visual metaphor links plastic bag to suffocating future generations."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor warns of plastic’s generational harm."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun addressing environmental issues."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "放過下一代",
+   "why_it_won": "Strong visual metaphor for environmental awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights environmental issues with a striking visual metaphor."
+  }
+ }
+}

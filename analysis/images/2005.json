@@ -1,0 +1,148 @@
+{
+ "id": "2005",
+ "year": 2009,
+ "group": "Media / Integrated",
+ "medal": "Gold",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Jet Li One Foundation",
+ "title": "One Walk",
+ "md5": "7dc4e6206dbaea26bc77c978b244a3d1",
+ "px": 1415,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/162.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:02:44",
+ "A": {
+  "px_w": 1415,
+  "px_h": 2666,
+  "aspect": 0.531,
+  "white_share": 0.35,
+  "dark_share": 0.155,
+  "saturation": 0.192,
+  "edge_density": 0.08,
+  "text_area": 0.277,
+  "h_seams": 20,
+  "v_seams": 3,
+  "dominant": "#AAB0B3"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 13,
+  "ocr_zh": 5,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0291,
+  "median_h": 0.0142,
+  "type_ratio": 2.05,
+  "text_coverage": 0.003,
+  "ocr_text": "淘宝网 中33533.00 上",
+  "blocks": [
+   {
+    "t": "上",
+    "h": 0.029069767441860406,
+    "x": 0.14480874245590977,
+    "y": 0.10029069783591738,
+    "w": 0.05737705015193273
+   },
+   {
+    "t": "淘宝网",
+    "h": 0.014172755053234676,
+    "x": 0.5461354319329577,
+    "y": 0.3595708624935996,
+    "w": 0.07732585863878494
+   },
+   {
+    "t": "中33533.00",
+    "h": 0.0075018754688672695,
+    "x": 0.7404371584810038,
+    "y": 0.34433608404119254,
+    "w": 0.06010928935250326
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The dominant panel is a documentary photograph of people, likely part of a case study."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "The board showcases a digital campaign with various online elements, demonstrating a comprehensive and interactive approach."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "It documents a presentation, likely about a digital project, showcasing various screens and participants."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic human moments elevate e-commerce storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Human-scale data visualization made relatable through real user stories."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic human moments captured in digital interface context."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging visuals that connect with the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "headline_on_board": "Revenue Generated $0 Media Campaign",
+   "why_it_won": "Clever use of irony to highlight campaign's effectiveness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of digital media and design."
+  }
+ }
+}

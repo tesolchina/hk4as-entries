@@ -1,0 +1,169 @@
+{
+ "id": "2915",
+ "year": 2007,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "JWT Shanghai ",
+ "advertiser": "GreenPeace",
+ "title": "Underground",
+ "md5": "7dc1f1377c1623904f3966a17c5b0a80",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/E-29-0359_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:46:32",
+ "A": {
+  "px_w": 3400,
+  "px_h": 1992,
+  "aspect": 1.707,
+  "white_share": 0.132,
+  "dark_share": 0.13,
+  "saturation": 0.169,
+  "edge_density": 0.136,
+  "text_area": 0.478,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#989284"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 326,
+  "ocr_zh": 27,
+  "ocr_latin": 282,
+  "zh_share": 0.087,
+  "headline_h": 0.0374,
+  "median_h": 0.02,
+  "type_ratio": 1.87,
+  "text_coverage": 0.045,
+  "ocr_text": "把使小月降解 看不见，就代表已不存在？ 清拒绝使用不可降解制品！ GREENTEACE Creative Background: Maximizing the underground location of the subway station this poster sits in, by use of carved tree, real dirt, and styrofoam boxes we try to show the environmental damages caused by non-biodegradable products. Headline:What you can't see doesn't mean it's not there. Please don't use non-biodegradable products.",
+  "blocks": [
+   {
+    "t": "清拒绝使用不可降解制品！",
+    "h": 0.03735562979456897,
+    "x": 0.8019914307977573,
+    "y": 0.1242207685006923,
+    "w": 0.15925885368795956
+   },
+   {
+    "t": "看不见，就代表已不存在？",
+    "h": 0.025100401606425682,
+    "x": 0.8023255777749174,
+    "y": 0.15863453823277085,
+    "w": 0.15988372802734374
+   },
+   {
+    "t": "Creative Background: Maximizing the underground location of the subway station this poster sits in, by use of carved tree, real dirt, and styrofoam boxes we try to show the environmental damages",
+    "h": 0.02008032128514059,
+    "x": 0.01017445458196174,
+    "y": 0.03463855398224536,
+    "w": 0.9796510943244485
+   },
+   {
+    "t": "caused by non-biodegradable products. Headline:What you can't see doesn't mean it's not there. Please don't use non-biodegradable products.",
+    "h": 0.01985111581273824,
+    "x": 0.008720916795770577,
+    "y": 0.01240694829946809,
+    "w": 0.7122093290441176
+   },
+   {
+    "t": "GREENTEACE",
+    "h": 0.018883482998154788,
+    "x": 0.9241286142319001,
+    "y": 0.10622693211357681,
+    "w": 0.04702290703268608
+   },
+   {
+    "t": "把使小月降解",
+    "h": 0.005098557855230723,
+    "x": 0.5813953485036116,
+    "y": 0.528535980261734,
+    "w": 0.03197674470789302
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Effective use of environment to create a visceral, impactful message about hidden environmental damage."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "What you can't see doesn't mean it's not there.",
+   "why_it_won": "Visually impactful installation effectively communicates hidden environmental damage, prompting immediate action against non-biodegradable products."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The installation effectively uses the subway environment to highlight hidden environmental damage from non-biodegradable waste."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Tactile waste sculpture shocks viewers into eco-awareness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "看不见，就代表它不存在？请拒绝使用不可降解制品！",
+   "why_it_won": "Powerful 3D waste sculpture in subway forces public to confront hidden pollution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful 3D waste sculpture shocks viewers into eco-awareness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of space to highlight environmental issues."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "What you can't see doesn't mean it's not there.",
+   "why_it_won": "Innovative use of materials to convey environmental message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of environmental issues."
+  }
+ }
+}

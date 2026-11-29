@@ -1,0 +1,155 @@
+{
+ "id": "1072",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson-Bridge Advertising Co Ltd ",
+ "advertiser": "Nike China ",
+ "title": "I 'Dream'---Banana Kick",
+ "md5": "a3049a579efa2bd54f7b22d9ec45deaa",
+ "px": 916,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/092.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:03:51",
+ "A": {
+  "px_w": 916,
+  "px_h": 1375,
+  "aspect": 0.666,
+  "white_share": 0.439,
+  "dark_share": 0.182,
+  "saturation": 0.18,
+  "edge_density": 0.069,
+  "text_area": 0.276,
+  "h_seams": 20,
+  "v_seams": 1,
+  "dominant": "#A6ACA0"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 6,
+  "ocr_zh": 3,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0565,
+  "median_h": 0.016,
+  "type_ratio": 3.53,
+  "text_coverage": 0.012,
+  "ocr_text": "2 3 我幾想 6",
+  "blocks": [
+   {
+    "t": "我幾想",
+    "h": 0.05649209213256834,
+    "x": 0.721092480374415,
+    "y": 0.04224039909146993,
+    "w": 0.18588150299347206
+   },
+   {
+    "t": "6",
+    "h": 0.017441860198974646,
+    "x": 0.4825327508375729,
+    "y": 0.001453488614175491,
+    "w": 0.03275109196568399
+   },
+   {
+    "t": "2",
+    "h": 0.014534883499145446,
+    "x": 0.48471615702412324,
+    "y": 0.7340116281216897,
+    "w": 0.02183406131045601
+   },
+   {
+    "t": "3",
+    "h": 0.014534883499145446,
+    "x": 0.017467249006040596,
+    "y": 0.36627906999945825,
+    "w": 0.01528384234454181
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful imagery and text convey the raw emotion and aspirational message of the brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "不以成败论英雄",
+   "why_it_won": "Powerful narrative of perseverance and aspiration, culminating in a strong brand message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The sequence of images builds a powerful narrative of perseverance and aspiration, culminating in a strong emotional appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional grit + iconic slogan = timeless sports inspiration"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "不以成败论英雄",
+   "why_it_won": "Emotional grit + iconic slogan + Nike branding = timeless inspiration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional grit and triumph over adversity inspire"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the struggle and determination of youth in sports."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Dream Big, Achieve More",
+   "why_it_won": "Powerful imagery evokes determination and aspiration."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of youth and determination."
+  }
+ }
+}

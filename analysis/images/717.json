@@ -1,0 +1,155 @@
+{
+ "id": "717",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "The Economist ",
+ "title": "Pesos",
+ "md5": "a6d464ccd7bfd7ec8d3697a524eb13e5",
+ "px": 561,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/052.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:39:05",
+ "A": {
+  "px_w": 561,
+  "px_h": 441,
+  "aspect": 1.272,
+  "white_share": 0.273,
+  "dark_share": 0.001,
+  "saturation": 0.528,
+  "edge_density": 0.029,
+  "text_area": 0.08,
+  "h_seams": 19,
+  "v_seams": 19,
+  "dominant": "#FB6D6D"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 119,
+  "ocr_zh": 0,
+  "ocr_latin": 116,
+  "zh_share": 0.0,
+  "headline_h": 0.1038,
+  "median_h": 0.0149,
+  "type_ratio": 6.95,
+  "text_coverage": 0.04,
+  "ocr_text": "Pesos？ Kamne Awasr i riskel wirond otds so thaiod ayan TEen thnn were horrbl srore Todn hiner AArEK.WLis tar.Fotscneslecanshoo etfe Prilser",
+  "blocks": [
+   {
+    "t": "Pesos？",
+    "h": 0.10379774273200193,
+    "x": 0.3459302331993771,
+    "y": 0.4935304994286579,
+    "w": 0.2805232543945312
+   },
+   {
+    "t": "Kamne Awasr",
+    "h": 0.014933235469361872,
+    "x": 0.06250000086324528,
+    "y": 0.07379134857447234,
+    "w": 0.08139534759521483
+   },
+   {
+    "t": "i riskel wirond otds so thaiod ayan TEen thnn were horrbl srore Todn hiner",
+    "h": 0.014933235469361872,
+    "x": 0.3124999978045605,
+    "y": 0.07379134833182643,
+    "w": 0.4084302368164062
+   },
+   {
+    "t": "AArEK.WLis tar.Fotscneslecanshoo etfe Prilser",
+    "h": 0.013358778625954248,
+    "x": 0.3241279132798776,
+    "y": 0.05152671731788294,
+    "w": 0.2747092895507813
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'pesos' and 'SOS' to highlight economic distress, grabbing attention effectively."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "PeS.O.S?",
+   "why_it_won": "Clever visual pun on 'pesos' and 'SOS' immediately conveys the economic distress of the Philippines."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay combining 'Peso' and 'SOS' to highlight economic distress, creating an immediate, impactful question."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'Peso' and 'SOS' highlights economic crisis."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "PeS.O.S?",
+   "why_it_won": "Clever visual pun on economic distress using torn paper and SOS."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'Peso' and 'SOS' highlights economic crisis."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of wordplay to highlight economic issues."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Pesos?",
+   "why_it_won": "Clever use of visual pun to convey urgency."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of typography to convey a message."
+  }
+ }
+}

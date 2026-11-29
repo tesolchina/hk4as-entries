@@ -1,0 +1,162 @@
+{
+ "id": "3018",
+ "year": 2010,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "JWT Hong Kong",
+ "advertiser": "Mazda",
+ "title": "Square Sun, Rain of Fishes, Mammatus Clouds",
+ "md5": "7ba13bca91ad7e5f6e3490aa933be5ad",
+ "px": 2480,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/A-13-0326_1__A12%20MX5%20poster-sun.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:10:21",
+ "A": {
+  "px_w": 2480,
+  "px_h": 1754,
+  "aspect": 1.414,
+  "white_share": 0.219,
+  "dark_share": 0.295,
+  "saturation": 0.252,
+  "edge_density": 0.038,
+  "text_area": 0.171,
+  "h_seams": 16,
+  "v_seams": 5,
+  "dominant": "#9A7467"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 200,
+  "ocr_zh": 18,
+  "ocr_latin": 152,
+  "zh_share": 0.106,
+  "headline_h": 0.0277,
+  "median_h": 0.0206,
+  "type_ratio": 1.34,
+  "text_coverage": 0.036,
+  "ocr_text": "02/06/08 波蘭斯未諾契 Square Sun罕見天象 見證女製評妙无要 MEZDE MX-5 CONVERTIELE （ （Translation） CAPTION:02/06/08 Swinoujscie, Poland Square Sun rare meteorological phenomenon SLOGAN: Witnessing 20 years of amazing skies. Mazda MX-5 Convertible.",
+  "blocks": [
+   {
+    "t": "CAPTION:02/06/08 Swinoujscie, Poland Square Sun rare meteorological phenomenon",
+    "h": 0.027685398114855708,
+    "x": 0.07552303577051374,
+    "y": 0.049141062511561584,
+    "w": 0.5698738836473033
+   },
+   {
+    "t": "（Translation）",
+    "h": 0.020798455894061263,
+    "x": 0.07558139381933847,
+    "y": 0.0798175602672101,
+    "w": 0.0886627935594128
+   },
+   {
+    "t": "SLOGAN: Witnessing 20 years of amazing skies. Mazda MX-5 Convertible.",
+    "h": 0.020626364983066026,
+    "x": 0.07412790174061867,
+    "y": 0.026694045468369065,
+    "w": 0.49418605681388605
+   },
+   {
+    "t": "見證女製評妙无要 MEZDE MX-5 CONVERTIELE （",
+    "h": 0.020574854608272575,
+    "x": 0.6075581435003099,
+    "y": 0.13963039058068627,
+    "w": 0.30087208901682205
+   },
+   {
+    "t": "02/06/08 波蘭斯未諾契 Square Sun罕見天象",
+    "h": 0.014511857636298364,
+    "x": 0.09011627713758423,
+    "y": 0.8027366021255815,
+    "w": 0.17151163162723665
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad effectively links the car to a rare, beautiful natural phenomenon, creating an aspirational and memorable image."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Witnessing 20 years of amazing skies.",
+   "why_it_won": "Captures a rare natural phenomenon, linking it to the car's ability to experience unique moments."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a rare natural phenomenon to symbolize the car's unique and memorable experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Square sun visual pun ties rare sky to car’s 20-year legacy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "見證廿載奇妙天空",
+   "why_it_won": "Square sun visual pun + scenic drive = poetic brand metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Square sun visual pun ties rare sky to car’s 20-year legacy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Captivating imagery showcasing the beauty of nature and the car."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Witnessing 20 years of amazing skies.",
+   "why_it_won": "Captivating imagery evokes a sense of wonder."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a rare meteorological phenomenon beautifully."
+  }
+ }
+}

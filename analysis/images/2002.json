@@ -1,0 +1,141 @@
+{
+ "id": "2002",
+ "year": 2009,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Jet Li One Foundation",
+ "title": "One World One Relay.",
+ "md5": "0acd3c830fd6059f977e2bdfbdc0a585",
+ "px": 1415,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/106.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:02:32",
+ "A": {
+  "px_w": 1415,
+  "px_h": 1659,
+  "aspect": 0.853,
+  "white_share": 0.34,
+  "dark_share": 0.049,
+  "saturation": 0.124,
+  "edge_density": 0.069,
+  "text_area": 0.282,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#B8C6C4"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 4,
+  "ocr_zh": 4,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0131,
+  "median_h": 0.0124,
+  "type_ratio": 1.06,
+  "text_coverage": 0.001,
+  "ocr_text": "拍照 招照",
+  "blocks": [
+   {
+    "t": "拍照",
+    "h": 0.013081395149231012,
+    "x": 0.2742759799679422,
+    "y": 0.42441860491448347,
+    "w": 0.02725723955304238
+   },
+   {
+    "t": "招照",
+    "h": 0.011627906799316468,
+    "x": 0.754684838345046,
+    "y": 0.4229651164093119,
+    "w": 0.02896081716486054
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively demonstrates user interaction with a digital campaign, showing how a virtual character becomes real."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Effectively demonstrates user interaction with the campaign, showing real people engaging with the concept."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "It's an interactive campaign that encourages participation and creativity, making it engaging and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Printed figure becomes real participant, blending digital and physical activism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun turns printouts into participatory activism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun merging print and human action for social cause."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative engagement through interactive illustration."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Print Your Own Stick Figure",
+   "why_it_won": "Engaging interaction with a playful concept."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of printed illustrations in real-life contexts."
+  }
+ }
+}

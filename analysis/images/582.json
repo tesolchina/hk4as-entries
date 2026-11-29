@@ -1,0 +1,176 @@
+{
+ "id": "582",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Rickshaw Club ",
+ "title": "Go Slow",
+ "md5": "7202c94e34c49dfcbcab3821f0f231e5",
+ "px": 1645,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/129.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:30:37",
+ "A": {
+  "px_w": 1645,
+  "px_h": 2452,
+  "aspect": 0.671,
+  "white_share": 0.562,
+  "dark_share": 0.121,
+  "saturation": 0.169,
+  "edge_density": 0.047,
+  "text_area": 0.168,
+  "h_seams": 27,
+  "v_seams": 9,
+  "dominant": "#C1BEBD"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 219,
+  "ocr_zh": 0,
+  "ocr_latin": 195,
+  "zh_share": 0.0,
+  "headline_h": 0.1478,
+  "median_h": 0.0265,
+  "type_ratio": 5.58,
+  "text_coverage": 0.158,
+  "ocr_text": "2030 1080102002 GO SLOM. FAT CAN BE FATAL. “Go Slow” Film opens on close up of a speedo meter. As the speed picks up camera pulls back to reveal the meter is actually a weighing scale on which a fat person is standing. Fade to super: Go SLow. Fat can be fatal. Cut to Logo.",
+  "blocks": [
+   {
+    "t": "2030",
+    "h": 0.1478478461260897,
+    "x": 0.014530953047190388,
+    "y": 0.7545117089016117,
+    "w": 0.44447895851923225
+   },
+   {
+    "t": "1080102002",
+    "h": 0.09837534221506039,
+    "x": 0.0760007107910838,
+    "y": 0.20396621403688853,
+    "w": 0.4178850584157617
+   },
+   {
+    "t": "FAT CAN BE FATAL.",
+    "h": 0.03254832879170699,
+    "x": 0.609643893602661,
+    "y": 0.21770455961529567,
+    "w": 0.29626965435857755
+   },
+   {
+    "t": "GO SLOM.",
+    "h": 0.02650339335057328,
+    "x": 0.6882428488288405,
+    "y": 0.2585506289296019,
+    "w": 0.14299482157859011
+   },
+   {
+    "t": "weighing scale on which a fat person is standing. Fade to super: Go SLow. Fat can be fatal. Cut to Logo.",
+    "h": 0.02041196123032929,
+    "x": 0.006437451868367409,
+    "y": 0.013026650758634295,
+    "w": 0.8399512104391327
+   },
+   {
+    "t": "Film opens on close up of a speedo meter. As the speed picks up camera pulls back to reveal the meter is actually a",
+    "h": 0.018949884380446314,
+    "x": 0.006493499886506845,
+    "y": 0.034883721178900595,
+    "w": 0.9783549905547541
+   },
+   {
+    "t": "“Go Slow”",
+    "h": 0.017441860030953715,
+    "x": 0.004329007126934546,
+    "y": 0.058139535275220866,
+    "w": 0.09307358881972397
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun, initially appearing as a speedometer, then revealing a weighing scale, effectively conveying the danger of obesity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "GO SLOW. FAT CAN BE FATAL.",
+   "why_it_won": "Clever visual pun effectively communicates a serious health warning with a memorable, impactful reveal."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun effectively communicates the danger of obesity by initially misrepresenting a speedometer as a weighing scale."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links speed and weight with life-or-death stakes."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "GO SLOW. FAT CAN BE FATAL.",
+   "why_it_won": "Visual pun on speedometer/weight scale delivers urgent health warning with wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun links speed and weight; urgent health warning."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey a serious message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Go Slow. Fat Can Be Fatal.",
+   "why_it_won": "Effective use of irony to convey a serious message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a serious message."
+  }
+ }
+}

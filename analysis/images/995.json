@@ -1,0 +1,176 @@
+{
+ "id": "995",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson-Bridge Advertising Co Ltd ",
+ "advertiser": "China Advertising Association ",
+ "title": "Target",
+ "md5": "fe472999139020736a8e2346969f0b81",
+ "px": 1161,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/044.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:08:34",
+ "A": {
+  "px_w": 1161,
+  "px_h": 1494,
+  "aspect": 0.777,
+  "white_share": 0.564,
+  "dark_share": 0.026,
+  "saturation": 0.266,
+  "edge_density": 0.059,
+  "text_area": 0.255,
+  "h_seams": 5,
+  "v_seams": 5,
+  "dominant": "#DEA6AD"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 14,
+  "ocr_zh": 9,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.1337,
+  "median_h": 0.0145,
+  "type_ratio": 9.2,
+  "text_coverage": 0.004,
+  "ocr_text": "5 6 内 你才是个满分公民 9 8 5",
+  "blocks": [
+   {
+    "t": "你才是个满分公民",
+    "h": 0.133720932006836,
+    "x": 0.49532709561556465,
+    "y": 0.4069767444132487,
+    "w": 0.018691602974478028
+   },
+   {
+    "t": "内",
+    "h": 0.014534883499145446,
+    "x": 0.4953271028681551,
+    "y": 0.8241279072693226,
+    "w": 0.01682242954406349
+   },
+   {
+    "t": "8",
+    "h": 0.014534883499145446,
+    "x": 0.8037383177564651,
+    "y": 0.6744186048831793,
+    "w": 0.014953270842209765
+   },
+   {
+    "t": "5",
+    "h": 0.014534883499145446,
+    "x": 0.9214953271209513,
+    "y": 0.675872093279497,
+    "w": 0.014953270842209765
+   },
+   {
+    "t": "9",
+    "h": 0.013081395149231012,
+    "x": 0.7626168224480541,
+    "y": 0.6758720932538729,
+    "w": 0.014953270842209765
+   },
+   {
+    "t": "5",
+    "h": 0.013081395149230901,
+    "x": 0.07289719617281264,
+    "y": 0.6744186048817798,
+    "w": 0.013084112140356041
+   },
+   {
+    "t": "6",
+    "h": 0.013081395149230901,
+    "x": 0.11214953262141078,
+    "y": 0.6744186048817798,
+    "w": 0.013084112140356041
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a target graphic to encourage proper trash disposal, linking accuracy to good citizenship."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "把垃圾投入筒内 你才是个满分公民",
+   "why_it_won": "Cleverly uses a dartboard visual to encourage proper trash disposal, making a mundane task engaging."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the target and the trash can creates an engaging and clever call to action for proper waste disposal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns trash can into target—clever, playful civic nudge."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "你才是个满分公民",
+   "why_it_won": "Visual pun turns trash can into target; scores civic virtue."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns trash can into target; scores civic duty with humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of design to promote civic responsibility."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Throw Trash Here, Not Anywhere",
+   "why_it_won": "Clever use of design to promote cleanliness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of design to convey a message."
+  }
+ }
+}

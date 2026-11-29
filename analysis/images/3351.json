@@ -1,0 +1,190 @@
+{
+ "id": "3351",
+ "year": 1999,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Giordano In-house",
+ "advertiser": "Giordano Ltd",
+ "title": "Tough City",
+ "md5": "4e40638ee43734868e5a9c1227c62e55",
+ "px": 1204,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/102.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:58:07",
+ "A": {
+  "px_w": 1204,
+  "px_h": 1530,
+  "aspect": 0.787,
+  "white_share": 0.534,
+  "dark_share": 0.147,
+  "saturation": 0.141,
+  "edge_density": 0.075,
+  "text_area": 0.267,
+  "h_seams": 11,
+  "v_seams": 7,
+  "dominant": "#B1B1B0"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 96,
+  "ocr_zh": 12,
+  "ocr_latin": 68,
+  "zh_share": 0.15,
+  "headline_h": 0.0442,
+  "median_h": 0.0167,
+  "type_ratio": 2.65,
+  "text_coverage": 0.051,
+  "ocr_text": "5. 买業惡化，工反受善。 裁買減薪 Apugn Jeans GIORDANO 6. Super：A Tribute To 6,500,000 Fighters Tough City Tough Jeans Giordano",
+  "blocks": [
+   {
+    "t": "买業惡化，工反受善。",
+    "h": 0.044150814056396426,
+    "x": 0.6062047752479451,
+    "y": 0.6137999792041031,
+    "w": 0.2970973672830467
+   },
+   {
+    "t": "裁買減薪",
+    "h": 0.042245021820068396,
+    "x": 0.5900275803825615,
+    "y": 0.46218994309314243,
+    "w": 0.27220293406155693
+   },
+   {
+    "t": "Apugn Jeans",
+    "h": 0.036951400756835895,
+    "x": 0.5550710902415322,
+    "y": 0.20836398175227056,
+    "w": 0.3345234542517075
+   },
+   {
+    "t": "6. Super：A Tribute To 6,500,000 Fighters",
+    "h": 0.01805884361267085,
+    "x": 0.5294124772514421,
+    "y": 0.08317625286926855,
+    "w": 0.3950476834249921
+   },
+   {
+    "t": "Tough City",
+    "h": 0.016679641723632788,
+    "x": 0.5534176578949741,
+    "y": 0.06360785375599454,
+    "w": 0.0998067504417488
+   },
+   {
+    "t": "Giordano",
+    "h": 0.014767032146453918,
+    "x": 0.5534736207719374,
+    "y": 0.02604671690716165,
+    "w": 0.0849346757086592
+   },
+   {
+    "t": "GIORDANO",
+    "h": 0.014662790775299084,
+    "x": 0.6494464929943238,
+    "y": 0.13649999982045513,
+    "w": 0.15498155256996016
+   },
+   {
+    "t": "Tough Jeans",
+    "h": 0.013937601089477614,
+    "x": 0.5551133095962363,
+    "y": 0.044495322999396514,
+    "w": 0.11289461322479044
+   },
+   {
+    "t": "5.",
+    "h": 0.013244185924530028,
+    "x": 0.060885608913613366,
+    "y": 0.0857558141841055,
+    "w": 0.020295202504876604
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively uses documentary-style photography to portray the resilience and toughness of Hong Kong people, aligning with the brand's image."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Tough Jeans",
+   "why_it_won": "The ad effectively uses a strong, aspirational image to convey resilience, aligning with the product's name and brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of photographs effectively documents various aspects of life and social issues, creating a compelling narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Honors resilience through gritty urban labor visuals"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Tough Jeans",
+   "why_it_won": "Honors resilience; visual grit aligns with brand toughness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful social commentary on labor and urban struggle."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Highlights resilience and spirit of Hong Kong's workers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Super: A Tribute To 6,500,000 Fighters",
+   "why_it_won": "Highlights resilience and spirit of the community."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the resilience of workers in tough conditions."
+  }
+ }
+}

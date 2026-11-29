@@ -1,0 +1,141 @@
+{
+ "id": "1649",
+ "year": 2005,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Hang Seng Bank",
+ "title": "Growth",
+ "md5": "5fd93cb6c88bf2e82e5e34b8b838595c",
+ "px": 1748,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/095.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:41:10",
+ "A": {
+  "px_w": 1748,
+  "px_h": 926,
+  "aspect": 1.888,
+  "white_share": 0.384,
+  "dark_share": 0.022,
+  "saturation": 0.085,
+  "edge_density": 0.074,
+  "text_area": 0.335,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#B0B0AA"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 16,
+  "ocr_zh": 4,
+  "ocr_latin": 12,
+  "zh_share": 0.25,
+  "headline_h": 0.0356,
+  "median_h": 0.0338,
+  "type_ratio": 1.05,
+  "text_coverage": 0.006,
+  "ocr_text": "恒生人機 Hang Seng Life",
+  "blocks": [
+   {
+    "t": "恒生人機",
+    "h": 0.03561643924353253,
+    "x": 0.8081395331267804,
+    "y": 0.2712328763004451,
+    "w": 0.09156977081298823
+   },
+   {
+    "t": "Hang Seng Life",
+    "h": 0.03206978384053938,
+    "x": 0.8066006742188311,
+    "y": 0.22643086243260635,
+    "w": 0.0931940002441406
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a life progression narrative to connect with the audience and promote life insurance."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The visual narrative effectively conveys a sense of life's journey and family, resonating with the insurance product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a narrative sequence to show the passage of time and the importance of life insurance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional transformation story told visually with cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Emotional visual pun shows childhood to adulthood care, resonating with life insurance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional transformation from child to adult resonates deeply."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative portrayal of family dynamics and humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Life's Unexpected Moments",
+   "why_it_won": "Creative portrayal of family dynamics."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative portrayal of family dynamics with humor."
+  }
+ }
+}

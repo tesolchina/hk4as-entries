@@ -1,0 +1,176 @@
+{
+ "id": "919",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Wharf Cable Ltd ",
+ "title": "Kids",
+ "md5": "b93c549aafe43002fe6686ef473cea4a",
+ "px": 1254,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/083.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:50:20",
+ "A": {
+  "px_w": 1254,
+  "px_h": 1823,
+  "aspect": 0.688,
+  "white_share": 0.483,
+  "dark_share": 0.079,
+  "saturation": 0.164,
+  "edge_density": 0.038,
+  "text_area": 0.133,
+  "h_seams": 22,
+  "v_seams": 4,
+  "dominant": "#B0A59F"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 127,
+  "ocr_zh": 6,
+  "ocr_latin": 97,
+  "zh_share": 0.058,
+  "headline_h": 0.0378,
+  "median_h": 0.016,
+  "type_ratio": 2.36,
+  "text_coverage": 0.041,
+  "ocr_text": "2. 有線電視 後編183 2888 5. Little girl: Over there！ 6. MVO: Over a million homes now have Cable. Why wait? Connectnow. MVO & Super: Cable TV. You're in control.",
+  "blocks": [
+   {
+    "t": "後編183 2888",
+    "h": 0.03779069900512699,
+    "x": 0.5527426244409167,
+    "y": 0.1322674414050592,
+    "w": 0.3860759291537973
+   },
+   {
+    "t": "有線電視",
+    "h": 0.035271434783935574,
+    "x": 0.7130132816719305,
+    "y": 0.20620149192998383,
+    "w": 0.2132139427717341
+   },
+   {
+    "t": "Cable. Why wait? Connectnow.",
+    "h": 0.016232557773590117,
+    "x": 0.5274261570740417,
+    "y": 0.03900000025395589,
+    "w": 0.28481013275856204
+   },
+   {
+    "t": "5. Little girl: Over there！",
+    "h": 0.01599999952316289,
+    "x": 0.025316459053179256,
+    "y": 0.0625000001301389,
+    "w": 0.21097045721009722
+   },
+   {
+    "t": "MVO & Super: Cable TV. You're in control.",
+    "h": 0.014558139324188257,
+    "x": 0.5274261492535093,
+    "y": 0.017441860581391855,
+    "w": 0.37341774341671974
+   },
+   {
+    "t": "6. MVO: Over a million homes now have",
+    "h": 0.01454651165008547,
+    "x": 0.5021097052596798,
+    "y": 0.06395348852336002,
+    "w": 0.35864978612855414
+   },
+   {
+    "t": "2.",
+    "h": 0.013499999999999956,
+    "x": 0.5063291142133562,
+    "y": 0.7120000000934386,
+    "w": 0.018987340982570267
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a series of relatable scenarios to build desire for cable TV, culminating in a clear call to action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cable TV. You're in control.",
+   "why_it_won": "Effectively uses a series of relatable, everyday scenarios to highlight the desire for cable TV."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a sequence of images to build anticipation and demonstrate the universal desire for cable TV."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Kids’ awe at TV mirrors viewer’s desire for control and connection."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Over a million homes now have Cable.",
+   "why_it_won": "Emotional storytelling through children’s reactions to TV, driving cable adoption."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Kids mimic dogs watching TV, humorously showing cable’s grip on families."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging portrayal of children's curiosity and excitement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Over a million homes now have Cable.",
+   "why_it_won": "Engaging visuals with relatable children's expressions."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures children's curiosity and surprise effectively."
+  }
+ }
+}

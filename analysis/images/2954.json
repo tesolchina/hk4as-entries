@@ -1,0 +1,205 @@
+{
+ "id": "2954",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Zoo Records",
+ "title": "Britney Spears",
+ "md5": "b72c4ef9bf0315597235647a8959703d",
+ "px": 2920,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/G-40-1015_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:48:20",
+ "A": {
+  "px_w": 2920,
+  "px_h": 2337,
+  "aspect": 1.249,
+  "white_share": 0.544,
+  "dark_share": 0.355,
+  "saturation": 0.105,
+  "edge_density": 0.083,
+  "text_area": 0.268,
+  "h_seams": 6,
+  "v_seams": 9,
+  "dominant": "#888885"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 252,
+  "ocr_zh": 0,
+  "ocr_latin": 241,
+  "zh_share": 0.0,
+  "headline_h": 0.1096,
+  "median_h": 0.0225,
+  "type_ratio": 4.88,
+  "text_coverage": 0.118,
+  "ocr_text": "Zoo Records Reverse （Poster）\"Britney Spears\" SRAEPS YENTIRB THE OPPOSITE OF POP Alternative music store zoo-records.com ECORDE Headline The opposite of pop. Alternative music store zoo-records.com Brief statement of Strategy / Objective To promote alternative music culture for Zoo Records.",
+  "blocks": [
+   {
+    "t": "SRAEPS YENTIRB",
+    "h": 0.10964213975787274,
+    "x": 0.1725241642380923,
+    "y": 0.4702526740005176,
+    "w": 0.653404591181507
+   },
+   {
+    "t": "OPPOSITE",
+    "h": 0.03478109785590644,
+    "x": 0.7326786652398831,
+    "y": 0.3397941170264289,
+    "w": 0.10713268959358946
+   },
+   {
+    "t": "OF POP",
+    "h": 0.03205813823141945,
+    "x": 0.7501548780374317,
+    "y": 0.3214422933477751,
+    "w": 0.08083540511457887
+   },
+   {
+    "t": "THE",
+    "h": 0.028145727283226507,
+    "x": 0.7603054692333888,
+    "y": 0.3635118567790834,
+    "w": 0.0463686642581469
+   },
+   {
+    "t": "Zoo Records Reverse （Poster）\"Britney Spears\"",
+    "h": 0.02566295979469635,
+    "x": 0.12354650683527137,
+    "y": 0.9054747648910755,
+    "w": 0.366279079489512
+   },
+   {
+    "t": "Alternative music store zoo-records.com",
+    "h": 0.02520105347254009,
+    "x": 0.7248065942467509,
+    "y": 0.30560903471866263,
+    "w": 0.12613427149106382
+   },
+   {
+    "t": "zoo-records.com",
+    "h": 0.02248469533014752,
+    "x": 0.12338793444300043,
+    "y": 0.07540376152917638,
+    "w": 0.13697876603636022
+   },
+   {
+    "t": "The opposite of pop.",
+    "h": 0.0218150682995929,
+    "x": 0.12500000075406692,
+    "y": 0.13430127025108274,
+    "w": 0.16715116108933542
+   },
+   {
+    "t": "To promote alternative music culture for Zoo Records.",
+    "h": 0.0218150682995929,
+    "x": 0.44767441171416394,
+    "y": 0.13430127024279026,
+    "w": 0.4127907112853168
+   },
+   {
+    "t": "Brief statement of Strategy / Objective",
+    "h": 0.020150779352114623,
+    "x": 0.4491279061557366,
+    "y": 0.16333938285080263,
+    "w": 0.2674418619234268
+   },
+   {
+    "t": "Alternative music store",
+    "h": 0.01839178785286566,
+    "x": 0.12354650911316858,
+    "y": 0.1069289991456458,
+    "w": 0.18313953974475602
+   },
+   {
+    "t": "Headline",
+    "h": 0.017008345794025104,
+    "x": 0.12494459531163515,
+    "y": 0.16663194369744738,
+    "w": 0.06261080911714736
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using reverse text to represent \"the opposite of pop\" for an alternative music store."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "The opposite of pop.",
+   "why_it_won": "Clever visual pun using neon to reverse a pop icon's name, aligning with the brand's 'opposite of pop' message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 227 (char 226)"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Neon reversal of Britney’s name visually critiques pop culture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "The opposite of pop.",
+   "why_it_won": "Neon type spells Britney backwards—clever, bold, and perfectly ironic for alt-music branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Neon text spells 'Britney Spears' backward, cleverly opposing pop culture."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of reverse text to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Ricky Martin's Vibrant Musical Journey",
+   "why_it_won": "Unique visual style captures attention and conveys energy."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of neon to convey a message."
+  }
+ }
+}

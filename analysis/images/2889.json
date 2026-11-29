@@ -1,0 +1,148 @@
+{
+ "id": "2889",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Grey Hong Kong",
+ "advertiser": "Audio Supplies Company",
+ "title": "Mosquito",
+ "md5": "92d9c4f9d6b465effc1fb2201d015384",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/A-7-0193_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:45:44",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2564,
+  "aspect": 1.326,
+  "white_share": 0.843,
+  "dark_share": 0.032,
+  "saturation": 0.005,
+  "edge_density": 0.081,
+  "text_area": 0.219,
+  "h_seams": 12,
+  "v_seams": 7,
+  "dominant": "#EAEAEB"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 38,
+  "ocr_zh": 0,
+  "ocr_latin": 36,
+  "zh_share": 0.0,
+  "headline_h": 0.0195,
+  "median_h": 0.0157,
+  "type_ratio": 1.24,
+  "text_coverage": 0.005,
+  "ocr_text": "HaLAEFuE 、 never miss a detail. LOUDSPEAKERS",
+  "blocks": [
+   {
+    "t": "HaLAEFuE",
+    "h": 0.01950078003120126,
+    "x": 0.06104651103604497,
+    "y": 0.02691107629284073,
+    "w": 0.12645348941578585
+   },
+   {
+    "t": "、 never miss a detail.",
+    "h": 0.015670091983122636,
+    "x": 0.18159019744902458,
+    "y": 0.022993299711798754,
+    "w": 0.12230409509995402
+   },
+   {
+    "t": "LOUDSPEAKERS",
+    "h": 0.00981426536571961,
+    "x": 0.0741279083663578,
+    "y": 0.017160686571750294,
+    "w": 0.09593022963579964
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a mosquito among instruments cleverly highlights the product's detail-capturing ability."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "never miss a detail.",
+   "why_it_won": "Cleverly uses a mosquito among instruments to visually represent 'missing a detail' in sound."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The mosquito among the instruments is a clever visual pun, highlighting the product's ability to capture every detail."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Masterful visual pun: orchestra forms speaker cone, showcasing audio precision."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "never miss a detail.",
+   "why_it_won": "Visual pun of orchestra as speaker cone; celebrates audio precision with elegant minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Shows every instrument detail; highlights speaker precision."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative representation of sound through visual elements."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "never miss a detail.",
+   "why_it_won": "Creative representation of sound quality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of musical instruments."
+  }
+ }
+}

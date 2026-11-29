@@ -1,0 +1,198 @@
+{
+ "id": "518",
+ "year": 1995,
+ "group": "Radio / Audio",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Hong Kong Transit - Recruit ",
+ "title": "Lesson 1",
+ "md5": "41ba4e4efd8f8460b6e56aa18c9317eb",
+ "px": 1020,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/067a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:24:45",
+ "A": {
+  "px_w": 1020,
+  "px_h": 1278,
+  "aspect": 0.798,
+  "white_share": 0.922,
+  "dark_share": 0.001,
+  "saturation": 0.005,
+  "edge_density": 0.093,
+  "text_area": 0.266,
+  "h_seams": 8,
+  "v_seams": 11,
+  "dominant": "#F6F5F5"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 222,
+  "ocr_zh": 160,
+  "ocr_latin": 20,
+  "zh_share": 0.889,
+  "headline_h": 0.0515,
+  "median_h": 0.0409,
+  "type_ratio": 1.26,
+  "text_coverage": 0.325,
+  "ocr_text": "劉老師：口齒伶俐，事業順利， 「世界通」辦公室語言課程， 助你出人頭地。 備有發音同例句示範， 包括： 日常會話： “波士，你套西裝好啱你噃！” 辦公室短句： “係嘅、係嘅、係嘅、係嘅、係嘅、係嘅！” 會議用語： “我嘅意見係，我認為陳生嘅意見係好意見！” 要喺事業路上步步高陞嘅話⋯ SFX：聲帶故障效果，俗稱“食帶” MVO：應該選擇更加進取嘅途徑， Recruit逢週五同週一出版， 可於地鐵各站免費索閱， 相信實力，理想始終會實現。 Recruit，機會湧現，把握今天！",
+  "blocks": [
+   {
+    "t": "SFX：聲帶故障效果，俗稱“食帶”",
+    "h": 0.051476507186889564,
+    "x": 0.07935551464842254,
+    "y": 0.30645764699532063,
+    "w": 0.5991723388059994
+   },
+   {
+    "t": "備有發音同例句示範，",
+    "h": 0.04765385055541993,
+    "x": 0.22313313963648734,
+    "y": 0.7948846119094518,
+    "w": 0.36596128994360905
+   },
+   {
+    "t": "“我嘅意見係，我認為陳生嘅意見係好意見！”",
+    "h": 0.045499473571777305,
+    "x": 0.2311983253913863,
+    "y": 0.45895078109214904,
+    "w": 0.7326175240346962
+   },
+   {
+    "t": "“係嘅、係嘅、係嘅、係嘅、係嘅、係嘅！”",
+    "h": 0.04531139755249036,
+    "x": 0.2276222296130024,
+    "y": 0.5579417004030587,
+    "w": 0.699657392382323
+   },
+   {
+    "t": "“波士，你套西裝好啱你噃！”",
+    "h": 0.04512790679931644,
+    "x": 0.22586521136596266,
+    "y": 0.6540000003191304,
+    "w": 0.482695806594122
+   },
+   {
+    "t": "助你出人頭地。",
+    "h": 0.04258222961425784,
+    "x": 0.22384160711318554,
+    "y": 0.8453755519154686,
+    "w": 0.25544178515747373
+   },
+   {
+    "t": "要喺事業路上步步高陞嘅話⋯",
+    "h": 0.041999999999999926,
+    "x": 0.22395833307638896,
+    "y": 0.4040000000277778,
+    "w": 0.4791666666666667
+   },
+   {
+    "t": "相信實力，理想始終會實現。",
+    "h": 0.04166666793823237,
+    "x": 0.22916666640981748,
+    "y": 0.06249999939275597,
+    "w": 0.46874999999999994
+   },
+   {
+    "t": "Recruit，機會湧現，把握今天！",
+    "h": 0.04125491523742675,
+    "x": 0.2327644251706174,
+    "y": 0.016649970739877507,
+    "w": 0.5089060847920583
+   },
+   {
+    "t": "劉老師：口齒伶俐，事業順利，",
+    "h": 0.04052368164062503,
+    "x": 0.07808257594332797,
+    "y": 0.9491893873223232,
+    "w": 0.5086422874813987
+   },
+   {
+    "t": "MVO：應該選擇更加進取嘅途徑，",
+    "h": 0.04000085067749026,
+    "x": 0.07991236156414752,
+    "y": 0.2132584305621158,
+    "w": 0.5887835892220787
+   },
+   {
+    "t": "可於地鐵各站免費索閱，",
+    "h": 0.0398408966064453,
+    "x": 0.23286358565932647,
+    "y": 0.11514384518424403,
+    "w": 0.3994233936893014
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses humor and relatable office scenarios to promote language courses and career advancement, effectively engaging the audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clear, concise, and aspirational messaging for career advancement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, direct text with practical examples for career advancement. The call to action is strong and aspirational."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty language play mocks corporate jargon with absurd repetition."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to language learning promotion."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Effective communication of language learning benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of language learning in a unique way."
+  }
+ }
+}

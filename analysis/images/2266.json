@@ -1,0 +1,211 @@
+{
+ "id": "2266",
+ "year": 2015,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Nike ",
+ "title": "Step Back in Time",
+ "md5": "ae74ff3104dcb873e8e556bf3e6a3b89",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2015/D-69-0116_1__Nike_Step%20Back%20in%20Time.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:28:44",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2404,
+  "aspect": 1.414,
+  "white_share": 0.243,
+  "dark_share": 0.102,
+  "saturation": 0.337,
+  "edge_density": 0.296,
+  "text_area": 0.806,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#AA9187"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 215,
+  "ocr_zh": 2,
+  "ocr_latin": 189,
+  "zh_share": 0.01,
+  "headline_h": 0.0814,
+  "median_h": 0.0199,
+  "type_ratio": 4.1,
+  "text_coverage": 0.071,
+  "ocr_text": "AJRMAX90 SUN SUN JEWELIE SMELL HERE' RSCANNEP LASTE DPESS® HERE AAIR 3.26.15 HERE IS ONG KONG STOR FOR EVERY AIR MAX INTERACTIVE INSTALLATIONS THAT TOOK YOU BACK IN TIME ON NIKE AIR MAX DAY 2015 OuCT eearpbones 。•0 Cam ★ DIAMOND GLORY 5つっ 月志 SHOP -witん HPY FPRES",
+  "blocks": [
+   {
+    "t": "AJRMAX90",
+    "h": 0.08138798477249021,
+    "x": 0.026055507331241522,
+    "y": 0.8408405203162961,
+    "w": 0.2676175285788143
+   },
+   {
+    "t": "AAIR",
+    "h": 0.06664785807223961,
+    "x": 0.19898479318935028,
+    "y": 0.17016367174450142,
+    "w": 0.07328712463378903
+   },
+   {
+    "t": "eearpbones",
+    "h": 0.05573736054330025,
+    "x": 0.6460901570227915,
+    "y": 0.8332834527317418,
+    "w": 0.08622642965877758
+   },
+   {
+    "t": "月志",
+    "h": 0.049500831946755364,
+    "x": 0.8866279079279775,
+    "y": 0.445507486773411,
+    "w": 0.07267441693474264
+   },
+   {
+    "t": "SUN SUN",
+    "h": 0.04753389533069885,
+    "x": 0.08849848182368197,
+    "y": 0.7400934219777044,
+    "w": 0.15875885009765625
+   },
+   {
+    "t": "5つっ",
+    "h": 0.03920911988878806,
+    "x": 0.8982558139475334,
+    "y": 0.5008319471981135,
+    "w": 0.04360465105842137
+   },
+   {
+    "t": "SHOP",
+    "h": 0.03574508438491186,
+    "x": 0.9293604648231094,
+    "y": 0.30060795046725874,
+    "w": 0.03139534894157858
+   },
+   {
+    "t": "JEWELIE",
+    "h": 0.031815530456441476,
+    "x": 0.09719428003918164,
+    "y": 0.7070197302608991,
+    "w": 0.11663725909064797
+   },
+   {
+    "t": "SMELL HERE'",
+    "h": 0.031374679032260655,
+    "x": 0.043544238341561466,
+    "y": 0.4473516748912473,
+    "w": 0.07279524410472196
+   },
+   {
+    "t": "Cam",
+    "h": 0.028843097401141327,
+    "x": 0.9389534880185543,
+    "y": 0.7021630621603997,
+    "w": 0.03779069788315714
+   },
+   {
+    "t": "DIAMOND",
+    "h": 0.023209121183627057,
+    "x": 0.7979182696111209,
+    "y": 0.5561572464682382,
+    "w": 0.07422159980325138
+   },
+   {
+    "t": "ONG KONG STOR",
+    "h": 0.021995734851094517,
+    "x": 0.02892151856798046,
+    "y": 0.11381769421118926,
+    "w": 0.11229134952320773
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Vibrant, detailed illustration of a Nike Air Max shoe integrated into a Hong Kong cityscape, showcasing cultural relevance and product innovation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "THERE IS A HONG KONG STORY FOR EVERY AIR MAX",
+   "why_it_won": "Vibrant, detailed illustration captures Hong Kong's energy, integrating the product seamlessly into a rich cultural tapestry."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Vibrant, detailed illustration of Hong Kong's neon cityscape, cleverly integrating the Nike Air Max shoe as a central, glowing element."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Vibrant Hong Kong nostalgia fused with sneaker culture, immersive storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THERE IS A HONG KONG STORY FOR EVERY AIR MAX",
+   "why_it_won": "Vibrant collage merges sneaker culture with Hong Kong’s visual chaos, creating iconic, immersive storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Vibrant Hong Kong collage celebrates Air Max with cultural energy and bold visuals."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Vibrant representation of Hong Kong culture and Nike's heritage."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THERE IS A HONG KONG STORY FOR EVERY AIR MAX",
+   "why_it_won": "Vibrant visuals capture local culture and brand essence."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Vibrant colors and cultural references celebrate Air Max heritage."
+  }
+ }
+}

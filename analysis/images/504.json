@@ -1,0 +1,134 @@
+{
+ "id": "504",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Bijou Films ",
+ "advertiser": "China Motion Telecom ",
+ "title": "Smoke Signal",
+ "md5": "1a53d507c10c04451f028c0111512e42",
+ "px": 1644,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/050.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:23:25",
+ "A": {
+  "px_w": 1644,
+  "px_h": 2249,
+  "aspect": 0.731,
+  "white_share": 0.16,
+  "dark_share": 0.086,
+  "saturation": 0.459,
+  "edge_density": 0.028,
+  "text_area": 0.096,
+  "h_seams": 34,
+  "v_seams": 20,
+  "dominant": "#B37F66"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 1,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0.0102,
+  "median_h": 0.0102,
+  "type_ratio": 1.0,
+  "text_coverage": 0.0,
+  "ocr_text": "9",
+  "blocks": [
+   {
+    "t": "9",
+    "h": 0.010174418979221,
+    "x": 0.5129224641786565,
+    "y": 0.023255813867947506,
+    "w": 0.009940359714257552
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually stunning cinematography, rich colors, and evocative imagery create a powerful and memorable impression."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The series of images effectively conveys a narrative or theme through visual storytelling, using warm tones."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The six photographs tell a story, creating a narrative that draws the viewer in. The warm tones unify the images."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Epic scale, rich color, and emotional grandeur captivate viewers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Epic scale, rich color, and cinematic grandeur evoke mythic power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Epic scale, rich color, cultural grandeur, cinematic composition."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating visuals celebrating cultural heritage."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Celebrating Cultural Heritage Through Visual Storytelling",
+   "why_it_won": "Captivating imagery that evokes a sense of pride and tradition."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captivating use of color and composition."
+  }
+ }
+}

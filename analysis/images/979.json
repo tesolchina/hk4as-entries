@@ -1,0 +1,141 @@
+{
+ "id": "979",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Swipe ",
+ "title": "New Again",
+ "md5": "9177d91e8be5efb16bf5f6c8625bd5f8",
+ "px": 929,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/030.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:07:17",
+ "A": {
+  "px_w": 929,
+  "px_h": 1395,
+  "aspect": 0.666,
+  "white_share": 0.135,
+  "dark_share": 0.178,
+  "saturation": 0.448,
+  "edge_density": 0.084,
+  "text_area": 0.31,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#858450"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 9,
+  "ocr_zh": 3,
+  "ocr_latin": 6,
+  "zh_share": 0.333,
+  "headline_h": 0.1508,
+  "median_h": 0.0842,
+  "type_ratio": 1.79,
+  "text_coverage": 0.013,
+  "ocr_text": "x監反寶 SWIPE",
+  "blocks": [
+   {
+    "t": "x監反寶",
+    "h": 0.15082179260253903,
+    "x": 0.46677343774098445,
+    "y": 0.36291610780725536,
+    "w": 0.07920113984528965
+   },
+   {
+    "t": "SWIPE",
+    "h": 0.01758139514923096,
+    "x": 0.8406113538777532,
+    "y": 0.12050000009560513,
+    "w": 0.07423580730999557
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The giant toilet sculpture in a city square humorously highlights the need for powerful cleaning products."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The visual pun of the toilet as a monument effectively communicates the product's cleaning power in a memorable way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses a giant toilet sculpture in a city setting, contrasting it with cleaning products to highlight their effectiveness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Giant ink-stained brush as urban monument, mocking pollution with cleaning product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun: graffiti-covered sculpture contrasts with clean product, ironic twist wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun: cleaning product 'cleans' graffiti-covered sculpture."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to promote cleaning products."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Clean Up Your Act",
+   "why_it_won": "Clever use of humor to convey product effectiveness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Challenges perceptions of cleanliness and art."
+  }
+ }
+}

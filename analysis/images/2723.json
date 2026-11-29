@@ -1,0 +1,155 @@
+{
+ "id": "2723",
+ "year": 2012,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Hong Kong",
+ "advertiser": "Casablanca",
+ "title": "Cards",
+ "md5": "4654b7b8eeffece772ac204f4fe4c614",
+ "px": 2663,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/B-16-0048_1__Casablanca%20Cards.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:15:42",
+ "A": {
+  "px_w": 2663,
+  "px_h": 5400,
+  "aspect": 0.493,
+  "white_share": 0.407,
+  "dark_share": 0.003,
+  "saturation": 0.023,
+  "edge_density": 0.046,
+  "text_area": 0.156,
+  "h_seams": 27,
+  "v_seams": 21,
+  "dominant": "#DFDFDD"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 46,
+  "ocr_zh": 0,
+  "ocr_latin": 36,
+  "zh_share": 0.0,
+  "headline_h": 0.0135,
+  "median_h": 0.0081,
+  "type_ratio": 1.66,
+  "text_coverage": 0.004,
+  "ocr_text": "SCASABLANCA® I-Pillow 100% Cotton Shell 100% Comfort",
+  "blocks": [
+   {
+    "t": "SCASABLANCA®",
+    "h": 0.013450551600683314,
+    "x": 0.8111320939217764,
+    "y": 0.9692921660757636,
+    "w": 0.12699834873498805
+   },
+   {
+    "t": "I-Pillow",
+    "h": 0.008928571428571397,
+    "x": 0.8466076693093311,
+    "y": 0.9533730156706295,
+    "w": 0.056047197798608006
+   },
+   {
+    "t": "100% Cotton Shell",
+    "h": 0.007267442014482373,
+    "x": 0.8171091450405611,
+    "y": 0.9374999999323086,
+    "w": 0.1150442464970487
+   },
+   {
+    "t": "100% Comfort",
+    "h": 0.007267442014482373,
+    "x": 0.8141592907292552,
+    "y": 0.9273255813308703,
+    "w": 0.0943952825227734
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually demonstrates the stability and comfort of the pillow, allowing for undisturbed sleep even in precarious situations."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "I-Pillow",
+   "why_it_won": "Visually striking metaphor for comfort and stability, effectively communicating product benefits without explicit claims."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a \"house of cards\" collapsing around a sleeping person effectively conveys the pillow's comfort and stability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Sleeping peacefully under precarious card towers implies ultimate comfort."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "I-Pillow 100% Cotton Shell 100% Comfort",
+   "why_it_won": "Sleeps soundly amid towering card stacks—visual metaphor for pillow’s unmatched stability and comfort."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Sleeping peacefully under fragile card towers implies ultimate comfort and trust."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of comfort through unexpected elements."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "I-Pillow: 100% Cotton Shell, 100% Comfort",
+   "why_it_won": "Creative representation of comfort through visual metaphor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of playing cards to depict a dreamlike state."
+  }
+ }
+}

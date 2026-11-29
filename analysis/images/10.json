@@ -1,0 +1,211 @@
+{
+ "id": "10",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Jardine Riche Monde ",
+ "title": "World Cup Final",
+ "md5": "db37d4a106e5a3d0ddd9ed9e8d70c038",
+ "px": 1051,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/007.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:32:31",
+ "A": {
+  "px_w": 1051,
+  "px_h": 1555,
+  "aspect": 0.676,
+  "white_share": 0.598,
+  "dark_share": 0.005,
+  "saturation": 0.139,
+  "edge_density": 0.081,
+  "text_area": 0.243,
+  "h_seams": 25,
+  "v_seams": 8,
+  "dominant": "#F0E3CE"
+ },
+ "B": {
+  "ocr_blocks": 31,
+  "ocr_chars": 237,
+  "ocr_zh": 1,
+  "ocr_latin": 201,
+  "zh_share": 0.005,
+  "headline_h": 0.0612,
+  "median_h": 0.0253,
+  "type_ratio": 2.42,
+  "text_coverage": 0.102,
+  "ocr_text": "W.EMoNY3N，正ER HoLLMD CZECH COSTA RICAY 4-1 ENG MAND DELGI0M 3 CAtLEPoN CAMEROTM Hoohgin COLOM18i4 2-| TAzY IFNY VRUGIR4 IRELAND KOMAMIN7 5-4 SPAIN 3 SRAHL （AM AAYENTIMA./ WAER 5-4 3-2 ARENTINA SPAt 4-5 AIMGEATNIL Nothing is certain apart from the real pleasure of Hennessy V.S.O.P",
+  "blocks": [
+   {
+    "t": "WAER",
+    "h": 0.06118604660034188,
+    "x": 0.47096774497397836,
+    "y": 0.745500000704445,
+    "w": 0.11827956431010772
+   },
+   {
+    "t": "W.EMoNY3N，正ER",
+    "h": 0.04218054962158202,
+    "x": 0.14796828724916414,
+    "y": 0.7703341438727318,
+    "w": 0.29116019976914986
+   },
+   {
+    "t": "3",
+    "h": 0.04069767379760736,
+    "x": 0.2881720429401688,
+    "y": 0.6540697681593358,
+    "w": 0.023655913990630162
+   },
+   {
+    "t": "3",
+    "h": 0.03779069900512699,
+    "x": 0.29247311776530965,
+    "y": 0.421511627511556,
+    "w": 0.02580645239564794
+   },
+   {
+    "t": "AAYENTIMA./",
+    "h": 0.033499999999999974,
+    "x": 0.16344085956945162,
+    "y": 0.3590000005140438,
+    "w": 0.17634408713797847
+   },
+   {
+    "t": "COSTA RICAY 4-1",
+    "h": 0.03129646682739262,
+    "x": 0.15688607813110744,
+    "y": 0.7161831621269602,
+    "w": 0.24751816698785362
+   },
+   {
+    "t": "COLOM18i4",
+    "h": 0.03104943466186527,
+    "x": 0.15006435170486174,
+    "y": 0.5963938873463912,
+    "w": 0.12997882323857593
+   },
+   {
+    "t": "ARENTINA",
+    "h": 0.029531104087829663,
+    "x": 0.7504379857749766,
+    "y": 0.6349437507889664,
+    "w": 0.1464358561137724
+   },
+   {
+    "t": "5-4",
+    "h": 0.029081395149231026,
+    "x": 0.6430107529276663,
+    "y": 0.6744186050182963,
+    "w": 0.06021505276832351
+   },
+   {
+    "t": "4-5",
+    "h": 0.028567223548889187,
+    "x": 0.6344086028710237,
+    "y": 0.4551651806250109,
+    "w": 0.0684036390315852
+   },
+   {
+    "t": "AIMGEATNIL",
+    "h": 0.026408154487609803,
+    "x": 0.4748724929157896,
+    "y": 0.43533234322024184,
+    "w": 0.12371954833262067
+   },
+   {
+    "t": "VRUGIR4",
+    "h": 0.026221303939819363,
+    "x": 0.16024064676665514,
+    "y": 0.5299911552306564,
+    "w": 0.11994975840551611
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the uncertainty of sports results to highlight the consistent pleasure of the product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Nothing is certain apart from the real pleasure of Hennessy V.S.O.P",
+   "why_it_won": "Cleverly links the unpredictability of sports with the consistent pleasure of the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The combination of images and text effectively conveys the grandeur and significance of Exchange Square."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Handwritten chaos contrasts with brand’s calm luxury, clever irony wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Nothing is certain apart from the real pleasure of Hennessy V.S.O.P",
+   "why_it_won": "Authentic scribbled prediction contrasts with brand’s certainty, elevating luxury through irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses crumpled betting slip to imply life’s unpredictability with luxury brand."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of handwritten notes to convey uncertainty."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Nothing is certain apart from the real pleasure of Hennessy V.S.O.P",
+   "why_it_won": "Clever use of uncertainty to promote a product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "document|none|pure_type|object|abstract",
+   "figure": "none|none|none|none|none|none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique presentation of sports predictions."
+  }
+ }
+}

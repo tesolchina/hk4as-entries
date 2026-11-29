@@ -1,0 +1,190 @@
+{
+ "id": "523",
+ "year": 1995,
+ "group": "Special categories",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Reebok",
+ "title": "1995 Calendar",
+ "md5": "7d32ba0ee110365b65013f8e7d1b187a",
+ "px": 1146,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/071.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:25:14",
+ "A": {
+  "px_w": 1146,
+  "px_h": 3143,
+  "aspect": 0.365,
+  "white_share": 0.299,
+  "dark_share": 0.382,
+  "saturation": 0.205,
+  "edge_density": 0.066,
+  "text_area": 0.249,
+  "h_seams": 36,
+  "v_seams": 2,
+  "dominant": "#756669"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 140,
+  "ocr_zh": 0,
+  "ocr_latin": 131,
+  "zh_share": 0.0,
+  "headline_h": 0.0118,
+  "median_h": 0.0102,
+  "type_ratio": 1.15,
+  "text_coverage": 0.026,
+  "ocr_text": "wwintegrity, courege， Love what you do. mwit's a way of beimg. Where you can no Ht's who you can Do. Trust yourseff. Stamd for wiat you wdifreremce is everything. RaaDok",
+  "blocks": [
+   {
+    "t": "mwit's a way of beimg.",
+    "h": 0.011768447837150142,
+    "x": 0.5537848664457771,
+    "y": 0.3241094146395994,
+    "w": 0.35856572495705175
+   },
+   {
+    "t": "Where you can no",
+    "h": 0.011550090391823975,
+    "x": 0.04742056166340947,
+    "y": 0.2692531300372778,
+    "w": 0.2756375883678283
+   },
+   {
+    "t": "Trust yourseff.",
+    "h": 0.010322356648724162,
+    "x": 0.27490040032529717,
+    "y": 0.14680232547812622,
+    "w": 0.23107569296738661
+   },
+   {
+    "t": "Ht's who you can Do.",
+    "h": 0.010296467303016366,
+    "x": 0.6334661288669459,
+    "y": 0.20058139524345098,
+    "w": 0.30677292109784027
+   },
+   {
+    "t": "Love what you do.",
+    "h": 0.010226196915138708,
+    "x": 0.04780876512344974,
+    "y": 0.38226744176256,
+    "w": 0.27888446162092334
+   },
+   {
+    "t": "wdifreremce is everything.",
+    "h": 0.010185514090928716,
+    "x": 0.3984063756409195,
+    "y": 0.02034883713034963,
+    "w": 0.3984063699399405
+   },
+   {
+    "t": "wwintegrity, courege，",
+    "h": 0.008905852417302795,
+    "x": 0.5458167303427707,
+    "y": 0.4548346055973226,
+    "w": 0.3227091684391362
+   },
+   {
+    "t": "Stamd for wiat you",
+    "h": 0.008720929992714677,
+    "x": 0.047808766915967395,
+    "y": 0.08866279082382533,
+    "w": 0.2868525852915712
+   },
+   {
+    "t": "RaaDok",
+    "h": 0.008720929992714566,
+    "x": 0.8446215128713658,
+    "y": 0.024709302463671867,
+    "w": 0.10756972281304533
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The collage of diverse images and aspirational text effectively conveys Reebok's brand message of individuality and achievement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The collage of diverse images and aspirational text creates a powerful, inclusive brand message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses a collage of diverse images and aspirational text to convey a powerful message of self-belief and courage."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful collage merges identity, sport, and empowerment with bold typography."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "difference is everything.",
+   "why_it_won": "Bold visual metaphor + empowering message resonates culturally."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for individuality and empowerment through sport."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of imagery to convey brand values."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Love what you do.",
+   "why_it_won": "Strong visual narrative and motivational message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a powerful message."
+  }
+ }
+}

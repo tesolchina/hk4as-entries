@@ -1,0 +1,141 @@
+{
+ "id": "1281",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Saatchi & Saatchi Guangzhou ",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Color Bar",
+ "md5": "d438b37585ae6d56238eb3bb360a69a5",
+ "px": 2111,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/093.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:20:25",
+ "A": {
+  "px_w": 2111,
+  "px_h": 1757,
+  "aspect": 1.201,
+  "white_share": 0.113,
+  "dark_share": 0.129,
+  "saturation": 0.481,
+  "edge_density": 0.015,
+  "text_area": 0.041,
+  "h_seams": 30,
+  "v_seams": 34,
+  "dominant": "#8F7468"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 15,
+  "ocr_zh": 10,
+  "ocr_latin": 5,
+  "zh_share": 0.667,
+  "headline_h": 0.0192,
+  "median_h": 0.0166,
+  "type_ratio": 1.16,
+  "text_coverage": 0.003,
+  "ocr_text": "去污出色 还你衣物本色 WRIEL",
+  "blocks": [
+   {
+    "t": "去污出色 还你衣物本色",
+    "h": 0.01919720794018087,
+    "x": 0.7238372087334094,
+    "y": 0.06980802780288331,
+    "w": 0.15552325682206591
+   },
+   {
+    "t": "WRIEL",
+    "h": 0.013961605380148345,
+    "x": 0.8982558145496213,
+    "y": 0.07329842956123478,
+    "w": 0.020348836075175902
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually demonstrates the product's ability to restore clothes to their original color, clear and effective."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "去污出色 还你衣物本色",
+   "why_it_won": "Visually striking and clear demonstration of product benefit through vibrant colors and simple composition."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a rainbow of fabrics to demonstrate the product's ability to restore original color, making the message clear and visually appealing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Vibrant fabric strips show color restoration, clean visual proof of product efficacy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "去污出色 还你衣物本色",
+   "why_it_won": "Vivid color strips show detergent’s color-safe power simply."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Vibrant fabric strips show color restoration, clean design wins."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Vibrant colors effectively showcase product variety."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "去污出色 还你衣物本色",
+   "why_it_won": "Effective use of color to convey cleanliness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Colorful representation of fabric choices."
+  }
+ }
+}

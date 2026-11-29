@@ -1,0 +1,211 @@
+{
+ "id": "3852",
+ "year": 2021,
+ "group": "Design & Craft",
+ "medal": "Merit",
+ "agency": "Saatchi & Saatchi Hong Kong",
+ "advertiser": "New World Development",
+ "title": "Discover The State Theatre in All of Us",
+ "md5": "31ee77f575010475d2e63bb6e0b287b8",
+ "px": 2590,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/H-67-0118_1__NWD_State%20Theatre_Board_final.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:42:53",
+ "A": {
+  "px_w": 2590,
+  "px_h": 1619,
+  "aspect": 1.6,
+  "white_share": 0.015,
+  "dark_share": 0.104,
+  "saturation": 0.172,
+  "edge_density": 0.17,
+  "text_area": 0.587,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#58504D"
+ },
+ "B": {
+  "ocr_blocks": 57,
+  "ocr_chars": 1576,
+  "ocr_zh": 106,
+  "ocr_latin": 1404,
+  "zh_share": 0.07,
+  "headline_h": 0.0697,
+  "median_h": 0.0142,
+  "type_ratio": 4.91,
+  "text_coverage": 0.158,
+  "ocr_text": "尋找你我他钓皇都 DISCOVER THE STATE THEATRE IN ALL OF US AN IMMERSIVEEXPERIENCE See how stepping into the past created the future for Hong Kong's culture CHALLENGE： The State Theatre, a post-war entertain ment hub, is one of the last surviving cultural monuments and destined for demolition. New World Development, Hong Kong's largest property developer, had a 6-year conservation plan. But before it can start, it needed the support of the city. A city, however, that would rather make way for modern development, and allow its cultural heritage to disappear. IDEA： Discover the State Theatre in All of Us| The Stage is Set for All Living Heritage Collaborating with historians, 1,000 artefacts were collected over 3 years and showcased. Guests learnt about the entertainment hub through im mersive role play. T hrough 5 classic roles, uncover clues unique to you through interactions with theatre performers acting as ushers. Calligraphy decorated the iron gates referencing film typography of the 50-60s. Film poster painters brought back the most classic way to design movie posters. Musicians were also given the stage to perform while a specially curated music gallery was dedicated to once famous musi",
+  "blocks": [
+   {
+    "t": "尋找你我他钓皇都",
+    "h": 0.06965133290231962,
+    "x": 0.020216982692076516,
+    "y": 0.8954046296904985,
+    "w": 0.322959092777208
+   },
+   {
+    "t": "快楽邂眾",
+    "h": 0.05945414083975331,
+    "x": 0.7498440957113354,
+    "y": 0.8090200305736099,
+    "w": 0.10496297121968501
+   },
+   {
+    "t": "大導演",
+    "h": 0.05827532874213315,
+    "x": 0.6337209294623259,
+    "y": 0.7166666658025329,
+    "w": 0.09593023351720864
+   },
+   {
+    "t": "華籭猒后",
+    "h": 0.043254329540111436,
+    "x": 0.5127465649124716,
+    "y": 0.7068814144826214,
+    "w": 0.10382810614744209
+   },
+   {
+    "t": "刻此候請",
+    "h": 0.04298840981942642,
+    "x": 0.7778429691477253,
+    "y": 0.23024593575056496,
+    "w": 0.046058245331164094
+   },
+   {
+    "t": "場完未尚",
+    "h": 0.040227762858072946,
+    "x": 0.7698830126692432,
+    "y": 0.259468485817701,
+    "w": 0.05035025106893998
+   },
+   {
+    "t": "oscarOdell",
+    "h": 0.03834093706107433,
+    "x": 0.5026841839973917,
+    "y": 0.2740047421095321,
+    "w": 0.08613077995859975
+   },
+   {
+    "t": "L新世界發展有限公司",
+    "h": 0.03138954610000422,
+    "x": 0.8397083474218962,
+    "y": 0.5949578613089792,
+    "w": 0.13881996184242285
+   },
+   {
+    "t": "CHALLENGE：",
+    "h": 0.025118734807143994,
+    "x": 0.020194086258061943,
+    "y": 0.7121427323230116,
+    "w": 0.11805549533210664
+   },
+   {
+    "t": "DISCOVER THE STATE THEATRE IN ALL OF US",
+    "h": 0.024255283967948293,
+    "x": 0.02029971666632924,
+    "y": 0.8691618340544751,
+    "w": 0.32132851147743724
+   },
+   {
+    "t": "IDEA：",
+    "h": 0.023698670187114246,
+    "x": 0.02008091273821751,
+    "y": 0.6082582530744811,
+    "w": 0.05143375470371321
+   },
+   {
+    "t": "RESULTS：",
+    "h": 0.023201855318045972,
+    "x": 0.020348838567156587,
+    "y": 0.4083526686501632,
+    "w": 0.08720929944837416
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This entry effectively documents an immersive cultural heritage project, showcasing its impact and engagement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "DISCOVER THE STATE THEATRE IN ALL OF US",
+   "why_it_won": "Successfully documented an immersive cultural heritage project, showcasing its impact and engagement effectively."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign successfully engaged the public with an immersive experience, leveraging heritage and celebrity endorsement to gain support for conservation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Revived heritage through immersive storytelling and nostalgic visuals."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Discover the State Theatre in All of Us",
+   "why_it_won": "Revived heritage through immersive storytelling and nostalgic visuals."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Revived heritage through immersive storytelling and community engagement."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcased cultural heritage through immersive experiences."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Discover the State Theatre in All of Us",
+   "why_it_won": "Showcases cultural heritage through immersive experience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcased the cultural heritage of Hong Kong through immersive experiences."
+  }
+ }
+}

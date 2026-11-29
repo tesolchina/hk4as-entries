@@ -1,0 +1,211 @@
+{
+ "id": "3583",
+ "year": 2017,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Havas Hong Kong",
+ "advertiser": "Hong Kong International Airport",
+ "title": "World’s Stages Gateway",
+ "md5": "72733b5ace4207ee19220d8dbae17522",
+ "px": 1893,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2017/G-109-0119_2__original%20music%20lyrics.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:34:19",
+ "A": {
+  "px_w": 1893,
+  "px_h": 1078,
+  "aspect": 1.756,
+  "white_share": 0.07,
+  "dark_share": 0.094,
+  "saturation": 0.154,
+  "edge_density": 0.04,
+  "text_area": 0.108,
+  "h_seams": 11,
+  "v_seams": 30,
+  "dominant": "#7E858A"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 264,
+  "ocr_zh": 6,
+  "ocr_latin": 249,
+  "zh_share": 0.024,
+  "headline_h": 0.036,
+  "median_h": 0.0284,
+  "type_ratio": 1.27,
+  "text_coverage": 0.065,
+  "ocr_text": "香港|HONG KONG INTERNATIONAL 國際機場｜AIRPORT ''I| be the one who dream on I'm not six feet tall But nothing can stop me at all The light is all I'm looking for This feeling can't be wrong All PIl do is Pll fight through the dawn P'll fight through the dawn The dark is fading from my life and I feel strong Pll fight through the dawn",
+  "blocks": [
+   {
+    "t": "This feeling can't be wrong",
+    "h": 0.03599966515137154,
+    "x": 0.04343479151177891,
+    "y": 0.3952172525810471,
+    "w": 0.20095675659179685
+   },
+   {
+    "t": "All PIl do is",
+    "h": 0.03161333818217782,
+    "x": 0.04326165068338179,
+    "y": 0.35862221946462225,
+    "w": 0.08064898681640625
+   },
+   {
+    "t": "But nothing can stop me at all",
+    "h": 0.030979878873104383,
+    "x": 0.04360465233211073,
+    "y": 0.5149384885180435,
+    "w": 0.22529069519042969
+   },
+   {
+    "t": "The light is all I'm looking for",
+    "h": 0.030867794486047484,
+    "x": 0.04360465323477234,
+    "y": 0.47704081630718587,
+    "w": 0.21656976318359375
+   },
+   {
+    "t": "P'll fight through the dawn",
+    "h": 0.030769162102617154,
+    "x": 0.042151161817010147,
+    "y": 0.23724489793889325,
+    "w": 0.19622093200683594
+   },
+   {
+    "t": "The dark is fading from my life and I feel strong",
+    "h": 0.030612244966369606,
+    "x": 0.04360464469036859,
+    "y": 0.19642857140179637,
+    "w": 0.3502907104492187
+   },
+   {
+    "t": "Pll fight through the dawn",
+    "h": 0.028442309066155635,
+    "x": 0.04360465160734097,
+    "y": 0.2776801400971023,
+    "w": 0.19476744079589842
+   },
+   {
+    "t": "''I| be the one who dream on",
+    "h": 0.028254006994210545,
+    "x": 0.04360465421852288,
+    "y": 0.5992970130977171,
+    "w": 0.21656976318359378
+   },
+   {
+    "t": "Pll fight through the dawn",
+    "h": 0.02812847479366043,
+    "x": 0.04215116181648045,
+    "y": 0.15816326514773682,
+    "w": 0.19622093200683594
+   },
+   {
+    "t": "I'm not six feet tall",
+    "h": 0.025770238497554665,
+    "x": 0.04215116232319676,
+    "y": 0.5612244895093303,
+    "w": 0.14098837280273435
+   },
+   {
+    "t": "國際機場｜AIRPORT",
+    "h": 0.018453427065026395,
+    "x": 0.8081395358001435,
+    "y": 0.8084358521161802,
+    "w": 0.07703488159179694
+   },
+   {
+    "t": "香港|HONG KONG",
+    "h": 0.0179333594645682,
+    "x": 0.827034884183699,
+    "y": 0.826530612384026,
+    "w": 0.06976744079589847
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Evokes a sense of hope and determination, aligning the airport with personal journeys and aspirations."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Evokes a sense of hope and perseverance, subtly linking personal journey with the airport's role in dreams."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The image and text evoke a strong sense of hope and determination, aligning with aspirational themes."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional resonance through dawn runners and poetic text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Emotional resonance through poetic text and dawn runners’ grit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Inspires perseverance with dawn imagery and motivational lyrics."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the spirit of determination and hope."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Fight Through the Dawn",
+   "why_it_won": "Captures determination and hope through imagery and text."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of determination and hope."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "3981",
+ "year": 2022,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi",
+ "advertiser": "HSBC",
+ "title": "DuoVerse",
+ "md5": "b9125713a43169a0c1e1a721d16518ca",
+ "px": 4763,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2022/H-109-0205_1__HSBC_DuoVerse_Case%20Board_Final.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:48:11",
+ "A": {
+  "px_w": 4763,
+  "px_h": 3368,
+  "aspect": 1.414,
+  "white_share": 0.017,
+  "dark_share": 0.348,
+  "saturation": 0.573,
+  "edge_density": 0.102,
+  "text_area": 0.355,
+  "h_seams": 1,
+  "v_seams": 2,
+  "dominant": "#4F3256"
+ },
+ "B": {
+  "ocr_blocks": 72,
+  "ocr_chars": 1439,
+  "ocr_zh": 21,
+  "ocr_latin": 1373,
+  "zh_share": 0.015,
+  "headline_h": 0.0905,
+  "median_h": 0.0145,
+  "type_ratio": 6.23,
+  "text_coverage": 0.164,
+  "ocr_text": "The first-ever DuoVerse concert demoing how seamless living and banking in both the digital and physical world can be. -vahoo J5 Over 100,000 participants in the first week The most popular concert in Hong Kong HSBC MOBILE BANKING PRESENTS DUOVERSE Generated the highest number of active users in HSBC history Recorded 18% YoY growth in mobile banking active users BEYOND ALL BOUNDARIES CHALLENGE While Hong Kong is quick to embrace new technology， one thing remains unchanged - the culture of cash. Nearly 70% cite they are unfamiliar with digital banking platforms. So how can we create a new money culture that blends the best of both the physical and digital worlds？ IDEA HSBC created money cuiture, where money and pop-culture comes together to help locals adopt digital banking habits on top of their physical banking needs. HSBC introduced the first-ever DuoVerse concert with 2 of Hong Kong's hottest musicians, demoing how seamless living and banking in both the digital and physical world can be using the enhanced HSBC Mobile Banking app. 滙豐 HSBC HCI 信報 明银 TOCE地R SD yahoo！ Konnso EXECUTION Inspired by the digital and physical benefits of HSBC's Mobile banking app, HSBC created a LIVE an",
+  "blocks": [
+   {
+    "t": "DUOVERSE",
+    "h": 0.09046283309957937,
+    "x": 0.2994186007188815,
+    "y": 0.7124824692875924,
+    "w": 0.4011627984425379
+   },
+   {
+    "t": "BEYOND ALL",
+    "h": 0.039063333294669156,
+    "x": 0.039244184392225594,
+    "y": 0.3408134640306132,
+    "w": 0.22093023572649273
+   },
+   {
+    "t": "BOUNDARIES",
+    "h": 0.03902157359504432,
+    "x": 0.03924418880013698,
+    "y": 0.2854137452827544,
+    "w": 0.2252906920417907
+   },
+   {
+    "t": "physical world can be.",
+    "h": 0.026667404977335663,
+    "x": 0.04055246550630582,
+    "y": 0.8312171582258616,
+    "w": 0.14993900722927517
+   },
+   {
+    "t": "-vahoo J5",
+    "h": 0.025730582473990293,
+    "x": 0.20462927448813958,
+    "y": 0.8032319186053938,
+    "w": 0.055729256735907645
+   },
+   {
+    "t": "demoing how seamless living and",
+    "h": 0.022791023842917202,
+    "x": 0.042151161133846655,
+    "y": 0.8807854142548814,
+    "w": 0.22093023572649279
+   },
+   {
+    "t": "banking in both the digital and",
+    "h": 0.022608868035828733,
+    "x": 0.04069767681072408,
+    "y": 0.8562412347707288,
+    "w": 0.20494185553656682
+   },
+   {
+    "t": "of active users in HSBC history",
+    "h": 0.022293373712483522,
+    "x": 0.7760773117973974,
+    "y": 0.7411524643779714,
+    "w": 0.18333174690367693
+   },
+   {
+    "t": "concert in Hong Kong",
+    "h": 0.021160857373166753,
+    "x": 0.8239876621727258,
+    "y": 0.8203624476196182,
+    "w": 0.13548628489176429
+   },
+   {
+    "t": "Over 100,000 participants",
+    "h": 0.02069587694144015,
+    "x": 0.7936046507100579,
+    "y": 0.9218092567801022,
+    "w": 0.1671511634947762
+   },
+   {
+    "t": "Generated the highest number",
+    "h": 0.020687237026647987,
+    "x": 0.7674418636774469,
+    "y": 0.7657784012628197,
+    "w": 0.19331394679962643
+   },
+   {
+    "t": "in mobile banking active users",
+    "h": 0.0205338813813839,
+    "x": 0.7703488350117533,
+    "y": 0.6611909648683355,
+    "w": 0.19040698096865705
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Successfully blended physical and digital worlds to promote digital banking, achieving high engagement and user growth."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "HSBC MOBILE BANKING PRESENTS DUOVERSE",
+   "why_it_won": "Successfully blends real and virtual elements to promote digital banking, achieving high engagement and growth."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "It successfully blended physical and digital worlds, attracting over 100,000 participants and boosting active users."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Blended metaverse concert with banking, driving user growth and cultural relevance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "DUOVERSE",
+   "why_it_won": "Blends metaverse concert with banking, driving user growth through pop culture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Blended metaverse concert with banking, driving user growth and cultural relevance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative blend of digital and physical banking experiences."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "DUOVERSE",
+   "why_it_won": "Innovative blend of digital and physical banking experiences."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative blend of digital and physical experiences."
+  }
+ }
+}

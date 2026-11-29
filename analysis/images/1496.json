@@ -1,0 +1,148 @@
+{
+ "id": "1496",
+ "year": 2004,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Publicis",
+ "advertiser": "Smartone ",
+ "title": "Flower",
+ "md5": "7f6b2ec00b923476f77efd4aa17ef783",
+ "px": 1527,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/151.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:37:21",
+ "A": {
+  "px_w": 1527,
+  "px_h": 1116,
+  "aspect": 1.368,
+  "white_share": 0.542,
+  "dark_share": 0.242,
+  "saturation": 0.172,
+  "edge_density": 0.063,
+  "text_area": 0.288,
+  "h_seams": 11,
+  "v_seams": 3,
+  "dominant": "#A8A59A"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 96,
+  "ocr_zh": 0,
+  "ocr_latin": 87,
+  "zh_share": 0.0,
+  "headline_h": 0.026,
+  "median_h": 0.0201,
+  "type_ratio": 1.3,
+  "text_coverage": 0.021,
+  "ocr_text": "5. •） VO: Even if only one person in the world appreciates it, it's still worth sending. Sharing gets people closer.",
+  "blocks": [
+   {
+    "t": "VO: Even if only one person in the world appreciates it, it's still worth sending. Sharing gets people closer.",
+    "h": 0.026004030668621447,
+    "x": 0.20639535808704113,
+    "y": 0.08548707703517366,
+    "w": 0.7718023071289063
+   },
+   {
+    "t": "5.",
+    "h": 0.020052053370651968,
+    "x": 0.6482558145974162,
+    "y": 0.1769383703899191,
+    "w": 0.027616277694702207
+   },
+   {
+    "t": "•）",
+    "h": 0.013916500942162346,
+    "x": 0.9651162785757021,
+    "y": 0.18091451318034368,
+    "w": 0.0072674427032470845
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The personified characters and narrative effectively convey the message of sharing and connection."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "VO: Even if only one person in the world appreciates it, it's still worth sending. Sharing gets people closer.",
+   "why_it_won": "Charming animation effectively conveys the value of sharing and connection through a relatable narrative."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The narrative of a small, persistent creature creating beauty for others is heartwarming and effectively conveys the message of sharing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional storytelling through charming personified characters"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Emotional storytelling through personified objects resonates deeply with human connection themes."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through personified objects resonates deeply."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative storytelling through animated characters."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Even if only one person appreciates it",
+   "why_it_won": "Creative use of personification to convey connection."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Conveys a heartfelt message about connection and appreciation."
+  }
+ }
+}

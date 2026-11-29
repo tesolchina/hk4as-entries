@@ -1,0 +1,134 @@
+{
+ "id": "1354",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Advance Agro",
+ "title": "Busy Secretary",
+ "md5": "32c1e777229cd6c7d2efae9c57da75c6",
+ "px": 1148,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/031.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:25:55",
+ "A": {
+  "px_w": 1148,
+  "px_h": 644,
+  "aspect": 1.783,
+  "white_share": 0.039,
+  "dark_share": 0.0,
+  "saturation": 0.115,
+  "edge_density": 0.066,
+  "text_area": 0.208,
+  "h_seams": 6,
+  "v_seams": 0,
+  "dominant": "#919589"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 10,
+  "ocr_zh": 0,
+  "ocr_latin": 10,
+  "zh_share": 0.0,
+  "headline_h": 0.0472,
+  "median_h": 0.0472,
+  "type_ratio": 1.0,
+  "text_coverage": 0.008,
+  "ocr_text": "So Many Uses",
+  "blocks": [
+   {
+    "t": "So Many Uses",
+    "h": 0.04723707664884136,
+    "x": 0.7194767439076296,
+    "y": 0.13190730911282145,
+    "w": 0.16424418640136718
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous depiction of office drudgery and the product's versatility, using a sequential narrative."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "So Many Uses",
+   "why_it_won": "Cleverly uses a narrative sequence to demonstrate the product's versatility in a humorous, relatable office scenario."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses dark humor to highlight the versatility of the product, making it memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on office stress and printer overload"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "So Many Uses",
+   "why_it_won": "Visual gag reveals printer’s absurd overuse in office drudgery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun shows printer’s many uses humorously."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to highlight product versatility."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "So Many Uses",
+   "why_it_won": "Clever use of irony to highlight product versatility."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Humorous take on office life and technology."
+  }
+ }
+}

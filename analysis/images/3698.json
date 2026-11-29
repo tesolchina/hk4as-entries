@@ -1,0 +1,169 @@
+{
+ "id": "3698",
+ "year": 2019,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Leo Burnett HK",
+ "advertiser": "Cathay Pacific Airways",
+ "title": "Move Beyond Labels",
+ "md5": "b9cf06ba6010b8a66027619b9a5d684b",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/B-27-0129_2__CX2019038_CX-Label_RGB_3400x1706px.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:38:07",
+ "A": {
+  "px_w": 3400,
+  "px_h": 1706,
+  "aspect": 1.993,
+  "white_share": 0.38,
+  "dark_share": 0.049,
+  "saturation": 0.107,
+  "edge_density": 0.028,
+  "text_area": 0.07,
+  "h_seams": 7,
+  "v_seams": 17,
+  "dominant": "#B0B4B3"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 61,
+  "ocr_zh": 0,
+  "ocr_latin": 58,
+  "zh_share": 0.0,
+  "headline_h": 0.0862,
+  "median_h": 0.0642,
+  "type_ratio": 1.34,
+  "text_coverage": 0.049,
+  "ocr_text": "MOVE BEYOND LABELS www.cathaypacific.com ▶ CATHAY PACIFIC MOVE BEYOND",
+  "blocks": [
+   {
+    "t": "BEYOND",
+    "h": 0.08617267854607813,
+    "x": 0.6081353130893529,
+    "y": 0.4693103552162359,
+    "w": 0.18372937370749076
+   },
+   {
+    "t": "MOVE",
+    "h": 0.07712144393294795,
+    "x": 0.6103358732470049,
+    "y": 0.5585407274272645,
+    "w": 0.12816546271829043
+   },
+   {
+    "t": "LABELS",
+    "h": 0.07155539366173147,
+    "x": 0.6117939221225679,
+    "y": 0.393207810463406,
+    "w": 0.13833076028262858
+   },
+   {
+    "t": "▶ CATHAY PACIFIC",
+    "h": 0.056810285114319625,
+    "x": 0.7696077282158387,
+    "y": 0.06325004927902389,
+    "w": 0.16851171156939337
+   },
+   {
+    "t": "MOVE BEYOND",
+    "h": 0.023446658851113744,
+    "x": 0.8502906966325404,
+    "y": 0.0463071517326491,
+    "w": 0.11627907248104319
+   },
+   {
+    "t": "www.cathaypacific.com",
+    "h": 0.014492753801424008,
+    "x": 0.8459302312425131,
+    "y": 0.1826086955788091,
+    "w": 0.07848837459788605
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful message of inclusivity, well-executed with a striking visual and clear call to action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "MOVE BEYOND LABELS",
+   "why_it_won": "Boldly promotes inclusivity and challenges societal norms, aligning with modern brand values."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The image promotes inclusivity and acceptance, aligning with modern values. The aspirational message is clear and impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful inclusivity message with elegant visual storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "MOVE BEYOND LABELS",
+   "why_it_won": "Powerful visual metaphor for inclusivity and brand values."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Challenges norms with elegant, inclusive beachside imagery."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Promotes inclusivity and connection beyond societal labels."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "MOVE BEYOND LABELS",
+   "why_it_won": "Promotes inclusivity and connection through visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Promotes inclusivity and connection beyond societal labels."
+  }
+ }
+}

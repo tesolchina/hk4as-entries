@@ -1,0 +1,126 @@
+{
+ "id": "1597",
+ "year": 2006,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Calbee Four Seas Co. Ltd.",
+ "title": "Calbee Seaweed Potato Chip",
+ "md5": "c6e6865dc6340dd99bd02103e914a7da",
+ "px": 367,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/032.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:45:16",
+ "A": {
+  "px_w": 367,
+  "px_h": 1094,
+  "aspect": 0.335,
+  "white_share": 0.099,
+  "dark_share": 0.001,
+  "saturation": 0.179,
+  "edge_density": 0.026,
+  "text_area": 0.036,
+  "h_seams": 41,
+  "v_seams": 9,
+  "dominant": "#716F5B"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The personified chip bag creates a humorous and memorable narrative, effectively engaging the audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "The ad uses a personified chip to tell a story of resilience, leading to the product, which is a creative way to engage the audience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "why_it_won": "The personification of a chip bag walking through life is humorous and memorable, creating an ironic narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun links snack to adventure, evoking aspiration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "How can new Business Potato Chips be born?",
+   "why_it_won": "Visual metaphor turns snack into heroic journey, ironic text elevates mundane product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun turns snack into heroic symbol against adversity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of imagery to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Would facing 'sense of adventure'?",
+   "why_it_won": "Creative use of imagery to evoke exploration."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual metaphor to convey a message."
+  }
+ }
+}

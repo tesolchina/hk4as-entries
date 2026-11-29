@@ -1,0 +1,162 @@
+{
+ "id": "974",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Sunday ",
+ "title": "Mr Asia",
+ "md5": "a06fdda0a1a347f21e81567279bab9bf",
+ "px": 1020,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/025.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:06:50",
+ "A": {
+  "px_w": 1020,
+  "px_h": 1504,
+  "aspect": 0.678,
+  "white_share": 0.089,
+  "dark_share": 0.123,
+  "saturation": 0.469,
+  "edge_density": 0.228,
+  "text_area": 0.737,
+  "h_seams": 3,
+  "v_seams": 0,
+  "dominant": "#967650"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 97,
+  "ocr_zh": 32,
+  "ocr_latin": 49,
+  "zh_share": 0.395,
+  "headline_h": 0.1341,
+  "median_h": 0.0147,
+  "type_ratio": 9.14,
+  "text_coverage": 0.039,
+  "ocr_text": "漫遊東南亞先生 LADlEs Anp CEntLEmen, SVTDAY已經同全球100多個用能供购商我妥協議。灣数到 客戶限系業線：21130000 www.suroaY.com TeasiKe SUNDAY",
+  "blocks": [
+   {
+    "t": "漫遊東南亞先生",
+    "h": 0.13411849975585932,
+    "x": 0.411121623440407,
+    "y": 0.5239350402680583,
+    "w": 0.12501808324043023
+   },
+   {
+    "t": "LADlEs Anp CEntLEmen, SVTDAY已經同全球100多個用能供购商我妥協議。灣数到",
+    "h": 0.01824984550476072,
+    "x": 0.034200435983799904,
+    "y": 0.10843680928676691,
+    "w": 0.9016304128641224
+   },
+   {
+    "t": "TeasiKe SUNDAY",
+    "h": 0.014674418449401871,
+    "x": 0.7580299799143139,
+    "y": 0.05232558152275801,
+    "w": 0.1841541729142181
+   },
+   {
+    "t": "客戶限系業線：21130000",
+    "h": 0.010174418449401812,
+    "x": 0.03854389790437304,
+    "y": 0.052325581478820826,
+    "w": 0.19057815686791343
+   },
+   {
+    "t": "www.suroaY.com",
+    "h": 0.008720930099487267,
+    "x": 0.246252675879424,
+    "y": 0.052325581468592675,
+    "w": 0.14132762447570985
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous visual pun on \"Mr. Southeast Asia\" to promote roaming services."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "你都可以做漫遊東南亜先生",
+   "why_it_won": "Cleverly uses a beauty pageant winner to symbolize being a 'Mr. Roaming Southeast Asia', making a mundane service aspirational and humorous."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses humor and irony by presenting a 'Mr. Southeast Asia' in a pageant setting to promote roaming services."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Luxury framing elevates travel to pageantry, merging opulence with aspiration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "你都可以做漫遊東南亞先生",
+   "why_it_won": "Luxury framing + muscular model + sash creates bold, aspirational travel fantasy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Luxurious frame elevates travel ad into regal, aspirational fantasy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Unique blend of culture and fitness, striking visual appeal."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Ladies and Gentlemen, SUNDAY",
+   "why_it_won": "Strong visual impact and cultural relevance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique blend of culture and body positivity."
+  }
+ }
+}

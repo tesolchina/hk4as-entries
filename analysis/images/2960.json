@@ -1,0 +1,211 @@
+{
+ "id": "2960",
+ "year": 2010,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd.",
+ "advertiser": "SPCA",
+ "title": "Think Your Place is Small?",
+ "md5": "17c69e6be11fac48844a2b47286b1dee",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/D-30-0851_1__SPCA_Board.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:07:47",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2000,
+  "aspect": 1.7,
+  "white_share": 0.505,
+  "dark_share": 0.043,
+  "saturation": 0.262,
+  "edge_density": 0.094,
+  "text_area": 0.332,
+  "h_seams": 2,
+  "v_seams": 2,
+  "dominant": "#BFAF9E"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 644,
+  "ocr_zh": 12,
+  "ocr_latin": 613,
+  "zh_share": 0.019,
+  "headline_h": 0.0882,
+  "median_h": 0.015,
+  "type_ratio": 5.88,
+  "text_coverage": 0.089,
+  "ocr_text": "Think your place is small？ Hong Kong is famous for its crampea residential conditions. Could we use this to raise public awareness of the plight of battery-farmed chickens？ Most of Hong Kong's chicken meat and eggs are produced by battery farming. Our task for the SPCA was simple - make people aware of the issue. We knew shock tactics wouldn't work. So we decided to provoke thought instead. By creating die-cut DMs in the shape of chickens, we transformed apartment building letterboxes into battery farms. In doing so, we highlighted the cruel living conditions that battery-farmed chickens and hens must endure. A Think your place is small？ The more people who turn avay from battery farmed chicken SUPPORT THE CAUSE AGAINST BATTERY FARMING， SPCA 愛護動物協會 SPCA 愛護動物協會",
+  "blocks": [
+   {
+    "t": "Think your place is small？",
+    "h": 0.08817211914062506,
+    "x": 0.03035095137219153,
+    "y": 0.8379890430687306,
+    "w": 0.5454593075022978
+   },
+   {
+    "t": "A",
+    "h": 0.051851852416992195,
+    "x": 0.17151162839276027,
+    "y": 0.5777777776803928,
+    "w": 0.04215116164263555
+   },
+   {
+    "t": "SPCA",
+    "h": 0.0313642082214356,
+    "x": 0.8821255153762947,
+    "y": 0.11518209346119712,
+    "w": 0.061330364451688824
+   },
+   {
+    "t": "愛護動物協會",
+    "h": 0.030545949935913086,
+    "x": 0.8822176285116834,
+    "y": 0.08596159314102636,
+    "w": 0.09312288172104788
+   },
+   {
+    "t": "letterboxes into battery farms. In doing so, we highlighted the cruel living conditions that battery-farmed",
+    "h": 0.019683664321899386,
+    "x": 0.22523994609938347,
+    "y": 0.766727276489197,
+    "w": 0.30824125402113967
+   },
+   {
+    "t": "Think your place is small？",
+    "h": 0.01879348945617676,
+    "x": 0.8182271979696383,
+    "y": 0.6530325218832282,
+    "w": 0.1063309344123391
+   },
+   {
+    "t": "SPCA",
+    "h": 0.01722609138488762,
+    "x": 0.8643382354429894,
+    "y": 0.423950498342325,
+    "w": 0.02553009481991042
+   },
+   {
+    "t": "battery-farmed chickens？",
+    "h": 0.015000000000000124,
+    "x": 0.04069767424156095,
+    "y": 0.7579999999106584,
+    "w": 0.10029069788315717
+   },
+   {
+    "t": "residential conditions. Could we use this",
+    "h": 0.015000000000000013,
+    "x": 0.0392441824295566,
+    "y": 0.7925000000072622,
+    "w": 0.15988372802734374
+   },
+   {
+    "t": "simple - make people aware of the issue. We knew shock tactics wouldn't work. So we decided to provoke",
+    "h": 0.015000000000000013,
+    "x": 0.22529069192179904,
+    "y": 0.800000000205929,
+    "w": 0.3139534983915441
+   },
+   {
+    "t": "thought instead. By creating die-cut DMs in the shape of chickens, we transformed apartment building",
+    "h": 0.015000000000000013,
+    "x": 0.2252907051631791,
+    "y": 0.7850000001232891,
+    "w": 0.2994185862821691
+   },
+   {
+    "t": "Hong Kong is famous for its crampea",
+    "h": 0.014814814567565948,
+    "x": 0.040697675493265605,
+    "y": 0.8098765433409083,
+    "w": 0.14680232328527112
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the cramped living conditions of Hong Kong residents to highlight the plight of battery-farmed chickens."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Think your place is small?",
+   "why_it_won": "Cleverly uses a familiar local problem to highlight animal cruelty, creating a memorable and impactful direct mail piece."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The direct mail piece cleverly uses the familiar shape of a chicken to highlight the cramped conditions of battery farms, creating a strong visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor linking cramped homes to battery cages."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Think your place is small?",
+   "why_it_won": "Visual metaphor powerfully links cramped homes to battery cages, provoking empathy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Turned mailboxes into battery cages to shock public about chicken farming."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative awareness of battery-farmed chickens' plight."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Think your place is small?",
+   "why_it_won": "Effectively highlights the plight of battery-farmed chickens."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about battery-farmed chickens creatively."
+  }
+ }
+}

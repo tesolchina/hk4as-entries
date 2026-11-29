@@ -1,0 +1,204 @@
+{
+ "id": "1179",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "TBWA\\Hong Kong",
+ "advertiser": "Tait Asia Ltd ",
+ "title": "Mind Your Head",
+ "md5": "9bd6d285b944a4ee9eab1fc41401c99e",
+ "px": 1404,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/119.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:14:55",
+ "A": {
+  "px_w": 1404,
+  "px_h": 993,
+  "aspect": 1.414,
+  "white_share": 0.664,
+  "dark_share": 0.007,
+  "saturation": 0.049,
+  "edge_density": 0.061,
+  "text_area": 0.248,
+  "h_seams": 12,
+  "v_seams": 4,
+  "dominant": "#C1C0BF"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 207,
+  "ocr_zh": 2,
+  "ocr_latin": 199,
+  "zh_share": 0.01,
+  "headline_h": 0.0496,
+  "median_h": 0.0322,
+  "type_ratio": 1.54,
+  "text_coverage": 0.049,
+  "ocr_text": "SUPERS HOT DANDERS NATIONAL HOSTESS IP MUSIC VIDEO 0D ATMOSPHERE 包星 LINO YOUR NEXO MIND YOUR HEAD These signs were stuck on doorways of hostess nightclubs in Wanchai （Hong Kong）. A timely reminder, to all those looking for a big night out on the town.",
+  "blocks": [
+   {
+    "t": "MIND YOUR HEAD",
+    "h": 0.049570026964244285,
+    "x": 0.6454948201140357,
+    "y": 0.5307237148217014,
+    "w": 0.15233700561523444
+   },
+   {
+    "t": "包星",
+    "h": 0.0394255828317861,
+    "x": 0.35490608212193353,
+    "y": 0.6332583027582427,
+    "w": 0.04729427719116214
+   },
+   {
+    "t": "NATIONAL HOSTESS",
+    "h": 0.037834716483929665,
+    "x": 0.03952144075972132,
+    "y": 0.6316687411783439,
+    "w": 0.10577500915527342
+   },
+   {
+    "t": "SUPERS",
+    "h": 0.03536067892503536,
+    "x": 0.18168604971015398,
+    "y": 0.6753889679079335,
+    "w": 0.1293604583740234
+   },
+   {
+    "t": "IP MUSIC VIDEO",
+    "h": 0.03341766530081447,
+    "x": 0.039517176859708354,
+    "y": 0.6125139025642259,
+    "w": 0.08945224761962889
+   },
+   {
+    "t": "HOT DANDERS",
+    "h": 0.03221834093711673,
+    "x": 0.041055846419570656,
+    "y": 0.6576942993544809,
+    "w": 0.07914233016967773
+   },
+   {
+    "t": "0D ATMOSPHERE",
+    "h": 0.029514222367649556,
+    "x": 0.03711656538476913,
+    "y": 0.5918727313423707,
+    "w": 0.09290816497802734
+   },
+   {
+    "t": "LINO YOUR NEXO",
+    "h": 0.02421500220831574,
+    "x": 0.22436832439943255,
+    "y": 0.590301288724697,
+    "w": 0.0642971420288086
+   },
+   {
+    "t": "in Wanchai （Hong Kong）. A timely reminder, to all those",
+    "h": 0.022630834512022635,
+    "x": 0.5494186112947621,
+    "y": 0.21145685988892882,
+    "w": 0.38372091674804687
+   },
+   {
+    "t": "looking for a big night out on the town.",
+    "h": 0.01859957156795078,
+    "x": 0.5508720897469507,
+    "y": 0.1765913759585681,
+    "w": 0.2688953552246094
+   },
+   {
+    "t": "These signs were stuck on doorways of hostess nightclubs",
+    "h": 0.01857198043456343,
+    "x": 0.5537790760805464,
+    "y": 0.2524752473121413,
+    "w": 0.39970928955078133
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a common warning sign to deliver a humorous, double-entendre message relevant to the venue."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "MIND YOUR HEAD",
+   "why_it_won": "Cleverly uses existing signage to create a humorous and memorable message for a specific audience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of \"Mind Your Head\" in a nightclub context is clever and unexpected, creating an ironic and memorable message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty visual pun on nightclub safety and nightlife excess."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "MIND YOUR HEAD",
+   "why_it_won": "Witty visual pun on nightclub signage, subverting safety warning into nightlife tease."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty warning sign in nightlife context, blending safety with humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of signage to convey humor and caution."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Mind Your Head",
+   "why_it_won": "Clever signage captures nightlife culture."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever signage captures nightlife culture in Wanchai."
+  }
+ }
+}

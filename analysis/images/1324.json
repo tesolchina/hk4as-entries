@@ -1,0 +1,126 @@
+{
+ "id": "1324",
+ "year": 2003,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Janssen Pharmaceutica ",
+ "title": "Pigeon",
+ "md5": "affaca3564891c544708f42b03e79250",
+ "px": 1596,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/007.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:24:04",
+ "A": {
+  "px_w": 1596,
+  "px_h": 2388,
+  "aspect": 0.668,
+  "white_share": 0.03,
+  "dark_share": 0.117,
+  "saturation": 0.203,
+  "edge_density": 0.018,
+  "text_area": 0.052,
+  "h_seams": 48,
+  "v_seams": 33,
+  "dominant": "#7F8B8E"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses pigeons pecking at dandruff to visually represent the product's benefit in a humorous way."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "專治頭皮與尷尬",
+   "why_it_won": "Cleverly uses an exaggerated, humorous scenario to highlight the product's benefit for an embarrassing problem."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of pigeons pecking at dandruff on a man's shoulder effectively communicates the product's purpose with humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Doves on shoulder imply dandruff; clever, humorous, memorable visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "專治頭皮與尷尬",
+   "why_it_won": "Visual pun: pigeons = dandruff. Irony + absurdity make it memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Doves on head mimic dandruff, cleverly linking nature to product benefit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to convey product message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "A unique bond with nature",
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique blend of humor and visual storytelling."
+  }
+ }
+}

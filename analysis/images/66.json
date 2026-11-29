@@ -1,0 +1,211 @@
+{
+ "id": "66",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "The Ball Partnership",
+ "advertiser": "Hwa Kay Thai (HK) Ltd",
+ "title": "Puma Revolution",
+ "md5": "082d4b526473a4699f1a190e0301b9f9",
+ "px": 456,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/064e.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:56:15",
+ "A": {
+  "px_w": 456,
+  "px_h": 1446,
+  "aspect": 0.315,
+  "white_share": 0.849,
+  "dark_share": 0.092,
+  "saturation": 0.062,
+  "edge_density": 0.069,
+  "text_area": 0.213,
+  "h_seams": 32,
+  "v_seams": 10,
+  "dominant": "#E0DFDF"
+ },
+ "B": {
+  "ocr_blocks": 30,
+  "ocr_chars": 348,
+  "ocr_zh": 0,
+  "ocr_latin": 344,
+  "zh_share": 0.0,
+  "headline_h": 0.0241,
+  "median_h": 0.0185,
+  "type_ratio": 1.3,
+  "text_coverage": 0.211,
+  "ocr_text": "BRONZE Adeertiser HWA KAY THAI DEVELOPMENT CO LTD Product/Service PUMA Entry Title PUMA REVOLUTION Agency THE BALL PARTNERSHIP Creative Director MIKE CHU Writer CLARENCE CHU/SHEILA SHEE Art Director MIKE CHU Client Sereice RONALD YUE Agency Producer CANDY TSE Production House SHOOTING GALLERY Director LARRY SHIU Cameraman LARRY SHIU Editor NELSON NG - TOUCHES LTD. Production House Producer EDMUND CHEUNG",
+  "blocks": [
+   {
+    "t": "Entry Title",
+    "h": 0.024073263168335024,
+    "x": 0.3660290651821816,
+    "y": 0.5797455848375058,
+    "w": 0.24725487118675593
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.021229148864746028,
+    "x": 0.3037647910667948,
+    "y": 0.29712820773662285,
+    "w": 0.36747041732545876
+   },
+   {
+    "t": "PUMA REVOLUTION",
+    "h": 0.02094002723693844,
+    "x": 0.24113344373767473,
+    "y": 0.5640509451147842,
+    "w": 0.5010471888950893
+   },
+   {
+    "t": "NELSON NG - TOUCHES LTD.",
+    "h": 0.02073739147186282,
+    "x": 0.13276950592931863,
+    "y": 0.08914184895544941,
+    "w": 0.7137127588665673
+   },
+   {
+    "t": "Art Director",
+    "h": 0.020336662292480434,
+    "x": 0.353931693002452,
+    "y": 0.39337497597420157,
+    "w": 0.2713032798161582
+   },
+   {
+    "t": "Product/Service",
+    "h": 0.02004119586944586,
+    "x": 0.3204159030058907,
+    "y": 0.6303661868524886,
+    "w": 0.33847021678137407
+   },
+   {
+    "t": "Agency",
+    "h": 0.019999999999999907,
+    "x": 0.40416666581018523,
+    "y": 0.5339999997739483,
+    "w": 0.17083333333333328
+   },
+   {
+    "t": "Writer",
+    "h": 0.019359045982360823,
+    "x": 0.4192542730907908,
+    "y": 0.4418183507609458,
+    "w": 0.14902016775948657
+   },
+   {
+    "t": "LARRY SHIU",
+    "h": 0.01909943675994874,
+    "x": 0.33311922563375007,
+    "y": 0.13743190942274075,
+    "w": 0.3087615482390873
+   },
+   {
+    "t": "Cameraman",
+    "h": 0.018862396240234336,
+    "x": 0.3535048625370176,
+    "y": 0.15617686909352713,
+    "w": 0.26804225861080117
+   },
+   {
+    "t": "MIKE CHU",
+    "h": 0.01862906074523929,
+    "x": 0.36240871343510433,
+    "y": 0.3751999053426368,
+    "w": 0.2585159059554812
+   },
+   {
+    "t": "Director",
+    "h": 0.018609468460083045,
+    "x": 0.39855136695168586,
+    "y": 0.2039090078513468,
+    "w": 0.18204771980406748
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The bronze medal is clearly displayed, signifying the award received for the campaign."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award certificate, not an advertisement. It provides no ad content to judge."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The bronze medal object is clearly displayed, indicating an award. The text is well-organized and easy to read."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean layout, strong branding, award recognition"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object focus, clean layout, strong brand association"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist bronze coin design with clean typography wins bronze."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Strong visual impact and effective branding."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "PUMA REVOLUTION",
+   "why_it_won": "Strong visual representation of brand identity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of branding and visual identity."
+  }
+ }
+}

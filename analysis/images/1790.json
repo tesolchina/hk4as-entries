@@ -1,0 +1,126 @@
+{
+ "id": "1790",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "TBWA\\Tequila Hong Kong",
+ "advertiser": "THE DISRUPTION CONSULTANCY",
+ "title": "OUR WORLD",
+ "md5": "65a313ae1235fb3d46d165f0b7ff85b2",
+ "px": 569,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/282.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:58:29",
+ "A": {
+  "px_w": 569,
+  "px_h": 407,
+  "aspect": 1.398,
+  "white_share": 0.618,
+  "dark_share": 0.0,
+  "saturation": 0.094,
+  "edge_density": 0.022,
+  "text_area": 0.059,
+  "h_seams": 12,
+  "v_seams": 19,
+  "dominant": "#E8E1D5"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Complex illustration effectively visualizes business processes and client relationships, demonstrating sophisticated conceptual thinking."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly visualizes complex business processes as an intricate, functional machine."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The illustration uses a complex, machine-like metaphor to represent business processes, making it visually engaging and thought-provoking."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever mechanical metaphor for complex processes, clean layout"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Clever mechanical metaphor for complex systems, visually engaging and conceptually layered."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever mechanical metaphors for abstract concepts, clean layout"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of client services."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Innovative Solutions for Our Clients",
+   "why_it_won": "Unique visual representation of creativity and innovation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of abstract concepts."
+  }
+ }
+}

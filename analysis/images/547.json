@@ -1,0 +1,155 @@
+{
+ "id": "547",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "ABC Communications Ltd",
+ "title": "Push",
+ "md5": "36ba105e43bea8bfad9699c168bf7342",
+ "px": 1152,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/092b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:27:26",
+ "A": {
+  "px_w": 1152,
+  "px_h": 1524,
+  "aspect": 0.756,
+  "white_share": 0.134,
+  "dark_share": 0.205,
+  "saturation": 0.369,
+  "edge_density": 0.114,
+  "text_area": 0.451,
+  "h_seams": 0,
+  "v_seams": 2,
+  "dominant": "#9CA379"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 18,
+  "ocr_zh": 6,
+  "ocr_latin": 12,
+  "zh_share": 0.333,
+  "headline_h": 0.1374,
+  "median_h": 0.098,
+  "type_ratio": 1.4,
+  "text_coverage": 0.146,
+  "ocr_text": "ABC佳訊 OK台FANS 大募集 ACI",
+  "blocks": [
+   {
+    "t": "OK台FANS",
+    "h": 0.1374265289306641,
+    "x": 0.26848068807838105,
+    "y": 0.11044576048896848,
+    "w": 0.5516071622333829
+   },
+   {
+    "t": "ABC佳訊",
+    "h": 0.10697768783569328,
+    "x": 0.34541753181497176,
+    "y": 0.20427722809691096,
+    "w": 0.40062358391978753
+   },
+   {
+    "t": "大募集",
+    "h": 0.08911179733276375,
+    "x": 0.3869456584908223,
+    "y": 0.04117250246178816,
+    "w": 0.29726115231791495
+   },
+   {
+    "t": "ACI",
+    "h": 0.017441860198974535,
+    "x": 0.85192307697042,
+    "y": 0.05377907004586158,
+    "w": 0.046153845610442
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic illustration and bold text create an urgent call to action, effectively engaging the audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "ABC佳訊 QK台FANS 大募集",
+   "why_it_won": "Bold, comic-style illustration with clear call to action. The character's expression and crowd convey excitement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated character and bold text create an urgent, attention-grabbing call to action for fans."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold visual metaphor for fan power, instantly engaging and culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "ABC佳訊 QK台FANS 大募集",
+   "why_it_won": "Visual punch + cultural wit + bold typography = instant fan magnet."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold crowd contrast highlights lone figure’s intensity and urgency."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to engage the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "ABC 佳訊 Q.K 台 FANS 大募集",
+   "why_it_won": "Creative use of humor to engage audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

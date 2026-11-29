@@ -1,0 +1,162 @@
+{
+ "id": "21",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "J. Walter Thompson",
+ "title": "Kidney Opera",
+ "md5": "d4c15dc6ff8cd073aa80e1b357b1bc3c",
+ "px": 1033,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/018b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:52:03",
+ "A": {
+  "px_w": 1033,
+  "px_h": 1482,
+  "aspect": 0.697,
+  "white_share": 0.985,
+  "dark_share": 0.002,
+  "saturation": 0.0,
+  "edge_density": 0.018,
+  "text_area": 0.054,
+  "h_seams": 34,
+  "v_seams": 35,
+  "dominant": "#FCFCFC"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 102,
+  "ocr_zh": 0,
+  "ocr_latin": 99,
+  "zh_share": 0.0,
+  "headline_h": 0.0178,
+  "median_h": 0.0161,
+  "type_ratio": 1.1,
+  "text_coverage": 0.02,
+  "ocr_text": "Who wouki have thought vou coukl help kiciney paticnts by cionitting your cars for a night. ENIOY YOT'R NIGHT AT THE OPERA.",
+  "blocks": [
+   {
+    "t": "Who wouki have thought",
+    "h": 0.017771020889282174,
+    "x": 0.33928004569738757,
+    "y": 0.7931726286208604,
+    "w": 0.24013991061720996
+   },
+   {
+    "t": "vou coukl help kiciney",
+    "h": 0.016197674274444518,
+    "x": 0.35208333507869477,
+    "y": 0.6468023259032316,
+    "w": 0.21041666520719376
+   },
+   {
+    "t": "your cars for a night.",
+    "h": 0.016139534473419204,
+    "x": 0.3562499991313746,
+    "y": 0.3545000004215565,
+    "w": 0.19583333479280624
+   },
+   {
+    "t": "paticnts by cionitting",
+    "h": 0.015999999523162778,
+    "x": 0.3583333382933403,
+    "y": 0.5000000001397464,
+    "w": 0.19166665645035647
+   },
+   {
+    "t": "ENIOY YOT'R NIGHT AT THE OPERA.",
+    "h": 0.013791670799255362,
+    "x": 0.07697096463759899,
+    "y": 0.11329388452750566,
+    "w": 0.47733388980115676
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun and wordplay to promote opera attendance for a good cause."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Who would have thought you could help kidney patients by donating your ears for a night.",
+   "why_it_won": "Clever visual pun combining ears and kidneys to promote opera attendance for charity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun equating ears with kidneys, creating an unexpected and memorable call to action for a good cause."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links ears to kidneys, promoting donation with wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun transforms ears into kidneys, making donation memorable and clever."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links ears to kidneys, promoting donation with wit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of ears to promote organ donation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Who would have thought",
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever play on words and visuals to promote organ donation."
+  }
+ }
+}

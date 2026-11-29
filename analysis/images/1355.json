@@ -1,0 +1,176 @@
+{
+ "id": "1355",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nestle Hong Kong Limited",
+ "title": "Classroom",
+ "md5": "5a69351ca5e51244e99575e1f87bce7c",
+ "px": 2357,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/032.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:26:01",
+ "A": {
+  "px_w": 2357,
+  "px_h": 1410,
+  "aspect": 1.672,
+  "white_share": 0.175,
+  "dark_share": 0.136,
+  "saturation": 0.166,
+  "edge_density": 0.136,
+  "text_area": 0.558,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#A6A098"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 88,
+  "ocr_zh": 43,
+  "ocr_latin": 33,
+  "zh_share": 0.566,
+  "headline_h": 0.0657,
+  "median_h": 0.0222,
+  "type_ratio": 2.96,
+  "text_coverage": 0.022,
+  "ocr_text": "雀巢 UAIN VO：雀巢怪獸Lam Lam脷雪條 VO：之前硬磞磞，之後條條fing，不過唔好亂咁fing呀！ SFX：啪 ！ 男：哎吔！ VO：全新黑加侖子味，雀巢怪獸Lam Lam脷雪條！",
+  "blocks": [
+   {
+    "t": "雀巢",
+    "h": 0.0656549927190686,
+    "x": 0.17964261239592863,
+    "y": 0.7542441757915938,
+    "w": 0.04520348960611151
+   },
+   {
+    "t": "UAIN",
+    "h": 0.029212283411770068,
+    "x": 0.17732558198336673,
+    "y": 0.7304964538676284,
+    "w": 0.04360464935691
+   },
+   {
+    "t": "VO：之前硬磞磞，之後條條fing，不過唔好亂咁fing呀！",
+    "h": 0.024822695035461084,
+    "x": 0.6715116308510248,
+    "y": 0.5482269504275001,
+    "w": 0.2703488311897
+   },
+   {
+    "t": "VO：全新黑加侖子味，雀巢怪獸Lam Lam脷雪條！",
+    "h": 0.022161399219053024,
+    "x": 0.6715116290386554,
+    "y": 0.04822695001964561,
+    "w": 0.24563953247587988
+   },
+   {
+    "t": "男：哎吔！",
+    "h": 0.022078771117731266,
+    "x": 0.34738372121343447,
+    "y": 0.05097087411246293,
+    "w": 0.0494186038987125
+   },
+   {
+    "t": "VO：雀巢怪獸Lam Lam脷雪條",
+    "h": 0.022051228868200434,
+    "x": 0.02034884029622036,
+    "y": 0.5531914893065379,
+    "w": 0.15261627274918496
+   },
+   {
+    "t": "SFX：啪 ！",
+    "h": 0.019858156028368823,
+    "x": 0.02180232615064802,
+    "y": 0.053191489596586705,
+    "w": 0.04651162662781125
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous animation effectively conveys product benefits in a relatable school setting."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Engaging visual storytelling with clear product integration and a memorable character."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustrations are engaging and the product is clearly integrated into the narrative, making it memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns and classroom chaos make snack ads unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "雀巢怪獸Lam Lam剝雪條",
+   "why_it_won": "Visual puns + school chaos make snack feel rebellious and fun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual puns and exaggerated expressions engage viewers humorously."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to engage the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Unleash Your Inner Monster with Lam Lam!",
+   "why_it_won": "Creative use of humor and illustration to engage audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  }
+ }
+}

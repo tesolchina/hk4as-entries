@@ -1,0 +1,155 @@
+{
+ "id": "2982",
+ "year": 2010,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Greenpeace",
+ "title": "Drought",
+ "md5": "a0f377e94e9f6190da70c2e9300454a5",
+ "px": 800,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/I-54-0685_1__Greenpeace%20Drought.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:08:36",
+ "A": {
+  "px_w": 800,
+  "px_h": 565,
+  "aspect": 1.416,
+  "white_share": 0.615,
+  "dark_share": 0.057,
+  "saturation": 0.018,
+  "edge_density": 0.249,
+  "text_area": 0.578,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#C3C3C2"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 89,
+  "ocr_zh": 36,
+  "ocr_latin": 37,
+  "zh_share": 0.493,
+  "headline_h": 0.0792,
+  "median_h": 0.0325,
+  "type_ratio": 2.44,
+  "text_coverage": 0.032,
+  "ocr_text": "GREENPEACE htp:/carfeeday.greenpesco.org.on/ ，加劇氣候験化，導致乾單連年、9.22支特無車日 一路駕髮，阿時一路然•每天，私家車提放二飯化",
+  "blocks": [
+   {
+    "t": "，加劇氣候験化，導致乾單連年、9.22支特無車日",
+    "h": 0.07918901416465174,
+    "x": 0.7602845886632301,
+    "y": 0.29393458590460686,
+    "w": 0.22437667846679688
+   },
+   {
+    "t": "GREENPEACE",
+    "h": 0.034979423112301955,
+    "x": 0.8328488356039359,
+    "y": 0.9403292185770524,
+    "w": 0.14970930480957034
+   },
+   {
+    "t": "一路駕髮，阿時一路然•每天，私家車提放二飯化",
+    "h": 0.02993375113598007,
+    "x": 0.466324448591399,
+    "y": 0.27723011018183874,
+    "w": 0.23581277465820316
+   },
+   {
+    "t": "htp:/carfeeday.greenpesco.org.on/",
+    "h": 0.014516956069989595,
+    "x": 0.8328488344982095,
+    "y": 0.9238683129219669,
+    "w": 0.15116279602050786
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly illustrates the environmental impact of driving by forming tire tracks from polluting elements."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly illustrates the environmental impact of driving by forming tire tracks from elements of pollution and consumption."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly illustrates the destructive impact of car usage by depicting tire tracks made of environmental and societal harms."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Tire tracks hide pollution visuals; clever, urgent environmental call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Tire tracks reveal hidden pollution; visual metaphor powerfully demands action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Tire tracks reveal pollution sources; clever, urgent environmental call to action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of tire tracks to convey environmental message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "A road to a greener future",
+   "why_it_won": "Clever use of tire tracks to convey environmental message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of tire tracks to convey environmental message."
+  }
+ }
+}

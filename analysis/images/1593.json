@@ -1,0 +1,126 @@
+{
+ "id": "1593",
+ "year": 2006,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Jardine Restaurant Group - Pizza Hut Hong Kong",
+ "title": "PETER",
+ "md5": "b516bb537e247a001b596dcdabe7d67b",
+ "px": 364,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/063.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:45:06",
+ "A": {
+  "px_w": 364,
+  "px_h": 482,
+  "aspect": 0.755,
+  "white_share": 0.068,
+  "dark_share": 0.002,
+  "saturation": 0.216,
+  "edge_density": 0.048,
+  "text_area": 0.086,
+  "h_seams": 0,
+  "v_seams": 2,
+  "dominant": "#83755B"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses stretched cheese to create a spooky, Halloween-themed visual pun for Pizza Hut."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "SPOOKY CHEESE",
+   "why_it_won": "Cleverly uses stretched cheese to create a spooky, Halloween-themed visual pun for Pizza Hut."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated, stringy cheese creates a spooky, intriguing visual, perfectly complementing the \"Spooky Cheese\" text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cheese holes mimic spooky eyes, clever visual pun for Halloween."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Spooky Cheese $188",
+   "why_it_won": "Bold texture + price shock creates memorable luxury cheese hook."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Close-up texture highlights cheese holes creatively"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of cheese to evoke Halloween spirit."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "SPooky Cheese",
+   "why_it_won": "Clever use of imagery to convey product theme."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of cheese to evoke Halloween spirit."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "331",
+ "year": 1993,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bozell Limited",
+ "advertiser": "Seiko",
+ "title": "We're The Clock",
+ "md5": "77ac33a41361b7e1f07cdb2f3348d942",
+ "px": 1077,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/189.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:12:22",
+ "A": {
+  "px_w": 1077,
+  "px_h": 1252,
+  "aspect": 0.86,
+  "white_share": 0.502,
+  "dark_share": 0.056,
+  "saturation": 0.227,
+  "edge_density": 0.044,
+  "text_area": 0.162,
+  "h_seams": 16,
+  "v_seams": 9,
+  "dominant": "#CDB1A6"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 206,
+  "ocr_zh": 93,
+  "ocr_latin": 98,
+  "zh_share": 0.487,
+  "headline_h": 0.1483,
+  "median_h": 0.0119,
+  "type_ratio": 12.5,
+  "text_coverage": 0.087,
+  "ocr_text": "FIMIN Barcctona 92 OFFICIAL TIMER SEIKO SEIKO OLYMPIA OFFICIAL TIMER “WE 'RE THE CLOCK” MVO：我哋唔會偏幫任何人，或者 俾同情分；我哋唔會可憐任何人， 亦吸會有私心更加嗎係要打败人。 我哋就係時間，爲運動員嘅表現作 出準確評分，我地係成功嘅見证， 我哋係第二十五居奥林匹克運動會 大會指定計時。 粉工表，見証成功 SEIKO THE MEASURE OF GREATNESS",
+  "blocks": [
+   {
+    "t": "FIMIN",
+    "h": 0.14833765411376953,
+    "x": 0.018298925578529916,
+    "y": 0.2843372222754156,
+    "w": 0.3484988900118096
+   },
+   {
+    "t": "Barcctona 92",
+    "h": 0.036092201232910126,
+    "x": 0.4718088330702183,
+    "y": 0.30300296158614415,
+    "w": 0.11186176566190503
+   },
+   {
+    "t": "SEIKO",
+    "h": 0.03350888824462894,
+    "x": 0.48111991261907755,
+    "y": 0.21628420155817263,
+    "w": 0.12513299986373544
+   },
+   {
+    "t": "OFFICIAL TIMER",
+    "h": 0.0279475116729736,
+    "x": 0.47466989867841003,
+    "y": 0.2400578548048693,
+    "w": 0.129952506131904
+   },
+   {
+    "t": "SEIKO",
+    "h": 0.02345164585113524,
+    "x": 0.6300423270614517,
+    "y": 0.16850673570883146,
+    "w": 0.12167210246241367
+   },
+   {
+    "t": "THE MEASURE OF GREATNESS",
+    "h": 0.013186046600341839,
+    "x": 0.5726351386630208,
+    "y": 0.04349999981829611,
+    "w": 0.23648647929346833
+   },
+   {
+    "t": "大會指定計時。",
+    "h": 0.01200000000000001,
+    "x": 0.34628378537938437,
+    "y": 0.07249999977875388,
+    "w": 0.08952702367028526
+   },
+   {
+    "t": "亦吸會有私心更加嗎係要打败人。",
+    "h": 0.0119999999999999,
+    "x": 0.3496621587218918,
+    "y": 0.12050000007062811,
+    "w": 0.1858108165652253
+   },
+   {
+    "t": "俾同情分；我哋唔會可憐任何人，",
+    "h": 0.011732558250427294,
+    "x": 0.34797297286715595,
+    "y": 0.1322674419558617,
+    "w": 0.18749999999999994
+   },
+   {
+    "t": "我哋係第二十五居奥林匹克運動會",
+    "h": 0.01169767427444457,
+    "x": 0.3462837805823499,
+    "y": 0.08430232567534701,
+    "w": 0.19087838461232742
+   },
+   {
+    "t": "我哋就係時間，爲運動員嘅表現作",
+    "h": 0.01163953495025638,
+    "x": 0.3479729779536412,
+    "y": 0.10899999999009957,
+    "w": 0.1858107988224474
+   },
+   {
+    "t": "粉工表，見証成功",
+    "h": 0.011627906799316468,
+    "x": 0.34797297364393776,
+    "y": 0.04941860488522554,
+    "w": 0.0996621597644895
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses documentary-style photography to convey the brand's role in Olympic precision and success."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "SEIKO OLYMPIA OFFICIAL TIMER \"WE'RE THE CLOCK\"",
+   "why_it_won": "Effectively uses documentary sports imagery to convey precision and the brand's role in athletic achievement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The collage effectively conveys the brand's role in capturing pivotal Olympic moments, emphasizing precision and the spirit of competition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotionally resonant Olympic moments tied to precision timing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WE'RE THE CLOCK",
+   "why_it_won": "Emotionally ties Seiko to Olympic triumph through authentic moments."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Celebrates Olympic spirit with precision timing and human triumph."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the spirit of the Olympics and timing excellence."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "SEIKO OLYMPIA OFFICIAL TIMER",
+   "why_it_won": "Strong visual narrative of timing and achievement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the spirit of the Olympics with dynamic visuals."
+  }
+ }
+}

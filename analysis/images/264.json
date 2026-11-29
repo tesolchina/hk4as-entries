@@ -1,0 +1,197 @@
+{
+ "id": "264",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Best",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Gallery 13",
+ "title": "Nipple",
+ "md5": "948f6bc5f924fe2aaf1849f549a735fc",
+ "px": 547,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/041.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:07:56",
+ "A": {
+  "px_w": 547,
+  "px_h": 774,
+  "aspect": 0.707,
+  "white_share": 0.826,
+  "dark_share": 0.033,
+  "saturation": 0.019,
+  "edge_density": 0.076,
+  "text_area": 0.259,
+  "h_seams": 20,
+  "v_seams": 7,
+  "dominant": "#DFE0DE"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 262,
+  "ocr_zh": 0,
+  "ocr_latin": 251,
+  "zh_share": 0.0,
+  "headline_h": 0.0386,
+  "median_h": 0.0268,
+  "type_ratio": 1.44,
+  "text_coverage": 0.2,
+  "ocr_text": "IN NEW YORK THERE'S A MAN WHO HANGS HEAVY WEIGHTS FROM PINS STUCK THROUGH HIS NIPPLES AND SCROTUM. IT'S NOT A PLEASANT SIGHT AND PEOPLE. USUALLY MEN. REGULARLY FAINT. HE CALLS IT MODERN ART. SO FAR IT HASN'T SOLD VERY WELL, BUT THEN ARTISTS ARE SUPPOSED TO STRUGGLE. NOWONDER MODERN CHINESEARTIS SO POPULAR Gailenl3",
+  "blocks": [
+   {
+    "t": "IN NEW YORK THERE'S A MAN WHO",
+    "h": 0.038572273254394496,
+    "x": 0.15795958621086498,
+    "y": 0.8788293662055566,
+    "w": 0.7745008239314444
+   },
+   {
+    "t": "AND PEOPLE. USUALLY MEN. REGULARLY",
+    "h": 0.03649999999999998,
+    "x": 0.15195072630066325,
+    "y": 0.3384999995054834,
+    "w": 0.7782340690472507
+   },
+   {
+    "t": "IT HASN'T SOLD VERY WELL, BUT THEN",
+    "h": 0.03529575729370116,
+    "x": 0.14953048303890193,
+    "y": 0.19351101240382984,
+    "w": 0.7769338561925389
+   },
+   {
+    "t": "SCROTUM. IT'S NOT A PLEASANT SIGHT",
+    "h": 0.029789947509765602,
+    "x": 0.1538956553298644,
+    "y": 0.41065374542714494,
+    "w": 0.7784287427068601
+   },
+   {
+    "t": "ARTISTS ARE SUPPOSED TO STRUGGLE.",
+    "h": 0.02825597763061527,
+    "x": 0.1496761040649163,
+    "y": 0.1263286398761706,
+    "w": 0.7828776617198551
+   },
+   {
+    "t": "STUCK THROUGH HIS NIPPLES AND",
+    "h": 0.02531032657623289,
+    "x": 0.15592223619181278,
+    "y": 0.7164902582628345,
+    "w": 0.7744012856921854
+   },
+   {
+    "t": "HANGS HEAVY WEIGHTS FROM PINS",
+    "h": 0.025090272903442346,
+    "x": 0.1579872671608866,
+    "y": 0.797901664654191,
+    "w": 0.7743989547880569
+   },
+   {
+    "t": "FAINT. HE CALLS IT MODERN ART. SO FAR",
+    "h": 0.02490517711639406,
+    "x": 0.15187063208621024,
+    "y": 0.2684628616630814,
+    "w": 0.7804601688196164
+   },
+   {
+    "t": "NOWONDER MODERN CHINESEARTIS SO POPULAR",
+    "h": 0.01612790727615354,
+    "x": 0.14989732529508482,
+    "y": 0.057999999581885286,
+    "w": 0.566735123306555
+   },
+   {
+    "t": "Gailenl3",
+    "h": 0.013081395149230901,
+    "x": 0.7843942499448767,
+    "y": 0.0639534884858125,
+    "w": 0.1314168387794764
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses shock value and irony to highlight the appeal of Chinese art by contrasting it with extreme Western art."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "NO WONDER MODERN CHINESE ART IS SO POPULAR.",
+   "why_it_won": "Boldly uses shock value and irony to highlight the appeal of modern Chinese art by contrasting it with extreme Western art."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses shock value and irony to highlight the popularity of modern Chinese art, creating a memorable and impactful message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Sharp irony mocks art world; bold, minimalist, unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Sharp irony mocks art world; image + text collide for biting cultural critique."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Sharp irony mocks art world pretensions with absurd body art claim."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Provocative commentary on modern art and societal perceptions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Modern Art and Its Struggles",
+   "why_it_won": "Provocative commentary on art and societal perceptions."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "It challenges perceptions of modern art humorously."
+  }
+ }
+}

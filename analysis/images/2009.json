@@ -1,0 +1,141 @@
+{
+ "id": "2009",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Life Yoga",
+ "title": "Sweat Campaign",
+ "md5": "512fc75ed0362c96ebb5380ac1e66198",
+ "px": 2154,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/044.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:03:07",
+ "A": {
+  "px_w": 2154,
+  "px_h": 1530,
+  "aspect": 1.408,
+  "white_share": 0.945,
+  "dark_share": 0.0,
+  "saturation": 0.021,
+  "edge_density": 0.023,
+  "text_area": 0.082,
+  "h_seams": 17,
+  "v_seams": 25,
+  "dominant": "#FCF9F7"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 49,
+  "ocr_zh": 0,
+  "ocr_latin": 45,
+  "zh_share": 0.0,
+  "headline_h": 0.0369,
+  "median_h": 0.0257,
+  "type_ratio": 1.44,
+  "text_coverage": 0.01,
+  "ocr_text": "www.lifeyoga.com.hk Swad of you Rob, Hto Yogeo LIFEyegal",
+  "blocks": [
+   {
+    "t": "Swad of you Rob, Hto Yogeo LIFEyegal",
+    "h": 0.0368779824450125,
+    "x": 0.7340116267619671,
+    "y": 0.0408997952286706,
+    "w": 0.22965116509709427
+   },
+   {
+    "t": "www.lifeyoga.com.hk",
+    "h": 0.014459280874214886,
+    "x": 0.029069768042336807,
+    "y": 0.05098039185310166,
+    "w": 0.07412790565880338
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun representing fat melting away through hot yoga, effectively communicating the benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Sweat off your flab. Hot Yoga at LIFEYoga",
+   "why_it_won": "Clever visual metaphor for sweating and weight loss, directly linking to hot yoga."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of melting fat into a yoga pose is clever and directly communicates the benefit of hot yoga."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Sweat stain cleverly mimics yoga pose, witty and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Sweat off your flab. Hot Yoga at LIFEyoga",
+   "why_it_won": "Visually witty: sweat forms a yoga pose, merging concept and image cleverly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Sweat forms yoga pose—clever, minimal, memorable visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of yoga through art."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Sweat off your Rob. Hot Yoga at LIFE yoga",
+   "why_it_won": "Clever use of imagery to convey the concept of yoga."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of minimalism to convey a message."
+  }
+ }
+}

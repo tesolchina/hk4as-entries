@@ -1,0 +1,142 @@
+{
+ "id": "603",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Swire Loxley Ltd ",
+ "title": "Drill",
+ "md5": "683040eb7de0bd64774eaf97e3322889",
+ "px": 1014,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/023.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:31:53",
+ "A": {
+  "px_w": 1014,
+  "px_h": 1476,
+  "aspect": 0.687,
+  "white_share": 0.899,
+  "dark_share": 0.001,
+  "saturation": 0.054,
+  "edge_density": 0.005,
+  "text_area": 0.015,
+  "h_seams": 57,
+  "v_seams": 41,
+  "dominant": "#F6F2E9"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 28,
+  "ocr_zh": 0,
+  "ocr_latin": 28,
+  "zh_share": 0.0,
+  "headline_h": 0.0182,
+  "median_h": 0.0087,
+  "type_ratio": 2.09,
+  "text_coverage": 0.004,
+  "ocr_text": "TROIAN FORM FITTING TIIEE COVPOX",
+  "blocks": [
+   {
+    "t": "TROIAN",
+    "h": 0.018212991714477544,
+    "x": 0.8200555976488562,
+    "y": 0.032534958787574064,
+    "w": 0.1231788735202306
+   },
+   {
+    "t": "FORM FITTING",
+    "h": 0.008720930099487267,
+    "x": 0.822410147451481,
+    "y": 0.02180232565648066,
+    "w": 0.11205074082642497
+   },
+   {
+    "t": "TIIEE COVPOX",
+    "h": 0.007499999999999951,
+    "x": 0.8202959835679375,
+    "y": 0.008499999955521864,
+    "w": 0.145877377261588
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using a drill to represent \"form fitting\" for Trojan, implying precision and security."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "FORM FITTING",
+   "why_it_won": "Clever visual pun using an X-ray of a drill to imply 'form fitting' for the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 191 (char 190)"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun merges drill and condom for bold, memorable brand message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun merges drill and condom—shocking, memorable, and on-brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Drill shaped like Trojan condom—clever, bold, unforgettable visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a strong message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Trojan Form Fitting",
+   "why_it_won": "Clever use of imagery to convey brand message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a message."
+  }
+ }
+}

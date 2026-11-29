@@ -1,0 +1,155 @@
+{
+ "id": "17",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "BMW Concessionaire Ltd ",
+ "title": "Watch Out",
+ "md5": "2111d0a989ac08f715879b523682eff9",
+ "px": 876,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/013b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:51:38",
+ "A": {
+  "px_w": 876,
+  "px_h": 1200,
+  "aspect": 0.73,
+  "white_share": 0.939,
+  "dark_share": 0.007,
+  "saturation": 0.002,
+  "edge_density": 0.027,
+  "text_area": 0.095,
+  "h_seams": 42,
+  "v_seams": 14,
+  "dominant": "#F7F7F6"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 86,
+  "ocr_zh": 0,
+  "ocr_latin": 83,
+  "zh_share": 0.0,
+  "headline_h": 0.0528,
+  "median_h": 0.012,
+  "type_ratio": 4.4,
+  "text_coverage": 0.042,
+  "ocr_text": "WATCH OUT FOR LADY DRIVERS. Ireaser Asn Pactesrs Sty prorhant THE T2TH OUEEN SIRIKIT CUP, SPONSORED BY",
+  "blocks": [
+   {
+    "t": "WATCH OUT FOR LADY DRIVERS.",
+    "h": 0.05275730133056644,
+    "x": 0.19852968917244024,
+    "y": 0.33978833543800324,
+    "w": 0.6709654507571703
+   },
+   {
+    "t": "THE T2TH OUEEN SIRIKIT CUP, SPONSORED BY",
+    "h": 0.013499999999999956,
+    "x": 0.3645418295245296,
+    "y": 0.17999999999514005,
+    "w": 0.2848605639313998
+   },
+   {
+    "t": "Ireaser Asn Pactesrs Sty",
+    "h": 0.010500000000000065,
+    "x": 0.21713147541062,
+    "y": 0.3080000000203388,
+    "w": 0.1693227062486622
+   },
+   {
+    "t": "prorhant",
+    "h": 0.010174418449401812,
+    "x": 0.18924302943640145,
+    "y": 0.2863372095495238,
+    "w": 0.07370517678456764
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on \"lady drivers\" using a golf ball, creating an ironic and memorable ad for a golf tournament."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "WATCH OUT FOR LADY DRIVERS.",
+   "why_it_won": "Clever visual pun on 'drivers' in golf context, engaging headline, and clear, concise design."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The headline uses a common phrase with a double meaning, creating a clever and ironic tone for a golf tournament."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'lady drivers' with golf ball on tee."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "WATCH OUT FOR LADY DRIVERS.",
+   "why_it_won": "Visual pun + irony subverts gender trope with golf ball."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: golf ball on tee mimics lady driver warning."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay and visual humor engage the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "WATCH OUT FOR LADY DRIVERS.",
+   "why_it_won": "Clever use of visual pun to challenge stereotypes."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever play on words with a humorous twist."
+  }
+ }
+}

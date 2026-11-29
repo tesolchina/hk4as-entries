@@ -1,0 +1,205 @@
+{
+ "id": "484",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "South China Morning Post ",
+ "title": "Dog/Moby Dick/Haystack",
+ "md5": "5f38993b42681b697aaff46917b1ebec",
+ "px": 660,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/026a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:21:32",
+ "A": {
+  "px_w": 660,
+  "px_h": 1518,
+  "aspect": 0.435,
+  "white_share": 0.637,
+  "dark_share": 0.009,
+  "saturation": 0.088,
+  "edge_density": 0.148,
+  "text_area": 0.456,
+  "h_seams": 14,
+  "v_seams": 6,
+  "dominant": "#E9DFE0"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 238,
+  "ocr_zh": 0,
+  "ocr_latin": 209,
+  "zh_share": 0.0,
+  "headline_h": 0.0161,
+  "median_h": 0.0102,
+  "type_ratio": 1.58,
+  "text_coverage": 0.031,
+  "ocr_text": "THE BOOK ITTHIS PICTIRE？ （BTTHE WE.G CAN YOU FIND THE BOOK INTH PTUTUREP 2mEweり・ ih 2,treil EAX YOE FERHE THE BOOK IN TxtsBKzuBE？ IFWER DBRICAEN AT TE US （Irrd ITEL KAES TF（ISSD ZRE 347,DCST REIK.GuruzS SOKKErP & TIE SCUTH GENGA MORSNC POrT FAMTY B00ESHO9 Ar- 212,L0VEL 2. TLYEI SAGARE，",
+  "blocks": [
+   {
+    "t": "THE BOOK IN TxtsBKzuBE？",
+    "h": 0.01609302282333369,
+    "x": 0.5466666594899292,
+    "y": 0.2529069768792729,
+    "w": 0.3433333473644037
+   },
+   {
+    "t": "THE BOOK ITTHIS PICTIRE？",
+    "h": 0.013499999999999956,
+    "x": 0.5600000031175236,
+    "y": 0.9474999997941682,
+    "w": 0.3199999929844648
+   },
+   {
+    "t": "THE BOOK INTH PTUTUREP",
+    "h": 0.01200000000000001,
+    "x": 0.5466666734986813,
+    "y": 0.6029999997625693,
+    "w": 0.33999998596892955
+   },
+   {
+    "t": "CAN YOU FIND",
+    "h": 0.01172093009948727,
+    "x": 0.6233333331633333,
+    "y": 0.6162790698677837,
+    "w": 0.18333333333333335
+   },
+   {
+    "t": "2mEweり・",
+    "h": 0.010394948005676308,
+    "x": 0.5619697529042711,
+    "y": 0.41777265444171685,
+    "w": 0.06911796482130028
+   },
+   {
+    "t": "（BTTHE WE.G",
+    "h": 0.010326248168945229,
+    "x": 0.5660687724036811,
+    "y": 0.7817712193270481,
+    "w": 0.10784121984722972
+   },
+   {
+    "t": "SOKKErP & TIE SCUTH GENGA MORSNC",
+    "h": 0.010220930099487324,
+    "x": 0.5733333417488685,
+    "y": 0.0537790699468107,
+    "w": 0.273333319302263
+   },
+   {
+    "t": "EAX YOE FERHE",
+    "h": 0.010197674274444624,
+    "x": 0.6366666679641589,
+    "y": 0.27180232576076413,
+    "w": 0.13999999473834868
+   },
+   {
+    "t": "IFWER",
+    "h": 0.009000000000000008,
+    "x": 0.566666666011529,
+    "y": 0.12200000006578315,
+    "w": 0.0433333342102753
+   },
+   {
+    "t": "POrT FAMTY B00ESHO9 Ar- 212,L0VEL 2.",
+    "h": 0.009000000000000008,
+    "x": 0.5700000033716175,
+    "y": 0.04499999980653524,
+    "w": 0.2866666596511315
+   },
+   {
+    "t": "（Irrd ITEL KAES TF（ISSD ZRE 347,DCST",
+    "h": 0.008720930099487378,
+    "x": 0.5799999980486803,
+    "y": 0.08284883728254622,
+    "w": 0.25666667017443434
+   },
+   {
+    "t": "ih 2,treil",
+    "h": 0.007500000000000062,
+    "x": 0.5866666647461162,
+    "y": 0.3865000000089903,
+    "w": 0.0900000035077676
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "RemoteDisconnected: Remote end closed connection without response"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "CAN YOU FIND THE BOOK IN THIS PICTURE?",
+   "why_it_won": "Engaging, playful illustrations and text create a puzzle that highlights the bookshop's extensive search service."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The whimsical illustrations and playful text create an engaging and memorable advertisement for a book-finding service."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Whimsical illustrations engage readers to search for books creatively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "CAN YOU FIND THE BOOK IN THIS PICTURE?",
+   "why_it_won": "Whimsical illustrations invite engagement; clever visual puns reinforce book search service."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns engage readers with playful book search theme."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging and playful approach to encourage reading."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "playful",
+   "clarity_1_5": 4,
+   "headline_on_board": "CAN YOU FIND THE BOOK IN THIS PICTURE?",
+   "why_it_won": "Engaging and interactive design encourages viewer participation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging and playful visual puzzles for readers."
+  }
+ }
+}

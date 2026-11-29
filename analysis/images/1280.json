@@ -1,0 +1,141 @@
+{
+ "id": "1280",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Comb",
+ "md5": "fce3f0c5eb887939fbedf86f5f452c20",
+ "px": 2340,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/091.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:20:04",
+ "A": {
+  "px_w": 2340,
+  "px_h": 1571,
+  "aspect": 1.489,
+  "white_share": 0.098,
+  "dark_share": 0.841,
+  "saturation": 0.175,
+  "edge_density": 0.02,
+  "text_area": 0.101,
+  "h_seams": 23,
+  "v_seams": 26,
+  "dominant": "#34312E"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 24,
+  "ocr_zh": 13,
+  "ocr_latin": 9,
+  "zh_share": 0.591,
+  "headline_h": 0.0152,
+  "median_h": 0.0119,
+  "type_ratio": 1.27,
+  "text_coverage": 0.002,
+  "ocr_text": "1 莊花校就高据、合VSSASSOON 發發了法發赛",
+  "blocks": [
+   {
+    "t": "1",
+    "h": 0.015151514048491466,
+    "x": 4.527047416897703e-11,
+    "y": 0.03246753327156948,
+    "w": 0.005813953204032702
+   },
+   {
+    "t": "莊花校就高据、合VSSASSOON 發發了法發赛",
+    "h": 0.00865800811437556,
+    "x": 0.7223837231317979,
+    "y": 0.04112554161380788,
+    "w": 0.1773255698701255
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual exaggeration of fingers as a comb effectively communicates the product's detangling benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "呢把機就掃描,全靠VS SASSOON洗髮露及護髮素。",
+   "why_it_won": "Clever visual metaphor for hair as fingers, implying strength and manageability from the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated hands with ten fingers effectively convey the product's ability to create voluminous hair."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Hands form comb shape, cleverly linking product to function."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "呢把梳就係梳，全靠VS SASSOON洗髮露及護髮素。",
+   "why_it_won": "Visual pun on comb/hands is clever, minimalist, and instantly memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Hands form梳子 shape, cleverly linking to hair product function."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Symbolizes care and attention to hair health."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Open Hands for New Possibilities",
+   "why_it_won": "Strong visual metaphor for openness and potential."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Symbolizes openness and readiness to receive."
+  }
+ }
+}

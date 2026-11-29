@@ -1,0 +1,148 @@
+{
+ "id": "999",
+ "year": 2000,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Gallery",
+ "advertiser": "Gallery Ltd ",
+ "title": "Big & Small",
+ "md5": "b74d605a6d922de1db54112210ba7ac4",
+ "px": 1117,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/048.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:08:58",
+ "A": {
+  "px_w": 1117,
+  "px_h": 1499,
+  "aspect": 0.745,
+  "white_share": 0.136,
+  "dark_share": 0.226,
+  "saturation": 0.421,
+  "edge_density": 0.108,
+  "text_area": 0.391,
+  "h_seams": 0,
+  "v_seams": 1,
+  "dominant": "#894F56"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 21,
+  "ocr_zh": 0,
+  "ocr_latin": 21,
+  "zh_share": 0.0,
+  "headline_h": 0.0251,
+  "median_h": 0.0211,
+  "type_ratio": 1.19,
+  "text_coverage": 0.007,
+  "ocr_text": "a passion for art that unt",
+  "blocks": [
+   {
+    "t": "a passion",
+    "h": 0.025060146331786992,
+    "x": 0.5567351514653864,
+    "y": 0.6370689642363081,
+    "w": 0.11494941455405838
+   },
+   {
+    "t": "for art",
+    "h": 0.021061153411865208,
+    "x": 0.5573547677542456,
+    "y": 0.6202833770302969,
+    "w": 0.08607019002005556
+   },
+   {
+    "t": "that unt",
+    "h": 0.02005675888061509,
+    "x": 0.55708665253141,
+    "y": 0.5979894833545047,
+    "w": 0.11572102796311345
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual metaphor for passion and danger, with clear, impactful imagery and good composition."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "a passion for art that unfo",
+   "why_it_won": "Strong visual metaphor for the destructive power of art, with a clear, if somewhat ambiguous, message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The stark contrast between the red background and the objects creates a powerful visual impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Juxtaposes weapons with art tools to critique violence in creativity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "a passion for art that unfolds",
+   "why_it_won": "Visual pun: guns as art tools. Irony shocks, elevates mundane stationery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Juxtaposes violence with art, provoking thought on creativity's cost."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful commentary on violence and art."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "A passion for art that unfolds",
+   "why_it_won": "Strong visual contrast and provocative imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Provokes thought on violence and art."
+  }
+ }
+}

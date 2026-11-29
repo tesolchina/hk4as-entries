@@ -1,0 +1,141 @@
+{
+ "id": "1090",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "SUNDAY",
+ "title": "Taxi Driver",
+ "md5": "6799fa1b77acbab146b41625319e0513",
+ "px": 870,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/003.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:09:10",
+ "A": {
+  "px_w": 870,
+  "px_h": 1263,
+  "aspect": 0.689,
+  "white_share": 0.109,
+  "dark_share": 0.001,
+  "saturation": 0.102,
+  "edge_density": 0.02,
+  "text_area": 0.088,
+  "h_seams": 50,
+  "v_seams": 39,
+  "dominant": "#5E585A"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 18,
+  "ocr_zh": 0,
+  "ocr_latin": 13,
+  "zh_share": 0.0,
+  "headline_h": 0.065,
+  "median_h": 0.0377,
+  "type_ratio": 1.72,
+  "text_coverage": 0.011,
+  "ocr_text": "$0.1/min feeks lce Su",
+  "blocks": [
+   {
+    "t": "$0.1/min",
+    "h": 0.06498390579223623,
+    "x": 0.5508265077533944,
+    "y": 0.04154361721642186,
+    "w": 0.15373045059004786
+   },
+   {
+    "t": "feeks lce Su",
+    "h": 0.010500000000000065,
+    "x": 0.8185654015108735,
+    "y": 0.027500000106965183,
+    "w": 0.08860759430596032
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Evokes the feeling of a long, cheap phone call on Sunday, capturing intimacy and emotion."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 2,
+   "headline_on_board": "$0.1/min",
+   "why_it_won": "Evokes a sense of urgency and late-night activity, aligning with the product's offering."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The dark, grainy photos create a sense of unease and mystery, effectively conveying the 'scary' aspect of the Sunday offer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "High-contrast horror visuals shock viewers into noticing the low price."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "SUNDAY scary ride $0.1/min",
+   "why_it_won": "High-contrast horror visuals shock viewers into remembering the promo."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Dark, tense scenes contrast with cheap rate offer, creating ironic urgency."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 2,
+   "why_it_won": "Captivating visuals convey urgency and irony effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 2,
+   "headline_on_board": "$0.41/min",
+   "why_it_won": "Effective use of suspense and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a haunting narrative through visual storytelling."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "945",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Baygon ",
+ "title": "Housewife",
+ "md5": "97ba2c08fb86aa74dfa6dc7a652ef76c",
+ "px": 633,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/005.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:04:58",
+ "A": {
+  "px_w": 633,
+  "px_h": 1535,
+  "aspect": 0.412,
+  "white_share": 0.133,
+  "dark_share": 0.401,
+  "saturation": 0.419,
+  "edge_density": 0.201,
+  "text_area": 0.55,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#5F5B4A"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 10,
+  "ocr_zh": 10,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0494,
+  "median_h": 0.0422,
+  "type_ratio": 1.17,
+  "text_coverage": 0.002,
+  "ocr_text": "明郁文人 富經拆散無數",
+  "blocks": [
+   {
+    "t": "富經拆散無數",
+    "h": 0.049418601989746125,
+    "x": 0.6443661921493412,
+    "y": 0.8735465135763478,
+    "w": 0.021126770278782514
+   },
+   {
+    "t": "明郁文人",
+    "h": 0.03488372039794929,
+    "x": 0.6690140810544828,
+    "y": 0.8880813959638161,
+    "w": 0.017605640355823016
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of the woman holding insecticide behind her back, combined with the text, creates a humorous and memorable ad."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "呢個女人! 曾經拆散無數家庭!",
+   "why_it_won": "Clever visual pun and headline create an ironic, memorable message about pest control."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The juxtaposition of the woman's innocent appearance with the hidden insecticide creates a humorous and ironic message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic domestic scene with subtle product integration"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "呢個女人，曾經拆散無數家庭！",
+   "why_it_won": "Humanizes product through real-life narrative, subtle humor, emotional resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Intimate dual perspective reveals quiet domestic resilience."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures everyday life with a unique perspective."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "This is not just a shirt!",
+   "why_it_won": "Unique perspective on everyday life."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a candid moment in everyday life."
+  }
+ }
+}

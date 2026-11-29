@@ -1,0 +1,135 @@
+{
+ "id": "2014",
+ "year": 2009,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "McDonald's Restaurants (Hong Kong) Limited",
+ "title": "Star Delivery",
+ "md5": "1001b47f43afdbff6469cfc5024df21c",
+ "px": 1393,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/126.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:03:33",
+ "A": {
+  "px_w": 1393,
+  "px_h": 1644,
+  "aspect": 0.847,
+  "white_share": 0.296,
+  "dark_share": 0.275,
+  "saturation": 0.304,
+  "edge_density": 0.082,
+  "text_area": 0.355,
+  "h_seams": 6,
+  "v_seams": 1,
+  "dominant": "#927A75"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 23,
+  "ocr_zh": 0,
+  "ocr_latin": 23,
+  "zh_share": 0.0,
+  "headline_h": 0.0159,
+  "median_h": 0.0149,
+  "type_ratio": 1.07,
+  "text_coverage": 0.003,
+  "ocr_text": "Star Delivery by Eason Chan",
+  "blocks": [
+   {
+    "t": "Star Delivery by",
+    "h": 0.01591687488555904,
+    "x": 0.10092218860616452,
+    "y": 0.4078574795720683,
+    "w": 0.10519470431024942
+   },
+   {
+    "t": "Eason Chan",
+    "h": 0.01383118057250976,
+    "x": 0.11484028957109987,
+    "y": 0.3978809213616423,
+    "w": 0.08078254240322
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the excitement and surprise of a celebrity delivery, creating a memorable brand experience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "Star Delivery by Eason Chan",
+   "why_it_won": "Captures genuine moments of celebrity interaction, creating a feel-good, aspirational brand connection."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 182 (char 181)"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic human moments elevate brand connection beyond product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Authentic human moments elevate brand service into emotional connection."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Celebrity delivery sparks joy, humanizes brand, drives emotional connection."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures genuine moments of joy and community engagement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "Star Delivery by Eason Chan",
+   "why_it_won": "Captures genuine moments of joy and connection."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures joyful moments of celebration and community."
+  }
+ }
+}

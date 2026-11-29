@@ -1,0 +1,211 @@
+{
+ "id": "111",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "British American Tobacco (H.K.) Ltd ",
+ "title": "World Cup Final",
+ "md5": "f39b16f2b6b37e2664c57f992202dc8c",
+ "px": 513,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/073f.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:48:15",
+ "A": {
+  "px_w": 513,
+  "px_h": 1485,
+  "aspect": 0.345,
+  "white_share": 0.857,
+  "dark_share": 0.044,
+  "saturation": 0.011,
+  "edge_density": 0.081,
+  "text_area": 0.237,
+  "h_seams": 16,
+  "v_seams": 11,
+  "dominant": "#E4E5E4"
+ },
+ "B": {
+  "ocr_blocks": 34,
+  "ocr_chars": 390,
+  "ocr_zh": 0,
+  "ocr_latin": 377,
+  "zh_share": 0.0,
+  "headline_h": 0.0479,
+  "median_h": 0.0192,
+  "type_ratio": 2.5,
+  "text_coverage": 0.228,
+  "ocr_text": "S ｜LVER AA'S Advertiser BRITISH AMERICAN TOBACCO （H.K.） LTD Product/Sereice VICEROY Entry Title WORLD CUP FINAL Agency OGILVY & MATHER （HK） PTELTD Creative Director GRAHAM WOODALL Writer GRAHAM WOODALL/ EDWARD CHEUNG/ ANTHONY CHAN Art Director BENNY CHUNG Client Sereice CHARLES ANDERSON Agency Producer CLEMENT SHAW Production House MOVIOLA PRODUCTIONS LTD Director DAVID TSUI Cameraman RICHARD WONG Editor ADRIAN BRADY - TOUCHES LTD Music SCHTUNG MUSIC",
+  "blocks": [
+   {
+    "t": "AA'S",
+    "h": 0.04787288665771483,
+    "x": 0.612899396075948,
+    "y": 0.8249390690885067,
+    "w": 0.08425086201101106
+   },
+   {
+    "t": "GRAHAM WOODALL",
+    "h": 0.023628868103027334,
+    "x": 0.22416193880077936,
+    "y": 0.4763675162380461,
+    "w": 0.4644148232280344
+   },
+   {
+    "t": "MOVIOLA PRODUCTIONS LTD",
+    "h": 0.02344777679443355,
+    "x": 0.11599774919969033,
+    "y": 0.20809152455533164,
+    "w": 0.663836669921875
+   },
+   {
+    "t": "Production House",
+    "h": 0.022177103042602564,
+    "x": 0.2783244501631885,
+    "y": 0.22797599844644056,
+    "w": 0.3433339436848958
+   },
+   {
+    "t": "Editor",
+    "h": 0.02160489463806159,
+    "x": 0.3768974291857206,
+    "y": 0.08973026776160198,
+    "w": 0.1339230855305989
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.021583160400390655,
+    "x": 0.3528601813387715,
+    "y": 0.5864617522677231,
+    "w": 0.21483970310377032
+   },
+   {
+    "t": "ADRIAN BRADY - TOUCHES LTD",
+    "h": 0.02152574729919432,
+    "x": 0.091338710596627,
+    "y": 0.07118397664488252,
+    "w": 0.7048982482025589
+   },
+   {
+    "t": "SCHTUNG MUSIC",
+    "h": 0.02080260848999027,
+    "x": 0.24520716055834194,
+    "y": 0.025469039811834238,
+    "w": 0.39708176764889036
+   },
+   {
+    "t": "Cameraman",
+    "h": 0.020690076828002946,
+    "x": 0.32480141279144675,
+    "y": 0.1362066858872496,
+    "w": 0.2420638374660326
+   },
+   {
+    "t": "GRAHAM WOODALL/",
+    "h": 0.02050325202941894,
+    "x": 0.21623630657661844,
+    "y": 0.43088514498895647,
+    "w": 0.47590681435405346
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.020114942550659154,
+    "x": 0.28749999961890244,
+    "y": 0.27442528736989047,
+    "w": 0.32916666666666666
+   },
+   {
+    "t": "Director",
+    "h": 0.020049205780029333,
+    "x": 0.3650849399937144,
+    "y": 0.18192368971560757,
+    "w": 0.165694228462551
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "A clear, concise award entry board for a Silver award, detailing all key personnel and companies involved."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "This is an award entry board, not an advertisement. It simply lists credits for an award-winning piece."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an entry board for an award, not an advertisement. It lists credits for a campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist award design with strong typographic hierarchy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "Minimalist award design; clean hierarchy; strong typographic presence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun merging coin and trophy design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Strong visual impact and effective branding."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "World Cup Final",
+   "why_it_won": "Strong visual impact and effective branding."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative execution and impactful messaging."
+  }
+ }
+}

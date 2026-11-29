@@ -1,0 +1,155 @@
+{
+ "id": "911",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "SUNDAY",
+ "title": "Donkey",
+ "md5": "41f98f430ff3aafcd676685df3adf235",
+ "px": 1176,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/078.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:49:48",
+ "A": {
+  "px_w": 1176,
+  "px_h": 1668,
+  "aspect": 0.705,
+  "white_share": 0.472,
+  "dark_share": 0.037,
+  "saturation": 0.247,
+  "edge_density": 0.034,
+  "text_area": 0.1,
+  "h_seams": 22,
+  "v_seams": 17,
+  "dominant": "#D6AFB4"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 27,
+  "ocr_zh": 0,
+  "ocr_latin": 24,
+  "zh_share": 0.0,
+  "headline_h": 0.0591,
+  "median_h": 0.0516,
+  "type_ratio": 1.15,
+  "text_coverage": 0.04,
+  "ocr_text": "feels、 0O Cike： feele Iik SUNDAY",
+  "blocks": [
+   {
+    "t": "feels、",
+    "h": 0.05909860992431648,
+    "x": 0.04914222914817377,
+    "y": 0.5227762767607051,
+    "w": 0.16357121027953236
+   },
+   {
+    "t": "feele Iik SUNDAY",
+    "h": 0.05204103469848631,
+    "x": 0.042832726735989035,
+    "y": 0.10290968179486082,
+    "w": 0.40293189515458777
+   },
+   {
+    "t": "Cike：",
+    "h": 0.05118313789367679,
+    "x": 0.7910978023412754,
+    "y": 0.5234997525651023,
+    "w": 0.1724719000200854
+   },
+   {
+    "t": "0O",
+    "h": 0.02200000000000002,
+    "x": 0.7505154634982564,
+    "y": 0.5464999995446396,
+    "w": 0.03298969133525875
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a playful object and sequential panels to build a relatable feeling of Sunday relaxation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "feels like SUNDAY",
+   "why_it_won": "The playful animation of the object effectively conveys a feeling of relaxation and joy, making the message memorable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The playful cow figure and vibrant colors evoke a cheerful, Sunday-like feeling, effectively conveying the message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Whimsical cow personifies Sunday’s joy, blending playfulness with brand warmth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "feels like SUNDAY",
+   "why_it_won": "Whimsical cow + bold type creates joyful, memorable brand moment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Whimsical cow personification evokes Sunday joy effectively."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of character to evoke emotions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "feels like SUNDAY",
+   "why_it_won": "Creative use of imagery and text to evoke emotion."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of a character to convey emotions."
+  }
+ }
+}

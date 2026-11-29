@@ -1,0 +1,211 @@
+{
+ "id": "62",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Government Info Services Dept.",
+ "title": "Toilet Paper",
+ "md5": "0c130464f7a65a085c9f8140138cec36",
+ "px": 528,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/064a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:55:56",
+ "A": {
+  "px_w": 528,
+  "px_h": 1338,
+  "aspect": 0.395,
+  "white_share": 0.86,
+  "dark_share": 0.056,
+  "saturation": 0.038,
+  "edge_density": 0.068,
+  "text_area": 0.191,
+  "h_seams": 24,
+  "v_seams": 12,
+  "dominant": "#E3E2E1"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 319,
+  "ocr_zh": 0,
+  "ocr_latin": 316,
+  "zh_share": 0.0,
+  "headline_h": 0.0883,
+  "median_h": 0.0224,
+  "type_ratio": 3.94,
+  "text_coverage": 0.203,
+  "ocr_text": "GOLD AASCA Advertiser GOVERNMENT INFORMATION SERVICES Product/ Sereice ENVIRONMENTAL PROTECTION Entry Title TOILET PAPER Agency J. WALTER THOMPSON HK LTD Creative Director DOUG BROWN Writer DOUG BROWN/JESSTE LEE Art Director ERIC CHAN Client Sereice BENJAMIN NG Agency Producer SODY KO Production House HONG KONG FILM Director WU HEI Cameraman WU HEI Editor CHEUNG CHUN KIT",
+  "blocks": [
+   {
+    "t": "AASCA",
+    "h": 0.08825289916992185,
+    "x": 0.6450745711290301,
+    "y": 0.7781722375818647,
+    "w": 0.07440305057960217
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.027104366302490357,
+    "x": 0.399243351997958,
+    "y": 0.5670022697238752,
+    "w": 0.21244586027121237
+   },
+   {
+    "t": "J. WALTER THOMPSON HK LTD",
+    "h": 0.026379491806030275,
+    "x": 0.1687609011376099,
+    "y": 0.49555471667879625,
+    "w": 0.6661061733583861
+   },
+   {
+    "t": "TOILET PAPER",
+    "h": 0.024976055145263798,
+    "x": 0.34886839070077574,
+    "y": 0.5485584842384157,
+    "w": 0.31329262648956685
+   },
+   {
+    "t": "ENVIRONMENTAL PROTECTION",
+    "h": 0.02470930290222173,
+    "x": 0.16176470992152592,
+    "y": 0.6002906975405315,
+    "w": 0.6838235203223892
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.02428112220764156,
+    "x": 0.34484319921407103,
+    "y": 0.25979929073177643,
+    "w": 0.32115134709998017
+   },
+   {
+    "t": "ERIC CHAN",
+    "h": 0.024268571853637733,
+    "x": 0.374708079285583,
+    "y": 0.3425168770296684,
+    "w": 0.25426031185101855
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.023499999999999965,
+    "x": 0.34191176793576167,
+    "y": 0.46799999988329977,
+    "w": 0.32352940040298656
+   },
+   {
+    "t": "Agency",
+    "h": 0.023255813598632824,
+    "x": 0.4301470597005814,
+    "y": 0.5174418607878929,
+    "w": 0.147058820120896
+   },
+   {
+    "t": "DOUG BROWN/JESSTE LEE",
+    "h": 0.023255813598632824,
+    "x": 0.23897058121433332,
+    "y": 0.39389534902372136,
+    "w": 0.5367647195164161
+   },
+   {
+    "t": "Editor",
+    "h": 0.023100875854492164,
+    "x": 0.4421406688062274,
+    "y": 0.05567524425522108,
+    "w": 0.126617431640625
+   },
+   {
+    "t": "BENJAMIN NG",
+    "h": 0.023083750724792407,
+    "x": 0.3489825384629611,
+    "y": 0.29151045071325077,
+    "w": 0.30938786373862737
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The entry title 'TOILET PAPER' for 'ENVIRONMENTAL PROTECTION' is an ironic and memorable concept."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It displays award details and credits."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an entry board for an award, not an advertisement. It lists credits for a 'Toilet Paper' entry."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on toilet paper as award coin."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on toilet paper as award coin, clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: coin shaped like toilet paper roll, ironic environmental message."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to environmental awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Effective use of minimalism to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative approach to environmental protection."
+  }
+ }
+}

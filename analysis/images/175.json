@@ -1,0 +1,141 @@
+{
+ "id": "175",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "WWF",
+ "title": "Best Things",
+ "md5": "5d1e412f16c439db17dbf00c7fa762f4",
+ "px": 1878,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/043.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:01:26",
+ "A": {
+  "px_w": 1878,
+  "px_h": 1254,
+  "aspect": 1.498,
+  "white_share": 0.477,
+  "dark_share": 0.072,
+  "saturation": 0.144,
+  "edge_density": 0.019,
+  "text_area": 0.06,
+  "h_seams": 23,
+  "v_seams": 26,
+  "dominant": "#A39DA1"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 76,
+  "ocr_zh": 0,
+  "ocr_latin": 68,
+  "zh_share": 0.0,
+  "headline_h": 0.0527,
+  "median_h": 0.0331,
+  "type_ratio": 1.59,
+  "text_coverage": 0.021,
+  "ocr_text": "The Boet Trap Ao fe hfe frs Plase ths tos Tean Tret tod WORLD WIDE FUND FOR NATURE. 5232316 WWF",
+  "blocks": [
+   {
+    "t": "The Boet Trap Ao fe hfe frs Plase ths tos Tean Tret tod",
+    "h": 0.05272587759052216,
+    "x": 0.322535156338119,
+    "y": 0.23686251540652392,
+    "w": 0.3549702758789063
+   },
+   {
+    "t": "WORLD WIDE FUND FOR NATURE. 5232316 WWF",
+    "h": 0.013473053892215536,
+    "x": 0.8226744167661495,
+    "y": 0.08233532968408963,
+    "w": 0.14244186401367187
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Evocative imagery and a powerful message create a strong call to action for environmental preservation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Best Things In Life Are Free. Please Help Keep Them That Way",
+   "why_it_won": "Evocative imagery and a poignant message create a strong emotional appeal for conservation."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The image evokes a sense of natural beauty and freedom, aligning with the aspirational message to preserve it."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional contrast between wild freedom and conservation urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "The Best Things In Life Are Free. Please Help Keep Them That Way.",
+   "why_it_won": "Emotional resonance through sublime nature imagery paired with poignant, concise copy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful contrast between beauty and urgency to protect nature."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes emotion and highlights the importance of conservation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Best Things In Life Are Free.",
+   "why_it_won": "Strong visual appeal with a meaningful message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Conveys a powerful message about nature conservation."
+  }
+ }
+}

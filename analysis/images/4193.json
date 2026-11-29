@@ -1,0 +1,183 @@
+{
+ "id": "4193",
+ "year": 2024,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "Noah Workshop",
+ "advertiser": "Prudential",
+ "title": "Get Well Soon Menu",
+ "md5": "0183fa726a27b4d90542f5df9a06422c",
+ "px": 2800,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2024/J-166-0175_1__bGet%20Well%20Soon%20(1).jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:57:31",
+ "A": {
+  "px_w": 2800,
+  "px_h": 4200,
+  "aspect": 0.667,
+  "white_share": 0.005,
+  "dark_share": 0.301,
+  "saturation": 0.338,
+  "edge_density": 0.073,
+  "text_area": 0.279,
+  "h_seams": 11,
+  "v_seams": 6,
+  "dominant": "#8A7868"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 40,
+  "ocr_zh": 32,
+  "ocr_latin": 4,
+  "zh_share": 0.889,
+  "headline_h": 0.0392,
+  "median_h": 0.0117,
+  "type_ratio": 3.35,
+  "text_coverage": 0.012,
+  "ocr_text": "早日康復MENU 「就醫自由 換睛流程 1 燕產品與照 目 2県操付談方燕 無味精，無雞 靠作 湯",
+  "blocks": [
+   {
+    "t": "湯",
+    "h": 0.03924418631054105,
+    "x": 0.42483660209976537,
+    "y": 0.1933139535198749,
+    "w": 0.0806100198200771
+   },
+   {
+    "t": "靠作",
+    "h": 0.030575165672907745,
+    "x": 0.2962962965659035,
+    "y": 0.1904069775266054,
+    "w": 0.07189542338961646
+   },
+   {
+    "t": "無味精，無雞",
+    "h": 0.022931429128798198,
+    "x": 0.3677858523551015,
+    "y": 0.30926507144553095,
+    "w": 0.15995653470357257
+   },
+   {
+    "t": "早日康復MENU",
+    "h": 0.013144841269841279,
+    "x": 0.3224400852580437,
+    "y": 0.7368551587856386,
+    "w": 0.13071895781017484
+   },
+   {
+    "t": "1 燕產品與照 目",
+    "h": 0.010284006595611572,
+    "x": 0.7538126374598468,
+    "y": 0.7340116281847406,
+    "w": 0.06535947322845459
+   },
+   {
+    "t": "2県操付談方燕",
+    "h": 0.010191722048653373,
+    "x": 0.7538126362652458,
+    "y": 0.7180059522151283,
+    "w": 0.05446623052869515
+   },
+   {
+    "t": "換睛流程",
+    "h": 0.007440476190476164,
+    "x": 0.7538126357014858,
+    "y": 0.747023809441749,
+    "w": 0.03485838856015888
+   },
+   {
+    "t": "「就醫自由",
+    "h": 0.007267442014482262,
+    "x": 0.42483660204233165,
+    "y": 0.7311046511261567,
+    "w": 0.028322438398996952
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "This is a clear, functional display of a vending machine, effectively showcasing its products and operational steps."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "早日康復MENU",
+   "why_it_won": "Clear display of product and purchasing steps for a vending machine."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clear, well-lit, and centered shot of a vending machine, providing a straightforward and informative view of the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear product display with functional UI and brand consistency"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "早日康復MENU",
+   "why_it_won": "Turns vending machine into healing menu—clever, functional, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean, functional vending machine design with clear product display."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative vending machine design enhances user experience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Healthy Drinks at Your Fingertips",
+   "why_it_won": "Innovative vending machine design promotes healthy choices."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcases modern vending machine culture."
+  }
+ }
+}

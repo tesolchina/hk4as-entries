@@ -1,0 +1,211 @@
+{
+ "id": "1308",
+ "year": 2002,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Horsey Bible 2002",
+ "title": "Horsey Bible 2002",
+ "md5": "8d91c24e56402cb4649f3bea16683561",
+ "px": 1889,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/149.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:22:23",
+ "A": {
+  "px_w": 1889,
+  "px_h": 2003,
+  "aspect": 0.943,
+  "white_share": 0.47,
+  "dark_share": 0.134,
+  "saturation": 0.153,
+  "edge_density": 0.071,
+  "text_area": 0.248,
+  "h_seams": 10,
+  "v_seams": 0,
+  "dominant": "#ACA49D"
+ },
+ "B": {
+  "ocr_blocks": 22,
+  "ocr_chars": 91,
+  "ocr_zh": 40,
+  "ocr_latin": 41,
+  "zh_share": 0.494,
+  "headline_h": 0.0685,
+  "median_h": 0.0178,
+  "type_ratio": 3.84,
+  "text_coverage": 0.035,
+  "ocr_text": "君再來 P歡迎時租 ②4小時營菜 8 10 銀城 設有電腦 漢娍餅屋 樂 CITY NIGHT C ）金像溝 KING LAM NIGHT CLIB 時 帶麵 熱馬 線房 真有潮金彩博 瑪綵 HOrSeU JRihle Q420°W",
+  "blocks": [
+   {
+    "t": "瑪綵",
+    "h": 0.06854024571097073,
+    "x": 0.26194144792975055,
+    "y": 0.28924418458882595,
+    "w": 0.12942989288814488
+   },
+   {
+    "t": "10",
+    "h": 0.03633720717744193,
+    "x": 0.546995378560228,
+    "y": 0.8720930245453633,
+    "w": 0.05701078384641611
+   },
+   {
+    "t": "銀城",
+    "h": 0.036208961776154736,
+    "x": 0.1986212759785846,
+    "y": 0.6956224334227371,
+    "w": 0.08635211924396491
+   },
+   {
+    "t": "8",
+    "h": 0.029069767264786828,
+    "x": 0.37442218854978326,
+    "y": 0.8764534886221286,
+    "w": 0.02619414354758287
+   },
+   {
+    "t": "漢娍餅屋",
+    "h": 0.027515540817778517,
+    "x": 0.19420491747789656,
+    "y": 0.6221218054875427,
+    "w": 0.06967495711392194
+   },
+   {
+    "t": "君再來",
+    "h": 0.025749113269432855,
+    "x": 0.09230462808384568,
+    "y": 0.7091662439739929,
+    "w": 0.08197488936166913
+   },
+   {
+    "t": "樂",
+    "h": 0.024709301794360483,
+    "x": 0.3590138676326932,
+    "y": 0.720930233000245,
+    "w": 0.0385208008781312
+   },
+   {
+    "t": "）金像溝",
+    "h": 0.0221164364538744,
+    "x": 0.3418115681247933,
+    "y": 0.6521572300643455,
+    "w": 0.10076182531932043
+   },
+   {
+    "t": "HOrSeU",
+    "h": 0.020520005635396688,
+    "x": 0.28813559349432993,
+    "y": 0.27744511022411256,
+    "w": 0.0770416017562624
+   },
+   {
+    "t": "線房",
+    "h": 0.01812243318843265,
+    "x": 0.7377309494344108,
+    "y": 0.5033930417753227,
+    "w": 0.039301150690310926
+   },
+   {
+    "t": "設有電腦",
+    "h": 0.018117259362500526,
+    "x": 0.19373375844882482,
+    "y": 0.6719551908114678,
+    "w": 0.0795774187360491
+   },
+   {
+    "t": "熱馬",
+    "h": 0.017575314420901877,
+    "x": 0.7365177195436001,
+    "y": 0.5203488375617902,
+    "w": 0.038520800878131145
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly designed book showcasing Hong Kong's culture and horse racing, appealing to a niche audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "2002 Horsey Bible",
+   "why_it_won": "Cleverly designed book showcasing diverse content, visually engaging and well-executed."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image is a clever visual pun, using books to represent different aspects of a \"Horsey Bible\"."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns merge Hong Kong culture with horse racing data."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "2002 馬經 Horsey Bible",
+   "why_it_won": "Clever visual pun merging horse racing with holy book, culturally resonant in HK."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever fusion of horse racing data and imagery in book form."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative blend of culture and humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Horsey Bible: A Unique Perspective",
+   "why_it_won": "Clever integration of visuals and text."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements in book design."
+  }
+ }
+}

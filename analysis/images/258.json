@@ -1,0 +1,197 @@
+{
+ "id": "258",
+ "year": 1992,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Audio Supplies Company",
+ "title": "Braun Morning Report \"Weather\"",
+ "md5": "ff60a72fc6bc78000dc10d84e1544b72",
+ "px": 930,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/138.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:07:26",
+ "A": {
+  "px_w": 930,
+  "px_h": 727,
+  "aspect": 1.279,
+  "white_share": 0.939,
+  "dark_share": 0.009,
+  "saturation": 0.001,
+  "edge_density": 0.067,
+  "text_area": 0.218,
+  "h_seams": 15,
+  "v_seams": 13,
+  "dominant": "#F6F6F6"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 190,
+  "ocr_zh": 132,
+  "ocr_latin": 37,
+  "zh_share": 0.781,
+  "headline_h": 0.0615,
+  "median_h": 0.0526,
+  "type_ratio": 1.17,
+  "text_coverage": 0.275,
+  "ocr_text": "AUDIO SUPPLIES COMPANY WEATHER ANNOUNCER：經過成晚酸釀、今晨責脚相對密度增加百分で •十一，同特錶到？毫米费長紀錄。預料情況唔 會持續，因為一股貼貼服服脫大氣候——百霆牌 導向使刀頭電费刨经已陸陸面部，同特い招風掃 总莫悦姿態。将赞脚澈底剧除。预料蛛？9秒鐘内。 無論高低地带.都律百靈牌導向使刀頭電鬚色剃 得乾乾淨淨。一天都光脑！ 以s上條百霆牌早是直擊软導，",
+  "blocks": [
+   {
+    "t": "得乾乾淨淨。一天都光脑！",
+    "h": 0.061468417077418236,
+    "x": 0.29474852878879026,
+    "y": 0.2695999850279086,
+    "w": 0.3364244384765625
+   },
+   {
+    "t": "总莫悦姿態。将赞脚澈底剧除。预料蛛？9秒鐘内。",
+    "h": 0.05882352941176461,
+    "x": 0.291666676848384,
+    "y": 0.388107416507658,
+    "w": 0.6208333129882813
+   },
+   {
+    "t": "無論高低地带.都律百靈牌導向使刀頭電鬚色剃",
+    "h": 0.05674666090084768,
+    "x": 0.29323001559411205,
+    "y": 0.3310230608836153,
+    "w": 0.611156005859375
+   },
+   {
+    "t": "ANNOUNCER：經過成晚酸釀、今晨責脚相對密度增加百分で",
+    "h": 0.05400560091218687,
+    "x": 0.039067910297720686,
+    "y": 0.6323123620902289,
+    "w": 0.8245702514648438
+   },
+   {
+    "t": "以s上條百霆牌早是直擊软導，",
+    "h": 0.05267927164921671,
+    "x": 0.29196610555465885,
+    "y": 0.1503512717101788,
+    "w": 0.37115930175781253
+   },
+   {
+    "t": "會持續，因為一股貼貼服服脫大氣候——百霆牌",
+    "h": 0.05255249881988289,
+    "x": 0.2933659701172385,
+    "y": 0.5135237503032009,
+    "w": 0.6095716552734376
+   },
+   {
+    "t": "•十一，同特錶到？毫米费長紀錄。預料情況唔",
+    "h": 0.05086745630444767,
+    "x": 0.287576124743493,
+    "y": 0.5751128960750767,
+    "w": 0.5963818969726562
+   },
+   {
+    "t": "導向使刀頭電费刨经已陸陸面部，同特い招風掃",
+    "h": 0.05085259996106872,
+    "x": 0.29485181144255285,
+    "y": 0.4525380902463396,
+    "w": 0.6036448974609374
+   },
+   {
+    "t": "AUDIO SUPPLIES COMPANY",
+    "h": 0.0395419347621595,
+    "x": 0.22376095326952106,
+    "y": 0.8306594734276878,
+    "w": 0.5045127258300781
+   },
+   {
+    "t": "WEATHER",
+    "h": 0.03547048324819113,
+    "x": 0.38953488741106085,
+    "y": 0.769516729037967,
+    "w": 0.17587208557128903
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses weather report format to advertise a shaver, creating an unexpected and humorous connection."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "AUDIO SUPPLIES COMPANY WEATHER",
+   "why_it_won": "Cleverly uses weather report format to advertise a shaver, creating an unexpected and humorous message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses weather report language to describe shaving, creating a humorous and memorable message for the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty weather report parody sells razor via absurdity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "AUDIO SUPPLIES COMPANY WEATHER",
+   "why_it_won": "Witty wordplay turns product into weather report, cleverly mocking ads."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay mimics weather report for hair removal product."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of weather for audio supplies."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "AUDIO SUPPLIES COMPANY WEATHER",
+   "why_it_won": "Effective communication of weather information."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of a weather announcement creatively."
+  }
+ }
+}

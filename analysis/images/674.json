@@ -1,0 +1,126 @@
+{
+ "id": "674",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Burberrys Hong Kong Ltd ",
+ "title": "Old Friends",
+ "md5": "52c0c933fb9f3e9881f19547562e2aff",
+ "px": 540,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/103.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:36:45",
+ "A": {
+  "px_w": 540,
+  "px_h": 2232,
+  "aspect": 0.242,
+  "white_share": 0.167,
+  "dark_share": 0.336,
+  "saturation": 0.374,
+  "edge_density": 0.13,
+  "text_area": 0.448,
+  "h_seams": 20,
+  "v_seams": 2,
+  "dominant": "#525852"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes nostalgia and continuity across generations, linking past and present with a hopeful message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE GOOD THINGS IN LIFE NEVER CHANGE",
+   "why_it_won": "Effectively uses a narrative across time to convey a message of enduring quality and heritage."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a narrative to convey the enduring quality of the brand across generations and time."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Timeless emotional contrast across eras resonates deeply."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE GOOD THINGS IN LIFE NEVER CHANGE",
+   "why_it_won": "Emotional time-sweep visuals + universal message = timeless resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Contrasts past and present Shanghai, evoking timeless human values."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the timeless essence of life across generations."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Shanghai 1948 and Shanghai today",
+   "why_it_won": "Captures the essence of timelessness and nostalgia."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the passage of time and nostalgia."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "3241",
+ "year": 2014,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Samsung Electronics",
+ "title": "5-Sec Hijack",
+ "md5": "ac27decae5bea3834ed843cdc88390eb",
+ "px": 2828,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/H-117-0552_1__5-sec%20entry%20board.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:27:10",
+ "A": {
+  "px_w": 2828,
+  "px_h": 2000,
+  "aspect": 1.414,
+  "white_share": 0.106,
+  "dark_share": 0.646,
+  "saturation": 0.274,
+  "edge_density": 0.068,
+  "text_area": 0.281,
+  "h_seams": 10,
+  "v_seams": 4,
+  "dominant": "#3A3E43"
+ },
+ "B": {
+  "ocr_blocks": 37,
+  "ocr_chars": 1152,
+  "ocr_zh": 1,
+  "ocr_latin": 1074,
+  "zh_share": 0.001,
+  "headline_h": 0.0901,
+  "median_h": 0.0125,
+  "type_ratio": 7.18,
+  "text_coverage": 0.135,
+  "ocr_text": "You fube' Samsung's 5-Second Hijack. The pre-roll ad that's always ahead （of you-know-who） NotelI Note了 Note4 Big screen. NFC. Always ahead. SAMSUNG Skip Adm Challenge： Idea： Results： In Sept 2014, Samsung and Apple went head-to- head with the launch of their new flagship phones. For its new iPhone 6 though, Apple was banking on some rather old news-a bigger screen and NFC-features that Samsung's GALAXY Note series has had for vears. So without letting the facts get in the way of a good story, how could we steal a march on our rivals？ We hiacked their launch event. And let Apple do the rest. Because of the time difference between Hong Kong and the U.S. iPhone launch events take place at around 4am （HK time）. Typically, fans will watch the event later in the day—once its been posted onto YouTube. So we strategically bought the ad space in front of all iPhone-related videos posted that day. The message was clear-that Samsung is always ahead. We even front-loaded our message into the first 5 seconds. So even if viewers pressed the “Skjp' button, the hiack had already taken place. In just 24 hours, our cheeky ad hijacked over 256,000 videos. Everyone that watched the Apple launch event",
+  "blocks": [
+   {
+    "t": "Samsung's 5-Second Hijack.",
+    "h": 0.09009421539306639,
+    "x": 0.19022528282089862,
+    "y": 0.7995645329210326,
+    "w": 0.6252823415537703
+   },
+   {
+    "t": "The pre-roll ad that's always ahead （of you-know-who）",
+    "h": 0.0330544147491455,
+    "x": 0.24854650705874065,
+    "y": 0.7575000002691122,
+    "w": 0.5043604741507912
+   },
+   {
+    "t": "Challenge：",
+    "h": 0.02157680320739752,
+    "x": 0.12453165916358093,
+    "y": 0.49272845162836254,
+    "w": 0.060409249139810064
+   },
+   {
+    "t": "Results：",
+    "h": 0.018633470535278307,
+    "x": 0.7078488376524732,
+    "y": 0.49486652944489296,
+    "w": 0.04505813846830942
+   },
+   {
+    "t": "We hiacked their launch event. And let Apple do the rest.",
+    "h": 0.016689895629882767,
+    "x": 0.3385887907784968,
+    "y": 0.441285697296815,
+    "w": 0.19344879107225732
+   },
+   {
+    "t": "You fube'",
+    "h": 0.016657084465026895,
+    "x": 0.03488372095251809,
+    "y": 0.6239999999401336,
+    "w": 0.024709302262841723
+   },
+   {
+    "t": "Idea：",
+    "h": 0.01658008193969729,
+    "x": 0.33720930172490504,
+    "y": 0.49691991784215883,
+    "w": 0.029069768320215794
+   },
+   {
+    "t": "Everyone that watched the Apple launch event",
+    "h": 0.01638686561584468,
+    "x": 0.7077803081869846,
+    "y": 0.39847612015838785,
+    "w": 0.15711515391564268
+   },
+   {
+    "t": "For its new iPhone 6 though, Apple was banking",
+    "h": 0.016244207382202225,
+    "x": 0.12347107096114869,
+    "y": 0.39937115182071325,
+    "w": 0.16152301232582106
+   },
+   {
+    "t": "also viewed our hilack ad beforehand-and got",
+    "h": 0.01594927072525021,
+    "x": 0.707790266694647,
+    "y": 0.3858505155073153,
+    "w": 0.15857065246668356
+   },
+   {
+    "t": "NotelI",
+    "h": 0.014902738571166974,
+    "x": 0.4588705959110386,
+    "y": 0.6594016608894271,
+    "w": 0.021428162171446108
+   },
+   {
+    "t": "at around 4am （HK time）. Typically, fans will watch the event later in the day—once its been",
+    "h": 0.014589322090148849,
+    "x": 0.3386627887522447,
+    "y": 0.4004106777686982,
+    "w": 0.30377907328086323
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly hijacked competitor's launch event by buying pre-roll ads, ensuring Samsung's message was seen first."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Samsung's 5-Second Hijack. The pre-roll ad that's always ahead",
+   "why_it_won": "Cleverly leveraged pre-roll ads to disrupt a competitor's launch, demonstrating strategic thinking and effective execution."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Samsung cleverly hijacked Apple's launch event by running pre-roll ads on YouTube, showcasing their features before Apple could."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever ad hijack exploiting time zones for brand superiority."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Samsung’s 5-Second Hijack.",
+   "why_it_won": "Clever ad hijack using timing and platform mechanics to outmaneuver rival."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever ad hijack exploiting time zones to outpace rival launch."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative hijacking of a competitor's launch event."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "irony",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Samsung's 5-Second Hijack.",
+   "why_it_won": "Cleverly subverts competitor's launch event."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative approach to advertising during a competitor's launch."
+  }
+ }
+}

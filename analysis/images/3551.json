@@ -1,0 +1,135 @@
+{
+ "id": "3551",
+ "year": 2017,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Cheil Worldwide, Hong Kong",
+ "advertiser": "JBL (iTect Ltd)",
+ "title": "BLOCK OUT THE CHAOS: DOGS",
+ "md5": "e8f9004f0f3c74a04a0f1bae47e7e661",
+ "px": 3151,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2017/A-5-0265_1__BlockOutTheChaos_Dogs_3mb.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:33:06",
+ "A": {
+  "px_w": 3151,
+  "px_h": 2259,
+  "aspect": 1.395,
+  "white_share": 0.002,
+  "dark_share": 0.238,
+  "saturation": 0.525,
+  "edge_density": 0.014,
+  "text_area": 0.034,
+  "h_seams": 21,
+  "v_seams": 32,
+  "dominant": "#744D42"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 29,
+  "ocr_zh": 0,
+  "ocr_latin": 28,
+  "zh_share": 0.0,
+  "headline_h": 0.0807,
+  "median_h": 0.0464,
+  "type_ratio": 1.74,
+  "text_coverage": 0.01,
+  "ocr_text": "JBL NOISE-CANGELLING HEADPHONES",
+  "blocks": [
+   {
+    "t": "JBL",
+    "h": 0.080691113092203,
+    "x": 0.4489696527415176,
+    "y": 0.03670328911946019,
+    "w": 0.10395281447976984
+   },
+   {
+    "t": "NOISE-CANGELLING HEADPHONES",
+    "h": 0.01216724572983463,
+    "x": 0.4345930214944233,
+    "y": 0.028318584149297776,
+    "w": 0.1308139568658045
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually striking exaggeration of noise cancellation, effectively communicating product benefit with humor."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "JBL NOISE-CANCELLING HEADPHONES",
+   "why_it_won": "Visually striking and clearly communicates the product benefit of noise cancellation through an exaggerated scenario."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual contrast between the calm person and the aggressive dogs effectively highlights the product's noise-cancelling feature."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Silent peace amid chaos, brilliantly visualizing noise cancellation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual irony: serene man amid roaring dogs showcases noise cancellation power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Silent peace amid chaos, showcasing noise-canceling power vividly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Noise-Cancelling Headphones",
+   "why_it_won": "Creative depiction of noise cancellation"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of noise-cancelling headphones."
+  }
+ }
+}

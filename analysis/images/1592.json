@@ -1,0 +1,126 @@
+{
+ "id": "1592",
+ "year": 2006,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Cathay Pacific Airways",
+ "title": "Born to Move",
+ "md5": "11be34ff8a81ef08663b0e4e6ab4a96a",
+ "px": 375,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/030.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:44:51",
+ "A": {
+  "px_w": 375,
+  "px_h": 610,
+  "aspect": 0.615,
+  "white_share": 0.189,
+  "dark_share": 0.0,
+  "saturation": 0.122,
+  "edge_density": 0.036,
+  "text_area": 0.069,
+  "h_seams": 9,
+  "v_seams": 0,
+  "dominant": "#828684"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Evokes a sense of freedom and movement, suggesting the product enables greater possibilities."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "move farther",
+   "why_it_won": "Evokes a sense of freedom and aspiration through dynamic imagery and a concise call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The contrast between the two scenes effectively conveys the idea of progress and moving forward."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun contrasts adult ambition with childlike innocence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "move farther",
+   "why_it_won": "Visually arresting scale shift; child and dog imply boundless potential."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun contrasts adult ambition with child’s innocence."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative juxtaposition of movement and stillness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Move with confidence",
+   "why_it_won": "Strong visual storytelling and emotional connection."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative juxtaposition of scenes."
+  }
+ }
+}

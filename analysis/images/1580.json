@@ -1,0 +1,126 @@
+{
+ "id": "1580",
+ "year": 2006,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Cathay Pacific Airways",
+ "title": "My First Love / My Brother and me / Kai Tak Boys",
+ "md5": "66aaa439575675502679075542793ad4",
+ "px": 375,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/110.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:44:16",
+ "A": {
+  "px_w": 375,
+  "px_h": 783,
+  "aspect": 0.479,
+  "white_share": 0.141,
+  "dark_share": 0.0,
+  "saturation": 0.193,
+  "edge_density": 0.027,
+  "text_area": 0.028,
+  "h_seams": 20,
+  "v_seams": 9,
+  "dominant": "#746D61"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures authentic moments of daily life and childhood joy, evoking nostalgia and warmth."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Captures nostalgic moments of Hong Kong life, evoking a sense of community and tradition through candid scenes."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "The images capture candid moments, evoking a sense of nostalgia and warmth through their documentary style."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic Hong Kong life moments, emotionally resonant storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Authentic human moments evoke nostalgia and cultural memory."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures everyday life with emotional depth and cultural authenticity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures nostalgia and community spirit in a vibrant setting."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Celebrating Childhood Memories",
+   "why_it_won": "Evokes nostalgia and warmth through imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the warmth of childhood and community."
+  }
+ }
+}

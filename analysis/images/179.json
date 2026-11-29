@@ -1,0 +1,135 @@
+{
+ "id": "179",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "The Ball Partnership",
+ "advertiser": "Man On Toshiba",
+ "title": "Bazooka",
+ "md5": "31651f0101f0d73f2422c1b833d906ed",
+ "px": 1763,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/047.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:01:50",
+ "A": {
+  "px_w": 1763,
+  "px_h": 1350,
+  "aspect": 1.306,
+  "white_share": 0.928,
+  "dark_share": 0.016,
+  "saturation": 0.004,
+  "edge_density": 0.023,
+  "text_area": 0.08,
+  "h_seams": 26,
+  "v_seams": 20,
+  "dominant": "#F2F2F2"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 47,
+  "ocr_zh": 0,
+  "ocr_latin": 46,
+  "zh_share": 0.0,
+  "headline_h": 0.0227,
+  "median_h": 0.0203,
+  "type_ratio": 1.12,
+  "text_coverage": 0.011,
+  "ocr_text": "TOSHIBA STANDARD EQUIPMENT ON THE NEW TOSHIBA NICAM TV.",
+  "blocks": [
+   {
+    "t": "STANDARD EQUIPMENT ON THE NEW TOSHIBA NICAM TV.",
+    "h": 0.02273585092928021,
+    "x": 0.2964290910051839,
+    "y": 0.037882263535810035,
+    "w": 0.43622119140624993
+   },
+   {
+    "t": "TOSHIBA",
+    "h": 0.017830606540251703,
+    "x": 0.034832925856799306,
+    "y": 0.9313124010429807,
+    "w": 0.07277600860595704
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 153 (char 152)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "STANDARD EQUIPMENT ON THE NEW TOSHIBA NICAM TV.",
+   "why_it_won": "Clever visual pun and headline create an impactful, memorable ad for a TV's sound system."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a visual pun, equating a powerful sound system with a bazooka, creating a memorable and humorous impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Bazooka as TV speaker: bold, absurd, unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "STANDARD EQUIPMENT ON THE NEW TOSHIBA NICAM TV.",
+   "why_it_won": "Visual pun + irony: weapon implies TV's explosive sound power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Bazooka as TV speaker visual pun shocks and amuses."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of imagery to convey product features."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Standard equipment on the new Toshiba Nicam TV.",
+   "why_it_won": "Clever use of imagery to convey sound quality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey a message."
+  }
+ }
+}

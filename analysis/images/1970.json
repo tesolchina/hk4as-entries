@@ -1,0 +1,134 @@
+{
+ "id": "1970",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DRAFTFCB",
+ "advertiser": "Chinese Medicines (HK) Co Ltd",
+ "title": "Old Inside (Walking Stick)",
+ "md5": "bc06397b05abceb0b91655b55d4c3fe7",
+ "px": 1328,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/015.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:59:04",
+ "A": {
+  "px_w": 1328,
+  "px_h": 1993,
+  "aspect": 0.666,
+  "white_share": 0.275,
+  "dark_share": 0.579,
+  "saturation": 0.309,
+  "edge_density": 0.089,
+  "text_area": 0.275,
+  "h_seams": 18,
+  "v_seams": 6,
+  "dominant": "#665756"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 4,
+  "ocr_zh": 3,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0901,
+  "median_h": 0.0901,
+  "type_ratio": 1.0,
+  "text_coverage": 0.004,
+  "ocr_text": "樂道こ七",
+  "blocks": [
+   {
+    "t": "樂道こ七",
+    "h": 0.09011627960205082,
+    "x": 0.8777292522005071,
+    "y": 0.16424418623095138,
+    "w": 0.04148472679985893
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual metaphor of a healthy vascular system forming a strong, active body is highly effective and memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "樂道三七 保持血管年青",
+   "why_it_won": "Visually striking and clear message about vascular health and vitality."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually striking, it effectively conveys the product's benefit of healthy blood vessels through a powerful, exaggerated illustration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Striking vascular metaphor for youth and vitality in health messaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "保持血管年青",
+   "why_it_won": "Striking vascular metaphor visually embodies vitality and health."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Striking vascular anatomy in runner form conveys health urgency visually."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative representation of health and vitality."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Embrace Your Vitality",
+   "why_it_won": "Unique visual representation of health and vitality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique representation of human anatomy and emotion."
+  }
+ }
+}

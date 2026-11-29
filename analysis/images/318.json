@@ -1,0 +1,126 @@
+{
+ "id": "318",
+ "year": 1993,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Hutchison Paging Limited",
+ "title": "Kung Fu",
+ "md5": "022619cf44d6b045f12ebba5fa45ada1",
+ "px": 1337,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/174.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:11:25",
+ "A": {
+  "px_w": 1337,
+  "px_h": 1180,
+  "aspect": 1.133,
+  "white_share": 0.851,
+  "dark_share": 0.002,
+  "saturation": 0.045,
+  "edge_density": 0.079,
+  "text_area": 0.268,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#F0EBEB"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually demonstrates the pager's color-matching ability through a chameleon, effectively highlighting its key feature."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a chameleon's color-changing ability to showcase the pager's various colors."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses visual storytelling and repetition to highlight the pager's color-matching feature and compact size."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Chameleon mimics pager colors—clever visual pun on adaptability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Chameleon mimics pager colors—clever visual pun on adaptability and tech."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Chameleon mimics pager colors—clever visual pun on color-matching tech."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of color and humor to convey adaptability."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Chameleon Roadrunner Pager",
+   "why_it_won": "Clever use of color change to convey adaptability."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of color and humor to convey a message."
+  }
+ }
+}

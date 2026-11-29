@@ -1,0 +1,142 @@
+{
+ "id": "1495",
+ "year": 2004,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson-Bridge Advertising Co Ltd ",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Anytime",
+ "md5": "1c47f281d120960b7f056733498d91e7",
+ "px": 1494,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/145.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:37:19",
+ "A": {
+  "px_w": 1494,
+  "px_h": 1003,
+  "aspect": 1.49,
+  "white_share": 0.496,
+  "dark_share": 0.068,
+  "saturation": 0.129,
+  "edge_density": 0.085,
+  "text_area": 0.337,
+  "h_seams": 7,
+  "v_seams": 5,
+  "dominant": "#BCBFAF"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 5,
+  "ocr_zh": 2,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0306,
+  "median_h": 0.0174,
+  "type_ratio": 1.76,
+  "text_coverage": 0.002,
+  "ocr_text": "2. 随利 5",
+  "blocks": [
+   {
+    "t": "随利",
+    "h": 0.03055141579731746,
+    "x": 0.543604650347995,
+    "y": 0.38524590146929605,
+    "w": 0.04360465240478506
+   },
+   {
+    "t": "2.",
+    "h": 0.017386984363220503,
+    "x": 0.648255814045031,
+    "y": 0.9068554396644912,
+    "w": 0.017441860198974646
+   },
+   {
+    "t": "5",
+    "h": 0.017316016639220555,
+    "x": 0.6555232558007351,
+    "y": 0.08225108280593085,
+    "w": 0.010174418449401812
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 216 (char 215)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a sequence of images to tell a story, culminating in a recognizable brand logo."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequential photographs clearly document a classroom interaction, showing a student playing with a globe and a teacher observing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Subverts classroom norms with sneaky Nike branding twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Subtle brand reveal via classroom chaos; visual storytelling wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Student turns globe into basketball; teacher reacts with ruler—subtle satire on education."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of classroom setting to convey brand message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Just Do It in Class",
+   "why_it_won": "Clever use of classroom setting to convey brand message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on education and branding."
+  }
+ }
+}

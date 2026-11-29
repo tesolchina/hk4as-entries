@@ -1,0 +1,169 @@
+{
+ "id": "1053",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Grant Advertising Ltd ",
+ "advertiser": "Hong Kong Economic Times ",
+ "title": "Drama Shooting",
+ "md5": "40ad2951e448bacfd214713aaf942f09",
+ "px": 904,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/076.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:02:08",
+ "A": {
+  "px_w": 904,
+  "px_h": 612,
+  "aspect": 1.477,
+  "white_share": 0.503,
+  "dark_share": 0.022,
+  "saturation": 0.215,
+  "edge_density": 0.073,
+  "text_area": 0.214,
+  "h_seams": 6,
+  "v_seams": 1,
+  "dominant": "#BCB5A4"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 123,
+  "ocr_zh": 0,
+  "ocr_latin": 113,
+  "zh_share": 0.0,
+  "headline_h": 0.089,
+  "median_h": 0.0455,
+  "type_ratio": 1.95,
+  "text_coverage": 0.104,
+  "ocr_text": "Carser Times i www.careertimes.com.hk 1|MVO :The Markethas already 2 moved towards a rising trend. So shy don't you move and find a better future？",
+  "blocks": [
+   {
+    "t": "Carser Times i",
+    "h": 0.08901798637085856,
+    "x": 0.624184975814878,
+    "y": 0.606651590060813,
+    "w": 0.21881219482421865
+   },
+   {
+    "t": "So shy don't you move and",
+    "h": 0.053734386337032425,
+    "x": 0.060779409745594364,
+    "y": 0.20841108136578423,
+    "w": 0.36244683837890623
+   },
+   {
+    "t": "1|MVO :The Markethas already 2",
+    "h": 0.046011547218221316,
+    "x": 0.021656068757785193,
+    "y": 0.3211428297718406,
+    "w": 0.4944548034667969
+   },
+   {
+    "t": "find a better future？",
+    "h": 0.04507388674173962,
+    "x": 0.058139537240277206,
+    "y": 0.15878877399334135,
+    "w": 0.2645348815917969
+   },
+   {
+    "t": "moved towards a rising trend.",
+    "h": 0.04313399767065684,
+    "x": 0.06249999689481365,
+    "y": 0.2658788777240527,
+    "w": 0.39389535522460933
+   },
+   {
+    "t": "www.careertimes.com.hk",
+    "h": 0.03866781688335197,
+    "x": 0.5537790729524902,
+    "y": 0.5214180204529633,
+    "w": 0.3561046447753906
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a visual pun of a 'dead' market to urge job seekers to move to a 'rising trend' with Career Times."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "The Markethas already moved towards a rising trend.",
+   "why_it_won": "Uses a visual pun of a 'dead' career to urge job seekers to find a better future with Career Times."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a visual contrast to show a person struggling in a 'bad' market versus the solution offered by 'Career Times', making the message clear and urgent."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on 'career' as literal fall, urging job change."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Exaggerated collapse visualizes career stagnation, urging action with stark contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Uses visual pun to urge career change with humor and urgency."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey a motivational message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "So shy don’t you move and find a better future?",
+   "why_it_won": "Engaging imagery with a motivational message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor to convey a message."
+  }
+ }
+}

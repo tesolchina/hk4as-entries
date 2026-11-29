@@ -1,0 +1,211 @@
+{
+ "id": "2956",
+ "year": 2010,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Zoo Records",
+ "title": "Hidden Sound Campaign",
+ "md5": "2f711851d6fc54c8c27655454baec82c",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/D-30-0472_2__Zoo%20Records%20Hidden%20Sound_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:07:26",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2405,
+  "aspect": 1.414,
+  "white_share": 0.757,
+  "dark_share": 0.105,
+  "saturation": 0.038,
+  "edge_density": 0.108,
+  "text_area": 0.329,
+  "h_seams": 5,
+  "v_seams": 1,
+  "dominant": "#D2CFCF"
+ },
+ "B": {
+  "ocr_blocks": 36,
+  "ocr_chars": 1263,
+  "ocr_zh": 0,
+  "ocr_latin": 1212,
+  "zh_share": 0.0,
+  "headline_h": 0.0588,
+  "median_h": 0.0125,
+  "type_ratio": 4.72,
+  "text_coverage": 0.103,
+  "ocr_text": "ZOO RECORDS HIDDEN SOUNID GAWPAIGN OBJECTIVE： In Hong Kong, there's only “entertainment\". There is no music industry. Television, radio, and other major channels are dominated by giant record labels. But somewhere in the city, the sound of independent music is hiding, waiting to emerge. Zoo Records is a celebrated alternative music store dedicated to breaking the monopoly of main- stream music, and exposing the public to the world of alternative sound. SOLUTION： We took 14 indie bands, and embedded their songs and profiles into 14 different QR Codes. These were then assembled into the shapes of animals that live hidden in the city, and posted all over Hong Kong. People who scanned the QR Codes in the animals with their mobiles were rewarded with band info and refreshing new songs. By scanning diferent parts, they could listen to different songs, exploring all the hidden sounds of the city. They could also buy any of the sonas directly from their mobile, as well as share it on Facebook and other social media. RESULT： We saw countless people sharing their newly discovered music on Youtube, Facebook, Twitter, and personal blogs. But what was even more important was that more than half",
+  "blocks": [
+   {
+    "t": "HIDDEN SOUNID GAWPAIGN",
+    "h": 0.05882352605424912,
+    "x": 0.03749999885416668,
+    "y": 0.8705882377081695,
+    "w": 0.325
+   },
+   {
+    "t": "IEF YOU KNOW",
+    "h": 0.03825475133069833,
+    "x": 0.637305272211286,
+    "y": 0.6514608596809043,
+    "w": 0.12955612182617182
+   },
+   {
+    "t": "THE GITYIS",
+    "h": 0.03753969695106307,
+    "x": 0.6373286301657138,
+    "y": 0.7400536810168867,
+    "w": 0.11284273932961864
+   },
+   {
+    "t": "WHERE TOLOOK.",
+    "h": 0.03544569927161678,
+    "x": 0.6374999995465687,
+    "y": 0.6292601834462708,
+    "w": 0.16249999999999998
+   },
+   {
+    "t": "SOUNDS，",
+    "h": 0.033215973839002766,
+    "x": 0.6365939337733674,
+    "y": 0.6835973519271281,
+    "w": 0.0872772486069624
+   },
+   {
+    "t": "ALIVE WITH",
+    "h": 0.027000817277485045,
+    "x": 0.6366091892392152,
+    "y": 0.7185324455965002,
+    "w": 0.10904906328986674
+   },
+   {
+    "t": "ZOO RECORDS",
+    "h": 0.02054412267848238,
+    "x": 0.03343023312731962,
+    "y": 0.9301745633061281,
+    "w": 0.14825581270105698
+   },
+   {
+    "t": "ZO",
+    "h": 0.018703241895261846,
+    "x": 0.6874999995838506,
+    "y": 0.539900249076049,
+    "w": 0.02906976812026074
+   },
+   {
+    "t": "SCAN THE ANIMAL WITH YOUR MOBILE，",
+    "h": 0.01635967248296699,
+    "x": 0.6380025764458693,
+    "y": 0.6118203829085666,
+    "w": 0.14117570764878218
+   },
+   {
+    "t": "RESULT：",
+    "h": 0.015072964472465533,
+    "x": 0.2904305324788107,
+    "y": 0.2775015786682705,
+    "w": 0.0340889897066004
+   },
+   {
+    "t": "THE CITY.",
+    "h": 0.014792663498115033,
+    "x": 0.6380448336152734,
+    "y": 0.5850061323450984,
+    "w": 0.0407707977294921
+   },
+   {
+    "t": "In Hong Kong, there's only “entertainment\". There is no music industry.",
+    "h": 0.014555499837087371,
+    "x": 0.034883718678928685,
+    "y": 0.26059850403577245,
+    "w": 0.22965116613051467
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of QR codes within animal shapes to promote indie music, driving engagement and sales."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE CITY IS ALIVE WITH SOUNDS, IF YOU KNOW WHERE TO LOOK.",
+   "why_it_won": "Clever use of QR codes and pixel art to create an interactive and engaging campaign for indie music discovery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly used QR codes within animal shapes to reveal hidden music, engaging the public and boosting indie band sales."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "QR animals reveal hidden indie music, blending tech and urban wildlife creatively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE CITY IS ALIVE WITH SOUNDS, IF YOU KNOW WHERE TO LOOK.",
+   "why_it_won": "Creative fusion of wildlife silhouettes, QR tech, and urban music discovery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative QR animals reveal hidden indie music, blending tech and art."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of QR codes to engage audiences."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE CITY IS ALIVE WITH SOUNDS, IF YOU KNOW WHERE TO LOOK.",
+   "why_it_won": "Creative use of visuals to engage audience with music."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of QR codes to engage audience."
+  }
+ }
+}

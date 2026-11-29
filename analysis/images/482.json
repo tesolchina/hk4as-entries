@@ -1,0 +1,176 @@
+{
+ "id": "482",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "The Swank Shop ",
+ "title": "French Dressing",
+ "md5": "6de960a53097e2bd047b9f69c40e0dd2",
+ "px": 1098,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/023b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:21:25",
+ "A": {
+  "px_w": 1098,
+  "px_h": 1518,
+  "aspect": 0.723,
+  "white_share": 0.822,
+  "dark_share": 0.017,
+  "saturation": 0.091,
+  "edge_density": 0.018,
+  "text_area": 0.07,
+  "h_seams": 35,
+  "v_seams": 33,
+  "dominant": "#F2E7DE"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 54,
+  "ocr_zh": 0,
+  "ocr_latin": 53,
+  "zh_share": 0.0,
+  "headline_h": 0.0261,
+  "median_h": 0.0131,
+  "type_ratio": 1.99,
+  "text_coverage": 0.011,
+  "ocr_text": "FINE French Dressing THE SHOP Vive laFrance、 Vive La Republique",
+  "blocks": [
+   {
+    "t": "Dressing",
+    "h": 0.026072575569152878,
+    "x": 0.43223442552209185,
+    "y": 0.553468323432759,
+    "w": 0.12925778253114734
+   },
+   {
+    "t": "French",
+    "h": 0.018895349502563552,
+    "x": 0.4457831307703835,
+    "y": 0.5828488368971636,
+    "w": 0.10642570611682006
+   },
+   {
+    "t": "Vive laFrance、",
+    "h": 0.013694897651672422,
+    "x": 0.3189478384548431,
+    "y": 0.08111898705509402,
+    "w": 0.16325641173050115
+   },
+   {
+    "t": "THE",
+    "h": 0.013116279125213626,
+    "x": 0.47590361480080395,
+    "y": 0.4519999999755646,
+    "w": 0.04016064212529985
+   },
+   {
+    "t": "FINE",
+    "h": 0.011720930099487381,
+    "x": 0.467871485461961,
+    "y": 0.6220000000676127,
+    "w": 0.0502008039756765
+   },
+   {
+    "t": "SHOP",
+    "h": 0.010220930099487324,
+    "x": 0.4738955815660074,
+    "y": 0.42877906986819014,
+    "w": 0.046184740290767134
+   },
+   {
+    "t": "Vive La Republique",
+    "h": 0.010174418449401812,
+    "x": 0.47991967416678133,
+    "y": 0.08284883729233905,
+    "w": 0.19678715749400283
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on \"French Dressing\" using a bottle and a woman's silhouette, creating an elegant, memorable ad."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Vive la France, Vive La Republique",
+   "why_it_won": "Clever visual pun on 'French Dressing' with a minimalist, elegant aesthetic."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the bottle's shape as a woman's body, combined with the text, creates a clever and memorable ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: bottle shape mimics French flag, clever brand twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Vive La France, Vive La Republique",
+   "why_it_won": "Visual pun: bottle’s liquid forms a swan, mocking French dressing’s name."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: bottle shape forms swan, tying to brand name elegantly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever play on words and visual appeal."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Vive la France, Vive La Republique",
+   "why_it_won": "Clever play on words and visuals."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever play on words with a visual twist."
+  }
+ }
+}

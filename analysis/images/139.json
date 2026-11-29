@@ -1,0 +1,211 @@
+{
+ "id": "139",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Watson's",
+ "title": "Label/Tap/Hand",
+ "md5": "cbae45c42086cc837268857a7b73ea88",
+ "px": 1327,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/016.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:59:35",
+ "A": {
+  "px_w": 1327,
+  "px_h": 1828,
+  "aspect": 0.726,
+  "white_share": 0.535,
+  "dark_share": 0.167,
+  "saturation": 0.044,
+  "edge_density": 0.085,
+  "text_area": 0.296,
+  "h_seams": 6,
+  "v_seams": 6,
+  "dominant": "#A5A4A3"
+ },
+ "B": {
+  "ocr_blocks": 46,
+  "ocr_chars": 1115,
+  "ocr_zh": 8,
+  "ocr_latin": 1064,
+  "zh_share": 0.007,
+  "headline_h": 0.0856,
+  "median_h": 0.0145,
+  "type_ratio": 5.88,
+  "text_coverage": 0.264,
+  "ocr_text": "How to tell if a bottle of water is pure， just by looking at it. Watson's Pure Distilled Water 家更氏策溺水 These days, you can't be too careful about the quality of the water you're drinking® Because although everybody claims to be as good as the next person, in reality some are purer than others. LInfortunately, it's impossible to tell with the naked eye if the water you're buying is fit to drink or not. So Watson's Pure Distilled Water have developed an easy and fool-proof method to combat this problem. It needs no special glasses, equipment or paraphernalia of any kind. It merely requires you to open your eyes and look for our distinctive green and white label. Because that's all it takes to know you ll be getting pure water, every single time. You see, at Watson's we superheat each dropof water to 105 degrees celsiuss. Wealso have some of the most stringent quality control procedures in the business. So once our water has passed its inspection, it contains no additives， preservatives, bacteria or impurities of any kind. Indeed, it's a standard that even meets the stringent requirements of the Inter- national Bottled Water Association. And they' re not labelled as one of the world's ",
+  "blocks": [
+   {
+    "t": "a bottle of water is pure，",
+    "h": 0.08558084106445318,
+    "x": 0.08472613581461622,
+    "y": 0.8431781597447761,
+    "w": 0.8816376993478822
+   },
+   {
+    "t": "just by looking at it.",
+    "h": 0.07456119537353512,
+    "x": 0.15955925720753011,
+    "y": 0.7735827638795683,
+    "w": 0.7289733046014117
+   },
+   {
+    "t": "How to tell if",
+    "h": 0.053847240447998046,
+    "x": 0.2835098048216016,
+    "y": 0.9262724470249177,
+    "w": 0.48892947530615094
+   },
+   {
+    "t": "Watson's",
+    "h": 0.025196841239929157,
+    "x": 0.30970563283934316,
+    "y": 0.5455411147581488,
+    "w": 0.14058873410395684
+   },
+   {
+    "t": "dropof water to 105 degrees celsiuss. Wealso",
+    "h": 0.017855848312377964,
+    "x": 0.7138328283275305,
+    "y": 0.3970626642613796,
+    "w": 0.24636666374101457
+   },
+   {
+    "t": "These days, you can't be too careful",
+    "h": 0.017809280395507776,
+    "x": 0.7317904429414291,
+    "y": 0.7447512551157911,
+    "w": 0.22050776626124524
+   },
+   {
+    "t": "You see, at Watson's we superheat each",
+    "h": 0.016385059356689435,
+    "x": 0.7358566838364993,
+    "y": 0.4157850030361241,
+    "w": 0.22432490157030172
+   },
+   {
+    "t": "Because that's all it takes to know you ll",
+    "h": 0.01634174728393556,
+    "x": 0.7358606119587837,
+    "y": 0.4502986950723382,
+    "w": 0.22235550893568146
+   },
+   {
+    "t": "developed an easy and fool-proof method",
+    "h": 0.01620930242538443,
+    "x": 0.7120000046928361,
+    "y": 0.5709999997847679,
+    "w": 0.2459999904159672
+   },
+   {
+    "t": "about the quality of the water you're",
+    "h": 0.016186046123504605,
+    "x": 0.7139999991002249,
+    "y": 0.7280000004659963,
+    "w": 0.24200000184955017
+   },
+   {
+    "t": "Because although everybody claims to",
+    "h": 0.016186046123504605,
+    "x": 0.7319999971334873,
+    "y": 0.6933139536228445,
+    "w": 0.22600000554865052
+   },
+   {
+    "t": "or paraphernalia of any kind.",
+    "h": 0.016104650974273715,
+    "x": 0.7120000012004012,
+    "y": 0.518895348972296,
+    "w": 0.16999999747788608
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, direct messaging with a strong visual focus on the product, effectively communicating purity and trust."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "How to tell if a bottle of water is pure, just by looking at it.",
+   "why_it_won": "Clear, direct, and informative. The ad effectively communicates the product's purity and quality through a simple visual and detailed text."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a rhetorical question and a clear, concise explanation to highlight the product's purity and quality."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, minimalist design highlights purity through stark contrast and smart copy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "How to tell if a bottle of water is pure, just by looking at it.",
+   "why_it_won": "Smart headline + minimalist product shot creates memorable, credible purity claim."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, minimalist design highlights product purity effectively."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative approach to convey water purity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "How to tell if a bottle of water is pure",
+   "why_it_won": "Effective visual representation of product purity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective visual communication of product purity."
+  }
+ }
+}

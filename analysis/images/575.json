@@ -1,0 +1,155 @@
+{
+ "id": "575",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Hong Kong Cable Television Limited ",
+ "title": "Platform",
+ "md5": "50b30e064cbdbae9dc20b95fe18bfc75",
+ "px": 1656,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/121.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:29:43",
+ "A": {
+  "px_w": 1656,
+  "px_h": 2435,
+  "aspect": 0.68,
+  "white_share": 0.225,
+  "dark_share": 0.212,
+  "saturation": 0.368,
+  "edge_density": 0.041,
+  "text_area": 0.152,
+  "h_seams": 11,
+  "v_seams": 6,
+  "dominant": "#8E6D68"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 68,
+  "ocr_zh": 10,
+  "ocr_latin": 43,
+  "zh_share": 0.189,
+  "headline_h": 0.0339,
+  "median_h": 0.0234,
+  "type_ratio": 1.45,
+  "text_coverage": 0.022,
+  "ocr_text": "Cabe TV. You're in Control. 睇有線電視 自己話晒事 CABLE TV YOU'RE IN CONTROL. 24 hr @ 183 2888",
+  "blocks": [
+   {
+    "t": "CABLE TV YOU'RE IN CONTROL.",
+    "h": 0.033891435131455094,
+    "x": 0.6265237128031275,
+    "y": 0.19866589953319957,
+    "w": 0.27409821662349976
+   },
+   {
+    "t": "24 hr @ 183 2888",
+    "h": 0.02913401436140195,
+    "x": 0.6758428292844333,
+    "y": 0.16500348571652534,
+    "w": 0.18504169482539812
+   },
+   {
+    "t": "睇有線電視 自己話晒事",
+    "h": 0.01765188834154352,
+    "x": 0.006410256303418825,
+    "y": 0.030377668446189166,
+    "w": 0.19444444444444442
+   },
+   {
+    "t": "Cabe TV. You're in Control.",
+    "h": 0.017441860756459038,
+    "x": 0.004273507708646568,
+    "y": 0.04796511614139931,
+    "w": 0.24572648863861524
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a gun as a remote control to convey the power and control offered by cable TV."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cable TV. You're in Control.",
+   "why_it_won": "Clever visual metaphor for control over content, clearly communicated with a strong headline."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the gun as a remote control effectively conveys the message of being in control of your TV."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun: remote as gun, TV as power. Clever, bold, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Cable TV. You're in Control.",
+   "why_it_won": "Visual pun on remote as gun, empowering viewer with control."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: remote as gun, empowering viewer control."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey control over cable TV."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Cable TV. You're in Control.",
+   "why_it_won": "Clever use of imagery to convey control."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey a message."
+  }
+ }
+}

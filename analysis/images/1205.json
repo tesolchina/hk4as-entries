@@ -1,0 +1,211 @@
+{
+ "id": "1205",
+ "year": 2001,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "The Economist ",
+ "title": "Added Colour",
+ "md5": "927fc2c8ddbf955ade27445880e35da9",
+ "px": 1608,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/161.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:16:48",
+ "A": {
+  "px_w": 1608,
+  "px_h": 1352,
+  "aspect": 1.189,
+  "white_share": 0.331,
+  "dark_share": 0.0,
+  "saturation": 0.054,
+  "edge_density": 0.071,
+  "text_area": 0.248,
+  "h_seams": 9,
+  "v_seams": 2,
+  "dominant": "#B3AEAE"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 205,
+  "ocr_zh": 0,
+  "ocr_latin": 199,
+  "zh_share": 0.0,
+  "headline_h": 0.1283,
+  "median_h": 0.0383,
+  "type_ratio": 3.35,
+  "text_coverage": 0.151,
+  "ocr_text": "W hat's happened to The Economist WHITE ELEPHANT SLIDE THE BUTTON TO FIND OUT W hat's happened to The Economist？ What's happened to The Economist GREENSPAN SLIDE THE BUTTON TO FIND OUT STOP GLOBAL SASAING！！ GREENPEACE SLIDE THE BUTTON TO FIND OUT",
+  "blocks": [
+   {
+    "t": "SASAING！！",
+    "h": 0.12825608225129592,
+    "x": 0.5587748506150915,
+    "y": 0.0948987332296598,
+    "w": 0.2319109649658203
+   },
+   {
+    "t": "STOP",
+    "h": 0.08987101079734416,
+    "x": 0.567818707656667,
+    "y": 0.21609408610573222,
+    "w": 0.1898627014160157
+   },
+   {
+    "t": "GLOBAL",
+    "h": 0.05662406440580636,
+    "x": 0.5606599195716284,
+    "y": 0.15036776295679288,
+    "w": 0.14885891723632805
+   },
+   {
+    "t": "What's happened to",
+    "h": 0.04486684311584399,
+    "x": 0.5869419269107677,
+    "y": 0.4403269553837583,
+    "w": 0.31154943847656247
+   },
+   {
+    "t": "W hat's happened to",
+    "h": 0.0416797588044483,
+    "x": 0.09883721063959411,
+    "y": 0.9291882556361409,
+    "w": 0.3110465087890625
+   },
+   {
+    "t": "W hat's happened to",
+    "h": 0.041450777178570375,
+    "x": 0.09447674268719865,
+    "y": 0.44214162351185016,
+    "w": 0.3139534912109375
+   },
+   {
+    "t": "The Economist？",
+    "h": 0.039352240091838686,
+    "x": 0.12340400903913383,
+    "y": 0.3908053342509936,
+    "w": 0.2561227111816406
+   },
+   {
+    "t": "The Economist",
+    "h": 0.03825838472273346,
+    "x": 0.12354651278019392,
+    "y": 0.879101899965702,
+    "w": 0.2558139495849609
+   },
+   {
+    "t": "The Economist",
+    "h": 0.03799654612501502,
+    "x": 0.6148255846946832,
+    "y": 0.3903281518194729,
+    "w": 0.25436045837402343
+   },
+   {
+    "t": "SLIDE THE BUTTON TO FIND OUT",
+    "h": 0.02729610257143078,
+    "x": 0.1393036082405511,
+    "y": 0.5057577676132924,
+    "w": 0.2286305084228516
+   },
+   {
+    "t": "GREENSPAN",
+    "h": 0.024449673900989843,
+    "x": 0.3343023273707688,
+    "y": 0.1295336789680286,
+    "w": 0.11918604278564454
+   },
+   {
+    "t": "WHITE ELEPHANT",
+    "h": 0.024179619642840544,
+    "x": 0.2848837240379736,
+    "y": 0.6252158896734448,
+    "w": 0.16860464477539067
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging interactive concept, using current events and figures to highlight the publication's relevance."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "What's happened to The Economist?",
+   "why_it_won": "Engaging interactive concept using familiar cultural references to highlight the publication's breadth."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses real-world imagery to pose a question, inviting engagement and curiosity about The Economist's content."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Sharp visual puns expose media bias with bold irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "What's happened to The Economist?",
+   "why_it_won": "Smart visual puns expose media bias with interactive twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual pun links policy failure to environmental crisis."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of irony to highlight pressing issues."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "What's happened to The Economist?",
+   "why_it_won": "Strong visual commentary on pressing issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging visuals addressing critical issues."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "619",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Foote Cone & Belding ",
+ "advertiser": "Icon Ages ",
+ "title": "Ant",
+ "md5": "04ab5e7f573ddc2085a88cdb134c3aa2",
+ "px": 1086,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/039.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:33:10",
+ "A": {
+  "px_w": 1086,
+  "px_h": 1446,
+  "aspect": 0.751,
+  "white_share": 0.062,
+  "dark_share": 0.049,
+  "saturation": 0.497,
+  "edge_density": 0.022,
+  "text_area": 0.059,
+  "h_seams": 44,
+  "v_seams": 28,
+  "dominant": "#71753C"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using an ant to represent a tattoo, highlighting the company's precision in design."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "忽然想紋身,應該去邊度?",
+   "why_it_won": "Minimalist design with a clever visual pun, effectively communicating the service with intrigue and simplicity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a tiny ant and a large green space to create a sense of scale and contrast, drawing attention to the small text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Tiny ant + tattoo text creates witty, minimalist visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "忽然想紋身，應該去邊度？",
+   "why_it_won": "Minimalist irony: tiny ant + tattoo question = absurd scale, clever brand hook."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Tiny ant with tattoo question creates absurd, witty visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique perspective on everyday life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "您外表吸引身，裡面呢？",
+   "why_it_won": "Unique visual approach to a thought-provoking question."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Thought-provoking visual with minimalistic design."
+  }
+ }
+}

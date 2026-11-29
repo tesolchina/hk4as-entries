@@ -1,0 +1,148 @@
+{
+ "id": "272",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Man On Toshiba",
+ "title": "Incomplete Character - Cool Feeling",
+ "md5": "6f88fb88a572eda2dee3bf017dbec645",
+ "px": 618,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/069.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:08:31",
+ "A": {
+  "px_w": 618,
+  "px_h": 862,
+  "aspect": 0.717,
+  "white_share": 0.536,
+  "dark_share": 0.001,
+  "saturation": 0.248,
+  "edge_density": 0.039,
+  "text_area": 0.13,
+  "h_seams": 8,
+  "v_seams": 12,
+  "dominant": "#AACECD"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 25,
+  "ocr_zh": 17,
+  "ocr_latin": 8,
+  "zh_share": 0.68,
+  "headline_h": 0.0147,
+  "median_h": 0.0145,
+  "type_ratio": 1.01,
+  "text_coverage": 0.006,
+  "ocr_text": "屋企行東芝冷氣 好難由頭流爽到您民 TOSHIBA强M",
+  "blocks": [
+   {
+    "t": "屋企行東芝冷氣",
+    "h": 0.01472070503234868,
+    "x": 0.7995728467574373,
+    "y": 0.9345001126196598,
+    "w": 0.11745349665898486
+   },
+   {
+    "t": "好難由頭流爽到您民",
+    "h": 0.014534883499145446,
+    "x": 0.783400808195829,
+    "y": 0.9069767443155734,
+    "w": 0.15182186536376607
+   },
+   {
+    "t": "TOSHIBA强M",
+    "h": 0.013499999999999956,
+    "x": 0.7854251014780281,
+    "y": 0.03900000023154693,
+    "w": 0.14170040412594254
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold, impactful typography creates a strong visual statement, effectively conveying the message with minimal elements."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "屋企冇東芝冷氣 好難由頭涼爽到落尾",
+   "why_it_won": "Strong visual impact from typography, clear message, and effective use of negative space."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold, impactful typography creates a strong visual statement, effectively using negative space and contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typographic pun merges form and function elegantly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Bold typographic form conveys product essence without imagery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typographic form creates striking visual impact with minimal elements."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of typography to convey the message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Toshiba: Innovation in Simplicity",
+   "why_it_won": "Strong visual impact with effective use of typography."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique design with strong visual impact."
+  }
+ }
+}

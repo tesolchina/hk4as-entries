@@ -1,0 +1,211 @@
+{
+ "id": "3692",
+ "year": 2019,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "McDonald's Hong Kong",
+ "title": "Golden Arches in Neighborhood - Wan Chai",
+ "md5": "4ec36054cb5227b02221983c40452750",
+ "px": 4961,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/B-21-0322_1__McD%20MyNeighborhood%20%E2%80%93%20Wan%20Chai%20District.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:37:51",
+ "A": {
+  "px_w": 4961,
+  "px_h": 2796,
+  "aspect": 1.774,
+  "white_share": 0.758,
+  "dark_share": 0.042,
+  "saturation": 0.113,
+  "edge_density": 0.104,
+  "text_area": 0.363,
+  "h_seams": 2,
+  "v_seams": 10,
+  "dominant": "#E8E3D4"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 939,
+  "ocr_zh": 1,
+  "ocr_latin": 895,
+  "zh_share": 0.001,
+  "headline_h": 0.4816,
+  "median_h": 0.0194,
+  "type_ratio": 24.79,
+  "text_coverage": 0.294,
+  "ocr_text": "GOLDEN ARCHESIN NEIGHBORHOOD WAN CHAI DISTRICT The Background In 1975, McDonald's launched its first ever store in Hong Kong. 44 years later, it now has over 240 stores throughout all 18 districts in the city. Every turn, every corner; you will see the Golden Arches everywhere. A part of the community, McDonald's is truly Hong Kong's neighborhood store. And though they all sell the same products, each McDonald's in Hong Kong is unique because of the environmentitis in. The ldea Being everywhere in Hong Kong, we wanted to celebrate every corner of this city's distinct characters and flavors. So we created aseries of tailor-made poster designs utilizing our Golden Arches design. These images were placed in different stores to showcase the unmistakable landmarks and characteristics of Hong Kong's 18 individual districts, each iconic to everyone in Hong Kong. WAN CHAI DISTRICT MOST ICONIC FEATURE NEIGHBORHOOD STORE POSTER 99 BASKETBALL Want to test your hoop skills against Hong Kongs best？ No better place than in Wan Chai's Southorn Playground. #MyNeighborhooa Wan Chai District Southorn Playground 天。",
+  "blocks": [
+   {
+    "t": "天。",
+    "h": 0.4815988406329088,
+    "x": 0.6166666666944444,
+    "y": 0.05185185843161688,
+    "w": 0.25
+   },
+   {
+    "t": "GOLDEN ARCHESIN",
+    "h": 0.07476923163508031,
+    "x": 0.2121612144562378,
+    "y": 0.8807822611242053,
+    "w": 0.3424515194363065
+   },
+   {
+    "t": "WAN CHAI DISTRICT",
+    "h": 0.05945813823753676,
+    "x": 0.20833333010273675,
+    "y": 0.7627640844947998,
+    "w": 0.3458333393884084
+   },
+   {
+    "t": "NEIGHBORHOOD",
+    "h": 0.059419014084507005,
+    "x": 0.2194767455134542,
+    "y": 0.8349471845675438,
+    "w": 0.3313953460208954
+   },
+   {
+    "t": "NEIGHBORHOOD",
+    "h": 0.04381443413210584,
+    "x": 0.3081395325223428,
+    "y": 0.3814432984113876,
+    "w": 0.2427325627160451
+   },
+   {
+    "t": "#MyNeighborhooa",
+    "h": 0.03793551384563176,
+    "x": 0.6989072660672551,
+    "y": 0.8092818001375627,
+    "w": 0.15448058597625258
+   },
+   {
+    "t": "BASKETBALL",
+    "h": 0.033890845070422615,
+    "x": 0.4156976745239971,
+    "y": 0.1338028166480545,
+    "w": 0.1351744182526119
+   },
+   {
+    "t": "WAN CHAI DISTRICT",
+    "h": 0.033659431296335196,
+    "x": 0.058139536387842125,
+    "y": 0.38644366134447405,
+    "w": 0.21656976427350721
+   },
+   {
+    "t": "The Background",
+    "h": 0.02577319615323792,
+    "x": 0.05959302283212387,
+    "y": 0.662371133900294,
+    "w": 0.10465116349477618
+   },
+   {
+    "t": "STORE POSTER",
+    "h": 0.023195876202113164,
+    "x": 0.3081395348979717,
+    "y": 0.36082474232862494,
+    "w": 0.09883720912630595
+   },
+   {
+    "t": "99",
+    "h": 0.023195876202113164,
+    "x": 0.305232558385896,
+    "y": 0.185567010497526,
+    "w": 0.014534883082859107
+   },
+   {
+    "t": "Want to test your hoop skills",
+    "h": 0.02319333418993874,
+    "x": 0.41556679970852983,
+    "y": 0.10385697581303521,
+    "w": 0.1353868756975447
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly integrates the McDonald's arches into a local basketball scene, creating a strong visual pun and community connection."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "#MyNeighborhood Wan Chai District Southorn Playground",
+   "why_it_won": "Cleverly integrates the iconic McDonald's arches with a local landmark, creating a strong sense of community."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the McDonald's arch as a basketball hoop is clever and instantly recognizable, connecting the brand to local culture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun merges brand icon with local culture, celebrating community."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "GOLDEN ARCHES IN NEIGHBORHOOD WAN CHAI DISTRICT",
+   "why_it_won": "Clever visual pun merges brand icon with local culture, making global feel local."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Blends brand icon with local culture, turning arches into basketball hoop."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of local culture to connect with community."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Golden Arches in Neighborhood",
+   "why_it_won": "Creative representation of local culture and community."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Celebrates local culture and community engagement."
+  }
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "id": "1312",
+ "year": 2002,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "deliriumCYBERTOUCH",
+ "advertiser": "adidas",
+ "title": "Adidas Asia Alpha Zeta Website",
+ "md5": "7cb06959f4acfd41d31f6ba0832a23d6",
+ "px": 2033,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/157.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:22:44",
+ "A": {
+  "px_w": 2033,
+  "px_h": 2777,
+  "aspect": 0.732,
+  "white_share": 0.347,
+  "dark_share": 0.043,
+  "saturation": 0.272,
+  "edge_density": 0.06,
+  "text_area": 0.214,
+  "h_seams": 12,
+  "v_seams": 4,
+  "dominant": "#D3B99F"
+ },
+ "B": {
+  "ocr_blocks": 35,
+  "ocr_chars": 329,
+  "ocr_zh": 0,
+  "ocr_latin": 314,
+  "zh_share": 0.0,
+  "headline_h": 0.0712,
+  "median_h": 0.0161,
+  "type_ratio": 4.42,
+  "text_coverage": 0.078,
+  "ocr_text": "A-Z Guide A-Z SURVIVAL GUIDE SPEAK WITH YOUR FEET Speak Up APPROVED Snapsnots Win a pair of Alphazeta Limited Edition Freebies 02 adidas. all rights reserved 》 Select Language Where to Buy idas A-Z Guide H Hawaii Speak with your feet A-Z Guide Speak Up replay :1 Enlarge Image Hawali ， Indus Jersey Knight Leather Monogram Nature Wish List Back Snapshots Freebies 02 adidas. all riqhts reserved.",
+  "blocks": [
+   {
+    "t": "A-Z",
+    "h": 0.07122093074350921,
+    "x": 0.3015873004190461,
+    "y": 0.8270348835129353,
+    "w": 0.20039682754021476
+   },
+   {
+    "t": "APPROVED",
+    "h": 0.06507156185317675,
+    "x": 0.5942312261473316,
+    "y": 0.7458605161587593,
+    "w": 0.1899886679860342
+   },
+   {
+    "t": "H",
+    "h": 0.05959302491640506,
+    "x": 0.16666666654657478,
+    "y": 0.3299418597916445,
+    "w": 0.06944444444444445
+   },
+   {
+    "t": "A-Z Guide",
+    "h": 0.05883424894856071,
+    "x": 0.8706836020964904,
+    "y": 0.9138911776201741,
+    "w": 0.0210623145689538
+   },
+   {
+    "t": "A-Z Guide",
+    "h": 0.05813953462824539,
+    "x": 0.8670634880652203,
+    "y": 0.3531976749616248,
+    "w": 0.019841277611056363
+   },
+   {
+    "t": "Snapsnots",
+    "h": 0.05759712257687366,
+    "x": 0.8654670937514228,
+    "y": 0.7263271759591998,
+    "w": 0.023741505490643355
+   },
+   {
+    "t": "Snapshots",
+    "h": 0.05743476862183061,
+    "x": 0.8615524341922415,
+    "y": 0.1653828716729162,
+    "w": 0.02367600672599013
+   },
+   {
+    "t": "Speak Up",
+    "h": 0.05232557896833101,
+    "x": 0.8670634883869986,
+    "y": 0.8241279087135089,
+    "w": 0.021825404059336084
+   },
+   {
+    "t": "Speak Up",
+    "h": 0.05232557896833101,
+    "x": 0.8650793620471706,
+    "y": 0.2630813969361002,
+    "w": 0.01984127573559069
+   },
+   {
+    "t": "Freebies",
+    "h": 0.04941860388473618,
+    "x": 0.8690476157333286,
+    "y": 0.6351744194820506,
+    "w": 0.01785714928731108
+   },
+   {
+    "t": "Freebies",
+    "h": 0.04941860388473618,
+    "x": 0.865079361781609,
+    "y": 0.07412790777177924,
+    "w": 0.01785714928731097
+   },
+   {
+    "t": "replay :1",
+    "h": 0.020122004894149503,
+    "x": 0.48175580303060583,
+    "y": 0.10060536697310996,
+    "w": 0.10001097222462285
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 178 (char 177)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "A-Z SURVIVAL GUIDE SPEAK WITH YOUR FEET",
+   "why_it_won": "Engaging interactive design for a product guide, using a playful A-Z concept."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 184 (char 183)"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever A-Z guide merges travel, fashion, and footwear with playful interactivity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Speak with your feet",
+   "why_it_won": "Clever A-Z format turns shoes into cultural expression, blending utility with storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative A-Z guide merges travel, fashion, and footwear in playful, interactive format."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of cultural elements in advertising."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "A-Z Survival Guide",
+   "why_it_won": "Creative use of illustration to convey brand message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a survival guide."
+  }
+ }
+}

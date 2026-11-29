@@ -1,0 +1,148 @@
+{
+ "id": "567",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Live Communications Ltd ",
+ "advertiser": "Asia Commercial Group ",
+ "title": "Born To Fly",
+ "md5": "db5a11e422299b1d6b4af0850f2bf286",
+ "px": 1656,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/109.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:29:01",
+ "A": {
+  "px_w": 1656,
+  "px_h": 2514,
+  "aspect": 0.659,
+  "white_share": 0.264,
+  "dark_share": 0.29,
+  "saturation": 0.139,
+  "edge_density": 0.056,
+  "text_area": 0.219,
+  "h_seams": 9,
+  "v_seams": 2,
+  "dominant": "#7E797A"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 69,
+  "ocr_zh": 0,
+  "ocr_latin": 64,
+  "zh_share": 0.0,
+  "headline_h": 0.0203,
+  "median_h": 0.0147,
+  "type_ratio": 1.38,
+  "text_coverage": 0.012,
+  "ocr_text": "- believe there s more to Lite. There's a world outside my window. Live on Live Lite.",
+  "blocks": [
+   {
+    "t": "There's a world outside my window.",
+    "h": 0.020348836432967476,
+    "x": 0.011037526148775277,
+    "y": 0.04215116318914214,
+    "w": 0.29580574219929423
+   },
+   {
+    "t": "- believe there s more to Lite.",
+    "h": 0.014727988504851353,
+    "x": 0.008830023063066671,
+    "y": 0.07994186020802685,
+    "w": 0.24282560486724408
+   },
+   {
+    "t": "Live on Live Lite.",
+    "h": 0.014534884250249291,
+    "x": 0.011037525365107019,
+    "y": 0.013081395096495307,
+    "w": 0.14569536844889322
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes a sense of longing and discovery, encouraging viewers to explore beyond their immediate surroundings."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "I believe there's more to life.",
+   "why_it_won": "Evocative imagery and text create a powerful, aspirational message about experiencing life beyond the ordinary."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of photographs and text create a compelling narrative of seeking more from life, resonating with a universal desire for exploration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional journey from confinement to liberation, visually poetic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Live on Live life.",
+   "why_it_won": "Emotional journey from confinement to liberation, visually poetic and universally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes longing for life beyond confines, visually poetic and emotionally resonant."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of seeking freedom and perspective."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Live on Live life.",
+   "why_it_won": "Strong visual narrative with an inspiring message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Explores themes of life and perspective through unique angles."
+  }
+ }
+}

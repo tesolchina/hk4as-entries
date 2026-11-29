@@ -1,0 +1,211 @@
+{
+ "id": "774",
+ "year": 1997,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "DMB&B",
+ "advertiser": "DMB&B (HK)",
+ "title": "Rabbit",
+ "md5": "8095aa186a27346a865dcbe3c6e79142",
+ "px": 464,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/234.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:41:45",
+ "A": {
+  "px_w": 464,
+  "px_h": 645,
+  "aspect": 0.719,
+  "white_share": 0.688,
+  "dark_share": 0.001,
+  "saturation": 0.105,
+  "edge_density": 0.061,
+  "text_area": 0.179,
+  "h_seams": 11,
+  "v_seams": 4,
+  "dominant": "#D8E6EA"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 285,
+  "ocr_zh": 55,
+  "ocr_latin": 205,
+  "zh_share": 0.212,
+  "headline_h": 0.0224,
+  "median_h": 0.019,
+  "type_ratio": 1.18,
+  "text_coverage": 0.078,
+  "ocr_text": "3- IBuibsles SFX Throughoutl 每日隨星烏日我附送 獨長蒸眼 「段め 香港 2. （Buibies SFX Througttout） 4. MYO:Ifvou don't want to pick the wrong hause. 写总快沿续.人船… S. MVO:read the Sing Tao Daily Real Esrare Supplemenr and do your homework. （（滨垒選绎毖多哎里店目银池汪率形 Ssper : Frex witi Sing Tao Daily every day. Sing Tao Real Fsrare. Forunique insighi. 保民慧报 星点泡產 每日幾星烏日报所送：",
+  "blocks": [
+   {
+    "t": "每日隨星烏日我附送",
+    "h": 0.022443101882934635,
+    "x": 0.1189465074396513,
+    "y": 0.2362094470119135,
+    "w": 0.26512636229789643
+   },
+   {
+    "t": "2. （Buibies SFX Througttout）",
+    "h": 0.02198905658721917,
+    "x": 0.543166265957602,
+    "y": 0.7171754734249995,
+    "w": 0.2753202945035421
+   },
+   {
+    "t": "Sing Tao Real Fsrare. Forunique insighi.",
+    "h": 0.021527070999145415,
+    "x": 0.5432743958276357,
+    "y": 0.12071219543520606,
+    "w": 0.3841000531744393
+   },
+   {
+    "t": "Ssper : Frex witi Sing Tao Daily every day.",
+    "h": 0.020829393386840866,
+    "x": 0.5433096661518926,
+    "y": 0.14359881267789043,
+    "w": 0.39622427525208626
+   },
+   {
+    "t": "（（滨垒選绎毖多哎里店目银池汪率形",
+    "h": 0.01973831176757812,
+    "x": 0.5453547285206757,
+    "y": 0.21493700954713013,
+    "w": 0.3719334290654338
+   },
+   {
+    "t": "3- IBuibsles SFX Throughoutl",
+    "h": 0.019174303054809494,
+    "x": 0.08261748792030464,
+    "y": 0.3734627988368243,
+    "w": 0.27310851286780685
+   },
+   {
+    "t": "Supplemenr and do your homework.",
+    "h": 0.019034884452819756,
+    "x": 0.5414141461204682,
+    "y": 0.23546511595644348,
+    "w": 0.34141413193916237
+   },
+   {
+    "t": "4. MYO:Ifvou don't want to pick the",
+    "h": 0.018999999999999906,
+    "x": 0.5434343475381043,
+    "y": 0.373499999651124,
+    "w": 0.3616161532130129
+   },
+   {
+    "t": "每日幾星烏日报所送：",
+    "h": 0.01895605850219728,
+    "x": 0.5472832693133299,
+    "y": 0.07841188109556996,
+    "w": 0.20448581233972962
+   },
+   {
+    "t": "wrong hause.",
+    "h": 0.017915262222290007,
+    "x": 0.5432711031933635,
+    "y": 0.35152946355788006,
+    "w": 0.12955436653487373
+   },
+   {
+    "t": "獨長蒸眼",
+    "h": 0.01770803260803222,
+    "x": 0.11915246607164445,
+    "y": 0.2091692395264706,
+    "w": 0.11321021916969098
+   },
+   {
+    "t": "S. MVO:read the Sing Tao Daily Real Esrare",
+    "h": 0.01766279029846185,
+    "x": 0.543434341785227,
+    "y": 0.2585000002711827,
+    "w": 0.4181818212686891
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using rabbits to represent choosing a home, effectively linking to real estate."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "If you don't want to pick the wrong house,",
+   "why_it_won": "Clever visual pun using rabbits to represent choosing a home, effectively linking to the real estate supplement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using rabbits to represent choosing the wrong house, effectively linking to real estate."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Rabbits in fish tank visually pun real estate choices with humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Free with Sing Tao Daily every day.",
+   "why_it_won": "Visual pun on rabbits as real estate agents, cleverly ties to newspaper supplement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun with rabbits and real estate ads."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of rabbits to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "MVO: If you don't want to pick the wrong house.",
+   "why_it_won": "Engaging visuals paired with clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of rabbits to convey a message."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "1782",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "The Dairy Farm Company, Limited",
+ "title": "Face Value",
+ "md5": "ad58bf1712b05a0d604d2e966ccde209",
+ "px": 588,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/174.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:57:38",
+ "A": {
+  "px_w": 588,
+  "px_h": 797,
+  "aspect": 0.738,
+  "white_share": 0.001,
+  "dark_share": 0.0,
+  "saturation": 0.158,
+  "edge_density": 0.03,
+  "text_area": 0.061,
+  "h_seams": 22,
+  "v_seams": 7,
+  "dominant": "#928A7A"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of coins as faces effectively conveys the message of money's influence and control in society."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The visual narrative is compelling, using a consistent motif to explore a theme without explicit text."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The visual pun of coins as faces creates a surreal and thought-provoking commentary on value and identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns critique consumerism with surreal coin faces."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Visual puns on coins as faces critique consumerism with surreal wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns with coins as faces, repeating theme with irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual storytelling and irony."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Cultural Reflections in Modern Society",
+   "why_it_won": "Innovative visual storytelling with layered meanings."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative visual storytelling through juxtaposition."
+  }
+ }
+}

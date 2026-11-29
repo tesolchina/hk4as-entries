@@ -1,0 +1,205 @@
+{
+ "id": "1002",
+ "year": 2000,
+ "group": "Promo & Direct",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nike ",
+ "title": "Slimming Patch",
+ "md5": "7a1ad43a6da7ffbb5c0c711ec76f8e1b",
+ "px": 923,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/051.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:59:44",
+ "A": {
+  "px_w": 923,
+  "px_h": 1479,
+  "aspect": 0.624,
+  "white_share": 0.398,
+  "dark_share": 0.043,
+  "saturation": 0.142,
+  "edge_density": 0.028,
+  "text_area": 0.084,
+  "h_seams": 38,
+  "v_seams": 17,
+  "dominant": "#C8B8BE"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 161,
+  "ocr_zh": 101,
+  "ocr_latin": 41,
+  "zh_share": 0.711,
+  "headline_h": 0.0773,
+  "median_h": 0.0594,
+  "type_ratio": 1.3,
+  "text_coverage": 0.159,
+  "ocr_text": "一貼見效，試過就知！ 一片可被一號，但體苷品。 产排身村健美、魅力四载。 備戰与界推湊，檸實有效。 成份絕對天成無翻作用。 SUPER SLIM瘦 怒開或知真料 信佢不如信自、 妳唔只可以瘦身， 仲可以价到入心！ 想知多啲Keep住去 www.nikehk.com.hk/women 運真降 NIKE WOMEN 注療：本貼無藥效，勿貼於皮。 超開就知襄料",
+  "blocks": [
+   {
+    "t": "www.nikehk.com.hk/women",
+    "h": 0.07731439971923826,
+    "x": 0.4255466628953742,
+    "y": 0.144080259578785,
+    "w": 0.25070246672018975
+   },
+   {
+    "t": "注療：本貼無藥效，勿貼於皮。",
+    "h": 0.06801722717285164,
+    "x": 0.4057744690781263,
+    "y": 0.11035761113541975,
+    "w": 0.2183464979514098
+   },
+   {
+    "t": "信佢不如信自、",
+    "h": 0.06673078155517576,
+    "x": 0.5111660884775088,
+    "y": 0.21453049702151716,
+    "w": 0.18546334291115785
+   },
+   {
+    "t": "運真降 NIKE WOMEN",
+    "h": 0.06671010589599613,
+    "x": 0.42146542142099047,
+    "y": 0.12845829825972055,
+    "w": 0.21721350841033155
+   },
+   {
+    "t": "備戰与界推湊，檸實有效。",
+    "h": 0.0615875549316407,
+    "x": 0.23842077383885224,
+    "y": 0.7333734598908921,
+    "w": 0.1794922474103096
+   },
+   {
+    "t": "成份絕對天成無翻作用。",
+    "h": 0.06115140533447272,
+    "x": 0.2247382590474601,
+    "y": 0.7205706069175097,
+    "w": 0.17773518195519084
+   },
+   {
+    "t": "一貼見效，試過就知！",
+    "h": 0.05974338531494139,
+    "x": 0.26035654833363253,
+    "y": 0.8304430631957946,
+    "w": 0.18514095208583736
+   },
+   {
+    "t": "产排身村健美、魅力四载。",
+    "h": 0.0593540954589844,
+    "x": 0.25454570181527075,
+    "y": 0.7482279391269768,
+    "w": 0.17166679333417845
+   },
+   {
+    "t": "一片可被一號，但體苷品。",
+    "h": 0.05895943450927732,
+    "x": 0.2709563072422541,
+    "y": 0.7603143308394544,
+    "w": 0.17513893812130654
+   },
+   {
+    "t": "想知多啲Keep住去",
+    "h": 0.056653232574462864,
+    "x": 0.49284423895455415,
+    "y": 0.16469895146103863,
+    "w": 0.1720783649346767
+   },
+   {
+    "t": "SUPER SLIM瘦",
+    "h": 0.055642082214355515,
+    "x": 0.5495312350797216,
+    "y": 0.6428153169738493,
+    "w": 0.13681093851725268
+   },
+   {
+    "t": "仲可以价到入心！",
+    "h": 0.05454296493530275,
+    "x": 0.4768375172214245,
+    "y": 0.1885715411662786,
+    "w": 0.16725519375923353
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 144 (char 143)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "SUPER SLIM 瘦身神貼",
+   "why_it_won": "Cleverly uses a fake slimming patch to deliver a message about fitness and self-belief."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign cleverly uses the visual language of weight-loss patches to promote Nike's fitness message, creating an ironic and memorable contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Fake slimming patch mocks weight loss scams with Nike branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "一貼見效，試過就知！",
+   "why_it_won": "Fake slimming patch mocks weight-loss scams with Nike branding irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Fake slimming patch mocks weight loss scams with Nike branding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of visual pun to convey brand message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Super Slim: Believe in Yourself",
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative packaging design for a product."
+  }
+ }
+}

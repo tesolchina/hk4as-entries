@@ -1,0 +1,148 @@
+{
+ "id": "1612",
+ "year": 2005,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike CHBL",
+ "md5": "15868eea671fc389e435a78dfcfffed3",
+ "px": 1073,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/123.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:38:28",
+ "A": {
+  "px_w": 1073,
+  "px_h": 1494,
+  "aspect": 0.718,
+  "white_share": 0.102,
+  "dark_share": 0.197,
+  "saturation": 0.256,
+  "edge_density": 0.051,
+  "text_area": 0.181,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#72615C"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 31,
+  "ocr_zh": 31,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.6443,
+  "median_h": 0.405,
+  "type_ratio": 1.59,
+  "text_coverage": 0.481,
+  "ocr_text": "盖帽盖掉也们昀境见 胆大就能妄为 光常来自无園 中国高中男子监球联寶",
+  "blocks": [
+   {
+    "t": "盖帽盖掉也们昀境见",
+    "h": 0.6442673950195312,
+    "x": 0.5154028012236453,
+    "y": 0.35779143146405823,
+    "w": 0.4828009220218924
+   },
+   {
+    "t": "胆大就能妄为 光常来自无園",
+    "h": 0.40502874755859386,
+    "x": 0.45926596029020894,
+    "y": 0.5837643665336265,
+    "w": 0.2893612364872584
+   },
+   {
+    "t": "中国高中男子监球联寶",
+    "h": 0.26537973022460937,
+    "x": 0.7764536918034913,
+    "y": 0.22461860153005242,
+    "w": 0.19856759499042487
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold, dynamic illustration with strong messaging, effectively blending cultural references with brand identity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "盖帽盖掉他们的偏见",
+   "why_it_won": "Strong visual metaphor and bold typography create an impactful, rebellious message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold, dynamic illustration with strong aspirational messaging. The visual metaphor of blocking prejudice is powerful and unique."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual pun on 'cover' with basketball hand vs. uniformed crowd."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "盖帽盖掉他们的偏见",
+   "why_it_won": "Visual pun + irony powerfully challenges stereotypes in sports."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual pun challenges bias with basketball power."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of visual elements to convey a powerful message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Unleash Your Potential",
+   "why_it_won": "Strong visual impact and cultural commentary."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of imagery to convey a powerful message."
+  }
+ }
+}

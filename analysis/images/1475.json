@@ -1,0 +1,134 @@
+{
+ "id": "1475",
+ "year": 2004,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi Guangzhou ",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Cooking",
+ "md5": "9b54010cfdbd3be75eded5107576aea2",
+ "px": 1842,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/087.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:35:28",
+ "A": {
+  "px_w": 1842,
+  "px_h": 1398,
+  "aspect": 1.318,
+  "white_share": 0.208,
+  "dark_share": 0.447,
+  "saturation": 0.273,
+  "edge_density": 0.057,
+  "text_area": 0.237,
+  "h_seams": 5,
+  "v_seams": 5,
+  "dominant": "#655B53"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 12,
+  "ocr_zh": 0,
+  "ocr_latin": 12,
+  "zh_share": 0.0,
+  "headline_h": 0.0178,
+  "median_h": 0.0178,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "DONT BE AFRAID",
+  "blocks": [
+   {
+    "t": "DONT BE AFRAID",
+    "h": 0.017786561264822143,
+    "x": 0.7718023249764376,
+    "y": 0.0744400527118344,
+    "w": 0.11773255920410153
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The stark contrast between the chef's pristine suit and the grimy kitchen humorously highlights the product's cleaning power."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "DON'T BE AFRAID",
+   "why_it_won": "Clever visual irony: a pristine chef in a messy kitchen, implying the product handles any stain."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The contrast between the chef's formal attire and the messy kitchen, combined with the \"Don't Be Afraid\" tagline, creates a humorous and memorable ad for Ariel."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Juxtaposes formal attire with gritty kitchen, highlighting product’s power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "DON'T BE AFRAID",
+   "why_it_won": "Juxtaposes formal attire with gritty kitchen for ironic brand reassurance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Juxtaposes formal attire with gritty kitchen, humorously implying product’s power."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Unique portrayal of a chef in an unexpected setting."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "DON'T BE AFRAID",
+   "why_it_won": "Unique portrayal of a chef in a vibrant kitchen."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of culinary artistry in a unique setting."
+  }
+ }
+}

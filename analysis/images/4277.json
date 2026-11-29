@@ -1,0 +1,211 @@
+{
+ "id": "4277",
+ "year": 2025,
+ "group": "Media / Integrated",
+ "medal": "Merit",
+ "agency": "Saatchi & Saatchi Hong Kong",
+ "advertiser": "HSBC",
+ "title": "HSBC NRC 2.0 Campaign",
+ "md5": "442a33d2ed9b8af3eae394b1a7d873a1",
+ "px": 4329,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2025/I-146-0098_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T03:00:19",
+ "A": {
+  "px_w": 4329,
+  "px_h": 2504,
+  "aspect": 1.729,
+  "white_share": 0.045,
+  "dark_share": 0.206,
+  "saturation": 0.292,
+  "edge_density": 0.043,
+  "text_area": 0.133,
+  "h_seams": 10,
+  "v_seams": 7,
+  "dominant": "#8E8483"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 344,
+  "ocr_zh": 0,
+  "ocr_latin": 328,
+  "zh_share": 0.0,
+  "headline_h": 0.0563,
+  "median_h": 0.0276,
+  "type_ratio": 2.04,
+  "text_coverage": 0.082,
+  "ocr_text": "A world of HSBC Premier privileges HSBC Investment involves risks. Issued by The Hongkong and Shanghai Banking Corporation Limited 160 A wealth of tailored solutions Offering 160 years of wealth management expertise and access to over 1,000 types of investments and insurance products covering global markets to help you capture wealth opportunities. HSBC Premier Wealth | Health | Travel | International",
+  "blocks": [
+   {
+    "t": "HSBC Premier privileges",
+    "h": 0.05634383108358232,
+    "x": 0.07689926090509001,
+    "y": 0.44278040078921865,
+    "w": 0.3418773772224547
+   },
+   {
+    "t": "A wealth of",
+    "h": 0.054047932960156975,
+    "x": 0.5812081124684596,
+    "y": 0.4981016616824544,
+    "w": 0.16461865864102798
+   },
+   {
+    "t": "tailored solutions",
+    "h": 0.05348973249693878,
+    "x": 0.57825205127315,
+    "y": 0.4465417699380292,
+    "w": 0.2417570295787993
+   },
+   {
+    "t": "A world of",
+    "h": 0.048593386982153874,
+    "x": 0.2716350235327293,
+    "y": 0.5058540606459957,
+    "w": 0.14713693043542292
+   },
+   {
+    "t": "160",
+    "h": 0.047794718276166215,
+    "x": 0.8444767447666325,
+    "y": 0.8190394518964453,
+    "w": 0.05377906844729474
+   },
+   {
+    "t": "HSBC",
+    "h": 0.04172108880856029,
+    "x": 0.12921933347927722,
+    "y": 0.1801444810175794,
+    "w": 0.07150319265940833
+   },
+   {
+    "t": "HSBC Premier",
+    "h": 0.027638191628824194,
+    "x": 0.5828488363341576,
+    "y": 0.30653266300149284,
+    "w": 0.11046511786324642
+   },
+   {
+    "t": "Offering 160 years of wealth management expertise and access to",
+    "h": 0.025371778890567187,
+    "x": 0.5827897509399076,
+    "y": 0.39983687633778997,
+    "w": 0.29371718754844056
+   },
+   {
+    "t": "global markets to help you capture wealth opportunities.",
+    "h": 0.017784031954678703,
+    "x": 0.5828488392484006,
+    "y": 0.36663807866944753,
+    "w": 0.24709301903134306
+   },
+   {
+    "t": "over 1,000 types of investments and insurance products covering",
+    "h": 0.017730159988534222,
+    "x": 0.5828488399562454,
+    "y": 0.38679245314755006,
+    "w": 0.28779069204179064
+   },
+   {
+    "t": "Wealth | Health | Travel | International",
+    "h": 0.017691372598219512,
+    "x": 0.5828488350279376,
+    "y": 0.28130360236336205,
+    "w": 0.19040698096865694
+   },
+   {
+    "t": "Issued by The Hongkong and Shanghai Banking Corporation Limited",
+    "h": 0.015437392795883409,
+    "x": 0.045058141574874803,
+    "y": 0.06260720441291256,
+    "w": 0.247093019031343
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively conveys sophistication and trust through a direct gaze and aspirational tone, reinforcing HSBC's premium brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "A world of HSBC Premier privileges. A wealth of tailored solutions.",
+   "why_it_won": "Clear, aspirational imagery with a direct gaze, effectively communicating wealth management and tailored solutions."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The image clearly communicates professionalism and success, aligning with the brand's message of wealth management and tailored solutions."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant composition, clear luxury messaging, strong brand presence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "A world of HSBC Premier privileges",
+   "why_it_won": "Elegant visual hierarchy, confident gaze, and luxury cues align perfectly with premium banking."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Confident, polished imagery aligns with premium banking prestige and global expertise."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Strong visual representation of wealth management services."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "A world of HSBC Premier privileges",
+   "why_it_won": "Strong visual appeal and clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective representation of HSBC's brand and services."
+  }
+ }
+}

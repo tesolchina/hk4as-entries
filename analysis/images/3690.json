@@ -1,0 +1,148 @@
+{
+ "id": "3690",
+ "year": 2019,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy Hong Kong",
+ "advertiser": "KFC Hong Kong, Jardine Restaurant Group",
+ "title": "Star Trek Discovery (Amazon Prime)",
+ "md5": "7071a1967c6e8530097fe5f6701294f0",
+ "px": 2821,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/B-21-0061_1__Hot%20&%20Spicy%20(Season%202)_Star%20Trek%20Discovery%20(AMAZON%20PRIME).jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:37:31",
+ "A": {
+  "px_w": 2821,
+  "px_h": 2000,
+  "aspect": 1.411,
+  "white_share": 0.007,
+  "dark_share": 0.686,
+  "saturation": 0.483,
+  "edge_density": 0.078,
+  "text_area": 0.281,
+  "h_seams": 3,
+  "v_seams": 5,
+  "dominant": "#45322A"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 12,
+  "ocr_zh": 0,
+  "ocr_latin": 11,
+  "zh_share": 0.0,
+  "headline_h": 0.0888,
+  "median_h": 0.0658,
+  "type_ratio": 1.35,
+  "text_coverage": 0.017,
+  "ocr_text": "HOT& KFC SPICY",
+  "blocks": [
+   {
+    "t": "SPICY",
+    "h": 0.08881592559814444,
+    "x": 0.8681686047449848,
+    "y": 0.03483383894865533,
+    "w": 0.11305232490739614
+   },
+   {
+    "t": "HOT&",
+    "h": 0.065785285949707,
+    "x": 0.8770386446172949,
+    "y": 0.11030492719654472,
+    "w": 0.09437930879653733
+   },
+   {
+    "t": "KFC",
+    "h": 0.018663934707641605,
+    "x": 0.8328488373595906,
+    "y": 0.0348360655168517,
+    "w": 0.03779069723430717
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses fried chicken as an explosion, visually representing \"Hot & Spicy\" in a memorable, impactful way."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun effectively communicates the 'hot & spicy' product in an engaging, memorable way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses fried chicken as an explosion, creating a memorable visual pun for \"Hot & Spicy\"."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Explosive chicken destroys Death Star—bold, funny, unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Explosive visual pun merges KFC with Star Wars for viral impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Fried chicken destroys Death Star—bold, funny, unforgettable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of flavor explosion for KFC."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Hot & Spicy",
+   "why_it_won": "Creative visual pun that captures attention."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative visual pun combining food and space themes."
+  }
+ }
+}

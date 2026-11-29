@@ -1,0 +1,156 @@
+{
+ "id": "1444",
+ "year": 2004,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson-Bridge Advertising Co Ltd ",
+ "advertiser": "LongXi Advertising Awards",
+ "title": "Country - (Abortion/Plant Trees/Blood/Summer Wave)",
+ "md5": "16636854fc96995ae85c8f3515f1e979",
+ "px": 1920,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/009.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:33:14",
+ "A": {
+  "px_w": 1920,
+  "px_h": 1512,
+  "aspect": 1.27,
+  "white_share": 0.127,
+  "dark_share": 0.153,
+  "saturation": 0.214,
+  "edge_density": 0.097,
+  "text_area": 0.331,
+  "h_seams": 0,
+  "v_seams": 1,
+  "dominant": "#8B8475"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 37,
+  "ocr_zh": 34,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.2862,
+  "median_h": 0.0148,
+  "type_ratio": 19.37,
+  "text_coverage": 0.224,
+  "ocr_text": "来厦出米【洗出来！成是不能生下来 多生玉宝美来 二金6四年 电祝又号会 保品征来中",
+  "blocks": [
+   {
+    "t": "来厦出米【洗出来！成是不能生下来",
+    "h": 0.2862316073499961,
+    "x": 0.06637788330657082,
+    "y": 0.34571266807522383,
+    "w": 0.7741370239257812
+   },
+   {
+    "t": "多生玉宝美来",
+    "h": 0.015228426395939021,
+    "x": 0.5973837209398121,
+    "y": 0.39276649722377543,
+    "w": 0.07412790679931636
+   },
+   {
+    "t": "保品征来中",
+    "h": 0.014776537866156736,
+    "x": 0.5973837211565818,
+    "y": 0.33946700485819814,
+    "w": 0.04069767379760747
+   },
+   {
+    "t": "电祝又号会",
+    "h": 0.012980688646965222,
+    "x": 0.5973837211653651,
+    "y": 0.35786802008286345,
+    "w": 0.04069767379760736
+   },
+   {
+    "t": "二金6四年",
+    "h": 0.011421319796954377,
+    "x": 0.5988372099837193,
+    "y": 0.37817258855957336,
+    "w": 0.036337207794189474
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "打出来!堕出来!流出来!就是不能生下来!",
+   "why_it_won": "The stark, documentary image combined with the shocking, ironic headline creates a powerful and memorable statement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The image captures a stark, unfiltered moment of everyday life, with a powerful, unsettling message on the banner."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking banner + mundane scene creates powerful social commentary."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "打出来!堕出来!流出来!就是不能生下来!",
+   "why_it_won": "Brutal banner + mundane street scene creates chilling social commentary."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful social commentary through stark street scene and bold banner."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures urban life and social commentary effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "打出来!流出来!就是不能生下来!",
+   "why_it_won": "Strong visual commentary on societal issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of everyday life with striking visuals."
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "3273",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Peninsula Group",
+ "title": "River",
+ "md5": "acb92bfd8cd9fc1d2c1110fc4f63b93e",
+ "px": 918,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/013.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:52:54",
+ "A": {
+  "px_w": 918,
+  "px_h": 1413,
+  "aspect": 0.65,
+  "white_share": 0.894,
+  "dark_share": 0.0,
+  "saturation": 0.062,
+  "edge_density": 0.004,
+  "text_area": 0.005,
+  "h_seams": 64,
+  "v_seams": 42,
+  "dominant": "#F8F6EA"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 81,
+  "ocr_zh": 0,
+  "ocr_latin": 74,
+  "zh_share": 0.0,
+  "headline_h": 0.0087,
+  "median_h": 0.0074,
+  "type_ratio": 1.18,
+  "text_coverage": 0.005,
+  "ocr_text": "IUST OKE QE THE THINGS THAT SETS CER HOTEI THE PENINSULA こんさ、びこ） AKTHE EASKL OF THECHASSHENKRISK",
+  "blocks": [
+   {
+    "t": "IUST OKE QE THE THINGS THAT SETS CER HOTEI",
+    "h": 0.008720930099487267,
+    "x": 0.4205816516746369,
+    "y": 0.6308139535639918,
+    "w": 0.34899329552283653
+   },
+   {
+    "t": "THE PENINSULA",
+    "h": 0.007500000000000062,
+    "x": 0.44295301805298715,
+    "y": 0.059500000018659516,
+    "w": 0.10738255427433896
+   },
+   {
+    "t": "AKTHE EASKL OF THECHASSHENKRISK",
+    "h": 0.007267441749572723,
+    "x": 0.3736017909744417,
+    "y": 0.023255814014358056,
+    "w": 0.165548095703125
+   },
+   {
+    "t": "こんさ、びこ）",
+    "h": 0.0031395348310471194,
+    "x": 0.46979865661670844,
+    "y": 0.05500000003681493,
+    "w": 0.054085957453801126
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist design and clever use of negative space to imply a river, highlighting the hotel's unique location."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "JUST ONE OF THE THINGS THAT SETS OUR HOTEL APART",
+   "why_it_won": "Minimalist design effectively conveys exclusivity and sophistication, aligning with the luxury brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist design effectively uses negative space and a simple graphic to convey exclusivity and sophistication."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist elegance implies luxury without showing it."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "JUST ONE OF THE THINGS THAT SETS OUR HOTEL APART.",
+   "why_it_won": "Elegant minimalism implies luxury; text and curve together suggest exclusivity without showing it."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist elegance implies luxury without showing it."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Unique visual representation of luxury and distinction."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Just one of the things that sets our hotel apart.",
+   "why_it_won": "Minimalist design effectively conveys luxury and uniqueness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design effectively communicates the hotel's uniqueness."
+  }
+ }
+}

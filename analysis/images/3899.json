@@ -1,0 +1,126 @@
+{
+ "id": "3899",
+ "year": 2021,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "OMD Hong Kong",
+ "advertiser": "McDonald's Hong Kong",
+ "title": "McDonald's Big Mac Bacon Rejuvenation Campaign",
+ "md5": "639d40d05aa30876e93a818db5232484",
+ "px": 300,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/I-113-0368_1__background1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:44:51",
+ "A": {
+  "px_w": 300,
+  "px_h": 250,
+  "aspect": 1.2,
+  "white_share": 0.074,
+  "dark_share": 0.176,
+  "saturation": 0.279,
+  "edge_density": 0.05,
+  "text_area": 0.159,
+  "h_seams": 3,
+  "v_seams": 4,
+  "dominant": "#867979"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrity endorsement, clear product placement, and direct engagement with the viewer."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Engaging celebrity endorsement with a direct gaze, creating a personal connection with the viewer."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The direct gaze and warm tone create an inviting and relatable image, likely for a food advertisement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Charismatic model, warm lighting, relatable moment"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Strong eye contact and casual elegance create instant relatability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Candid, relatable moment with soft lighting and natural expression."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging portrayal of brand connection."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Enjoy Every Bite with a Smile",
+   "why_it_won": "Engaging imagery enhances emotional connection."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of warmth and connection."
+  }
+ }
+}

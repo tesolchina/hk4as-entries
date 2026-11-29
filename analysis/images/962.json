@@ -1,0 +1,148 @@
+{
+ "id": "962",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Lowe & Partners/Live ",
+ "advertiser": "Carsac Ltd ",
+ "title": "Facial",
+ "md5": "23a4b4e5e391b3b22536c21a0a25053e",
+ "px": 1101,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/014.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:05:51",
+ "A": {
+  "px_w": 1101,
+  "px_h": 1400,
+  "aspect": 0.786,
+  "white_share": 0.736,
+  "dark_share": 0.061,
+  "saturation": 0.111,
+  "edge_density": 0.033,
+  "text_area": 0.128,
+  "h_seams": 28,
+  "v_seams": 20,
+  "dominant": "#DCD7C7"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 36,
+  "ocr_zh": 20,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0373,
+  "median_h": 0.0161,
+  "type_ratio": 2.31,
+  "text_coverage": 0.012,
+  "ocr_text": "抹黑の味。 1千金丹芝蘇醬| 總代理｜浩農有限公司｜電話：2968 1088。",
+  "blocks": [
+   {
+    "t": "抹黑の味。",
+    "h": 0.0372978935241699,
+    "x": 0.3071245074283556,
+    "y": 0.0848357676616992,
+    "w": 0.1683040939214575
+   },
+   {
+    "t": "1千金丹芝蘇醬|",
+    "h": 0.01611627912521363,
+    "x": 0.3012939017840163,
+    "y": 0.07400000002242701,
+    "w": 0.15711645072956426
+   },
+   {
+    "t": "總代理｜浩農有限公司｜電話：2968 1088。",
+    "h": 0.01200000000000001,
+    "x": 0.48613678019346473,
+    "y": 0.0739999997941495,
+    "w": 0.22920518249045807
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a beauty mask visual to promote a black sesame paste, creating an unexpected and memorable connection."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "抹器の味。",
+   "why_it_won": "Cleverly links a beauty mask with a food product through visual pun and suggestive imagery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a striking visual of a black face mask to create intrigue, then reveals it's a food product, making it memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Unexpected beauty in food-as-mask, clever cultural twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "抹黑の味。",
+   "why_it_won": "Visual pun turns food into face mask; irony shocks and delights."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Unexpected beauty mask from food product, clever visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to promote a product."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Taste the Beauty of Matcha",
+   "why_it_won": "Clever use of visual pun to engage viewers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor in beauty advertising."
+  }
+ }
+}

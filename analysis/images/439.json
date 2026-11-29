@@ -1,0 +1,183 @@
+{
+ "id": "439",
+ "year": 1994,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "South China Morning Post ",
+ "title": "Fish",
+ "md5": "25e6d643caef0e22d6908875c7b8f5a7",
+ "px": 729,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/064.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:17:48",
+ "A": {
+  "px_w": 729,
+  "px_h": 794,
+  "aspect": 0.918,
+  "white_share": 0.628,
+  "dark_share": 0.021,
+  "saturation": 0.133,
+  "edge_density": 0.034,
+  "text_area": 0.127,
+  "h_seams": 25,
+  "v_seams": 8,
+  "dominant": "#CEC7CB"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 251,
+  "ocr_zh": 0,
+  "ocr_latin": 240,
+  "zh_share": 0.0,
+  "headline_h": 0.0244,
+  "median_h": 0.022,
+  "type_ratio": 1.11,
+  "text_coverage": 0.056,
+  "ocr_text": "MYO : You' ve got the talent and the drive to get ahead in your career. Qucstion is, are you in the right place？ Super/YO : The Classified Post. Great new's for your Career. The idea is based on a traditiomal Chinese thought that a big fish should not be confined to at small pond or its talent will be created.",
+  "blocks": [
+   {
+    "t": "MYO : You' ve got the talent and the drive to get",
+    "h": 0.024366119384765628,
+    "x": 0.5457341804922416,
+    "y": 0.960330615859521,
+    "w": 0.41480625792526216
+   },
+   {
+    "t": "that a big fish should not be confined",
+    "h": 0.024222562789916968,
+    "x": 0.5441006542108735,
+    "y": 0.8070482309382561,
+    "w": 0.3216500542002825
+   },
+   {
+    "t": "The idea is based on a traditiomal Chinese thought",
+    "h": 0.022740054130554244,
+    "x": 0.5457707756163925,
+    "y": 0.8283449168118098,
+    "w": 0.4305868709788603
+   },
+   {
+    "t": "ahead in your career. Qucstion is, are you in the",
+    "h": 0.02204651165008542,
+    "x": 0.5443037960884547,
+    "y": 0.9389534880681221,
+    "w": 0.414556964550143
+   },
+   {
+    "t": "right place？",
+    "h": 0.02200000000000002,
+    "x": 0.5443037985175863,
+    "y": 0.9185000003766579,
+    "w": 0.10601265601862486
+   },
+   {
+    "t": "to at small pond or its talent will be created.",
+    "h": 0.020348836898803735,
+    "x": 0.5443037972427333,
+    "y": 0.7863372094952579,
+    "w": 0.375
+   },
+   {
+    "t": "Super/YO : The Classified Post. Great new's for",
+    "h": 0.01889534950256344,
+    "x": 0.5443038034362536,
+    "y": 0.8982558136270269,
+    "w": 0.41297467134097565
+   },
+   {
+    "t": "your Career.",
+    "h": 0.017615264892578142,
+    "x": 0.5440368406940443,
+    "y": 0.8735119259821161,
+    "w": 0.10645820268618511
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a visual metaphor of a fish outgrowing its bowl to represent career growth."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visually striking metaphor for career growth, clearly communicating the ad's message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual metaphor of a large fish in a small bowl effectively conveys the message of career growth and opportunity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on career growth using fish in bowl."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual metaphor powerfully links career growth to cultural wisdom."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Big fish in small bowl symbolizes wasted potential, urging career growth."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of career potential."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Are you in the right place?",
+   "why_it_won": "Strong visual metaphor for career potential."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Illustrates the concept of potential and opportunity."
+  }
+ }
+}

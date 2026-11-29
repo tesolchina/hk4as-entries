@@ -1,0 +1,211 @@
+{
+ "id": "4149",
+ "year": 2024,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "MHK Restaurants Limited",
+ "title": "MaccyLeaks",
+ "md5": "a7b3b6fbf250fb9dad85ca95bc543ca5",
+ "px": 1200,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2024/F-68-0299_1__bMaccyLeaks_KamFan.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:56:01",
+ "A": {
+  "px_w": 1200,
+  "px_h": 628,
+  "aspect": 1.911,
+  "white_share": 0.391,
+  "dark_share": 0.072,
+  "saturation": 0.397,
+  "edge_density": 0.083,
+  "text_area": 0.252,
+  "h_seams": 4,
+  "v_seams": 0,
+  "dominant": "#DFBE87"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 173,
+  "ocr_zh": 76,
+  "ocr_latin": 78,
+  "zh_share": 0.494,
+  "headline_h": 0.1475,
+  "median_h": 0.0711,
+  "type_ratio": 2.08,
+  "text_coverage": 0.218,
+  "ocr_text": "人気 の 早餐 McGriddles 楓糖班戟漢堡 m 套餐優惠價 $35. 參考價$38起 楓糖班戟 豬柳蛋漢堡 楓糖班戟 豬柳漢堡 • 圖片只供參考•以上產品只於指定之委當勞餐廳供應。詳情請瀏質 www.mcdonalds.com.hk•如有任何爭議，MHK Restaurants Limited （a MicDonald's Franchised Business）保留最終決定權",
+  "blocks": [
+   {
+    "t": "$35.",
+    "h": 0.14745591931315727,
+    "x": 0.8037790681068423,
+    "y": 0.521988525908774,
+    "w": 0.1656976776123047
+   },
+   {
+    "t": "McGriddles",
+    "h": 0.14726471034792132,
+    "x": 0.2630814012699476,
+    "y": 0.8221797352356084,
+    "w": 0.4781976623535156
+   },
+   {
+    "t": "m",
+    "h": 0.14722222351891134,
+    "x": 0.8023255818417203,
+    "y": 0.8083333329576226,
+    "w": 0.17151162719726565
+   },
+   {
+    "t": "早餐",
+    "h": 0.07839388145315496,
+    "x": 0.07412790752124201,
+    "y": 0.6692160600721616,
+    "w": 0.08139534759521483
+   },
+   {
+    "t": "人気",
+    "h": 0.07839388145315485,
+    "x": 0.07412790753038463,
+    "y": 0.7801147224429816,
+    "w": 0.08139534759521484
+   },
+   {
+    "t": "楓糖班戟",
+    "h": 0.07265774378585088,
+    "x": 0.014534881699559434,
+    "y": 0.23040152902530553,
+    "w": 0.14244186401367187
+   },
+   {
+    "t": "楓糖班戟",
+    "h": 0.07265774378585088,
+    "x": 0.8212209269967834,
+    "y": 0.23040152872754738,
+    "w": 0.1438953552246094
+   },
+   {
+    "t": "楓糖班戟漢堡",
+    "h": 0.06944444120272175,
+    "x": 0.38372093193366713,
+    "y": 0.7416666683111486,
+    "w": 0.23255813598632807
+   },
+   {
+    "t": "豬柳漢堡",
+    "h": 0.06001413939787825,
+    "x": 0.8356419346106541,
+    "y": 0.17415959792340452,
+    "w": 0.11650682830810544
+   },
+   {
+    "t": "豬柳蛋漢堡",
+    "h": 0.05838113350804397,
+    "x": 0.014534880454555761,
+    "y": 0.17495219973803844,
+    "w": 0.1438953552246094
+   },
+   {
+    "t": "參考價$38起",
+    "h": 0.04973231036622028,
+    "x": 0.8297986861973183,
+    "y": 0.47930051159566756,
+    "w": 0.11075146484375009
+   },
+   {
+    "t": "套餐優惠價",
+    "h": 0.039239429379056556,
+    "x": 0.838662789159475,
+    "y": 0.6777777788555328,
+    "w": 0.0944767456054687
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear product display and pricing, effectively promoting a new breakfast item with an inviting visual."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "McGriddles 楓糖班截漢堡",
+   "why_it_won": "Clear product focus, prominent branding, and pricing information make it effective for a fast-food ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear product display, appealing food photography, and prominent branding make it effective."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear product focus, bold pricing, strong local language appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "McGriddles 楓糖班戟漢堡",
+   "why_it_won": "Clear product focus, bold pricing, cultural localization, strong visual hierarchy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear product focus, bold pricing, bilingual appeal, strong branding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Effective visual appeal for breakfast promotion."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "McGriddles",
+   "why_it_won": "Appealing presentation of food encourages appetite."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Appealing presentation of a popular breakfast item."
+  }
+ }
+}

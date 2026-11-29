@@ -1,0 +1,155 @@
+{
+ "id": "558",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Stelux Group ",
+ "title": "Boyfriend/Girlfriend/Brother & Sister",
+ "md5": "62f30f895a92a81447b23d9d504e7a60",
+ "px": 1662,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/101.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:28:07",
+ "A": {
+  "px_w": 1662,
+  "px_h": 3132,
+  "aspect": 0.531,
+  "white_share": 0.4,
+  "dark_share": 0.163,
+  "saturation": 0.143,
+  "edge_density": 0.101,
+  "text_area": 0.351,
+  "h_seams": 4,
+  "v_seams": 2,
+  "dominant": "#A4A0A4"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 40,
+  "ocr_zh": 5,
+  "ocr_latin": 32,
+  "zh_share": 0.135,
+  "headline_h": 0.0814,
+  "median_h": 0.0132,
+  "type_ratio": 6.19,
+  "text_coverage": 0.012,
+  "ocr_text": "Boyfriend 你藏乐有嗎：？ Girlfriend Brother & Sister",
+  "blocks": [
+   {
+    "t": "你藏乐有嗎：？",
+    "h": 0.0814370341684626,
+    "x": 0.5187780201317179,
+    "y": 0.7338544393809369,
+    "w": 0.1065923321261446
+   },
+   {
+    "t": "Girlfriend",
+    "h": 0.013189060630165006,
+    "x": 0.021917807679737854,
+    "y": 0.6481481483706479,
+    "w": 0.07945205559942839
+   },
+   {
+    "t": "Boyfriend",
+    "h": 0.013114808619707485,
+    "x": 0.024657534086290768,
+    "y": 0.9840116283962317,
+    "w": 0.07671232716988427
+   },
+   {
+    "t": "Brother & Sister",
+    "h": 0.011813537675606556,
+    "x": 0.01917808294115012,
+    "y": 0.31385696065238444,
+    "w": 0.12876712142632182
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of photographs effectively tells a story, creating an emotional connection with the viewer."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Evokes a sense of narrative and human connection through a series of candid, slice-of-life images."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The board effectively uses a narrative structure to tell three distinct stories, creating an engaging and relatable experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through layered, everyday Hong Kong moments."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Emotional narrative through layered, cinematic photo grids"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Intimate human moments captured with quiet emotional depth."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of relationships in urban life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Exploring Relationships Through Everyday Moments",
+   "why_it_won": "Captures the essence of familial connections."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of relationships through visual storytelling."
+  }
+ }
+}

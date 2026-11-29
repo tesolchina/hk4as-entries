@@ -1,0 +1,126 @@
+{
+ "id": "1632",
+ "year": 2005,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Aquent",
+ "title": "Hell",
+ "md5": "d2752fcb868ad9d3986c14c81a3f0a83",
+ "px": 1016,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/189.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:40:00",
+ "A": {
+  "px_w": 1016,
+  "px_h": 1452,
+  "aspect": 0.7,
+  "white_share": 0.054,
+  "dark_share": 0.001,
+  "saturation": 0.148,
+  "edge_density": 0.03,
+  "text_area": 0.074,
+  "h_seams": 11,
+  "v_seams": 12,
+  "dominant": "#6B625D"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The detailed, hellish illustration humorously depicts agency life, making it memorable and relatable to the target audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "IF EVERY AGENCY IS HELL...",
+   "why_it_won": "Visually striking and highly creative, it uses a complex, hellish scene to ironically depict the advertising industry."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The detailed, hellish depiction of an agency environment is a powerful, ironic visual pun on the phrase \"agency hell.\""
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Surreal hell metaphor critiques ad industry with dark wit and layered detail."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "If every agency is hell...",
+   "why_it_won": "Surreal satire of ad industry chaos with layered symbolism and dark wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Surreal critique of ad agencies as hellish chaos, visually rich and conceptually sharp."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "why_it_won": "Unique portrayal of the advertising industry as a hellish environment."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "headline_on_board": "If every agency is hell...",
+   "why_it_won": "Unique visual commentary on the advertising industry."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique visual storytelling with a surreal twist."
+  }
+ }
+}

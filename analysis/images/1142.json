@@ -1,0 +1,126 @@
+{
+ "id": "1142",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Euro RSCG Partnership",
+ "advertiser": "Sara Lee Hong Kong Ltd.",
+ "title": "Coins",
+ "md5": "73365ef51f923c64a6157a180b57df35",
+ "px": 861,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/069.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:12:13",
+ "A": {
+  "px_w": 861,
+  "px_h": 1262,
+  "aspect": 0.682,
+  "white_share": 0.384,
+  "dark_share": 0.0,
+  "saturation": 0.054,
+  "edge_density": 0.018,
+  "text_area": 0.05,
+  "h_seams": 46,
+  "v_seams": 30,
+  "dominant": "#BDB9C0"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of dirty shoes looking like spilled coins effectively highlights the product's benefit of quick shine."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "40悍匪一網成擒 搗破賊巢 少年起獲珠寶過億",
+   "why_it_won": "Cleverly uses classic fairy tales to create humorous, attention-grabbing headlines that mimic real news stories."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses contrast between dirty shoes and the product's promise to highlight its effectiveness, creating a relatable scenario."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shoe shine product implied by scattered coins from dirty shoes."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "對鞋咁污糟都懶理，係人都誤會你！",
+   "why_it_won": "Visual pun: coins = shoe shine. Irony: messy shoes vs clean product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Shoe shine product implied by scattered coins from dirty shoes."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey the message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Don't let dirt ruin your shoes!",
+   "why_it_won": "Clever use of visual pun to convey cleanliness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of coins to convey a message."
+  }
+ }
+}

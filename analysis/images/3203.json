@@ -1,0 +1,197 @@
+{
+ "id": "3203",
+ "year": 2014,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup",
+ "advertiser": "HMV Marketing Limited",
+ "title": "Egg Music Poster - Guitar",
+ "md5": "8acaa444d30350f2d03062e596d20769",
+ "px": 1400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/C-38-0335_1__HMVPOSTER_guitar.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:25:13",
+ "A": {
+  "px_w": 1400,
+  "px_h": 1979,
+  "aspect": 0.707,
+  "white_share": 0.015,
+  "dark_share": 0.624,
+  "saturation": 0.07,
+  "edge_density": 0.009,
+  "text_area": 0.028,
+  "h_seams": 55,
+  "v_seams": 39,
+  "dominant": "#695F58"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 28,
+  "ocr_zh": 0,
+  "ocr_latin": 28,
+  "zh_share": 0.0,
+  "headline_h": 0.0916,
+  "median_h": 0.0124,
+  "type_ratio": 7.41,
+  "text_coverage": 0.038,
+  "ocr_text": "guitar Em Am Dm G C BD Bdim hmv ideal",
+  "blocks": [
+   {
+    "t": "guitar",
+    "h": 0.0915612182617187,
+    "x": 0.32889751846862086,
+    "y": 0.8374401509137749,
+    "w": 0.34231368824312675
+   },
+   {
+    "t": "ideal",
+    "h": 0.03399253463745111,
+    "x": 0.4673577549584215,
+    "y": 0.03410923251484432,
+    "w": 0.06915145615034085
+   },
+   {
+    "t": "hmv",
+    "h": 0.03346568298339836,
+    "x": 0.45257742457200617,
+    "y": 0.07072745331964625,
+    "w": 0.09063219990386312
+   },
+   {
+    "t": "BD",
+    "h": 0.01320930242538454,
+    "x": 0.48870636548116125,
+    "y": 0.38649999993120765,
+    "w": 0.022587268996609622
+   },
+   {
+    "t": "C",
+    "h": 0.013081395149231012,
+    "x": 0.4907597538748726,
+    "y": 0.5755813955576519,
+    "w": 0.014373715898440942
+   },
+   {
+    "t": "G",
+    "h": 0.011627906799316357,
+    "x": 0.490759753857761,
+    "y": 0.6424418606368867,
+    "w": 0.014373715898440997
+   },
+   {
+    "t": "Bdim",
+    "h": 0.00930963325500489,
+    "x": 0.4859354139718581,
+    "y": 0.25036149027677934,
+    "w": 0.029932154287206025
+   },
+   {
+    "t": "Dm",
+    "h": 0.009000000000000008,
+    "x": 0.4866529774511365,
+    "y": 0.6974999998321568,
+    "w": 0.024640656596700394
+   },
+   {
+    "t": "Am",
+    "h": 0.008720930099487378,
+    "x": 0.4866529775538058,
+    "y": 0.7369186047613028,
+    "w": 0.024640656596700394
+   },
+   {
+    "t": "Em",
+    "h": 0.008720930099487267,
+    "x": 0.4887063653762103,
+    "y": 0.7688953489521944,
+    "w": 0.022587268996609622
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a guitar pick as a visual metaphor for guitar chords, creating an engaging and memorable ad."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "guitar",
+   "why_it_won": "Cleverly uses a guitar pick as a visual metaphor for guitar chords, making it instantly recognizable and engaging."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses guitar fretboard as a shopping list, linking music to everyday items. Simple, effective, and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Egg as guitar neck—clever visual pun, minimalist, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "guitar",
+   "why_it_won": "Egg as guitar neck—clever visual pun, minimalist, instantly memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Egg mimics guitar fretboard; clever visual pun on music and form."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun connecting eggs and guitars."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "guitar",
+   "why_it_won": "Clever visual pun on guitar design."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a guitar using an egg."
+  }
+ }
+}

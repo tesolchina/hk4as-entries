@@ -1,0 +1,183 @@
+{
+ "id": "1148",
+ "year": 2001,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Partnership",
+ "advertiser": "One2Free ",
+ "title": "Bababa",
+ "md5": "e6a58bd3f7ee17c60b8a81bac0795f36",
+ "px": 822,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/079.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:12:48",
+ "A": {
+  "px_w": 822,
+  "px_h": 757,
+  "aspect": 1.086,
+  "white_share": 0.921,
+  "dark_share": 0.0,
+  "saturation": 0.006,
+  "edge_density": 0.083,
+  "text_area": 0.242,
+  "h_seams": 14,
+  "v_seams": 3,
+  "dominant": "#F6F6F6"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 161,
+  "ocr_zh": 83,
+  "ocr_latin": 53,
+  "zh_share": 0.61,
+  "headline_h": 0.0619,
+  "median_h": 0.0464,
+  "type_ratio": 1.33,
+  "text_coverage": 0.23,
+  "ocr_text": "Jeoy：真係咩？真係咩咯噃！ Carol：其實我一早已經咩啦！ Jeoy：咁你咩咪先啦，最多我唔咩喇。 Carol：我一個人，點咩呀！ Carol：等等，我咩先！ MVO：要少啲咩嚟咩去，嚟One2Free用音樂表達吖！ 「音樂FreeR」流行音樂手電台，有至多Hit歌，至多 Ringtone，連歌詞都可以Send，咩都溝通清潔啦，",
+  "blocks": [
+   {
+    "t": "Jeoy：真係咩？真係咩咯噃！",
+    "h": 0.061889250814332275,
+    "x": 0.02180233414335032,
+    "y": 0.8262757864066574,
+    "w": 0.491279052734375
+   },
+   {
+    "t": "Jeoy：咁你咩咪先啦，最多我唔咩喇。",
+    "h": 0.04763387624137949,
+    "x": 0.030378071435351445,
+    "y": 0.6525273553371478,
+    "w": 0.6267388305664062
+   },
+   {
+    "t": "MVO：要少啲咩嚟咩去，嚟One2Free用音樂表達吖！",
+    "h": 0.0474470554811558,
+    "x": 0.030523270212118404,
+    "y": 0.20662460652239334,
+    "w": 0.9273255615234375
+   },
+   {
+    "t": "「音樂FreeR」流行音樂手電台，有至多Hit歌，至多",
+    "h": 0.04714120871081029,
+    "x": 0.153858734060649,
+    "y": 0.14917107041357702,
+    "w": 0.8114807739257812
+   },
+   {
+    "t": "Ringtone，連歌詞都可以Send，咩都溝通清潔啦，",
+    "h": 0.0456026058631922,
+    "x": 0.15416667658441566,
+    "y": 0.0857763308681938,
+    "w": 0.8083333129882813
+   },
+   {
+    "t": "Carol：我一個人，點咩呀！",
+    "h": 0.040795219578779185,
+    "x": 0.033333338213285685,
+    "y": 0.5656108602824131,
+    "w": 0.4416666564941406
+   },
+   {
+    "t": "Carol：等等，我咩先！",
+    "h": 0.0405564033765099,
+    "x": 0.03319627807914631,
+    "y": 0.39213408605071753,
+    "w": 0.37256002807617183
+   },
+   {
+    "t": "Carol：其實我一早已經咩啦！",
+    "h": 0.03637350705754616,
+    "x": 0.036337205704251634,
+    "y": 0.7475570036712651,
+    "w": 0.4723837280273437
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a repetitive, ambiguous word to highlight the need for clear communication through music."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever use of ambiguous language to create a relatable, humorous dialogue leading to the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a playful, repetitive dialogue to highlight communication issues, then offers One2Free as the solution for clear expression through music."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever dialogue-driven copy with local slang, high relatability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever Cantonese wordplay turns chat into ad; cultural nuance wins"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay in dialogue drives engagement and brand recall."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging visual representation of a music service."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "音樂FreeR流行音樂手平台",
+   "why_it_won": "Engaging dialogue promotes the music service effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "A humorous exchange showcasing everyday conversation."
+  }
+ }
+}

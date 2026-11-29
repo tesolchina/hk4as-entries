@@ -1,0 +1,211 @@
+{
+ "id": "3242",
+ "year": 2014,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Samsung Electronics",
+ "title": "Tab S 'Memory Match' Challenge",
+ "md5": "d08def1fa36217132108f2ce2dd73ebb",
+ "px": 2826,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/C-61-0556_1__tabS%20entryboard.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:27:11",
+ "A": {
+  "px_w": 2826,
+  "px_h": 2000,
+  "aspect": 1.413,
+  "white_share": 0.525,
+  "dark_share": 0.054,
+  "saturation": 0.143,
+  "edge_density": 0.13,
+  "text_area": 0.471,
+  "h_seams": 0,
+  "v_seams": 2,
+  "dominant": "#C4C1C7"
+ },
+ "B": {
+  "ocr_blocks": 36,
+  "ocr_chars": 877,
+  "ocr_zh": 11,
+  "ocr_latin": 812,
+  "zh_share": 0.013,
+  "headline_h": 0.0871,
+  "median_h": 0.0154,
+  "type_ratio": 5.66,
+  "text_coverage": 0.149,
+  "ocr_text": "TaS \"' Memory Match Challenge Ta S “MEMORY MATCH” CHALLENGE Thousands of comparisons in a market that didn't allow it NDWTRMIY Super AMOLED display, Vision redefined. CATYTabS Samsung GALAXY TabS Challenge The SAMSUNG Tab S is the first and only tablet with Super AMOLED technology. Superiority was obvious. The best way to prove it was a simple side-by-side. However, direct comparison is against advertising regulations in Hong Kong. IDEA We disguised the comparison in the form of a game. A digital version of MEMORY MATCH was repackaged in the form of a QR Code Wall. A promoter would scan a QR code and show the display on her screen. Users had to use their phones or old tablets to do the same. The first person to match all 30 pairs wins a new Tab S. 网國网 國國國 國國國國圈 1. Memorise 2.Scan 3. Match RESULTS Over 20,000 players （and even more onlookers） saw comparison after comparison in a market that didn't allow it. - Samsung's tablet sales grew 157%. - Raised its own market share by 38%. To see the video, go to:www.huntforawards.com/memorymatch SAMSUNG",
+  "blocks": [
+   {
+    "t": "Ta S",
+    "h": 0.08712578201293952,
+    "x": 0.24963754748930808,
+    "y": 0.8610647432384002,
+    "w": 0.18854982196567585
+   },
+   {
+    "t": "“MEMORY MATCH”",
+    "h": 0.07396843719482427,
+    "x": 0.24220073671348902,
+    "y": 0.7908872047357146,
+    "w": 0.46301010358612
+   },
+   {
+    "t": "CHALLENGE",
+    "h": 0.05882352828979498,
+    "x": 0.2499999954721227,
+    "y": 0.7294117653245373,
+    "w": 0.2958333419724213
+   },
+   {
+    "t": "\"' Memory Match",
+    "h": 0.04321954345703127,
+    "x": 0.07589763448612244,
+    "y": 0.7964235951805454,
+    "w": 0.1174679139954607
+   },
+   {
+    "t": "NDWTRMIY",
+    "h": 0.03428543281555174,
+    "x": 0.8031013200425849,
+    "y": 0.8800148424930795,
+    "w": 0.04680559032788456
+   },
+   {
+    "t": "TaS",
+    "h": 0.03360490417480477,
+    "x": 0.08856254821664768,
+    "y": 0.8199956784540134,
+    "w": 0.051794307247088986
+   },
+   {
+    "t": "GALAXY TabS",
+    "h": 0.03300000000000003,
+    "x": 0.07703488441008996,
+    "y": 0.4085000003724899,
+    "w": 0.14098837083734186
+   },
+   {
+    "t": "Challenge",
+    "h": 0.029255174636840797,
+    "x": 0.12101132508885244,
+    "y": 0.7831515810111742,
+    "w": 0.07060086195635946
+   },
+   {
+    "t": "Thousands of comparisons in a market that didn't allow it",
+    "h": 0.029000000000000026,
+    "x": 0.25290697316529365,
+    "y": 0.6940000002242118,
+    "w": 0.48546512331088554
+   },
+   {
+    "t": "SAMSUNG",
+    "h": 0.022277065277099606,
+    "x": 0.636525927758449,
+    "y": 0.0648368267265449,
+    "w": 0.08450628389978099
+   },
+   {
+    "t": "- Samsung's tablet sales grew 157%.",
+    "h": 0.021622249603271415,
+    "x": 0.4765430859741502,
+    "y": 0.2465270405482286,
+    "w": 0.13845709647511384
+   },
+   {
+    "t": "Samsung",
+    "h": 0.019067743301391604,
+    "x": 0.07686814383570209,
+    "y": 0.43707052319356465,
+    "w": 0.05864854881464804
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly circumvented advertising regulations to showcase product superiority through an engaging, interactive game."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Tab S \"MEMORY MATCH\" CHALLENGE",
+   "why_it_won": "Effectively demonstrated product superiority through an engaging, regulatory-compliant comparison game, boosting sales and market share."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly circumvented advertising regulations to allow direct product comparison, leading to significant sales and market share growth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly bypassed ad restrictions with interactive game"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "MEMORY MATCH CHALLENGE",
+   "why_it_won": "Cleverly bypassed ad rules with interactive game proving tech superiority."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly bypassed ad rules with interactive game, boosting sales 157%."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaged users through an innovative game format."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Tab S 'Memory Match' Challenge",
+   "why_it_won": "Engaging comparison in a restricted market."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging comparison strategy in a restrictive market."
+  }
+ }
+}

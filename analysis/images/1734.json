@@ -1,0 +1,141 @@
+{
+ "id": "1734",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Monster.com",
+ "title": "Ballet",
+ "md5": "9429e68d1b1791b9a92557be0bffe858",
+ "px": 568,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/086.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:53:33",
+ "A": {
+  "px_w": 568,
+  "px_h": 412,
+  "aspect": 1.379,
+  "white_share": 0.002,
+  "dark_share": 0.0,
+  "saturation": 0.174,
+  "edge_density": 0.022,
+  "text_area": 0.064,
+  "h_seams": 12,
+  "v_seams": 15,
+  "dominant": "#8A7F73"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 29,
+  "ocr_zh": 0,
+  "ocr_latin": 29,
+  "zh_share": 0.0,
+  "headline_h": 0.0253,
+  "median_h": 0.025,
+  "type_ratio": 1.01,
+  "text_coverage": 0.007,
+  "ocr_text": "Stuck in the wrong jobi Tonstercom",
+  "blocks": [
+   {
+    "t": "Tonstercom",
+    "h": 0.025252256722285815,
+    "x": 0.8471813022868735,
+    "y": 0.06559321631747528,
+    "w": 0.11525879669189454
+   },
+   {
+    "t": "Stuck in the wrong jobi",
+    "h": 0.024696460592335656,
+    "x": 0.648118503904141,
+    "y": 0.06559505467544147,
+    "w": 0.16736907958984382
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual metaphor of a ballerina in a foosball game perfectly illustrates being in the wrong job, making it highly memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stuck in the wrong job?",
+   "why_it_won": "Clever visual metaphor for job dissatisfaction, instantly understandable and memorable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The image cleverly uses a ballerina in a foosball game to symbolize being in the wrong job, making it highly relatable and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Ballet dancer on foosball table visually puns career mismatch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stuck in the wrong job?",
+   "why_it_won": "Visual pun on career mismatch with ballet dancer in foosball."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Ballerina on foosball table highlights job mismatch humorously"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever representation of feeling out of place."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Stuck in the wrong job!",
+   "why_it_won": "Clever use of metaphor to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of feeling out of place."
+  }
+ }
+}

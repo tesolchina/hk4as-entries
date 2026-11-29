@@ -1,0 +1,197 @@
+{
+ "id": "59",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "The Ball Partnership",
+ "advertiser": "Hwa Kay Thai (HK) Ltd",
+ "title": "Opening",
+ "md5": "0f31ac8662278cd39c7076e852899d9a",
+ "px": 1026,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/059a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:55:39",
+ "A": {
+  "px_w": 1026,
+  "px_h": 1488,
+  "aspect": 0.69,
+  "white_share": 0.798,
+  "dark_share": 0.086,
+  "saturation": 0.068,
+  "edge_density": 0.032,
+  "text_area": 0.134,
+  "h_seams": 32,
+  "v_seams": 19,
+  "dominant": "#DED8D5"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 165,
+  "ocr_zh": 119,
+  "ocr_latin": 16,
+  "zh_share": 0.881,
+  "headline_h": 0.1675,
+  "median_h": 0.0138,
+  "type_ratio": 12.11,
+  "text_coverage": 0.168,
+  "ocr_text": "今次大煲！ 天天大煲翅 現已開番 如果你师一個鴛食啊人，今次就大件事1因腐「天天大堡翅，現已正式閒别。 唔止為学地道妈m美食。仲有即叫即成教明檔，任你颓您過午矫的成， 好食到胃口一發不可收，「天天大堡姓」武過你就知1 4 天天大煲翅 TIN TIN &IARKSFIN 熟帶蜜味賀買時 九服通所准219-219E號倫致溪塔十一及十二樓 電热：736 9696",
+  "blocks": [
+   {
+    "t": "今次大煲！",
+    "h": 0.16749610900878908,
+    "x": 0.11302667513698576,
+    "y": 0.7977926434807668,
+    "w": 0.8476308629132701
+   },
+   {
+    "t": "天天大煲翅 現已開番",
+    "h": 0.017990295410156176,
+    "x": 0.41660203189735906,
+    "y": 0.3111135658499059,
+    "w": 0.2004951145337976
+   },
+   {
+    "t": "唔止為学地道妈m美食。仲有即叫即成教明檔，任你颓您過午矫的成，",
+    "h": 0.017198822975158623,
+    "x": 0.328271297305173,
+    "y": 0.2775124735227228,
+    "w": 0.3730235666468523
+   },
+   {
+    "t": "天天大煲翅",
+    "h": 0.014783785343170153,
+    "x": 0.46732769139026586,
+    "y": 0.0740034564289076,
+    "w": 0.09271303812662757
+   },
+   {
+    "t": "好食到胃口一發不可收，「天天大堡姓」武過你就知1",
+    "h": 0.014776790142059348,
+    "x": 0.37247832617635307,
+    "y": 0.26392932920828305,
+    "w": 0.290862064085145
+   },
+   {
+    "t": "九服通所准219-219E號倫致溪塔十一及十二樓 電热：736 9696",
+    "h": 0.01287696456909182,
+    "x": 0.36411803622657685,
+    "y": 0.030140900484406097,
+    "w": 0.3033675041751585
+   },
+   {
+    "t": "如果你师一個鴛食啊人，今次就大件事1因腐「天天大堡翅，現已正式閒别。",
+    "h": 0.011686046600341782,
+    "x": 0.3200000036198296,
+    "y": 0.29499999982587555,
+    "w": 0.397894729393116
+   },
+   {
+    "t": "4",
+    "h": 0.011627906799316357,
+    "x": 0.4926315776912084,
+    "y": 0.0901162792747604,
+    "w": 0.014736844491267498
+   },
+   {
+    "t": "熟帶蜜味賀買時",
+    "h": 0.010499999999999954,
+    "x": 0.469473684259381,
+    "y": 0.05499999998086347,
+    "w": 0.09052631544030226
+   },
+   {
+    "t": "TIN TIN &IARKSFIN",
+    "h": 0.007267441749572723,
+    "x": 0.4694736842824805,
+    "y": 0.0683139535529026,
+    "w": 0.09052631544030232
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, simple, and direct. The image of the pot immediately conveys the product, reinforced by the headline."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "今次大煲!",
+   "why_it_won": "Clear product focus, strong headline, and direct call to action for a new opening."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad clearly presents the product (a pot of soup) and uses aspirational language to entice potential customers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever pun on 'big pot' and 'big deal' drives brand recall."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "今次大煲!",
+   "why_it_won": "Visual pun on 'big pot' as feast; bold type + simple image creates memorable impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold text + simple pot image creates instant brand recognition."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "今次大煲！",
+   "why_it_won": "Effective visual representation of the product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

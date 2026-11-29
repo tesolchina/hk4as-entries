@@ -1,0 +1,162 @@
+{
+ "id": "1750",
+ "year": 2008,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Nike ",
+ "title": "Product as hero",
+ "md5": "af52cbc813ba96b8e998ba5946a51c43",
+ "px": 590,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/266.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:54:58",
+ "A": {
+  "px_w": 590,
+  "px_h": 426,
+  "aspect": 1.385,
+  "white_share": 0.004,
+  "dark_share": 0.0,
+  "saturation": 0.168,
+  "edge_density": 0.029,
+  "text_area": 0.079,
+  "h_seams": 10,
+  "v_seams": 25,
+  "dominant": "#A29B8B"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 20,
+  "ocr_zh": 0,
+  "ocr_latin": 18,
+  "zh_share": 0.0,
+  "headline_h": 0.3015,
+  "median_h": 0.0249,
+  "type_ratio": 12.12,
+  "text_coverage": 0.071,
+  "ocr_text": "10 TOP CORNE IS NEK LEVEL",
+  "blocks": [
+   {
+    "t": "10",
+    "h": 0.3015019424734353,
+    "x": 0.39026975836616523,
+    "y": 0.5247580853048857,
+    "w": 0.2194721069335937
+   },
+   {
+    "t": "LEVEL",
+    "h": 0.029251912294002036,
+    "x": 0.9016940141006078,
+    "y": 0.6035092509201538,
+    "w": 0.05412584686279298
+   },
+   {
+    "t": "CORNE",
+    "h": 0.02487386164572769,
+    "x": 0.9025320417935802,
+    "y": 0.6495349008744757,
+    "w": 0.05394754409790037
+   },
+   {
+    "t": "IS NEK",
+    "h": 0.024487646002518515,
+    "x": 0.9026162798963444,
+    "y": 0.6274238232891213,
+    "w": 0.05377906799316401
+   },
+   {
+    "t": "TOP",
+    "h": 0.024366419731414846,
+    "x": 0.9026162792486998,
+    "y": 0.6738227144365294,
+    "w": 0.03488372039794918
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of AR to engage consumers with product visualization and interactive experience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "TOP CORNER IS NEXT LEVEL",
+   "why_it_won": "Innovative use of AR technology to engage consumers with product visualization in real-world settings."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of augmented reality to engage consumers and showcase products in a dynamic way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Smartphone screen mirrors ad, blending tech and sport"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Smart visual pun merges tech and sneaker culture, driving engagement through interactivity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of QR code as sneaker design, blending tech and sport."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of augmented reality in advertising."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Nike's 90 Degree Innovation",
+   "why_it_won": "Clever integration of technology and design."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of augmented reality in advertising."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "3598",
+ "year": 2017,
+ "group": "Promo & Direct",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Society for Community Organization",
+ "title": "Wardrobe Apartment",
+ "md5": "258cb1bcec3f8bc3d5944f5b7453c075",
+ "px": 1758,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2017/I-135-0359_1__SoCO_poster_OL_0926-01.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:34:48",
+ "A": {
+  "px_w": 1758,
+  "px_h": 1333,
+  "aspect": 1.319,
+  "white_share": 0.0,
+  "dark_share": 0.649,
+  "saturation": 0.303,
+  "edge_density": 0.103,
+  "text_area": 0.386,
+  "h_seams": 1,
+  "v_seams": 2,
+  "dominant": "#342F25"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 38,
+  "ocr_zh": 31,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.2747,
+  "median_h": 0.0099,
+  "type_ratio": 27.77,
+  "text_coverage": 0.216,
+  "ocr_text": "如何番料 迦門收縮相焕，汝大白点 （伯住〉授影炭牌根谷素防地密尚数、10月3日至",
+  "blocks": [
+   {
+    "t": "如何番料",
+    "h": 0.2747325242981119,
+    "x": 0.04166665711914061,
+    "y": 0.24175824108507504,
+    "w": 0.7791666870117188
+   },
+   {
+    "t": "（伯住〉授影炭牌根谷素防地密尚数、10月3日至",
+    "h": 0.00989445910290232,
+    "x": 0.05377907048166673,
+    "y": 0.05540897106527609,
+    "w": 0.12790697479248048
+   },
+   {
+    "t": "迦門收縮相焕，汝大白点",
+    "h": 0.009578543791355698,
+    "x": 0.05959302375568714,
+    "y": 0.06896551739630818,
+    "w": 0.08139534759521483
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful documentary image of poverty, enhanced by text, creates an urgent call to action for social awareness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "如何翻身。",
+   "why_it_won": "Powerful, raw imagery combined with a direct question creates an urgent call to action for social change."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The raw, documentary style powerfully conveys the harsh reality of poverty, making the message impactful and urgent."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Turned fast food into cultural tradition via tech integration"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "早已遺忘如何翻身。",
+   "why_it_won": "Raw photo + bold type exposes hidden poverty with visceral impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful social commentary on urban poverty and neglect."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Highlights social issues in a compelling visual narrative."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "如何翻身。",
+   "why_it_won": "Powerful depiction of social issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the struggles of living in poverty."
+  }
+ }
+}

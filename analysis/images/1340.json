@@ -1,0 +1,141 @@
+{
+ "id": "1340",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Fortress",
+ "title": "Washing Machine",
+ "md5": "143c5551072eb10a45674c66f751027f",
+ "px": 2304,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/024.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:25:18",
+ "A": {
+  "px_w": 2304,
+  "px_h": 1344,
+  "aspect": 1.714,
+  "white_share": 0.083,
+  "dark_share": 0.133,
+  "saturation": 0.159,
+  "edge_density": 0.07,
+  "text_area": 0.277,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#89877A"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 27,
+  "ocr_zh": 0,
+  "ocr_latin": 26,
+  "zh_share": 0.0,
+  "headline_h": 0.0274,
+  "median_h": 0.025,
+  "type_ratio": 1.1,
+  "text_coverage": 0.005,
+  "ocr_text": "crap washing machine？ Mega Sale",
+  "blocks": [
+   {
+    "t": "Mega Sale",
+    "h": 0.027411734773999163,
+    "x": 0.8370835468440523,
+    "y": 0.23256279006905156,
+    "w": 0.0816468596458435
+   },
+   {
+    "t": "crap washing machine？",
+    "h": 0.022612522755350306,
+    "x": 0.3719527589449411,
+    "y": 0.348260330792184,
+    "w": 0.1427728202607897
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous exaggeration of a bad washing machine's performance to promote a sale on new appliances."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "crap washing machine?",
+   "why_it_won": "Cleverly uses visual storytelling and humor to highlight product inadequacy and promote a sale."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the woman inside the washing machine is clever and memorable, effectively highlighting the product's benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on broken machine with spilled laundry, ironic twist wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "crap washing machine?",
+   "why_it_won": "Visual pun on broken machine + ironic text creates memorable, humorous critique."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Humorously exposes product failure through escalating laundry disaster."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to highlight product flaws."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Crap washing machine?",
+   "why_it_won": "Clever use of humor to highlight product flaws."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on everyday frustrations with appliances."
+  }
+ }
+}

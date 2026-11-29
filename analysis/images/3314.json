@@ -1,0 +1,155 @@
+{
+ "id": "3314",
+ "year": 1999,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "TBWA\\Hong Kong",
+ "advertiser": "Sing Kwong Jewellery",
+ "title": "Diamond Hill",
+ "md5": "70e7f1180c2739db326dc73238721e6d",
+ "px": 960,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/062.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:55:51",
+ "A": {
+  "px_w": 960,
+  "px_h": 1404,
+  "aspect": 0.684,
+  "white_share": 0.109,
+  "dark_share": 0.405,
+  "saturation": 0.324,
+  "edge_density": 0.132,
+  "text_area": 0.488,
+  "h_seams": 1,
+  "v_seams": 1,
+  "dominant": "#5D5845"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 37,
+  "ocr_zh": 19,
+  "ocr_latin": 11,
+  "zh_share": 0.633,
+  "headline_h": 0.1731,
+  "median_h": 0.0621,
+  "type_ratio": 2.79,
+  "text_coverage": 0.17,
+  "ocr_text": "鑽石山 Diamond Hil 有 鑽石山站荷李活廣場152A-8分店，現已開幕。",
+  "blocks": [
+   {
+    "t": "鑽石山",
+    "h": 0.17305810546875,
+    "x": 0.334124808572205,
+    "y": 0.5342195917497841,
+    "w": 0.6681416829427083
+   },
+   {
+    "t": "Diamond Hil",
+    "h": 0.06899677276611338,
+    "x": 0.37079564536470516,
+    "y": 0.4427122785867168,
+    "w": 0.5959714922988624
+   },
+   {
+    "t": "有",
+    "h": 0.05523255920410164,
+    "x": 0.7643312092501453,
+    "y": 0.3764534879713157,
+    "w": 0.08280254944026122
+   },
+   {
+    "t": "鑽石山站荷李活廣場152A-8分店，現已開幕。",
+    "h": 0.021083112716674735,
+    "x": 0.3989515356251345,
+    "y": 0.024566212912602525,
+    "w": 0.4335799189338907
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the location name \"Diamond Hill\" to advertise a jewelry store, creating a direct and memorable connection."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "鑽石山 Diamond Hill",
+   "why_it_won": "Clever wordplay on the location name and the product, using typography as the main visual element."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The design is simple and direct, using typography to convey location information effectively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay on location name with luxury connotation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "鑽石山 有鑽石！",
+   "why_it_won": "Clever wordplay ties location to luxury, visually striking with mosaic texture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay on 'Diamond Hill' with visual texture mimicking diamonds."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of visual irony in urban context."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Diamond Hill",
+   "why_it_won": "Effective use of visual simplicity and text."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of text and imagery."
+  }
+ }
+}

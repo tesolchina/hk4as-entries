@@ -1,0 +1,155 @@
+{
+ "id": "730",
+ "year": 1997,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Light Rail Transit ",
+ "title": "Driver/ Ticket Inspector/ Enquiry Officer",
+ "md5": "773d40c312837142306acf19a14d0295",
+ "px": 699,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/128.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:40:10",
+ "A": {
+  "px_w": 699,
+  "px_h": 369,
+  "aspect": 1.894,
+  "white_share": 0.232,
+  "dark_share": 0.158,
+  "saturation": 0.103,
+  "edge_density": 0.098,
+  "text_area": 0.331,
+  "h_seams": 1,
+  "v_seams": 1,
+  "dominant": "#8A8987"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 23,
+  "ocr_zh": 15,
+  "ocr_latin": 3,
+  "zh_share": 0.833,
+  "headline_h": 0.1614,
+  "median_h": 0.0952,
+  "type_ratio": 1.7,
+  "text_coverage": 0.064,
+  "ocr_text": "96年5月18日 也駛了額外一程 华貨理民 令LRT",
+  "blocks": [
+   {
+    "t": "96年5月18日",
+    "h": 0.16137370196255785,
+    "x": 0.2229638330856744,
+    "y": 0.7006677652103328,
+    "w": 0.18567135620117187
+   },
+   {
+    "t": "也駛了額外一程",
+    "h": 0.14016571911898523,
+    "x": 0.15845705445673916,
+    "y": 0.5837628776244792,
+    "w": 0.19292298889160156
+   },
+   {
+    "t": "华貨理民",
+    "h": 0.050189393939394034,
+    "x": 0.4491279058156787,
+    "y": 0.735795455390645,
+    "w": 0.07122093200683594
+   },
+   {
+    "t": "令LRT",
+    "h": 0.04395604494846239,
+    "x": 0.4520348839080101,
+    "y": 0.6181318679103842,
+    "w": 0.06976744079589842
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effectively uses a documentary style to highlight accessibility, creating a relatable and impactful message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "96年5月18日, 他駛了額外一程。",
+   "why_it_won": "Effectively highlights a specific event and individual, promoting accessibility and public service."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad effectively uses a real-life scenario to highlight the accessibility of the LRT for all passengers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Humanizes transit with real story, evokes empathy and progress."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "96年5月18日，他駛了額外一程。",
+   "why_it_won": "Human moment captured with emotional weight and social message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Humanizes transit with dignity, capturing quiet triumph in daily life."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Highlights accessibility issues in public transport."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Accessible Transit for Everyone",
+   "why_it_won": "Highlights the importance of inclusivity in public transport."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Challenges perceptions of mobility and accessibility."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "3311",
+ "year": 1999,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "SmithKline Beecham",
+ "title": "Driver",
+ "md5": "a87e15a7a6b58a5380fd8ae5fc394c16",
+ "px": 1272,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/057.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:55:33",
+ "A": {
+  "px_w": 1272,
+  "px_h": 898,
+  "aspect": 1.416,
+  "white_share": 0.21,
+  "dark_share": 0.372,
+  "saturation": 0.285,
+  "edge_density": 0.13,
+  "text_area": 0.479,
+  "h_seams": 3,
+  "v_seams": 0,
+  "dominant": "#74695F"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 11,
+  "ocr_zh": 7,
+  "ocr_latin": 1,
+  "zh_share": 0.875,
+  "headline_h": 0.0806,
+  "median_h": 0.0533,
+  "type_ratio": 1.51,
+  "text_coverage": 0.013,
+  "ocr_text": "V理痛 篇風感冒丸 195",
+  "blocks": [
+   {
+    "t": "V理痛",
+    "h": 0.08059744254050105,
+    "x": 0.15433809561496067,
+    "y": 0.53374679920106,
+    "w": 0.11470211791992188
+   },
+   {
+    "t": "篇風感冒丸",
+    "h": 0.053319366390239153,
+    "x": 0.19685396693211793,
+    "y": 0.5299246800190438,
+    "w": 0.07431532287597659
+   },
+   {
+    "t": "195",
+    "h": 0.01487252124645888,
+    "x": 0.803779069816749,
+    "y": 0.6026912178879136,
+    "w": 0.01598837184905999
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a real-world setting to promote a cold medicine, implying its effectiveness in daily life."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "佢食咗,保證唔會瞌眼瞓,請放心上車!",
+   "why_it_won": "Effective use of real-world context for product placement, integrating the ad seamlessly into the urban landscape."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad is integrated into the environment, making it feel natural and part of the urban landscape."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever bus ad mocks traffic congestion with ironic reassurance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "佢食咗，保證唔會瞓眼喇，請放心上車！",
+   "why_it_won": "Visual pun on bus ad creates ironic trust in product through public transport context."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever ad on bus mocks traffic congestion with ironic reassurance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective urban advertising in a busy environment."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "請放心上車！",
+   "why_it_won": "Effective use of urban imagery to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures urban life with vibrant colors and dynamic composition."
+  }
+ }
+}

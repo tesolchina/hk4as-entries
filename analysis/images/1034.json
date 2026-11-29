@@ -1,0 +1,183 @@
+{
+ "id": "1034",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Sunday ",
+ "title": "Shrimp",
+ "md5": "551f013844685197422b5591592bead8",
+ "px": 916,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/067.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:01:08",
+ "A": {
+  "px_w": 916,
+  "px_h": 1481,
+  "aspect": 0.619,
+  "white_share": 0.528,
+  "dark_share": 0.176,
+  "saturation": 0.173,
+  "edge_density": 0.054,
+  "text_area": 0.188,
+  "h_seams": 26,
+  "v_seams": 1,
+  "dominant": "#B2A9AA"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 112,
+  "ocr_zh": 12,
+  "ocr_latin": 81,
+  "zh_share": 0.129,
+  "headline_h": 0.0195,
+  "median_h": 0.0154,
+  "type_ratio": 1.27,
+  "text_coverage": 0.027,
+  "ocr_text": "18°C68% The moon i beautitu tonight 1| 男旁白：今晚個月好靚呀！ 男（唱）：Moon bright, bright. Shines on the floor. Little shrimp you sleep in bea. 2 5",
+  "blocks": [
+   {
+    "t": "男（唱）：Moon bright, bright. Shines",
+    "h": 0.01948446655273428,
+    "x": 0.08664306866804115,
+    "y": 0.712425715400522,
+    "w": 0.4182330056037964
+   },
+   {
+    "t": "1| 男旁白：今晚個月好靚呀！",
+    "h": 0.017627906799316473,
+    "x": 0.046948350877445755,
+    "y": 0.7383720931641833,
+    "w": 0.3356807628625429
+   },
+   {
+    "t": "18°C68%",
+    "h": 0.016193033218383723,
+    "x": 0.3567713377280321,
+    "y": 0.946118599802022,
+    "w": 0.11744323878373009
+   },
+   {
+    "t": "on the floor. Little shrimp you sleep in",
+    "h": 0.016093022823333802,
+    "x": 0.08685444854178971,
+    "y": 0.6904069768718777,
+    "w": 0.41549298066122275
+   },
+   {
+    "t": "bea.",
+    "h": 0.014639534950256383,
+    "x": 0.08685445994495743,
+    "y": 0.6684999999436962,
+    "w": 0.051643192864388746
+   },
+   {
+    "t": "The moon i beautitu tonight",
+    "h": 0.013244185924530028,
+    "x": 0.15962441892523505,
+    "y": 0.7760000000294459,
+    "w": 0.22535210087149132
+   },
+   {
+    "t": "2",
+    "h": 0.013081395149231012,
+    "x": 0.5187793430360085,
+    "y": 0.7412790699980589,
+    "w": 0.01643192402187965
+   },
+   {
+    "t": "5",
+    "h": 0.011627906799316357,
+    "x": 0.0469483570590335,
+    "y": 0.05959302348987672,
+    "w": 0.014084506304468211
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly personifies a shrimp sleeping in a bed, creating a humorous and memorable image for a food product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Little shrimp you sleep in bed.",
+   "why_it_won": "Cleverly personifies a shrimp, creating a humorous and memorable image for a food product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The personification of a shrimp sleeping in a bed, combined with the moon imagery, creates a whimsical and ironic narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on shrimp as sleeping child, poetic irony wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on moon/shrimp with ironic text creates memorable absurdity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Shrimp in bed under moonlight creates absurd, witty visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of visual pun to convey a humorous message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "The moon is beautiful tonight.",
+   "why_it_won": "Clever use of visual pun and irony."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of imagery and text."
+  }
+ }
+}

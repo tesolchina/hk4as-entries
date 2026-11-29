@@ -1,0 +1,155 @@
+{
+ "id": "461",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Humanist Association ",
+ "title": "Gun",
+ "md5": "e1118c1d3239e5cae67163824c032aa6",
+ "px": 1092,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/007a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:19:20",
+ "A": {
+  "px_w": 1092,
+  "px_h": 1536,
+  "aspect": 0.711,
+  "white_share": 0.218,
+  "dark_share": 0.385,
+  "saturation": 0.196,
+  "edge_density": 0.047,
+  "text_area": 0.161,
+  "h_seams": 30,
+  "v_seams": 3,
+  "dominant": "#727078"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 246,
+  "ocr_zh": 0,
+  "ocr_latin": 239,
+  "zh_share": 0.0,
+  "headline_h": 0.058,
+  "median_h": 0.0334,
+  "type_ratio": 1.74,
+  "text_coverage": 0.133,
+  "ocr_text": "IF YOU THINK THAT EATING TICER'SPENIS INCREASES YOUR VIRILITY, THINK AGAIN. Wero sno modical ouonce Whatsoever to suggest that eating figer's penisinoroosns your sovral potenoy Alvo oro dong To kiing oors In fact, you may already be a killer. Eat tiger's ponlo gno moro tmo and youno smurderes",
+  "blocks": [
+   {
+    "t": "INCREASES YOUR VIRILITY, THINK AGAIN.",
+    "h": 0.058011978149414056,
+    "x": 0.061219761697764115,
+    "y": 0.08599332552734074,
+    "w": 0.9000479353463432
+   },
+   {
+    "t": "IF YOU THINK THAT EATING TICER'SPENIS",
+    "h": 0.04532235717773436,
+    "x": 0.046727777648963256,
+    "y": 0.14627242463046242,
+    "w": 0.912702471898075
+   },
+   {
+    "t": "Wero sno modical ouonce Whatsoever to suggest that eating figer's penisinoroosns your sovral potenoy Alvo",
+    "h": 0.021393268585205072,
+    "x": 0.04490455350243716,
+    "y": 0.0648848007576519,
+    "w": 0.9265720458640998
+   },
+   {
+    "t": "oro dong To kiing oors In fact, you may already be a killer. Eat tiger's ponlo gno moro tmo and youno smurderes",
+    "h": 0.02088191986083976,
+    "x": 0.0449022415191172,
+    "y": 0.043224831012114495,
+    "w": 0.9286020013350476
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun effectively conveys the message that consuming tiger penis is a violent act, equating it to murder."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "IF YOU THINK THAT EATING TIGER'S PENIS INCREASES YOUR VIRILITY, THINK AGAIN.",
+   "why_it_won": "The stark visual metaphor and direct, challenging headline effectively convey the urgent message against illegal wildlife consumption."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The stark image of a gun against a body, combined with the direct, accusatory text, creates a powerful and memorable message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun exposes myth, drives conservation urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "IF YOU THINK THAT EATING TIGER'S PENIS INCREASES YOUR VIRILITY, THINK AGAIN.",
+   "why_it_won": "Shocking visual pun + urgent message stops viewers cold. Brilliantly exposes absurdity of tiger parts trade."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun exposes myth, urges conservation with moral urgency."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Provocative message against wildlife consumption."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Think Again About Eating Tiger's Penis",
+   "why_it_won": "Strong visual metaphor against wildlife consumption."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provocative message against wildlife consumption."
+  }
+ }
+}

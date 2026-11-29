@@ -1,0 +1,211 @@
+{
+ "id": "1417",
+ "year": 2003,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "OgilvyOne Beijing ",
+ "advertiser": "China Mobile ",
+ "title": "Be Your Self @ m-zone",
+ "md5": "a118908d20d927eecc6eecd16de74397",
+ "px": 1828,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/087.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:30:30",
+ "A": {
+  "px_w": 1828,
+  "px_h": 2166,
+  "aspect": 0.844,
+  "white_share": 0.307,
+  "dark_share": 0.005,
+  "saturation": 0.404,
+  "edge_density": 0.045,
+  "text_area": 0.132,
+  "h_seams": 20,
+  "v_seams": 6,
+  "dominant": "#C8BC7D"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 58,
+  "ocr_zh": 46,
+  "ocr_latin": 10,
+  "zh_share": 0.821,
+  "headline_h": 0.0411,
+  "median_h": 0.0167,
+  "type_ratio": 2.46,
+  "text_coverage": 0.041,
+  "ocr_text": "｜中国移动通售 CHINA MOBLE 移动鼠标 三分钟学会太极！ 听 移动鼠标观看第十套广 播 移动鼠标观看第十套广播 立 自 移动 鼠标",
+  "blocks": [
+   {
+    "t": "移动鼠标观看第十套广",
+    "h": 0.04111861125914351,
+    "x": 0.04199913705132156,
+    "y": 0.5727020996639323,
+    "w": 0.3751971956415823
+   },
+   {
+    "t": "移动鼠标观看第十套广播",
+    "h": 0.0407009723554137,
+    "x": 0.5446839714578718,
+    "y": 0.5731146992842124,
+    "w": 0.3972241090736973
+   },
+   {
+    "t": "听",
+    "h": 0.03488371929193357,
+    "x": 0.8416523236699722,
+    "y": 0.7412790707207595,
+    "w": 0.03614457796126014
+   },
+   {
+    "t": "三分钟学会太极！",
+    "h": 0.019085926362352068,
+    "x": 0.2719449197524199,
+    "y": 0.908430232429103,
+    "w": 0.15662651145484302
+   },
+   {
+    "t": "移动鼠标",
+    "h": 0.01904984964668366,
+    "x": 0.065381636928372,
+    "y": 0.9083529822877745,
+    "w": 0.08954653750363271
+   },
+   {
+    "t": "立",
+    "h": 0.017441859645966784,
+    "x": 0.9535283995460023,
+    "y": 0.5886627913252724,
+    "w": 0.01549053296479408
+   },
+   {
+    "t": "播",
+    "h": 0.015988371929193335,
+    "x": 0.4148020657171023,
+    "y": 0.5857558141353307,
+    "w": 0.020654043953058754
+   },
+   {
+    "t": "自",
+    "h": 0.015988371929193335,
+    "x": 0.7349397594439057,
+    "y": 0.3677325583102742,
+    "w": 0.02409638461190189
+   },
+   {
+    "t": "鼠标",
+    "h": 0.014773776986922504,
+    "x": 0.4182444064930373,
+    "y": 0.0595567866497817,
+    "w": 0.03098106592958816
+   },
+   {
+    "t": "移动",
+    "h": 0.01311763215703432,
+    "x": 0.31497418238786484,
+    "y": 0.05955678663104169,
+    "w": 0.029259896643573924
+   },
+   {
+    "t": "｜中国移动通售",
+    "h": 0.011627907017701666,
+    "x": 0.891566264480357,
+    "y": 0.9607558140492887,
+    "w": 0.07745267004100709
+   },
+   {
+    "t": "CHINA MOBLE",
+    "h": 0.00877192982456143,
+    "x": 0.8967297765180857,
+    "y": 0.951985226387945,
+    "w": 0.07228915592252039
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Interactive and playful demonstration of learning Tai Chi with a mouse, engaging the user directly."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "三分钟学会太极!",
+   "why_it_won": "Clear, simple instructions for an interactive ad, using a familiar cultural reference to engage the audience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a series of simple illustrations to demonstrate how to learn Tai Chi in three minutes, making it clear and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns merge tech with tradition, engaging users playfully."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "移动鼠标 三分钟学会太极！",
+   "why_it_won": "Clever visual puns merge tech and tradition, making digital interaction feel cultural."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns merge tech with tradition, engaging users playfully."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of repetition to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "三分钟学会太极!",
+   "why_it_won": "Engaging visual representation of learning Tai Chi."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of colors and shapes to convey a message."
+  }
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "id": "840",
+ "year": 1998,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson - Beijing",
+ "advertiser": "Nestle Hong Kong Limited",
+ "title": "Bench",
+ "md5": "b65d25ef8423306fae10d342f9e064a1",
+ "px": 1212,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/039.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:45:42",
+ "A": {
+  "px_w": 1212,
+  "px_h": 882,
+  "aspect": 1.374,
+  "white_share": 0.156,
+  "dark_share": 0.095,
+  "saturation": 0.322,
+  "edge_density": 0.104,
+  "text_area": 0.41,
+  "h_seams": 5,
+  "v_seams": 1,
+  "dominant": "#9A6F6F"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 8,
+  "ocr_zh": 7,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.044,
+  "median_h": 0.044,
+  "type_ratio": 1.0,
+  "text_coverage": 0.013,
+  "ocr_text": "轻松一刻.三时刻",
+  "blocks": [
+   {
+    "t": "轻松一刻.三时刻",
+    "h": 0.04400402373009982,
+    "x": 0.46947674029978326,
+    "y": 0.7204670338231949,
+    "w": 0.3008721008300781
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 216 (char 215)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "轻松一刻.....奇巧时刻",
+   "why_it_won": "Cleverly transforms a public bench into a Kit Kat bar, creating an immersive and memorable brand experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a real-world object (a bench) to create an immersive brand experience, making the KitKat break tangible and inviting."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bench as KitKat bar: clever, public, instantly recognizable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "轻松一刻……奇巧时刻",
+   "why_it_won": "Turns public bench into branded experience with clever visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bench as KitKat bar: clever, public, instantly recognizable branding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of everyday objects to promote a brand."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Take a break, have a KitKat",
+   "why_it_won": "Clever use of a bench to convey the brand message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of a bench as an advertisement."
+  }
+ }
+}

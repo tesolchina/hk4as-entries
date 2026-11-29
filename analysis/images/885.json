@@ -1,0 +1,211 @@
+{
+ "id": "885",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Council on Smoking & Health ",
+ "title": "Home",
+ "md5": "aa18886b2490d30e3064131e7ead16ea",
+ "px": 1221,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/069.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:48:50",
+ "A": {
+  "px_w": 1221,
+  "px_h": 1740,
+  "aspect": 0.702,
+  "white_share": 0.471,
+  "dark_share": 0.263,
+  "saturation": 0.232,
+  "edge_density": 0.072,
+  "text_area": 0.272,
+  "h_seams": 14,
+  "v_seams": 2,
+  "dominant": "#9F9A9A"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 405,
+  "ocr_zh": 0,
+  "ocr_latin": 370,
+  "zh_share": 0.0,
+  "headline_h": 0.0356,
+  "median_h": 0.0164,
+  "type_ratio": 2.17,
+  "text_coverage": 0.093,
+  "ocr_text": "1.Open on a close-up of the glowing end of a cigarette. 3. The father inhales on his cigarette. The daughter exhales his smoke. DON TE PASSIVE ABOUTSMOKING. 5. MVO: Don't be passive about smoking. Title: Don't be passive about smoking. 2. Cut to a father and his young daughter watching TV at home. 4. Cut to a close-up of the girl exhaling smoke. MVO: Non-smokers inhale 85% of other people's smoke. HONG KONG COUNCIL ON SMOKING AND HEALTH 6. Title: Hong Kong Council on Smoking and Health.",
+  "blocks": [
+   {
+    "t": "DON TE PASSIVE",
+    "h": 0.03560794830322267,
+    "x": 0.05951159737483117,
+    "y": 0.1986931343405769,
+    "w": 0.34681236506187674
+   },
+   {
+    "t": "ABOUTSMOKING.",
+    "h": 0.03353488349914546,
+    "x": 0.10973084957103806,
+    "y": 0.16850000062929293,
+    "w": 0.3312629417136863
+   },
+   {
+    "t": "Title: Don't be passive about smoking.",
+    "h": 0.018455848693847643,
+    "x": 0.02673518133915538,
+    "y": 0.024557913608820425,
+    "w": 0.35031004033537
+   },
+   {
+    "t": "1.Open on a close-up of the glowing end of",
+    "h": 0.017686046600341787,
+    "x": 0.008281569727162387,
+    "y": 0.7264999997844893,
+    "w": 0.4016563219901843
+   },
+   {
+    "t": "6. Title: Hong Kong Council on Smoking and Health.",
+    "h": 0.01753488349914556,
+    "x": 0.4968944160381638,
+    "y": 0.04796511641673051,
+    "w": 0.4761904637698095
+   },
+   {
+    "t": "5. MVO: Don't be passive about smoking.",
+    "h": 0.017533079147338926,
+    "x": 0.004022803634007085,
+    "y": 0.04792368393064905,
+    "w": 0.3832469625011129
+   },
+   {
+    "t": "3. The father inhales on his cigarette.",
+    "h": 0.016803592681884805,
+    "x": 0.006060363897007859,
+    "y": 0.38766782846550607,
+    "w": 0.3377924427347645
+   },
+   {
+    "t": "a cigarette.",
+    "h": 0.016371957778930635,
+    "x": 0.02667883837622569,
+    "y": 0.7025698350897751,
+    "w": 0.10813300629966278
+   },
+   {
+    "t": "2. Cut to a father and his young daughter",
+    "h": 0.016232557773590117,
+    "x": 0.4989648107454082,
+    "y": 0.7265000002494387,
+    "w": 0.37681157908208684
+   },
+   {
+    "t": "The daughter exhales his smoke.",
+    "h": 0.01612790727615354,
+    "x": 0.026915113189022954,
+    "y": 0.3633720931527792,
+    "w": 0.30641822054175566
+   },
+   {
+    "t": "people's smoke.",
+    "h": 0.016104650974273715,
+    "x": 0.5196687372793752,
+    "y": 0.3400000002663901,
+    "w": 0.15527950189052486
+   },
+   {
+    "t": "4. Cut to a close-up of the girl exhaling smoke.",
+    "h": 0.016069767475128116,
+    "x": 0.4989647983176602,
+    "y": 0.3879999998498752,
+    "w": 0.424430651542468
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor of secondhand smoke, making the invisible visible and highlighting its impact on children."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "DON'T BE PASSIVE ABOUT SMOKING.",
+   "why_it_won": "Powerful visual metaphor for secondhand smoke's impact, creating an urgent call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a powerful narrative to show the direct harm of passive smoking on children, creating an urgent and emotional appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor exposes passive smoking’s hidden harm."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "DON'T BE PASSIVE ABOUT SMOKING.",
+   "why_it_won": "Powerful visual metaphor for secondhand smoke’s harm to children."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for passive smoking’s hidden danger."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message against passive smoking."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "DON'T BE PASSIVE ABOUT SMOKING.",
+   "why_it_won": "Powerful message about the dangers of secondhand smoke."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the dangers of passive smoking effectively."
+  }
+ }
+}

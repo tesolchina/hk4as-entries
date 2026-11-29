@@ -1,0 +1,148 @@
+{
+ "id": "689",
+ "year": 1996,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "David T.W.Chan",
+ "title": "The Stage of A Hundred Tastes",
+ "md5": "9031a9254fb88cc5fbf0173126898244",
+ "px": 1150,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/126.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:37:51",
+ "A": {
+  "px_w": 1150,
+  "px_h": 1131,
+  "aspect": 1.017,
+  "white_share": 0.304,
+  "dark_share": 0.007,
+  "saturation": 0.146,
+  "edge_density": 0.03,
+  "text_area": 0.069,
+  "h_seams": 15,
+  "v_seams": 19,
+  "dominant": "#AAB0A2"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 23,
+  "ocr_zh": 0,
+  "ocr_latin": 21,
+  "zh_share": 0.0,
+  "headline_h": 0.0459,
+  "median_h": 0.0293,
+  "type_ratio": 1.56,
+  "text_coverage": 0.011,
+  "ocr_text": "The Stage 0. tondned Tastes",
+  "blocks": [
+   {
+    "t": "tondned Tastes",
+    "h": 0.04588040403286542,
+    "x": 0.14335633471508882,
+    "y": 0.6298944661353583,
+    "w": 0.1655702514648437
+   },
+   {
+    "t": "The Stage",
+    "h": 0.029336594613619482,
+    "x": 0.17305232491910147,
+    "y": 0.6705163411709625,
+    "w": 0.09601744079589844
+   },
+   {
+    "t": "0.",
+    "h": 0.012895789781882772,
+    "x": 0.2113843498266149,
+    "y": 0.6616226870845441,
+    "w": 0.021134504318237296
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant packaging design for a book, using abstract elements and subtle typography to convey sophistication."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Stage of A Hundred Tastes",
+   "why_it_won": "Elegant design and subtle imagery create a sophisticated and intriguing presentation for a culinary experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The abstract design and subtle text create an elegant, sophisticated aesthetic, hinting at a refined experience without being explicit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant ink strokes evoke culinary artistry and cultural depth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Stage of A Hundred Tastes",
+   "why_it_won": "Elegant minimalism, refined texture, and poetic restraint elevate product packaging to art."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant minimalism, ink wash harmony, refined cultural aesthetic."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant design showcasing culinary artistry."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Stage of A Hundred Tastes",
+   "why_it_won": "Elegant design evokes culinary artistry."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique design showcasing culinary art."
+  }
+ }
+}

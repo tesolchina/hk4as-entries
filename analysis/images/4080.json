@@ -1,0 +1,126 @@
+{
+ "id": "4080",
+ "year": 2023,
+ "group": "Media / Integrated",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Cathay",
+ "title": "Feels Good To Move",
+ "md5": "bfb8c6047d1f5eb80ef2e1bc6aaa6c4f",
+ "px": 2350,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/I-143-0314_2__OOH.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:53:00",
+ "A": {
+  "px_w": 2350,
+  "px_h": 1200,
+  "aspect": 1.958,
+  "white_share": 0.021,
+  "dark_share": 0.138,
+  "saturation": 0.296,
+  "edge_density": 0.188,
+  "text_area": 0.643,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#7A756C"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly integrates the brand's message of movement and comfort across diverse urban advertising formats."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Effective demonstration of widespread outdoor media placement for brand visibility and campaign reach."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign is ubiquitous, showcasing the brand across diverse urban settings and media, creating strong brand presence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Seamless urban integration with emotional travel narrative"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Feels good to move",
+   "why_it_won": "Seamless urban integration, emotional visual puns, bold scale across cityscapes."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Seamless blend of nature and urban transit evokes wonder and movement."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of urban space to convey movement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Feels good to move",
+   "why_it_won": "Strong visual narrative and effective branding."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcases urban life and advertising in a cohesive manner."
+  }
+ }
+}

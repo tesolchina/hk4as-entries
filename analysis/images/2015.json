@@ -1,0 +1,169 @@
+{
+ "id": "2015",
+ "year": 2009,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "McDonald's Restaurants (Hong Kong) Limited",
+ "title": "McDelivery - Star Delivery Program",
+ "md5": "4135af71260c07a27d681a465ea93cf3",
+ "px": 1404,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/173.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:03:38",
+ "A": {
+  "px_w": 1404,
+  "px_h": 2652,
+  "aspect": 0.529,
+  "white_share": 0.261,
+  "dark_share": 0.214,
+  "saturation": 0.378,
+  "edge_density": 0.063,
+  "text_area": 0.277,
+  "h_seams": 23,
+  "v_seams": 2,
+  "dominant": "#A87475"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 43,
+  "ocr_zh": 7,
+  "ocr_latin": 34,
+  "zh_share": 0.171,
+  "headline_h": 0.051,
+  "median_h": 0.0267,
+  "type_ratio": 1.91,
+  "text_coverage": 0.032,
+  "ocr_text": "24小時 星級 麥麥送 Star Delivery star Delvery Dy Eason Chan",
+  "blocks": [
+   {
+    "t": "星級",
+    "h": 0.05098609291410372,
+    "x": 0.4038461585328223,
+    "y": 0.7921511619210209,
+    "w": 0.20329669398120326
+   },
+   {
+    "t": "麥麥送",
+    "h": 0.032112665305849664,
+    "x": 0.40659341156334444,
+    "y": 0.7616279077242235,
+    "w": 0.22252746321197253
+   },
+   {
+    "t": "24小時",
+    "h": 0.02709265316233922,
+    "x": 0.40911845098036476,
+    "y": 0.842558324702835,
+    "w": 0.19275210997317932
+   },
+   {
+    "t": "Star Delivery",
+    "h": 0.026336845409456577,
+    "x": 0.3564339835506084,
+    "y": 0.6871780672216488,
+    "w": 0.3093594716824697
+   },
+   {
+    "t": "star Delvery Dy",
+    "h": 0.0072674420444494015,
+    "x": 0.09890109721115295,
+    "y": 0.25145348829019454,
+    "w": 0.09890110200626559
+   },
+   {
+    "t": "Eason Chan",
+    "h": 0.006033182323967878,
+    "x": 0.11263736249491248,
+    "y": 0.2454751132416565,
+    "w": 0.07692307692307691
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively uses celebrity endorsement and real-life interactions to promote a new delivery service, creating excitement and engagement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Star Delivery",
+   "why_it_won": "It effectively showcases the brand's delivery service through engaging, real-life interactions and celebrity endorsement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "The campaign effectively uses celebrity endorsement and real-life interactions to promote a new delivery service, creating excitement and engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional human stories elevate brand service to cultural symbol."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "24小時星級麥麥送",
+   "why_it_won": "Emotional storytelling elevates delivery service to star status through human moments."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Celebrates service staff with vibrant, human moments"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the joy of delivery service in a relatable way."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "24小時星級送餐服務",
+   "why_it_won": "Captures the joy of delivery service interactions."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Celebrates community and joy through delivery service."
+  }
+ }
+}

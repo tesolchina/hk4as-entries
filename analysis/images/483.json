@@ -1,0 +1,169 @@
+{
+ "id": "483",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "The Swank Shop ",
+ "title": "Italian Dressing",
+ "md5": "d452fc8833418493527f0e1b342f80aa",
+ "px": 1116,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/024a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:21:26",
+ "A": {
+  "px_w": 1116,
+  "px_h": 1542,
+  "aspect": 0.724,
+  "white_share": 0.864,
+  "dark_share": 0.016,
+  "saturation": 0.09,
+  "edge_density": 0.016,
+  "text_area": 0.058,
+  "h_seams": 40,
+  "v_seams": 30,
+  "dominant": "#EEE2DD"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 37,
+  "ocr_zh": 0,
+  "ocr_latin": 37,
+  "zh_share": 0.0,
+  "headline_h": 0.0203,
+  "median_h": 0.0118,
+  "type_ratio": 1.72,
+  "text_coverage": 0.009,
+  "ocr_text": "FNNEE Italian Dresoing THE SHOR viva Italia",
+  "blocks": [
+   {
+    "t": "Italian",
+    "h": 0.02028854751586917,
+    "x": 0.4295440193877065,
+    "y": 0.5385475867368394,
+    "w": 0.13890392872510038
+   },
+   {
+    "t": "Dresoing",
+    "h": 0.020104572296142598,
+    "x": 0.41732269299301544,
+    "y": 0.513030443945381,
+    "w": 0.1633984370784865
+   },
+   {
+    "t": "THE",
+    "h": 0.01200000000000001,
+    "x": 0.47991967891070225,
+    "y": 0.44749999980588573,
+    "w": 0.034136545592250045
+   },
+   {
+    "t": "FNNEE",
+    "h": 0.011627906799316468,
+    "x": 0.4598393581968903,
+    "y": 0.5784883722011169,
+    "w": 0.06425702637730385
+   },
+   {
+    "t": "viva Italia",
+    "h": 0.011627906799316357,
+    "x": 0.44779116213504155,
+    "y": 0.1409883721936025,
+    "w": 0.11244980406366001
+   },
+   {
+    "t": "SHOR",
+    "h": 0.00891506290435784,
+    "x": 0.47586379307491744,
+    "y": 0.42722851508285853,
+    "w": 0.04024028514630229
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design and elegant typography evoke premium quality and Italian heritage, making the product desirable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Viva Italia",
+   "why_it_won": "Elegant simplicity and clear product focus, with a subtle nod to quality and origin."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean, minimalist design highlights the product. The simple text reinforces the product's quality and origin."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist elegance elevates everyday product to luxury."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "Viva Italia",
+   "why_it_won": "Minimalist elegance; product as hero, text enhances without clutter."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist elegance highlights product purity and Italian heritage."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design highlights the product effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Fine Italian Dressing",
+   "why_it_won": "Elegant presentation highlights product quality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design highlights the product effectively."
+  }
+ }
+}

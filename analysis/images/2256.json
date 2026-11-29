@@ -1,0 +1,211 @@
+{
+ "id": "2256",
+ "year": 2015,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "McDonald's Restaurants (Hong Kong) Limited",
+ "title": "My Signature Burger: The World's First Patent Burger",
+ "md5": "2849ac03e8b4400f236fcc455302c9f9",
+ "px": 3508,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2015/A-5E-0269_1__MCD%20CYT%20award.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:27:49",
+ "A": {
+  "px_w": 3508,
+  "px_h": 2480,
+  "aspect": 1.415,
+  "white_share": 0.035,
+  "dark_share": 0.737,
+  "saturation": 0.128,
+  "edge_density": 0.16,
+  "text_area": 0.529,
+  "h_seams": 5,
+  "v_seams": 4,
+  "dominant": "#332C21"
+ },
+ "B": {
+  "ocr_blocks": 70,
+  "ocr_chars": 1236,
+  "ocr_zh": 0,
+  "ocr_latin": 1197,
+  "zh_share": 0.0,
+  "headline_h": 0.1527,
+  "median_h": 0.0199,
+  "type_ratio": 7.68,
+  "text_coverage": 0.311,
+  "ocr_text": "KRLD'SFRG PATENT buiger challenge Hong Kong is a tremendously creative city but has never been recognized for it. So in order to show the world how creative Hong Kong actually can be, McDonald's decided to launch its customizable burger platform Create Your Taste' in a very special way. sodution We recognized each unique burger creation with a McDonald's patent, Under the campaign banner of My Signature Burger， customers first built their own burgers, named them, and finally- if their burger build was a first - they registered and owned them. Each Signature Burger was featured on what you could only call the world's most creative burger menu. newlt Our campaign saw over 2,200 Signature Burger submissions, equalling almost one new patent every 5 minutes. But it didn t stop there: we also broke Hong Kong's record for units sold per day, and to top it all off, achieved the highest Create Your Taste sales worldwide. Here's to creativity made in Hong Kong. LIONBURGER* Build it Nameit Ownit The world's most creative burger menu One lucky winner on our permanent menu board RECOGNIZING EACH UNIQUE BURGER CREATION WITH A MCDONALD'S PATENTm M 3 BRUCE LEE BURGER BY BRUCE LEE SIGNAL 8 EAT BURG",
+  "blocks": [
+   {
+    "t": "PATENT",
+    "h": 0.15269268405052916,
+    "x": 0.09194676498296264,
+    "y": 0.6998607589412122,
+    "w": 0.18995842232263757
+   },
+   {
+    "t": "MCDONALD'S PATENTm",
+    "h": 0.13918404117707284,
+    "x": 0.059331762560398196,
+    "y": 0.4276827471981335,
+    "w": 0.8711062075746508
+   },
+   {
+    "t": "KRLD'SFRG",
+    "h": 0.09443085270543261,
+    "x": 0.1115145187346974,
+    "y": 0.8115140306636108,
+    "w": 0.12109789962507572
+   },
+   {
+    "t": "buiger",
+    "h": 0.0794770086965253,
+    "x": 0.159187965231309,
+    "y": 0.6446281246461902,
+    "w": 0.09423548003558826
+   },
+   {
+    "t": "RECOGNIZING EACH UNIQUE BURGER CREATION WITH A",
+    "h": 0.06386463411392695,
+    "x": 0.058166815031229946,
+    "y": 0.5431937771899672,
+    "w": 0.8795106163590365
+   },
+   {
+    "t": "Buger",
+    "h": 0.05271428323561145,
+    "x": 0.08143821076563232,
+    "y": 0.10633411983942387,
+    "w": 0.0625506610935607
+   },
+   {
+    "t": "Bunger",
+    "h": 0.04848223347817693,
+    "x": 0.7078862648510975,
+    "y": 0.13801399797685654,
+    "w": 0.0685977914042456
+   },
+   {
+    "t": "Bwiger",
+    "h": 0.04699276031986366,
+    "x": 0.31883400819544266,
+    "y": 0.13693162766616507,
+    "w": 0.06069981086757059
+   },
+   {
+    "t": "MY SIONATURE",
+    "h": 0.04538920617872666,
+    "x": 0.08561046295097854,
+    "y": 0.12648404241285494,
+    "w": 0.061482563258032974
+   },
+   {
+    "t": "MY SIGNATURE",
+    "h": 0.03951093458360244,
+    "x": 0.7113943892292699,
+    "y": 0.15911820145286382,
+    "w": 0.06420607006808099
+   },
+   {
+    "t": "Suger",
+    "h": 0.03816846724479428,
+    "x": 0.8484570682114215,
+    "y": 0.13744712044767493,
+    "w": 0.05062611317824883
+   },
+   {
+    "t": "SIGNATURE",
+    "h": 0.037318109696911295,
+    "x": 0.32646133121380194,
+    "y": 0.15972045860384343,
+    "w": 0.053052330234575396
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging customers to create and patent their own burgers, leading to record sales and global recognition."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The World's First Patent Burger",
+   "why_it_won": "Effectively communicates a unique, engaging campaign that drove significant customer participation and sales for McDonald's."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "This entry clearly and effectively communicates a successful, innovative campaign that engaged customers and achieved impressive results."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turned user burgers into patented inventions, celebrating local creativity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "McDonald's Patent",
+   "why_it_won": "Turned user burgers into patents—clever, ownable, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrated creativity by patenting user-designed burgers, blending tech and food culture."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative approach to customer engagement and creativity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "RECOGNIZING EACH UNIQUE BURGER CREATION",
+   "why_it_won": "Innovative approach to customer engagement and creativity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative recognition of unique burger creations."
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "1791",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "TBWA\\Tequila Hong Kong",
+ "advertiser": "THE DISRUPTION CONSULTANCY",
+ "title": "OUR WORLD",
+ "md5": "de289a797b096e49f652c0dbd57a6a26",
+ "px": 571,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/350.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:58:36",
+ "A": {
+  "px_w": 571,
+  "px_h": 413,
+  "aspect": 1.383,
+  "white_share": 0.522,
+  "dark_share": 0.0,
+  "saturation": 0.116,
+  "edge_density": 0.029,
+  "text_area": 0.09,
+  "h_seams": 9,
+  "v_seams": 17,
+  "dominant": "#E4DACC"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 1,
+  "ocr_zh": 1,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0542,
+  "median_h": 0.0542,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "媽",
+  "blocks": [
+   {
+    "t": "媽",
+    "h": 0.05421687821299859,
+    "x": 0.2587209272435388,
+    "y": 0.7469879467745248,
+    "w": 0.04215116882324216
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses architectural elements and objects to represent abstract business concepts, making complex ideas visually engaging."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The detailed, technical illustrations effectively convey complex business concepts in an engaging, informative way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The illustrations are detailed and informative, effectively conveying the company's services and clients."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever mechanical metaphors for business services"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever mechanical metaphors for business services, visually cohesive and conceptually tight."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever mechanical metaphors for business functions"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of concepts through abstract illustrations."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "What We Do",
+   "why_it_won": "Creative representation of concepts and services."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of concepts through visual elements."
+  }
+ }
+}

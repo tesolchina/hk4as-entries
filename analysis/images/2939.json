@@ -1,0 +1,141 @@
+{
+ "id": "2939",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Grey Hong Kong",
+ "advertiser": "Sara Lee Hong Kong Ltd.",
+ "title": "Floor Plan - Restaurant",
+ "md5": "fbc76ba98c0f7b8dfcad117bc7e1fce4",
+ "px": 2254,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/A-4-0207.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:47:25",
+ "A": {
+  "px_w": 2254,
+  "px_h": 3400,
+  "aspect": 0.663,
+  "white_share": 0.966,
+  "dark_share": 0.004,
+  "saturation": 0.002,
+  "edge_density": 0.038,
+  "text_area": 0.156,
+  "h_seams": 31,
+  "v_seams": 20,
+  "dominant": "#FBFBFB"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 23,
+  "ocr_zh": 0,
+  "ocr_latin": 15,
+  "zh_share": 0.0,
+  "headline_h": 0.0131,
+  "median_h": 0.0116,
+  "type_ratio": 1.12,
+  "text_coverage": 0.002,
+  "ocr_text": "（88）883 Repels bad smells.",
+  "blocks": [
+   {
+    "t": "（88）883",
+    "h": 0.013081394644344546,
+    "x": 0.48684210451951676,
+    "y": 0.3037790702505021,
+    "w": 0.05701754552236998
+   },
+   {
+    "t": "Repels bad smells.",
+    "h": 0.010174418056712486,
+    "x": 0.8157894739400585,
+    "y": 0.004360465559822058,
+    "w": 0.125
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly illustrates the product's benefit by exaggerating the difficulty of reaching a smelly restroom."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a floor plan to exaggerate the distance from bad smells, effectively communicating the product's benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggeratedly long path to the restroom humorously highlights the product's ability to repel bad smells, making the journey less unpleasant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Spiral layout visually puns odor spreading from restroom to dining area."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Repels bad smells.",
+   "why_it_won": "Visual pun on smell traveling through maze; clever, minimal, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Spiral path to restroom implies odor problem solved by product."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of layout to convey the message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Repels bad smells.",
+   "why_it_won": "Clever use of layout to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a maze leading to restrooms."
+  }
+ }
+}

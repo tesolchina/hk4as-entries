@@ -1,0 +1,211 @@
+{
+ "id": "97",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Tom Lee Music ",
+ "title": "Range, Practice Room, Tuba",
+ "md5": "60113054e3d0038c915cfa9ebabce86b",
+ "px": 524,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/071c.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:59:03",
+ "A": {
+  "px_w": 524,
+  "px_h": 1368,
+  "aspect": 0.383,
+  "white_share": 0.861,
+  "dark_share": 0.081,
+  "saturation": 0.056,
+  "edge_density": 0.059,
+  "text_area": 0.203,
+  "h_seams": 35,
+  "v_seams": 11,
+  "dominant": "#E3E2E2"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 351,
+  "ocr_zh": 0,
+  "ocr_latin": 342,
+  "zh_share": 0.0,
+  "headline_h": 0.0219,
+  "median_h": 0.0191,
+  "type_ratio": 1.14,
+  "text_coverage": 0.187,
+  "ocr_text": "BRONZE Advertiser TOM LEE MUSIC Product/Sereice MUSICAL INSTRUMENTS STORES/SCHOOL Entry Title RANGE/PRACTICE ROOM/TUBA Agency GREY ADVERTISING HONG KONG LTD Creative Director LEONIE KI/CHRIS KYME Writer CHRIS KYME/MARC STOIBER/JETHRO CHAN Art Director ARNOLD YEW Client Sereice KENSON HO Agency Producer FANNY LAM Production House SCORPIO FILMS Director ANGIE CHEN Editor LEO LAM Music CLOUD 9/EDDIE CHUNG",
+  "blocks": [
+   {
+    "t": "CHRIS KYME/MARC STOIBER/JETHRO CHAN",
+    "h": 0.021882484436035132,
+    "x": 0.03768906964961059,
+    "y": 0.3896220807515933,
+    "w": 0.9246074786074169
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.02180232620239264,
+    "x": 0.3977272758460566,
+    "y": 0.5799418601773284,
+    "w": 0.2083333266933033
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.02163548660278325,
+    "x": 0.34435145752045104,
+    "y": 0.2603543316069813,
+    "w": 0.3149895929480968
+   },
+   {
+    "t": "CLOUD 9/EDDIE CHUNG",
+    "h": 0.020593023300170876,
+    "x": 0.24621211498925,
+    "y": 0.03899999980822022,
+    "w": 0.5075757696485395
+   },
+   {
+    "t": "Agency",
+    "h": 0.020500000000000074,
+    "x": 0.42803030186929225,
+    "y": 0.5304999998368966,
+    "w": 0.1439393942412135
+   },
+   {
+    "t": "KENSON HO",
+    "h": 0.020328809738159204,
+    "x": 0.36705670751768105,
+    "y": 0.2909138141121532,
+    "w": 0.2660092585391849
+   },
+   {
+    "t": "Director",
+    "h": 0.02015644454956056,
+    "x": 0.42273039120062383,
+    "y": 0.1599375006823559,
+    "w": 0.1618643977312133
+   },
+   {
+    "t": "Art Director",
+    "h": 0.01979930877685543,
+    "x": 0.3823325748208682,
+    "y": 0.36146662471924695,
+    "w": 0.23533484954435585
+   },
+   {
+    "t": "FANNY LAM",
+    "h": 0.01962166881561278,
+    "x": 0.35967949444608766,
+    "y": 0.24091591027431536,
+    "w": 0.27306525327518155
+   },
+   {
+    "t": "Writer",
+    "h": 0.019256610870361346,
+    "x": 0.43543133983059085,
+    "y": 0.4126100667644791,
+    "w": 0.13292519791007978
+   },
+   {
+    "t": "Client Sereice",
+    "h": 0.019143606185913042,
+    "x": 0.3709042834149316,
+    "y": 0.31149087071148096,
+    "w": 0.25825584152659925
+   },
+   {
+    "t": "LEONIE KI/CHRIS KYME",
+    "h": 0.01913953495025633,
+    "x": 0.2537878846348758,
+    "y": 0.44186046479098295,
+    "w": 0.49242423035146055
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Bronze award."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It displays credits for an award-winning piece."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The image is a bronze award certificate, not an advertisement. It lists credits for a musical instruments campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist object focus, clean layout, strong brand identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object focus; strong brand identity through simplicity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design highlights product with elegant simplicity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of musical practice."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Bronze Award for Musical Excellence",
+   "why_it_won": "Strong visual representation of music education."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of musical education."
+  }
+ }
+}

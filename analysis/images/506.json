@@ -1,0 +1,211 @@
+{
+ "id": "506",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Hong Kong Telecom",
+ "title": "China",
+ "md5": "1851022a3a40cca70c6f8c251f560aa8",
+ "px": 1662,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/052.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:23:39",
+ "A": {
+  "px_w": 1662,
+  "px_h": 1698,
+  "aspect": 0.979,
+  "white_share": 0.633,
+  "dark_share": 0.14,
+  "saturation": 0.153,
+  "edge_density": 0.042,
+  "text_area": 0.161,
+  "h_seams": 18,
+  "v_seams": 9,
+  "dominant": "#C9BCB7"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 144,
+  "ocr_zh": 23,
+  "ocr_latin": 103,
+  "zh_share": 0.183,
+  "headline_h": 0.0701,
+  "median_h": 0.0275,
+  "type_ratio": 2.55,
+  "text_coverage": 0.075,
+  "ocr_text": "S3 5.70 0•1 香港電訊 3 打IDD 乜都可以話佢知 $3.70 每分鐘榡华收癹 香港電訊 2 MVO : For as Little as this you can send a smile to your loved ones in China with an IDD call Why not call now? Hongkong Telecom.",
+  "blocks": [
+   {
+    "t": "5.70",
+    "h": 0.07007577514648433,
+    "x": 0.3161028068904585,
+    "y": 0.7751762366922521,
+    "w": 0.11202580546456048
+   },
+   {
+    "t": "0•1",
+    "h": 0.05400000000000005,
+    "x": 0.6528189890899811,
+    "y": 0.7934999998372125,
+    "w": 0.18694362309176293
+   },
+   {
+    "t": "$3.70",
+    "h": 0.050377799987792904,
+    "x": 0.09628008054740807,
+    "y": 0.20300877445749965,
+    "w": 0.15462084761435457
+   },
+   {
+    "t": "S3",
+    "h": 0.042902406692505,
+    "x": 0.27024494923503706,
+    "y": 0.7918865938917794,
+    "w": 0.06426454881116733
+   },
+   {
+    "t": "打IDD 乜都可以話佢知",
+    "h": 0.032034882545471155,
+    "x": 0.5667655864299872,
+    "y": 0.3604651167228876,
+    "w": 0.36053410686925424
+   },
+   {
+    "t": "MVO : For as Little as this you can send a smile to your loved ones in China with an IDD call",
+    "h": 0.028844036102294912,
+    "x": 0.025123254347614754,
+    "y": 0.07306349950434488,
+    "w": 0.7628425699454162
+   },
+   {
+    "t": "Why not call now? Hongkong Telecom.",
+    "h": 0.02622093009948734,
+    "x": 0.09198813583396397,
+    "y": 0.04499999995358983,
+    "w": 0.32344212595361976
+   },
+   {
+    "t": "3",
+    "h": 0.01598837184905999,
+    "x": 0.5192878336851364,
+    "y": 0.5712209304877762,
+    "w": 0.010385756838431348
+   },
+   {
+    "t": "香港電訊",
+    "h": 0.015283856868743895,
+    "x": 0.820267232871245,
+    "y": 0.6675016037036904,
+    "w": 0.07296711626530183
+   },
+   {
+    "t": "香港電訊",
+    "h": 0.015018226623535136,
+    "x": 0.8248761424916488,
+    "y": 0.2308629797281312,
+    "w": 0.07279964365194469
+   },
+   {
+    "t": "每分鐘榡华收癹",
+    "h": 0.014720930099487273,
+    "x": 0.10089021039439292,
+    "y": 0.181500000029993,
+    "w": 0.14688426749333663
+   },
+   {
+    "t": "2",
+    "h": 0.014534883499145446,
+    "x": 0.026706231565542794,
+    "y": 0.13808139570197775,
+    "w": 0.0074183972546710865
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses relatable imagery and a clear price point to promote affordable international calls, connecting with family values."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "打IDD 乜都可以話佢知",
+   "why_it_won": "Effectively links a low price to the joy of connecting with loved ones, using relatable cultural imagery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a low price point and emotional connection to loved ones to drive calls."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional visual pun links dumpling price to affordable international calls."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "打IDD 乜都可以話佢知",
+   "why_it_won": "Emotional visual pun links dumpling price to call cost, warmth wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Links dumpling price to affordable international calls, evoking emotion and value."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Emphasizes emotional connection through affordable communication."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "For as little as this you can send a smile",
+   "why_it_won": "Effective emotional connection through imagery and message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Emphasizes connection through affordable communication."
+  }
+ }
+}

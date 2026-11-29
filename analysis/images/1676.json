@@ -1,0 +1,134 @@
+{
+ "id": "1676",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "TBWA\\CHINA",
+ "advertiser": "adidas",
+ "title": "adidas Olympic Print - Hu Jia",
+ "md5": "d4909740f8e77168dd33dc0ae602e06d",
+ "px": 595,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/100.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:48:57",
+ "A": {
+  "px_w": 595,
+  "px_h": 410,
+  "aspect": 1.451,
+  "white_share": 0.011,
+  "dark_share": 0.0,
+  "saturation": 0.104,
+  "edge_density": 0.094,
+  "text_area": 0.344,
+  "h_seams": 4,
+  "v_seams": 2,
+  "dominant": "#BAB5A8"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 7,
+  "ocr_zh": 4,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0216,
+  "median_h": 0.0216,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "胡住＋13亿人",
+  "blocks": [
+   {
+    "t": "胡住＋13亿人",
+    "h": 0.021646199274824363,
+    "x": 0.7863049957081542,
+    "y": 0.8879110775977854,
+    "w": 0.08436675262451165
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual metaphor of a diver standing on a human pyramid of 1.3 billion people powerfully conveys collective support and aspiration."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "胡佳+13亿人 IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Visually striking metaphor for collective support, elevating an athlete to heroic status."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The image powerfully conveys collective support and aspiration, with the diver representing individual achievement backed by a nation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful human triumph over impossible odds, visually arresting."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "明住+13亿人",
+   "why_it_won": "Powerful scale metaphor for collective human potential"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for collective human effort and aspiration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the spirit of unity and determination."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Impossible is nothing",
+   "why_it_won": "Powerful imagery showcasing determination and unity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the spirit of unity and achievement in a crowd."
+  }
+ }
+}

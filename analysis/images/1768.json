@@ -1,0 +1,156 @@
+{
+ "id": "1768",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Eight Partnership Ltd",
+ "advertiser": "Nokia",
+ "title": "MC FARMER",
+ "md5": "4e27730fa59df6f4578793ed13fbeff9",
+ "px": 599,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/248.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:56:24",
+ "A": {
+  "px_w": 599,
+  "px_h": 639,
+  "aspect": 0.937,
+  "white_share": 0.003,
+  "dark_share": 0.0,
+  "saturation": 0.228,
+  "edge_density": 0.039,
+  "text_area": 0.129,
+  "h_seams": 10,
+  "v_seams": 5,
+  "dominant": "#A8967F"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 38,
+  "ocr_zh": 7,
+  "ocr_latin": 29,
+  "zh_share": 0.194,
+  "headline_h": 0.048,
+  "median_h": 0.0277,
+  "type_ratio": 1.73,
+  "text_coverage": 0.021,
+  "ocr_text": "MC Farn N酷邦 NSERIES 结约友源翊 \"Ehe Origin of Cool\"",
+  "blocks": [
+   {
+    "t": "N酷邦",
+    "h": 0.04799999999999993,
+    "x": 0.204651162120747,
+    "y": 0.25000000089491803,
+    "w": 0.13178294699881601
+   },
+   {
+    "t": "结约友源翊",
+    "h": 0.029069766998291002,
+    "x": 0.19379845038654742,
+    "y": 0.17296511668254066,
+    "w": 0.15813953314163387
+   },
+   {
+    "t": "MC Farn",
+    "h": 0.027674418449401883,
+    "x": 0.6713178294168283,
+    "y": 0.4825000004469616,
+    "w": 0.1441860463601421
+   },
+   {
+    "t": "\"Ehe Origin of Cool\"",
+    "h": 0.02406243419647225,
+    "x": 0.1658052371204094,
+    "y": 0.09666928923720952,
+    "w": 0.20956621200577807
+   },
+   {
+    "t": "NSERIES",
+    "h": 0.016145684242248493,
+    "x": 0.2263407163849113,
+    "y": 0.23247948399089102,
+    "w": 0.08995422558697971
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 202 (char 201)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "The Origin of Cool",
+   "why_it_won": "Effectively links a rustic, authentic image with a modern concept of 'cool' for brand appeal."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic, documentary-style photos of people in traditional settings, combined with a modern brand message, create a compelling contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic storytelling with cultural depth and brand integration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Origin of Cool",
+   "why_it_won": "Authentic visuals + bold branding create cultural coolness"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic cool culture captured with raw, emotional energy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures authentic moments of cultural expression."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "The Origin of Cool",
+   "why_it_won": "Captures authentic cultural moments effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures cultural essence and community spirit."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "935",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "DMB&B",
+ "advertiser": "Sing Tao Property Guide ",
+ "title": "Sleeping Beauty",
+ "md5": "509adf6fecf3096eaafbfcb51b446e58",
+ "px": 1236,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/097.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:51:44",
+ "A": {
+  "px_w": 1236,
+  "px_h": 1962,
+  "aspect": 0.63,
+  "white_share": 0.453,
+  "dark_share": 0.143,
+  "saturation": 0.134,
+  "edge_density": 0.066,
+  "text_area": 0.212,
+  "h_seams": 9,
+  "v_seams": 4,
+  "dominant": "#9B9598"
+ },
+ "B": {
+  "ocr_blocks": 26,
+  "ocr_chars": 429,
+  "ocr_zh": 116,
+  "ocr_latin": 234,
+  "zh_share": 0.331,
+  "headline_h": 0.0848,
+  "median_h": 0.0147,
+  "type_ratio": 5.77,
+  "text_coverage": 0.15,
+  "ocr_text": "2 1.SFX: Grand epiC music througnout 我搵「睡公主」 4. Man: Hey！！ What are you doing？？ Prince: Eh... I was looking for Sleeping Beauty？！ 男子：喂！！做咩呀？？ 王子：我搵睡公主？！ 5. Man:I'm Mr. Ho and this is Mrs. Ho！ Woman: The blonde has moved away.... Prince：... 男子：我係何生，佢係何太！ 女子：上手個鬼妹仔搬咗囉喎！ 王子：… 全盤在握星品地產專冊 隨星島日報附送 選修情辑： 成交窯錄 /%6地産/香港” /%6地産/九龍” 海天闆經心營造華麗之屋 /86地産/新界” 6.MVO: With an array of great choices in the Sing Tao Property Guide, everyone can find something better... and move on！ MVO：有咁多好樓盤，邊個都搵到更好地方搬！ 全盤在握，星島地產專冊。",
+  "blocks": [
+   {
+    "t": "/86地産/新界”",
+    "h": 0.08481487655639641,
+    "x": 0.759253000614141,
+    "y": 0.17939233935385224,
+    "w": 0.20278868902297242
+   },
+   {
+    "t": "/%6地産/香港”",
+    "h": 0.0645295639038086,
+    "x": 0.548480612014708,
+    "y": 0.18452375473239502,
+    "w": 0.20287447732592379
+   },
+   {
+    "t": "成交窯錄",
+    "h": 0.06343918228149414,
+    "x": 0.7394450209233373,
+    "y": 0.23916788968004699,
+    "w": 0.17171988108801461
+   },
+   {
+    "t": "/%6地産/九龍”",
+    "h": 0.06128094100952153,
+    "x": 0.6226880504172165,
+    "y": 0.19890543657241888,
+    "w": 0.21664775061228914
+   },
+   {
+    "t": "海天闆經心營造華麗之屋",
+    "h": 0.057272109985351594,
+    "x": 0.545271599936993,
+    "y": 0.15875577022750476,
+    "w": 0.1706456017872643
+   },
+   {
+    "t": "選修情辑：",
+    "h": 0.04398455810546875,
+    "x": 0.5588521172535971,
+    "y": 0.24947932282136476,
+    "w": 0.19612225729321675
+   },
+   {
+    "t": "MVO：有咁多好樓盤，邊個都搵到更好地方搬！",
+    "h": 0.01843885993957528,
+    "x": 0.5183014531877256,
+    "y": 0.0732582136494454,
+    "w": 0.40585244799417164
+   },
+   {
+    "t": "全盤在握，星島地產專冊。",
+    "h": 0.017674418449401763,
+    "x": 0.5207373367714283,
+    "y": 0.05232558174644297,
+    "w": 0.2235022893027654
+   },
+   {
+    "t": "4. Man: Hey！！ What are you doing？？",
+    "h": 0.017184375762939408,
+    "x": 0.4952495624673316,
+    "y": 0.43786919868439944,
+    "w": 0.3251986791217138
+   },
+   {
+    "t": "女子：上手個鬼妹仔搬咗囉喎！",
+    "h": 0.016174417972564692,
+    "x": 0.03225806422397532,
+    "y": 0.05232558167721413,
+    "w": 0.2672811114598834
+   },
+   {
+    "t": "男子：我係何生，佢係何太！",
+    "h": 0.01616279077529903,
+    "x": 0.03225806362076234,
+    "y": 0.07249999980830879,
+    "w": 0.23963133796812996
+   },
+   {
+    "t": "Sing Tao Property Guide, everyone can find",
+    "h": 0.015000000000000013,
+    "x": 0.5207373216046327,
+    "y": 0.11750000000432592,
+    "w": 0.39170508006262406
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly subverts a classic fairy tale to advertise property, creating a memorable and humorous ad."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "全盤在握 星島地產專冊",
+   "why_it_won": "Cleverly subverts a classic fairy tale to highlight the ease of finding a new home."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly subverts the Sleeping Beauty fairy tale to promote real estate, creating a humorous and memorable connection between finding a home and finding a princess."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Reimagines fairy tale with real estate twist, clever and culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "我搵「睡公主」",
+   "why_it_won": "Subverts fairy tale with real estate humor, clever visual pun wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative twist on fairy tale for real estate ad."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Looking for Sleeping Beauty?",
+   "why_it_won": "Clever use of humor to engage viewers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on classic fairy tale scenarios."
+  }
+ }
+}

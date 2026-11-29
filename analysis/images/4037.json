@@ -1,0 +1,190 @@
+{
+ "id": "4037",
+ "year": 2023,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Cheil HK",
+ "advertiser": "Penguin Random House ",
+ "title": "Pride and Prejudice",
+ "md5": "ff2216de2642aa9b0401e7372c04f874",
+ "px": 1075,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/A-3-0042_1__bPenguin%20Classics%20Timeless%20Stories%20-%20Pride%20and%20Prejudice%205MB.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:50:25",
+ "A": {
+  "px_w": 1075,
+  "px_h": 1520,
+  "aspect": 0.707,
+  "white_share": 0.713,
+  "dark_share": 0.033,
+  "saturation": 0.117,
+  "edge_density": 0.05,
+  "text_area": 0.162,
+  "h_seams": 18,
+  "v_seams": 12,
+  "dominant": "#CAC4C4"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 72,
+  "ocr_zh": 0,
+  "ocr_latin": 70,
+  "zh_share": 0.0,
+  "headline_h": 0.0649,
+  "median_h": 0.0324,
+  "type_ratio": 2.0,
+  "text_coverage": 0.039,
+  "ocr_text": "REACEの FEAL PRIDE AND PREJUDICE faeat ttariee dtand the teot y Krne. PENGUIN CLASSICS",
+  "blocks": [
+   {
+    "t": "y Krne.",
+    "h": 0.0649071426391602,
+    "x": 0.4101647966957811,
+    "y": 0.11362727404346828,
+    "w": 0.17979303815914516
+   },
+   {
+    "t": "PRIDE AND PREJUDICE",
+    "h": 0.050872093200683643,
+    "x": 0.49691991460351853,
+    "y": 0.3299418612242706,
+    "w": 0.01026694710554793
+   },
+   {
+    "t": "REACEの",
+    "h": 0.044186046600341866,
+    "x": 0.6874451390352013,
+    "y": 0.6104651161150094,
+    "w": 0.0793191675080942
+   },
+   {
+    "t": "faeat",
+    "h": 0.041441087722778325,
+    "x": 0.4433162053331464,
+    "y": 0.21474457355345222,
+    "w": 0.1400616334216429
+   },
+   {
+    "t": "dtand the teot",
+    "h": 0.03240865325927733,
+    "x": 0.36499046299380583,
+    "y": 0.1600792431272796,
+    "w": 0.2925895248477834
+   },
+   {
+    "t": "FEAL",
+    "h": 0.029727960586547808,
+    "x": 0.2324375051057216,
+    "y": 0.5936239413980021,
+    "w": 0.09045639469734851
+   },
+   {
+    "t": "ttariee",
+    "h": 0.02623255729675289,
+    "x": 0.4537987705801275,
+    "y": 0.19476744227809473,
+    "w": 0.12731005548587782
+   },
+   {
+    "t": "CLASSICS",
+    "h": 0.013911266326904204,
+    "x": 0.4495802583416972,
+    "y": 0.028654832114074047,
+    "w": 0.09467931852650951
+   },
+   {
+    "t": "PENGUIN",
+    "h": 0.010316545486450224,
+    "x": 0.4496044142819683,
+    "y": 0.044278034386343146,
+    "w": 0.09263020559955693
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually compelling illustration showing different generations united by classic literature, effectively conveying the message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Great stories stand the test of time.",
+   "why_it_won": "Cleverly visualizes the timeless appeal of classic literature across generations and styles."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually striking, it cleverly illustrates how classic stories resonate across generations and styles, making them timeless."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Timeless stories unite generations through layered visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Great stories stand the test of time.",
+   "why_it_won": "Timeless characters embrace across eras, visualizing enduring literary power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Timeless stories unite generations through shared reading."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of timeless stories through diverse characters."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Great stories stand the test of time.",
+   "why_it_won": "Creative representation of timeless literature."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of storytelling through diverse characters."
+  }
+ }
+}

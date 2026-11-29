@@ -1,0 +1,126 @@
+{
+ "id": "3253",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Adidas",
+ "title": "Ball-Del Piero",
+ "md5": "8e15b0ebb2fe7cf24b3a19e728aa99a4",
+ "px": 1243,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/006.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:52:23",
+ "A": {
+  "px_w": 1243,
+  "px_h": 1008,
+  "aspect": 1.233,
+  "white_share": 0.971,
+  "dark_share": 0.008,
+  "saturation": 0.048,
+  "edge_density": 0.013,
+  "text_area": 0.053,
+  "h_seams": 29,
+  "v_seams": 36,
+  "dominant": "#FAF7EF"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun combining a snake and a football to represent a curving shot."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "迪比亞路的射球",
+   "why_it_won": "Clever visual metaphor for a powerful, unpredictable shot in football, using a familiar object in an unexpected way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun combining a soccer ball and a snake to represent a powerful, unpredictable shot."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Transforms soccer ball into snake, visual pun on curve and unpredictability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "足球,未必是圓的。",
+   "why_it_won": "Visual pun redefines football with wit and minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative twist: soccer ball becomes a winding path, challenging assumptions."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "A snake made of soccer balls",
+   "why_it_won": "Clever visual pun on sports and nature."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a message."
+  }
+ }
+}

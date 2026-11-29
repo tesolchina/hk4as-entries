@@ -1,0 +1,134 @@
+{
+ "id": "3684",
+ "year": 2019,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Cheil Worldwide Hong Kong",
+ "advertiser": "Penguin Random House North Asia",
+ "title": "Monkey / Gatsby / Dracula / Alice",
+ "md5": "698bbc228ad29f4a16089d30b9ad1d86",
+ "px": 2121,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/A-13-0020_1__Monkey.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:37:30",
+ "A": {
+  "px_w": 2121,
+  "px_h": 3000,
+  "aspect": 0.707,
+  "white_share": 0.255,
+  "dark_share": 0.026,
+  "saturation": 0.421,
+  "edge_density": 0.103,
+  "text_area": 0.378,
+  "h_seams": 1,
+  "v_seams": 1,
+  "dominant": "#D6B782"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 5,
+  "ocr_zh": 0,
+  "ocr_latin": 5,
+  "zh_share": 0.0,
+  "headline_h": 0.0278,
+  "median_h": 0.0278,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "MoNky",
+  "blocks": [
+   {
+    "t": "MoNky",
+    "h": 0.02776356633504229,
+    "x": 0.45379876858604357,
+    "y": 0.46656976740585443,
+    "w": 0.10266940218451787
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually rich and dynamic, it perfectly captures the epic adventure of the book."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Lose yourself in a book",
+   "why_it_won": "Visually stunning and evocative, it perfectly captures the essence of the book and the joy of reading."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Dynamic, vibrant illustration captures the epic fantasy of \"Monkey\" with rich detail and compelling composition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Mythical fusion of East-West storytelling with explosive visual energy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Lose Yourself in a Book",
+   "why_it_won": "Mythic scale, vibrant energy, and cultural fusion captivate and inspire reading."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Vibrant mythic fusion draws eye, balances chaos with harmony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating visuals that inspire imagination and reading."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Lose Yourself in a Book",
+   "why_it_won": "Captivating visuals that inspire imagination and reading."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Vibrant colors and dynamic composition capture the essence of adventure."
+  }
+ }
+}

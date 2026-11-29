@@ -1,0 +1,155 @@
+{
+ "id": "469",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Watsons Water",
+ "title": "Ouch",
+ "md5": "57b478731d649c2bcaa294a68566537e",
+ "px": 1068,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/013b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:20:02",
+ "A": {
+  "px_w": 1068,
+  "px_h": 1488,
+  "aspect": 0.718,
+  "white_share": 0.76,
+  "dark_share": 0.014,
+  "saturation": 0.027,
+  "edge_density": 0.016,
+  "text_area": 0.057,
+  "h_seams": 50,
+  "v_seams": 28,
+  "dominant": "#DDDADA"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 83,
+  "ocr_zh": 0,
+  "ocr_latin": 78,
+  "zh_share": 0.0,
+  "headline_h": 0.0262,
+  "median_h": 0.0182,
+  "type_ratio": 1.44,
+  "text_coverage": 0.022,
+  "ocr_text": "Ouch！ Watson's Fare Diarilkys Wire Introducing the new super-hot water dispenser from Watson's.",
+  "blocks": [
+   {
+    "t": "Ouch！",
+    "h": 0.02623255825042725,
+    "x": 0.686234818455247,
+    "y": 0.6322674421908854,
+    "w": 0.11538461456723859
+   },
+   {
+    "t": "Introducing the new super-hot water dispenser from Watson's.",
+    "h": 0.022952640533447255,
+    "x": 0.05055281485079951,
+    "y": 0.019255501961934374,
+    "w": 0.7592043225811717
+   },
+   {
+    "t": "Watson's",
+    "h": 0.013455423831939761,
+    "x": 0.8298952644106777,
+    "y": 0.052138567412102876,
+    "w": 0.07300299323036807
+   },
+   {
+    "t": "Fare Diarilkys Wire",
+    "h": 0.007267441749572723,
+    "x": 0.8299595141268258,
+    "y": 0.04796511634623768,
+    "w": 0.07085020230009031
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses personification and humor to highlight the product's key benefit: super-hot water."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Ouch!",
+   "why_it_won": "Cleverly uses personification and irony to highlight the product's key benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The personification of the tea bag saying \"Ouch!\" humorously highlights the product's super-hot water."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Teabag screams 'Ouch!'—witty, visual pun on super-hot water."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Ouch!",
+   "why_it_won": "Personified tea bag screams 'Ouch!'—witty, visual, instantly communicates super-hot water."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Teabag screams 'Ouch!' from hot water—clever, funny, memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey product benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Introducing the new super-hot water dispenser",
+   "why_it_won": "Clever use of humor to convey product's feature."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of humor to convey product message."
+  }
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "id": "1471",
+ "year": 2004,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson-Bridge Advertising Co Ltd ",
+ "advertiser": "Shanghai Roche Pharmacy Co., Ltd ",
+ "title": "Head",
+ "md5": "708f4e7f2493d76f8982db474121c76d",
+ "px": 1768,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/079.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:35:20",
+ "A": {
+  "px_w": 1768,
+  "px_h": 1341,
+  "aspect": 1.318,
+  "white_share": 0.462,
+  "dark_share": 0.035,
+  "saturation": 0.112,
+  "edge_density": 0.07,
+  "text_area": 0.251,
+  "h_seams": 1,
+  "v_seams": 4,
+  "dominant": "#C5C0B9"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 56,
+  "ocr_zh": 31,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0415,
+  "median_h": 0.0329,
+  "type_ratio": 1.26,
+  "text_coverage": 0.021,
+  "ocr_text": "1:00-20:30 级兴中第580号 「屑头 搞定！ 头痛欲裂、快用散利痛。 汇刷， 2.80元 头屑头痒 -搞定？ 博科 鼻炎プ",
+  "blocks": [
+   {
+    "t": "博科",
+    "h": 0.041475275890179186,
+    "x": 0.7370486835935341,
+    "y": 0.11509878795549844,
+    "w": 0.05208238983154301
+   },
+   {
+    "t": "「屑头",
+    "h": 0.037526079092302544,
+    "x": 0.9212636779251411,
+    "y": 0.5269998644468185,
+    "w": 0.052684680938720696
+   },
+   {
+    "t": "级兴中第580号",
+    "h": 0.03727355418544964,
+    "x": 0.8392915446229661,
+    "y": 0.6049963983756961,
+    "w": 0.06853443145751947
+   },
+   {
+    "t": "鼻炎プ",
+    "h": 0.03724238992051898,
+    "x": 0.736036428564127,
+    "y": 0.08341521518094841,
+    "w": 0.05542579650878898
+   },
+   {
+    "t": "汇刷，",
+    "h": 0.03719587628004739,
+    "x": 0.7188729864656613,
+    "y": 0.26059451708557735,
+    "w": 0.05670840835571289
+   },
+   {
+    "t": "1:00-20:30",
+    "h": 0.032879049356505874,
+    "x": 0.8376218309731732,
+    "y": 0.6290908268320862,
+    "w": 0.07091635131835938
+   },
+   {
+    "t": "搞定！",
+    "h": 0.032757766643111585,
+    "x": 0.9272392334506624,
+    "y": 0.4976285514969083,
+    "w": 0.04052498626708978
+   },
+   {
+    "t": "2.80元",
+    "h": 0.032567049393867786,
+    "x": 0.7165697676067895,
+    "y": 0.22413793142269145,
+    "w": 0.06395348739624018
+   },
+   {
+    "t": "头屑头痒",
+    "h": 0.030945626915602098,
+    "x": 0.7121737313815613,
+    "y": 0.19142373845628746,
+    "w": 0.07274555969238283
+   },
+   {
+    "t": "-搞定？",
+    "h": 0.01781002638522422,
+    "x": 0.7499999997152308,
+    "y": 0.17216358864320214,
+    "w": 0.033430233001709
+   },
+   {
+    "t": "头痛欲裂、快用散利痛。",
+    "h": 0.015598806039009983,
+    "x": 0.3428848569540182,
+    "y": 0.12056804699932522,
+    "w": 0.09768394470214847
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses cracks in walls to represent headaches, creating a striking visual metaphor for pain relief."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "头痛欲裂,快用散利痛.",
+   "why_it_won": "Cleverly uses cracks in walls to symbolize headaches, creating a striking visual metaphor for pain relief."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of cracks in the wall forming cracks in a head effectively conveys severe headache, making the product's solution clear."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cracked head silhouette merges with wall cracks—visually arresting pain metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "头痛欲裂，快用散利痛。",
+   "why_it_won": "Cracked head silhouette merges with wall cracks—visually arresting pain metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cracked head silhouette merges with wall cracks, visually screaming pain."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of urban space to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Silhouettes of Identity in Urban Decay",
+   "why_it_won": "Clever use of visual pun to convey deeper meaning."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of cracks to depict human profiles."
+  }
+ }
+}

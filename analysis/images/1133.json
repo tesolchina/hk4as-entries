@@ -1,0 +1,148 @@
+{
+ "id": "1133",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Ikea ",
+ "title": "Show Flat",
+ "md5": "730477223aa61a340d67e05087f88977",
+ "px": 1024,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/055.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:11:39",
+ "A": {
+  "px_w": 1024,
+  "px_h": 1174,
+  "aspect": 0.872,
+  "white_share": 0.156,
+  "dark_share": 0.002,
+  "saturation": 0.149,
+  "edge_density": 0.027,
+  "text_area": 0.089,
+  "h_seams": 28,
+  "v_seams": 17,
+  "dominant": "#827675"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 14,
+  "ocr_zh": 9,
+  "ocr_latin": 4,
+  "zh_share": 0.692,
+  "headline_h": 0.084,
+  "median_h": 0.0179,
+  "type_ratio": 4.68,
+  "text_coverage": 0.037,
+  "ocr_text": "宜家有炒法！ IKEA 宜家錦俬",
+  "blocks": [
+   {
+    "t": "宜家有炒法！",
+    "h": 0.084028205871582,
+    "x": 0.548175739775501,
+    "y": 0.15348008337264119,
+    "w": 0.40531518918658616
+   },
+   {
+    "t": "宜家錦俬",
+    "h": 0.01794431304931643,
+    "x": 0.6966098240927348,
+    "y": 0.04916737837449214,
+    "w": 0.10011368497796014
+   },
+   {
+    "t": "IKEA",
+    "h": 0.014534883499145446,
+    "x": 0.7099999993785505,
+    "y": 0.07848837224216543,
+    "w": 0.07000000104991666
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses celebrity endorsement to create a relatable and aspirational image for IKEA products."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "宜家有妙法!",
+   "why_it_won": "Effectively uses a narrative sequence to suggest IKEA as a solution for home furnishing challenges."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a documentary style to show people interacting with IKEA products, creating a relatable and aspirational feel."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun ties IKEA to smart home solutions."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "宜家有妙法!",
+   "why_it_won": "Visual pun + relatable scenes make IKEA solutions feel clever and personal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Relatable scenes show IKEA solving real home problems with warmth."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging portrayal of everyday life with IKEA products."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "家有妙法！",
+   "why_it_won": "Effective portrayal of relatable home scenarios."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures relatable moments in a home setting."
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "3013",
+ "year": 2010,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group, HK",
+ "advertiser": "Shangri-la Hotels & Resorts",
+ "title": "Wolf",
+ "md5": "93bdfcfe3325d2903fe5d9784406e3b9",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/I-58-0591_1__Shangri-la%20-%20Wolf.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:09:49",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2217,
+  "aspect": 1.534,
+  "white_share": 0.0,
+  "dark_share": 0.077,
+  "saturation": 0.259,
+  "edge_density": 0.018,
+  "text_area": 0.052,
+  "h_seams": 14,
+  "v_seams": 26,
+  "dominant": "#7D8FA0"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 145,
+  "ocr_zh": 0,
+  "ocr_latin": 138,
+  "zh_share": 0.0,
+  "headline_h": 0.02,
+  "median_h": 0.0134,
+  "type_ratio": 1.5,
+  "text_coverage": 0.01,
+  "ocr_text": "THERE'S NO GREATER ACT OF HOSPITALITY THAN TO EMBRACE A STRANGER AS ONE'S OWN. SHANGRI-LA HOTELS and RESORTS IT'SIN OUR NATURE Dic yar war 5n otsane racartc ot Wn/ chongracom",
+  "blocks": [
+   {
+    "t": "SHANGRI-LA",
+    "h": 0.020044543487301114,
+    "x": 0.7616279073204288,
+    "y": 0.19153674831631173,
+    "w": 0.09883720846737132
+   },
+   {
+    "t": "A STRANGER",
+    "h": 0.013578917982343897,
+    "x": 0.783430233527341,
+    "y": 0.30066815144521297,
+    "w": 0.05959302116842835
+   },
+   {
+    "t": "IT'SIN OUR NATURE",
+    "h": 0.01353975670954688,
+    "x": 0.7645348845910959,
+    "y": 0.1334535618059055,
+    "w": 0.09738371905158538
+   },
+   {
+    "t": "THERE'S NO",
+    "h": 0.01352569882777277,
+    "x": 0.7848837212208865,
+    "y": 0.400811542069342,
+    "w": 0.055232557408949834
+   },
+   {
+    "t": "GREATER ACT OF",
+    "h": 0.013363028991534076,
+    "x": 0.7718023242576609,
+    "y": 0.3763919821760824,
+    "w": 0.07848837459788593
+   },
+   {
+    "t": "AS ONE'S OWN.",
+    "h": 0.013363028991534076,
+    "x": 0.7776162781265654,
+    "y": 0.27616926503334516,
+    "w": 0.07122093200683599
+   },
+   {
+    "t": "HOSPITALITY",
+    "h": 0.011360783744653769,
+    "x": 0.781976744113372,
+    "y": 0.3516681693703304,
+    "w": 0.0625
+   },
+   {
+    "t": "THAN TO EMBRACE",
+    "h": 0.011271415689810715,
+    "x": 0.7674418594531184,
+    "y": 0.32732191168992,
+    "w": 0.0901162809484145
+   },
+   {
+    "t": "HOTELS and RESORTS",
+    "h": 0.006821089332656238,
+    "x": 0.774709302566015,
+    "y": 0.17357980155206743,
+    "w": 0.07412790635052846
+   },
+   {
+    "t": "Dic yar war 5n otsane racartc ot Wn/ chongracom",
+    "h": 0.004599942722440908,
+    "x": 0.7340116303391652,
+    "y": 0.044543429768133636,
+    "w": 0.1555232508042279
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a striking visual metaphor of a woman sleeping peacefully with wolves to convey exceptional hospitality."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THERE'S NO GREATER ACT OF HOSPITALITY THAN TO EMBRACE A STRANGER AS ONE'S OWN.",
+   "why_it_won": "Visually striking and memorable, effectively conveying the brand's hospitality message through a bold metaphor."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The image powerfully conveys hospitality by showing a person embraced by wolves, a strong visual metaphor for welcoming strangers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional personification of hospitality through human-wolf harmony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "It's in our nature",
+   "why_it_won": "Visually arresting metaphor for hospitality; emotional, surreal, and brand-aligned."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Embraces strangers as family, mirroring brand’s hospitality ethos beautifully."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emphasizes connection and hospitality through powerful imagery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "There's no greater act of hospitality",
+   "why_it_won": "Strong emotional connection with nature and hospitality theme."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of connection with nature."
+  }
+ }
+}

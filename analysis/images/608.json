@@ -1,0 +1,197 @@
+{
+ "id": "608",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Gallery 13",
+ "title": "Teddy Bear",
+ "md5": "43ef105a77e654b506b006f4ad84a542",
+ "px": 984,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/028.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:32:18",
+ "A": {
+  "px_w": 984,
+  "px_h": 1548,
+  "aspect": 0.636,
+  "white_share": 0.135,
+  "dark_share": 0.711,
+  "saturation": 0.143,
+  "edge_density": 0.08,
+  "text_area": 0.373,
+  "h_seams": 7,
+  "v_seams": 3,
+  "dominant": "#3B3A37"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 333,
+  "ocr_zh": 0,
+  "ocr_latin": 317,
+  "zh_share": 0.0,
+  "headline_h": 0.0344,
+  "median_h": 0.0089,
+  "type_ratio": 3.88,
+  "text_coverage": 0.058,
+  "ocr_text": "halleryB Come artists are slarving for a reason. IF YOU BELIEVE THAT THE CREATION OF ART SHOULD STILL INVOLVE THINGS LIKE SKILL AND TALENT， THEN WE ENCOURAGE YOU TO ATTEND THE GALLERY I3 AUCTION, OUR COLLECTION REPRESENTS SOME OF THE FINEST CONTEMPORARY ART FROM CHINA AND MONGOLIA. LOCATION: THE LOWER BLOCK OF THE CITY HALL EXHIBITION HALL, PREVIEWI NOVEMBER 23RD & 24TH. AUCTION: NOVEMBER 2STM.",
+  "blocks": [
+   {
+    "t": "Come artists are slarving for a reason.",
+    "h": 0.03440145874023437,
+    "x": 0.1824292956046479,
+    "y": 0.4134033776257977,
+    "w": 0.6260027135693053
+   },
+   {
+    "t": "halleryB",
+    "h": 0.024285539627075248,
+    "x": 0.16426514970721162,
+    "y": 0.8658767773052071,
+    "w": 0.18072704099259285
+   },
+   {
+    "t": "STILL INVOLVE THINGS LIKE SKILL AND TALENT，",
+    "h": 0.011514374732971122,
+    "x": 0.10950785059182991,
+    "y": 0.30469654694598447,
+    "w": 0.44082080193285667
+   },
+   {
+    "t": "CITY HALL EXHIBITION HALL, PREVIEWI NOVEMBER",
+    "h": 0.010174418449401812,
+    "x": 0.11187214236795838,
+    "y": 0.14098837217382743,
+    "w": 0.4383561716139691
+   },
+   {
+    "t": "IF YOU BELIEVE THAT THE CREATION OF ART SHOULD",
+    "h": 0.009000000000000008,
+    "x": 0.1095890357220616,
+    "y": 0.33849999999119373,
+    "w": 0.44063927992334906
+   },
+   {
+    "t": "THEN WE ENCOURAGE YOU TO ATTEND THE GALLERY",
+    "h": 0.008744185924529968,
+    "x": 0.10958903572265619,
+    "y": 0.2732558140223187,
+    "w": 0.44063927992334906
+   },
+   {
+    "t": "23RD & 24TH. AUCTION: NOVEMBER 2STM.",
+    "h": 0.00873255825042718,
+    "x": 0.1118721486338053,
+    "y": 0.10899999982549868,
+    "w": 0.36301369337165884
+   },
+   {
+    "t": "MONGOLIA. LOCATION: THE LOWER BLOCK OF THE",
+    "h": 0.008720930099487378,
+    "x": 0.10958903572018833,
+    "y": 0.17441860472004245,
+    "w": 0.44063927992334917
+   },
+   {
+    "t": "I3 AUCTION, OUR COLLECTION REPRESENTS SOME OF",
+    "h": 0.008720930099487267,
+    "x": 0.1118721423881608,
+    "y": 0.23982558146417932,
+    "w": 0.4383561716139691
+   },
+   {
+    "t": "THE FINEST CONTEMPORARY ART FROM CHINA AND",
+    "h": 0.008720930099487267,
+    "x": 0.1095890357220616,
+    "y": 0.20639534890602773,
+    "w": 0.44063927992334906
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the teddy bear on a stake with barbed wire effectively conveys the ironic tone."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Some artists are starving for a reason.",
+   "why_it_won": "Clever visual metaphor and headline create an impactful, ironic statement about art and talent."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The image of a teddy bear wrapped in barbed wire with an axe creates a strong, ironic visual that supports the headline."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Sharp visual pun critiques art world with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Some artists are starving for a reason.",
+   "why_it_won": "Sharp visual pun + ironic headline critiques art world with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual pun on art starvation with teddy bear and barbed wire."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of imagery to convey a deeper message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Some artists are starving for a reason.",
+   "why_it_won": "Strong visual metaphor highlighting the plight of artists."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provocative commentary on the art world."
+  }
+ }
+}

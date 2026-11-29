@@ -1,0 +1,148 @@
+{
+ "id": "536",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Epilady (Far East) International ",
+ "title": "Armpit",
+ "md5": "5c7813c8afbd395b2873268c737823c5",
+ "px": 1218,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/084a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:26:25",
+ "A": {
+  "px_w": 1218,
+  "px_h": 1500,
+  "aspect": 0.812,
+  "white_share": 0.898,
+  "dark_share": 0.089,
+  "saturation": 0.025,
+  "edge_density": 0.018,
+  "text_area": 0.055,
+  "h_seams": 42,
+  "v_seams": 26,
+  "dominant": "#E4E4E3"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 34,
+  "ocr_zh": 26,
+  "ocr_latin": 7,
+  "zh_share": 0.788,
+  "headline_h": 0.6542,
+  "median_h": 0.0131,
+  "type_ratio": 49.89,
+  "text_coverage": 0.393,
+  "ocr_text": "女 好消息：最新 Epilady特效脫毛器現已在變 永安及各大百貨藥房有售",
+  "blocks": [
+   {
+    "t": "女",
+    "h": 0.6541666870117188,
+    "x": 0.17435897335007267,
+    "y": 0.16666665831127025,
+    "w": 0.5897435907072621
+   },
+   {
+    "t": "好消息：最新 Epilady特效脫毛器現已在變",
+    "h": 0.013113373756408753,
+    "x": 0.20386942928940865,
+    "y": 0.010669893848612055,
+    "w": 0.3328865314352102
+   },
+   {
+    "t": "永安及各大百貨藥房有售",
+    "h": 0.011787789344787636,
+    "x": 0.5705634330984524,
+    "y": 0.013001515439938438,
+    "w": 0.20772674635713317
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the Chinese character for 'woman' to illustrate unwanted hair, creating a memorable and impactful ad."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun on the Chinese character for 'woman' to advertise hair removal, highly clear and impactful."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of hair growing from the character for \"woman\" effectively communicates the product's purpose with wit and simplicity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on female character with hair removal"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun on '女' with hair roots, smart minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on female character with hair removal."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of typography to convey a powerful message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Transforming Beauty Standards",
+   "why_it_won": "Clever use of typography to challenge perceptions."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of typography to convey a deeper message."
+  }
+ }
+}

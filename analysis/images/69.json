@@ -1,0 +1,211 @@
+{
+ "id": "69",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "British American Tobacco (H.K.) Ltd ",
+ "title": "World Cup Final",
+ "md5": "8ab05bf3cda81abdd9da5810842f3abc",
+ "px": 522,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/065a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:56:23",
+ "A": {
+  "px_w": 522,
+  "px_h": 1476,
+  "aspect": 0.354,
+  "white_share": 0.866,
+  "dark_share": 0.041,
+  "saturation": 0.008,
+  "edge_density": 0.073,
+  "text_area": 0.231,
+  "h_seams": 21,
+  "v_seams": 10,
+  "dominant": "#E5E5E6"
+ },
+ "B": {
+  "ocr_blocks": 31,
+  "ocr_chars": 386,
+  "ocr_zh": 0,
+  "ocr_latin": 375,
+  "zh_share": 0.0,
+  "headline_h": 0.0244,
+  "median_h": 0.0191,
+  "type_ratio": 1.28,
+  "text_coverage": 0.219,
+  "ocr_text": "SILVE R Advertiser BRITISH AMERICAN TOBACCO （H.K.） LTD Product/ Service VICEROY Entry Title WORLD CUP FINAL Agency OGILVY & MATHER （HK） PTELTD Creative Director GRAHAM WOODALL Writer GRAHAM WOODALL/ EDWARD CHEUNG/ ANTHONY CHAN Art Director BENNY CHUNG Client Sereice CHARLES ANDERSON Agency Producer CLEMENT SHAW Production House MOVIOLA PRODUCTIONS LTD Director DAVID TSUI Cameraman RICHARD WONG Editor ADRIAN BRADY - TOUCHES LTD Music SCHTUNG MUSIC",
+  "blocks": [
+   {
+    "t": "VICEROY",
+    "h": 0.024443709373474065,
+    "x": 0.39701346366733087,
+    "y": 0.6258595412914127,
+    "w": 0.2059730702200852
+   },
+   {
+    "t": "Cameraman",
+    "h": 0.023397204399108862,
+    "x": 0.37065870570043186,
+    "y": 0.14019093305397123,
+    "w": 0.24228913905256894
+   },
+   {
+    "t": "GRAHAM WOODALL",
+    "h": 0.02239415550231927,
+    "x": 0.2739605233986271,
+    "y": 0.48632590935810593,
+    "w": 0.4520553761282884
+   },
+   {
+    "t": "OGILVY & MATHER （HK） PTELTD",
+    "h": 0.022276325225830007,
+    "x": 0.14299510420824352,
+    "y": 0.5324090012097622,
+    "w": 0.713966024797515
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.021609823226928726,
+    "x": 0.3357537189062189,
+    "y": 0.28134625119433165,
+    "w": 0.3202958403334106
+   },
+   {
+    "t": "GRAHAM WOODALL/",
+    "h": 0.021353137969970626,
+    "x": 0.26591313360510627,
+    "y": 0.4401599314798951,
+    "w": 0.4640906813454494
+   },
+   {
+    "t": "Product/ Service",
+    "h": 0.02115488815307609,
+    "x": 0.34814527624552777,
+    "y": 0.6449458117608717,
+    "w": 0.299611086225779
+   },
+   {
+    "t": "Client Sereice",
+    "h": 0.02105480003356941,
+    "x": 0.3637195182625633,
+    "y": 0.3285001508145824,
+    "w": 0.26414498366878536
+   },
+   {
+    "t": "BENNY CHUNG",
+    "h": 0.020857583999633778,
+    "x": 0.32710937203867135,
+    "y": 0.3568864548609222,
+    "w": 0.33351848623846886
+   },
+   {
+    "t": "MOVIOLA PRODUCTIONS LTD",
+    "h": 0.020545175552368122,
+    "x": 0.16773681101425747,
+    "y": 0.21684104988600483,
+    "w": 0.6481853420451535
+   },
+   {
+    "t": "RICHARD WONG",
+    "h": 0.02045669841766351,
+    "x": 0.3068194967212276,
+    "y": 0.12360168909183689,
+    "w": 0.36992403881698005
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.020348836898803624,
+    "x": 0.3934426278689089,
+    "y": 0.5973837211066786,
+    "w": 0.21311474385234602
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The award entry board is clear and well-organized, presenting all necessary information concisely."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "The board clearly presents award information with a clean, minimalist design, focusing on the achievement itself."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The entry board is clear and well-organized, providing all necessary information concisely."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean layout, iconic award coin, professional credit hierarchy"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "Minimalist trophy design with clean typography and strong hierarchy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean layout, clear hierarchy, professional presentation."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative execution for a high-profile event."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "World Cup Final",
+   "why_it_won": "Strong visual impact and effective branding."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Recognized for its impactful visual representation."
+  }
+ }
+}

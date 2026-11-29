@@ -1,0 +1,155 @@
+{
+ "id": "3030",
+ "year": 2010,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Greenpeace",
+ "title": "Flood",
+ "md5": "2a88955b5e12f1b042995247a81636c4",
+ "px": 800,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/A-10-0679_1__Greenpeace%20Flood_print.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:10:51",
+ "A": {
+  "px_w": 800,
+  "px_h": 637,
+  "aspect": 1.256,
+  "white_share": 0.636,
+  "dark_share": 0.059,
+  "saturation": 0.016,
+  "edge_density": 0.242,
+  "text_area": 0.511,
+  "h_seams": 8,
+  "v_seams": 0,
+  "dominant": "#C6C6C5"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 99,
+  "ocr_zh": 41,
+  "ocr_latin": 38,
+  "zh_share": 0.519,
+  "headline_h": 0.1147,
+  "median_h": 0.0227,
+  "type_ratio": 5.06,
+  "text_coverage": 0.066,
+  "ocr_text": "GREENPEACE http:/cart ceday.greenpeace.org.cn/ 一路駕敢，何時一路維毀•每天，私家車排放二氧化碳高達2992噸，加劇氣候暖化，引致水承成災•9.22支持無車日",
+  "blocks": [
+   {
+    "t": "一路駕敢，何時一路維毀•每天，私家車排放二氧化碳高達2992噸，加劇氣候暖化，引致水承成災•9.22支持無車日",
+    "h": 0.11471582058087071,
+    "x": 0.4546634193463293,
+    "y": 0.21052020439165087,
+    "w": 0.5208189086914063
+   },
+   {
+    "t": "GREENPEACE",
+    "h": 0.029522613065326664,
+    "x": 0.8241279056295344,
+    "y": 0.9139447239896846,
+    "w": 0.14970930480957034
+   },
+   {
+    "t": "http:/cart",
+    "h": 0.01581284388824933,
+    "x": 0.8251968148929397,
+    "y": 0.8966882837971732,
+    "w": 0.04288073348999022
+   },
+   {
+    "t": "ceday.greenpeace.org.cn/",
+    "h": 0.015075376884422065,
+    "x": 0.8677325584342352,
+    "y": 0.8957286429772799,
+    "w": 0.10610465240478517
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses tire tracks to illustrate environmental destruction caused by cars, urging support for car-free day."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "一路駕駛,同時一路摧毀。",
+   "why_it_won": "Cleverly uses tire tracks filled with environmental destruction to visualize the impact of driving, urging support for car-free day."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses tire tracks to illustrate the destructive impact of cars on the environment, making a strong visual statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on tire tracks as pollution waves, urgent eco-message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on tire tracks as pollution waves; urgent eco-message with strong graphic impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun shows pollution as tire tracks, urging eco-action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of environmental themes."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Protect Our Planet with Every Step",
+   "why_it_won": "Creative use of imagery to convey environmental message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of patterns to convey a message."
+  }
+ }
+}

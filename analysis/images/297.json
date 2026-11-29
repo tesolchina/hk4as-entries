@@ -1,0 +1,197 @@
+{
+ "id": "297",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "HK Friends Of Orphans In Romania",
+ "title": "6 Years Old/Shoes/Soup",
+ "md5": "86224e1de05739bde3f90be70da225b3",
+ "px": 573,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/120.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:10:08",
+ "A": {
+  "px_w": 573,
+  "px_h": 805,
+  "aspect": 0.712,
+  "white_share": 0.493,
+  "dark_share": 0.063,
+  "saturation": 0.068,
+  "edge_density": 0.099,
+  "text_area": 0.351,
+  "h_seams": 9,
+  "v_seams": 3,
+  "dominant": "#9FA2A0"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 329,
+  "ocr_zh": 0,
+  "ocr_latin": 300,
+  "zh_share": 0.0,
+  "headline_h": 0.0375,
+  "median_h": 0.0176,
+  "type_ratio": 2.13,
+  "text_coverage": 0.104,
+  "ocr_text": "This Romanian child looks just like any Fed on bread a gay, Inis Remanian orpn are thousands of other Chiidren like him. Wiitnout tne necessary funds,we canT give Inem tne care tney desperateiy need Please send a donation to： Hong Kong Friends ● ol Orphans in Romania, GPO Box 753, Central Post Office, Hong Kong. Or phone： （852） 537 9123. Nith your heip, ne can be a heaithier and napprer 12 year oid",
+  "blocks": [
+   {
+    "t": "This Romanian child looks just like any",
+    "h": 0.03747272300720217,
+    "x": 0.065092805202442,
+    "y": 0.20772895823101778,
+    "w": 0.8658036649896858
+   },
+   {
+    "t": "● ol Orphans in Romania, GPO Box 753, Central Post",
+    "h": 0.02131334877014157,
+    "x": 0.2937747192666144,
+    "y": 0.11186652053529045,
+    "w": 0.6369349447528967
+   },
+   {
+    "t": "Inem tne care tney desperateiy need Please send a donation to：",
+    "h": 0.020079703330993626,
+    "x": 0.06521408336774998,
+    "y": 0.13084775224293155,
+    "w": 0.7226583073648174
+   },
+   {
+    "t": "Office, Hong Kong.",
+    "h": 0.019116278648376395,
+    "x": 0.06734694135220592,
+    "y": 0.0973837217874216,
+    "w": 0.21428571122415951
+   },
+   {
+    "t": "Hong Kong Friends",
+    "h": 0.017627906799316362,
+    "x": 0.06734694019447693,
+    "y": 0.11337209316560426,
+    "w": 0.2142857112241595
+   },
+   {
+    "t": "Or phone： （852） 537 9123.",
+    "h": 0.01761627864837645,
+    "x": 0.3244897956406957,
+    "y": 0.09738372106915627,
+    "w": 0.31836734728866745
+   },
+   {
+    "t": "Nith your heip, ne can be a heaithier and napprer 12 year oid",
+    "h": 0.017523256301879786,
+    "x": 0.3326530597322405,
+    "y": 0.07549999952435171,
+    "w": 0.5959183767940222
+   },
+   {
+    "t": "Fed on bread",
+    "h": 0.0171102638244629,
+    "x": 0.7752467681826851,
+    "y": 0.18219311591747545,
+    "w": 0.153602610813098
+   },
+   {
+    "t": "are thousands of other Chiidren like him. Wiitnout tne necessary funds,we canT give",
+    "h": 0.016197674274444518,
+    "x": 0.0673469410593003,
+    "y": 0.1495000000283755,
+    "w": 0.8612244852473226
+   },
+   {
+    "t": "a gay, Inis Remanian orpn",
+    "h": 0.01323255825042724,
+    "x": 0.2877551042835064,
+    "y": 0.16699999989831615,
+    "w": 0.259183669358157
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual and copy contrast highlights the severe impact of malnutrition, urging immediate action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "This Romanian child looks just like any normal 6 year old. Sadly, he's 12.",
+   "why_it_won": "The stark contrast between the child's appearance and age creates a powerful, urgent call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The stark contrast between the child's appearance and age, combined with the direct gaze, creates a powerful and urgent appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking contrast between child’s smile and malnourishment drives donation urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "This Romanian child looks just like any normal 6 year old. Sadly, he's 12.",
+   "why_it_won": "Powerful contrast between child’s smile and malnourishment, compelling call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking contrast between child's appearance and age evokes empathy and action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message about child welfare and awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "This Romanian child looks just like any normal 6 year old.",
+   "why_it_won": "Powerful contrast between appearance and reality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the plight of underprivileged children."
+  }
+ }
+}

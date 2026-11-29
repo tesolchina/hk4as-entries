@@ -1,0 +1,211 @@
+{
+ "id": "1421",
+ "year": 2003,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "nowTV",
+ "title": "Butterfly",
+ "md5": "391300e9198ccd5812fbc37fab910136",
+ "px": 807,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/091.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:30:56",
+ "A": {
+  "px_w": 807,
+  "px_h": 1186,
+  "aspect": 0.68,
+  "white_share": 0.108,
+  "dark_share": 0.025,
+  "saturation": 0.174,
+  "edge_density": 0.056,
+  "text_area": 0.172,
+  "h_seams": 29,
+  "v_seams": 1,
+  "dominant": "#7D8784"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 107,
+  "ocr_zh": 61,
+  "ocr_latin": 41,
+  "zh_share": 0.598,
+  "headline_h": 0.0685,
+  "median_h": 0.0277,
+  "type_ratio": 2.48,
+  "text_coverage": 0.113,
+  "ocr_text": "看來平平無奇？ 按此便有新發現▶ 其實蘊藏自然奥秘 PIRnBT Discovery動物星球頻道 奇妙動物世界 讓你大開眼界 網上行◆ matvgator™ now BROADBAND TV noW寬頻電視 網上行寬頻客戶免費享有 ▶立即試睇",
+  "blocks": [
+   {
+    "t": "now",
+    "h": 0.0685,
+    "x": 0.10256410791861341,
+    "y": 0.061000001176776175,
+    "w": 0.25427349314970127
+   },
+   {
+    "t": "看來平平無奇？",
+    "h": 0.05025909042358401,
+    "x": 0.13661487290232824,
+    "y": 0.8891146411395039,
+    "w": 0.32506085564108456
+   },
+   {
+    "t": "Discovery動物星球頻道",
+    "h": 0.0344646682739258,
+    "x": 0.5060152428365435,
+    "y": 0.29784292883588337,
+    "w": 0.40474171357996325
+   },
+   {
+    "t": "其實蘊藏自然奥秘",
+    "h": 0.033499999999999974,
+    "x": 0.1175213656239733,
+    "y": 0.4985000007636309,
+    "w": 0.3696581223431756
+   },
+   {
+    "t": "奇妙動物世界",
+    "h": 0.03107593154907229,
+    "x": 0.46146147483466643,
+    "y": 0.27007249936512534,
+    "w": 0.23519670823041133
+   },
+   {
+    "t": "讓你大開眼界",
+    "h": 0.0306511631011962,
+    "x": 0.7329059855315011,
+    "y": 0.2703488371561096,
+    "w": 0.2350427290972542
+   },
+   {
+    "t": "noW寬頻電視",
+    "h": 0.027709302902221733,
+    "x": 0.5534188059879325,
+    "y": 0.10029069742985208,
+    "w": 0.26923076405244706
+   },
+   {
+    "t": "網上行寬頻客戶免費享有",
+    "h": 0.02761627960205082,
+    "x": 0.47222223132184693,
+    "y": 0.06395348811314305,
+    "w": 0.42948716107536766
+   },
+   {
+    "t": "PIRnBT",
+    "h": 0.02596174049377442,
+    "x": 0.2516556816836874,
+    "y": 0.2757503647229762,
+    "w": 0.09899730682373042
+   },
+   {
+    "t": "BROADBAND TV",
+    "h": 0.021459815025329565,
+    "x": 0.2370452168496527,
+    "y": 0.03287474422501924,
+    "w": 0.17761896918801703
+   },
+   {
+    "t": "按此便有新發現▶",
+    "h": 0.020499999999999963,
+    "x": 0.188034190976109,
+    "y": 0.8735000001449016,
+    "w": 0.22649572035845586
+   },
+   {
+    "t": "matvgator™",
+    "h": 0.020475368499755953,
+    "x": 0.16858052211791605,
+    "y": 0.16502509982285285,
+    "w": 0.15239015467026654
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of sequential imagery to reveal hidden details, promoting Discovery Channel's content."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "看來平平無奇?",
+   "why_it_won": "Effectively uses a visual reveal to highlight the depth of content offered by the service."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a visual trick to reveal a butterfly, symbolizing hidden wonders, effectively promoting Discovery Channel's content."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun reveals hidden nature, driving curiosity and channel adoption."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "看來平平無奇？按此便有新發現",
+   "why_it_won": "Visual pun reveals hidden nature; elegant, layered storytelling drives curiosity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Reveals hidden nature wonders through clever visual twist."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging visuals that capture attention and convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "看來平平無奇？",
+   "why_it_won": "Engaging visuals with a clear message about discovery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captivating visuals that draw attention to nature."
+  }
+ }
+}

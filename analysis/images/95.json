@@ -1,0 +1,211 @@
+{
+ "id": "95",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "The Ball Partnership",
+ "advertiser": "Man On Toshiba",
+ "title": "Ice-Maker, Hunch Back, Microwave",
+ "md5": "988ddf27f135324c7272a139b373bbdf",
+ "px": 498,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/071a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:58:46",
+ "A": {
+  "px_w": 498,
+  "px_h": 1368,
+  "aspect": 0.364,
+  "white_share": 0.853,
+  "dark_share": 0.045,
+  "saturation": 0.01,
+  "edge_density": 0.075,
+  "text_area": 0.232,
+  "h_seams": 19,
+  "v_seams": 11,
+  "dominant": "#E3E3E3"
+ },
+ "B": {
+  "ocr_blocks": 33,
+  "ocr_chars": 385,
+  "ocr_zh": 0,
+  "ocr_latin": 365,
+  "zh_share": 0.0,
+  "headline_h": 0.0738,
+  "median_h": 0.0203,
+  "type_ratio": 3.62,
+  "text_coverage": 0.262,
+  "ocr_text": "SILVER HONG 4A S GHVA 20 311149 Advertiser MAN ON TOSHIBA LTD. Product/ Sereice TOSHIBA HOME APPLIANCES Entry Title ICE-MAKER/HUNCH BACK/MICROWAVE Agency THE BALL PARTNERSHIP Creative Director MIKE CHU/TITANIA YUEN Writer TITANIA YUEN/PAMELA CHAN Art Director BRYAN WONG/ALEX NG/ SANDY CHOI Client Service BENNETT CHIU Agency Producer CANDY TSE/ANGELA LEE Production House MOVIOLA LTD. Director DAVID TSUI Cameraman RICHARD WONG Editor TOUCHES LTD",
+  "blocks": [
+   {
+    "t": "GHVA",
+    "h": 0.07375379180908204,
+    "x": 0.21823308645933776,
+    "y": 0.7323431196063912,
+    "w": 0.1881242269998068
+   },
+   {
+    "t": "311149",
+    "h": 0.0657729110717774,
+    "x": 0.4235448779221419,
+    "y": 0.720034285056126,
+    "w": 0.2695147545783074
+   },
+   {
+    "t": "HONG",
+    "h": 0.054548862457275415,
+    "x": 0.26857114897579265,
+    "y": 0.8604177039962411,
+    "w": 0.1898313459459242
+   },
+   {
+    "t": "4A S",
+    "h": 0.05076239585876463,
+    "x": 0.6285652921079227,
+    "y": 0.8182591056612833,
+    "w": 0.07941004732152923
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.022779099464416364,
+    "x": 0.37414116807090303,
+    "y": 0.5750930089059278,
+    "w": 0.21984515347323574
+   },
+   {
+    "t": "Product/ Sereice",
+    "h": 0.02228379154205329,
+    "x": 0.3265665220017484,
+    "y": 0.6262127558917878,
+    "w": 0.3110103816776485
+   },
+   {
+    "t": "MOVIOLA LTD.",
+    "h": 0.021838872909545892,
+    "x": 0.31417734487491616,
+    "y": 0.1844626034386201,
+    "w": 0.3478862636691921
+   },
+   {
+    "t": "Production House",
+    "h": 0.02180232620239264,
+    "x": 0.3067729016678459,
+    "y": 0.20494186017192095,
+    "w": 0.35458168616661656
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.020593023300170876,
+    "x": 0.31474103207686727,
+    "y": 0.47649999994574255,
+    "w": 0.3426294850779104
+   },
+   {
+    "t": "ICE-MAKER/HUNCH BACK/MICROWAVE",
+    "h": 0.020534883499145562,
+    "x": 0.03187250203325611,
+    "y": 0.5565000000738551,
+    "w": 0.9003984220735319
+   },
+   {
+    "t": "CANDY TSE/ANGELA LEE",
+    "h": 0.02053488349914545,
+    "x": 0.20318725516044087,
+    "y": 0.2354651164524877,
+    "w": 0.5657370431082589
+   },
+   {
+    "t": "MAN ON TOSHIBA LTD.",
+    "h": 0.02052325534820565,
+    "x": 0.21513943530265228,
+    "y": 0.6569767443506301,
+    "w": 0.5418326828505966
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The award itself is the subject, clearly indicating recognition for creative excellence in advertising."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "This is an award entry board, not an advertisement. It clearly presents award details."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "This entry board is a clear and concise presentation of the award details, making it easy to read and understand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean layout, strong branding, award recognition"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "Clever visual pun: coin as award, product as spiral ice"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on award coin and appliance design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to highlight product features."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Ice-Maker/Hunch Back/Microwave",
+   "why_it_won": "Clever use of humor and visual pun."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey the message."
+  }
+ }
+}

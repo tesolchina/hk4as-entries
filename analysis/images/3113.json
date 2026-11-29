@@ -1,0 +1,141 @@
+{
+ "id": "3113",
+ "year": 2013,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "1905 (Beijing) Network Technology Co., Ltd. ",
+ "title": "Online Cinema",
+ "md5": "cb82db11e7e794b169ead79a11d5b415",
+ "px": 2371,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2013/C-52-0408_1__M905%20com%20Online%20movie%20channel_Online%20Cinema-B22_B24.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:20:05",
+ "A": {
+  "px_w": 2371,
+  "px_h": 2000,
+  "aspect": 1.185,
+  "white_share": 0.278,
+  "dark_share": 0.384,
+  "saturation": 0.545,
+  "edge_density": 0.057,
+  "text_area": 0.185,
+  "h_seams": 16,
+  "v_seams": 4,
+  "dominant": "#764B53"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 21,
+  "ocr_zh": 0,
+  "ocr_latin": 16,
+  "zh_share": 0.0,
+  "headline_h": 0.0586,
+  "median_h": 0.038,
+  "type_ratio": 1.54,
+  "text_coverage": 0.016,
+  "ocr_text": "M1905.com ONLINE CINEMA",
+  "blocks": [
+   {
+    "t": "M1905.com",
+    "h": 0.058557786941528356,
+    "x": 0.6973498356192238,
+    "y": 0.11690123497826266,
+    "w": 0.21727079806400185
+   },
+   {
+    "t": "ONLINE CINEMA",
+    "h": 0.01750000000000007,
+    "x": 0.6991279098702151,
+    "y": 0.10150000007790738,
+    "w": 0.21220929305026748
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly visualizes the comfort of home cinema by filling a theater with diverse household seating, promoting M1905.com."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly visualizes the comfort of home viewing by filling a cinema with diverse household seating."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of diverse chairs in a cinema effectively conveys the idea of online cinema's comfort and variety."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Chairs as cinema seats mock traditional moviegoing experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "M1905.com ONLINE CINEMA",
+   "why_it_won": "Visually arresting chaos of chairs critiques cinema seating, cleverly promoting online comfort."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Chairs as audience in cinema, clever visual pun on moviegoing."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative representation of an audience using chairs."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "A Seat for Every Movie Lover",
+   "why_it_won": "Creative representation of cinema experience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of an empty cinema with chairs."
+  }
+ }
+}

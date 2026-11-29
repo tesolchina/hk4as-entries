@@ -1,0 +1,169 @@
+{
+ "id": "889",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Bridge/J. Walter Thompson Shanghai ",
+ "advertiser": "Nike ",
+ "title": "Ping Pong",
+ "md5": "558e54c4808266dade7d3b8adadea2c8",
+ "px": 1206,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/072.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:49:12",
+ "A": {
+  "px_w": 1206,
+  "px_h": 1747,
+  "aspect": 0.69,
+  "white_share": 0.365,
+  "dark_share": 0.254,
+  "saturation": 0.251,
+  "edge_density": 0.051,
+  "text_area": 0.18,
+  "h_seams": 11,
+  "v_seams": 4,
+  "dominant": "#7D8A93"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 111,
+  "ocr_zh": 0,
+  "ocr_latin": 99,
+  "zh_share": 0.0,
+  "headline_h": 0.0161,
+  "median_h": 0.0152,
+  "type_ratio": 1.06,
+  "text_coverage": 0.02,
+  "ocr_text": "2. 3 4. Ping Pong Is not the only game Chinese play with great Sklll. 5. We also play basketball with the same proficiency. 6. A Di Jiang.",
+  "blocks": [
+   {
+    "t": "4. Ping Pong Is not the only game Chinese play",
+    "h": 0.016139534473419204,
+    "x": 0.5073684276624716,
+    "y": 0.3793604652434517,
+    "w": 0.4336841970250226
+   },
+   {
+    "t": "5. We also play basketball with the same proficiency. 6.",
+    "h": 0.016139534473419204,
+    "x": 0.006315794488301663,
+    "y": 0.042000000291609885,
+    "w": 0.5221052529155344
+   },
+   {
+    "t": "A Di Jiang.",
+    "h": 0.015778442382812452,
+    "x": 0.028871760653852947,
+    "y": 0.0192540400099106,
+    "w": 0.10439848968948143
+   },
+   {
+    "t": "with great Sklll.",
+    "h": 0.014639534950256383,
+    "x": 0.5263157905375888,
+    "y": 0.35599999983468456,
+    "w": 0.1368421029353487
+   },
+   {
+    "t": "2.",
+    "h": 0.014534883499145446,
+    "x": 0.5031578947569545,
+    "y": 0.719476744478625,
+    "w": 0.021052631433459257
+   },
+   {
+    "t": "3",
+    "h": 0.014534883499145446,
+    "x": 0.006315789303440205,
+    "y": 0.380813953703085,
+    "w": 0.016842105423194774
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Celebrates Chinese basketball skill, challenging stereotypes with dynamic imagery and clear messaging."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Ping Pong is not the only game Chinese play with great skill.",
+   "why_it_won": "Effectively uses a series of images and text to convey a message of skill and pride in basketball."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "It effectively challenges stereotypes and promotes cultural pride through sports, using strong visuals and text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Reframes national pride through sport with bold visual irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Ping Pong is not the only game Chinese play with great skill.",
+   "why_it_won": "Reframes national identity through sport with poetic visual contrast and cultural irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Challenges stereotypes with bold visual metaphor and cultural pride."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Highlights skill in basketball and cultural pride."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "We also play basketball with the same proficiency.",
+   "why_it_won": "Clever juxtaposition of sports skills and cultural identity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative storytelling through simple visuals."
+  }
+ }
+}

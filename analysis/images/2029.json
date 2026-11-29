@@ -1,0 +1,197 @@
+{
+ "id": "2029",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Penguin Group",
+ "title": "Gripping Novel : Guy/Girl/Man",
+ "md5": "27a9896856d22a76cd45bc03c20beacc",
+ "px": 2184,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/038.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:05:09",
+ "A": {
+  "px_w": 2184,
+  "px_h": 1308,
+  "aspect": 1.67,
+  "white_share": 0.147,
+  "dark_share": 0.26,
+  "saturation": 0.335,
+  "edge_density": 0.122,
+  "text_area": 0.426,
+  "h_seams": 5,
+  "v_seams": 0,
+  "dominant": "#6E6752"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 82,
+  "ocr_zh": 17,
+  "ocr_latin": 60,
+  "zh_share": 0.221,
+  "headline_h": 0.0585,
+  "median_h": 0.0299,
+  "type_ratio": 1.96,
+  "text_coverage": 0.034,
+  "ocr_text": "mnition AE 共金電腦商場 GOLOEN COMPUTER ARCADE 心中腦電登高 GOLDEN COMPUTER CENTRE 防電甘局 PCCW 100%足1 oneziee",
+  "blocks": [
+   {
+    "t": "oneziee",
+    "h": 0.058537981925754434,
+    "x": 0.7641063718473655,
+    "y": 0.566247856278776,
+    "w": 0.06455401186541321
+   },
+   {
+    "t": "100%足1",
+    "h": 0.05832516381499964,
+    "x": 0.8422615906672472,
+    "y": 0.8324974733524519,
+    "w": 0.1154754484966124
+   },
+   {
+    "t": "共金電腦商場",
+    "h": 0.0514835042691012,
+    "x": 0.33557163028944603,
+    "y": 0.8080064831027387,
+    "w": 0.19950849931318682
+   },
+   {
+    "t": "AE",
+    "h": 0.04434250764525993,
+    "x": 0.13517441821925247,
+    "y": 0.7278287464200885,
+    "w": 0.02325581456278708
+   },
+   {
+    "t": "心中腦電登高",
+    "h": 0.03438903213640965,
+    "x": 0.386606075164672,
+    "y": 0.655135581055067,
+    "w": 0.11341575650505092
+   },
+   {
+    "t": "GOLOEN COMPUTER ARCADE",
+    "h": 0.025368353642454933,
+    "x": 0.33857440988696924,
+    "y": 0.7856694826471688,
+    "w": 0.19348004798749424
+   },
+   {
+    "t": "防電甘局",
+    "h": 0.022171253822629966,
+    "x": 0.4462209310342767,
+    "y": 0.5603975532837621,
+    "w": 0.0348837192241962
+   },
+   {
+    "t": "mnition",
+    "h": 0.01814529728087444,
+    "x": 0.10707683380416723,
+    "y": 0.8529795778659788,
+    "w": 0.028618987226660883
+   },
+   {
+    "t": "PCCW",
+    "h": 0.014785784100173838,
+    "x": 0.5813953489303179,
+    "y": 0.5871559635977631,
+    "w": 0.03343023223318031
+   },
+   {
+    "t": "GOLDEN COMPUTER CENTRE",
+    "h": 0.014563106980163276,
+    "x": 0.3851744189372442,
+    "y": 0.6383495144804188,
+    "w": 0.1148255805829505
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the authentic, bustling atmosphere of a Hong Kong street, creating a strong sense of place."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Captures the essence of Hong Kong's urban landscape, subtly integrating the brand into the environment."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image captures the essence of a bustling Asian street, with vibrant signs and a lone figure, creating a sense of place."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures Hong Kong’s tech street with gritty realism and layered signage."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Authentic street scene captures Hong Kong’s tech district essence with layered signage and quiet human moment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures urban decay and cultural density with cinematic stillness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of urban life in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Golden Computer Arcade: A Quiet Moment",
+   "why_it_won": "Captures the essence of urban life in Hong Kong."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of urban life in a unique way."
+  }
+ }
+}

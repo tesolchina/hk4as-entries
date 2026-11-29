@@ -1,0 +1,155 @@
+{
+ "id": "993",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Solar Inc.",
+ "title": "Mr Ng",
+ "md5": "499a1594cb0507258a3c63bc14a129ab",
+ "px": 1164,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/042.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:08:27",
+ "A": {
+  "px_w": 1164,
+  "px_h": 721,
+  "aspect": 1.614,
+  "white_share": 0.453,
+  "dark_share": 0.092,
+  "saturation": 0.113,
+  "edge_density": 0.067,
+  "text_area": 0.277,
+  "h_seams": 7,
+  "v_seams": 2,
+  "dominant": "#ACADA3"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 97,
+  "ocr_zh": 53,
+  "ocr_latin": 31,
+  "zh_share": 0.631,
+  "headline_h": 0.0275,
+  "median_h": 0.0189,
+  "type_ratio": 1.46,
+  "text_coverage": 0.016,
+  "ocr_text": "定後步先生 免被淘汰 定必夥拍ASP新豹力—SOLAR SOLART--站式：ASP方%：環球家子燕質功染•覆保發料赛存、感管寬競调您•數婆武科及保安，感辣熱会及樂理， wwwtolar.ine.com",
+  "blocks": [
+   {
+    "t": "定後步先生",
+    "h": 0.027538872689538252,
+    "x": 0.6810639298901051,
+    "y": 0.4169817378489772,
+    "w": 0.0593837661743164
+   },
+   {
+    "t": "免被淘汰 定必夥拍ASP新豹力—SOLAR",
+    "h": 0.021289828520791865,
+    "x": 0.09156976878589995,
+    "y": 0.2089201875829927,
+    "w": 0.24854650878906248
+   },
+   {
+    "t": "SOLART--站式：ASP方%：環球家子燕質功染•覆保發料赛存、感管寬競调您•數婆武科及保安，感辣熱会及樂理，",
+    "h": 0.01651914747543215,
+    "x": 0.3590116306764079,
+    "y": 0.21126760529647626,
+    "w": 0.497093017578125
+   },
+   {
+    "t": "wwwtolar.ine.com",
+    "h": 0.011737089357391484,
+    "x": 0.8648255820663003,
+    "y": 0.15962441310690667,
+    "w": 0.09302325439453119
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a museum exhibit to ironically showcase outdated business practices versus modern, efficient solutions, highlighting the need to adapt."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "免被淘汰定必夥拍ASP新勢力——SOLAR",
+   "why_it_won": "Cleverly uses a museum exhibit metaphor to highlight the outdated nature of traditional business practices."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses irony to highlight the benefits of Solar's ASP solution, contrasting a relaxed businessman with a panda and mannequin in display cases."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Satirizes corporate obsolescence with museum display of living executive."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "免被淘汰 定必夥拍ASP新勢力—SOLAR",
+   "why_it_won": "Visual pun on obsolescence: man in display case as relic, ironic contrast with tech ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Satirizes corporate culture by displaying executive as museum exhibit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of irony to convey the message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Power of ASP Technology",
+   "why_it_won": "Clever use of irony to convey technology's impact."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of work-life balance."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "109",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "The Ball Partnership",
+ "advertiser": "City Chain Co. Ltd.",
+ "title": "Winter Nostalgia",
+ "md5": "474e9453092fa20b32ef28ee0ff69419",
+ "px": 486,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/073d.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:47:45",
+ "A": {
+  "px_w": 486,
+  "px_h": 1443,
+  "aspect": 0.337,
+  "white_share": 0.861,
+  "dark_share": 0.086,
+  "saturation": 0.057,
+  "edge_density": 0.06,
+  "text_area": 0.182,
+  "h_seams": 33,
+  "v_seams": 13,
+  "dominant": "#E2E1E0"
+ },
+ "B": {
+  "ocr_blocks": 29,
+  "ocr_chars": 312,
+  "ocr_zh": 0,
+  "ocr_latin": 311,
+  "zh_share": 0.0,
+  "headline_h": 0.0233,
+  "median_h": 0.0211,
+  "type_ratio": 1.11,
+  "text_coverage": 0.195,
+  "ocr_text": "BRONZE Aavertiser CITY CHAIN Product/ Sereice SOLVIL ET TITUS Entry Title WINTER NOSTALGIA Agency THE BALL PARTNERSHIP Creative Director MIKE CHU Writer IRIS LO Art Director KINSON CHAN Client Sereice FLORINE YUN Agency Producer ANGELA LEE Production House MOVIOLA PRODUCTIONS LIMITED Director DAVID TSUI Cameraman RICHARD WONG Editor ADRIAN BRADY Music ROMEO DIAZ",
+  "blocks": [
+   {
+    "t": "ANGELA LEE",
+    "h": 0.02329542446136479,
+    "x": 0.33307002989436896,
+    "y": 0.28750959164575096,
+    "w": 0.3046932729839925
+   },
+   {
+    "t": "Art Director",
+    "h": 0.022903126716613764,
+    "x": 0.3577010991209302,
+    "y": 0.40217203266462265,
+    "w": 0.2595978009594654
+   },
+   {
+    "t": "MOVIOLA PRODUCTIONS LIMITED",
+    "h": 0.022842045783996512,
+    "x": 0.08717494761882551,
+    "y": 0.24119121542318867,
+    "w": 0.7965740803794975
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.022651685714721648,
+    "x": 0.3125000050331003,
+    "y": 0.3059999998777234,
+    "w": 0.34583332276839535
+   },
+   {
+    "t": "ADRIAN BRADY",
+    "h": 0.02258988761901848,
+    "x": 0.2916666658652595,
+    "y": 0.09691011220031853,
+    "w": 0.3791666681759435
+   },
+   {
+    "t": "ROMEO DIAZ",
+    "h": 0.022473404884338355,
+    "x": 0.32027044920450565,
+    "y": 0.04916865708413165,
+    "w": 0.3178667923109467
+   },
+   {
+    "t": "Product/ Sereice",
+    "h": 0.021808854103088526,
+    "x": 0.3372864098830651,
+    "y": 0.6414832140509394,
+    "w": 0.31709384635223486
+   },
+   {
+    "t": "Director",
+    "h": 0.021599294662475566,
+    "x": 0.3977399470318084,
+    "y": 0.21248421057634748,
+    "w": 0.1759155680942252
+   },
+   {
+    "t": "DAVID TSUI",
+    "h": 0.021580481529235862,
+    "x": 0.3373409402269245,
+    "y": 0.19356369235518944,
+    "w": 0.2961514526729414
+   },
+   {
+    "t": "Music",
+    "h": 0.021500000000000075,
+    "x": 0.41250000272457665,
+    "y": 0.07000000041707355,
+    "w": 0.13749999320825412
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.021328284263610886,
+    "x": 0.3748968475097718,
+    "y": 0.5925661954445176,
+    "w": 0.2335396378967104
+   },
+   {
+    "t": "Production House",
+    "h": 0.02116853904724114,
+    "x": 0.30000000123149906,
+    "y": 0.25983146093733267,
+    "w": 0.36666666364811296
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The bronze medal itself is the primary visual, clearly indicating the award status. The text provides all necessary details."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "BRONZE",
+   "why_it_won": "The board clearly presents award information with a bronze medal graphic, making it easy to understand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The image is a bronze award, likely for the listed advertising campaign. It's a clear, simple representation of an award."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist trophy design with clean typography wins bronze."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist trophy design with clean typography won bronze."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist bronze coin design evokes nostalgia with clean typography."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of nostalgia to connect with the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Winter Nostalgia",
+   "why_it_won": "Strong visual representation of the theme."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of nostalgia in advertising."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "4078",
+ "year": 2023,
+ "group": "Media / Integrated",
+ "medal": "Silver",
+ "agency": "VML",
+ "advertiser": "HSBC Hong Kong",
+ "title": "HSBC RewardCash Red Hot Auction",
+ "md5": "45ca842b199e96064a7cd29c827cc69c",
+ "px": 7083,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/I-135-0176_1__HSBC%20RewardCash%20Red%20Hot%20Auction_%20Conceptboard.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:52:57",
+ "A": {
+  "px_w": 7083,
+  "px_h": 4167,
+  "aspect": 1.7,
+  "white_share": 0.014,
+  "dark_share": 0.602,
+  "saturation": 0.62,
+  "edge_density": 0.084,
+  "text_area": 0.262,
+  "h_seams": 1,
+  "v_seams": 3,
+  "dominant": "#512830"
+ },
+ "B": {
+  "ocr_blocks": 24,
+  "ocr_chars": 659,
+  "ocr_zh": 19,
+  "ocr_latin": 603,
+  "zh_share": 0.031,
+  "headline_h": 0.0638,
+  "median_h": 0.0218,
+  "type_ratio": 2.92,
+  "text_coverage": 0.103,
+  "ocr_text": "RED HOT AUCTION H ELEVATING REWARDCASH TO UNPRECEDENTED HEIGHTS IDEA This summer, HSBC is not only bringing back its annual Red Hot Festival， but also introduced Red Hot Auction，' a signature event combining an auction, rewards and entertainment, creating an exclusive experience for HSBC credit card holders. Most importantly, the auction accepted only RewardCash, emphasizing that RewardCash offers special experiences, transforming not just the rewards but also the redemption process into an \"unforgettable\" experience that money can't buy. 天 滙豐信用卡最紅大折日 「獎賞錢」 最紅拍賣會 HSBC Credit Card Red Hot Festival RewrardCash Red Hot Auction The largest credit card rebate event in HSBC history ▶$200,000+ RewardCash spent in a 90 minutes event Equivalent to HKD $50M ▶ 3M+ PR Value 098",
+  "blocks": [
+   {
+    "t": "RED HOT AUCTION H",
+    "h": 0.06375349472586267,
+    "x": 0.05805414146022187,
+    "y": 0.8276851694935263,
+    "w": 0.46967006865001865
+   },
+   {
+    "t": "天",
+    "h": 0.051851851542120686,
+    "x": 0.39825581337697996,
+    "y": 0.5506172843215322,
+    "w": 0.03197674524216426
+   },
+   {
+    "t": "滙豐信用卡最紅大折日",
+    "h": 0.04243206455172821,
+    "x": 0.5612477632203385,
+    "y": 0.6575114134073974,
+    "w": 0.08993739173525861
+   },
+   {
+    "t": "「獎賞錢」",
+    "h": 0.04165233689255099,
+    "x": 0.5583801098902905,
+    "y": 0.6263939258765363,
+    "w": 0.06344226428440636
+   },
+   {
+    "t": "最紅拍賣會",
+    "h": 0.03947604406141314,
+    "x": 0.5616189586369413,
+    "y": 0.5939827771950322,
+    "w": 0.07014759003169957
+   },
+   {
+    "t": "▶$200,000+ RewardCash",
+    "h": 0.032098766925162114,
+    "x": 0.055232556607676744,
+    "y": 0.4493827153369987,
+    "w": 0.16860465397910468
+   },
+   {
+    "t": "▶ 3M+ PR Value",
+    "h": 0.03174401294521689,
+    "x": 0.054899397340885024,
+    "y": 0.31119904635575124,
+    "w": 0.09819677140977648
+   },
+   {
+    "t": "HKD $50M",
+    "h": 0.028253658223916123,
+    "x": 0.06797876396688302,
+    "y": 0.35956032835932294,
+    "w": 0.07464545113699778
+   },
+   {
+    "t": "098",
+    "h": 0.024873524451939244,
+    "x": 0.2819767443762008,
+    "y": 0.23946037090829786,
+    "w": 0.02325581368945895
+   },
+   {
+    "t": "UNPRECEDENTED HEIGHTS",
+    "h": 0.024691358183527967,
+    "x": 0.05668604907874662,
+    "y": 0.7604938270895898,
+    "w": 0.2151162737891787
+   },
+   {
+    "t": "ELEVATING REWARDCASH TO",
+    "h": 0.024691358183527856,
+    "x": 0.05668604503079653,
+    "y": 0.7950617283236084,
+    "w": 0.23110465397910465
+   },
+   {
+    "t": "The largest credit card rebate event in HSBC history",
+    "h": 0.02212029725664988,
+    "x": 0.056636800649727516,
+    "y": 0.501150127030805,
+    "w": 0.23122194078233513
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a dynamic visual of an auctioneer and floating coins to convey excitement and value."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "RED HOT AUCTION ELEVATING REWARDCASH TO UNPRECEDENTED HEIGHTS",
+   "why_it_won": "Effectively conveys excitement and value of the auction event through dynamic visuals and clear messaging."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic visuals and clear messaging effectively convey excitement and exclusivity, highlighting the unique value proposition of the event."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Massive scale, emotional energy, and clear ROI drove award win."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "RED HOT AUCTION",
+   "why_it_won": "Spectacle + scale + emotional payoff made reward feel priceless."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "High-energy auction visuals drive excitement and reward value perception."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative auction concept engaging customers effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "RED HOT AUCTION",
+   "why_it_won": "Dynamic imagery captures excitement of the auction event."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging visual representation of an exciting auction event."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "3329",
+ "year": 1999,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Saatchi & Saatchi",
+ "advertiser": "Vitasoy",
+ "title": "Clare",
+ "md5": "bbca427a5eb7422e9de2960c9294318a",
+ "px": 1242,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/090.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:56:56",
+ "A": {
+  "px_w": 1242,
+  "px_h": 1518,
+  "aspect": 0.818,
+  "white_share": 0.495,
+  "dark_share": 0.204,
+  "saturation": 0.176,
+  "edge_density": 0.055,
+  "text_area": 0.18,
+  "h_seams": 5,
+  "v_seams": 8,
+  "dominant": "#A69B95"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 221,
+  "ocr_zh": 138,
+  "ocr_latin": 34,
+  "zh_share": 0.802,
+  "headline_h": 0.0222,
+  "median_h": 0.0154,
+  "type_ratio": 1.44,
+  "text_coverage": 0.056,
+  "ocr_text": "1. Clare VO：人哋着吊帶，我着吊帶， 就有問題嘅我，着親都。 導演VO：點解呢？ 3. 我個樣又衰呀， 可能野少少啦，覺得，嘩， 唧係果隻，嘩，嗰啲，wild，嗰啲， 5. 腰細咪顯得胸大， 咁胸大果陣時，咪顯得個腰細囉， 不過我覺得冇人咁樣做囉。 2. Clare VO：可能呢，我有一樣嘢，唔係自大， 呢樣嘢，我呢，呢度呢，可能白呀， 咁我未露到呢，啲人已經⋯⋯⋯ 4.導演VO：咁你好開心呀？ Clare vO：我都有少少輿奮嘅， 喜歡你是你 6. Super：喜歡你是你",
+  "blocks": [
+   {
+    "t": "喜歡你是你",
+    "h": 0.022178441047668418,
+    "x": 0.6393940046917281,
+    "y": 0.24545147780934806,
+    "w": 0.16170932611218292
+   },
+   {
+    "t": "5. 腰細咪顯得胸大，",
+    "h": 0.018101968765258825,
+    "x": 0.07791146383102589,
+    "y": 0.0753023256257841,
+    "w": 0.15500969175604562
+   },
+   {
+    "t": "3. 我個樣又衰呀，",
+    "h": 0.017872989654540983,
+    "x": 0.07788031460126775,
+    "y": 0.39652280802624085,
+    "w": 0.1390599668171703
+   },
+   {
+    "t": "6. Super：喜歡你是你",
+    "h": 0.01763544464111333,
+    "x": 0.5308656909579708,
+    "y": 0.07493137158639229,
+    "w": 0.17627294489107392
+   },
+   {
+    "t": "4.導演VO：咁你好開心呀？",
+    "h": 0.017122241973877017,
+    "x": 0.5291982320573695,
+    "y": 0.3967135310236032,
+    "w": 0.21690904015725287
+   },
+   {
+    "t": "導演VO：點解呢？",
+    "h": 0.017045347213745066,
+    "x": 0.10282906172783365,
+    "y": 0.6778665239690971,
+    "w": 0.14068725697860157
+   },
+   {
+    "t": "1. Clare VO：人哋着吊帶，我着吊帶，",
+    "h": 0.016906570434570334,
+    "x": 0.07982516622796515,
+    "y": 0.7193658593260654,
+    "w": 0.29327452270209353
+   },
+   {
+    "t": "2. Clare VO：可能呢，我有一樣嘢，唔係自大，",
+    "h": 0.016011627674102802,
+    "x": 0.5310834810922326,
+    "y": 0.7180000001150131,
+    "w": 0.3641207818588593
+   },
+   {
+    "t": "咁胸大果陣時，咪顯得個腰細囉，",
+    "h": 0.014720930099487384,
+    "x": 0.10301953388540322,
+    "y": 0.05650000002781219,
+    "w": 0.24866785921502524
+   },
+   {
+    "t": "咁我未露到呢，啲人已經⋯⋯⋯",
+    "h": 0.014720930099487384,
+    "x": 0.5577264651583264,
+    "y": 0.6787790698855296,
+    "w": 0.2184724691153156
+   },
+   {
+    "t": "不過我覺得冇人咁樣做囉。",
+    "h": 0.014662790775299084,
+    "x": 0.10301953845667836,
+    "y": 0.036337209420633676,
+    "w": 0.19893427991050963
+   },
+   {
+    "t": "呢樣嘢，我呢，呢度呢，可能白呀，",
+    "h": 0.014662790775299084,
+    "x": 0.5577264699233927,
+    "y": 0.6989999998167492,
+    "w": 0.2682060297660548
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "This campaign uses a documentary style to capture authentic reactions, creating a relatable and engaging narrative."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "喜歡你是你",
+   "why_it_won": "The ad uses a relatable, conversational tone to connect with the audience, subtly promoting self-acceptance and the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of photographs with accompanying text creates a narrative, documenting a person's expressions and thoughts."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Self-deprecating humor with product punchline wins hearts"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "喜歡你是你",
+   "why_it_won": "Authentic human moments, warm tone, emotional storytelling resonates deeply."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty self-deprecating humor with visual punchline and brand payoff."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging portrayal of relatable emotions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "喜歡你是你",
+   "why_it_won": "Engaging portrayal of self-acceptance and identity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative exploration of identity and expression."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "397",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Live Communications Ltd",
+ "advertiser": "Cafe de Coral",
+ "title": "Eat It All",
+ "md5": "d8bbaf30474dfa51efe6f3c3ec04a1ed",
+ "px": 1687,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/036.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:15:52",
+ "A": {
+  "px_w": 1687,
+  "px_h": 1676,
+  "aspect": 1.007,
+  "white_share": 0.141,
+  "dark_share": 0.036,
+  "saturation": 0.481,
+  "edge_density": 0.053,
+  "text_area": 0.175,
+  "h_seams": 17,
+  "v_seams": 3,
+  "dominant": "#646688"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 131,
+  "ocr_zh": 86,
+  "ocr_latin": 29,
+  "zh_share": 0.748,
+  "headline_h": 0.1024,
+  "median_h": 0.0278,
+  "type_ratio": 3.68,
+  "text_coverage": 0.107,
+  "ocr_text": "① 首先食咗碗面嘅鬆脆牛油酥皮 食碗面，食埋碗底！ 意粉屋麵包酥皮帶子湯，好食得微底。 TME SPAHET） KOUSE ® ② 再嘆吓碗裡面嘅帶子忌廉湯 ③ 跟佳就品嚐香脆嘅麵包碗 ④ 然後梗係仔細回味. 底底面面都咁好食，即刻嚟「意粉屋」試吓啦！ TKE SPASHET） KOYSE 意粉屋",
+  "blocks": [
+   {
+    "t": "食碗面，食埋碗底！",
+    "h": 0.10235392098940621,
+    "x": 0.14085440959704784,
+    "y": 0.7065097162103215,
+    "w": 0.49154699707031246
+   },
+   {
+    "t": "底底面面都咁好食，即刻嚟「意粉屋」試吓啦！",
+    "h": 0.03412237868448287,
+    "x": 0.2556748838007942,
+    "y": 0.088462156341926,
+    "w": 0.49160580444335944
+   },
+   {
+    "t": "SPAHET）",
+    "h": 0.0308705595925014,
+    "x": 0.04941860399257928,
+    "y": 0.6398243046362873,
+    "w": 0.09011627960205079
+   },
+   {
+    "t": "意粉屋",
+    "h": 0.02970795568982887,
+    "x": 0.8720930227787025,
+    "y": 0.05689828813007736,
+    "w": 0.06686046600341788
+   },
+   {
+    "t": "SPASHET）",
+    "h": 0.029356299570319933,
+    "x": 0.8619186031911452,
+    "y": 0.13177159611114508,
+    "w": 0.08720930480957023
+   },
+   {
+    "t": "KOUSE",
+    "h": 0.02792755714716144,
+    "x": 0.06395348923293318,
+    "y": 0.6105417280256483,
+    "w": 0.05959302139282227
+   },
+   {
+    "t": "KOYSE",
+    "h": 0.027923871143106682,
+    "x": 0.8750000008588213,
+    "y": 0.10248901938624388,
+    "w": 0.05959302139282219
+   },
+   {
+    "t": "TKE",
+    "h": 0.027818447393473056,
+    "x": 0.8808139532826268,
+    "y": 0.16105417320862758,
+    "w": 0.045058139801025354
+   },
+   {
+    "t": "意粉屋麵包酥皮帶子湯，好食得微底。",
+    "h": 0.026686807653575007,
+    "x": 0.177325583093427,
+    "y": 0.6586102715074889,
+    "w": 0.4200581359863281
+   },
+   {
+    "t": "TME",
+    "h": 0.024890190885146213,
+    "x": 0.06976744113954055,
+    "y": 0.6705710100524854,
+    "w": 0.04360465240478516
+   },
+   {
+    "t": "④ 然後梗係仔細回味.",
+    "h": 0.023426061670585696,
+    "x": 0.702034884425645,
+    "y": 0.3367496341134626,
+    "w": 0.15406976318359378
+   },
+   {
+    "t": "③ 跟佳就品嚐香脆嘅麵包碗",
+    "h": 0.02196193245602518,
+    "x": 0.4171511600836892,
+    "y": 0.33821376312777063,
+    "w": 0.1729651184082031
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, step-by-step demonstration of how to enjoy the product, highlighting its unique features."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "食碗面,食埋碗底!",
+   "why_it_won": "Clearly demonstrates the product's unique selling proposition: an edible bread bowl for soup."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, step-by-step instructions on how to eat the product, highlighting its unique features and deliciousness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual storytelling turns eating into a ritual, boosting desire."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "食碗面，食埋碗底！",
+   "why_it_won": "Visual pun + step-by-step eating ritual makes product irresistible."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual pun on eating bowl + base, enticing food journey."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of food packaging to convey a playful message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "食碗面，食埋碗底！",
+   "why_it_won": "Creative use of food imagery to engage viewers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative presentation of food that engages the viewer."
+  }
+ }
+}

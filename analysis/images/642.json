@@ -1,0 +1,148 @@
+{
+ "id": "642",
+ "year": 1996,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Bird",
+ "md5": "baaa55dc015be4dd339408bff65740e2",
+ "px": 773,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/073.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:35:13",
+ "A": {
+  "px_w": 773,
+  "px_h": 411,
+  "aspect": 1.881,
+  "white_share": 0.159,
+  "dark_share": 0.168,
+  "saturation": 0.32,
+  "edge_density": 0.157,
+  "text_area": 0.541,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#8B7F7A"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 11,
+  "ocr_zh": 11,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0688,
+  "median_h": 0.0486,
+  "type_ratio": 1.41,
+  "text_coverage": 0.02,
+  "ocr_text": "天 逛件 市僅街到还的海度",
+  "blocks": [
+   {
+    "t": "逛件",
+    "h": 0.068752826604628,
+    "x": 0.7805232544644519,
+    "y": 0.22086466057104537,
+    "w": 0.0988372116088867
+   },
+   {
+    "t": "市僅街到还的海度",
+    "h": 0.04862720446479052,
+    "x": 0.6465048165602875,
+    "y": 0.10487448065306448,
+    "w": 0.25341561889648445
+   },
+   {
+    "t": "天",
+    "h": 0.040983605205564544,
+    "x": 0.75872092985835,
+    "y": 0.450819672993343,
+    "w": 0.02470930290222162
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for the destruction of wildlife through human industry and the printed word."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "野生動物只能够以這種方式誕生",
+   "why_it_won": "The visual metaphor of a printing press creating wildlife effectively conveys the urgency of conservation."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The image cleverly uses a printing press to 'birth' wildlife, highlighting the artificiality and potential harm of human intervention in nature."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for wildlife extinction via printing press."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "有一日，野生動物只能夠以這種方式誕生...",
+   "why_it_won": "Powerful visual metaphor for extinction; irony shocks into action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for wildlife extinction via industrial reproduction."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of imagery to convey a deeper message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Innovative Approach to Wildlife Conservation",
+   "why_it_won": "Unique visual metaphor for environmental awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of visual elements to convey a message."
+  }
+ }
+}

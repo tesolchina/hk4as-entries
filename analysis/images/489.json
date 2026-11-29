@@ -1,0 +1,134 @@
+{
+ "id": "489",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Ansett Australia ",
+ "title": "Space",
+ "md5": "5a6ba86abf2328684bcf06267d0152cb",
+ "px": 682,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/031.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:21:58",
+ "A": {
+  "px_w": 682,
+  "px_h": 207,
+  "aspect": 3.295,
+  "white_share": 0.968,
+  "dark_share": 0.006,
+  "saturation": 0.008,
+  "edge_density": 0.038,
+  "text_area": 0.117,
+  "h_seams": 10,
+  "v_seams": 12,
+  "dominant": "#F9F9F8"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 17,
+  "ocr_zh": 15,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.1786,
+  "median_h": 0.1786,
+  "type_ratio": 1.0,
+  "text_coverage": 0.145,
+  "ocr_text": "我們樂意為您付出，換來多一點空間.",
+  "blocks": [
+   {
+    "t": "我們樂意為您付出，換來多一點空間.",
+    "h": 0.17864415520115906,
+    "x": 0.12256075051503398,
+    "y": 0.41192751282420825,
+    "w": 0.8106128540039063
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, concise message. The white space emphasizes the concept of 'more space' effectively."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "我們樂意為您付出,換來多一點空間.",
+   "why_it_won": "Minimalist design, relying solely on text to convey a clear and direct message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The text is clear and easy to read, with no distracting elements."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist text conveys sacrifice and value with poetic restraint."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "我們樂意為您付出, 換來多一點空間.",
+   "why_it_won": "Minimalist type-only execution with emotional resonance and spatial metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimal text conveys sacrifice and space with poetic irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to space utilization."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Effective use of minimalism to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Conveys a clear message with simplicity."
+  }
+ }
+}

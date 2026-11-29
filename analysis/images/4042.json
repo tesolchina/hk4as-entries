@@ -1,0 +1,211 @@
+{
+ "id": "4042",
+ "year": 2023,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "Edelman",
+ "advertiser": "Birdland",
+ "title": "KFC Fing Fing Cajun Chips",
+ "md5": "c5c2dc734f3a57fb9acdd2092f5eb853",
+ "px": 2000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/B-17-0243_1__AwardBoard_KFC%20FING%20FING%20CAJUN%20CHIPS.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:50:54",
+ "A": {
+  "px_w": 2000,
+  "px_h": 1414,
+  "aspect": 1.414,
+  "white_share": 0.045,
+  "dark_share": 0.236,
+  "saturation": 0.175,
+  "edge_density": 0.216,
+  "text_area": 0.527,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#746F69"
+ },
+ "B": {
+  "ocr_blocks": 50,
+  "ocr_chars": 878,
+  "ocr_zh": 49,
+  "ocr_latin": 785,
+  "zh_share": 0.059,
+  "headline_h": 0.0575,
+  "median_h": 0.0163,
+  "type_ratio": 3.53,
+  "text_coverage": 0.141,
+  "ocr_text": "THE BILLBOARDS THAT SHOOK HONG KONG. LITERALLY！ auseway Shake your neaa to reveal FING下頭 搵驚喜 - 試食價$5就歎到一 3.段買力繊上個料 嗯逆旅迎 指喀回味 KFC in finger Indin ped A小OFKG製協最A經用刷生产11時（使惠 Outdoor Advertising Lease: 2864 4247 KFC'S NEW BILLBOARDS REVEAL THE PRODUCT ONLY WHEN YOU SHAKEYOUR HEAD BACK AND FORTH KFC Fucls Eves With CHALLENGE KFC created a new product called Fing Fing Cajun Chips （Fing Fing means “shake” in Cantonese） which required people to add cajun seasoning to the chips and give them a good shake. We had to show how fun this new item was. U 港生活 LINE TODAY IDEA RESULTS We made it our mission to put Hong Kong into a shaking frenzy. And so we launched billboards using an optical trick that required people to shake their heads to see our newest menu item with a limited-time offer. The image of people shaking in the street Spread into the news and on social media, getting more people talking - and shaking. +10% increase in total orders yahoo！ 新假期 3m730 香 港 now新聞 TmeOut HONG KONG 4x more sales than forecast RENDHUNTER CREATE THEEITI +9M impressions TAXI",
+  "blocks": [
+   {
+    "t": "+10%",
+    "h": 0.057500674667250506,
+    "x": 0.6308139551890426,
+    "y": 0.06364922140067852,
+    "w": 0.0843023223876953
+   },
+   {
+    "t": "THE BILLBOARDS THAT SHOOK HONG KONG. LITERALLY！",
+    "h": 0.0555155402025711,
+    "x": 0.09447675475916736,
+    "y": 0.8829568794034249,
+    "w": 0.8328488159179687
+   },
+   {
+    "t": "搵驚喜",
+    "h": 0.054745141316674295,
+    "x": 0.6248246487727882,
+    "y": 0.6477631739519706,
+    "w": 0.11670796203613287
+   },
+   {
+    "t": "FING下頭",
+    "h": 0.04705882308506726,
+    "x": 0.6208333318326008,
+    "y": 0.7000000004574665,
+    "w": 0.12083333587646483
+   },
+   {
+    "t": "+9M",
+    "h": 0.04546061735679274,
+    "x": 0.8677325576656845,
+    "y": 0.06981519516321233,
+    "w": 0.066860466003418
+   },
+   {
+    "t": "4x",
+    "h": 0.043338976621290604,
+    "x": 0.7688953494684833,
+    "y": 0.06981519571402672,
+    "w": 0.04215116119384765
+   },
+   {
+    "t": "now新聞",
+    "h": 0.0374823196605375,
+    "x": 0.6162790704104971,
+    "y": 0.01414427169034016,
+    "w": 0.07703488159179683
+   },
+   {
+    "t": "yahoo！",
+    "h": 0.032148156172821074,
+    "x": 0.25974235170301524,
+    "y": 0.01802346670967503,
+    "w": 0.07940584564208986
+   },
+   {
+    "t": "新假期",
+    "h": 0.028995756718529053,
+    "x": 0.3619186053369803,
+    "y": 0.020509194257056884,
+    "w": 0.05813953399658206
+   },
+   {
+    "t": "3m730",
+    "h": 0.026874115983026914,
+    "x": 0.45784883807100524,
+    "y": 0.020509193164649386,
+    "w": 0.053779067993164065
+   },
+   {
+    "t": "U 港生活",
+    "h": 0.025612851349265497,
+    "x": 0.030428985034860134,
+    "y": 0.017994395711059763,
+    "w": 0.06268854141235351
+   },
+   {
+    "t": "TAXI",
+    "h": 0.024796040762937732,
+    "x": 0.93459302398416,
+    "y": 0.022587269281585276,
+    "w": 0.04215116119384765
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of optical illusion on billboards to engage public, creating buzz and driving sales for a new product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "FING下頭 搵驚喜",
+   "why_it_won": "Clever use of optical illusion to engage audience and promote product interaction, leading to virality and sales."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The interactive billboard cleverly uses an optical illusion to engage passersby, directly demonstrating the product's core action of shaking."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shaking head reveals ad—clever motion-based engagement in public space."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE BILLBOARDS THAT SHOOK HONG KONG... LITERALLY!",
+   "why_it_won": "Innovative motion-triggered billboard turned public interaction into viral buzz."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Interactive billboard reveals product only when you shake head—clever, viral, and fun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative engagement through interactive billboards."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE BILLBOARDS THAT SHOOK HONG KONG... LITERALLY!",
+   "why_it_won": "Innovative engagement strategy increased brand interaction."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of interactive advertising to engage the audience."
+  }
+ }
+}

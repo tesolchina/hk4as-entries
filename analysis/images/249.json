@@ -1,0 +1,162 @@
+{
+ "id": "249",
+ "year": 1992,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Dentsu, Young & Rubicam",
+ "advertiser": "Hong Kong Telecom",
+ "title": "1997/Businessmen/Kids",
+ "md5": "897ae36ed5182119df48d8802d055956",
+ "px": 1854,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/124.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:06:30",
+ "A": {
+  "px_w": 1854,
+  "px_h": 1452,
+  "aspect": 1.277,
+  "white_share": 0.275,
+  "dark_share": 0.436,
+  "saturation": 0.247,
+  "edge_density": 0.047,
+  "text_area": 0.194,
+  "h_seams": 5,
+  "v_seams": 8,
+  "dominant": "#707074"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 115,
+  "ocr_zh": 0,
+  "ocr_latin": 108,
+  "zh_share": 0.0,
+  "headline_h": 0.0316,
+  "median_h": 0.0297,
+  "type_ratio": 1.06,
+  "text_coverage": 0.035,
+  "ocr_text": "As 1997 approaches some difficult decisions will have to be made. We have already made our decision. We are here to stay. Hongkong Telecom",
+  "blocks": [
+   {
+    "t": "We are here to stay.",
+    "h": 0.03156787438715403,
+    "x": 0.15363004152973864,
+    "y": 0.2441407426020653,
+    "w": 0.17680656433105468
+   },
+   {
+    "t": "will have to be made.",
+    "h": 0.030106316733329863,
+    "x": 0.14518287808120614,
+    "y": 0.3241589067985112,
+    "w": 0.20540890502929685
+   },
+   {
+    "t": "Hongkong Telecom",
+    "h": 0.029684600245450166,
+    "x": 0.2790697685976039,
+    "y": 0.08719851622011576,
+    "w": 0.1627906951904297
+   },
+   {
+    "t": "As 1997 approaches some difficult decisions",
+    "h": 0.02782931273010958,
+    "x": 0.05087208582192471,
+    "y": 0.3562152137724608,
+    "w": 0.3822674560546875
+   },
+   {
+    "t": "We have already made our decision.",
+    "h": 0.025974025214768992,
+    "x": 0.08284883285923632,
+    "y": 0.2782931358232158,
+    "w": 0.3168604736328125
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message of commitment during a period of uncertainty, using human faces to convey reassurance."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "As 1997 approaches some difficult decisions will have to be made.",
+   "why_it_won": "Effectively uses human faces to convey the gravity and reassurance of the message during a critical historical moment."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses real people and a direct, urgent message to convey stability during a time of uncertainty."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional portraits + bold text convey loyalty amid uncertainty."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "We are here to stay.",
+   "why_it_won": "Emotional portraits + bold commitment during political uncertainty."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional portraits + bold text reassure loyalty during political uncertainty."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective portrayal of emotional decisions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "As 1997 approaches some difficult decisions",
+   "why_it_won": "Strong emotional connection with the audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of decision-making in a changing era."
+  }
+ }
+}

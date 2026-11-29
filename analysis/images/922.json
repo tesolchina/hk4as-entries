@@ -1,0 +1,211 @@
+{
+ "id": "922",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Yellow Pages ",
+ "title": "Door",
+ "md5": "de2038882f0f495a77eddad3a0ab552f",
+ "px": 1252,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/085.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:50:33",
+ "A": {
+  "px_w": 1252,
+  "px_h": 1804,
+  "aspect": 0.694,
+  "white_share": 0.405,
+  "dark_share": 0.218,
+  "saturation": 0.2,
+  "edge_density": 0.045,
+  "text_area": 0.159,
+  "h_seams": 22,
+  "v_seams": 4,
+  "dominant": "#878F86"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 290,
+  "ocr_zh": 0,
+  "ocr_latin": 248,
+  "zh_share": 0.0,
+  "headline_h": 0.0372,
+  "median_h": 0.0154,
+  "type_ratio": 2.41,
+  "text_coverage": 0.052,
+  "ocr_text": "3.Oh No! What can Ido？ Fur niture Retail P.211 5. Furniture Retail P.211 Shoes Retail P.427 Pest Control P.347 Brassiere Manufacturers P.79 2. Kara te Tast ruction P.312 4.Karate Instruction P.312 Tefecom Drrectonic Taere's al ways mae than one so Iution sOrevery problem vellowpages 6.There's always more than one solution for every problem.",
+  "blocks": [
+   {
+    "t": "vellowpages",
+    "h": 0.03717969512939445,
+    "x": 0.6235514783193205,
+    "y": 0.15567756866371774,
+    "w": 0.08686568895059632
+   },
+   {
+    "t": "mae than one so Iution",
+    "h": 0.018895349502563552,
+    "x": 0.6757322138880767,
+    "y": 0.22529069735109553,
+    "w": 0.2594142331170074
+   },
+   {
+    "t": "Fur niture Retail",
+    "h": 0.01889534950256344,
+    "x": 0.1820083733903366,
+    "y": 0.27180232526010106,
+    "w": 0.25523011485163005
+   },
+   {
+    "t": "P.312",
+    "h": 0.018155977249145527,
+    "x": 0.8429442566218335,
+    "y": 0.4400499183766099,
+    "w": 0.08398596354108046
+   },
+   {
+    "t": "P.211",
+    "h": 0.016541330337524474,
+    "x": 0.3743567681938442,
+    "y": 0.2482700325299365,
+    "w": 0.07555424583061288
+   },
+   {
+    "t": "sOrevery problem",
+    "h": 0.016354875564575266,
+    "x": 0.7382448118664222,
+    "y": 0.19353686010584414,
+    "w": 0.17408272031404792
+   },
+   {
+    "t": "Shoes Retail P.427",
+    "h": 0.01612790632247929,
+    "x": 0.04184100541820176,
+    "y": 0.05087209334509202,
+    "w": 0.1673640160464416
+   },
+   {
+    "t": "6.There's always more than one solution for",
+    "h": 0.01611627912521363,
+    "x": 0.4979079433932126,
+    "y": 0.07400000002242701,
+    "w": 0.3933054459541608
+   },
+   {
+    "t": "Kara te Tast ruction",
+    "h": 0.016104650974273715,
+    "x": 0.6924686247035032,
+    "y": 0.4650000002663901,
+    "w": 0.2343096114716544
+   },
+   {
+    "t": "2.",
+    "h": 0.014732558250427297,
+    "x": 0.49790794973793945,
+    "y": 0.7279999998993393,
+    "w": 0.02510460240696627
+   },
+   {
+    "t": "3.Oh No! What can Ido？",
+    "h": 0.014697674274444572,
+    "x": 0.020920503828318854,
+    "y": 0.40100000004005965,
+    "w": 0.22594141891435518
+   },
+   {
+    "t": "4.Karate Instruction P.312",
+    "h": 0.014697674274444572,
+    "x": 0.4979079532758696,
+    "y": 0.40100000003981495,
+    "w": 0.24058576688299255
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a narrative sequence to demonstrate the Yellow Pages' utility for various problems, ending with a clear call to action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "There's always more than one solution for every problem.",
+   "why_it_won": "Cleverly uses a narrative sequence to demonstrate the Yellow Pages' utility for diverse problems, ending with a clear call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a sequential narrative to create a humorous visual pun, linking everyday problems to Yellow Pages solutions."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns turn panic into practical solutions via Yellow Pages."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "There's always more than one solution for every problem.",
+   "why_it_won": "Uses visual puns and irony to show Yellow Pages solves real-life dilemmas."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual puns turn panic into practical solutions via phone book."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of humor to convey the message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "There's always more than one solution for every problem.",
+   "why_it_won": "Clever use of irony to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of irony in everyday situations."
+  }
+ }
+}

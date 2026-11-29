@@ -1,0 +1,155 @@
+{
+ "id": "2041",
+ "year": 2009,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "The Lotus Light Charity Society (Hong Kong) ",
+ "title": "Umbrella Bag",
+ "md5": "5ecf62b3c9755b63ce6c909c87d7325a",
+ "px": 1459,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/156.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:06:17",
+ "A": {
+  "px_w": 1459,
+  "px_h": 1824,
+  "aspect": 0.8,
+  "white_share": 0.433,
+  "dark_share": 0.075,
+  "saturation": 0.157,
+  "edge_density": 0.049,
+  "text_area": 0.211,
+  "h_seams": 7,
+  "v_seams": 5,
+  "dominant": "#B4B2AF"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 67,
+  "ocr_zh": 0,
+  "ocr_latin": 67,
+  "zh_share": 0.0,
+  "headline_h": 0.0208,
+  "median_h": 0.018,
+  "type_ratio": 1.16,
+  "text_coverage": 0.013,
+  "ocr_text": "Umbrella in bag Umbrella bag with rain water Bags at malls Actual demonstration",
+  "blocks": [
+   {
+    "t": "Umbrella in bag",
+    "h": 0.020809661865234474,
+    "x": 0.562164813685655,
+    "y": 0.6901274599860001,
+    "w": 0.14444458961486817
+   },
+   {
+    "t": "Bags at malls",
+    "h": 0.018450365066528307,
+    "x": 0.09775248322028247,
+    "y": 0.09050870095466623,
+    "w": 0.12386085510253907
+   },
+   {
+    "t": "Umbrella bag with rain water",
+    "h": 0.017511628150939984,
+    "x": 0.5589836624286312,
+    "y": 0.3909883722344796,
+    "w": 0.26315790176391607
+   },
+   {
+    "t": "Actual demonstration",
+    "h": 0.014534883499145446,
+    "x": 0.5589836689537765,
+    "y": 0.09447674444228782,
+    "w": 0.19782213211059574
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Demonstrates a practical and innovative solution to a common problem in a clear, relatable way."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Innovative and practical design for umbrella bags, effectively demonstrated through real-world application and clear visuals."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "It clearly demonstrates the product's use and benefit in a real-world setting and through visual explanation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun turns umbrella bag into rainwater collector."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun turns umbrella bag into rainwater collector, merging utility and message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: umbrella bag turns into cup when wet."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Umbrella bags for rainy days",
+   "why_it_won": "Creative solution for practical problem"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of design to convey a practical message."
+  }
+ }
+}

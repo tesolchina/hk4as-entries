@@ -1,0 +1,148 @@
+{
+ "id": "1479",
+ "year": 2004,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "TBWA Shanghai ",
+ "advertiser": "adidas China",
+ "title": "High Jump",
+ "md5": "264bf4dfb4f31d6288fbe30e61408a7c",
+ "px": 1894,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/095.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:35:58",
+ "A": {
+  "px_w": 1894,
+  "px_h": 1236,
+  "aspect": 1.532,
+  "white_share": 0.222,
+  "dark_share": 0.221,
+  "saturation": 0.177,
+  "edge_density": 0.073,
+  "text_area": 0.261,
+  "h_seams": 0,
+  "v_seams": 2,
+  "dominant": "#9F9692"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 42,
+  "ocr_zh": 8,
+  "ocr_latin": 28,
+  "zh_share": 0.222,
+  "headline_h": 0.0311,
+  "median_h": 0.02,
+  "type_ratio": 1.55,
+  "text_coverage": 0.005,
+  "ocr_text": "男子跳世界妃祭2.45米 IMPOSSIBLEIS NOTHNG. こ BASKETBALL",
+  "blocks": [
+   {
+    "t": "男子跳世界妃祭2.45米 IMPOSSIBLEIS NOTHNG.",
+    "h": 0.03105941118179023,
+    "x": 0.1331737300488395,
+    "y": 0.4444702952794891,
+    "w": 0.13481532287597656
+   },
+   {
+    "t": "こ",
+    "h": 0.019999999182147565,
+    "x": 0.15552325585217142,
+    "y": 0.3533333338672595,
+    "w": 0.014534883499145501
+   },
+   {
+    "t": "BASKETBALL",
+    "h": 0.018832514881174878,
+    "x": 0.9039908883941307,
+    "y": 0.18391707591906448,
+    "w": 0.04957636260986331
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of store environment to illustrate the \"Impossible is Nothing\" slogan, creating an impactful visual."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Clever use of space to create an impactful and aspirational message for Adidas, integrating the brand slogan effectively."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of the high jumper and runner appearing to interact with the ceiling creates an engaging and memorable display."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun turns ceiling banners into high jump bars."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING.",
+   "why_it_won": "Visual illusion redefines limits; bold, simple, unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: posters mimic athletes mid-jump, blending art with retail space."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of perspective to convey brand message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Creative use of perspective and irony in advertising."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of perspective to convey a message."
+  }
+ }
+}

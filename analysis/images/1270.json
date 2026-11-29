@@ -1,0 +1,148 @@
+{
+ "id": "1270",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "TBWA\\Hong Kong",
+ "advertiser": "Kikkoman",
+ "title": "Mop/Squeegee/Cloth",
+ "md5": "e68a56b2a8e727b642fad8226c6c69b1",
+ "px": 1751,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/075.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:19:36",
+ "A": {
+  "px_w": 1751,
+  "px_h": 2411,
+  "aspect": 0.726,
+  "white_share": 0.819,
+  "dark_share": 0.01,
+  "saturation": 0.055,
+  "edge_density": 0.012,
+  "text_area": 0.037,
+  "h_seams": 50,
+  "v_seams": 32,
+  "dominant": "#EEE9E6"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 31,
+  "ocr_zh": 0,
+  "ocr_latin": 30,
+  "zh_share": 0.0,
+  "headline_h": 0.0146,
+  "median_h": 0.0119,
+  "type_ratio": 1.22,
+  "text_coverage": 0.003,
+  "ocr_text": "Don't waste a Jtop KIKKOMAN Soy Sauce",
+  "blocks": [
+   {
+    "t": "Don't waste a Jtop",
+    "h": 0.014568629351816798,
+    "x": 0.03600000528577611,
+    "y": 0.9651162792568452,
+    "w": 0.15999998676178118
+   },
+   {
+    "t": "KIKKOMAN",
+    "h": 0.011901047296982714,
+    "x": 0.08794267609047607,
+    "y": 0.8603285462020048,
+    "w": 0.05211464781739397
+   },
+   {
+    "t": "Soy Sauce",
+    "h": 0.007832724063550622,
+    "x": 0.09391062242834433,
+    "y": 0.8543685218089092,
+    "w": 0.04217875493715886
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun effectively communicates the product's value and the tagline \"Don't waste a drop.\""
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Don't waste a drop",
+   "why_it_won": "Clever visual pun using bok choy as a mop to illustrate the headline and product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the bok choy as a mop for soy sauce is clever and memorable, effectively conveying the \"Don't waste a drop\" message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Soy sauce mop visually puns waste vs. value, clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Don't waste a drop",
+   "why_it_won": "Visual pun: bok choy as mop, soy sauce as spill—clever, memorable, on-brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Mop made of bok choy soaked in soy sauce visually puns waste."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on not wasting soy sauce."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Don't waste a drop",
+   "why_it_won": "Clever visual pun effectively communicates the message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey a message."
+  }
+ }
+}

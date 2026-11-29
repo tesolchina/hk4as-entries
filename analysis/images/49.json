@@ -1,0 +1,204 @@
+{
+ "id": "49",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Backer Spielvogel Bates Ltd",
+ "advertiser": "Mazda ",
+ "title": "Unleaded",
+ "md5": "cdac756a90f9ca4368695dd4ad9e1aac",
+ "px": 1085,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/048a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:54:35",
+ "A": {
+  "px_w": 1085,
+  "px_h": 1504,
+  "aspect": 0.721,
+  "white_share": 0.543,
+  "dark_share": 0.152,
+  "saturation": 0.071,
+  "edge_density": 0.05,
+  "text_area": 0.245,
+  "h_seams": 13,
+  "v_seams": 7,
+  "dominant": "#B0AEAE"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 130,
+  "ocr_zh": 0,
+  "ocr_latin": 123,
+  "zh_share": 0.0,
+  "headline_h": 0.1702,
+  "median_h": 0.0087,
+  "type_ratio": 19.51,
+  "text_coverage": 0.255,
+  "ocr_text": "UNLEADED anpet u atatkni mazDa ECZEL HEATPALKATISHOAIF CEUEIY TIE TESN SAEEEOIENO JO RHITAU S.# PHETUKHARSTD NEPHAS TEATI AIE Y0OT 0077 FIDELITY MOTORS",
+  "blocks": [
+   {
+    "t": "0077",
+    "h": 0.17017200469970706,
+    "x": 0.18862265411975504,
+    "y": 0.7646848433545943,
+    "w": 0.6148696031715932
+   },
+   {
+    "t": "UNLEADED",
+    "h": 0.1681892929077149,
+    "x": 0.07996322677459737,
+    "y": 0.0647627574217432,
+    "w": 0.83385324676556
+   },
+   {
+    "t": "ECZEL",
+    "h": 0.018375969886779808,
+    "x": 0.7155880674688102,
+    "y": 0.7073817820386145,
+    "w": 0.11116257454585099
+   },
+   {
+    "t": "mazDa",
+    "h": 0.017441875457763656,
+    "x": 0.16330644903397448,
+    "y": 0.2790697599804205,
+    "w": 0.11088710155301881
+   },
+   {
+    "t": "anpet u atatkni",
+    "h": 0.010771437644958581,
+    "x": 0.54604950508383,
+    "y": 0.28052829117959954,
+    "w": 0.07730474485272998
+   },
+   {
+    "t": "FIDELITY MOTORS",
+    "h": 0.008720949172973613,
+    "x": 0.7822580628792716,
+    "y": 0.9709302230940733,
+    "w": 0.14717742242694065
+   },
+   {
+    "t": "TEATI AIE Y0OT",
+    "h": 0.008720941543579053,
+    "x": 0.12499999980621825,
+    "y": 0.7485465060059385,
+    "w": 0.0947580641747844
+   },
+   {
+    "t": "HEATPALKATISHOAIF CEUEIY TIE TESN",
+    "h": 0.0072674646377564045,
+    "x": 0.7197580633912884,
+    "y": 0.7369185932683779,
+    "w": 0.1814516149512938
+   },
+   {
+    "t": "S.# PHETUKHARSTD",
+    "h": 0.007267456531524719,
+    "x": 0.5100806437455084,
+    "y": 0.7369185973257266,
+    "w": 0.11693548660172504
+   },
+   {
+    "t": "SAEEEOIENO JO RHITAU",
+    "h": 0.007267456054687482,
+    "x": 0.5141129010663208,
+    "y": 0.7136627836101257,
+    "w": 0.11290322990258761
+   },
+   {
+    "t": "NEPHAS",
+    "h": 0.007267448425292922,
+    "x": 0.12499999832072409,
+    "y": 0.7383720898316849,
+    "w": 0.05645161495129375
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses visual and textual inversion to highlight the choice between leaded and unleaded fuel."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "LEADED / UNLEADED",
+   "why_it_won": "Clever visual and textual play on words to highlight choice and consistent quality, regardless of fuel type."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a clever visual pun with the words \"LEADED\" and \"UNLEADED\" to highlight the car's performance regardless of fuel type."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay and visual symmetry highlight fuel choice irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "LEADED UNLEADED",
+   "why_it_won": "Clever wordplay + visual symmetry makes technical message unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay and visual symmetry highlight product benefit with wit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of typography and imagery to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "LEADED UNLEADED",
+   "why_it_won": "Clever use of wordplay to highlight fuel types."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of visual pun to convey message."
+  }
+ }
+}

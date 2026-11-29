@@ -1,0 +1,149 @@
+{
+ "id": "786",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Best",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Neil Pryde",
+ "title": "Shoulder Straps",
+ "md5": "c889067eeac1c787f248f178dc4bbca1",
+ "px": 1180,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/005.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:42:26",
+ "A": {
+  "px_w": 1180,
+  "px_h": 1650,
+  "aspect": 0.715,
+  "white_share": 0.037,
+  "dark_share": 0.17,
+  "saturation": 0.477,
+  "edge_density": 0.021,
+  "text_area": 0.078,
+  "h_seams": 49,
+  "v_seams": 28,
+  "dominant": "#724C45"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 133,
+  "ocr_zh": 0,
+  "ocr_latin": 128,
+  "zh_share": 0.0,
+  "headline_h": 0.0763,
+  "median_h": 0.0627,
+  "type_ratio": 1.22,
+  "text_coverage": 0.173,
+  "ocr_text": "If/your own skin isn't protection enough, get another Protex Extreme. The lightest, most flexible layer of thermal protection you can get NEPRYDEWAERWVEAR",
+  "blocks": [
+   {
+    "t": "isn't protection",
+    "h": 0.07632706451416016,
+    "x": 0.08778744701427611,
+    "y": 0.46510853762695625,
+    "w": 0.8097711736505682
+   },
+   {
+    "t": "enough, get another",
+    "h": 0.06951964569091795,
+    "x": 0.09493650209272225,
+    "y": 0.21589905130216835,
+    "w": 0.808052543159965
+   },
+   {
+    "t": "If/your own skin",
+    "h": 0.055867219924926825,
+    "x": 0.08929957916381819,
+    "y": 0.7206039778256992,
+    "w": 0.8092245888876749
+   },
+   {
+    "t": "Protex Extreme. The lightest, most flexible layer of thermal protection you can get NEPRYDEWAERWVEAR",
+    "h": 0.01169767427444468,
+    "x": 0.09756096995653062,
+    "y": 0.029000000056936814,
+    "w": 0.7967479785839161
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 156 (char 155)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "If your own skin isn't protection enough, get another.",
+   "why_it_won": "Cleverly uses the human body to illustrate the need for additional protection, creating a strong visual metaphor."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun and bold statement. The image and text work together to create a memorable and impactful ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual pun on skin vs. garment, clever copy, high impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "If your own skin isn't protection enough, get another.",
+   "why_it_won": "Bold visual pun merges body and garment; witty copy elevates product as essential armor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on skin vs. clothing as protection."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of imagery and text to convey a strong message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "If your own skin isn't protection enough, get another.",
+   "why_it_won": "Bold visual and text create a memorable impact."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provocative message about protection and vulnerability."
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "3753",
+ "year": 2019,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "Wunderman Thompson",
+ "advertiser": "Chimp Wear",
+ "title": "Slave to Fashion - Boy",
+ "md5": "8bd7ce1a5419c65a72065f0ad906c103",
+ "px": 2880,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/G-93-0285_1__Chimps_layouts_final-02.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:40:24",
+ "A": {
+  "px_w": 2880,
+  "px_h": 2160,
+  "aspect": 1.333,
+  "white_share": 0.0,
+  "dark_share": 0.667,
+  "saturation": 0.115,
+  "edge_density": 0.002,
+  "text_area": 0.004,
+  "h_seams": 32,
+  "v_seams": 42,
+  "dominant": "#262426"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 42,
+  "ocr_zh": 0,
+  "ocr_latin": 40,
+  "zh_share": 0.0,
+  "headline_h": 0.0768,
+  "median_h": 0.0657,
+  "type_ratio": 1.17,
+  "text_coverage": 0.025,
+  "ocr_text": "WHEN YOU ARE SLAVE TO FASHION， SOMEONE ELSE IS_TOO",
+  "blocks": [
+   {
+    "t": "YOU ARE",
+    "h": 0.07677399670636209,
+    "x": 0.7239490190548128,
+    "y": 0.6094215880356917,
+    "w": 0.07435151206122503
+   },
+   {
+    "t": "SLAVE TO FASHION，",
+    "h": 0.06850781970553932,
+    "x": 0.6630675950977403,
+    "y": 0.537946553801786,
+    "w": 0.13046136432223843
+   },
+   {
+    "t": "WHEN",
+    "h": 0.06293977101643877,
+    "x": 0.6744186043440192,
+    "y": 0.5702743007370452,
+    "w": 0.06250000000000011
+   },
+   {
+    "t": "SOMEONE ELSE IS_TOO",
+    "h": 0.034955279032389375,
+    "x": 0.605465114489956,
+    "y": 0.4585629094004352,
+    "w": 0.1699865871005588
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for child labor in fashion, using a child trapped by threads to convey urgency."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHEN YOU ARE A SLAVE TO FASHION, SOMEONE ELSE IS TOO",
+   "why_it_won": "Powerful visual metaphor and direct headline effectively convey the harsh reality of child labor in fashion."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor of child labor in fashion, enhanced by direct gaze and stark text. Evokes strong empathy and urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for child labor in fashion industry."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "When you are a slave to fashion, someone else is too.",
+   "why_it_won": "Powerful visual metaphor for child labor in fashion, emotionally arresting and conceptually tight."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful metaphor for child labor trapped in fashion's web."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful message on child labor in fashion industry."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHEN YOU ARE A SLAVE TO FASHION, SOMEONE ELSE IS TOO",
+   "why_it_won": "Powerful visual commentary on child labor in fashion."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the issue of child labor in fashion."
+  }
+ }
+}

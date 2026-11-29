@@ -1,0 +1,176 @@
+{
+ "id": "2804",
+ "year": 2012,
+ "group": "Digital / Social / Interactive",
+ "medal": "Gold",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "The Hong Kong Society for Rehabilitation",
+ "title": "A Good Button",
+ "md5": "9bc16cfe97198579856c7107388ac526",
+ "px": 1009,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/A-4B-0185.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:19:07",
+ "A": {
+  "px_w": 1009,
+  "px_h": 777,
+  "aspect": 1.299,
+  "white_share": 0.037,
+  "dark_share": 0.828,
+  "saturation": 0.031,
+  "edge_density": 0.019,
+  "text_area": 0.082,
+  "h_seams": 26,
+  "v_seams": 20,
+  "dominant": "#1D1B1B"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 72,
+  "ocr_zh": 0,
+  "ocr_latin": 72,
+  "zh_share": 0.0,
+  "headline_h": 0.1379,
+  "median_h": 0.029,
+  "type_ratio": 4.76,
+  "text_coverage": 0.111,
+  "ocr_text": "A cw BUTTON TASK WE WANT PEOPLE TO EXPERIENCE HOW CHALLENGING LIFE IS WITH A DISABILITY",
+  "blocks": [
+   {
+    "t": "cw BUTTON",
+    "h": 0.1379073749889027,
+    "x": 0.2543604682946493,
+    "y": 0.8075471710830164,
+    "w": 0.5915697631835938
+   },
+   {
+    "t": "A",
+    "h": 0.13018868186257104,
+    "x": 0.13081395491955886,
+    "y": 0.8094339613384148,
+    "w": 0.0726744155883789
+   },
+   {
+    "t": "TASK",
+    "h": 0.03495047185328104,
+    "x": 0.18880953120536226,
+    "y": 0.5127134433590038,
+    "w": 0.06860186767578125
+   },
+   {
+    "t": "WITH A DISABILITY",
+    "h": 0.02900110839249259,
+    "x": 0.1901915171497781,
+    "y": 0.23210120435807746,
+    "w": 0.16171963500976566
+   },
+   {
+    "t": "WE WANT PEOPLE",
+    "h": 0.026709139192259146,
+    "x": 0.19040697400864143,
+    "y": 0.3226415095406444,
+    "w": 0.1511627960205078
+   },
+   {
+    "t": "TO EXPERIENCE",
+    "h": 0.026660132717776674,
+    "x": 0.19186046687418615,
+    "y": 0.29220779175707345,
+    "w": 0.13081394958496093
+   },
+   {
+    "t": "HOW CHALLENGING LIFE IS",
+    "h": 0.024810096195765907,
+    "x": 0.1904069793329283,
+    "y": 0.2641509429603983,
+    "w": 0.22383720397949217
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear task statement and a compelling visual of a person, likely a testimonial, supporting the message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "A GOOD BUTTON",
+   "why_it_won": "Clearly states the campaign's purpose and visually supports it with a relevant image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear message and visual complement each other effectively, creating an informative and engaging presentation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful empathy through real human story and clean design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "A Good BUTTON",
+   "why_it_won": "Clever visual pun + emotional human story + clear social mission"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message on disability through clever visual pun and direct gaze."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful portrayal of disability awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "A Good Button",
+   "why_it_won": "Effectively raises awareness about disability challenges."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about disabilities and challenges."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "220",
+ "year": 1992,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "KCRC",
+ "title": "\"KCRC\" Corporate",
+ "md5": "17cc61482973c46ddf281f8e1da80248",
+ "px": 1828,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/097.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:04:51",
+ "A": {
+  "px_w": 1828,
+  "px_h": 2142,
+  "aspect": 0.853,
+  "white_share": 0.206,
+  "dark_share": 0.042,
+  "saturation": 0.244,
+  "edge_density": 0.047,
+  "text_area": 0.156,
+  "h_seams": 11,
+  "v_seams": 10,
+  "dominant": "#9E9A85"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the joy and innocence of childhood, evoking a sense of nostalgia and aspiration for simple happiness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Captures authentic, joyful moments of children playing, evoking a sense of innocence and happiness."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of photographs effectively captures the joy and innocence of children playing, creating a heartwarming and relatable scene."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Captures pure childhood joy through repeated candid moments."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Authentic childhood joy captured with emotional clarity and warmth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Captures pure childhood joy and connection in natural setting."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures joyful childhood moments in a nostalgic setting."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Joyful Moments of Childhood",
+   "why_it_won": "Captures the essence of childhood friendship."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the joy of childhood in a serene setting."
+  }
+ }
+}

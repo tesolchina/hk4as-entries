@@ -1,0 +1,211 @@
+{
+ "id": "453",
+ "year": 1994,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Cross Harbour",
+ "md5": "fe4bfe1c65b0a723c79c1531573b096e",
+ "px": 1284,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/075.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:18:31",
+ "A": {
+  "px_w": 1284,
+  "px_h": 1889,
+  "aspect": 0.68,
+  "white_share": 0.978,
+  "dark_share": 0.003,
+  "saturation": 0.002,
+  "edge_density": 0.026,
+  "text_area": 0.079,
+  "h_seams": 42,
+  "v_seams": 24,
+  "dominant": "#FBFBFB"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 178,
+  "ocr_zh": 62,
+  "ocr_latin": 77,
+  "zh_share": 0.446,
+  "headline_h": 0.0261,
+  "median_h": 0.0174,
+  "type_ratio": 1.5,
+  "text_coverage": 0.051,
+  "ocr_text": "COPY 14 Feb 1994 MTR1099f MTR-（rPss 4）.1.10 Reliablity Radio Lyrics：只恨一水隔天涯， 不知相會在何時， Radio Broadcast：過海隧道方面，龍尾經已排到⋯• Lyrics：不知相會在何時！ SFX：嚮號此起彼落 MVO：無論東隧舊隧，想暢通一路直去， SFX： Ouchhhhhh..•• 搭地下鐵路，話咁快就到！",
+  "blocks": [
+   {
+    "t": "COPY",
+    "h": 0.026148859024047844,
+    "x": 0.11856831230610493,
+    "y": 0.8814037081944526,
+    "w": 0.08988884757546817
+   },
+   {
+    "t": "Lyrics：只恨一水隔天涯，",
+    "h": 0.021924821853637644,
+    "x": 0.24540064593671318,
+    "y": 0.6336215752930412,
+    "w": 0.2700266445384306
+   },
+   {
+    "t": "MTR-（rPss 4）.1.10",
+    "h": 0.019000000000000017,
+    "x": 0.42307692616763815,
+    "y": 0.77900000012807,
+    "w": 0.21794871161965768
+   },
+   {
+    "t": "不知相會在何時，",
+    "h": 0.018999999999999906,
+    "x": 0.34615384412158773,
+    "y": 0.6090000003903406,
+    "w": 0.17094017477596507
+   },
+   {
+    "t": "搭地下鐵路，話咁快就到！",
+    "h": 0.01889534950256344,
+    "x": 0.3482906037465832,
+    "y": 0.45784883688476974,
+    "w": 0.2542734931497013
+   },
+   {
+    "t": "MVO：無論東隧舊隧，想暢通一路直去，",
+    "h": 0.01766279029846185,
+    "x": 0.2905982864334724,
+    "y": 0.5085000002846969,
+    "w": 0.3760683845071232
+   },
+   {
+    "t": "Radio Broadcast：過海隧道方面，龍尾經已排到⋯•",
+    "h": 0.017441860198974535,
+    "x": 0.15811965521112337,
+    "y": 0.5843023257218569,
+    "w": 0.5064102621639476
+   },
+   {
+    "t": "SFX：嚮號此起彼落",
+    "h": 0.01611627912521363,
+    "x": 0.2905982884323735,
+    "y": 0.5348837210662389,
+    "w": 0.18803419225356155
+   },
+   {
+    "t": "MTR1099f",
+    "h": 0.014742206096649224,
+    "x": 0.7713322743175675,
+    "y": 0.7804195950113558,
+    "w": 0.09195083730361042
+   },
+   {
+    "t": "Lyrics：不知相會在何時！",
+    "h": 0.014581395149230958,
+    "x": 0.25641025626960523,
+    "y": 0.5610000000985348,
+    "w": 0.2585470087387982
+   },
+   {
+    "t": "Reliablity Radio",
+    "h": 0.014534883499145557,
+    "x": 0.42307692377664474,
+    "y": 0.7354651163996521,
+    "w": 0.17735042572021487
+   },
+   {
+    "t": "SFX： Ouchhhhhh..••",
+    "h": 0.014534883499145557,
+    "x": 0.2905982942217045,
+    "y": 0.48546511657164815,
+    "w": 0.20085469414206109
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a popular song lyric to highlight the MTR's speed advantage over congested road tunnels."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a radio script to highlight the MTR's speed and convenience over traffic congestion."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses lyrics and sound effects to highlight the frustration of traffic and offers MTR as a quick solution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay merges song lyric with transit pain, witty and culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist script format turns radio ad into visual poetry."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist script conveys radio drama with poetic precision."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of sound and lyrics to convey reliability."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Creative use of radio broadcast format."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "document|none|none|none|none",
+   "figure": "none|none|none|none|none|none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Documentary style captures a moment in time."
+  }
+ }
+}

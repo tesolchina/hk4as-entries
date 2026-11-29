@@ -1,0 +1,148 @@
+{
+ "id": "1343",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Sony ",
+ "title": "Fitting Room",
+ "md5": "f0925b5a15c84d2c1fed133a4702e9be",
+ "px": 2358,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/026.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:25:21",
+ "A": {
+  "px_w": 2358,
+  "px_h": 1410,
+  "aspect": 1.672,
+  "white_share": 0.102,
+  "dark_share": 0.143,
+  "saturation": 0.128,
+  "edge_density": 0.04,
+  "text_area": 0.109,
+  "h_seams": 7,
+  "v_seams": 12,
+  "dominant": "#7F7A71"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 69,
+  "ocr_zh": 5,
+  "ocr_latin": 52,
+  "zh_share": 0.088,
+  "headline_h": 0.0343,
+  "median_h": 0.0248,
+  "type_ratio": 1.38,
+  "text_coverage": 0.016,
+  "ocr_text": "Sonet Sony 優質育 熱線 2927 3888 VO: So-net broadband users just aren't used to waiting.",
+  "blocks": [
+   {
+    "t": "Sonet Sony 優質育",
+    "h": 0.034282687031630954,
+    "x": 0.7133977335050986,
+    "y": 0.27184901280477236,
+    "w": 0.16620082709625472
+   },
+   {
+    "t": "熱線 2927 3888",
+    "h": 0.024822695035460973,
+    "x": 0.781976741102922,
+    "y": 0.23758865249310512,
+    "w": 0.16715116881030012
+   },
+   {
+    "t": "VO: So-net broadband users just aren't used to waiting.",
+    "h": 0.022035408020019576,
+    "x": 0.6772689158309578,
+    "y": 0.03628512237701553,
+    "w": 0.28790384151856707
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The campaign effectively uses a multi-panel narrative to convey the speed of So-net broadband."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The ad effectively uses a series of candid-looking shots to convey a sense of impatience and the benefit of speed."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a series of candid, documentary-style photos to convey a sense of real-life situations, subtly implying the product's relevance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Real-life scenes show impatience with dial-up, contrasting with So-net’s speed."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Subtle storytelling shows impatience with daily waits, implying broadband speed."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Shows daily life contrast with broadband speed benefit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative portrayal of waiting in a humorous context."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "So-net broadband users just aren't used to waiting.",
+   "why_it_won": "Effective portrayal of waiting and frustration."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative depiction of waiting and impatience."
+  }
+ }
+}

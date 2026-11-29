@@ -1,0 +1,211 @@
+{
+ "id": "4091",
+ "year": 2023,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "McDonald's Hong Kong",
+ "title": "McDiploma",
+ "md5": "c4f8ca0e8be50eec3d97d469d7003a17",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/L-172-0248_1__McDiploma_2000x3400_RGB_KamFan.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:53:37",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2000,
+  "aspect": 1.7,
+  "white_share": 0.019,
+  "dark_share": 0.686,
+  "saturation": 0.164,
+  "edge_density": 0.141,
+  "text_area": 0.411,
+  "h_seams": 1,
+  "v_seams": 1,
+  "dominant": "#2F2E2A"
+ },
+ "B": {
+  "ocr_blocks": 47,
+  "ocr_chars": 1524,
+  "ocr_zh": 5,
+  "ocr_latin": 1456,
+  "zh_share": 0.003,
+  "headline_h": 0.0404,
+  "median_h": 0.015,
+  "type_ratio": 2.69,
+  "text_coverage": 0.129,
+  "ocr_text": "MCDIPLOMA ELEVATING THE PERCEPTION OF BURGER-FLIPPERS INTO CERTIFIED BUSINESS SCHOOL GRADUATES ▶ CHALLENGE The public has had a stereotyped perception of a MicDonald's job - that it is not a proper career and only a job reserved for people with low education. No one is willing to wear its uniform, treating it as a part time job only. This severely impacts McDonald's recruitment efforts.We wanted to reshape this negative perception to the public and showcase the learning and development opportunities of a McDonald's career. ▶ IDEA We decided to turn this unattractive McDonald's uniform into a graduation Ar gown, meaning we offered our restaurant managers a training programme which is certified by the government and equivalent to a bachelor's degree. We gave our managers the official university graduation they never had and even replaced their manager profile pics to their qraduation portraits. Our managers can now put their McDiploma certificates on their Linkedin resume with pride. We gave the McDonald's uniform its proper value. When the public see it, they will now think of degree graduates, and not burger flippers anymore. ▶ RESULTS 222 restaurant mangers received their first ce",
+  "blocks": [
+   {
+    "t": "uSD1.2M",
+    "h": 0.04038972473144531,
+    "x": 0.48346223592485116,
+    "y": 0.2889726534602536,
+    "w": 0.07225037069881668
+   },
+   {
+    "t": "109%+",
+    "h": 0.03711111068725592,
+    "x": 0.4069767447566074,
+    "y": 0.28888888901926857,
+    "w": 0.0668604637594784
+   },
+   {
+    "t": "MCDIPLOMA",
+    "h": 0.03500000000000003,
+    "x": 0.4345930260741854,
+    "y": 0.8244999994860764,
+    "w": 0.13081394868738505
+   },
+   {
+    "t": "98%",
+    "h": 0.03459259223937994,
+    "x": 0.41715116172132405,
+    "y": 0.35800000060332127,
+    "w": 0.046511629889993134
+   },
+   {
+    "t": "77%+",
+    "h": 0.03459259223937983,
+    "x": 0.4912790689739737,
+    "y": 0.35800000061360926,
+    "w": 0.05813953624052154
+   },
+   {
+    "t": "ELEVATING THE PERCEPTION OF BURGER-FLIPPERS",
+    "h": 0.027203703880310015,
+    "x": 0.31395348537707873,
+    "y": 0.676499999840493,
+    "w": 0.3706395407284007
+   },
+   {
+    "t": "INTO CERTIFIED BUSINESS SCHOOL GRADUATES",
+    "h": 0.027160493850707956,
+    "x": 0.32267442187336,
+    "y": 0.6444444444385242,
+    "w": 0.3531976677389706
+   },
+   {
+    "t": "even increased job applications to",
+    "h": 0.02076374149322502,
+    "x": 0.26295212398957385,
+    "y": 0.3022066296613257,
+    "w": 0.13250513413373166
+   },
+   {
+    "t": "flippers anymore.",
+    "h": 0.020700239181518643,
+    "x": 0.46194187432472106,
+    "y": 0.4266882009476063,
+    "w": 0.0673484847124885
+   },
+   {
+    "t": "《Recognized their 222 Restaurant General Managers in the",
+    "h": 0.019628364562988332,
+    "x": 0.7121373155339434,
+    "y": 0.07180071143118227,
+    "w": 0.20941605511833639
+   },
+   {
+    "t": "No one is willing to wear its uniform, treating it as a",
+    "h": 0.01951001548767095,
+    "x": 0.26156302692838895,
+    "y": 0.5131616035327393,
+    "w": 0.19054403866038605
+   },
+   {
+    "t": "We gave our managers the official university graduation they never had and",
+    "h": 0.01749999999999996,
+    "x": 0.4636627862414901,
+    "y": 0.5134999998986576,
+    "w": 0.27470931109260116
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly transforms a McDonald's uniform into a graduation gown, elevating the brand's perception and attracting talent."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "ELEVATING THE PERCEPTION OF BURGER-FLIPPERS INTO CERTIFIED BUSINESS SCHOOL GRADUATES",
+   "why_it_won": "Effectively uses visual contrast to convey a powerful message of career advancement and changing perceptions."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "It effectively contrasts the old uniform with a graduation gown, symbolizing career advancement and challenging stereotypes."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Rebranded fast food jobs as degree-level careers via graduation gown visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Elevating burger-flippers into certified business school grads",
+   "why_it_won": "Reframes fast food work as prestigious via visual metaphor and certified achievement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Rebranded fast food jobs as prestigious degrees via visual pun and irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Transformed perceptions of fast food careers into aspirational achievements."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Elevating the perception of burger-flippers",
+   "why_it_won": "Creative approach to changing perceptions of fast food careers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Elevated perception of fast food jobs through innovative branding."
+  }
+ }
+}

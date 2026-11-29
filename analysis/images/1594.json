@@ -1,0 +1,126 @@
+{
+ "id": "1594",
+ "year": 2006,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Getz Bros. & Co. (Hong Kong) Limited",
+ "title": "Fire / Zoo / Street",
+ "md5": "524297c5634d046f8591f23321ca0b66",
+ "px": 372,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/090.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:45:11",
+ "A": {
+  "px_w": 372,
+  "px_h": 1331,
+  "aspect": 0.279,
+  "white_share": 0.33,
+  "dark_share": 0.001,
+  "saturation": 0.143,
+  "edge_density": 0.02,
+  "text_area": 0.022,
+  "h_seams": 51,
+  "v_seams": 15,
+  "dominant": "#969089"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a visual pun to highlight the slim chances of getting a date, making it memorable and humorous."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Chance of a fresh bite of tonight",
+   "why_it_won": "Cleverly uses visual contrast and irony to highlight the product's benefit in a memorable way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad cleverly uses visual puns to illustrate complex mathematical concepts in a simple, engaging way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual puns + irony make stats unforgettable in bold, sexy scenes."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Chances of a freak fire at the height",
+   "why_it_won": "Visual puns + irony make danger absurdly memorable"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual puns + irony make stats unforgettable and provocative."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual impact and creative concept."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Chances of a house fire or flooding",
+   "why_it_won": "Strong visual impact with a clever juxtaposition."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative blend of art and mathematics."
+  }
+ }
+}

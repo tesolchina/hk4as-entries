@@ -1,0 +1,211 @@
+{
+ "id": "75",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Waly Decorative Products ",
+ "title": "Waly Carpet",
+ "md5": "888ea16d72f0c9c2387c34dff58011e6",
+ "px": 471,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/066b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:57:06",
+ "A": {
+  "px_w": 471,
+  "px_h": 1584,
+  "aspect": 0.297,
+  "white_share": 0.854,
+  "dark_share": 0.078,
+  "saturation": 0.052,
+  "edge_density": 0.069,
+  "text_area": 0.23,
+  "h_seams": 33,
+  "v_seams": 11,
+  "dominant": "#E3E2E1"
+ },
+ "B": {
+  "ocr_blocks": 35,
+  "ocr_chars": 410,
+  "ocr_zh": 0,
+  "ocr_latin": 405,
+  "zh_share": 0.0,
+  "headline_h": 0.0196,
+  "median_h": 0.0163,
+  "type_ratio": 1.2,
+  "text_coverage": 0.216,
+  "ocr_text": "BRONZE Advertiser WALY DECORATIVE PRODUCTS Product/Sereice WALY CARPET Entry Title WALY CARPET Agency GREY ADVERTISING HONG KONG LTD Creative Director LEONIE KI/CHRIS KYME Writer CHRIS KYME/JETHRO CHAN Art Director MICHAEL CHEUNG Client Service CAROL CHEUNG Photographer JONATHAN BRADE Print Production GARY WONG/GARY CHEUNG Agency Producer FANNY LAM Production House THE FILM FACTORY Director LOUIS NG Cameraman LESTER WONG Editor NELSON NG Music ANDREW HAGEN - SCHTUNG MUSIC",
+  "blocks": [
+   {
+    "t": "Entry Title",
+    "h": 0.01957985115051275,
+    "x": 0.3994211701276695,
+    "y": 0.6397265941481152,
+    "w": 0.23026296185323286
+   },
+   {
+    "t": "CHRIS KYME/JETHRO CHAN",
+    "h": 0.01940978622436529,
+    "x": 0.18306412148699228,
+    "y": 0.47454448426208773,
+    "w": 0.6590052132654672
+   },
+   {
+    "t": "GARY WONG/GARY CHEUNG",
+    "h": 0.018842118263244667,
+    "x": 0.1663508279595025,
+    "y": 0.3017982213416621,
+    "w": 0.7006984929043035
+   },
+   {
+    "t": "JONATHAN BRADE",
+    "h": 0.01852153015136715,
+    "x": 0.2827360785386349,
+    "y": 0.3451987545685147,
+    "w": 0.4677756466849484
+   },
+   {
+    "t": "Photographer",
+    "h": 0.018020575523376436,
+    "x": 0.3830864823554346,
+    "y": 0.3622768414437305,
+    "w": 0.27132703479291614
+   },
+   {
+    "t": "ANDREW HAGEN -",
+    "h": 0.01773192024230963,
+    "x": 0.29940729265076654,
+    "y": 0.04150335284459783,
+    "w": 0.4510486230304345
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.017509901046752874,
+    "x": 0.34166666125580325,
+    "y": 0.275990099042988,
+    "w": 0.35833334360861213
+   },
+   {
+    "t": "HONG KONG LTD",
+    "h": 0.01749999999999985,
+    "x": 0.30416666132069387,
+    "y": 0.5630000003016433,
+    "w": 0.4208333436086122
+   },
+   {
+    "t": "LEONIE KI/CHRIS KYME",
+    "h": 0.01732673263549811,
+    "x": 0.23750001007889912,
+    "y": 0.5198019802240055,
+    "w": 0.554166646116109
+   },
+   {
+    "t": "Agency",
+    "h": 0.017326732635498,
+    "x": 0.4333333309030902,
+    "y": 0.5977722773909968,
+    "w": 0.16250000256881963
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.017326732635498,
+    "x": 0.33333333261048637,
+    "y": 0.5383663368258154,
+    "w": 0.3624999948623606
+   },
+   {
+    "t": "Cameraman",
+    "h": 0.017202470779418944,
+    "x": 0.3907248478424271,
+    "y": 0.14527086418163804,
+    "w": 0.2640081848761048
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Bronze award."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "BRONZE",
+   "why_it_won": "The ad effectively uses a bronze coin to symbolize the award, creating a clear and direct visual representation."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The image is a simple, clear display of award information, with a bronze medal at the top."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist object focus, clean typography, strong brand identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object focus, strong brand identity, clean typographic hierarchy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist product focus, clean layout, strong branding"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of carpet design showcased effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "WALY CARPET",
+   "why_it_won": "Strong visual representation of the product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of simplicity and elegance in design."
+  }
+ }
+}

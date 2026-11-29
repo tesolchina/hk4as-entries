@@ -1,0 +1,134 @@
+{
+ "id": "1338",
+ "year": 2003,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Publicis",
+ "advertiser": "Junma Speedmaster Express ",
+ "title": "Cake",
+ "md5": "91ec66ddaaa18559248c341b2fbd7da7",
+ "px": 1113,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/021.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:25:16",
+ "A": {
+  "px_w": 1113,
+  "px_h": 787,
+  "aspect": 1.414,
+  "white_share": 0.033,
+  "dark_share": 0.0,
+  "saturation": 0.24,
+  "edge_density": 0.015,
+  "text_area": 0.049,
+  "h_seams": 21,
+  "v_seams": 29,
+  "dominant": "#C6BDBA"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 10,
+  "ocr_zh": 0,
+  "ocr_latin": 10,
+  "zh_share": 0.0,
+  "headline_h": 0.2779,
+  "median_h": 0.2779,
+  "type_ratio": 1.0,
+  "text_coverage": 0.075,
+  "ocr_text": "Stadmaster",
+  "blocks": [
+   {
+    "t": "Stadmaster",
+    "h": 0.27792449044709167,
+    "x": 0.46568156162353036,
+    "y": 0.18648560050425744,
+    "w": 0.2694569702148437
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a birthday cake in a box to symbolize fast, careful delivery for a courier service."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "Speedmaster Express with wings.",
+   "why_it_won": "Cleverly uses a birthday cake in a box to symbolize fast, careful delivery, creating a warm, memorable image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a birthday cake in a delivery box with sparklers effectively conveys speed and special delivery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrates delivery speed with cake surprise in box."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Celebrates delivery speed with cake + sparklers in box."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrates delivery speed with cake surprise in box."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of packaging to celebrate a cake."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Celebrate with Speedmaster Delivery",
+   "why_it_won": "Clever use of packaging to convey joy."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative juxtaposition of cake and box."
+  }
+ }
+}

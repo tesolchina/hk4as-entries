@@ -1,0 +1,169 @@
+{
+ "id": "383",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "BSB Hong Kong",
+ "advertiser": "Media Magazine ",
+ "title": "A To Z",
+ "md5": "ac7632100f64a3200fa7e427e07c7ba6",
+ "px": 1453,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/022.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:14:32",
+ "A": {
+  "px_w": 1453,
+  "px_h": 856,
+  "aspect": 1.697,
+  "white_share": 0.82,
+  "dark_share": 0.001,
+  "saturation": 0.012,
+  "edge_density": 0.174,
+  "text_area": 0.683,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#F1F1EF"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 73,
+  "ocr_zh": 0,
+  "ocr_latin": 68,
+  "zh_share": 0.0,
+  "headline_h": 0.0193,
+  "median_h": 0.0113,
+  "type_ratio": 1.71,
+  "text_coverage": 0.007,
+  "ocr_text": "The complete A-Z of Aslan advertising. AD AOEYC 000 TEDIA MAGAZI HIVERY KWNF REAINTI HO",
+  "blocks": [
+   {
+    "t": "The complete A-Z of Aslan advertising.",
+    "h": 0.019301441205580083,
+    "x": 0.033380378384287666,
+    "y": 0.908571511774521,
+    "w": 0.26317910766601565
+   },
+   {
+    "t": "000",
+    "h": 0.014814813999247223,
+    "x": 0.7529069767824039,
+    "y": 0.40987654369173443,
+    "w": 0.014534883499145557
+   },
+   {
+    "t": "AD AOEYC",
+    "h": 0.0123456791422768,
+    "x": 0.03343023182327069,
+    "y": 0.7604938271223667,
+    "w": 0.037790699005126965
+   },
+   {
+    "t": "TEDIA MAGAZI",
+    "h": 0.010239158300066165,
+    "x": 0.7529069765698202,
+    "y": 0.15025466901099394,
+    "w": 0.050872093200683643
+   },
+   {
+    "t": "HIVERY",
+    "h": 0.007640067911714676,
+    "x": 0.940406976456242,
+    "y": 0.12818336165292565,
+    "w": 0.02761627960205082
+   },
+   {
+    "t": "KWNF REAINTI HO",
+    "h": 0.007407406999623611,
+    "x": 0.7572674412810226,
+    "y": 0.11604938293365863,
+    "w": 0.06104651260375982
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This entry provides a comprehensive, well-organized, and informative overview of Asian advertising, making it a valuable resource."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "The complete A-Z of Asian advertising.",
+   "why_it_won": "Clear, concise, and informative. A well-executed pure type ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "It's a comprehensive, well-organized, and informative guide to Asian advertising, offering a valuable resource for professionals in the field."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty A-Z satire on Asian ad industry tropes, sharp and comprehensive."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "The complete A-Z of Asian advertising.",
+   "why_it_won": "Witty, exhaustive typographic satire on industry clichés, cleverly structured as a reference guide."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty A-Z satire of Asian ad industry tropes with sharp, deadpan humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to advertising in Asia."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "The complete A-Z of Asian advertising.",
+   "why_it_won": "Innovative approach to advertising terminology."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "A comprehensive guide to Asian advertising."
+  }
+ }
+}

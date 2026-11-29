@@ -1,0 +1,134 @@
+{
+ "id": "2815",
+ "year": 2012,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "Westone (Thinking Group)",
+ "title": "Tunnel",
+ "md5": "b068f4b07933f05d7611e6c2c9583c9d",
+ "px": 2797,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/B-13-0196_1__Westone-Tunnel_72dpi.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:19:45",
+ "A": {
+  "px_w": 2797,
+  "px_h": 2000,
+  "aspect": 1.399,
+  "white_share": 0.322,
+  "dark_share": 0.13,
+  "saturation": 0.118,
+  "edge_density": 0.055,
+  "text_area": 0.194,
+  "h_seams": 6,
+  "v_seams": 3,
+  "dominant": "#747879"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 9,
+  "ocr_zh": 0,
+  "ocr_latin": 7,
+  "zh_share": 0.0,
+  "headline_h": 0.0266,
+  "median_h": 0.0266,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "3Westone®",
+  "blocks": [
+   {
+    "t": "3Westone®",
+    "h": 0.026573170661926215,
+    "x": 0.7834302313090016,
+    "y": 0.04049999992824316,
+    "w": 0.1148255834245443
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses acoustic foam to depict a chaotic scene, visually representing noise isolation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visually striking representation of noise isolation using acoustic foam figures in a chaotic scene."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual metaphor of a sound-absorbing environment effectively communicates the product's benefit of noise isolation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Surreal noise-free zone contrasts chaotic human scenes, highlighting earphone value."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Surreal noise-free world visually sells earphone isolation power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative 3D pixelation shows noise isolation in chaotic space."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative representation of sound isolation in a crowded environment."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Noise Isolation in a Chaotic World",
+   "why_it_won": "Unique visual representation of noise isolation concept."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of materials to depict human interaction."
+  }
+ }
+}

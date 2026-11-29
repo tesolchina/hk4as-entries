@@ -1,0 +1,176 @@
+{
+ "id": "2984",
+ "year": 2010,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Greenpeace",
+ "title": "Melt",
+ "md5": "23af83e3f9ab3ea663eca281cd728f6f",
+ "px": 800,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/I-54-0684_1__Greenpeace%20Melt.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:08:46",
+ "A": {
+  "px_w": 800,
+  "px_h": 565,
+  "aspect": 1.416,
+  "white_share": 0.687,
+  "dark_share": 0.039,
+  "saturation": 0.013,
+  "edge_density": 0.202,
+  "text_area": 0.537,
+  "h_seams": 6,
+  "v_seams": 0,
+  "dominant": "#D3D3D2"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 71,
+  "ocr_zh": 28,
+  "ocr_latin": 25,
+  "zh_share": 0.528,
+  "headline_h": 0.1319,
+  "median_h": 0.0287,
+  "type_ratio": 4.6,
+  "text_coverage": 0.04,
+  "ocr_text": "GREENPEACE htpxAcart 30.org.cn/ 络駕駁，G -路維毀、每天，私家車排 2%・丸 草機暖化，引效冰肝融化•9.22支持無車日",
+  "blocks": [
+   {
+    "t": "草機暖化，引效冰肝融化•9.22支持無車日",
+    "h": 0.13189447635294016,
+    "x": 0.8067075112433854,
+    "y": 0.16160046680725293,
+    "w": 0.1801685791015626
+   },
+   {
+    "t": "-路維毀、每天，私家車排",
+    "h": 0.056953124891934936,
+    "x": 0.5619790441641753,
+    "y": 0.32821679388171165,
+    "w": 0.12191313934326176
+   },
+   {
+    "t": "GREENPEACE",
+    "h": 0.034979423112301844,
+    "x": 0.8328488364108166,
+    "y": 0.9423868319035786,
+    "w": 0.14825581359863282
+   },
+   {
+    "t": "2%・丸",
+    "h": 0.028675746647561895,
+    "x": 0.7627121328622011,
+    "y": 0.2810575215261947,
+    "w": 0.03757856369018553
+   },
+   {
+    "t": "络駕駁，G",
+    "h": 0.025192703809008732,
+    "x": 0.49736800960869015,
+    "y": 0.37387345058826815,
+    "w": 0.04902576446533208
+   },
+   {
+    "t": "htpxAcart",
+    "h": 0.019014263288157474,
+    "x": 0.8309923011395057,
+    "y": 0.9198529046721595,
+    "w": 0.045703014373779216
+   },
+   {
+    "t": "30.org.cn/",
+    "h": 0.016574569194242605,
+    "x": 0.943313953263706,
+    "y": 0.9218106998075145,
+    "w": 0.039244186401367176
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses tire tracks to illustrate the environmental impact of cars, making a strong, urgent statement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "一路駕駛,同時一路摧毀。",
+   "why_it_won": "Clever visual pun illustrating the destructive impact of driving on the environment."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses tire tracks to illustrate the destructive impact of cars on both urban environments and nature."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Tire tracks reveal environmental destruction; powerful visual metaphor for pollution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Tire tracks made of pollution icons visually scream environmental cost of driving."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Tire tracks reveal environmental damage; clever, impactful visual metaphor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of tire tracks to convey environmental message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "One road, same path, different future",
+   "why_it_won": "Creative depiction of environmental impact through tire tracks."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of environmental issues."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "84",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Wheel",
+ "md5": "0b1d1234ab06d01de43d3eeebb8bc0ce",
+ "px": 504,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/068d.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:57:44",
+ "A": {
+  "px_w": 504,
+  "px_h": 1416,
+  "aspect": 0.356,
+  "white_share": 0.862,
+  "dark_share": 0.039,
+  "saturation": 0.005,
+  "edge_density": 0.068,
+  "text_area": 0.214,
+  "h_seams": 21,
+  "v_seams": 11,
+  "dominant": "#E5E5E5"
+ },
+ "B": {
+  "ocr_blocks": 32,
+  "ocr_chars": 346,
+  "ocr_zh": 0,
+  "ocr_latin": 337,
+  "zh_share": 0.0,
+  "headline_h": 0.0532,
+  "median_h": 0.0204,
+  "type_ratio": 2.61,
+  "text_coverage": 0.225,
+  "ocr_text": "SILVER HONG KON 5 4 A'S Advertiser MASS TRANSIT RAILWAY CORPORATION Product/ Seruice UNDERGROUND RAILWAY Entry Title W/HEEL Agency J. WALTER THOMPSON HK LTD Creatiee Director GARY CHUI/STANLEY WONG Writer GARY CHUI/DEBORAH HOSKING Art Director STANLEY WONG Client Sereice BENJAMIN NG/TOM KAO Agency Producer SODY KO Production House MOVIOLA Director MAISY CHOI Cameraman RICHARD WONG Editor CHAN CHUN YAT",
+  "blocks": [
+   {
+    "t": "HONG",
+    "h": 0.053197681427001875,
+    "x": 0.26865964849073937,
+    "y": 0.8510315866734259,
+    "w": 0.1985665439219957
+   },
+   {
+    "t": "4 A'S",
+    "h": 0.049711967468261675,
+    "x": 0.6288685238726001,
+    "y": 0.8109931724134621,
+    "w": 0.08822812926903201
+   },
+   {
+    "t": "KON",
+    "h": 0.037463741302490305,
+    "x": 0.45926006926356167,
+    "y": 0.8654956752210968,
+    "w": 0.16431245910987424
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.02650407028198254,
+    "x": 0.37358071521655545,
+    "y": 0.5535116388731085,
+    "w": 0.22428525431772295
+   },
+   {
+    "t": "J. WALTER THOMPSON HK LTD",
+    "h": 0.023957756042480405,
+    "x": 0.13422077965952256,
+    "y": 0.488190442374113,
+    "w": 0.6989960831202817
+   },
+   {
+    "t": "Product/ Seruice",
+    "h": 0.02212973785400385,
+    "x": 0.33052085322905955,
+    "y": 0.6044874566782736,
+    "w": 0.30630523167299417
+   },
+   {
+    "t": "BENJAMIN NG/TOM KAO",
+    "h": 0.02200000000000002,
+    "x": 0.2122448935611441,
+    "y": 0.29499999960504575,
+    "w": 0.5510204186600246
+   },
+   {
+    "t": "UNDERGROUND RAILWAY",
+    "h": 0.02180232620239264,
+    "x": 0.18367347812258797,
+    "y": 0.585755813665237,
+    "w": 0.6040816146336245
+   },
+   {
+    "t": "MASS TRANSIT RAILWAY",
+    "h": 0.02110089683532712,
+    "x": 0.1996362944929626,
+    "y": 0.6536548659315041,
+    "w": 0.5762759862321146
+   },
+   {
+    "t": "Agency",
+    "h": 0.020796062469482512,
+    "x": 0.40793385121377357,
+    "y": 0.5070438292635815,
+    "w": 0.15556086850969975
+   },
+   {
+    "t": "GARY CHUI/DEBORAH HOSKING",
+    "h": 0.020558139801025388,
+    "x": 0.12244898011108693,
+    "y": 0.3924418606268876,
+    "w": 0.72653061084533
+   },
+   {
+    "t": "W/HEEL",
+    "h": 0.02054801940917972,
+    "x": 0.40398643857979655,
+    "y": 0.5391445950931362,
+    "w": 0.16753732488396467
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Silver award."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It provides credits for an ad titled 'WHEEL'."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an entry board, not an advertisement. It clearly lists the credits for an award-winning entry."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: coin as wheel for transit award."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "Clever visual pun: coin as wheel, honoring transit innovation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: coin as wheel, symbolizing transit innovation."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of urban transport."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHEEL",
+   "why_it_won": "Effective visual representation of the underground railway concept."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of public transport."
+  }
+ }
+}

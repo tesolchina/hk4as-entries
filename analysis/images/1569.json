@@ -1,0 +1,190 @@
+{
+ "id": "1569",
+ "year": 2006,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Cathay Pacific Airways",
+ "title": "\"My First Love\" / \"My Brother & Me\" & \"Kai Tak Boys\" Giant Mo",
+ "md5": "55959d7ed67ee5f8864e05c7b1ac9c90",
+ "px": 370,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/041.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:43:23",
+ "A": {
+  "px_w": 370,
+  "px_h": 1594,
+  "aspect": 0.232,
+  "white_share": 0.131,
+  "dark_share": 0.075,
+  "saturation": 0.354,
+  "edge_density": 0.074,
+  "text_area": 0.248,
+  "h_seams": 5,
+  "v_seams": 0,
+  "dominant": "#9E9B7F"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 46,
+  "ocr_zh": 43,
+  "ocr_latin": 1,
+  "zh_share": 0.977,
+  "headline_h": 0.0624,
+  "median_h": 0.0147,
+  "type_ratio": 4.26,
+  "text_coverage": 0.083,
+  "ocr_text": "童萼慣4 雞真 核月 基胃■藥新空六十園年 奉賀國本風率六士图年 製放 愛育溫青表量 容翠春吾顿严 E世事者",
+  "blocks": [
+   {
+    "t": "童萼慣4",
+    "h": 0.06238419342041013,
+    "x": 0.03400159256743041,
+    "y": 0.8878365179326411,
+    "w": 0.6983803058492727
+   },
+   {
+    "t": "製放",
+    "h": 0.035058139801025345,
+    "x": 0.2625000032299384,
+    "y": 0.25999999957672826,
+    "w": 0.2687499934229357
+   },
+   {
+    "t": "基胃■藥新空六十園年",
+    "h": 0.016058139324188203,
+    "x": 0.04374999968750002,
+    "y": 0.6424418605967295,
+    "w": 0.53125
+   },
+   {
+    "t": "愛育溫青表量",
+    "h": 0.014887989997863782,
+    "x": 0.056098480757823616,
+    "y": 0.2222071678161317,
+    "w": 0.31280303823536837
+   },
+   {
+    "t": "容翠春吾顿严",
+    "h": 0.014656394004821771,
+    "x": 0.05558698082652621,
+    "y": 0.20847392422396815,
+    "w": 0.3140146650117019
+   },
+   {
+    "t": "E世事者",
+    "h": 0.013636047363281278,
+    "x": 0.6559464850933704,
+    "y": 0.2758854647411897,
+    "w": 0.21935703014505326
+   },
+   {
+    "t": "奉賀國本風率六士图年",
+    "h": 0.013500000000000068,
+    "x": 0.2312499964030264,
+    "y": 0.30650000001958366,
+    "w": 0.5125000065770642
+   },
+   {
+    "t": "核月",
+    "h": 0.01163953495025627,
+    "x": 0.2500000005319545,
+    "y": 0.8168604652465212,
+    "w": 0.10624999835573395
+   },
+   {
+    "t": "雞真",
+    "h": 0.010244185924530025,
+    "x": 0.256249998043234,
+    "y": 0.8415000000806941,
+    "w": 0.10000000328853209
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes nostalgia and a sense of shared history, connecting with the audience's personal memories and cultural identity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "MY FIRST LOVE",
+   "why_it_won": "Evokes nostalgia for Hong Kong's past through classic movie poster aesthetics and themes."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The poster uses a collage of illustrations to depict different scenes and characters, creating a sense of nostalgia and storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Nostalgic storytelling with emotional family bonds across generations."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "童夢情緣",
+   "why_it_won": "Nostalgic visuals + layered typography evoke Hong Kong’s cinematic golden age."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Nostalgic youth imagery, strong emotional pull, cultural resonance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "nostalgic",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of childhood memories."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "nostalgic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Celebrating Hong Kong's Cultural Heritage",
+   "why_it_won": "Captures the essence of nostalgia and community spirit."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Celebrates cultural heritage through nostalgic imagery."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "660",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Dentsu, Young & Rubicam ",
+ "advertiser": "Kraft Foods (Asia Pacific) Ltd ",
+ "title": "Cooler",
+ "md5": "329539e368c553397548685fba434619",
+ "px": 513,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/094.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:36:01",
+ "A": {
+  "px_w": 513,
+  "px_h": 2199,
+  "aspect": 0.233,
+  "white_share": 0.258,
+  "dark_share": 0.069,
+  "saturation": 0.282,
+  "edge_density": 0.121,
+  "text_area": 0.395,
+  "h_seams": 4,
+  "v_seams": 2,
+  "dominant": "#A89F93"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 43,
+  "ocr_zh": 40,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0376,
+  "median_h": 0.0184,
+  "type_ratio": 2.04,
+  "text_coverage": 0.058,
+  "ocr_text": "保天 奇妙奶 （天 奇妙奶 長夫 奇妙奶 奇妙奶 （夫 奇妙奶 奇妙奶 超高温 萃奶 保鲜装里乳牛 3种口味选择",
+  "blocks": [
+   {
+    "t": "奇妙奶",
+    "h": 0.03755498019131742,
+    "x": 0.6162951876608286,
+    "y": 0.07878655597104112,
+    "w": 0.23515388102846846
+   },
+   {
+    "t": "奇妙奶",
+    "h": 0.03412503329190342,
+    "x": 0.3290584399914683,
+    "y": 0.3336284943483804,
+    "w": 0.2138306287476061
+   },
+   {
+    "t": "奇妙奶",
+    "h": 0.031688327789306636,
+    "x": 0.09538670171260641,
+    "y": 0.07915323043275257,
+    "w": 0.2143729540160658
+   },
+   {
+    "t": "奇妙奶",
+    "h": 0.028241627433083227,
+    "x": 0.35540476597788107,
+    "y": 0.09981859028762674,
+    "w": 0.24578104872647888
+   },
+   {
+    "t": "奇妙奶",
+    "h": 0.02151898990977885,
+    "x": 0.48124305798918954,
+    "y": 0.532132423387223,
+    "w": 0.14293054662325966
+   },
+   {
+    "t": "奇妙奶",
+    "h": 0.02044790788130335,
+    "x": 0.29874323550788656,
+    "y": 0.5298928910491747,
+    "w": 0.13251352866799915
+   },
+   {
+    "t": "超高温",
+    "h": 0.018500486720692044,
+    "x": 0.6474938394611613,
+    "y": 0.07224927031593842,
+    "w": 0.10834565515184214
+   },
+   {
+    "t": "萃奶",
+    "h": 0.018333060524680422,
+    "x": 0.7310085760547879,
+    "y": 0.0824921689591962,
+    "w": 0.12359748276291194
+   },
+   {
+    "t": "保鲜装里乳牛",
+    "h": 0.017526777440851404,
+    "x": 0.17916667921250704,
+    "y": 0.025316455518457737,
+    "w": 0.6374999762509119
+   },
+   {
+    "t": "長夫",
+    "h": 0.011818181818181839,
+    "x": 0.3791666685174186,
+    "y": 0.3631818182277128,
+    "w": 0.09166666320325795
+   },
+   {
+    "t": "（夫",
+    "h": 0.010929450121792916,
+    "x": 0.40833333465098465,
+    "y": 0.12636363654376448,
+    "w": 0.14999999703136402
+   },
+   {
+    "t": "3种口味选择",
+    "h": 0.010913516824895608,
+    "x": 0.3416666700274595,
+    "y": 0.013631937730112509,
+    "w": 0.299999994062728
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a cow as a refrigerator for milk cartons is clever and memorable, effectively conveying freshness and variety."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "保鲜装里的乳牛 3种口味选择",
+   "why_it_won": "Cleverly visualizes fresh milk directly from the source, emphasizing natural goodness and variety."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the cow as a refrigerator for milk cartons is clever and memorable, effectively conveying freshness and convenience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Child and cow bond humanizes milk, fresh farm promise"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "保鲜装里的乳牛",
+   "why_it_won": "Visual pun links cow to carton; child’s gaze builds trust and freshness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual pun links cow, child, and milk product seamlessly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote dairy products."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Fresh milk from happy cows",
+   "why_it_won": "Clever use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor to promote dairy products."
+  }
+ }
+}

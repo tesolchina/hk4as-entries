@@ -1,0 +1,126 @@
+{
+ "id": "1605",
+ "year": 2005,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike 2008ing- Basketball/ Bicycle/ Foot racing",
+ "md5": "d917472f91f49ffc42d24c91e482abd3",
+ "px": 1757,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/081.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:37:56",
+ "A": {
+  "px_w": 1757,
+  "px_h": 902,
+  "aspect": 1.948,
+  "white_share": 0.145,
+  "dark_share": 0.042,
+  "saturation": 0.23,
+  "edge_density": 0.038,
+  "text_area": 0.126,
+  "h_seams": 13,
+  "v_seams": 20,
+  "dominant": "#918471"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Captures candid, everyday moments with a raw, unpolished aesthetic, evoking a sense of authenticity and realism."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "Captures candid moments of urban life, suggesting a narrative without explicit text."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The series of photographs captures candid moments, creating a sense of observation and repetition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Raw urban energy captured through cinematic street photography."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Raw urban energy captured in cinematic sequence, evokes collective movement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures urban energy through candid, sequential storytelling."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Captures the essence of urban life in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "Capturing the Spirit of the City",
+   "why_it_won": "Effective portrayal of urban life and community."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Captures the essence of urban life and community."
+  }
+ }
+}

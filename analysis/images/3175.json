@@ -1,0 +1,148 @@
+{
+ "id": "3175",
+ "year": 2014,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group, HK",
+ "advertiser": "AW Faber-Castell (HK) Ltd",
+ "title": "Duck",
+ "md5": "27b6311567cbb789deb08dcfa179bf93",
+ "px": 2000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/B-15-0067_1__Faber%20Castell_Duck_.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:23:45",
+ "A": {
+  "px_w": 2000,
+  "px_h": 2829,
+  "aspect": 0.707,
+  "white_share": 0.537,
+  "dark_share": 0.022,
+  "saturation": 0.001,
+  "edge_density": 0.066,
+  "text_area": 0.202,
+  "h_seams": 22,
+  "v_seams": 19,
+  "dominant": "#D0D0D0"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 52,
+  "ocr_zh": 0,
+  "ocr_latin": 50,
+  "zh_share": 0.0,
+  "headline_h": 0.0258,
+  "median_h": 0.0216,
+  "type_ratio": 1.19,
+  "text_coverage": 0.009,
+  "ocr_text": "LUET ADD WATER FABER-CASTELL Water-soluble Graphite Pencil",
+  "blocks": [
+   {
+    "t": "FABER-CASTELL",
+    "h": 0.025835190897695592,
+    "x": 0.4154782082508166,
+    "y": 0.0662975215335242,
+    "w": 0.1711011962890625
+   },
+   {
+    "t": "LUET ADD WATER",
+    "h": 0.02163780603307719,
+    "x": 0.7070697266834802,
+    "y": 0.7636027760560092,
+    "w": 0.1946674346923828
+   },
+   {
+    "t": "Water-soluble Graphite Pencil",
+    "h": 0.007420494699646674,
+    "x": 0.4547325093446582,
+    "y": 0.053710247227951036,
+    "w": 0.09465020751953118
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly illustrates the product's unique feature (water-soluble graphite) with a whimsical, detailed drawing."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "JUST ADD WATER",
+   "why_it_won": "Cleverly illustrates the product's unique feature (water-soluble graphite) with imaginative, detailed artwork."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The intricate illustration showcases the pencil's versatility, transforming a drawing into a watercolor with the simple addition of water."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Masterful visual pun: pencil becomes submarine, water activates art."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "JUST ADD WATER",
+   "why_it_won": "Visual pun merges submarine and fish; pencil’s water-solubility revealed cleverly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Brilliant visual pun: pencil becomes submarine, merging art and function."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative concept showcasing the product's versatility."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Just add water",
+   "why_it_won": "Clever use of imagery to convey creativity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a playful message."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "715",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Inchcape Motors Ltd ",
+ "title": "Pregnant",
+ "md5": "5d1293fe075c5718c775d061800aa547",
+ "px": 581,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/048.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:38:50",
+ "A": {
+  "px_w": 581,
+  "px_h": 433,
+  "aspect": 1.342,
+  "white_share": 0.907,
+  "dark_share": 0.012,
+  "saturation": 0.025,
+  "edge_density": 0.041,
+  "text_area": 0.171,
+  "h_seams": 14,
+  "v_seams": 7,
+  "dominant": "#EFEEEA"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant simplicity highlights the iconic Jaguar emblem, creating a strong aspirational message for the new model."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clean, iconic imagery with clear product announcement and call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean, minimalist design highlights the iconic Jaguar emblem, evoking luxury and speed. Clear call to action for pre-orders."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Iconic logo as dynamic sculpture, pure brand power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "The new '97 Jaguar XK8 is due for delivery soon.",
+   "why_it_won": "Iconic logo as dynamic sculpture; minimal text amplifies luxury and motion."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Iconic logo conveys speed, luxury, and power with minimalist elegance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating imagery that embodies speed and elegance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The new 597 Jaguar XJ8 is due for delivery soon.",
+   "why_it_won": "Strong visual impact and brand association."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of speed and elegance."
+  }
+ }
+}

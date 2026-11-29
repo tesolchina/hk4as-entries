@@ -1,0 +1,211 @@
+{
+ "id": "431",
+ "year": 1994,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "MTV Asia ",
+ "title": "Sunday",
+ "md5": "d17ec1572d80a083af3087e43c4a92a0",
+ "px": 1458,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/057.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:17:15",
+ "A": {
+  "px_w": 1458,
+  "px_h": 3228,
+  "aspect": 0.452,
+  "white_share": 0.681,
+  "dark_share": 0.002,
+  "saturation": 0.093,
+  "edge_density": 0.032,
+  "text_area": 0.092,
+  "h_seams": 64,
+  "v_seams": 13,
+  "dominant": "#E7E5DA"
+ },
+ "B": {
+  "ocr_blocks": 24,
+  "ocr_chars": 566,
+  "ocr_zh": 0,
+  "ocr_latin": 537,
+  "zh_share": 0.0,
+  "headline_h": 0.0359,
+  "median_h": 0.0117,
+  "type_ratio": 3.06,
+  "text_coverage": 0.089,
+  "ocr_text": "Klonday Shanay Modsnasdag Falarcdagy Shanday 145 Open on white screen as titled super： Music up: Beatles Monday fades up. Eight Days A Week throughout. A used condom packet falls into frame. Monday fades off, as titled super : Tuesday appears. A second used condom packet falls into frame. This action continues throughout all days of the week, until Saturday fades up. At this point, a whole bunch of used condom packets fall into frame. The scene fades. As titled super : Sunday S.F.X. Tablets falling into glass appears, we see a gelaze of water and two Alka Selzer tablets drop into the glass. Action fades to white background. Super : Play safe. Wear a condom. Fade up : MTV Logo.",
+  "blocks": [
+   {
+    "t": "Modsnasdag",
+    "h": 0.035858669540991484,
+    "x": 0.059690447331627934,
+    "y": 0.5867166578924703,
+    "w": 0.1869068747521755
+   },
+   {
+    "t": "Falarcdagy",
+    "h": 0.03563953480017379,
+    "x": 0.06236699710450353,
+    "y": 0.41933139524443896,
+    "w": 0.17224350289552792
+   },
+   {
+    "t": "Klonday",
+    "h": 0.03480909600429227,
+    "x": 0.06580478846802053,
+    "y": 0.9337399256416099,
+    "w": 0.15901013493374377
+   },
+   {
+    "t": "Shanay",
+    "h": 0.025806819343803244,
+    "x": 0.07517098295335665,
+    "y": 0.7682876651277848,
+    "w": 0.14061136337301205
+   },
+   {
+    "t": "Shanday",
+    "h": 0.025189686885110474,
+    "x": 0.0816033376069308,
+    "y": 0.2539809664202506,
+    "w": 0.1496929173933953
+   },
+   {
+    "t": "At this point, a whole bunch of used condom",
+    "h": 0.01440824924643902,
+    "x": 0.5399692389589595,
+    "y": 0.7102792260257653,
+    "w": 0.3895030917781207
+   },
+   {
+    "t": "A used condom packet falls into frame.",
+    "h": 0.013427125772431325,
+    "x": 0.5431198822527252,
+    "y": 0.7766189070041917,
+    "w": 0.33494057151679313
+   },
+   {
+    "t": "The scene fades. As titled super : Sunday",
+    "h": 0.013274273760109034,
+    "x": 0.5432297012036417,
+    "y": 0.689115505071092,
+    "w": 0.36372440374764237
+   },
+   {
+    "t": "packets fall into frame.",
+    "h": 0.01307472302272572,
+    "x": 0.5394591534456482,
+    "y": 0.7003845381045208,
+    "w": 0.20363394026893644
+   },
+   {
+    "t": "week, until Saturday fades up.",
+    "h": 0.012908296809616027,
+    "x": 0.5399814298210871,
+    "y": 0.722269243184859,
+    "w": 0.2673769141093857
+   },
+   {
+    "t": "Monday fades up. Eight Days A Week throughout.",
+    "h": 0.011775597616051514,
+    "x": 0.5401929364390912,
+    "y": 0.7877906974180224,
+    "w": 0.4340835801531422
+   },
+   {
+    "t": "This action continues throughout all days of the",
+    "h": 0.011771995043370453,
+    "x": 0.5401929337987239,
+    "y": 0.7338909543102674,
+    "w": 0.414790986823774
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a week's worth of condom wrappers to imply frequent sexual activity, leading to a hangover cure."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Play safe. Wear a condom.",
+   "why_it_won": "Cleverly uses a week's worth of condom wrappers to imply sexual activity and the need for protection."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a visual narrative to convey a serious message about safe sex, building up to a clear call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links days to condom use, ending with safe sex message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Play safe. Wear a condom.",
+   "why_it_won": "Visual metaphor of days + condoms builds urgency for safe sex."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on days of week with condoms, promoting safe sex."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative approach to condom awareness through humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Play safe. Wear a condom.",
+   "why_it_won": "Creative approach to promote safe sex."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Promotes safe practices in a creative way."
+  }
+ }
+}

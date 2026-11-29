@@ -1,0 +1,211 @@
+{
+ "id": "101",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Great Eagle Properties ",
+ "title": "Perestroika",
+ "md5": "952cf846a8a506eb3355a8963c6269a5",
+ "px": 519,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/072d.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:33:05",
+ "A": {
+  "px_w": 519,
+  "px_h": 1476,
+  "aspect": 0.352,
+  "white_share": 0.862,
+  "dark_share": 0.041,
+  "saturation": 0.007,
+  "edge_density": 0.067,
+  "text_area": 0.207,
+  "h_seams": 27,
+  "v_seams": 11,
+  "dominant": "#E5E5E5"
+ },
+ "B": {
+  "ocr_blocks": 32,
+  "ocr_chars": 362,
+  "ocr_zh": 0,
+  "ocr_latin": 355,
+  "zh_share": 0.0,
+  "headline_h": 0.0538,
+  "median_h": 0.022,
+  "type_ratio": 2.44,
+  "text_coverage": 0.231,
+  "ocr_text": "SILVER KONG KO 9g Advertiser GREAT EAGLE PROPERTIES Product/ Service CITIBANK PLAZA Entry Title PERESTROIKA Agency J. WALTER THOMPSON HK LTD Creative Director CHRISTINE PONG/EDDIE BOOTH Writer SWAPAN SETH/CHRISTINE PONG/EDDIE BOOTH Art Director EDDIE BOOTH Client Service BENJAMIN NG/TOM KAO Agency Producer LULU WONG Production House FILM FACTORY Director LOUIS NG Cameraman LESTER WONG Editor NELSON NG Music ROMEO DIAZ",
+  "blocks": [
+   {
+    "t": "KONG KO",
+    "h": 0.053755672454833925,
+    "x": 0.2783226491884345,
+    "y": 0.861732242108036,
+    "w": 0.30391407012939453
+   },
+   {
+    "t": "J. WALTER THOMPSON HK LTD",
+    "h": 0.025434133529663172,
+    "x": 0.14391732038360674,
+    "y": 0.5332650362825199,
+    "w": 0.6790914969010787
+   },
+   {
+    "t": "LOUIS NG",
+    "h": 0.025204416275024455,
+    "x": 0.3669939394628818,
+    "y": 0.18797918736799168,
+    "w": 0.2288220362229781
+   },
+   {
+    "t": "LULU WONG",
+    "h": 0.02496934127807615,
+    "x": 0.3340260441612998,
+    "y": 0.282052011800231,
+    "w": 0.29473246227611194
+   },
+   {
+    "t": "ROMEO DIAZ",
+    "h": 0.024329269409179677,
+    "x": 0.33437911384093405,
+    "y": 0.048881877083877256,
+    "w": 0.29818391799926763
+   },
+   {
+    "t": "NELSON NG",
+    "h": 0.023867444038391028,
+    "x": 0.3468992766796003,
+    "y": 0.09562441803207711,
+    "w": 0.27314359491521667
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.023613898277282663,
+    "x": 0.3176878059976167,
+    "y": 0.3007964021218975,
+    "w": 0.33145414699207654
+   },
+   {
+    "t": "PERESTROIKA",
+    "h": 0.02353532409667969,
+    "x": 0.330110938864785,
+    "y": 0.5805288495992413,
+    "w": 0.31498473340814764
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.023402649879455728,
+    "x": 0.3793724998141618,
+    "y": 0.5986636704355264,
+    "w": 0.21648123047568585
+   },
+   {
+    "t": "CITIBANK PLAZA",
+    "h": 0.023255813598632935,
+    "x": 0.29338843963358935,
+    "y": 0.6279069769769847,
+    "w": 0.38429750095714227
+   },
+   {
+    "t": "CHRISTINE PONG/EDDIE BOOTH",
+    "h": 0.023255813598632824,
+    "x": 0.1322314168843923,
+    "y": 0.48837209339448207,
+    "w": 0.7066115466031161
+   },
+   {
+    "t": "Music",
+    "h": 0.023255813598632824,
+    "x": 0.4214876040862721,
+    "y": 0.0683139538111488,
+    "w": 0.12809917059811676
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Award recognition for creative excellence in advertising, highlighting key personnel and production details."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It lists credits."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "This is an entry board, not an advertisement. It lists credits for an award-winning entry."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist award design with elegant typography and symbolic icon."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "Minimalist award design; clean hierarchy; strong typographic presence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on coin design, minimalist elegance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative concept effectively communicated the theme."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Perestroika",
+   "why_it_won": "Strong visual representation of the theme."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a significant award."
+  }
+ }
+}

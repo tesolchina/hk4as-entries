@@ -1,0 +1,183 @@
+{
+ "id": "2042",
+ "year": 2009,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "The Wrigley Co (HK) Ltd",
+ "title": "Eclipse - Powerful Breath Freshener",
+ "md5": "13020137bbc3fa618c7f6f6219b52722",
+ "px": 1518,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/158.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:06:17",
+ "A": {
+  "px_w": 1518,
+  "px_h": 2249,
+  "aspect": 0.675,
+  "white_share": 0.36,
+  "dark_share": 0.134,
+  "saturation": 0.183,
+  "edge_density": 0.04,
+  "text_area": 0.164,
+  "h_seams": 28,
+  "v_seams": 8,
+  "dominant": "#9D9893"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 76,
+  "ocr_zh": 16,
+  "ocr_latin": 56,
+  "zh_share": 0.222,
+  "headline_h": 0.0204,
+  "median_h": 0.0127,
+  "type_ratio": 1.61,
+  "text_coverage": 0.01,
+  "ocr_text": "In-store posters 口氣路示 保完帶對方用： 仲夏美饌管報 $5 Tablemats Pub coasters Door posters Door posters",
+  "blocks": [
+   {
+    "t": "$5",
+    "h": 0.020444444444444487,
+    "x": 0.3017241374196347,
+    "y": 0.3284444443774476,
+    "w": 0.03879310396820185
+   },
+   {
+    "t": "Tablemats",
+    "h": 0.014600357055663982,
+    "x": 0.10537557780448376,
+    "y": 0.27976377505682604,
+    "w": 0.09097298080585062
+   },
+   {
+    "t": "仲夏美饌管報",
+    "h": 0.013104651133219347,
+    "x": 0.14655172391208848,
+    "y": 0.4680000001159669,
+    "w": 0.07543103465606732
+   },
+   {
+    "t": "Door posters",
+    "h": 0.012835606045193182,
+    "x": 0.5537298289764454,
+    "y": 0.033190270139163536,
+    "w": 0.11660802788414026
+   },
+   {
+    "t": "In-store posters",
+    "h": 0.01261472913953987,
+    "x": 0.10533200387856768,
+    "y": 0.5296520885195012,
+    "w": 0.1406066954842669
+   },
+   {
+    "t": "Door posters",
+    "h": 0.012489540100097618,
+    "x": 0.10552801982985446,
+    "y": 0.034764189245501065,
+    "w": 0.1143969810998487
+   },
+   {
+    "t": "Pub coasters",
+    "h": 0.0103733846876356,
+    "x": 0.5538793080325289,
+    "y": 0.2817777779682359,
+    "w": 0.11853448518494214
+   },
+   {
+    "t": "口氣路示 保完帶對方用：",
+    "h": 0.008888888888888946,
+    "x": 0.33405172585215076,
+    "y": 0.48533333342939655,
+    "w": 0.10129309894225025
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "This entry showcases a variety of in-situ advertising placements, demonstrating broad campaign reach and integration."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "Have you just had a coffee?",
+   "why_it_won": "Cleverly uses a common social phrase to promote a breath-freshening product in relevant locations."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The campaign is placed in relevant locations where people might need the product, like coffee shops and pubs."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns across touchpoints boost brand recall."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Have you just had a coffee?",
+   "why_it_won": "Clever visual pun ties gum to coffee breath, boosting relevance and recall."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun links coffee breath to gum use across touchpoints."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of everyday items to engage customers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Have you just had a coffee?",
+   "why_it_won": "Engaging visual with clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective visual communication in a commercial setting."
+  }
+ }
+}

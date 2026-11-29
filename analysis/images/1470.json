@@ -1,0 +1,211 @@
+{
+ "id": "1470",
+ "year": 2004,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "Publicis",
+ "advertiser": "Clean Hong Kong ",
+ "title": "Ask Direction",
+ "md5": "8f2f71c97d509965610dc4ecd8a38dba",
+ "px": 1076,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/075.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:35:13",
+ "A": {
+  "px_w": 1076,
+  "px_h": 1892,
+  "aspect": 0.569,
+  "white_share": 0.913,
+  "dark_share": 0.037,
+  "saturation": 0.02,
+  "edge_density": 0.07,
+  "text_area": 0.169,
+  "h_seams": 43,
+  "v_seams": 16,
+  "dominant": "#EEEEEE"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 206,
+  "ocr_zh": 111,
+  "ocr_latin": 63,
+  "zh_share": 0.638,
+  "headline_h": 0.032,
+  "median_h": 0.0256,
+  "type_ratio": 1.25,
+  "text_coverage": 0.169,
+  "ocr_text": "清潔香港 CLEAN HONG KONG Clean Hong Kong “Littering from Vehicle” Radio 30\" SFX：馬路車聲 MAN1：唔該唔該，請問點去灣仔圖書館吖？ MAN2：嗱，沿住呢條路直去， 見到個汽水罐就轉左， 差唔多到個膠袋度就上橋， 去到舊紙巾附近靠右， 轉彎見到舊香口膠嗰度就係㗎啦。 MVO：垃圾唔應該係我哋嘅路標。 請保持路面清潔， 見到有人喺車度亂揼垃圾出路面， 請打舉報熱線，28680000。",
+  "blocks": [
+   {
+    "t": "MAN1：唔該唔該，請問點去灣仔圖書館吖？",
+    "h": 0.03201162815093994,
+    "x": 0.15306122494334462,
+    "y": 0.5769999996719574,
+    "w": 0.8137755167714741
+   },
+   {
+    "t": "請打舉報熱線，28680000。",
+    "h": 0.029469858169555718,
+    "x": 0.4358003704917227,
+    "y": 0.04281953210832157,
+    "w": 0.5212501029767135
+   },
+   {
+    "t": "差唔多到個膠袋度就上橋，",
+    "h": 0.028873599052429144,
+    "x": 0.4741209083878081,
+    "y": 0.3823429758430402,
+    "w": 0.4803040945257579
+   },
+   {
+    "t": "去到舊紙巾附近靠右，",
+    "h": 0.02786501693725585,
+    "x": 0.5533120152943064,
+    "y": 0.3343481882349937,
+    "w": 0.40353551774117147
+   },
+   {
+    "t": "轉彎見到舊香口膠嗰度就係㗎啦。",
+    "h": 0.026162790298461913,
+    "x": 0.35204081509729496,
+    "y": 0.2863372095080161,
+    "w": 0.6045918389238247
+   },
+   {
+    "t": "MVO：垃圾唔應該係我哋嘅路標。",
+    "h": 0.026162790298461913,
+    "x": 0.3392857102003758,
+    "y": 0.1904069771073098,
+    "w": 0.6173469530048605
+   },
+   {
+    "t": "請保持路面清潔，",
+    "h": 0.026162790298461913,
+    "x": 0.6377551055047361,
+    "y": 0.140988372311054,
+    "w": 0.31632652349756973
+   },
+   {
+    "t": "見到個汽水罐就轉左，",
+    "h": 0.025000000000000022,
+    "x": 0.5535714229616717,
+    "y": 0.43299999965422875,
+    "w": 0.39795919461912344
+   },
+   {
+    "t": "MAN2：嗱，沿住呢條路直去，",
+    "h": 0.02499999999999991,
+    "x": 0.3826530715482203,
+    "y": 0.48250000040836416,
+    "w": 0.5688775302236655
+   },
+   {
+    "t": "見到有人喺車度亂揼垃圾出路面，",
+    "h": 0.024732558250427306,
+    "x": 0.3545918420728175,
+    "y": 0.09300000018320087,
+    "w": 0.6020408053808763
+   },
+   {
+    "t": "SFX：馬路車聲",
+    "h": 0.02470930290222173,
+    "x": 0.6734693896569253,
+    "y": 0.6758720927569976,
+    "w": 0.28571428188330683
+   },
+   {
+    "t": "Clean Hong Kong “Littering from Vehicle” Radio 30\"",
+    "h": 0.01889534950256344,
+    "x": 0.32653061273155465,
+    "y": 0.8023255810685037,
+    "w": 0.6352040805380876
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses common litter as navigation points to highlight the pervasive problem of littering from vehicles."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Clean Hong Kong \"Littering from Vehicle\" Radio 30\"",
+   "why_it_won": "Cleverly uses a radio script to highlight the problem of litter as landmarks, making the message impactful."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses litter as landmarks, ironically highlighting the problem of littering and urging people to report it."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay turns littering into absurd directions, memorable and shareable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Uses absurd directions to mock littering; clever, culturally resonant, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Uses absurd directions to mock littering, cleverly promoting cleanliness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective message on littering awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Clean Hong Kong 'Littering from Vehicle'",
+   "why_it_won": "Effective message on littering awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Promotes awareness about littering in a clear manner."
+  }
+ }
+}

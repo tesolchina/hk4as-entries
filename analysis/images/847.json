@@ -1,0 +1,162 @@
+{
+ "id": "847",
+ "year": 1998,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Gallery",
+ "advertiser": "Pearl & Dean/MTR",
+ "title": "Woodpecker",
+ "md5": "d618134b5d124c0b06de6b613a2ba757",
+ "px": 1176,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/044.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:46:23",
+ "A": {
+  "px_w": 1176,
+  "px_h": 1824,
+  "aspect": 0.645,
+  "white_share": 0.701,
+  "dark_share": 0.023,
+  "saturation": 0.073,
+  "edge_density": 0.084,
+  "text_area": 0.261,
+  "h_seams": 12,
+  "v_seams": 18,
+  "dominant": "#DAD4D3"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 33,
+  "ocr_zh": 19,
+  "ocr_latin": 1,
+  "zh_share": 0.95,
+  "headline_h": 0.25,
+  "median_h": 0.0205,
+  "type_ratio": 12.2,
+  "text_coverage": 0.018,
+  "ocr_text": "加強環保意識 留住生態本色 188 渠 M138--3377 健坌汉江1沙井",
+  "blocks": [
+   {
+    "t": "加強環保意識 留住生態本色",
+    "h": 0.25,
+    "x": 0.09234232555182789,
+    "y": 0.03343023412063939,
+    "w": 0.029279317042624306
+   },
+   {
+    "t": "渠",
+    "h": 0.05959302139282219,
+    "x": 0.6846846854994814,
+    "y": 0.39534883835363044,
+    "w": 0.0855855838272922
+   },
+   {
+    "t": "M138--3377",
+    "h": 0.020499999999999963,
+    "x": 0.6351351349652853,
+    "y": 0.37200000023807267,
+    "w": 0.13513513609420424
+   },
+   {
+    "t": "健坌汉江1沙井",
+    "h": 0.018572596549987885,
+    "x": 0.6439740199035185,
+    "y": 0.3497253301273865,
+    "w": 0.1354753834332607
+   },
+   {
+    "t": "188",
+    "h": 0.011744185924530082,
+    "x": 0.7477477478561336,
+    "y": 0.4607558141391014,
+    "w": 0.015765765286231193
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor of a woodpecker trying to drill into a metal pipe highlights environmental destruction."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "建設忽略環保 自然走上絕路",
+   "why_it_won": "Cleverly uses a visual pun to highlight the dire consequences of environmental neglect."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the woodpecker on a metal pipe highlights environmental degradation, urging awareness to preserve nature."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Bird pecks pipe—nature vs. urban decay, stark eco-warning."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "建設勿忽略環保 自然走上絕路",
+   "why_it_won": "Bird pecking pipe visually screams ecological crisis. Text amplifies urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Bird pecks pipe—nature vs. urban decay, urgent eco-warning."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to promote environmental awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Strengthening Environmental Awareness",
+   "why_it_won": "Clever use of imagery to convey environmental message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of nature and urban elements."
+  }
+ }
+}

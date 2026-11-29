@@ -1,0 +1,211 @@
+{
+ "id": "4081",
+ "year": 2023,
+ "group": "Media / Integrated",
+ "medal": "Gold",
+ "agency": "OMD Hong Kong",
+ "advertiser": "McDonald's Hong Kong",
+ "title": "McDonald's Coffee Retirement",
+ "md5": "2c4ea338a1032eb89a5a1060681aafe1",
+ "px": 1280,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/I-143-0345_1__Slide1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:53:05",
+ "A": {
+  "px_w": 1280,
+  "px_h": 720,
+  "aspect": 1.778,
+  "white_share": 0.269,
+  "dark_share": 0.064,
+  "saturation": 0.17,
+  "edge_density": 0.104,
+  "text_area": 0.351,
+  "h_seams": 0,
+  "v_seams": 2,
+  "dominant": "#B4B1A5"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 93,
+  "ocr_zh": 48,
+  "ocr_latin": 37,
+  "zh_share": 0.565,
+  "headline_h": 0.1907,
+  "median_h": 0.0412,
+  "type_ratio": 4.63,
+  "text_coverage": 0.144,
+  "ocr_text": "當勞.咖啡 宣佈退休. 今晚6點正式道別 頭條日報 3 Print Front Page 宣特退饰.. 感謝大家 各年菇持 3 BELT AND ROAD SUMMIT 变富旁咖啡宣伤退休. 感謝大家多年支持 Tunnel",
+  "blocks": [
+   {
+    "t": "頭條日報",
+    "h": 0.1907216507418753,
+    "x": 0.4011627860838206,
+    "y": 0.7938144330945659,
+    "w": 0.031976753234863264
+   },
+   {
+    "t": "宣佈退休.",
+    "h": 0.13755624882916573,
+    "x": 0.05209498055846953,
+    "y": 0.6760672364502314,
+    "w": 0.3231356201171875
+   },
+   {
+    "t": "當勞.咖啡",
+    "h": 0.13535911871739015,
+    "x": 0.052240660105945066,
+    "y": 0.7982998221266322,
+    "w": 0.33447216796874996
+   },
+   {
+    "t": "感謝大家多年支持",
+    "h": 0.10223677315042878,
+    "x": 0.7699480577837619,
+    "y": 0.33903200068645156,
+    "w": 0.1696142883300782
+   },
+   {
+    "t": "3",
+    "h": 0.09536082537093771,
+    "x": 0.18895348923091443,
+    "y": 0.280927835055081,
+    "w": 0.05959302139282227
+   },
+   {
+    "t": "变富旁咖啡宣伤退休.",
+    "h": 0.08675788350892966,
+    "x": 0.6320892758298623,
+    "y": 0.4067662219962219,
+    "w": 0.1250033874511719
+   },
+   {
+    "t": "今晚6點正式道別",
+    "h": 0.041237111201718246,
+    "x": 0.13662790817013762,
+    "y": 0.634020620069244,
+    "w": 0.16133720397949222
+   },
+   {
+    "t": "宣特退饰..",
+    "h": 0.03537169061799661,
+    "x": 0.5025939184587059,
+    "y": 0.506461658064012,
+    "w": 0.03419051742553714
+   },
+   {
+    "t": "各年菇持",
+    "h": 0.03376609097577321,
+    "x": 0.5741279069937163,
+    "y": 0.47422680493931424,
+    "w": 0.03488372039794929
+   },
+   {
+    "t": "感謝大家",
+    "h": 0.031083481349911124,
+    "x": 0.5741279066156668,
+    "y": 0.5000000005305161,
+    "w": 0.033430233001709
+   },
+   {
+    "t": "3 BELT AND ROAD SUMMIT",
+    "h": 0.023978685612788597,
+    "x": 0.7194767424328363,
+    "y": 0.5666074597126769,
+    "w": 0.1031976776123047
+   },
+   {
+    "t": "Print Front Page",
+    "h": 0.02171964967229645,
+    "x": 0.02010755052213669,
+    "y": 0.012337510835966126,
+    "w": 0.0759947967529297
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses personification of coffee retiring to create buzz and a sense of urgency."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "McDonald's Coffee announces retirement... Farewell tonight at 6pm",
+   "why_it_won": "Cleverly uses personification to create buzz and urgency around a product change, generating significant public attention."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The campaign's irony and scale, with the \"retirement\" message repeated on a highway, created a memorable and impactful farewell."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Fake retirement stunt creates viral buzz for coffee launch"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "麥當勞咖啡宣佈退休...",
+   "why_it_won": "Clever visual pun: coffee cup 'retires' with farewell headline, ironic twist on product discontinuation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Fake retirement ad creates buzz and viral attention cleverly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of branding in a public space."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "McDonald's Coffee Promotion",
+   "why_it_won": "Effective visual communication of relaxation theme."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery and text."
+  }
+ }
+}

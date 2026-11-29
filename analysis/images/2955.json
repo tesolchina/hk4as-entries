@@ -1,0 +1,211 @@
+{
+ "id": "2955",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Zoo Records",
+ "title": "Ricky Martin",
+ "md5": "e41b5960d4b4363cb04c4003cefcf058",
+ "px": 2920,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/G-40-1018_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:48:21",
+ "A": {
+  "px_w": 2920,
+  "px_h": 2337,
+  "aspect": 1.249,
+  "white_share": 0.771,
+  "dark_share": 0.031,
+  "saturation": 0.088,
+  "edge_density": 0.168,
+  "text_area": 0.397,
+  "h_seams": 9,
+  "v_seams": 11,
+  "dominant": "#E3D6D2"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 232,
+  "ocr_zh": 0,
+  "ocr_latin": 221,
+  "zh_share": 0.0,
+  "headline_h": 0.0381,
+  "median_h": 0.0221,
+  "type_ratio": 1.72,
+  "text_coverage": 0.045,
+  "ocr_text": "Zoo Record Reverse （Poster）\"Ricky Martin\" THE OPPOSITE OF POP Alterative music store zoo-records.com ECORDE Headline Opposite of pop. Alternative music store zoo-records.com Brief statement of Strategy / Objective To promote alternative music culture for Zoo Records.",
+  "blocks": [
+   {
+    "t": "OPPOSITE",
+    "h": 0.038148695633287044,
+    "x": 0.7211173070688337,
+    "y": 0.3501463324438622,
+    "w": 0.1089109028855415
+   },
+   {
+    "t": "OF POP",
+    "h": 0.033752935783183946,
+    "x": 0.7369218701307303,
+    "y": 0.3309038699008624,
+    "w": 0.08114711813730735
+   },
+   {
+    "t": "Alterative music store zoo-records.com",
+    "h": 0.029050280438007947,
+    "x": 0.7099997879821948,
+    "y": 0.31528316403389345,
+    "w": 0.12513267830626607
+   },
+   {
+    "t": "THE",
+    "h": 0.02370214095168688,
+    "x": 0.7543604656001581,
+    "y": 0.37749546349611707,
+    "w": 0.04505813807657322
+   },
+   {
+    "t": "Zoo Record Reverse （Poster）\"Ricky Martin\"",
+    "h": 0.023696708516038445,
+    "x": 0.12354650976938089,
+    "y": 0.9074410160871949,
+    "w": 0.35901163179580486
+   },
+   {
+    "t": "zoo-records.com",
+    "h": 0.02248469533014752,
+    "x": 0.12338793444300043,
+    "y": 0.07540376152917638,
+    "w": 0.13697876603636022
+   },
+   {
+    "t": "Opposite of pop.",
+    "h": 0.0218150682995929,
+    "x": 0.12499999941007589,
+    "y": 0.13430127025555638,
+    "w": 0.1366279079489512
+   },
+   {
+    "t": "To promote alternative music culture for Zoo Records.",
+    "h": 0.0218150682995929,
+    "x": 0.44767441171441524,
+    "y": 0.13430127024280902,
+    "w": 0.41279071128531664
+   },
+   {
+    "t": "Brief statement of Strategy / Objective",
+    "h": 0.020150779352114734,
+    "x": 0.44912790615881887,
+    "y": 0.16333938285056993,
+    "w": 0.26744186192342684
+   },
+   {
+    "t": "Alternative music store",
+    "h": 0.02011274332873736,
+    "x": 0.125000000838982,
+    "y": 0.10692899925388921,
+    "w": 0.1816860460255244
+   },
+   {
+    "t": "Headline",
+    "h": 0.01713808058060773,
+    "x": 0.12493419372952512,
+    "y": 0.16656707589598418,
+    "w": 0.06263161228127674
+   },
+   {
+    "t": "ECORDE",
+    "h": 0.00918696699640098,
+    "x": 0.755813953810657,
+    "y": 0.2630453379406912,
+    "w": 0.021802324791477146
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the name of a pop star to represent the 'opposite of pop' for an alternative music store."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "THE OPPOSITE OF POP",
+   "why_it_won": "Cleverly subverts pop culture imagery to promote an alternative music store, using visual chaos to represent its ethos."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The vibrant, chaotic illustration effectively captures the \"opposite of pop\" concept, making it visually engaging and memorable for an alternative music store."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Reversed typography and chaotic visuals embody anti-pop ethos cleverly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE OPPOSITE OF POP",
+   "why_it_won": "Visual pun on 'Ricky Martin' reverses pop culture with bold, chaotic illustration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual pun on 'Ricky Martin' promotes alternative music culture."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of alternative music culture."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Opposite of pop.",
+   "why_it_won": "Creative representation of alternative music culture."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of alternative music culture."
+  }
+ }
+}

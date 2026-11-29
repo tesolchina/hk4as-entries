@@ -1,0 +1,162 @@
+{
+ "id": "645",
+ "year": 1996,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Frog",
+ "md5": "08f139b662ebac01b19409ca4351da74",
+ "px": 1560,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/074.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:35:13",
+ "A": {
+  "px_w": 1560,
+  "px_h": 792,
+  "aspect": 1.97,
+  "white_share": 0.15,
+  "dark_share": 0.347,
+  "saturation": 0.255,
+  "edge_density": 0.18,
+  "text_area": 0.571,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#70635D"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 134,
+  "ocr_zh": 0,
+  "ocr_latin": 131,
+  "zh_share": 0.0,
+  "headline_h": 0.1493,
+  "median_h": 0.0518,
+  "type_ratio": 2.88,
+  "text_coverage": 0.17,
+  "ocr_text": "Thisnd Berhe Oiiy Way Wilalifevu Reprodice Somtes To esure ft doesn't happen, the MTR urSes pou to sippor wilalife coaseevatioa. Lers give mother nat uie a hnwe",
+  "blocks": [
+   {
+    "t": "Oiiy Way Wilalifevu Reprodice Somtes",
+    "h": 0.1493248977060393,
+    "x": 0.25801972416868796,
+    "y": 0.8012447539690541,
+    "w": 0.6934714965820312
+   },
+   {
+    "t": "To esure ft doesn't happen, the MTR urSes pou to sippor",
+    "h": 0.07108494240467944,
+    "x": 0.2621322598029366,
+    "y": 0.10053777868235525,
+    "w": 0.4925044860839844
+   },
+   {
+    "t": "wilalife coaseevatioa. Lers give mother nat",
+    "h": 0.051784720007828855,
+    "x": 0.44607449227035884,
+    "y": 0.06817593180304127,
+    "w": 0.3651524658203125
+   },
+   {
+    "t": "Thisnd Berhe",
+    "h": 0.04625984251968496,
+    "x": 0.05668604779993609,
+    "y": 0.8966535424321378,
+    "w": 0.21075581359863282
+   },
+   {
+    "t": "uie a hnwe",
+    "h": 0.03191788459387346,
+    "x": 0.8081395351187165,
+    "y": 0.07142857148678505,
+    "w": 0.09738372039794918
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for wildlife extinction, using a machine to print animals, highlighting the urgency of conservation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "This Could Be The Only Way Wildlife Will Reproduce Someday.",
+   "why_it_won": "Powerful visual metaphor for environmental destruction, creating an urgent call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for extinction, using a typewriter to 'reproduce' wildlife, creating an urgent, impactful message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun on extinction vs reproduction, urgent conservation call."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "This Could Be The Only Way Wildlife Will Reproduce Someday.",
+   "why_it_won": "Powerful visual metaphor for extinction; urgent, memorable, and conceptually tight."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual pun warns extinction; typewriter prints last frogs."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun highlighting wildlife conservation urgency."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "This could be the Only Way Wildlife will Reproduce Someday.",
+   "why_it_won": "Strong visual metaphor for wildlife conservation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about wildlife conservation through clever imagery."
+  }
+ }
+}

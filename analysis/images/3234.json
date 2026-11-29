@@ -1,0 +1,211 @@
+{
+ "id": "3234",
+ "year": 2014,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group, HK",
+ "advertiser": "Orbis",
+ "title": "Trade Away Darkness",
+ "md5": "31419db6b7f49d2d9838121091b8bdce",
+ "px": 2829,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/A-5B-0044_1__Orbis_Trade%20Away%20Darkness_.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:27:09",
+ "A": {
+  "px_w": 2829,
+  "px_h": 2000,
+  "aspect": 1.415,
+  "white_share": 0.59,
+  "dark_share": 0.261,
+  "saturation": 0.013,
+  "edge_density": 0.128,
+  "text_area": 0.5,
+  "h_seams": 2,
+  "v_seams": 3,
+  "dominant": "#ACADAC"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 413,
+  "ocr_zh": 0,
+  "ocr_latin": 394,
+  "zh_share": 0.0,
+  "headline_h": 0.062,
+  "median_h": 0.0231,
+  "type_ratio": 2.68,
+  "text_coverage": 0.092,
+  "ocr_text": "ORBIS TRADE AWAY DARKNESS In anticipation of World Sight Day on October 10th， we launched a simple donating platform to help raise much-needed funds. Where people could donate and/or bid on any item of Black to trade away the darkness for the estimated 40 million people suffering from avoidable blindness worldwide. HOW TO SELL HOW TO BUY Upload photo of a Black item Set price TRADE AWAY DARKNESS Bid price Select from any Black item THOUSANDS OF ITEMS • $4 MILLION RAISED • 14,000 EYE PROCEDURES",
+  "blocks": [
+   {
+    "t": "DARKNESS",
+    "h": 0.062037183761596726,
+    "x": 0.39663573876608454,
+    "y": 0.539969063420962,
+    "w": 0.20818201071803227
+   },
+   {
+    "t": "AWAY",
+    "h": 0.060620370864868156,
+    "x": 0.4417410051251779,
+    "y": 0.6085787045339278,
+    "w": 0.11797147824991716
+   },
+   {
+    "t": "TRADE",
+    "h": 0.0600210762023925,
+    "x": 0.43309925770508595,
+    "y": 0.6747219722505375,
+    "w": 0.1294410193345572
+   },
+   {
+    "t": "THOUSANDS OF ITEMS • $4 MILLION RAISED • 14,000 EYE PROCEDURES",
+    "h": 0.0351193408966064,
+    "x": 0.09593022746997021,
+    "y": 0.10288065861205842,
+    "w": 0.8081395449149735
+   },
+   {
+    "t": "BUY",
+    "h": 0.0329218101501465,
+    "x": 0.8095930240231266,
+    "y": 0.20781893059022172,
+    "w": 0.03924418472990976
+   },
+   {
+    "t": "HOW TO",
+    "h": 0.03180696582794196,
+    "x": 0.7949574387586434,
+    "y": 0.24232697054504293,
+    "w": 0.07142233157747624
+   },
+   {
+    "t": "SELL",
+    "h": 0.031622234344482414,
+    "x": 0.14521596733384057,
+    "y": 0.2094975248611498,
+    "w": 0.043870390767343476
+   },
+   {
+    "t": "HOW TO",
+    "h": 0.02982165145874016,
+    "x": 0.13361786530952224,
+    "y": 0.24434843356368108,
+    "w": 0.0699735715616718
+   },
+   {
+    "t": "ORBIS",
+    "h": 0.02736588287353514,
+    "x": 0.07842307192452064,
+    "y": 0.8391977170479963,
+    "w": 0.06263060013733987
+   },
+   {
+    "t": "In anticipation of World Sight Day on October 10th，",
+    "h": 0.018885511398315513,
+    "x": 0.37349615190223323,
+    "y": 0.40940633949540695,
+    "w": 0.2414018071582376
+   },
+   {
+    "t": "TRADE AWAY DARKNESS",
+    "h": 0.016685185432434135,
+    "x": 0.45348836952511395,
+    "y": 0.16849999963121842,
+    "w": 0.09156977245748676
+   },
+   {
+    "t": "for the estimated 40 million people suffering from avoidable blindness worldwide.",
+    "h": 0.0166666669845581,
+    "x": 0.3023255913620019,
+    "y": 0.3333333334743518,
+    "w": 0.38372091017005305
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear visual metaphor and call to action for a charitable cause, effectively using black objects."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "TRADE AWAY DARKNESS",
+   "why_it_won": "Cleverly uses the concept of 'black' items to symbolize 'darkness' and links it to a charitable cause."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Cleverly uses the concept of \"trading away darkness\" by featuring black items to raise funds for blindness, creating a strong visual and conceptual link."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: black items = darkness, donated to fight blindness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "TRADE AWAY DARKNESS",
+   "why_it_won": "Clever visual pun links black objects to fighting blindness, driving massive donations."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual pun links black items to fighting blindness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative fundraising concept for eye care awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "TRADE AWAY DARKNESS",
+   "why_it_won": "Creative concept effectively raises awareness and funds."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness for avoidable blindness."
+  }
+ }
+}

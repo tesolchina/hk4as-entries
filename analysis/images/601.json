@@ -1,0 +1,135 @@
+{
+ "id": "601",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Swire Loxley Ltd ",
+ "title": "Shooting Boot",
+ "md5": "4b8572389ac097fe8e14017661e9f74b",
+ "px": 1026,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/021.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:31:43",
+ "A": {
+  "px_w": 1026,
+  "px_h": 1368,
+  "aspect": 0.75,
+  "white_share": 0.909,
+  "dark_share": 0.003,
+  "saturation": 0.016,
+  "edge_density": 0.006,
+  "text_area": 0.021,
+  "h_seams": 53,
+  "v_seams": 42,
+  "dominant": "#F4F3F2"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 18,
+  "ocr_zh": 0,
+  "ocr_latin": 17,
+  "zh_share": 0.0,
+  "headline_h": 0.0179,
+  "median_h": 0.0149,
+  "type_ratio": 1.2,
+  "text_coverage": 0.004,
+  "ocr_text": "TROIAN： FORM FITTING",
+  "blocks": [
+   {
+    "t": "TROIAN：",
+    "h": 0.017878999710083,
+    "x": 0.7809529093272051,
+    "y": 0.05501398866141527,
+    "w": 0.12220270792643229
+   },
+   {
+    "t": "FORM FITTING",
+    "h": 0.0119999999999999,
+    "x": 0.7771317811875592,
+    "y": 0.040499999766607564,
+    "w": 0.11627907307942709
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 195 (char 194)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "FORM FITTING",
+   "why_it_won": "Clever visual metaphor for 'form fitting' without being explicit, using a familiar object."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The shoe's form-fitting nature is subtly exaggerated, linking to the product's benefit without explicit imagery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Shoe melts into sole, visually proving form-fitting comfort."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Exaggerated sole implies perfect fit; minimalist, memorable, and product-focused."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design highlights product form and function elegantly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative design showcasing product uniqueness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Trojan Form Fitting",
+   "why_it_won": "Strong visual impact and clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique presentation of a shoe in a minimalist style."
+  }
+ }
+}

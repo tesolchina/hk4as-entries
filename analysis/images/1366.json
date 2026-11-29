@@ -1,0 +1,162 @@
+{
+ "id": "1366",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Cerebos (HK) Ltd ",
+ "title": "Boy",
+ "md5": "0f46e95be32bf13b0f186b3645a6070f",
+ "px": 2357,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/040.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:26:57",
+ "A": {
+  "px_w": 2357,
+  "px_h": 1428,
+  "aspect": 1.651,
+  "white_share": 0.151,
+  "dark_share": 0.226,
+  "saturation": 0.242,
+  "edge_density": 0.085,
+  "text_area": 0.362,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#958C79"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 70,
+  "ocr_zh": 16,
+  "ocr_latin": 50,
+  "zh_share": 0.242,
+  "headline_h": 0.0467,
+  "median_h": 0.0341,
+  "type_ratio": 1.37,
+  "text_coverage": 0.02,
+  "ocr_text": "arkets eline players Business/ False hope rides on rate cu VO：每日一樽白蘭氏，可助你紓緩壓力情緒。",
+  "blocks": [
+   {
+    "t": "False hope rides on rate cu",
+    "h": 0.04665503248113212,
+    "x": 0.5179635264864608,
+    "y": 0.60302181607787,
+    "w": 0.13713363634518794
+   },
+   {
+    "t": "arkets",
+    "h": 0.035791052489721475,
+    "x": 0.3424933400108728,
+    "y": 0.6711110781402986,
+    "w": 0.08964895130316008
+   },
+   {
+    "t": "Business/",
+    "h": 0.03411341381340127,
+    "x": 0.5286751109688967,
+    "y": 0.681986860042871,
+    "w": 0.10696413721241527
+   },
+   {
+    "t": "eline players",
+    "h": 0.03311697107737144,
+    "x": 0.346241094295837,
+    "y": 0.5945295227215858,
+    "w": 0.06738976890298654
+   },
+   {
+    "t": "VO：每日一樽白蘭氏，可助你紓緩壓力情緒。",
+    "h": 0.021733873698557837,
+    "x": 0.6671511660126548,
+    "y": 0.04061624648547668,
+    "w": 0.22238371430867
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a narrative sequence to show the product's benefit in a relatable family setting."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Effectively uses a narrative sequence to depict stress and offer a solution, relatable to daily life."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a narrative sequence to show the problem and solution, making it relatable and clear."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Subtle family tension contrasts with product’s calm promise."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Subtle narrative shows stress relief without stating it; product as quiet solution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Uses visual pun to link stress and product relief humorously."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures relatable family dynamics with humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Every day, a little boost for you.",
+   "why_it_won": "Effective storytelling through relatable family dynamics."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures everyday life with humor and relatability."
+  }
+ }
+}

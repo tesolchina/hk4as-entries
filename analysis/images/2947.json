@@ -1,0 +1,162 @@
+{
+ "id": "2947",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "JWT HK",
+ "advertiser": "The Eight Honors and Eight Disgraces Program",
+ "title": "Sayno",
+ "md5": "3c29727b94fca6fab44d2062f6a03dcc",
+ "px": 3401,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/E-27-0312_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:47:51",
+ "A": {
+  "px_w": 3401,
+  "px_h": 2001,
+  "aspect": 1.7,
+  "white_share": 0.459,
+  "dark_share": 0.442,
+  "saturation": 0.067,
+  "edge_density": 0.042,
+  "text_area": 0.176,
+  "h_seams": 13,
+  "v_seams": 8,
+  "dominant": "#9E9389"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 387,
+  "ocr_zh": 2,
+  "ocr_latin": 342,
+  "zh_share": 0.006,
+  "headline_h": 0.2962,
+  "median_h": 0.0221,
+  "type_ratio": 13.43,
+  "text_coverage": 0.217,
+  "ocr_text": "THE EIGHT HONOURS AND DISGRACES PROGRAM Poster Campaign - “Sayno” SAYNO ntoyt333t02t32 「3t0=|02t0一3s030s7- 32丁to noy s） +） sisoto2 20020 The “Eight Honours and Disgraces” Program is a new moral yardstick in China. These posters were launched to raise public awareness on protecting intellectual property rights. Well-known brand logos are altered to show the inferior quality of fake products. In doing So, we encourage consumers not to buy pirated goods.",
+  "blocks": [
+   {
+    "t": "SAYNO",
+    "h": 0.2962194970556786,
+    "x": 0.21202961342588672,
+    "y": 0.35898245082232116,
+    "w": 0.5801074405336015
+   },
+   {
+    "t": "THE EIGHT HONOURS AND DISGRACES PROGRAM Poster Campaign - “Sayno”",
+    "h": 0.0345406241707511,
+    "x": 0.010110881579090259,
+    "y": 0.9532216346515769,
+    "w": 0.543762709378215
+   },
+   {
+    "t": "The “Eight Honours and Disgraces” Program is a new moral yardstick in China. These posters were launched to raise public awareness on protecting intellectual property rights. Well-known brand logos are altered to show the inferior quality of fake",
+    "h": 0.02205010489388537,
+    "x": 0.0101614552986856,
+    "y": 0.0323269883685251,
+    "w": 0.9825821954456937
+   },
+   {
+    "t": "products. In doing So, we encourage consumers not to buy pirated goods.",
+    "h": 0.01481481508298832,
+    "x": 0.010174419993842231,
+    "y": 0.01481481468468937,
+    "w": 0.29505813661426183
+   },
+   {
+    "t": "ntoyt333t02t32 「3t0=|02t0一3s030s7- 32丁to noy s） +） sisoto2 20020",
+    "h": 0.004938271376755621,
+    "x": 0.6104651191263185,
+    "y": 0.10617283962263835,
+    "w": 0.15261627322852367
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a visual pun on a well-known brand to convey a strong anti-piracy message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "SAYNO",
+   "why_it_won": "Clever visual pun on a well-known brand logo to convey a strong anti-piracy message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on a well-known brand logo to convey a strong anti-piracy message effectively and memorably."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typographic pun visually rejects piracy with striking simplicity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "SAY NO",
+   "why_it_won": "Bold typographic pun visually enforces anti-piracy message with striking simplicity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typographic pun powerfully rejects piracy with visual irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative approach to raise awareness on intellectual property."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "SAYNO",
+   "why_it_won": "Effective use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of typography to convey a strong message."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "1690",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "TBWA\\CHINA",
+ "advertiser": "adidas",
+ "title": "adidas Olympic TVC- Together",
+ "md5": "ba8d3b8f944c934e20cc94b923b45f1c",
+ "px": 591,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/252.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:50:14",
+ "A": {
+  "px_w": 591,
+  "px_h": 620,
+  "aspect": 0.953,
+  "white_share": 0.138,
+  "dark_share": 0.0,
+  "saturation": 0.138,
+  "edge_density": 0.076,
+  "text_area": 0.284,
+  "h_seams": 9,
+  "v_seams": 2,
+  "dominant": "#C6BAAC"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 24,
+  "ocr_zh": 5,
+  "ocr_latin": 19,
+  "zh_share": 0.208,
+  "headline_h": 0.0235,
+  "median_h": 0.0192,
+  "type_ratio": 1.23,
+  "text_coverage": 0.006,
+  "ocr_text": "IMPOSSIBLE IS NOTHING 段有不等業",
+  "blocks": [
+   {
+    "t": "IMPOSSIBLE IS NOTHING",
+    "h": 0.023499999999999965,
+    "x": 0.6265243878277833,
+    "y": 0.18450000014125956,
+    "w": 0.2317073217594111
+   },
+   {
+    "t": "段有不等業",
+    "h": 0.014840494155883732,
+    "x": 0.7103288798314551,
+    "y": 0.16990533433592192,
+    "w": 0.06562272799352786
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphors of human achievement, paired with a strong, aspirational tagline."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Visually striking, it powerfully conveys the brand's message of overcoming limits through surreal imagery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses exaggerated imagery to convey the aspirational message that \"Impossible is Nothing,\" effectively inspiring viewers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful sports moments inspire overcoming limits"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Powerful visual metaphor for human potential, iconic slogan, emotional crowd energy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful sports moments inspire overcoming limits."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful imagery conveying determination and overcoming challenges."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Strong visual narrative of overcoming challenges."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Inspires belief in overcoming challenges."
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "1158",
+ "year": 2001,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Advertising",
+ "advertiser": "Part-time.com Ltd ",
+ "title": "Swimming",
+ "md5": "373ab8f3e16a17ab5f088c629305030f",
+ "px": 1031,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/093.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:13:23",
+ "A": {
+  "px_w": 1031,
+  "px_h": 1156,
+  "aspect": 0.892,
+  "white_share": 0.094,
+  "dark_share": 0.0,
+  "saturation": 0.139,
+  "edge_density": 0.031,
+  "text_area": 0.085,
+  "h_seams": 29,
+  "v_seams": 8,
+  "dominant": "#938D7F"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 45,
+  "ocr_zh": 10,
+  "ocr_latin": 31,
+  "zh_share": 0.244,
+  "headline_h": 0.0353,
+  "median_h": 0.0316,
+  "type_ratio": 1.11,
+  "text_coverage": 0.03,
+  "ocr_text": "Powered bysgi 乐網上蒹腦站 PART TIME.COM 溫PART-TIME，話咁身！",
+  "blocks": [
+   {
+    "t": "PART TIME.COM",
+    "h": 0.03527418518066405,
+    "x": 0.6445448827323021,
+    "y": 0.11331902671541605,
+    "w": 0.27772366305637786
+   },
+   {
+    "t": "乐網上蒹腦站",
+    "h": 0.03353488349914546,
+    "x": 0.6596091231252714,
+    "y": 0.16850000062929293,
+    "w": 0.25570032094091577
+   },
+   {
+    "t": "Powered bysgi",
+    "h": 0.029758052825927694,
+    "x": 0.8302997326775016,
+    "y": 0.27218492731975996,
+    "w": 0.1130161713057034
+   },
+   {
+    "t": "溫PART-TIME，話咁身！",
+    "h": 0.025000000000000022,
+    "x": 0.6416938194509909,
+    "y": 0.0724999998742395,
+    "w": 0.32247555309346965
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The blurred, old-timey main image contrasts with the modern, clear branding, implying a past struggle versus easy modern part-time work."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "PART TIME.COM",
+   "why_it_won": "The ad effectively uses a historical image to highlight the contrast with modern part-time work opportunities."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses a documentary style to show the contrast between hard labor and easy part-time work, creating a compelling narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Nostalgic crowd scene ties to part-time work freedom."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "搵 PART-TIME, 話咁易!",
+   "why_it_won": "Nostalgic crowd photo + modern gig economy twist wins hearts."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures crowd energy and urban life authentically."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of Hong Kong's vibrant culture."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Find Your Part-Time Job Today",
+   "why_it_won": "Captures the essence of local culture and job opportunities."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a vibrant scene of community and leisure."
+  }
+ }
+}

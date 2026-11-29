@@ -1,0 +1,211 @@
+{
+ "id": "3137",
+ "year": 2013,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "Manulife (International) Limited",
+ "title": "What's simple now won't be simple when you retire",
+ "md5": "6fb7c5ecf13b3cbdcceaac05d117996e",
+ "px": 2885,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2013/I-163-0300_1__Manulife-Integrated-72dpi.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:21:41",
+ "A": {
+  "px_w": 2885,
+  "px_h": 2000,
+  "aspect": 1.442,
+  "white_share": 0.436,
+  "dark_share": 0.006,
+  "saturation": 0.215,
+  "edge_density": 0.103,
+  "text_area": 0.353,
+  "h_seams": 4,
+  "v_seams": 5,
+  "dominant": "#B2C6BB"
+ },
+ "B": {
+  "ocr_blocks": 53,
+  "ocr_chars": 1288,
+  "ocr_zh": 2,
+  "ocr_latin": 1137,
+  "zh_share": 0.002,
+  "headline_h": 0.0735,
+  "median_h": 0.0147,
+  "type_ratio": 5.01,
+  "text_coverage": 0.132,
+  "ocr_text": "Coffee $301,125 How much will your life cost in retirement？ What's simple now won't be simple when you retire. Challenge Hong Kongers have an unrealistic vision of retirement. They talk about their dream retirement, but they don't think about the everyday costs involved. In fact, only 2 in 5 Hong Kongers have actively started planning for retirement, and 1 in 4 either don't know how much retirement will cost, or seriously underestimate the amount of money they will need. How could Manulife get Hong Kongers to wake up and face reality？ Solution Instead of painting a rosy picture of retirement, we revealed the actual costs. We highlighted the price of everyday items in real life scenarios, and stunned people by revealing how much they could cost over 25 years of retirement. We showed that it won' t be easy to maintain your current lifestyle once you ve retired. Results We got people talking about the real cost of retirement on social media Sites. Our website received Over 5000 visitors in the first week, and this grew by Over 200% in the second week. And over 90% of visitors engaged with our site. x 365x25=| $？ daily expense Wanta coffe every day after youretre？ -×365 x25= $301,125 $",
+  "blocks": [
+   {
+    "t": "$301,125",
+    "h": 0.07354926681518559,
+    "x": 0.1627906990835242,
+    "y": 0.7209999981399238,
+    "w": 0.19040697379320423
+   },
+   {
+    "t": "$？",
+    "h": 0.058700210571289047,
+    "x": 0.8372093021702148,
+    "y": 0.5974842765592192,
+    "w": 0.04651162827584954
+   },
+   {
+    "t": "11 Manulife",
+    "h": 0.04534837341308595,
+    "x": 0.8336314851967289,
+    "y": 0.02347965940724528,
+    "w": 0.08528622569760269
+   },
+   {
+    "t": "$18,250",
+    "h": 0.03755838394165034,
+    "x": 0.4852608015074235,
+    "y": 0.4560635754440283,
+    "w": 0.07889700167227026
+   },
+   {
+    "t": "$24,000",
+    "h": 0.036083539962768474,
+    "x": 0.8473355231859232,
+    "y": 0.458897434380786,
+    "w": 0.07858476751146426
+   },
+   {
+    "t": "How much will your life cost in retirement？",
+    "h": 0.035639411926269515,
+    "x": 0.37209302221908536,
+    "y": 0.8909853254898161,
+    "w": 0.5188953508045304
+   },
+   {
+    "t": "$119,400",
+    "h": 0.03416304016113281,
+    "x": 0.34586336091013925,
+    "y": 0.4630023373993587,
+    "w": 0.0742616501436082
+   },
+   {
+    "t": "$210,000",
+    "h": 0.0341055374145508,
+    "x": 0.6116580531506102,
+    "y": 0.4598864346997019,
+    "w": 0.07464900978389755
+   },
+   {
+    "t": "-×365 x25= $301,125",
+    "h": 0.034066413879394464,
+    "x": 0.11269580251156662,
+    "y": 0.5124388288991761,
+    "w": 0.0905062331148757
+   },
+   {
+    "t": "$212,500",
+    "h": 0.028365440368652295,
+    "x": 0.7324557385347902,
+    "y": 0.466949355335622,
+    "w": 0.06997224380799816
+   },
+   {
+    "t": "x 365x25=|",
+    "h": 0.028088892936706467,
+    "x": 0.7279353009152192,
+    "y": 0.5986935448726725,
+    "w": 0.10789909547844123
+   },
+   {
+    "t": "Wanta coffe every day after youretre？",
+    "h": 0.02355544853210456,
+    "x": 0.12175871712242295,
+    "y": 0.5514708165681739,
+    "w": 0.08382442736080431
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses everyday items to dramatically illustrate the high cost of retirement, prompting urgent financial planning."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "How much will your life cost in retirement?",
+   "why_it_won": "Effectively uses everyday objects to illustrate the high cost of retirement, creating a clear and impactful message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "It effectively uses relatable everyday items to illustrate the high cost of retirement, creating a strong, urgent message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Made retirement costs visceral through everyday items’ lifetime pricing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "How much will your life cost in retirement?",
+   "why_it_won": "Made retirement costs visceral through everyday items, driving urgency and engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Made retirement costs tangible through everyday items, driving engagement and awareness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively highlighted retirement costs in a relatable way."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "How much will your life cost in retirement?",
+   "why_it_won": "Effectively highlights hidden retirement costs."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaged audience with relatable retirement costs."
+  }
+ }
+}

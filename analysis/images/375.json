@@ -1,0 +1,169 @@
+{
+ "id": "375",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Volkswagen",
+ "title": "Peak",
+ "md5": "f624e3e523b43267451b43ab9b1dd4cf",
+ "px": 1514,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/018.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:14:18",
+ "A": {
+  "px_w": 1514,
+  "px_h": 1057,
+  "aspect": 1.432,
+  "white_share": 0.238,
+  "dark_share": 0.303,
+  "saturation": 0.346,
+  "edge_density": 0.038,
+  "text_area": 0.135,
+  "h_seams": 7,
+  "v_seams": 8,
+  "dominant": "#5A616F"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 178,
+  "ocr_zh": 0,
+  "ocr_latin": 158,
+  "zh_share": 0.0,
+  "headline_h": 0.048,
+  "median_h": 0.0188,
+  "type_ratio": 2.56,
+  "text_coverage": 0.027,
+  "ocr_text": "ADE8BB If you could, you could. Where permitted, the Audi quattro's permanent four wheel drive system gives you unparalleled road-holding.For more information, fax （65） 749 4949. AUOI Vorsprung durch Technik",
+  "blocks": [
+   {
+    "t": "If you could, you could.",
+    "h": 0.04799426934097428,
+    "x": 0.34738372150018515,
+    "y": 0.08954154803295566,
+    "w": 0.2805232543945313
+   },
+   {
+    "t": "ADE8BB",
+    "h": 0.026575200537214294,
+    "x": 0.6263523284533143,
+    "y": 0.3397662625001462,
+    "w": 0.04233221054077152
+   },
+   {
+    "t": "AUOI",
+    "h": 0.018851480374705187,
+    "x": 0.9273255820614427,
+    "y": 0.11031518606804447,
+    "w": 0.036337207794189474
+   },
+   {
+    "t": "Where permitted, the Audi quattro's permanent four wheel drive system gives you unparalleled road-holding.For more information, fax （65） 749 4949.",
+    "h": 0.01871257935007531,
+    "x": 0.19764851779235704,
+    "y": 0.0667307828659085,
+    "w": 0.5785403442382813
+   },
+   {
+    "t": "Vorsprung",
+    "h": 0.014935344543019813,
+    "x": 0.9239520255129243,
+    "y": 0.07954741429376688,
+    "w": 0.03423809051513671
+   },
+   {
+    "t": "durch Technik",
+    "h": 0.010416666894382587,
+    "x": 0.9244186049333439,
+    "y": 0.07083333323575136,
+    "w": 0.04651162719726554
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a visual pun to highlight the Audi Quattro's superior all-wheel drive capability."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "If you could, you could.",
+   "why_it_won": "Cleverly uses an impossible scenario to highlight the car's superior road-holding capabilities."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the car on train tracks effectively conveys the Audi's superior all-wheel-drive capability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold type + footprints visually pun heat relief, clever & culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "If you could, you could.",
+   "why_it_won": "Visual pun on hill climb + headline implies Audi’s capability where others can’t."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Audi conquers steep incline, showcasing quattro’s power with poetic tagline."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating imagery showcasing the car's capabilities."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "If you could, you could.",
+   "why_it_won": "Strong visual appeal and aspirational message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative depiction of driving capability in challenging terrain."
+  }
+ }
+}

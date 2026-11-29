@@ -1,0 +1,211 @@
+{
+ "id": "495",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Konimex-Frozz",
+ "title": "Air Conditioner",
+ "md5": "d854672a76d36c0e16ed6eaff730fd82",
+ "px": 1680,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/039.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:22:30",
+ "A": {
+  "px_w": 1680,
+  "px_h": 2387,
+  "aspect": 0.704,
+  "white_share": 0.234,
+  "dark_share": 0.247,
+  "saturation": 0.336,
+  "edge_density": 0.041,
+  "text_area": 0.132,
+  "h_seams": 26,
+  "v_seams": 11,
+  "dominant": "#758A99"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 89,
+  "ocr_zh": 72,
+  "ocr_latin": 8,
+  "zh_share": 0.9,
+  "headline_h": 0.0408,
+  "median_h": 0.0166,
+  "type_ratio": 2.45,
+  "text_coverage": 0.046,
+  "ocr_text": "新產品 樂士 不含糖份 絕不引致鮮牙 40粒裝 樂士 不含糖份 絕不引致蚌牙 40粒袋 MVO/Super：非常冰凉 非常糖 多樂士薄荷糖 5 非常冰涼非常糖 非常冰涼非常糖 樂士 不含糖份 操不引致虹牙 40粒特",
+  "blocks": [
+   {
+    "t": "樂士",
+    "h": 0.04079019044911236,
+    "x": 0.7376033045684107,
+    "y": 0.18886097181579853,
+    "w": 0.1177685964675177
+   },
+   {
+    "t": "樂士",
+    "h": 0.0407463661590014,
+    "x": 0.2603305777010325,
+    "y": 0.49413735404071524,
+    "w": 0.1177685964675177
+   },
+   {
+    "t": "樂士",
+    "h": 0.03940730837721318,
+    "x": 0.2582644650335619,
+    "y": 0.8052325577383321,
+    "w": 0.11570247468494238
+   },
+   {
+    "t": "新產品",
+    "h": 0.03165857196852584,
+    "x": 0.12663777576646582,
+    "y": 0.8230284844378208,
+    "w": 0.04752066021873835
+   },
+   {
+    "t": "非常冰涼非常糖",
+    "h": 0.023255814659335905,
+    "x": 0.6466942163481008,
+    "y": 0.6104651159368139,
+    "w": 0.23966941833496092
+   },
+   {
+    "t": "非常冰涼非常糖",
+    "h": 0.023255814659335905,
+    "x": 0.6177685980137003,
+    "y": 0.30523255779727887,
+    "w": 0.24173553103492373
+   },
+   {
+    "t": "MVO/Super：非常冰凉 非常糖",
+    "h": 0.0208625170453709,
+    "x": 0.020419549372387956,
+    "y": 0.031186430296263112,
+    "w": 0.25670078822544645
+   },
+   {
+    "t": "多樂士薄荷糖",
+    "h": 0.01929507103796979,
+    "x": 0.13836446387163523,
+    "y": 0.012881534278538664,
+    "w": 0.11583305540538971
+   },
+   {
+    "t": "不含糖份",
+    "h": 0.017587939698492372,
+    "x": 0.7417355377648892,
+    "y": 0.17001675012593997,
+    "w": 0.1136363619849795
+   },
+   {
+    "t": "不含糖份",
+    "h": 0.01568701598712141,
+    "x": 0.2602430752491543,
+    "y": 0.7869658798607606,
+    "w": 0.11187005724225724
+   },
+   {
+    "t": "不含糖份",
+    "h": 0.01472528895341374,
+    "x": 0.26443836478615873,
+    "y": 0.4766489834444221,
+    "w": 0.11368525368826726
+   },
+   {
+    "t": "5",
+    "h": 0.013081394847313965,
+    "x": 0.5268595034713957,
+    "y": 0.38372093070134305,
+    "w": 0.008264463856106685
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses visual exaggeration of coldness to convey the product's refreshing quality."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "非常冰涼非常糖",
+   "why_it_won": "Effectively uses visual metaphor to convey intense coolness and sugar-free benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses visual effects to convey the intense cooling sensation of the mints, creating a strong product association."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on sugar-free ice mint, clever irony wins"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "非常冰涼非常糖",
+   "why_it_won": "Visual pun on sugar-free coolness, elegant minimalism, strong brand recall."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on 'sugar-free' with ice effect, clever and memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative visual representation of a product."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "非糖冰涼非糖",
+   "why_it_won": "Creative visual representation of a sugar-free product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

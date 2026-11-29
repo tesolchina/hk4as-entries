@@ -1,0 +1,163 @@
+{
+ "id": "1335",
+ "year": 2003,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson-Bridge Advertising Co Ltd ",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike Broken Lightbox ad.",
+ "md5": "13723411b3069d5caef095df5c33cce3",
+ "px": 1920,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/018.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:24:47",
+ "A": {
+  "px_w": 1920,
+  "px_h": 2417,
+  "aspect": 0.794,
+  "white_share": 0.133,
+  "dark_share": 0.087,
+  "saturation": 0.139,
+  "edge_density": 0.037,
+  "text_area": 0.136,
+  "h_seams": 27,
+  "v_seams": 12,
+  "dominant": "#C0BBB0"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 45,
+  "ocr_zh": 22,
+  "ocr_latin": 4,
+  "zh_share": 0.846,
+  "headline_h": 0.0503,
+  "median_h": 0.045,
+  "type_ratio": 1.12,
+  "text_coverage": 0.049,
+  "ocr_text": "83-83-26 83-45-29 保丼 度什么动伴都与做故。 有种，就到球场上去偷去抢！ nike",
+  "blocks": [
+   {
+    "t": "83-83-26",
+    "h": 0.05029255541224831,
+    "x": 0.13102181001446547,
+    "y": 0.8215106990714738,
+    "w": 0.29371506373087564
+   },
+   {
+    "t": "有种，就到球场上去偷去抢！",
+    "h": 0.05023029286374325,
+    "x": 0.6427134440431942,
+    "y": 0.08191435562326921,
+    "w": 0.27802228927612305
+   },
+   {
+    "t": "83-45-29",
+    "h": 0.047379448751066255,
+    "x": 0.1313676618533971,
+    "y": 0.461048647734534,
+    "w": 0.31313304901123046
+   },
+   {
+    "t": "度什么动伴都与做故。",
+    "h": 0.04264774748468514,
+    "x": 0.5337833821124462,
+    "y": 0.6892589719531725,
+    "w": 0.11720306873321529
+   },
+   {
+    "t": "保丼",
+    "h": 0.013234077355800511,
+    "x": 0.49908592299892635,
+    "y": 0.7572373862988772,
+    "w": 0.021937843163808146
+   },
+   {
+    "t": "nike",
+    "h": 0.013081395202081403,
+    "x": 0.7659963436515909,
+    "y": 0.06395348857628491,
+    "w": 0.03839122454325361
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign cleverly uses a missing billboard to create intrigue and a call to action, demonstrating bold, interactive advertising."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "有种,就到球场上去偷去抢!",
+   "why_it_won": "Clever use of outdoor media to create a dynamic, interactive experience, generating buzz and engagement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 199 (char 198)"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Staged theft of ad creates buzz; clever, real-world engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "有种,就到球场上去偷去抢!",
+   "why_it_won": "Staged theft of ad creates buzz; real-world interaction amplifies brand message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative theft stunt draws attention to Nike's speed message."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of urban space to engage passersby."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "03-03-26",
+   "why_it_won": "Clever use of timing and visual contrast."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of advertising to engage viewers."
+  }
+ }
+}

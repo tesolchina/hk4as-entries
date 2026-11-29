@@ -1,0 +1,134 @@
+{
+ "id": "3276",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "SmarTone Extra",
+ "title": "Distorted",
+ "md5": "b324a9b3f84dc24284bcbc3b94f77001",
+ "px": 1082,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/015.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:53:10",
+ "A": {
+  "px_w": 1082,
+  "px_h": 1434,
+  "aspect": 0.755,
+  "white_share": 0.336,
+  "dark_share": 0.039,
+  "saturation": 0.309,
+  "edge_density": 0.061,
+  "text_area": 0.204,
+  "h_seams": 6,
+  "v_seams": 12,
+  "dominant": "#D9B692"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 26,
+  "ocr_zh": 17,
+  "ocr_latin": 5,
+  "zh_share": 0.773,
+  "headline_h": 0.0297,
+  "median_h": 0.0237,
+  "type_ratio": 1.25,
+  "text_coverage": 0.01,
+  "ocr_text": "喂，係我呀！ 聲音走酒樣，不如轉用接没清號 EXTRA！",
+  "blocks": [
+   {
+    "t": "喂，係我呀！",
+    "h": 0.02970334529876706,
+    "x": 0.42488583532900515,
+    "y": 0.18718321157048567,
+    "w": 0.14061294454612483
+   },
+   {
+    "t": "聲音走酒樣，不如轉用接没清號 EXTRA！",
+    "h": 0.01766279029846185,
+    "x": 0.3230769164255192,
+    "y": 0.03633720953229558,
+    "w": 0.35192309246947434
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The fragmented face visually represents distorted communication, effectively linking to the product's promise of clarity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The fragmented face creates a striking visual, drawing attention to the message about clear reception."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Fragmented face + Cantonese pun creates memorable, witty brand message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Stylistic fragmentation creates visual tension without needing text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Fragmented face + text pun highlights clarity need cleverly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of facial features to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "喂，你好呀！",
+   "why_it_won": "Unique visual approach to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of facial features to convey a message."
+  }
+ }
+}

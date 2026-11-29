@@ -1,0 +1,155 @@
+{
+ "id": "959",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Sing Tao Daily ",
+ "title": "Hawker",
+ "md5": "ce50c2ecd500f069aa7b57b4201e55bf",
+ "px": 1100,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/012.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:05:39",
+ "A": {
+  "px_w": 1100,
+  "px_h": 1418,
+  "aspect": 0.776,
+  "white_share": 0.577,
+  "dark_share": 0.071,
+  "saturation": 0.175,
+  "edge_density": 0.034,
+  "text_area": 0.146,
+  "h_seams": 25,
+  "v_seams": 11,
+  "dominant": "#C8B7AB"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 42,
+  "ocr_zh": 27,
+  "ocr_latin": 9,
+  "zh_share": 0.75,
+  "headline_h": 0.0746,
+  "median_h": 0.0321,
+  "type_ratio": 2.33,
+  "text_coverage": 0.027,
+  "ocr_text": "Com Com 周街都係.COm、晤議星島日報［每日雜誌］深入剖析，點知邊間買得過？ 星島",
+  "blocks": [
+   {
+    "t": "Com",
+    "h": 0.07464089202880853,
+    "x": 0.315922100774683,
+    "y": 0.336867306978314,
+    "w": 0.13682731156496658
+   },
+   {
+    "t": "Com",
+    "h": 0.033581396102905225,
+    "x": 0.6835205983908659,
+    "y": 0.3544999996348679,
+    "w": 0.10299625593362405
+   },
+   {
+    "t": "星島",
+    "h": 0.030523256301879798,
+    "x": 0.833333334068214,
+    "y": 0.07848837189530744,
+    "w": 0.08426966126432123
+   },
+   {
+    "t": "周街都係.COm、晤議星島日報［每日雜誌］深入剖析，點知邊間買得過？",
+    "h": 0.016232557773590117,
+    "x": 0.17790262293775122,
+    "y": 0.1640000002467682,
+    "w": 0.634831458022914
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly juxtaposes traditional street food with modern internet domains, highlighting the ubiquity of .com."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "周街都係.com,唔睇星島日報【每日雜誌】深入剖析,點知邊間買得過?",
+   "why_it_won": "Cleverly uses a common street vendor to illustrate the ubiquity of '.com' and the need for informed choices."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses a visual pun by integrating \".com\" into traditional street vendor signs, highlighting the ubiquity of online information."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends street food cart with web domain for clever brand irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on street food cart + .com branding, ironic digital/physical clash."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Street cart mimics web domain, blending analog and digital culture."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of everyday imagery to convey a modern message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "What does .com mean in the street?",
+   "why_it_won": "Clever integration of traditional and modern elements."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of a traditional cart to promote a modern website."
+  }
+ }
+}

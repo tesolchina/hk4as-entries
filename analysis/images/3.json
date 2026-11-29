@@ -1,0 +1,126 @@
+{
+ "id": "3",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Best",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Philip Morris ",
+ "title": "Marlboro - CNY '91",
+ "md5": "65e6de2756cbd99187e2c24da6c2524f",
+ "px": 1692,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/002b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:52:50",
+ "A": {
+  "px_w": 1692,
+  "px_h": 1230,
+  "aspect": 1.376,
+  "white_share": 0.161,
+  "dark_share": 0.248,
+  "saturation": 0.444,
+  "edge_density": 0.028,
+  "text_area": 0.092,
+  "h_seams": 15,
+  "v_seams": 17,
+  "dominant": "#836151"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a vibrant cultural performance with rich colors and dynamic composition."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Captures a vibrant cultural performance with rich detail and a sense of grandeur, evoking tradition and spectacle."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a vibrant cultural performance with rich colors and dynamic composition, evoking a sense of tradition and celebration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cultural grandeur captured with dynamic symmetry and ceremonial power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cultural grandeur captured with cinematic scale and symbolic power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cultural grandeur captured in symmetrical, vibrant motion."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures cultural heritage with vibrant colors and dynamic movement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "Celebrating Tradition Through Dance",
+   "why_it_won": "Captivating portrayal of cultural heritage and community spirit."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures vibrant cultural celebration with dynamic movement."
+  }
+ }
+}

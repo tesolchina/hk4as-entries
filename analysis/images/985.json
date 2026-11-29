@@ -1,0 +1,134 @@
+{
+ "id": "985",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "UV Protection",
+ "md5": "ba4aa90e6e00328d5c738fb809aa60ad",
+ "px": 1098,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/035.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:07:49",
+ "A": {
+  "px_w": 1098,
+  "px_h": 907,
+  "aspect": 1.211,
+  "white_share": 0.198,
+  "dark_share": 0.417,
+  "saturation": 0.364,
+  "edge_density": 0.039,
+  "text_area": 0.147,
+  "h_seams": 10,
+  "v_seams": 3,
+  "dominant": "#75645D"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 10,
+  "ocr_zh": 7,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0606,
+  "median_h": 0.0606,
+  "type_ratio": 1.0,
+  "text_coverage": 0.012,
+  "ocr_text": "無擋90%以上家外央",
+  "blocks": [
+   {
+    "t": "無擋90%以上家外央",
+    "h": 0.06055050034788567,
+    "x": 0.15227879232814612,
+    "y": 0.5853627302059194,
+    "w": 0.20230244445800777
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of bus window as advertising space, demonstrating product benefit (UV protection) in a real-world context."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "抵擋90%以上紫外光",
+   "why_it_won": "Clever use of bus window as a canvas to demonstrate product benefit in a real-world context."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad on the bus window complements the view, suggesting the product protects from the sun outside."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Smart window ad mimics real UV protection, blending product with environment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "抵擋90%以上紫外光",
+   "why_it_won": "Real-world context makes UV protection claim instantly believable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Real-world context enhances product relevance and trust."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of bus interior for advertising."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "90% UV Protection",
+   "why_it_won": "Effective use of real-life context"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures everyday life in a unique setting."
+  }
+ }
+}

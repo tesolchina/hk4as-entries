@@ -1,0 +1,211 @@
+{
+ "id": "98",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Wong's Kong King Ltd ",
+ "title": "Fred",
+ "md5": "4a495f25ba7fdf08895568b0c8159e49",
+ "px": 480,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/072a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:59:05",
+ "A": {
+  "px_w": 480,
+  "px_h": 1311,
+  "aspect": 0.366,
+  "white_share": 0.846,
+  "dark_share": 0.098,
+  "saturation": 0.058,
+  "edge_density": 0.072,
+  "text_area": 0.203,
+  "h_seams": 28,
+  "v_seams": 11,
+  "dominant": "#DEDCDC"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 309,
+  "ocr_zh": 0,
+  "ocr_latin": 302,
+  "zh_share": 0.0,
+  "headline_h": 0.0267,
+  "median_h": 0.0206,
+  "type_ratio": 1.3,
+  "text_coverage": 0.208,
+  "ocr_text": "BR ONLE Adoertiser WONG'S KONG KING LTD. Product/ Sereice WATCH Entry Title FRED Agency DDB NEEDHAM WORLDWIDE DIK LTD. Creative Director HANS EBERT/RONNIE WONG Writer HANS EBERT/RON MACDONALD Art Director ENGO TANG Agency Producer STEPHEN HUNG Production House BLEU ARC PICTURES PRODUCTION LTD Director RICHARD AU YEUNG Editor LEO LAM Music HANS EBERT/ROMEO DIAZ",
+  "blocks": [
+   {
+    "t": "Entry Title",
+    "h": 0.026749268531799375,
+    "x": 0.3959025219487559,
+    "y": 0.5519394224595604,
+    "w": 0.22818059869151291
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.025558811187744168,
+    "x": 0.32870589447689763,
+    "y": 0.27150840381542707,
+    "w": 0.3506081586327057
+   },
+   {
+    "t": "HANS EBERT/RONNIE WONG",
+    "h": 0.02470930290222173,
+    "x": 0.1706349257221048,
+    "y": 0.4098837207963455,
+    "w": 0.6706349107085681
+   },
+   {
+    "t": "WORLDWIDE DIK LTD.",
+    "h": 0.02341400337219246,
+    "x": 0.24957126516777497,
+    "y": 0.4621300271736022,
+    "w": 0.5208069848232583
+   },
+   {
+    "t": "Product/ Sereice",
+    "h": 0.023380314826965343,
+    "x": 0.35250426544472363,
+    "y": 0.6069025738698561,
+    "w": 0.31484760221887803
+   },
+   {
+    "t": "HANS EBERT/ROMEO DIAZ",
+    "h": 0.023255813598632824,
+    "x": 0.19444445215811493,
+    "y": 0.020348837395674724,
+    "w": 0.623015857133709
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.022757043838500968,
+    "x": 0.3370809857603148,
+    "y": 0.43120868756539654,
+    "w": 0.345679298776095
+   },
+   {
+    "t": "Music",
+    "h": 0.02200000000000002,
+    "x": 0.43650793779876257,
+    "y": 0.043499999537445766,
+    "w": 0.13492063095009393
+   },
+   {
+    "t": "WONG'S KONG KING LTD.",
+    "h": 0.021976181030273434,
+    "x": 0.20998235122420947,
+    "y": 0.6394632366356063,
+    "w": 0.6078695912178748
+   },
+   {
+    "t": "ENGO TANG",
+    "h": 0.02182285594940181,
+    "x": 0.3567792799863912,
+    "y": 0.3059490376339513,
+    "w": 0.29834620157877606
+   },
+   {
+    "t": "BLEU ARC PICTURES",
+    "h": 0.02170668792724606,
+    "x": 0.2653845545808398,
+    "y": 0.20157711569476988,
+    "w": 0.48112250156089903
+   },
+   {
+    "t": "Art Director",
+    "h": 0.021269347190856935,
+    "x": 0.38068259459313236,
+    "y": 0.32802811772627594,
+    "w": 0.254507825674255
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Award entry board for a watch advertisement, featuring a bronze medal. Clear, concise information."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "BRONZE",
+   "why_it_won": "The bronze medal itself is the hero, clearly indicating the award won. Simple and direct."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "This is an entry board for an award, not an advertisement. It lists credits for a production."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist trophy design with clean typography wins bronze."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object focus, clean layout, strong brand presence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist bronze award design for watch ad, clean and elegant."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of minimalism to convey elegance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Unique design and concept for a watch."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of minimalism in design."
+  }
+ }
+}

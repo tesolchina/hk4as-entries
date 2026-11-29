@@ -1,0 +1,141 @@
+{
+ "id": "1980",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Epson Hong Kong Ltd",
+ "title": "So Light ''Pin''",
+ "md5": "97f021bff2c81e9ebf752951f010ab73",
+ "px": 1383,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/013.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:00:10",
+ "A": {
+  "px_w": 1383,
+  "px_h": 1069,
+  "aspect": 1.294,
+  "white_share": 0.131,
+  "dark_share": 0.009,
+  "saturation": 0.127,
+  "edge_density": 0.141,
+  "text_area": 0.512,
+  "h_seams": 0,
+  "v_seams": 9,
+  "dominant": "#BDB0A9"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 27,
+  "ocr_zh": 1,
+  "ocr_latin": 25,
+  "zh_share": 0.038,
+  "headline_h": 0.0492,
+  "median_h": 0.033,
+  "type_ratio": 1.49,
+  "text_coverage": 0.008,
+  "ocr_text": "王E BPSON 1ight weight profector",
+  "blocks": [
+   {
+    "t": "王E BPSON",
+    "h": 0.04915912031047864,
+    "x": 0.2572674414105082,
+    "y": 0.5000000009918881,
+    "w": 0.10174418640136723
+   },
+   {
+    "t": "1ight weight profector",
+    "h": 0.016917292852759558,
+    "x": 0.7761627938109388,
+    "y": 0.062030075386343975,
+    "w": 0.1686046447753906
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly illustrates the product's lightweight feature by pinning it to a corkboard like a note."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "light weight projector",
+   "why_it_won": "Cleverly uses a corkboard to visually demonstrate the product's lightweight feature."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image cleverly exaggerates the lightness of the projector by pinning it to a cork board, making it memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist product focus highlights portability and design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "light weight projector",
+   "why_it_won": "Minimalist product shot with clever text reinforces key feature."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative face-matching engages public with brand in playful, viral way."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative representation of a lightweight projector."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "light weight projector",
+   "why_it_won": "Effective visual representation of product's key feature."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique perspective on a common object."
+  }
+ }
+}

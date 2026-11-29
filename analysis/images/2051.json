@@ -1,0 +1,190 @@
+{
+ "id": "2051",
+ "year": 2009,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Watsons Water",
+ "title": "Plant Flower Seedling Campaign",
+ "md5": "445d173de01b69872fca1d15fd6c7f62",
+ "px": 1457,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/096.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:07:24",
+ "A": {
+  "px_w": 1457,
+  "px_h": 2003,
+  "aspect": 0.727,
+  "white_share": 0.538,
+  "dark_share": 0.079,
+  "saturation": 0.147,
+  "edge_density": 0.088,
+  "text_area": 0.347,
+  "h_seams": 12,
+  "v_seams": 3,
+  "dominant": "#BFBCB1"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 90,
+  "ocr_zh": 14,
+  "ocr_latin": 70,
+  "zh_share": 0.167,
+  "headline_h": 0.016,
+  "median_h": 0.0131,
+  "type_ratio": 1.22,
+  "text_coverage": 0.011,
+  "ocr_text": "Watsons Water watsons water 屈臣氏蒸饌水 “AR\" demonstration 、 High participation rate •Q•Googl 開始種花 Stor （ 推花沃製",
+  "blocks": [
+   {
+    "t": "、 High participation rate",
+    "h": 0.016014482684716058,
+    "x": 0.0718562898545207,
+    "y": 0.0348837206101511,
+    "w": 0.21157684116860637
+   },
+   {
+    "t": "“AR\" demonstration",
+    "h": 0.014708953941177771,
+    "x": 0.0758483035544972,
+    "y": 0.4912790698386267,
+    "w": 0.18762474949631344
+   },
+   {
+    "t": "開始種花",
+    "h": 0.013356830307585499,
+    "x": 0.6865703527796303,
+    "y": 0.6626529802454272,
+    "w": 0.05999302700550313
+   },
+   {
+    "t": "watsons water",
+    "h": 0.013142320210348224,
+    "x": 0.11377245275024052,
+    "y": 0.5479041914852352,
+    "w": 0.1257485074434424
+   },
+   {
+    "t": "屈臣氏蒸饌水",
+    "h": 0.01308139545950826,
+    "x": 0.11576846099560435,
+    "y": 0.5363372092796935,
+    "w": 0.09980040289901083
+   },
+   {
+    "t": "Watsons Water",
+    "h": 0.007485029940119792,
+    "x": 0.4650698604648662,
+    "y": 0.9605788422053528,
+    "w": 0.0638722549250097
+   },
+   {
+    "t": "•Q•Googl",
+    "h": 0.007485029940119792,
+    "x": 0.7045908170954964,
+    "y": 0.9491017963833388,
+    "w": 0.047904193810147655
+   },
+   {
+    "t": "Stor",
+    "h": 0.0072674418161967624,
+    "x": 0.7065868268350178,
+    "y": 0.6555232558764623,
+    "w": 0.02195608664932558
+   },
+   {
+    "t": "（ 推花沃製",
+    "h": 0.005988023952095856,
+    "x": 0.8183632726012771,
+    "y": 0.5479041916998834,
+    "w": 0.051896209088863166
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging AR experience promoting brand interaction and environmental awareness, leading to high user participation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Effectively demonstrates an interactive AR experience, showing high user engagement and positive emotional response."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "It effectively demonstrates user engagement with the AR feature, highlighting the campaign's success and fun aspect."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "AR tech + user photos create joyful eco-engagement"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "AR tech turns bottles into flowers, blending eco-message with playful user engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "AR flower bloom from bottle, high user engagement"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaged users through interactive AR experience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Watsons Water AR Experience",
+   "why_it_won": "Engaging user participation through innovative AR technology."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaged audience through interactive AR experience."
+  }
+ }
+}

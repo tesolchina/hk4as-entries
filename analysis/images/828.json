@@ -1,0 +1,169 @@
+{
+ "id": "828",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "Speedpost ",
+ "title": "Zip",
+ "md5": "e16242cdb4ed141cb6ad913807aa7d04",
+ "px": 1577,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/028.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:44:35",
+ "A": {
+  "px_w": 1577,
+  "px_h": 1182,
+  "aspect": 1.334,
+  "white_share": 0.058,
+  "dark_share": 0.007,
+  "saturation": 0.564,
+  "edge_density": 0.04,
+  "text_area": 0.097,
+  "h_seams": 6,
+  "v_seams": 34,
+  "dominant": "#E5A962"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 426,
+  "ocr_zh": 4,
+  "ocr_latin": 405,
+  "zh_share": 0.01,
+  "headline_h": 0.0332,
+  "median_h": 0.0188,
+  "type_ratio": 1.76,
+  "text_coverage": 0.039,
+  "ocr_text": "WE PUT TIME ON YOUR SIDE. Nowthere's a more costeffective way ofdelivering overnightto the US, Europe, Asia and overa hundred international destinations. What's moro,our strong connections in China ensure an unbeatabte service fotho maintand so when thar urgent delivery needs ito gef there on time, choose the company that puts timeon your Side Choose Speedpost, the International courier service of Hongkong Post For more information, call our hottneson a83 6738 today： SpeedPost 特快專遞 Tmenarora cok",
+  "blocks": [
+   {
+    "t": "SpeedPost",
+    "h": 0.03315907796223949,
+    "x": 0.8982302292504158,
+    "y": 0.07159875586871511,
+    "w": 0.077086051940918
+   },
+   {
+    "t": "特快專遞",
+    "h": 0.019617759704589788,
+    "x": 0.9184179111327616,
+    "y": 0.05123763181184349,
+    "w": 0.054152549743652245
+   },
+   {
+    "t": "Nowthere's a more costeffective way ofdelivering overnightto the US, Europe, Asia and overa hundred international destinations. What's moro,our strong connections in China ensure an unbeatabte service fotho maintand so when",
+    "h": 0.018948148727416902,
+    "x": 0.015953189427690972,
+    "y": 0.05321319820954162,
+    "w": 0.85471728515625
+   },
+   {
+    "t": "thar urgent delivery needs ito gef there on time, choose the company that puts timeon your Side Choose Speedpost, the International courier service of Hongkong Post For more information, call our hottneson a83 6738 today：",
+    "h": 0.018667231877644852,
+    "x": 0.01595950512225403,
+    "y": 0.030851057140249716,
+    "w": 0.8561597900390625
+   },
+   {
+    "t": "WE PUT TIME ON YOUR SIDE.",
+    "h": 0.014000000000000012,
+    "x": 0.6090116281504723,
+    "y": 0.9066666666428641,
+    "w": 0.14825581359863282
+   },
+   {
+    "t": "Tmenarora cok",
+    "h": 0.01200000000000001,
+    "x": 0.8880813973418603,
+    "y": 0.036666666706730466,
+    "w": 0.07994185638427742
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses buttons and a zipper to illustrate speed and efficiency, aligning with the headline."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "WE PUT TIME ON YOUR SIDE.",
+   "why_it_won": "Clever visual metaphor for speed and efficiency, clearly communicating the benefit of timely delivery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of buttons and a zipper cleverly illustrates the concept of \"putting time on your side\" for fast delivery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Zipper as time-saving metaphor, clever and instantly clear."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "WE PUT TIME ON YOUR SIDE.",
+   "why_it_won": "Visual pun on zipper/buttons as time-saving; clean, clever, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Zipper and buttons visually pun time-saving delivery service."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey timely delivery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WE PUT TIME ON YOUR SIDE.",
+   "why_it_won": "Clever use of visual pun to convey urgency."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

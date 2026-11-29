@@ -1,0 +1,211 @@
+{
+ "id": "100",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Philip Morris ",
+ "title": "Marlboro - CNY '91",
+ "md5": "ff244cb8b01275ce4ead47d8f4a2ca2d",
+ "px": 474,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/072c.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:33:04",
+ "A": {
+  "px_w": 474,
+  "px_h": 1416,
+  "aspect": 0.335,
+  "white_share": 0.849,
+  "dark_share": 0.055,
+  "saturation": 0.039,
+  "edge_density": 0.068,
+  "text_area": 0.217,
+  "h_seams": 30,
+  "v_seams": 10,
+  "dominant": "#E2E1E1"
+ },
+ "B": {
+  "ocr_blocks": 32,
+  "ocr_chars": 348,
+  "ocr_zh": 0,
+  "ocr_latin": 336,
+  "zh_share": 0.0,
+  "headline_h": 0.0344,
+  "median_h": 0.0197,
+  "type_ratio": 1.74,
+  "text_coverage": 0.219,
+  "ocr_text": "GOLD AS CR Advertiser PHILIP MORRIS ASIA INC. Product/ Sereice CIGARETTE Entry Title MARLBORO -CNY *91 Agency LEO BURNETT LTD. Creative Director JOHN IMMEL/ALEX CHAN/JET LAM Writer JET LAM Art Director ALEX CHAN/RON CHEUNG/ WONG KIN HO Client Service STEPHEN TUNG Agency Producer TAMMY HUI Production House THE FILM FACTORY Director LOUIS NG Cameraman LESTER WONG/OCEANIC CHAN Editor NELSON NG Music REMEO DIAZ",
+  "blocks": [
+   {
+    "t": "CR",
+    "h": 0.0343870506286621,
+    "x": 0.6507352992133201,
+    "y": 0.7893123407655837,
+    "w": 0.06887254287947464
+   },
+   {
+    "t": "AS",
+    "h": 0.03422246932983408,
+    "x": 0.6519607883019768,
+    "y": 0.8273796999337837,
+    "w": 0.06691176001705335
+   },
+   {
+    "t": "MARLBORO -CNY *91",
+    "h": 0.024377267837524474,
+    "x": 0.22434900407970265,
+    "y": 0.5702474164074596,
+    "w": 0.5096234677442864
+   },
+   {
+    "t": "JOHN IMMEL/ALEX CHAN/JET LAM",
+    "h": 0.02353521537780756,
+    "x": 0.05808006576999292,
+    "y": 0.4741269529345492,
+    "w": 0.8255592460062966
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.022610914230346668,
+    "x": 0.3623745626728685,
+    "y": 0.5898103030185495,
+    "w": 0.23358420756325793
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.021908041000366252,
+    "x": 0.3035289336800525,
+    "y": 0.2810569681168008,
+    "w": 0.35546952432660917
+   },
+   {
+    "t": "Art Director",
+    "h": 0.02161408138275145,
+    "x": 0.34933158858106805,
+    "y": 0.39923480095681585,
+    "w": 0.2596701550839552
+   },
+   {
+    "t": "Product/ Sereice",
+    "h": 0.021227649688720707,
+    "x": 0.3165790648986571,
+    "y": 0.6400137902436628,
+    "w": 0.3251752027824743
+   },
+   {
+    "t": "Production House",
+    "h": 0.021085076332092223,
+    "x": 0.2916666663910257,
+    "y": 0.23291492349911802,
+    "w": 0.375
+   },
+   {
+    "t": "LESTER WONG/OCEANIC CHAN",
+    "h": 0.021075313568115206,
+    "x": 0.09999999209606268,
+    "y": 0.1170000000665623,
+    "w": 0.758333348516208
+   },
+   {
+    "t": "PHILIP MORRIS ASIA INC.",
+    "h": 0.021043932914733943,
+    "x": 0.17916667346383314,
+    "y": 0.6694560672025162,
+    "w": 0.604166651483792
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.021039051055908198,
+    "x": 0.2958333292026474,
+    "y": 0.49500000037697434,
+    "w": 0.36666667425810395
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It won because it was a gold award winner."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "GOLD",
+   "why_it_won": "This is an award entry board, not an advertisement. It won an award for the Marlboro - CNY '91 campaign."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an entry board for an award, not an advertisement. It lists credits for a Marlboro campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on cigarette as coin, award-winning execution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "GOLD",
+   "why_it_won": "Visual pun on coin and cigarette; elegant, ironic, award-winning execution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: coin design mimics cigarette filter, blending award and product."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Captivating visuals celebrating Chinese New Year traditions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Marlboro - CNY '91",
+   "why_it_won": "Strong visual appeal and cultural relevance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Celebrated for its artistic representation of cultural themes."
+  }
+ }
+}

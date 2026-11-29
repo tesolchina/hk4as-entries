@@ -1,0 +1,126 @@
+{
+ "id": "708",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "HK Professional Teacher's Union",
+ "title": "Hand/ Hill/ Tree",
+ "md5": "3ea00e6a0fff3ec80243b823d83d7f66",
+ "px": 434,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/038.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:38:45",
+ "A": {
+  "px_w": 434,
+  "px_h": 621,
+  "aspect": 0.699,
+  "white_share": 0.394,
+  "dark_share": 0.295,
+  "saturation": 0.146,
+  "edge_density": 0.054,
+  "text_area": 0.201,
+  "h_seams": 11,
+  "v_seams": 4,
+  "dominant": "#949181"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses blacked-out images to highlight the severity of injuries, making the single visible image more impactful."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "以上圖片可能引致不安,無來已是傷勢最理的一張!",
+   "why_it_won": "Powerful visual metaphor for censorship and the hidden horrors of a disaster, creating strong impact."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "contrast",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The stark contrast between covered and revealed images powerfully conveys the horror of the burns."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking contrast between black voids and injured hand drives anti-drug message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "以上圖片可能引致不安，警署已是您最親的一環！",
+   "why_it_won": "Shocking contrast between black voids and injured hand drives home police protection message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking contrast between black voids and injured hand conveys hidden suffering."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of negative space to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Art that speaks without showing",
+   "why_it_won": "Innovative use of negative space and irony."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Challenges perceptions of visibility and absence."
+  }
+ }
+}

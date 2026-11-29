@@ -1,0 +1,211 @@
+{
+ "id": "96",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Dentsu, Young & Rubicam ",
+ "advertiser": "Mentholatum",
+ "title": "Mentholatum Campaign",
+ "md5": "075789c21e43b2ee19a3a9d0dfe47050",
+ "px": 498,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/071b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:58:47",
+ "A": {
+  "px_w": 498,
+  "px_h": 1350,
+  "aspect": 0.369,
+  "white_share": 0.857,
+  "dark_share": 0.09,
+  "saturation": 0.054,
+  "edge_density": 0.066,
+  "text_area": 0.193,
+  "h_seams": 33,
+  "v_seams": 11,
+  "dominant": "#E0DFDF"
+ },
+ "B": {
+  "ocr_blocks": 27,
+  "ocr_chars": 310,
+  "ocr_zh": 0,
+  "ocr_latin": 301,
+  "zh_share": 0.0,
+  "headline_h": 0.0235,
+  "median_h": 0.0202,
+  "type_ratio": 1.16,
+  "text_coverage": 0.189,
+  "ocr_text": "BRONLE Advertiser MENTHOLATUM （HK） LTD. Product/ Sereice MENTHOLATUM OINTMENT Entry Title MENTHOLATUM CAMPAIGN Agency DENTSU, YOUNG & RUBICAM Creative Director GARY JOHNSTON /TERRY COMER Writer IRENE TSE Art Director KENDAL YIM Client Service EMILY LI Agency Producer PETER CHAN Production House COLOR AD Director C.F.HO Cameraman HARRY LAM Music SCHTUNG MUSIC",
+  "blocks": [
+   {
+    "t": "DENTSU, YOUNG & RUBICAM",
+    "h": 0.023500000000000076,
+    "x": 0.1771653554535659,
+    "y": 0.49550000011874906,
+    "w": 0.6653543281038279
+   },
+   {
+    "t": "GARY JOHNSTON /TERRY COMER",
+    "h": 0.023255813598632824,
+    "x": 0.13779528905627333,
+    "y": 0.44476744204734653,
+    "w": 0.736220445090193
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.022691633224487306,
+    "x": 0.32634788690104216,
+    "y": 0.26271170786385456,
+    "w": 0.35133179868785996
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.022682126998901375,
+    "x": 0.3378311218243488,
+    "y": 0.4659726200300295,
+    "w": 0.34022348295382365
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.022590278625488347,
+    "x": 0.39735618805943995,
+    "y": 0.5679199769897985,
+    "w": 0.22103565495188648
+   },
+   {
+    "t": "C.F.HO",
+    "h": 0.021831326484680114,
+    "x": 0.4206407901192518,
+    "y": 0.14170061634167885,
+    "w": 0.17446645100911462
+   },
+   {
+    "t": "Cameraman",
+    "h": 0.02075657272338871,
+    "x": 0.3853221609100889,
+    "y": 0.11244148120914244,
+    "w": 0.24510370683540822
+   },
+   {
+    "t": "Product/ Sereice",
+    "h": 0.02061926555633553,
+    "x": 0.35820142828176116,
+    "y": 0.6205043212121482,
+    "w": 0.3032821820680365
+   },
+   {
+    "t": "IRENE TSE",
+    "h": 0.020607577323913495,
+    "x": 0.3891097281691198,
+    "y": 0.396364923063542,
+    "w": 0.23757913894446558
+   },
+   {
+    "t": "MENTHOLATUM CAMPAIGN",
+    "h": 0.020581395149231074,
+    "x": 0.18503937006809362,
+    "y": 0.549418604813527,
+    "w": 0.6456692910129784
+   },
+   {
+    "t": "Production House",
+    "h": 0.020499999999999963,
+    "x": 0.3307086622877553,
+    "y": 0.21499999982645435,
+    "w": 0.3503936932985052
+   },
+   {
+    "t": "Art Director",
+    "h": 0.020372142791748038,
+    "x": 0.38542227442931914,
+    "y": 0.366994161299941,
+    "w": 0.2449034817496612
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Bronze award."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "BRONZE",
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Bronze award."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "This is an entry board, not an advertisement. It lists credits for a campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design highlights product with elegant typography."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object focus, clean hierarchy, award recognition"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design highlights product with elegant simplicity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual elements to convey product benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Mentholatum Ointment for Relief",
+   "why_it_won": "Effective visual representation of the product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey the message."
+  }
+ }
+}

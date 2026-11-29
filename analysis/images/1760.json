@@ -1,0 +1,134 @@
+{
+ "id": "1760",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Nike ",
+ "title": "Paper Battlefield",
+ "md5": "e71a2beba764db889a1b1f17911d8178",
+ "px": 566,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/434.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:55:37",
+ "A": {
+  "px_w": 566,
+  "px_h": 384,
+  "aspect": 1.474,
+  "white_share": 0.002,
+  "dark_share": 0.0,
+  "saturation": 0.22,
+  "edge_density": 0.075,
+  "text_area": 0.24,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#9D8A7C"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 17,
+  "ocr_zh": 0,
+  "ocr_latin": 16,
+  "zh_share": 0.0,
+  "headline_h": 0.067,
+  "median_h": 0.067,
+  "type_ratio": 1.0,
+  "text_coverage": 0.023,
+  "ocr_text": "Paper Battlefield-",
+  "blocks": [
+   {
+    "t": "Paper Battlefield-",
+    "h": 0.06699576138746777,
+    "x": 0.054958763313883705,
+    "y": 0.8743309292897952,
+    "w": 0.3466084594726562
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "abstract",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic, abstract illustration effectively conveys the energy of sports, aligning with the brand's athletic image."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Paper Battlefield",
+   "why_it_won": "Dynamic visuals and abstract art effectively convey the intensity and creativity of sports."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Dynamic, colorful illustrations capture the energy of sports, effectively using abstract elements to convey movement and intensity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative grid of paper battles visualizes Nike’s energy and motion."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Paper Battlefield",
+   "why_it_won": "Vibrant chaos visualizes competitive spirit; grid structure adds rhythm and scale."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative grid of chaotic scenes mirrors paper battle theme."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Vibrant colors and dynamic forms capture the spirit of competition."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Paper Battlefield",
+   "why_it_won": "Dynamic visuals capture the essence of competition."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of color and form to convey energy."
+  }
+ }
+}

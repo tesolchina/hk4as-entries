@@ -1,0 +1,197 @@
+{
+ "id": "1167",
+ "year": 2001,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Saatchi & Saatchi Hong Kong",
+ "advertiser": "Saatchi & Saatchi ",
+ "title": "Umbrella/ Suit/ Phone/ Bicycle",
+ "md5": "cb0ef9d4378aa7cf7ed0d2284573e9fd",
+ "px": 908,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/103.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:13:59",
+ "A": {
+  "px_w": 908,
+  "px_h": 1356,
+  "aspect": 0.67,
+  "white_share": 0.159,
+  "dark_share": 0.0,
+  "saturation": 0.133,
+  "edge_density": 0.074,
+  "text_area": 0.248,
+  "h_seams": 6,
+  "v_seams": 1,
+  "dominant": "#897D82"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 182,
+  "ocr_zh": 6,
+  "ocr_latin": 174,
+  "zh_share": 0.033,
+  "headline_h": 0.0442,
+  "median_h": 0.0299,
+  "type_ratio": 1.48,
+  "text_coverage": 0.125,
+  "ocr_text": "WELCOME TO CHINA PLEASE LEAVE YOUR WORLD BEHIND WELCOME TO CHINA PLEASE LEAVE YOUR WORLD BEHIND 用购后清汽车 WASH HANO NFTG TO6） WELCOME TO CHINA PLEASE LEAVE YOUR WORLD BEHIND WELCOME TO CHINA PLEASE LEAVE YOUR WORLD BEHIND",
+  "blocks": [
+   {
+    "t": "WELCOME TO CHINA",
+    "h": 0.04424117660522464,
+    "x": 0.061043781650885524,
+    "y": 0.4250400967939071,
+    "w": 0.407233986925723
+   },
+   {
+    "t": "WELCOME TO CHINA",
+    "h": 0.042674425125122095,
+    "x": 0.06344026281743471,
+    "y": 0.9213685142658409,
+    "w": 0.4133897923711521
+   },
+   {
+    "t": "WELCOME TO CHINA",
+    "h": 0.041925670623779276,
+    "x": 0.5470908137470192,
+    "y": 0.42772997617078223,
+    "w": 0.4070672789616372
+   },
+   {
+    "t": "WELCOME TO CHINA",
+    "h": 0.041342041015625,
+    "x": 0.5516619377270735,
+    "y": 0.921203677220107,
+    "w": 0.41098960762593284
+   },
+   {
+    "t": "PLEASE LEAVE YOUR WORLD BEHIND",
+    "h": 0.02992885589599603,
+    "x": 0.05983639238680835,
+    "y": 0.905472176420429,
+    "w": 0.41607738893423507
+   },
+   {
+    "t": "PLEASE LEAVE YOUR WORLD BEHIND",
+    "h": 0.029862215995788643,
+    "x": 0.5459095457890877,
+    "y": 0.9052604336283323,
+    "w": 0.41803739177646926
+   },
+   {
+    "t": "PLEASE LEAVE YOUR WORLD BEHIND",
+    "h": 0.02879499626159665,
+    "x": 0.5435769102886873,
+    "y": 0.4126314118944273,
+    "w": 0.4118091184701492
+   },
+   {
+    "t": "PLEASE LEAVE YOUR WORLD BEHIND",
+    "h": 0.028152544021606496,
+    "x": 0.057773966554636326,
+    "y": 0.4122228609845098,
+    "w": 0.4116087045242537
+   },
+   {
+    "t": "用购后清汽车",
+    "h": 0.02345362663269035,
+    "x": 0.1531889680745063,
+    "y": 0.7012531169746117,
+    "w": 0.17085342407226564
+   },
+   {
+    "t": "WASH HANO NFTG TO6）",
+    "h": 0.014581395149230847,
+    "x": 0.15184382047376332,
+    "y": 0.6860000001107365,
+    "w": 0.16702819368732508
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses stark, documentary-style photography to ironically highlight the cultural differences and challenges of doing business in China."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "WELCOME TO CHINA PLEASE LEAVE YOUR WORLD BEHIND",
+   "why_it_won": "The campaign effectively uses documentary photography to highlight cultural differences and challenge perceptions of China."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The campaign uses real-life, unglamorous photos of China to ironically challenge Western perceptions, urging viewers to embrace a different reality."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Juxtaposes idealized welcome with gritty reality, exposing cultural dissonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "WELCOME TO CHINA PLEASE LEAVE YOUR WORLD BEHIND",
+   "why_it_won": "Juxtaposes idealized slogan with gritty reality, exposing cultural dissonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Juxtaposes idealized welcome with gritty reality, exposing cultural dissonance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the contrast of modernity and tradition in China."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "WELCOME TO CHINA PLEASE LEAVE YOUR WORLD BEHIND",
+   "why_it_won": "Provocative imagery challenges perceptions of China."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the contrast of modernity and tradition in China."
+  }
+ }
+}

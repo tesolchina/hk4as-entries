@@ -1,0 +1,155 @@
+{
+ "id": "3289",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Eveready",
+ "title": "Bullet",
+ "md5": "a6d12a1d20d68e822d213b0330180243",
+ "px": 1031,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/023.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:53:50",
+ "A": {
+  "px_w": 1031,
+  "px_h": 1401,
+  "aspect": 0.736,
+  "white_share": 0.04,
+  "dark_share": 0.061,
+  "saturation": 0.637,
+  "edge_density": 0.021,
+  "text_area": 0.076,
+  "h_seams": 45,
+  "v_seams": 28,
+  "dominant": "#EAC94F"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 35,
+  "ocr_zh": 8,
+  "ocr_latin": 26,
+  "zh_share": 0.235,
+  "headline_h": 0.0711,
+  "median_h": 0.0262,
+  "type_ratio": 2.71,
+  "text_coverage": 0.027,
+  "ocr_text": "勁量。 Energizer IFORKULA Energizer勁量 運身是勁",
+  "blocks": [
+   {
+    "t": "Energizer",
+    "h": 0.07110878753662109,
+    "x": 0.4069781636683206,
+    "y": 0.10067003657728768,
+    "w": 0.1888954743095066
+   },
+   {
+    "t": "Energizer勁量 運身是勁",
+    "h": 0.03199999904632567,
+    "x": 0.6134122292945858,
+    "y": 0.030500000724379306,
+    "w": 0.35305719790251355
+   },
+   {
+    "t": "勁量。",
+    "h": 0.020499999999999963,
+    "x": 0.41617357003656347,
+    "y": 0.15249999966535943,
+    "w": 0.06114398396533466
+   },
+   {
+    "t": "IFORKULA",
+    "h": 0.019510287284851047,
+    "x": 0.5297295048496622,
+    "y": 0.10850849743991353,
+    "w": 0.052284277003744384
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a bullet as a visual metaphor for power, directly linking it to the battery's energy."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun equating battery power with a bullet's impact, clear branding, and minimalist design."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a bullet as a battery effectively conveys power and energy, making the ad memorable and impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bullet-shaped battery implies power and impact visually."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Energizer.勁量 渾身是勁",
+   "why_it_won": "Visual pun powerfully links battery to unstoppable energy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Bullet-shaped battery implies power, clever visual metaphor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of visual pun to convey product benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Power that lasts",
+   "why_it_won": "Clever use of imagery to convey battery longevity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey the product's purpose."
+  }
+ }
+}

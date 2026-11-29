@@ -1,0 +1,197 @@
+{
+ "id": "694",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Dentsu, Young & Rubicam ",
+ "advertiser": "Kraft Foods (Asia Pacific) Ltd ",
+ "title": "Cooler",
+ "md5": "ace376b07185abdeb5745bb13cdf9913",
+ "px": 528,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/131.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:38:15",
+ "A": {
+  "px_w": 528,
+  "px_h": 2208,
+  "aspect": 0.239,
+  "white_share": 0.285,
+  "dark_share": 0.067,
+  "saturation": 0.292,
+  "edge_density": 0.17,
+  "text_area": 0.526,
+  "h_seams": 2,
+  "v_seams": 2,
+  "dominant": "#AAA196"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 42,
+  "ocr_zh": 39,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0391,
+  "median_h": 0.025,
+  "type_ratio": 1.57,
+  "text_coverage": 0.059,
+  "ocr_text": "奇妙奶 奇妙奶 保きか級 奇妙奶 超感海 純牛奶 作天 奇妙奶 超發溫 幸綠奶 保鲜装里乳牛 6种回味选择",
+  "blocks": [
+   {
+    "t": "奇妙奶",
+    "h": 0.039116050886071285,
+    "x": 0.6149187035374152,
+    "y": 0.0816323343608828,
+    "w": 0.23646338780721032
+   },
+   {
+    "t": "奇妙奶",
+    "h": 0.03380098722983094,
+    "x": 0.33537371591814186,
+    "y": 0.3362256619324657,
+    "w": 0.20925686576149688
+   },
+   {
+    "t": "奇妙奶",
+    "h": 0.03219510852426721,
+    "x": 0.10918491016191618,
+    "y": 0.0820500025719848,
+    "w": 0.2106751962141557
+   },
+   {
+    "t": "超發溫 幸綠奶",
+    "h": 0.031197316404701914,
+    "x": 0.6373969833699865,
+    "y": 0.07459845456387681,
+    "w": 0.21473660613551282
+   },
+   {
+    "t": "奇妙奶",
+    "h": 0.028768960980401492,
+    "x": 0.3605284608380667,
+    "y": 0.10264739089915531,
+    "w": 0.23727640961155744
+   },
+   {
+    "t": "超感海 純牛奶",
+    "h": 0.02120904818825098,
+    "x": 0.37156330115284936,
+    "y": 0.09402077366446127,
+    "w": 0.21827481009743427
+   },
+   {
+    "t": "保鲜装里乳牛",
+    "h": 0.01693227152893506,
+    "x": 0.1958333447274237,
+    "y": 0.02888446185233018,
+    "w": 0.620833310213956
+   },
+   {
+    "t": "保きか級",
+    "h": 0.015335846638333983,
+    "x": 0.19152634085733145,
+    "y": 0.08368041387366965,
+    "w": 0.11538212227098871
+   },
+   {
+    "t": "作天",
+    "h": 0.014001507689987425,
+    "x": 0.6506147467832931,
+    "y": 0.11148024058277617,
+    "w": 0.12380465594204992
+   },
+   {
+    "t": "6种回味选择",
+    "h": 0.011716016824694586,
+    "x": 0.3492633900608572,
+    "y": 0.016581250727742525,
+    "w": 0.29713841640588007
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly visualizes fresh milk from the cow to the carton, emphasizing natural goodness and variety."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "保鲜装里的乳牛",
+   "why_it_won": "Cleverly visualizes fresh milk directly from the source, appealing to natural goodness and convenience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a cow as a refrigerator for milk cartons is clever and memorable, effectively conveying freshness and origin."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Whimsical cow-milk carton fusion, child’s joy, fresh farm promise."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "保鲜装里的乳牛",
+   "why_it_won": "Visual pun + pastoral warmth makes milk feel pure and joyful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual pun links cow, child, and milk product seamlessly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote dairy products."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Fresh Milk from Happy Cows",
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor to promote dairy products."
+  }
+ }
+}

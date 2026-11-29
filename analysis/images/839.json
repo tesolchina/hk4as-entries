@@ -1,0 +1,183 @@
+{
+ "id": "839",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "IKEA",
+ "title": "Mother",
+ "md5": "be7c86e1cefc915d0f4cc2c67cf653f1",
+ "px": 1134,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/038.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:45:41",
+ "A": {
+  "px_w": 1134,
+  "px_h": 1470,
+  "aspect": 0.771,
+  "white_share": 0.117,
+  "dark_share": 0.178,
+  "saturation": 0.284,
+  "edge_density": 0.06,
+  "text_area": 0.199,
+  "h_seams": 11,
+  "v_seams": 0,
+  "dominant": "#95877F"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 202,
+  "ocr_zh": 141,
+  "ocr_latin": 4,
+  "zh_share": 0.972,
+  "headline_h": 0.0233,
+  "median_h": 0.0131,
+  "type_ratio": 1.78,
+  "text_coverage": 0.044,
+  "ocr_text": "宜家大減價，準備愈足，收穫愈大 ！ 寬家傢嵬貨品種題鲜多，義價期間种樣樣蛋咁抵，選然大件像鐵好須自己指返屋企，相信你亦會大袋無袋襯偶痛快！ 為免與人捷足先经。除了行動要快，記得齊全家大織，紳委投醒重雖：協貨之崩緻足夠身，甚陣之條，肯定慘得愈題！ •羅肉、運芯28811133•沙目-能品26341988•新前一税品：264988斑：1午未時台理｜手脂•春灣一選鍋：24192278 1年｜ 旺重晚上九時 宜 IKEA 傢 俬",
+  "blocks": [
+   {
+    "t": "宜家大減價，準備愈足，收穫愈大 ！",
+    "h": 0.023255813598632824,
+    "x": 0.25423728871305096,
+    "y": 0.1002906978564242,
+    "w": 0.48587570487293286
+   },
+   {
+    "t": "為免與人捷足先经。除了行動要快，記得齊全家大織，紳委投醒重雖：協貨之崩緻足夠身，甚陣之條，肯定慘得愈題！",
+    "h": 0.01598375654220585,
+    "x": 0.03573413371701227,
+    "y": 0.03728793833650956,
+    "w": 0.8061230532080901
+   },
+   {
+    "t": "寬家傢嵬貨品種題鲜多，義價期間种樣樣蛋咁抵，選然大件像鐵好須自己指返屋企，相信你亦會大袋無袋襯偶痛快！",
+    "h": 0.013499999999999956,
+    "x": 0.03389829826721691,
+    "y": 0.054999999990688164,
+    "w": 0.8079096179373378
+   },
+   {
+    "t": "IKEA",
+    "h": 0.013093023300170814,
+    "x": 0.8757062134909499,
+    "y": 0.04649999987305231,
+    "w": 0.07532956906329802
+   },
+   {
+    "t": "俬",
+    "h": 0.013081395149231012,
+    "x": 0.949152542200131,
+    "y": 0.02180232579021002,
+    "w": 0.016949152668162548
+   },
+   {
+    "t": "傢",
+    "h": 0.011627906799316468,
+    "x": 0.9209039546687435,
+    "y": 0.02325581418755107,
+    "w": 0.016949152668162548
+   },
+   {
+    "t": "宜",
+    "h": 0.011627906799316357,
+    "x": 0.86440677950396,
+    "y": 0.023255814125258678,
+    "w": 0.016949152668162548
+   },
+   {
+    "t": "•羅肉、運芯28811133•沙目-能品26341988•新前一税品：264988斑：1午未時台理｜手脂•春灣一選鍋：24192278 1年｜ 旺重晚上九時",
+    "h": 0.008744185924530079,
+    "x": 0.03389829044861219,
+    "y": 0.02325581402114174,
+    "w": 0.8060263944197877
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a mother and child weightlifting to symbolize the strength needed for IKEA's big sale."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "宜家大減價,準備愈足,收穫愈大!",
+   "why_it_won": "Clever visual metaphor for a sale, using a family lifting weights to represent preparing for a big shopping trip."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses humor and exaggeration to promote IKEA's sale, implying that their deals are so good, you'll need to train for them."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun links weightlifting to shopping haul; clever, memorable, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "宜家大減價，準備愈足，收穫愈大！",
+   "why_it_won": "Exaggerated strength visual ties to shopping stamina; clever, joyful, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: lifting weights = lifting savings, clever and memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous take on strength and family bonding."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Prepare for big savings!",
+   "why_it_won": "Humorous portrayal of strength and savings."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on strength training with a child and adult."
+  }
+ }
+}

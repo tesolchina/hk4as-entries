@@ -1,0 +1,169 @@
+{
+ "id": "3337",
+ "year": 1999,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "KCRC",
+ "title": "Sliding",
+ "md5": "3b8c9b665259e1dd1bbbe172d557464e",
+ "px": 1202,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/093.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:57:12",
+ "A": {
+  "px_w": 1202,
+  "px_h": 1470,
+  "aspect": 0.818,
+  "white_share": 0.445,
+  "dark_share": 0.047,
+  "saturation": 0.142,
+  "edge_density": 0.058,
+  "text_area": 0.2,
+  "h_seams": 10,
+  "v_seams": 6,
+  "dominant": "#C1B6AD"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 58,
+  "ocr_zh": 35,
+  "ocr_latin": 11,
+  "zh_share": 0.761,
+  "headline_h": 0.0247,
+  "median_h": 0.0148,
+  "type_ratio": 1.67,
+  "text_coverage": 0.018,
+  "ocr_text": "3. 5. 搭ガ廣東鐵/時時間預計得到 KCR 6.MYO：喂咁辛苦，不如囀搭九廣東鐵啦！ Super：搭九廣東鐵 時間預計得到",
+  "blocks": [
+   {
+    "t": "搭ガ廣東鐵/時時間預計得到",
+    "h": 0.02470930290222173,
+    "x": 0.6056838404656375,
+    "y": 0.18749999972140785,
+    "w": 0.26110123538737773
+   },
+   {
+    "t": "Super：搭九廣東鐵 時間預計得到",
+    "h": 0.017409725189208913,
+    "x": 0.5540611632759078,
+    "y": 0.03178593951919473,
+    "w": 0.27909272807151586
+   },
+   {
+    "t": "6.MYO：喂咁辛苦，不如囀搭九廣東鐵啦！",
+    "h": 0.016174418926239054,
+    "x": 0.5293072862701008,
+    "y": 0.05232558152160549,
+    "w": 0.3339253917591496
+   },
+   {
+    "t": "5.",
+    "h": 0.013500000000000068,
+    "x": 0.06039076360823518,
+    "y": 0.05500000011972472,
+    "w": 0.017761989444275643
+   },
+   {
+    "t": "3.",
+    "h": 0.01200000000000001,
+    "x": 0.062166962803596945,
+    "y": 0.38649999988620376,
+    "w": 0.014209591089076101
+   },
+   {
+    "t": "KCR",
+    "h": 0.011662790775299081,
+    "x": 0.8525754879475952,
+    "y": 0.09883720941631757,
+    "w": 0.04440497419361966
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous portrayal of daily struggles, offering a simple solution with KCR, making it relatable and effective."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "搭九廣東鐵 時間預計得到",
+   "why_it_won": "Cleverly uses a visual metaphor to highlight the benefit of predictable travel time."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a sequence of images to tell a story, highlighting the convenience of KCR."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Relatable daily struggle turned into transit solution with emotional payoff"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "搭九廣東鐵 時間預計得到",
+   "why_it_won": "Relatable domestic chaos contrasts with transit reliability, emotionally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Relatable mom transforms into commuter, humorously endorsing punctual train service."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures everyday life with humor and relatability."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Time-saving solutions for busy lives",
+   "why_it_won": "Effective portrayal of everyday challenges and solutions."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of rural life and resilience."
+  }
+ }
+}

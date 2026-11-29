@@ -1,0 +1,211 @@
+{
+ "id": "1043",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Saatchi & Saatchi Beijing ",
+ "advertiser": "Unicef",
+ "title": "Children",
+ "md5": "8e71d6a037019c6a7714f9f4c4641909",
+ "px": 893,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/070.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:01:37",
+ "A": {
+  "px_w": 893,
+  "px_h": 1596,
+  "aspect": 0.56,
+  "white_share": 0.412,
+  "dark_share": 0.352,
+  "saturation": 0.122,
+  "edge_density": 0.08,
+  "text_area": 0.298,
+  "h_seams": 17,
+  "v_seams": 0,
+  "dominant": "#8B8887"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 132,
+  "ocr_zh": 77,
+  "ocr_latin": 36,
+  "zh_share": 0.681,
+  "headline_h": 0.0193,
+  "median_h": 0.0176,
+  "type_ratio": 1.1,
+  "text_coverage": 0.05,
+  "ocr_text": "1| Super：別人孩子 供給你一日三䬸 3| Super：別人的孩子 -保護你遠離危險 5| Super：他們只要一個機會 長大成人就象你的孩子 你人 2| Super：別人孩子 為你鋪平道路 別 4| Super：別人孩子 救你於危難之間 unicef 联合国儿童登金会 6| Super：兒童之友",
+  "blocks": [
+   {
+    "t": "6| Super：兒童之友",
+    "h": 0.019339723587036173,
+    "x": 0.5047309643310549,
+    "y": 0.04271160219749437,
+    "w": 0.22887622288295206
+   },
+   {
+    "t": "4| Super：別人孩子 救你於危難之間",
+    "h": 0.01926567363739007,
+    "x": 0.502330410248402,
+    "y": 0.3890185109321457,
+    "w": 0.44348125457763665
+   },
+   {
+    "t": "5| Super：他們只要一個機會",
+    "h": 0.01861209774017336,
+    "x": 0.020405302899729805,
+    "y": 0.04258591422194091,
+    "w": 0.3245361055646624
+   },
+   {
+    "t": "3| Super：別人的孩子",
+    "h": 0.017763311386108427,
+    "x": 0.017797647850416404,
+    "y": 0.3887744572298192,
+    "w": 0.25200339726039345
+   },
+   {
+    "t": "2| Super：別人孩子 為你鋪平道路",
+    "h": 0.017629257202148474,
+    "x": 0.49725249027170537,
+    "y": 0.732921916780716,
+    "w": 0.4200557163783484
+   },
+   {
+    "t": "1| Super：別人孩子 供給你一日三䬸",
+    "h": 0.017612457275390625,
+    "x": 0.017969682506693424,
+    "y": 0.7322163177942809,
+    "w": 0.4433229446411133
+   },
+   {
+    "t": "長大成人就象你的孩子",
+    "h": 0.01749234867095939,
+    "x": 0.06446478193997099,
+    "y": 0.02315343027469685,
+    "w": 0.24147902897426063
+   },
+   {
+    "t": "你人",
+    "h": 0.016104650974273715,
+    "x": 0.7797927464993097,
+    "y": 0.9025000001807381,
+    "w": 0.08290155274527411
+   },
+   {
+    "t": "別",
+    "h": 0.0159883718490601,
+    "x": 0.8626943002882845,
+    "y": 0.5784883723038291,
+    "w": 0.031088083130972777
+   },
+   {
+    "t": "-保護你遠離危險",
+    "h": 0.014534883499145557,
+    "x": 0.2642487078034474,
+    "y": 0.39098837221545135,
+    "w": 0.19689118521554128
+   },
+   {
+    "t": "unicef",
+    "h": 0.013499999999999956,
+    "x": 0.6994818653259152,
+    "y": 0.10149999990846503,
+    "w": 0.07253885950360983
+   },
+   {
+    "t": "联合国儿童登金会",
+    "h": 0.011744185924530082,
+    "x": 0.6606217608248283,
+    "y": 0.08575581405222621,
+    "w": 0.15284974234444748
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful, stark imagery of child labor and suffering effectively conveys the urgent need for UNICEF's mission."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "別人的孩子",
+   "why_it_won": "Powerful, relatable imagery and text effectively convey the message of supporting children for a better future."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses relatable scenarios of children helping adults, creating a strong emotional appeal for supporting children's futures."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional storytelling through real-life worker portraits drives empathy and action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "別人的孩子 供給你一日三餐",
+   "why_it_won": "Humanizes global aid through intimate, gritty worker portraits."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful human stories evoke empathy and action for children’s rights."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful imagery highlighting children's struggles."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "別人的孩子，供給你一日三餐",
+   "why_it_won": "Powerful imagery highlighting social issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the plight of children in a compelling way."
+  }
+ }
+}

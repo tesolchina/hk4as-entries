@@ -1,0 +1,148 @@
+{
+ "id": "1654",
+ "year": 2005,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "New Oriental Language School",
+ "title": "Can I Help You?",
+ "md5": "14f24907492f40642b8dd2c1befd6efe",
+ "px": 1755,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/053.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:41:42",
+ "A": {
+  "px_w": 1755,
+  "px_h": 1227,
+  "aspect": 1.43,
+  "white_share": 0.633,
+  "dark_share": 0.016,
+  "saturation": 0.053,
+  "edge_density": 0.053,
+  "text_area": 0.184,
+  "h_seams": 12,
+  "v_seams": 8,
+  "dominant": "#E7EBE2"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 36,
+  "ocr_zh": 22,
+  "ocr_latin": 10,
+  "zh_share": 0.688,
+  "headline_h": 0.2704,
+  "median_h": 0.0508,
+  "type_ratio": 5.32,
+  "text_coverage": 0.23,
+  "ocr_text": "各工唧侣？ 剎煎东 你还在说中式粪语？Can / help you？上海新东方学校",
+  "blocks": [
+   {
+    "t": "各工唧侣？",
+    "h": 0.27042053833880986,
+    "x": 0.12895290294335507,
+    "y": 0.4034802078145805,
+    "w": 0.7837608642578126
+   },
+   {
+    "t": "你还在说中式粪语？Can / help you？上海新东方学校",
+    "h": 0.05083097204118325,
+    "x": 0.6564693970055009,
+    "y": 0.03135186426500969,
+    "w": 0.31654571533203124
+   },
+   {
+    "t": "剎煎东",
+    "h": 0.03576537911301858,
+    "x": 0.8851744201324228,
+    "y": 0.08082975693677819,
+    "w": 0.06831394958496084
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using Chinese characters to represent English words, highlighting the problem of 'Chinglish'."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "各工唧侣?",
+   "why_it_won": "Clever visual pun on Chinese characters and English words, highlighting a common language learning issue."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on \"Can I help you?\" using Chinese characters, highlighting the language school's purpose."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun mocks Chinglish, promotes English learning with humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "吞工脚侣？",
+   "why_it_won": "Visual pun mocks Chinglish; irony highlights language gap humorously."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun mocks Chinglish, promotes proper English learning."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of language and imagery to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Can I help you?",
+   "why_it_won": "Effective use of simplicity and humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

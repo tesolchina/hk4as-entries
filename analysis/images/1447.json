@@ -1,0 +1,126 @@
+{
+ "id": "1447",
+ "year": 2004,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "GlaxoSmithKline Ltd ",
+ "title": "Ship",
+ "md5": "0d635c1108c71df0481b5019fe037c6d",
+ "px": 2262,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/017.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:33:27",
+ "A": {
+  "px_w": 2262,
+  "px_h": 1506,
+  "aspect": 1.502,
+  "white_share": 0.678,
+  "dark_share": 0.009,
+  "saturation": 0.048,
+  "edge_density": 0.131,
+  "text_area": 0.338,
+  "h_seams": 9,
+  "v_seams": 10,
+  "dominant": "#DED8D6"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly illustrates the vastness and complexity of a cruise ship through an exaggerated, repeated cross-section."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The detailed illustration effectively conveys the immense scale and complexity of the ship's interior."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The detailed illustration and exaggerated length of the ship create a striking and memorable image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Masterful cross-section reveals hidden complexity with surgical precision."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Masterful cutaway reveals hidden complexity with surgical precision."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Masterful cross-section reveals ship’s hidden complexity with precision."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Unique perspective on a classic subject."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Ship That Never Sailed",
+   "why_it_won": "Unique perspective on maritime history."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique perspective on a historical ship."
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "968",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "M&C Saatchi",
+ "advertiser": "Sina.com",
+ "title": "Chat or Die",
+ "md5": "1ae485a7d209f422838d64831e9b58b0",
+ "px": 1100,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/019.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:06:16",
+ "A": {
+  "px_w": 1100,
+  "px_h": 912,
+  "aspect": 1.206,
+  "white_share": 0.149,
+  "dark_share": 0.202,
+  "saturation": 0.299,
+  "edge_density": 0.213,
+  "text_area": 0.594,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#726F7E"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 67,
+  "ocr_zh": 39,
+  "ocr_latin": 24,
+  "zh_share": 0.619,
+  "headline_h": 0.5798,
+  "median_h": 0.1686,
+  "type_ratio": 3.44,
+  "text_coverage": 0.712,
+  "ocr_text": "最文商再見 吳尚隆兩見 趙食再見 不能 Sna.comhk GMATOR DIE 網上INECHAT再見！ 嘉實聊天室再見！ 人權自由再見！ 説請自由再身",
+  "blocks": [
+   {
+    "t": "GMATOR DIE",
+    "h": 0.5798284993096916,
+    "x": -0.00536461192561552,
+    "y": -0.01807522138883111,
+    "w": 0.6327507934570313
+   },
+   {
+    "t": "網上INECHAT再見！",
+    "h": 0.3102218940836098,
+    "x": 0.1306670694744722,
+    "y": 0.034230482651614436,
+    "w": 0.33213742065429686
+   },
+   {
+    "t": "嘉實聊天室再見！",
+    "h": 0.2804365169584967,
+    "x": 0.08241278851116314,
+    "y": 0.033515339782811515,
+    "w": 0.2980912780761719
+   },
+   {
+    "t": "人權自由再見！",
+    "h": 0.2606366368053331,
+    "x": 0.04152263345888565,
+    "y": 0.025418424284701535,
+    "w": 0.26812930297851567
+   },
+   {
+    "t": "説請自由再身",
+    "h": 0.24071470474592882,
+    "x": 0.0038309541844001134,
+    "y": 0.01123657338635975,
+    "w": 0.23444347381591799
+   },
+   {
+    "t": "吳尚隆兩見",
+    "h": 0.09645520476006475,
+    "x": 0.8844476749198804,
+    "y": 0.5944639520937212,
+    "w": 0.06787705993652349
+   },
+   {
+    "t": "最文商再見",
+    "h": 0.09595198683054218,
+    "x": 0.8625400953483275,
+    "y": 0.6057953702785965,
+    "w": 0.0747995223999024
+   },
+   {
+    "t": "趙食再見",
+    "h": 0.08721576870134862,
+    "x": 0.9014982114745335,
+    "y": 0.5814089551686614,
+    "w": 0.06015205764770515
+   },
+   {
+    "t": "不能",
+    "h": 0.0694029592921277,
+    "x": 0.9406976736097256,
+    "y": 0.5593440542594965,
+    "w": 0.04622093200683597
+   },
+   {
+    "t": "Sna.comhk",
+    "h": 0.05736809559121503,
+    "x": 0.7417222207764287,
+    "y": 0.09914047758536781,
+    "w": 0.17466673278808598
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Boldly uses a dramatic visual and text to highlight the importance of online chat freedom."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "CHAT OR DIE",
+   "why_it_won": "Boldly uses street art and a striking figure to convey the urgency of free speech online."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The image uses a striking visual and bold text to convey a strong, urgent message about freedom of speech."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual pun on chat culture with ironic street-level drama."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "CHAT OR DIE",
+   "why_it_won": "Bold visual pun on chat culture with ironic, high-impact street typography."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun on chat culture with bold irony and street impact."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey a serious message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "CHAT OR DIE",
+   "why_it_won": "Strong visual pun with a compelling message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual pun to convey a message."
+  }
+ }
+}

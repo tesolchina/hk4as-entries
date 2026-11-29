@@ -1,0 +1,135 @@
+{
+ "id": "1736",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Monster.com",
+ "title": "Soldier",
+ "md5": "c917060fe448a4429f8a6fb09d13ee02",
+ "px": 595,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/104.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:53:39",
+ "A": {
+  "px_w": 595,
+  "px_h": 422,
+  "aspect": 1.41,
+  "white_share": 0.001,
+  "dark_share": 0.0,
+  "saturation": 0.279,
+  "edge_density": 0.02,
+  "text_area": 0.042,
+  "h_seams": 14,
+  "v_seams": 26,
+  "dominant": "#A48773"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 29,
+  "ocr_zh": 0,
+  "ocr_latin": 28,
+  "zh_share": 0.0,
+  "headline_h": 0.0208,
+  "median_h": 0.0197,
+  "type_ratio": 1.05,
+  "text_coverage": 0.005,
+  "ocr_text": "tusk in the wrang job： monisEescom",
+  "blocks": [
+   {
+    "t": "tusk in the wrang job：",
+    "h": 0.020760595378149338,
+    "x": 0.6482558131826647,
+    "y": 0.10014104391160361,
+    "w": 0.15697674560546881
+   },
+   {
+    "t": "monisEescom",
+    "h": 0.018644939524834814,
+    "x": 0.8313953514710608,
+    "y": 0.10225669954078731,
+    "w": 0.1104651107788086
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a visual metaphor to represent being trapped in an unsuitable role, resonating with the target audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stuck in the wrong job!",
+   "why_it_won": "Clever visual pun contrasting a soldier in a jewelry box with the headline, creating an immediate, relatable message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 199 (char 198)"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Toy soldier in music box critiques job dissatisfaction with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stuck in the wrong job?",
+   "why_it_won": "Visual pun on music box soldier + job frustration, ironic text-image clash."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Toy soldier in jewelry box critiques job dissatisfaction with dark humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever representation of feeling trapped in a job."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Stuck in the wrong job",
+   "why_it_won": "Clever use of imagery to convey a relatable message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of feeling stuck in a job."
+  }
+ }
+}

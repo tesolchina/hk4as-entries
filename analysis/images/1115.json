@@ -1,0 +1,141 @@
+{
+ "id": "1115",
+ "year": 2001,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Nokia ",
+ "title": "Street Sweeper",
+ "md5": "e6f2621add9fb03b8e19c5a7ca4c8a48",
+ "px": 1048,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/031.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:10:33",
+ "A": {
+  "px_w": 1048,
+  "px_h": 1191,
+  "aspect": 0.88,
+  "white_share": 0.214,
+  "dark_share": 0.0,
+  "saturation": 0.101,
+  "edge_density": 0.03,
+  "text_area": 0.113,
+  "h_seams": 26,
+  "v_seams": 9,
+  "dominant": "#8A807E"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 9,
+  "ocr_zh": 0,
+  "ocr_latin": 9,
+  "zh_share": 0.0,
+  "headline_h": 0.0282,
+  "median_h": 0.0223,
+  "type_ratio": 1.27,
+  "text_coverage": 0.003,
+  "ocr_text": "NOKIA Care",
+  "blocks": [
+   {
+    "t": "Care",
+    "h": 0.028178680419921887,
+    "x": 0.7638790972973104,
+    "y": 0.16396298551191535,
+    "w": 0.06795137578790844
+   },
+   {
+    "t": "NOKIA",
+    "h": 0.01633626747131356,
+    "x": 0.6517711402968313,
+    "y": 0.17133768024087337,
+    "w": 0.0809461680325595
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a documentary style to show everyday life, subtly integrating the brand logo for recognition."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "The ad uses a series of documentary-style photographs to evoke a sense of realism and connection, subtly linking to the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad effectively uses a documentary style to convey a sense of care and community, aligning with the brand message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Real urban life captured with emotional depth and brand integration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Authentic street scenes humanize tech brand with quiet empathy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic street life captured with emotional depth and brand integration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures urban life and community engagement effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Nokia Care: Capturing Everyday Moments",
+   "why_it_won": "Authentic portrayal of community engagement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures urban life with a unique perspective."
+  }
+ }
+}

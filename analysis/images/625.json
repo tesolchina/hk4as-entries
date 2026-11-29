@@ -1,0 +1,211 @@
+{
+ "id": "625",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Gallery 13",
+ "title": "Urinal, Idiot, Teddy Bear",
+ "md5": "ac73cf9ed7d012983e172e4a6a9cc9bf",
+ "px": 894,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/048.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:33:49",
+ "A": {
+  "px_w": 894,
+  "px_h": 1349,
+  "aspect": 0.663,
+  "white_share": 0.164,
+  "dark_share": 0.704,
+  "saturation": 0.405,
+  "edge_density": 0.076,
+  "text_area": 0.314,
+  "h_seams": 5,
+  "v_seams": 4,
+  "dominant": "#494541"
+ },
+ "B": {
+  "ocr_blocks": 26,
+  "ocr_chars": 435,
+  "ocr_zh": 0,
+  "ocr_latin": 409,
+  "zh_share": 0.0,
+  "headline_h": 0.037,
+  "median_h": 0.0162,
+  "type_ratio": 2.29,
+  "text_coverage": 0.104,
+  "ocr_text": "Gallery13 Some gallerries would calit asymbolofthe proletarian struggle of Lhe everyday object fo assert i releoance in a society obsessed with malerial luxury. FYOU'D LIKE THE CHANCE TO BUY FINE ART WITHOUT HAVING TOENDURE THE PRETENSE OF THEART SCENE, THEN WE INVITE YOU TO COME TO THE GALLERY13 AUCTION. OUR COLLECTION REPRESENTS SOME OF THE BEST CONTEMPORARY ART FROM CHINA AND MONGOLIA, LOCATIONI CITY HALL EXHIBITION HALL （LOWER BLOCK）•PREVIEW： NOV. 23RD & 24TH. AUCTION: NOV. 2STH. WOe calfit our men's room.",
+  "blocks": [
+   {
+    "t": "malerial luxury.",
+    "h": 0.03697290420532218,
+    "x": 0.1569893918174647,
+    "y": 0.4029490495082919,
+    "w": 0.24832650439232182
+   },
+   {
+    "t": "of Lhe everyday",
+    "h": 0.032350364685058475,
+    "x": 0.15976748946275654,
+    "y": 0.6407470158431019,
+    "w": 0.23973854490714558
+   },
+   {
+    "t": "proletarian struggle",
+    "h": 0.032345817565918034,
+    "x": 0.12464022385401576,
+    "y": 0.6887545617523854,
+    "w": 0.3098875250032405
+   },
+   {
+    "t": "asymbolofthe",
+    "h": 0.03191942977905271,
+    "x": 0.1682424209199539,
+    "y": 0.7372967023828798,
+    "w": 0.2271572015224359
+   },
+   {
+    "t": "Some gallerries",
+    "h": 0.02976815414428713,
+    "x": 0.16862257369725644,
+    "y": 0.8340748272417735,
+    "w": 0.2262478191208875
+   },
+   {
+    "t": "object fo assert",
+    "h": 0.027616277694702207,
+    "x": 0.1710526316195867,
+    "y": 0.597383721893928,
+    "w": 0.22587718934854592
+   },
+   {
+    "t": "in a society",
+    "h": 0.026674581527709962,
+    "x": 0.1950871686812178,
+    "y": 0.49974410460456686,
+    "w": 0.17122917117756056
+   },
+   {
+    "t": "obsessed with",
+    "h": 0.02568956565856928,
+    "x": 0.17941779544942288,
+    "y": 0.45819862059862504,
+    "w": 0.2068800199804982
+   },
+   {
+    "t": "Gallery13",
+    "h": 0.0252318840026855,
+    "x": 0.5964103237960053,
+    "y": 0.8514828952247468,
+    "w": 0.17998636973569482
+   },
+   {
+    "t": "would calit",
+    "h": 0.023826377868652382,
+    "x": 0.18851736564307486,
+    "y": 0.7933193693996689,
+    "w": 0.18875474196213943
+   },
+   {
+    "t": "WOe calfit",
+    "h": 0.023499999999999965,
+    "x": 0.6140350857740744,
+    "y": 0.22649999984451163,
+    "w": 0.14912281065145405
+   },
+   {
+    "t": "i releoance",
+    "h": 0.022182886123657264,
+    "x": 0.18416200797606241,
+    "y": 0.555042278024505,
+    "w": 0.19307949244526534
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a urinal to mock art world pretension, highlighting the gallery's accessible approach to art."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "We call it our men's room.",
+   "why_it_won": "Cleverly uses irony to critique the art world while promoting an accessible art auction."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "It's a brilliant visual pun, using a urinal to satirize the pretentiousness of the art world."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Smart visual pun elevates mundane object into art critique."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Gallery13",
+   "why_it_won": "Witty visual pun recontextualizes urinal as art, mocking pretension with deadpan humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty visual pun elevates mundane object into art commentary."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to challenge art norms."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "We call it our men's room.",
+   "why_it_won": "Clever use of irony to challenge art norms."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Challenges traditional notions of art and value."
+  }
+ }
+}

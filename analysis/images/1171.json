@@ -1,0 +1,126 @@
+{
+ "id": "1171",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi Hong Kong",
+ "advertiser": "Campaign Brief Asia ",
+ "title": "Cecilia/ Marc/ Antoni",
+ "md5": "aaa055fe0f906c659573f9223658f2ee",
+ "px": 1624,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/107.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:14:22",
+ "A": {
+  "px_w": 1624,
+  "px_h": 764,
+  "aspect": 2.126,
+  "white_share": 0.098,
+  "dark_share": 0.0,
+  "saturation": 0.142,
+  "edge_density": 0.042,
+  "text_area": 0.093,
+  "h_seams": 1,
+  "v_seams": 14,
+  "dominant": "#968D81"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The shocking visual of a giant lightbulb crushing people effectively conveys the urgent need for new ideas."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Shocking visual metaphor for creative block, effectively conveying the pressure of a campaign brief."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated lightbulb crushing people creates a strong, disturbing visual metaphor for creative pressure or burnout."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Surreal lightbulb heads critique burnout with dark humor and visual wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Shocking visual pun on burnout; surreal yet instantly legible."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Surreal lamp-heads critique consumerism with dark humor and visual wit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of ideas through visual metaphors."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "headline_on_board": "Bright Ideas Can Be Dangerous",
+   "why_it_won": "Creative visual metaphor for the dangers of overthinking."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "why_it_won": "Creative representation of ideas through visual metaphor."
+  }
+ }
+}

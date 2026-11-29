@@ -1,0 +1,126 @@
+{
+ "id": "422",
+ "year": 1994,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "MTV Promos (In House)",
+ "advertiser": "MTV Asia",
+ "title": "Ear Cleaner",
+ "md5": "44c3cf0132900e476569269316222438",
+ "px": 1392,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/053.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:16:54",
+ "A": {
+  "px_w": 1392,
+  "px_h": 3276,
+  "aspect": 0.425,
+  "white_share": 0.651,
+  "dark_share": 0.111,
+  "saturation": 0.085,
+  "edge_density": 0.043,
+  "text_area": 0.154,
+  "h_seams": 39,
+  "v_seams": 9,
+  "dominant": "#C2C2C4"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual storytelling with a surprising, humorous twist. Excellent use of sequential imagery."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual storytelling with an unexpected, humorous twist for the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of extracting the MTV logo from the ear is clever and well-executed, making the ad memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: ear cleaning = removing MTV noise."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun: ear cleaning = removing MTV. Clever, visceral, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: ear cleaner extracts MTV logo as culprit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual storytelling with a humorous twist."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "He has been rocked by MTV.",
+   "why_it_won": "Clever use of irony to convey the message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "A humorous take on modern distractions and traditional solutions."
+  }
+ }
+}

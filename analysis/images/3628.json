@@ -1,0 +1,148 @@
+{
+ "id": "3628",
+ "year": 2018,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group, HK",
+ "advertiser": "Birdland (Hong Kong) Ltd",
+ "title": "Shuttle",
+ "md5": "aac9b85ec0e064f9c13e779ef4fc37e6",
+ "px": 2829,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2018/B-27-0051_1__KFC_Shuttle%20outdoor.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:35:50",
+ "A": {
+  "px_w": 2829,
+  "px_h": 2000,
+  "aspect": 1.415,
+  "white_share": 0.009,
+  "dark_share": 0.169,
+  "saturation": 0.32,
+  "edge_density": 0.024,
+  "text_area": 0.077,
+  "h_seams": 15,
+  "v_seams": 25,
+  "dominant": "#544843"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 12,
+  "ocr_zh": 0,
+  "ocr_latin": 11,
+  "zh_share": 0.0,
+  "headline_h": 0.0912,
+  "median_h": 0.0829,
+  "type_ratio": 1.1,
+  "text_coverage": 0.02,
+  "ocr_text": "HOT& KFC SPICY",
+  "blocks": [
+   {
+    "t": "SPICY",
+    "h": 0.0912448196411133,
+    "x": 0.8608019750753421,
+    "y": 0.03081028366370331,
+    "w": 0.11661454595019882
+   },
+   {
+    "t": "HOT&",
+    "h": 0.08293763732910164,
+    "x": 0.8644179357493998,
+    "y": 0.10357708224137918,
+    "w": 0.10383407538855449
+   },
+   {
+    "t": "KFC",
+    "h": 0.018578188896179237,
+    "x": 0.8241279063512866,
+    "y": 0.03292181078364276,
+    "w": 0.03779069880293451
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses fried chicken as rocket exhaust, visually representing \"Hot & Spicy\" with humor and impact."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual metaphor for 'hot and spicy' using fried chicken as rocket exhaust. Highly memorable and impactful."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun, excellent execution, and strong branding. It's memorable and clearly communicates \"hot & spicy.\""
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Explosive visual pun links spicy chicken to rocket power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Explosive visual pun links spicy chicken to rocket power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Fried chicken launches shuttle—spicy power visual pun wins."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of spicy food as an explosive experience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Hot & Spicy",
+   "why_it_won": "Creative visual pun on spicy food."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a spicy product."
+  }
+ }
+}

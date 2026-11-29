@@ -1,0 +1,205 @@
+{
+ "id": "1380",
+ "year": 2003,
+ "group": "Radio / Audio",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Kubrick ",
+ "title": "Handbag",
+ "md5": "e0d8ac197942a84cde7df29d7bef4916",
+ "px": 1973,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/050.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:27:47",
+ "A": {
+  "px_w": 1973,
+  "px_h": 2424,
+  "aspect": 0.814,
+  "white_share": 0.764,
+  "dark_share": 0.0,
+  "saturation": 0.07,
+  "edge_density": 0.032,
+  "text_area": 0.068,
+  "h_seams": 41,
+  "v_seams": 25,
+  "dominant": "#E8F7E9"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 153,
+  "ocr_zh": 114,
+  "ocr_latin": 17,
+  "zh_share": 0.87,
+  "headline_h": 0.0401,
+  "median_h": 0.022,
+  "type_ratio": 1.82,
+  "text_coverage": 0.091,
+  "ocr_text": "妻：喂，你兩手空空，幫我拎手袋！ 夫：康德嘅《純粹理性批判》入面提到， 當空間被表象為無限而已定之量， 自身已包含空間所有各部分； 既然空間只有一個，不能相對比較， 你認為我雙手存在額外嘅空間， 係咪對康德嘅理論提出質疑呀？ 妻：…我自己拎得喇… MVO： 知識嘅力量，問你怕未？ 睇多啲書， Kubrick書店。 kuorick",
+  "blocks": [
+   {
+    "t": "kuorick",
+    "h": 0.04006481800142292,
+    "x": 0.07100623329042613,
+    "y": 0.182002474868037,
+    "w": 0.2144937718168218
+   },
+   {
+    "t": "妻：喂，你兩手空空，幫我拎手袋！",
+    "h": 0.02640264026402639,
+    "x": 0.11764706949996741,
+    "y": 0.9038778877210235,
+    "w": 0.40285203618723087
+   },
+   {
+    "t": "係咪對康德嘅理論提出質疑呀？",
+    "h": 0.026162789599730285,
+    "x": 0.1532976855368336,
+    "y": 0.6802325588520244,
+    "w": 0.36898395573114556
+   },
+   {
+    "t": "妻：…我自己拎得喇…",
+    "h": 0.024901659181802538,
+    "x": 0.11567754452110532,
+    "y": 0.6409113152595748,
+    "w": 0.24997608374196587
+   },
+   {
+    "t": "MVO： 知識嘅力量，問你怕未？",
+    "h": 0.023905402362936812,
+    "x": 0.08901539932619582,
+    "y": 0.6028819916519171,
+    "w": 0.35141408624620063
+   },
+   {
+    "t": "自身已包含空間所有各部分；",
+    "h": 0.021989408499336838,
+    "x": 0.15508021836895478,
+    "y": 0.7936046508499244,
+    "w": 0.336898386297255
+   },
+   {
+    "t": "夫：康德嘅《純粹理性批判》入面提到，",
+    "h": 0.021960626734365385,
+    "x": 0.1158645297683737,
+    "y": 0.8675742573207085,
+    "w": 0.4402852005267699
+   },
+   {
+    "t": "你認為我雙手存在額外嘅空間，",
+    "h": 0.02186468646864692,
+    "x": 0.15329768870205934,
+    "y": 0.7194719471658526,
+    "w": 0.3672014137894187
+   },
+   {
+    "t": "Kubrick書店。",
+    "h": 0.020627062706270682,
+    "x": 0.15329767942434064,
+    "y": 0.5288778879043685,
+    "w": 0.17290553254317853
+   },
+   {
+    "t": "當空間被表象為無限而已定之量，",
+    "h": 0.02062706270627057,
+    "x": 0.1532976753393725,
+    "y": 0.8312706269762729,
+    "w": 0.39215687729546606
+   },
+   {
+    "t": "睇多啲書，",
+    "h": 0.02038241613029257,
+    "x": 0.15508021404166342,
+    "y": 0.5683139536730135,
+    "w": 0.12299465191038186
+   },
+   {
+    "t": "既然空間只有一個，不能相對比較，",
+    "h": 0.020372821946348707,
+    "x": 0.15329768749346218,
+    "y": 0.7572674420298671,
+    "w": 0.4188948209041762
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a domestic squabble to highlight the power of knowledge and promote reading."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "知識嘅力量，問你怕未？",
+   "why_it_won": "Cleverly uses a philosophical debate to humorously promote reading and a bookstore."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a humorous dialogue to promote reading, with the text presented in speech bubbles, making it engaging and relatable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "知識嘅力量，問你怕未？",
+   "why_it_won": "Witty dialogue mocks academic pretension; elevates bookstore with humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty dialogue mocks philosophy; bookshop punchline wins."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of space and perception."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "空間的無限可能性",
+   "why_it_won": "Creative approach to space and perception."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative dialogue representation in a unique format."
+  }
+ }
+}

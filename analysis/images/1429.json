@@ -1,0 +1,134 @@
+{
+ "id": "1429",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "GlaxoSmithKline Ltd ",
+ "title": "Blocked Nose",
+ "md5": "2bb6ea3da99cab11f719e188403e4cd2",
+ "px": 1620,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/100.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:31:47",
+ "A": {
+  "px_w": 1620,
+  "px_h": 2382,
+  "aspect": 0.68,
+  "white_share": 0.219,
+  "dark_share": 0.062,
+  "saturation": 0.102,
+  "edge_density": 0.059,
+  "text_area": 0.291,
+  "h_seams": 4,
+  "v_seams": 4,
+  "dominant": "#696863"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 3,
+  "ocr_zh": 3,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0118,
+  "median_h": 0.0118,
+  "type_ratio": 1.0,
+  "text_coverage": 0.001,
+  "ocr_text": "必理煮",
+  "blocks": [
+   {
+    "t": "必理煮",
+    "h": 0.011765811145055372,
+    "x": 0.8269230766317659,
+    "y": 0.04492023525438904,
+    "w": 0.07478632514859418
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The ad uses negative space to create a visually striking and intriguing message, drawing the viewer in to decipher the text."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Clever use of negative space to create a visually engaging and thought-provoking message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Bold, abstract typography creates a striking visual puzzle, demanding attention and engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Bold typographic chaos visually puns on product’s name, winning for conceptual wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Type as puzzle: legibility challenges force engagement with brand message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Bold typographic play creates visual puzzle, blending form and meaning cleverly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of typography to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "What does it mean to be Plus?",
+   "why_it_won": "Innovative use of negative space and typography."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of negative space and typography."
+  }
+ }
+}

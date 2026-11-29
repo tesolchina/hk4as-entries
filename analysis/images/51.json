@@ -1,0 +1,211 @@
+{
+ "id": "51",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Backer Spielvogel Bates Ltd",
+ "advertiser": "Air New Zealand ",
+ "title": "Flying",
+ "md5": "ec62245b6dfeda097c044aef22953383",
+ "px": 1164,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/049.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:54:55",
+ "A": {
+  "px_w": 1164,
+  "px_h": 2682,
+  "aspect": 0.434,
+  "white_share": 0.642,
+  "dark_share": 0.251,
+  "saturation": 0.095,
+  "edge_density": 0.134,
+  "text_area": 0.403,
+  "h_seams": 7,
+  "v_seams": 15,
+  "dominant": "#B1B0AF"
+ },
+ "B": {
+  "ocr_blocks": 21,
+  "ocr_chars": 529,
+  "ocr_zh": 0,
+  "ocr_latin": 496,
+  "zh_share": 0.0,
+  "headline_h": 0.1347,
+  "median_h": 0.0087,
+  "type_ratio": 15.45,
+  "text_coverage": 0.072,
+  "ocr_text": "11253 When Bing without a plane. D'on'T prnic, On your iesy doren, anre tie pte. Ater nil, a brangy jip just might be the hest tny to see New Zeulani 's inredible tulieys./r's definitety the brgiming of a neue afrentur. But why mot fook hefore yon feap2 See yorr travet aRent for & frochure. G aIr nEW ZEaLanD THE PRIDE UF THE PACIFIC （Ohon woreatling with a dig one. DonT act sarpriser. At least mol as MTChr as yenr catch. alfer nifl, Nere Zrnlani's atutars are teming tith some zery Fristy Fish. Ir's tie hxginniny of at net） atrenture. Need n little more buit？ Tatk: to yesrr fruret wgent fior n brchrre. Gal nEW ZEaLanD IAE PRIDE DE THE PICIFN",
+  "blocks": [
+   {
+    "t": "11253",
+    "h": 0.1347130669487847,
+    "x": 0.72466952577985,
+    "y": 0.7659016012869508,
+    "w": 0.10240926447602894
+   },
+   {
+    "t": "（Ohon woreatling",
+    "h": 0.024109915065551935,
+    "x": 0.6316703768580523,
+    "y": 0.18489271765414683,
+    "w": 0.29184319145491033
+   },
+   {
+    "t": "When Bing",
+    "h": 0.022561314388676257,
+    "x": 0.12356340931725855,
+    "y": 0.1827600405575236,
+    "w": 0.23782301440681375
+   },
+   {
+    "t": "without a plane.",
+    "h": 0.021998508575689746,
+    "x": 0.14046822640318976,
+    "y": 0.16703952307801528,
+    "w": 0.2842809408391055
+   },
+   {
+    "t": "with a dig one.",
+    "h": 0.02183135386103574,
+    "x": 0.6284963389593679,
+    "y": 0.1664099050707063,
+    "w": 0.291502306961112
+   },
+   {
+    "t": "G aIr nEW ZEaLanD",
+    "h": 0.013149679640528822,
+    "x": 0.14381271154283806,
+    "y": 0.09731543652127361,
+    "w": 0.25752507370362165
+   },
+   {
+    "t": "Gal nEW ZEaLanD",
+    "h": 0.011734127553873042,
+    "x": 0.6454849519792313,
+    "y": 0.09582401209444869,
+    "w": 0.25418059358891765
+   },
+   {
+    "t": "See yorr travet aRent for & frochure.",
+    "h": 0.011250901275566494,
+    "x": 0.16672604725122794,
+    "y": 0.11192097549872071,
+    "w": 0.2115783822495503
+   },
+   {
+    "t": "D'on'T prnic, On your iesy doren, anre tie",
+    "h": 0.009755823702886857,
+    "x": 0.14355598645436987,
+    "y": 0.1574749672448411,
+    "w": 0.2613095680053291
+   },
+   {
+    "t": "afrentur. But why mot fook hefore yon feap2",
+    "h": 0.008948545861297563,
+    "x": 0.13712374047875192,
+    "y": 0.12192393718377226,
+    "w": 0.2709030203802889
+   },
+   {
+    "t": "tulieys./r's definitety the brgiming of a neue",
+    "h": 0.008720929901783081,
+    "x": 0.14046823367665456,
+    "y": 0.130813953660468,
+    "w": 0.26421403393302995
+   },
+   {
+    "t": "DonT act sarpriser. At least mol as MTChr",
+    "h": 0.007457121551081358,
+    "x": 0.6454849538744377,
+    "y": 0.15697240882042973,
+    "w": 0.25418059358891754
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses visual puns to evoke adventure, linking New Zealand experiences to the airline's brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "When flying without a plane. When wrestling with a big one.",
+   "why_it_won": "Cleverly uses abstract illustrations and playful headlines to evoke adventure and the spirit of New Zealand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustrations are visually engaging and the copy uses clever wordplay to promote New Zealand as an adventure destination."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty visual puns turn danger into adventure, boosting brand memorability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "When flying without a plane.",
+   "why_it_won": "Bold linocut style turns travel risks into thrilling adventures."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty visual puns turn danger into adventure, boosting brand appeal."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey travel messages."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "When flying without a plane",
+   "why_it_won": "Clever use of humor and visual puns."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  }
+ }
+}

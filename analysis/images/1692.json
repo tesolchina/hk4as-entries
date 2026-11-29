@@ -1,0 +1,176 @@
+{
+ "id": "1692",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather (Shanghai)",
+ "advertiser": "adidas",
+ "title": "The Rook",
+ "md5": "ccc9fd37cc302c311e03678c14c60cb6",
+ "px": 593,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/308.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:50:21",
+ "A": {
+  "px_w": 593,
+  "px_h": 435,
+  "aspect": 1.363,
+  "white_share": 0.048,
+  "dark_share": 0.0,
+  "saturation": 0.151,
+  "edge_density": 0.058,
+  "text_area": 0.187,
+  "h_seams": 6,
+  "v_seams": 3,
+  "dominant": "#9C9487"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 27,
+  "ocr_zh": 0,
+  "ocr_latin": 20,
+  "zh_share": 0.0,
+  "headline_h": 0.0426,
+  "median_h": 0.0223,
+  "type_ratio": 1.91,
+  "text_coverage": 0.01,
+  "ocr_text": "RCOH RODK AFON RCCH ROOK 12:10 21",
+  "blocks": [
+   {
+    "t": "AFON",
+    "h": 0.04262086675992127,
+    "x": 0.3624828983451569,
+    "y": 0.36096679304483725,
+    "w": 0.07488885498046877
+   },
+   {
+    "t": "12:10",
+    "h": 0.024013272423185517,
+    "x": 0.892441860303728,
+    "y": 0.1621253411165796,
+    "w": 0.05087209320068353
+   },
+   {
+    "t": "ROOK",
+    "h": 0.02258808801219636,
+    "x": 0.6031196857009806,
+    "y": 0.11642872830042428,
+    "w": 0.05974900054931642
+   },
+   {
+    "t": "RODK",
+    "h": 0.022305226131096312,
+    "x": 0.6060561369475549,
+    "y": 0.565272327370115,
+    "w": 0.0700608825683594
+   },
+   {
+    "t": "21",
+    "h": 0.01804570086320678,
+    "x": 0.9156976745412615,
+    "y": 0.1168316831641314,
+    "w": 0.026162790298461913
+   },
+   {
+    "t": "RCOH",
+    "h": 0.016024135438882703,
+    "x": 0.13516172845356605,
+    "y": 0.5741661504458034,
+    "w": 0.06107189178466796
+   },
+   {
+    "t": "RCCH",
+    "h": 0.01584158411467751,
+    "x": 0.14098837242864565,
+    "y": 0.1326732673981068,
+    "w": 0.052325580596923826
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Effectively uses a video game aesthetic to engage a target audience with the brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Effectively uses a multi-panel approach to showcase different aspects of a basketball game or experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad effectively uses a grid of images to showcase different aspects of the game, creating a comprehensive and engaging visual narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cohesive narrative across panels elevates brand storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clean grid, iconic sports moments, strong brand integration"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean layout, strong branding, cohesive sports narrative across panels."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcases the essence of basketball culture effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Draft: Your Situation Agent",
+   "why_it_won": "Strong visual storytelling and brand alignment."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcases the essence of basketball culture."
+  }
+ }
+}

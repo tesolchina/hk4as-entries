@@ -1,0 +1,176 @@
+{
+ "id": "1190",
+ "year": 2001,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "McDonald's Restaurants (Hong Kong) Limited",
+ "title": "$8 Promotion TV Commercial",
+ "md5": "3ae4e8b644e916737dc5081a567ad809",
+ "px": 1692,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/137.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:15:37",
+ "A": {
+  "px_w": 1692,
+  "px_h": 1036,
+  "aspect": 1.633,
+  "white_share": 0.323,
+  "dark_share": 0.0,
+  "saturation": 0.129,
+  "edge_density": 0.078,
+  "text_area": 0.305,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#B1A1A3"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 51,
+  "ocr_zh": 0,
+  "ocr_latin": 42,
+  "zh_share": 0.0,
+  "headline_h": 0.0227,
+  "median_h": 0.019,
+  "type_ratio": 1.19,
+  "text_coverage": 0.006,
+  "ocr_text": "week1 week 2 week 3 week4 week 5 Sousage MeMoffin_wilh Egg 200",
+  "blocks": [
+   {
+    "t": "week 2",
+    "h": 0.022746620614544244,
+    "x": 0.021680289005443967,
+    "y": 0.7404081624651078,
+    "w": 0.043848724365234376
+   },
+   {
+    "t": "week 5",
+    "h": 0.021854234676735085,
+    "x": 0.018853427363847444,
+    "y": 0.18503487851730727,
+    "w": 0.045141983032226565
+   },
+   {
+    "t": "200",
+    "h": 0.019607843137254943,
+    "x": 0.1177325582144662,
+    "y": 0.04248366032751938,
+    "w": 0.017441860198974604
+   },
+   {
+    "t": "week1",
+    "h": 0.019047008620368122,
+    "x": 0.023255814372998614,
+    "y": 0.9311163898047303,
+    "w": 0.040697673797607414
+   },
+   {
+    "t": "week4",
+    "h": 0.018098477444617567,
+    "x": 0.021544106049379393,
+    "y": 0.37297889995421973,
+    "w": 0.04269443511962891
+   },
+   {
+    "t": "week 3",
+    "h": 0.01749852436040733,
+    "x": 0.0217416255377115,
+    "y": 0.5601343483458814,
+    "w": 0.04372605133056641
+   },
+   {
+    "t": "Sousage MeMoffin_wilh Egg",
+    "h": 0.017156862745097978,
+    "x": 0.579941858787643,
+    "y": 0.1495098040474514,
+    "w": 0.1031976776123047
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective use of a multi-panel case study to show the evolution of an advertising campaign."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "This entry documents the evolution of a commercial, showing the creative process and final product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "It shows the evolution of an ad campaign, from product shot to behind-the-scenes and final execution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional family narrative elevates fast food to cultural ritual."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Emotional storytelling through staged family moments elevates fast food to cultural ritual."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional family moments elevate fast food to cherished tradition."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging storytelling through relatable family moments."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "$8 special promotion guaranteed",
+   "why_it_won": "Effective visual storytelling with emotional connection."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcases the product in a relatable context."
+  }
+ }
+}

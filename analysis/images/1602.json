@@ -1,0 +1,126 @@
+{
+ "id": "1602",
+ "year": 2005,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "JWT Shanghai",
+ "advertiser": "999 Pharmaceuticals (Trade) Co., Ltd ",
+ "title": "Stomach Repairer- Sewing Machine",
+ "md5": "a4705871d2db2a12c468cd4457e0d756",
+ "px": 1748,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/233.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:37:48",
+ "A": {
+  "px_w": 1748,
+  "px_h": 915,
+  "aspect": 1.91,
+  "white_share": 0.155,
+  "dark_share": 0.0,
+  "saturation": 0.077,
+  "edge_density": 0.04,
+  "text_area": 0.191,
+  "h_seams": 12,
+  "v_seams": 21,
+  "dominant": "#63645E"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The campaign uses a narrative approach to showcase the product's benefits in a relatable, human context."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "World's Top Repairwoman",
+   "why_it_won": "The ad uses a narrative sequence to convey the product's benefit in a culturally relevant context."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The visual pun of a 'repairwoman' fixing things, then revealing the product as the 'repairman' for the stomach, is clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elevates medicine to cultural craft through cinematic storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "World's Top Repairwoman",
+   "why_it_won": "Visual puns elevate product into cultural metaphor with cinematic gravitas."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative personification of medicine as repairwoman, blending culture and humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captivating storytelling through visual narrative."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "World's Top Healer Woman",
+   "why_it_won": "Effective storytelling through visual narrative."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of healing and care."
+  }
+ }
+}

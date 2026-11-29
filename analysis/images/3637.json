@@ -1,0 +1,211 @@
+{
+ "id": "3637",
+ "year": 2018,
+ "group": "Promo & Direct",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Hong Kong",
+ "advertiser": "Wanna Travel Limited",
+ "title": "Fly To Flee",
+ "md5": "d3e6db54651f20147507b46c56c24607",
+ "px": 2821,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2018/C-45-0015_2__WannaTravel%20fly%20to%20flee%20presentation%20board_rgb.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:36:25",
+ "A": {
+  "px_w": 2821,
+  "px_h": 2000,
+  "aspect": 1.411,
+  "white_share": 0.478,
+  "dark_share": 0.0,
+  "saturation": 0.213,
+  "edge_density": 0.076,
+  "text_area": 0.269,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#DCC4BC"
+ },
+ "B": {
+  "ocr_blocks": 35,
+  "ocr_chars": 972,
+  "ocr_zh": 33,
+  "ocr_latin": 890,
+  "zh_share": 0.036,
+  "headline_h": 0.1337,
+  "median_h": 0.0125,
+  "type_ratio": 10.67,
+  "text_coverage": 0.174,
+  "ocr_text": "心拾 ONE 港幣 TENTY 港敷式拾元 WONAOE 麕爲篷膀 FLY TLFLEE HONG KONG BACKGROUND In Hong Kong, Chinese New Year is the biggest celebration of the year. If you're married， it's also the most expensive. Custom demands that you hand out 'Lai See' -little red packets filled with cash. You give them to your kids, your friends' kids, your neighbours' kids, your unmarried friends and cousins, doormen, vague acquaintances and perhaps most expensively of all, colleagues. IDEA Wanna Travel, one of Hong Kong's largest travel agents, gave people a chance to escape this expense. Simply log in with your Facebook account and it will scan your friends and see how many are unmarried. You put in the average amount you'll put in each red packet and it will calculate the total amount you're going to spend this year. It will then show you which destinations you could fly off to for the same amount or less. RESULTS During the promotion period, the page had an average of over 600 visitors a day, helping to increase sales by 23% compared to the previous year. 目的地 你共有191個未婚朋友｜ 避年優惠子 91% $9640 立即 選年 LOG IN TO FACEBOOK COUNT UNMARRIED FRIENDS CALCULATE RED PACKETS SPENDING PICK TRAVEL DESTINATION",
+  "blocks": [
+   {
+    "t": "港敷式拾元",
+    "h": 0.13365315246582044,
+    "x": 0.8640013825186041,
+    "y": 0.8774501889306028,
+    "w": 0.07564049388904426
+   },
+   {
+    "t": "FLY TLFLEE",
+    "h": 0.12705737686157215,
+    "x": 0.06395349434254569,
+    "y": 0.7294999995822242,
+    "w": 0.7151162669981396
+   },
+   {
+    "t": "TENTY",
+    "h": 0.07331090545654295,
+    "x": 0.902848836213613,
+    "y": 0.9360494656070583,
+    "w": 0.045290700262273886
+   },
+   {
+    "t": "WONAOE",
+    "h": 0.06562040710449224,
+    "x": 0.061112855276163676,
+    "y": 0.8651678392679382,
+    "w": 0.1509946394608766
+   },
+   {
+    "t": "心拾",
+    "h": 0.058538183212280326,
+    "x": 0.49957917500577,
+    "y": 0.9045683987857183,
+    "w": 0.06407001692719871
+   },
+   {
+    "t": "麕爲篷膀",
+    "h": 0.04656089591979984,
+    "x": 0.21349644363294126,
+    "y": 0.8749890907769678,
+    "w": 0.06124558371064684
+   },
+   {
+    "t": "避年優惠子",
+    "h": 0.04029278182983398,
+    "x": 0.07075113415319553,
+    "y": 0.30882434179486995,
+    "w": 0.10878726085984564
+   },
+   {
+    "t": "HONG KONG",
+    "h": 0.03581361389160154,
+    "x": 0.8085530662683988,
+    "y": 0.74299552320122,
+    "w": 0.07943643938979728
+   },
+   {
+    "t": "港幣",
+    "h": 0.03351311874389651,
+    "x": 0.7744109885948901,
+    "y": 0.9171998796744157,
+    "w": 0.049926373909585875
+   },
+   {
+    "t": "$9640",
+    "h": 0.026504446029663065,
+    "x": 0.5986058503157832,
+    "y": 0.25928876082735,
+    "w": 0.049881322091560154
+   },
+   {
+    "t": "ONE",
+    "h": 0.022951688766479572,
+    "x": 0.7807692313878041,
+    "y": 0.9600878385614626,
+    "w": 0.034436491514080236
+   },
+   {
+    "t": "目的地",
+    "h": 0.02255737686157233,
+    "x": 0.851744187464622,
+    "y": 0.39344262343582403,
+    "w": 0.05377906674953492
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly links the financial burden of Chinese New Year red packets to the desire for travel, offering a solution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "FLY TO FLEE",
+   "why_it_won": "Cleverly taps into a local cultural pain point with a relevant, engaging digital solution for travel."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign cleverly taps into a common cultural pain point, offering a fun, personalized solution that directly links to travel."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever red packet math turns expense into travel escape."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "FLY TO FLEE",
+   "why_it_won": "Clever visual pun turns red packet stress into travel escape."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever app turns red packet spending into travel rewards."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging concept that increased user interaction and sales."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Wanna Travel: Fly to Flee",
+   "why_it_won": "Engaging concept that resonates with cultural practices."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging concept that connects cultural tradition with modern technology."
+  }
+ }
+}

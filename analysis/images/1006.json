@@ -1,0 +1,141 @@
+{
+ "id": "1006",
+ "year": 2000,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nike ",
+ "title": "Rap Book",
+ "md5": "d4b363f16d63491e68fc6841c2c5fcd0",
+ "px": 920,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/055.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:00:03",
+ "A": {
+  "px_w": 920,
+  "px_h": 1516,
+  "aspect": 0.607,
+  "white_share": 0.344,
+  "dark_share": 0.065,
+  "saturation": 0.141,
+  "edge_density": 0.04,
+  "text_area": 0.13,
+  "h_seams": 25,
+  "v_seams": 15,
+  "dominant": "#CABCBB"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 23,
+  "ocr_zh": 0,
+  "ocr_latin": 22,
+  "zh_share": 0.0,
+  "headline_h": 0.1035,
+  "median_h": 0.0886,
+  "type_ratio": 1.17,
+  "text_coverage": 0.021,
+  "ocr_text": "AIR GARNETT 3 BLNENS SELGAT",
+  "blocks": [
+   {
+    "t": "AIR GARNETT 3",
+    "h": 0.1034835052490235,
+    "x": 0.3302022213143521,
+    "y": 0.7363053659215435,
+    "w": 0.13462646082166396
+   },
+   {
+    "t": "BLNENS SELGAT",
+    "h": 0.07363005065917971,
+    "x": 0.3063226460743903,
+    "y": 0.8082357528024261,
+    "w": 0.09269201539493671
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly juxtaposes traditional Chinese bookbinding with modern basketball culture, creating a unique and engaging visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "RAP嘴攻籃秘笈",
+   "why_it_won": "Cleverly blends traditional Chinese book design with modern basketball culture, creating a unique and engaging visual pun."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly combines traditional Chinese bookbinding with modern basketball culture, creating a unique and engaging visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever fusion of ancient scroll and modern sneaker culture"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "AIR GARRETT 3",
+   "why_it_won": "Clever fusion of ancient scroll and modern sneaker culture"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative scroll design merges tradition with modern sports energy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative design showcasing basketball culture."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Air Garnet 13: A Fusion of Tradition and Sport",
+   "why_it_won": "Innovative design blending cultural elements with modern sports."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative design and effective visual communication."
+  }
+ }
+}

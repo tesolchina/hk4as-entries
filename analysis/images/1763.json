@@ -1,0 +1,148 @@
+{
+ "id": "1763",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Silver",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Nike ",
+ "title": "Paper Battlefield",
+ "md5": "b165579eaa4323c12fbf1b284e3e8fcc",
+ "px": 571,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/464.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:55:55",
+ "A": {
+  "px_w": 571,
+  "px_h": 407,
+  "aspect": 1.403,
+  "white_share": 0.002,
+  "dark_share": 0.0,
+  "saturation": 0.244,
+  "edge_density": 0.087,
+  "text_area": 0.344,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#978474"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 27,
+  "ocr_zh": 3,
+  "ocr_latin": 23,
+  "zh_share": 0.115,
+  "headline_h": 0.0829,
+  "median_h": 0.0676,
+  "type_ratio": 1.23,
+  "text_coverage": 0.034,
+  "ocr_text": "Paper Battlefield一 ITPO FT.A 我廖",
+  "blocks": [
+   {
+    "t": "我廖",
+    "h": 0.08294153146623406,
+    "x": 0.039363889745995494,
+    "y": 0.6502927439081092,
+    "w": 0.11305573654174805
+   },
+   {
+    "t": "Paper Battlefield一",
+    "h": 0.0675827657691559,
+    "x": 0.0562599787881245,
+    "y": 0.8598078069155033,
+    "w": 0.35137017822265626
+   },
+   {
+    "t": "ITPO FT.A",
+    "h": 0.012219958686561117,
+    "x": 0.046511628231312586,
+    "y": 0.8146639514287987,
+    "w": 0.05232558059692383
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic, colorful illustration captures the energy of sports, effectively using abstract forms to convey action and passion."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Paper Battlefield",
+   "why_it_won": "Visually striking and dynamic, effectively conveying energy and movement through abstract forms."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Dynamic, colorful illustrations capture the energy of sports, effectively conveying the brand's message of action and competition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Vibrant collage celebrates creativity through repeated dynamic forms."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Paper Battlefield",
+   "why_it_won": "Dynamic abstract athletes + grid of motion shots = energy & scale"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative chaos mirrors battlefield; bold, playful, memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic visuals capture the spirit of competition."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Paper Battlefield",
+   "why_it_won": "Dynamic visuals capture the spirit of competition."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of color and form to convey energy."
+  }
+ }
+}

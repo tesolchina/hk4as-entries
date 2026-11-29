@@ -1,0 +1,162 @@
+{
+ "id": "151",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "The Ball Partnership",
+ "advertiser": "Man On Toshiba",
+ "title": "Boxing/Gone With The Wind/Blue Lagoon",
+ "md5": "32f72ea99d06c5e7fa9f9826aa3923b7",
+ "px": 1659,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/022.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:59:52",
+ "A": {
+  "px_w": 1659,
+  "px_h": 984,
+  "aspect": 1.686,
+  "white_share": 0.934,
+  "dark_share": 0.014,
+  "saturation": 0.005,
+  "edge_density": 0.077,
+  "text_area": 0.304,
+  "h_seams": 4,
+  "v_seams": 7,
+  "dominant": "#F5F5F4"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 52,
+  "ocr_zh": 0,
+  "ocr_latin": 49,
+  "zh_share": 0.0,
+  "headline_h": 0.0441,
+  "median_h": 0.0252,
+  "type_ratio": 1.75,
+  "text_coverage": 0.016,
+  "ocr_text": "TOSHIBA TOSHIBA nae BLUE LAGOON ON A TOSHIBA C3. NOW IN STEREO.",
+  "blocks": [
+   {
+    "t": "nae",
+    "h": 0.04412177923758964,
+    "x": 0.7049418622440909,
+    "y": 0.39460371068601785,
+    "w": 0.09156976318359378
+   },
+   {
+    "t": "TOSHIBA",
+    "h": 0.025281155089302842,
+    "x": 0.5755388968740158,
+    "y": 0.935888834271146,
+    "w": 0.07711988067626951
+   },
+   {
+    "t": "TOSHIBA",
+    "h": 0.02515128491097729,
+    "x": 0.03484894190780321,
+    "y": 0.9310518085500072,
+    "w": 0.07855792999267577
+   },
+   {
+    "t": "BLUE LAGOON ON A TOSHIBA C3.",
+    "h": 0.022232417513508018,
+    "x": 0.10610464915196019,
+    "y": 0.07335581755345366,
+    "w": 0.24418605041503907
+   },
+   {
+    "t": "NOW IN STEREO.",
+    "h": 0.022153886534512335,
+    "x": 0.7034883705973377,
+    "y": 0.0758853289288759,
+    "w": 0.12645349121093752
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly illustrates stereo sound with a visual pun, enhancing product features with humor and simplicity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "BLUE LAGOON ON A TOSHIBA C3. NOW IN STEREO.",
+   "why_it_won": "Clever visual pun illustrating stereo sound with a simple, memorable concept."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses visual pun of seashells as ears to represent stereo sound, effectively communicating the product's feature with humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Stereo visual pun cleverly sells tech upgrade with minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "NOW IN STEREO.",
+   "why_it_won": "Visual pun turns seashell into stereo speakers, cleverly selling tech with humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun turns seashell into stereo speakers."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey stereo sound."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "NOW IN STEREO.",
+   "why_it_won": "Clever use of visual pun to convey audio enhancement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of visual pun to convey message."
+  }
+ }
+}

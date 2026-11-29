@@ -1,0 +1,169 @@
+{
+ "id": "1477",
+ "year": 2004,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "I.T",
+ "title": "Unisex Apparel-Girl",
+ "md5": "14f0d8907cc07f8efe4c123fb0dd4beb",
+ "px": 1311,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/091.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:35:43",
+ "A": {
+  "px_w": 1311,
+  "px_h": 1878,
+  "aspect": 0.698,
+  "white_share": 0.209,
+  "dark_share": 0.425,
+  "saturation": 0.434,
+  "edge_density": 0.074,
+  "text_area": 0.27,
+  "h_seams": 4,
+  "v_seams": 2,
+  "dominant": "#624B43"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 223,
+  "ocr_zh": 0,
+  "ocr_latin": 209,
+  "zh_share": 0.0,
+  "headline_h": 0.0544,
+  "median_h": 0.0103,
+  "type_ratio": 5.27,
+  "text_coverage": 0.026,
+  "ocr_text": "5cm unisex apparer Hong Kong China paterson street / festivel walk / granville road / wiampoa garden / tai po mega mall/ yuen iong plaza / fuen mun town plazo /iangham place shanghai huating isetan / shanghai fashion 100/ beiing oriental plazo / hangzhou lane crawford",
+  "blocks": [
+   {
+    "t": "5cm",
+    "h": 0.054409637451172,
+    "x": 0.1522084053344151,
+    "y": 0.5423744613906631,
+    "w": 0.1622029498518367
+   },
+   {
+    "t": "unisex apparer",
+    "h": 0.016069767475128227,
+    "x": 0.15208333104444655,
+    "y": 0.5334302326905032,
+    "w": 0.16250000437214585
+   },
+   {
+    "t": "paterson street / festivel walk / granville road / wiampoa garden / tai po mega mall/ yuen iong plaza / fuen mun town plazo /iangham place",
+    "h": 0.01163751792907708,
+    "x": 0.15412865547290797,
+    "y": 0.05704823829022443,
+    "w": 0.7896559750794682
+   },
+   {
+    "t": "Hong Kong",
+    "h": 0.009000000000000008,
+    "x": 0.05625000020821441,
+    "y": 0.059500000131190056,
+    "w": 0.06458333296898784
+   },
+   {
+    "t": "China",
+    "h": 0.008720930099487378,
+    "x": 0.05624999984351217,
+    "y": 0.049418604863047055,
+    "w": 0.03541666593797568
+   },
+   {
+    "t": "shanghai huating isetan / shanghai fashion 100/ beiing oriental plazo / hangzhou lane crawford",
+    "h": 0.008720930099487267,
+    "x": 0.1541666665088573,
+    "y": 0.04796511634821632,
+    "w": 0.53125
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The stark contrast of a nude model against a patterned wall for an apparel brand is highly provocative."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "5cm unisex apparel",
+   "why_it_won": "The ad uses a striking, minimalist image to create intrigue and suggest a brand identity beyond just clothing."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses nudity to create a striking contrast with the text \"unisex apparel,\" making it memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold nudity symbolizes unisex freedom, elegant backdrop elevates brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "5cm unisex apparel",
+   "why_it_won": "Bold minimalism + body-as-canvas elevates brand identity with quiet confidence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold nudity contrasts luxury wallpaper, symbolizing unisex freedom."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative portrayal of unisex fashion."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "5cm unisex apparel",
+   "why_it_won": "Strong visual impact and unique presentation of apparel."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Challenging societal norms through artistic expression."
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "1719",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "M&C Saatchi",
+ "advertiser": "Hong Kong Broadband Network",
+ "title": "Ants",
+ "md5": "eff9b3b4744ef5e4bf999f3e7546fc05",
+ "px": 593,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/184.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:52:33",
+ "A": {
+  "px_w": 593,
+  "px_h": 604,
+  "aspect": 0.982,
+  "white_share": 0.001,
+  "dark_share": 0.0,
+  "saturation": 0.18,
+  "edge_density": 0.034,
+  "text_area": 0.091,
+  "h_seams": 21,
+  "v_seams": 5,
+  "dominant": "#908676"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 142,
+  "ocr_zh": 13,
+  "ocr_latin": 126,
+  "zh_share": 0.094,
+  "headline_h": 0.0794,
+  "median_h": 0.0284,
+  "type_ratio": 2.8,
+  "text_coverage": 0.056,
+  "ocr_text": "TEFTEEFE 下載下 When youruse a （elephone limne forthe intem： ts the downloads One tenth the capacity of the downloads. 應有光税入屬 香港 寬頻 Ftber Cptes To Hoare How KKone Broadloane",
+  "blocks": [
+   {
+    "t": "TEFTEEFE",
+    "h": 0.07935485458374025,
+    "x": 0.17802001635149492,
+    "y": 0.7661569109155804,
+    "w": 0.16371487308665347
+   },
+   {
+    "t": "下載下",
+    "h": 0.04464497566223147,
+    "x": 0.8304222030459476,
+    "y": 0.8121471306948275,
+    "w": 0.11265573287932795
+   },
+   {
+    "t": "應有光税入屬",
+    "h": 0.03749999999999998,
+    "x": 0.5381355908072677,
+    "y": 0.16250000005514698,
+    "w": 0.1949152587144778
+   },
+   {
+    "t": "寬頻",
+    "h": 0.03649999999999998,
+    "x": 0.8387573984331587,
+    "y": 0.15099999950548337,
+    "w": 0.0710059125166076
+   },
+   {
+    "t": "香港",
+    "h": 0.033499999999999974,
+    "x": 0.840236684755639,
+    "y": 0.1860000007574686,
+    "w": 0.0710059202858484
+   },
+   {
+    "t": "How KKone Broadloane",
+    "h": 0.023230997085571303,
+    "x": 0.6270621322303703,
+    "y": 0.043737373352623954,
+    "w": 0.19701228559381367
+   },
+   {
+    "t": "Ftber Cptes To Hoare",
+    "h": 0.02180232620239253,
+    "x": 0.6331360947168003,
+    "y": 0.0697674415618158,
+    "w": 0.18491124232771927
+   },
+   {
+    "t": "One tenth the capacity of the downloads.",
+    "h": 0.020348836898803735,
+    "x": 0.548816565301089,
+    "y": 0.3648255815587377,
+    "w": 0.34171598166409434
+   },
+   {
+    "t": "When youruse a （elephone limne forthe intem：",
+    "h": 0.019000000000000017,
+    "x": 0.05769231421034593,
+    "y": 0.6874999996725716,
+    "w": 0.37573963173052444
+   },
+   {
+    "t": "ts the downloads",
+    "h": 0.01753488349914556,
+    "x": 0.6523668615886027,
+    "y": 0.6845000001003418,
+    "w": 0.14644970864725215
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses visual metaphor and exaggeration to highlight the slow speed of traditional internet connections."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "When you use a telephone line for the internet It's the downloads...",
+   "why_it_won": "Effectively visualizes the slow speed of old internet connections versus the need for faster broadband."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses visual metaphor and exaggeration to highlight the slow speed of traditional internet versus broadband."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually dramatizes slow internet with absurd human metaphors."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "唯有光纖入屋",
+   "why_it_won": "Visual metaphor for slow downloads; clever, memorable, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually dramatizes slow downloads vs. fiber speed with humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of internet speed using humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "When you use a telephone line for the internet",
+   "why_it_won": "Clever use of humor to convey a technical message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on internet speed using exaggerated visuals."
+  }
+ }
+}

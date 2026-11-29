@@ -1,0 +1,211 @@
+{
+ "id": "90",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Red light, Wheel, Taxi Meter",
+ "md5": "d36041728186d4dbd4bd090b89fc66d9",
+ "px": 480,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/070c.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:58:20",
+ "A": {
+  "px_w": 480,
+  "px_h": 1376,
+  "aspect": 0.349,
+  "white_share": 0.844,
+  "dark_share": 0.041,
+  "saturation": 0.015,
+  "edge_density": 0.074,
+  "text_area": 0.224,
+  "h_seams": 24,
+  "v_seams": 9,
+  "dominant": "#E2E2E2"
+ },
+ "B": {
+  "ocr_blocks": 32,
+  "ocr_chars": 362,
+  "ocr_zh": 0,
+  "ocr_latin": 355,
+  "zh_share": 0.0,
+  "headline_h": 0.0567,
+  "median_h": 0.022,
+  "type_ratio": 2.58,
+  "text_coverage": 0.262,
+  "ocr_text": "SILVER HONG AA C UVA Advertiser MASS TRANSIT RAILWAY CORPORATION Product/ Seruice UNDERGROUND RAILWAY Entry Title RED LIGHT/WHEEL/TAXI METER Agency J. WALTER THOMPSON HK LTD Creative Director GARY CHUI/STANLEY WONG Writer GARY CHUI/DEBORAH HOSKING Art Director STANLEY WONG Client Sereice BENJAMIN NG/TOMKAO Agency Producer SODY KO Production House MOVIOLA Director MAISY CHOI Cameraman RICHARD WONG Editor CHAN CHUN YAT",
+  "blocks": [
+   {
+    "t": "UVA",
+    "h": 0.05669961166381843,
+    "x": 0.2499999984427176,
+    "y": 0.7252839145692731,
+    "w": 0.16250000983732818
+   },
+   {
+    "t": "HONG",
+    "h": 0.052157577514648445,
+    "x": 0.2772979319783925,
+    "y": 0.851860649403164,
+    "w": 0.20277271434707422
+   },
+   {
+    "t": "AA",
+    "h": 0.03366432189941404,
+    "x": 0.650649843484286,
+    "y": 0.8255243565554871,
+    "w": 0.06651376653195795
+   },
+   {
+    "t": "J. WALTER THOMPSON HK LTD",
+    "h": 0.02470930290222173,
+    "x": 0.13749999833550305,
+    "y": 0.4752906973933234,
+    "w": 0.7333333362480973
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.024538985252380408,
+    "x": 0.32811694460493607,
+    "y": 0.24729411561851244,
+    "w": 0.3563457150172367
+   },
+   {
+    "t": "Director",
+    "h": 0.02369973945617676,
+    "x": 0.4219764010274487,
+    "y": 0.14731032216342665,
+    "w": 0.17660397854780396
+   },
+   {
+    "t": "RED LIGHT/WHEEL/TAXI METER",
+    "h": 0.023500000000000076,
+    "x": 0.1333333199034444,
+    "y": 0.5274999997904932,
+    "w": 0.7416666899847779
+   },
+   {
+    "t": "MASS TRANSIT RAILWAY",
+    "h": 0.023255813598632824,
+    "x": 0.20416665914432328,
+    "y": 0.6468023257682768,
+    "w": 0.6041666812404862
+   },
+   {
+    "t": "GARY CHUI/STANLEY WONG",
+    "h": 0.023255813598632824,
+    "x": 0.16249999403028528,
+    "y": 0.42732558158364375,
+    "w": 0.683333344992389
+   },
+   {
+    "t": "UNDERGROUND RAILWAY",
+    "h": 0.023255813598632713,
+    "x": 0.1916666732253611,
+    "y": 0.5784883724642496,
+    "w": 0.629166655007611
+   },
+   {
+    "t": "GARY CHUI/DEBORAH HOSKING",
+    "h": 0.022889293670654287,
+    "x": 0.1246694073764002,
+    "y": 0.3783702327307764,
+    "w": 0.7632109633831036
+   },
+   {
+    "t": "MOVIOLA",
+    "h": 0.02224391937255865,
+    "x": 0.3831739399465338,
+    "y": 0.17855827302935445,
+    "w": 0.24615211814727345
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Awarded for an advertisement for the underground railway, likely for its creative concept or execution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "This is an award entry board, not an advertisement. It presents award details clearly."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Awarded for creative excellence in advertising, likely for a campaign related to the underground railway."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever coin design mimics train tracks, symbolizing transit innovation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun on transit tokens as award medals, merging function and honor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun merging coin, tree, and transit symbol."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual puns to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Red Light/Wheel/Taxi Meter",
+   "why_it_won": "Effective visual representation of the service"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of urban transport."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "3629",
+ "year": 2018,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group, HK",
+ "advertiser": "Birdland (Hong Kong) Ltd",
+ "title": "Heroes",
+ "md5": "7fc63f4122262fdce184b68a5af98e68",
+ "px": 2829,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2018/B-27-0052_1__KFC_Heroes%20outdoor.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:35:55",
+ "A": {
+  "px_w": 2829,
+  "px_h": 2000,
+  "aspect": 1.415,
+  "white_share": 0.004,
+  "dark_share": 0.346,
+  "saturation": 0.6,
+  "edge_density": 0.085,
+  "text_area": 0.343,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#6C3F2D"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 12,
+  "ocr_zh": 0,
+  "ocr_latin": 11,
+  "zh_share": 0.0,
+  "headline_h": 0.0912,
+  "median_h": 0.082,
+  "type_ratio": 1.11,
+  "text_coverage": 0.02,
+  "ocr_text": "HOT& KFC SPICY",
+  "blocks": [
+   {
+    "t": "SPICY",
+    "h": 0.0912100257873536,
+    "x": 0.8612597446829545,
+    "y": 0.029579007861951556,
+    "w": 0.11467605429066363
+   },
+   {
+    "t": "HOT&",
+    "h": 0.08204699707031249,
+    "x": 0.8644967097867944,
+    "y": 0.10413870103779577,
+    "w": 0.10259219328000768
+   },
+   {
+    "t": "KFC",
+    "h": 0.018578188896179237,
+    "x": 0.8241279063512866,
+    "y": 0.03292181078364276,
+    "w": 0.03779069880293451
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually striking exaggeration of 'hot and spicy' with a cinematic feel, effectively conveying product intensity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Visually striking, the exaggerated fried chicken explosion effectively conveys the 'hot & spicy' message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The dramatic scale and fiery visual of the chicken explosion effectively convey \"Hot & Spicy\" in an unforgettable way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Epic scale transforms fried chicken into heroic spectacle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Giant fried chicken as explosion with heroes—bold, memorable, flavor-as-power"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Explosive fried chicken visual with Power Rangers, bold and memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of flavor explosion in a fun way."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Unleash the Flavor Explosion",
+   "why_it_won": "Creative use of imagery to convey boldness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of food that captures attention."
+  }
+ }
+}

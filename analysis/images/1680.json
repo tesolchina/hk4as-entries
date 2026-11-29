@@ -1,0 +1,134 @@
+{
+ "id": "1680",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "TBWA\\CHINA",
+ "advertiser": "adidas",
+ "title": "adidas Olympic Campaign Poster-Hu Jia/Zheng Zhi / Sui Feifei",
+ "md5": "804b37e7c995159dcc614d4c9766eb7f",
+ "px": 425,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/132.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:49:19",
+ "A": {
+  "px_w": 425,
+  "px_h": 896,
+  "aspect": 0.474,
+  "white_share": 0.019,
+  "dark_share": 0.0,
+  "saturation": 0.109,
+  "edge_density": 0.065,
+  "text_area": 0.241,
+  "h_seams": 11,
+  "v_seams": 1,
+  "dominant": "#BCB5A7"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 8,
+  "ocr_zh": 3,
+  "ocr_latin": 1,
+  "zh_share": 0.75,
+  "headline_h": 0.0129,
+  "median_h": 0.0129,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "M+150人中益",
+  "blocks": [
+   {
+    "t": "M+150人中益",
+    "h": 0.012857248783111563,
+    "x": 0.7849144448162103,
+    "y": 0.9490787035951578,
+    "w": 0.14180234112317047
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually striking representation of collective support elevating individual achievement, using a powerful metaphor."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visually striking concept of collective support elevating individual athletes to greatness."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic imagery of athletes elevated by a crowd, symbolizing collective support and achievement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually stunning, layered metaphor for collective human potential."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visually stunning metaphor for athletic triumph over collective struggle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful metaphor for global sports obsession and human cost."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful imagery showcasing determination and aspiration."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Reach for greatness in every sport",
+   "why_it_won": "Powerful imagery evokes emotional connection."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the struggle and triumph of athletes against overwhelming odds."
+  }
+ }
+}

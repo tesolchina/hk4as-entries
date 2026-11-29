@@ -1,0 +1,211 @@
+{
+ "id": "81",
+ "year": 1991,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Government Info Services Dept.",
+ "title": "Interview",
+ "md5": "f85c98dc91c3699016d21c8027882f31",
+ "px": 528,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/068a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:57:42",
+ "A": {
+  "px_w": 528,
+  "px_h": 1110,
+  "aspect": 0.476,
+  "white_share": 0.846,
+  "dark_share": 0.103,
+  "saturation": 0.067,
+  "edge_density": 0.066,
+  "text_area": 0.185,
+  "h_seams": 28,
+  "v_seams": 12,
+  "dominant": "#DDDBDB"
+ },
+ "B": {
+  "ocr_blocks": 21,
+  "ocr_chars": 260,
+  "ocr_zh": 0,
+  "ocr_latin": 258,
+  "zh_share": 0.0,
+  "headline_h": 0.0299,
+  "median_h": 0.0235,
+  "type_ratio": 1.27,
+  "text_coverage": 0.173,
+  "ocr_text": "BRONZ E Advertiser GOVERNMENT INFORMATION SERVICES Product/Service ENVIRONMENTAL PROTECTION Entry Title INTER VIEW Agency J. WALTER THOMPSON HK LTD Creative Director DAVID GUERRERO Writer DAVID GUERRERO Art Director ERIC CHAN Client Seroice BENJAMIN NG Agency Producer SODY KO Production House CENTRO",
+  "blocks": [
+   {
+    "t": "Agency",
+    "h": 0.029914733886718725,
+    "x": 0.4327880290488339,
+    "y": 0.4263303175380886,
+    "w": 0.14668826896603365
+   },
+   {
+    "t": "J. WALTER THOMPSON HK LTD",
+    "h": 0.029182899475097668,
+    "x": 0.1760771963611102,
+    "y": 0.40524683657409877,
+    "w": 0.6537642278591125
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.026688285827636715,
+    "x": 0.34708266132062177,
+    "y": 0.11906174100559364,
+    "w": 0.31483895438058035
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.025839005470275955,
+    "x": 0.4049426217650446,
+    "y": 0.49186666412163205,
+    "w": 0.2054975333334017
+   },
+   {
+    "t": "ENVIRONMENTAL PROTECTION",
+    "h": 0.02562045669555668,
+    "x": 0.16444487995623333,
+    "y": 0.528437711998361,
+    "w": 0.6772636605911896
+   },
+   {
+    "t": "CENTRO",
+    "h": 0.024648930549621584,
+    "x": 0.40816775480010403,
+    "y": 0.034187163254334574,
+    "w": 0.18976205136595659
+   },
+   {
+    "t": "Client Seroice",
+    "h": 0.023732564926147504,
+    "x": 0.37466737013653384,
+    "y": 0.18345231788513228,
+    "w": 0.2568026951381138
+   },
+   {
+    "t": "GOVERNMENT INFORMATION SERVICES",
+    "h": 0.023639242172241337,
+    "x": 0.08213086517495638,
+    "y": 0.5917690829053712,
+    "w": 0.8509738825950303
+   },
+   {
+    "t": "BRONZ E",
+    "h": 0.023500000000000076,
+    "x": 0.17987806730348058,
+    "y": 0.9619999997669004,
+    "w": 0.655487765785025
+   },
+   {
+    "t": "Product/Service",
+    "h": 0.023499999999999965,
+    "x": 0.3628048832849789,
+    "y": 0.5550000000872995,
+    "w": 0.283536574419807
+   },
+   {
+    "t": "Production House",
+    "h": 0.023499999999999965,
+    "x": 0.3384146366769615,
+    "y": 0.05950000014817203,
+    "w": 0.32926828720990353
+   },
+   {
+    "t": "ERIC CHAN",
+    "h": 0.023255813598632824,
+    "x": 0.3780487864710041,
+    "y": 0.22093023292936576,
+    "w": 0.2469512073933578
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Bronze award."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "BRONZE",
+   "why_it_won": "The ad uses a simple, relevant visual to represent environmental protection, effectively linking the product to the award."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The image is an entry board for an award, featuring a bronze medal and text detailing the award entry information."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist bronze award design with strong typographic hierarchy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist award design; clean hierarchy; strong typographic presence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design highlights environmental message effectively"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective communication of environmental protection message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Environmental Protection Interview",
+   "why_it_won": "Effective visual representation of environmental themes."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Awarded for effective communication of environmental protection."
+  }
+ }
+}

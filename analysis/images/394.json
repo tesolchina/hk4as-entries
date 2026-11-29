@@ -1,0 +1,211 @@
+{
+ "id": "394",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Beng ",
+ "title": "Impressive/ Value/ Gold",
+ "md5": "f62df960e86335ca5b4dae7ae689873b",
+ "px": 959,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/033.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:15:30",
+ "A": {
+  "px_w": 959,
+  "px_h": 1517,
+  "aspect": 0.632,
+  "white_share": 0.907,
+  "dark_share": 0.057,
+  "saturation": 0.022,
+  "edge_density": 0.053,
+  "text_area": 0.202,
+  "h_seams": 39,
+  "v_seams": 10,
+  "dominant": "#ECECEB"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 263,
+  "ocr_zh": 0,
+  "ocr_latin": 218,
+  "zh_share": 0.0,
+  "headline_h": 0.0421,
+  "median_h": 0.0301,
+  "type_ratio": 1.4,
+  "text_coverage": 0.266,
+  "ocr_text": "IMPRESSIVE, COMFORTABLE AND TROUBLE FREE. （A bit like the job I used to have.） BMW 7 Series. From the good ol' 8Os. Call 884 6437 GREAT VALUE FOR MONEY. （If only my company had felt the same way about me.） BMW 7 Series. Call 884 6437 GOLD BMW 7 SERIES. The car's in great shape. It's my. career that's in pieces. Call 884 6437",
+  "blocks": [
+   {
+    "t": "IMPRESSIVE, COMFORTABLE",
+    "h": 0.04214120864868154,
+    "x": 0.10556372178968344,
+    "y": 0.907057760567141,
+    "w": 0.7752049120166634
+   },
+   {
+    "t": "GOLD BMW 7 SERIES.",
+    "h": 0.04200000000000004,
+    "x": 0.18421053385722655,
+    "y": 0.14150000041666655,
+    "w": 0.6184210475487045
+   },
+   {
+    "t": "AND TROUBLE FREE.",
+    "h": 0.039542598724365274,
+    "x": 0.21549443257043652,
+    "y": 0.8674559018462455,
+    "w": 0.5646062923383108
+   },
+   {
+    "t": "BMW 7 Series. From the good ol' 8Os.",
+    "h": 0.035623767852783206,
+    "x": 0.09170917418926194,
+    "y": 0.7863257883374835,
+    "w": 0.8119351350808446
+   },
+   {
+    "t": "GREAT VALUE FOR MONEY.",
+    "h": 0.03365116310119631,
+    "x": 0.11954021998224099,
+    "y": 0.5203488370081535,
+    "w": 0.7540230087087125
+   },
+   {
+    "t": "felt the same way about me.）",
+    "h": 0.03340154647827154,
+    "x": 0.11006577075707963,
+    "y": 0.44198359740760496,
+    "w": 0.7615174885037581
+   },
+   {
+    "t": "（If only my company had",
+    "h": 0.03006078720092764,
+    "x": 0.17688637850938427,
+    "y": 0.48033854277688615,
+    "w": 0.639353546915175
+   },
+   {
+    "t": "The car's in great shape. It's",
+    "h": 0.026412380218505893,
+    "x": 0.1309265499472357,
+    "y": 0.11076121780280923,
+    "w": 0.728967932206166
+   },
+   {
+    "t": "（A bit like the job I used to have.）",
+    "h": 0.026162790298461913,
+    "x": 0.1103448310374136,
+    "y": 0.8313953490412349,
+    "w": 0.7678160848496836
+   },
+   {
+    "t": "my. career that's in pieces.",
+    "h": 0.025000000000000022,
+    "x": 0.16321840047583938,
+    "y": 0.07250000007283985,
+    "w": 0.6597700964046429
+   },
+   {
+    "t": "BMW 7 Series. Call 884 6437",
+    "h": 0.02470930290222162,
+    "x": 0.17241379443906318,
+    "y": 0.4084302322767994,
+    "w": 0.6436781581444075
+   },
+   {
+    "t": "Call 884 6437",
+    "h": 0.02180232620239264,
+    "x": 0.33563217818819346,
+    "y": 0.7572674415581017,
+    "w": 0.3195402410965932
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses self-deprecating humor to highlight the BMW's desirable qualities, creating a memorable and relatable ad."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "IMPRESSIVE, COMFORTABLE AND TROUBLE FREE.",
+   "why_it_won": "Cleverly uses self-deprecating humor to highlight the value and reliability of used BMWs."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses self-deprecating humor and irony to make the BMW 7 Series relatable and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty copy ties car reliability to career nostalgia."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "GOLD BMW 7 SERIES.",
+   "why_it_won": "Witty copy turns car ads into career therapy. Irony wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay ties car condition to career despair."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay and humor resonate with the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Gold BMW 7 Series.",
+   "why_it_won": "Clever use of irony to convey value."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of humor to convey car's value."
+  }
+ }
+}

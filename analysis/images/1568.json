@@ -1,0 +1,143 @@
+{
+ "id": "1568",
+ "year": 2006,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "JWT Shanghai",
+ "advertiser": "Diamond Trading Company",
+ "title": "Ear Plugs",
+ "md5": "158fbfc7a1ef83692abc5f065ea9c7a7",
+ "px": 367,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/080.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:43:22",
+ "A": {
+  "px_w": 367,
+  "px_h": 538,
+  "aspect": 0.682,
+  "white_share": 0.079,
+  "dark_share": 0.005,
+  "saturation": 0.053,
+  "edge_density": 0.03,
+  "text_area": 0.063,
+  "h_seams": 20,
+  "v_seams": 12,
+  "dominant": "#3B3939"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 7,
+  "ocr_zh": 4,
+  "ocr_latin": 3,
+  "zh_share": 0.571,
+  "headline_h": 0.1076,
+  "median_h": 0.0613,
+  "type_ratio": 1.75,
+  "text_coverage": 0.031,
+  "ocr_text": "为 世 专用 BTC",
+  "blocks": [
+   {
+    "t": "为",
+    "h": 0.10755813598632802,
+    "x": 0.35607675972038305,
+    "y": 0.5755813973085602,
+    "w": 0.12793176824396307
+   },
+   {
+    "t": "世",
+    "h": 0.06540697479248048,
+    "x": 0.3518123685095502,
+    "y": 0.43168604766916674,
+    "w": 0.10021321584751874
+   },
+   {
+    "t": "专用",
+    "h": 0.05729076194763183,
+    "x": 0.3459862150694334,
+    "y": 0.3709856757874165,
+    "w": 0.1528711738474558
+   },
+   {
+    "t": "BTC",
+    "h": 0.02200000000000002,
+    "x": 0.4712153527123941,
+    "y": 0.12499999974141163,
+    "w": 0.07036247141550012
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 167 (char 166)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "为她准备一对世界杯专用耳塞",
+   "why_it_won": "Clever visual pun and ironic headline create a memorable and engaging ad for diamonds."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 154 (char 153)"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay ties earplugs to World Cup passion."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "为她准备一对世界杯专用耳塞",
+   "why_it_won": "Minimalist type conveys humor and cultural insight with elegance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist typography conveys humor and cultural context elegantly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Strong visual identity and impactful design."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "为她准备对世界耳塞",
+   "why_it_won": "Strong visual identity and clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design with strong visual impact."
+  }
+ }
+}

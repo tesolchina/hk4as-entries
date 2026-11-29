@@ -1,0 +1,211 @@
+{
+ "id": "91",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Lintas Hong Kong ",
+ "advertiser": "Government Info Services Dept.",
+ "title": "It Only Takes A Second",
+ "md5": "bddd6afd48e22e8d74f9fa88fd0baa82",
+ "px": 496,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/070d.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:58:34",
+ "A": {
+  "px_w": 496,
+  "px_h": 1380,
+  "aspect": 0.359,
+  "white_share": 0.855,
+  "dark_share": 0.044,
+  "saturation": 0.006,
+  "edge_density": 0.072,
+  "text_area": 0.209,
+  "h_seams": 22,
+  "v_seams": 11,
+  "dominant": "#E3E3E4"
+ },
+ "B": {
+  "ocr_blocks": 30,
+  "ocr_chars": 358,
+  "ocr_zh": 0,
+  "ocr_latin": 351,
+  "zh_share": 0.0,
+  "headline_h": 0.0457,
+  "median_h": 0.0191,
+  "type_ratio": 2.39,
+  "text_coverage": 0.228,
+  "ocr_text": "SILVE R KONG KON 4A Advertiser GOVERNMENT INFORMATION SERVICES Product/Sereice ROAD SAFETY CAMPAIGN Entry Title IT ONLY TAKES A SECOND Agency LINTAS : HONG KONG LTD Creative Director JIMMY LAM Writer JIMMY LAM/JOHN FUERY/ VICTOR WONG Art Director NORMAN CHONG/BENNY CHENG Client Sereice HENRY CHAN/SYLVIA WONG Agency Producer JULIA KWAN Production House HONG KONG FILM Director WU HEI Cameraman WU HEI Editor MARK NORFOLK",
+  "blocks": [
+   {
+    "t": "KONG KON",
+    "h": 0.04572531890869136,
+    "x": 0.26210355661375156,
+    "y": 0.8700524205297978,
+    "w": 0.3591830537843837
+   },
+   {
+    "t": "4A",
+    "h": 0.033656925201416055,
+    "x": 0.6130815382973098,
+    "y": 0.8401829521199938,
+    "w": 0.06462918549859087
+   },
+   {
+    "t": "LINTAS : HONG KONG LTD",
+    "h": 0.024618059158325267,
+    "x": 0.16518566395460094,
+    "y": 0.5130837203923335,
+    "w": 0.6049371575910734
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.02195999908447266,
+    "x": 0.3031309884732494,
+    "y": 0.26460843738116613,
+    "w": 0.33288036548327604
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.021943889617920043,
+    "x": 0.3602692767956061,
+    "y": 0.5827780552140944,
+    "w": 0.21873270103858372
+   },
+   {
+    "t": "NORMAN CHONG/BENNY CHENG",
+    "h": 0.021278851509094254,
+    "x": 0.09286315588718003,
+    "y": 0.3450665672773543,
+    "w": 0.7495090835273763
+   },
+   {
+    "t": "JIMMY LAM/JOHN FUERY/",
+    "h": 0.021157339096069316,
+    "x": 0.1818073928256727,
+    "y": 0.4141677721465282,
+    "w": 0.5715941107704778
+   },
+   {
+    "t": "Production House",
+    "h": 0.02064644622802736,
+    "x": 0.29090445756153627,
+    "y": 0.21620710305686386,
+    "w": 0.3534558011960851
+   },
+   {
+    "t": "ROAD SAFETY CAMPAIGN",
+    "h": 0.020620817184448192,
+    "x": 0.16972666024641173,
+    "y": 0.6146441729945867,
+    "w": 0.5917227487378135
+   },
+   {
+    "t": "HENRY CHAN/SYLVIA WONG",
+    "h": 0.020499999999999963,
+    "x": 0.1417004116276614,
+    "y": 0.2949999998955882,
+    "w": 0.6518218484097538
+   },
+   {
+    "t": "GOVERNMENT INFORMATION SERVICES",
+    "h": 0.02001096916198719,
+    "x": 0.0038564744584907544,
+    "y": 0.6635955360649168,
+    "w": 0.9194155722275418
+   },
+   {
+    "t": "JULIA KWAN",
+    "h": 0.019859949111938446,
+    "x": 0.31555929375282915,
+    "y": 0.2451572347602885,
+    "w": 0.3000555011887404
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Award recognition for a road safety campaign, highlighting the importance of quick action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It provides credits for a campaign."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The entry board clearly presents all necessary information in a structured and easy-to-read format."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun on road safety with coin design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun on road safety using coin design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun on road safety: coin = life's fragility."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective message on road safety in a compelling visual."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "It Only Takes A Second",
+   "why_it_won": "Effective message on road safety awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective message on road safety awareness."
+  }
+ }
+}

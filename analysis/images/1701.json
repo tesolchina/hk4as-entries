@@ -1,0 +1,162 @@
+{
+ "id": "1701",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Christina Noble Children's Foundation",
+ "title": "Kindness",
+ "md5": "9517304f6bab1da8955a0aa0f9d38bc5",
+ "px": 602,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/166.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:51:12",
+ "A": {
+  "px_w": 602,
+  "px_h": 609,
+  "aspect": 0.989,
+  "white_share": 0.11,
+  "dark_share": 0.0,
+  "saturation": 0.119,
+  "edge_density": 0.028,
+  "text_area": 0.085,
+  "h_seams": 24,
+  "v_seams": 18,
+  "dominant": "#958F83"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 137,
+  "ocr_zh": 0,
+  "ocr_latin": 128,
+  "zh_share": 0.0,
+  "headline_h": 0.0265,
+  "median_h": 0.0181,
+  "type_ratio": 1.46,
+  "text_coverage": 0.022,
+  "ocr_text": "Kindness is so foreien jo her For a child who Sves on the street. being abused is alt foo common. Giving street children beck Iheir chidhood since 1989. www.cnct.org",
+  "blocks": [
+   {
+    "t": "Giving street children beck Iheir chidhood since 1989.",
+    "h": 0.026499999999999968,
+    "x": 0.5521292207828965,
+    "y": 0.11750000027559104,
+    "w": 0.3612334865651068
+   },
+   {
+    "t": "www.cnct.org",
+    "h": 0.0186038513183594,
+    "x": 0.6766406687799855,
+    "y": 0.09979986204236047,
+    "w": 0.1035509254139283
+   },
+   {
+    "t": "Kindness is so foreien jo her",
+    "h": 0.01814829921722405,
+    "x": 0.6254133523172767,
+    "y": 0.4747174735282572,
+    "w": 0.19557157541550807
+   },
+   {
+    "t": "For a child who Sves on the street.",
+    "h": 0.016674566268920832,
+    "x": 0.1438146698237674,
+    "y": 0.181635651056143,
+    "w": 0.23073015511939932
+   },
+   {
+    "t": "being abused is alt foo common.",
+    "h": 0.016209302425384542,
+    "x": 0.1468428772134256,
+    "y": 0.16279069780490463,
+    "w": 0.2173274612041045
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual narrative combined with stark text effectively conveys the urgency of child abuse, prompting empathy and action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Kindness is so foreign to her.",
+   "why_it_won": "Powerful narrative sequence and stark contrast between image and text effectively convey the urgent message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The stark contrast between the child's vulnerability and the harsh reality of abuse creates a powerful, urgent message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful documentary photos expose street child abuse with stark irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Kindness is so foreign to her.",
+   "why_it_won": "Emotional documentary photos paired with stark text create powerful social impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful contrast between child’s trauma and rare kindness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful depiction of childhood neglect and abuse."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Kindness is so foreign to her.",
+   "why_it_won": "Powerful depiction of child abuse awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the harsh reality of street children."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "3634",
+ "year": 2018,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Grey Advertising Hong Kong Limited",
+ "advertiser": "Hong Kong Tourism Board",
+ "title": "Sham Shui Po. Every Bit Local.",
+ "md5": "6335c63fee782a7d7513a11ac096b851",
+ "px": 3420,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2018/B-37-0142_1__HKTB_Real%20QRcode.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:36:09",
+ "A": {
+  "px_w": 3420,
+  "px_h": 2020,
+  "aspect": 1.693,
+  "white_share": 0.263,
+  "dark_share": 0.027,
+  "saturation": 0.437,
+  "edge_density": 0.213,
+  "text_area": 0.703,
+  "h_seams": 1,
+  "v_seams": 1,
+  "dominant": "#A57A85"
+ },
+ "B": {
+  "ocr_blocks": 39,
+  "ocr_chars": 1008,
+  "ocr_zh": 18,
+  "ocr_latin": 948,
+  "zh_share": 0.019,
+  "headline_h": 0.0663,
+  "median_h": 0.0149,
+  "type_ratio": 4.47,
+  "text_coverage": 0.088,
+  "ocr_text": "JNG KON EVERY BIT LOCAL Deconstructing a neighbourhood to help travellers decode it CHALLENGE Sham Shui Po is Hong Kong's marketplace of everything. with countless shops for electronics. fashion, food, art and more. But to a traveller,it's a confusing maze. Twists and turns.narrow streets. hidden gems. it's not easy to navigate. IDEA So Hong Kong Tourism Board helped people decode it. Sham Shui Po was deconstructed bit by bit, with street art designed as street guides.Every bit of the OR Codes were made with pieces of Sham Shui Po. Scan and find audio tours given by locals, guiding travelers to find those elements in an array of Sham Shui Po shops. These street guides covered the whole. OVER 100 SHOPS PARTICIPATED 1 MILLION IMPRESSIONS 1 MILLION VIEWS IN A WEEK 。。〇 T1117T3 深水埗 9 FlEo Market Every Bit of Sham Shui Po is used to create the OR codes. Each element represent a shop you can visit from the audio tour. EVERY BIT OF THE OR CODES WERE MADE WITH PIECES OF SHAM SHUI PO Scan and find audio tours given by locals Sham Shui Po was deconstructed bit by bit. with street art designed as street guides. TVB Boamynin Brifa AdAge campaign 加口漿 國條日照 Duamnety龍 iC 香港中团西訊社 OOIce metroradio.co",
+  "blocks": [
+   {
+    "t": "EVERY BIT LOCAL",
+    "h": 0.06634149834661207,
+    "x": 0.5232558159741612,
+    "y": 0.8673218679035251,
+    "w": 0.3633720888728984
+   },
+   {
+    "t": "nOw™",
+    "h": 0.03320373875079774,
+    "x": 0.8954999996849398,
+    "y": 0.04951115336591305,
+    "w": 0.033872093512998025
+   },
+   {
+    "t": "Boamynin Brifa",
+    "h": 0.024752475247524774,
+    "x": 0.43895348969814946,
+    "y": 0.04405940599233438,
+    "w": 0.0552325555455615
+   },
+   {
+    "t": "AdAge",
+    "h": 0.024752475247524774,
+    "x": 0.5174418595196206,
+    "y": 0.05643564335358353,
+    "w": 0.04215116445084066
+   },
+   {
+    "t": "campaign",
+    "h": 0.023335203793969472,
+    "x": 0.5144556884403796,
+    "y": 0.02887293892377163,
+    "w": 0.05829792580409354
+   },
+   {
+    "t": "Deconstructing a neighbourhood to help travellers decode it",
+    "h": 0.022277227722772297,
+    "x": 0.5232558159559927,
+    "y": 0.8450495051753515,
+    "w": 0.3633720888728984
+   },
+   {
+    "t": "國條日照",
+    "h": 0.022277227722772297,
+    "x": 0.6119186041926956,
+    "y": 0.05643564364013309,
+    "w": 0.03343023333633155
+   },
+   {
+    "t": "iC",
+    "h": 0.022277227722772297,
+    "x": 0.6526162790489725,
+    "y": 0.05643564366358633,
+    "w": 0.024709302221822438
+   },
+   {
+    "t": "EVERY BIT OF THE OR CODES WERE MADE WITH PIECES OF SHAM SHUI PO",
+    "h": 0.021020879839906637,
+    "x": 0.023213697405132197,
+    "y": 0.33333340652952936,
+    "w": 0.3678175898323282
+   },
+   {
+    "t": "OOIce",
+    "h": 0.01982265793450988,
+    "x": 0.8604651167304582,
+    "y": 0.04405940572371714,
+    "w": 0.02906976666366845
+   },
+   {
+    "t": "MARKETING",
+    "h": 0.01965601892754587,
+    "x": 0.8982558145537329,
+    "y": 0.027027027411739013,
+    "w": 0.07122092888369203
+   },
+   {
+    "t": "深水埗",
+    "h": 0.01965601892754576,
+    "x": 0.8197674419122367,
+    "y": 0.6216216222315588,
+    "w": 0.017441859998201137
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of local objects to create QR codes, effectively engaging tourists with the neighborhood's unique character."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "EVERY BIT LOCAL",
+   "why_it_won": "Innovative use of local objects to create functional art, making a complex neighborhood accessible and engaging for tourists."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative use of everyday objects to create QR codes, making navigation fun and engaging for tourists."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative QR codes from local objects guided tourists cleverly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "EVERY BIT LOCAL",
+   "why_it_won": "Turned QR codes into street art that guides tourists through local culture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative QR codes from local objects guide tourists through Sham Shui Po."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of local elements to engage travelers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "EVERY BIT LOCAL",
+   "why_it_won": "Creative representation of local culture through design."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of everyday objects to represent a neighborhood."
+  }
+ }
+}

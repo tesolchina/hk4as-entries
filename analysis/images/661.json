@@ -1,0 +1,141 @@
+{
+ "id": "661",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Siber Hegner",
+ "title": "Monologue",
+ "md5": "e85cc2e4195eed5b53ea01a9cdb76cb3",
+ "px": 564,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/095.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:36:12",
+ "A": {
+  "px_w": 564,
+  "px_h": 2250,
+  "aspect": 0.251,
+  "white_share": 0.501,
+  "dark_share": 0.067,
+  "saturation": 0.188,
+  "edge_density": 0.139,
+  "text_area": 0.416,
+  "h_seams": 18,
+  "v_seams": 4,
+  "dominant": "#C4B4AE"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 21,
+  "ocr_zh": 2,
+  "ocr_latin": 18,
+  "zh_share": 0.1,
+  "headline_h": 0.0385,
+  "median_h": 0.0284,
+  "type_ratio": 1.36,
+  "text_coverage": 0.012,
+  "ocr_text": "花州1 C Bade in Switzeriand",
+  "blocks": [
+   {
+    "t": "花州1",
+    "h": 0.03850183783637151,
+    "x": 0.6144923852964549,
+    "y": 0.9091222497659882,
+    "w": 0.15706859074585822
+   },
+   {
+    "t": "C Bade in Switzeriand",
+    "h": 0.01827892218695748,
+    "x": 0.5637040153666114,
+    "y": 0.1401917269002354,
+    "w": 0.31054300619355335
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The series of images creates a narrative, likely for a product or service, using diverse visual metaphors."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "壯士斷臂",
+   "why_it_won": "The ad uses a series of seemingly unrelated images to create a narrative, culminating in a product shot."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The board uses a series of seemingly unrelated images to create a narrative of travel, identity, and perception, culminating in a product placement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Visual puns critique conformity with stark, ironic imagery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "生活自何味 道祖立有何能度",
+   "why_it_won": "Visual puns critique consumerism with layered irony and cultural symbols."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns critique consumerism with stark irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative visual storytelling with cultural commentary."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Made in Switzerland",
+   "why_it_won": "Creative use of imagery to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Explores themes of perception and reality."
+  }
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "id": "1415",
+ "year": 2003,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "Guangdong Mobile ",
+ "title": "Set it Up",
+ "md5": "c082c2971aca3ab9a86ac471b48ce61c",
+ "px": 2364,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/085.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:30:20",
+ "A": {
+  "px_w": 2364,
+  "px_h": 1662,
+  "aspect": 1.422,
+  "white_share": 0.184,
+  "dark_share": 0.165,
+  "saturation": 0.248,
+  "edge_density": 0.133,
+  "text_area": 0.478,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#7D7A82"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 59,
+  "ocr_zh": 41,
+  "ocr_latin": 11,
+  "zh_share": 0.788,
+  "headline_h": 0.0767,
+  "median_h": 0.058,
+  "type_ratio": 1.32,
+  "text_coverage": 0.12,
+  "ocr_text": "MMS手机有多好玩？ 当然是拍照！还不按键？ 传送失败 请先设定 GPRS模式 避免出现如此尴尬场面。 ［+即按设定GPRS模式］",
+  "blocks": [
+   {
+    "t": "当然是拍照！还不按键？",
+    "h": 0.07667750600729895,
+    "x": 0.31686046515607036,
+    "y": 0.8158844776040151,
+    "w": 0.40552325821568314
+   },
+   {
+    "t": "MMS手机有多好玩？",
+    "h": 0.06618531889290014,
+    "x": 0.31976744292635656,
+    "y": 0.8904933814229308,
+    "w": 0.37499999999999994
+   },
+   {
+    "t": "避免出现如此尴尬场面。",
+    "h": 0.06404958878757006,
+    "x": 0.28779070117728944,
+    "y": 0.10950413124041058,
+    "w": 0.4709302253529505
+   },
+   {
+    "t": "［+即按设定GPRS模式］",
+    "h": 0.0579556626963702,
+    "x": 0.3706395364412046,
+    "y": 0.04132231505966377,
+    "w": 0.2892441854460792
+   },
+   {
+    "t": "请先设定",
+    "h": 0.04828006179754485,
+    "x": 0.279075941210239,
+    "y": 0.30130375617276306,
+    "w": 0.12101478383020703
+   },
+   {
+    "t": "传送失败",
+    "h": 0.04824639514321738,
+    "x": 0.28324268661522306,
+    "y": 0.4906697019226508,
+    "w": 0.11684795967011685
+   },
+   {
+    "t": "GPRS模式",
+    "h": 0.039308412554175165,
+    "x": 0.283430229928868,
+    "y": 0.2603305775893269,
+    "w": 0.14680233098528717
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "This ad uses a relatable scenario of failed MMS to highlight the importance of GPRS settings, creating an ironic and memorable message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "MMS手机有多好玩? 当然是拍照!还不按键?",
+   "why_it_won": "Effectively uses a narrative sequence to highlight a common user problem and offer a clear solution."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a sequence of images to show the progression from a happy moment to a frustrating one, effectively highlighting the problem and solution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorously exposes tech frustration, driving GPRS setup action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "MMS手机有多好玩？当然是拍照！还不按键？",
+   "why_it_won": "Humorously exposes tech frustration; visual storytelling drives action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorously highlights tech frustration with relatable visuals."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "GPRS设置说明",
+   "why_it_won": "Effective communication of technical information."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on technology frustrations."
+  }
+ }
+}

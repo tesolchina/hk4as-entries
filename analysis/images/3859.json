@@ -1,0 +1,211 @@
+{
+ "id": "3859",
+ "year": 2021,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "Isobar Hong Kong",
+ "advertiser": "Zung Fu Company Limited",
+ "title": "Electrified: Mercedes-Benz EQA Car Show",
+ "md5": "78f5b32aab314515331a3f1088cfa5d3",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/H-75-0455_1__Kam_Fan_EQA%20copy.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:43:27",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2000,
+  "aspect": 1.7,
+  "white_share": 0.01,
+  "dark_share": 0.418,
+  "saturation": 0.526,
+  "edge_density": 0.102,
+  "text_area": 0.327,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#373D5B"
+ },
+ "B": {
+  "ocr_blocks": 23,
+  "ocr_chars": 664,
+  "ocr_zh": 3,
+  "ocr_latin": 635,
+  "zh_share": 0.005,
+  "headline_h": 0.0438,
+  "median_h": 0.0236,
+  "type_ratio": 1.86,
+  "text_coverage": 0.09,
+  "ocr_text": "仁 Zung Fu 仁享 EQA Jukebox MAKING ELECTRIC VEHICLES ELECTRIFYING AGAIN. BACKGROUND EVs are boring. Barren designs. Frunks. But the all-new EQA changes it all with progressive luxury： IDEA To launch EQA we made electricity cool by playing music with lightning！ Using Al and Electrical Resonant Coils, we took today's hottest songs and electrified them by playing them with bolts of electricity. QR codes and Whatsapp chatbots let fans play their favorite electrified tunes, allowing us to collect mobile leads organically. RESUITS 600+ mobile leads in 3 days 100,000+ impressions AI Song Splitter Scans songs to extract 5 streams of instrumentals and vocals Electrical Resonant Coils Electric arcs vibrate surrounding air molecules creating atmospheric changes that sound like music EQR",
+  "blocks": [
+   {
+    "t": "EQR",
+    "h": 0.04377036285400382,
+    "x": 0.8716168219872147,
+    "y": 0.4759143280732381,
+    "w": 0.047634613934685266
+   },
+   {
+    "t": "EQA Jukebox",
+    "h": 0.0315584316253662,
+    "x": 0.226622137483643,
+    "y": 0.8519371123148528,
+    "w": 0.1004775821461397
+   },
+   {
+    "t": "QR codes and Whatsapp chatbots let fans play their favorite electrified tunes, allowing us to collect",
+    "h": 0.0312654056549071,
+    "x": 0.05370508920612762,
+    "y": 0.534765520401675,
+    "w": 0.4463501694623162
+   },
+   {
+    "t": "Electric arcs vibrate surrounding air",
+    "h": 0.02570541763305656,
+    "x": 0.3181856670421288,
+    "y": 0.27857404621228266,
+    "w": 0.16157853070427386
+   },
+   {
+    "t": "Scans songs to extract 5 streams of",
+    "h": 0.025701770782470712,
+    "x": 0.07548463774174312,
+    "y": 0.2781427921566496,
+    "w": 0.16300213982077205
+   },
+   {
+    "t": "600+ mobile leads in 3 days",
+    "h": 0.025014491081237766,
+    "x": 0.210622205303906,
+    "y": 0.4341464718444342,
+    "w": 0.1310771358714384
+   },
+   {
+    "t": "mobile leads organically.",
+    "h": 0.025000000000000022,
+    "x": 0.2194767443279715,
+    "y": 0.5110000001729712,
+    "w": 0.11191860423368563
+   },
+   {
+    "t": "To launch EQA we made electricity cool by playing music with lightning！",
+    "h": 0.02469135856628424,
+    "x": 0.11627906259140469,
+    "y": 0.6419753083778164,
+    "w": 0.31976745605468754
+   },
+   {
+    "t": "EVs are boring. Barren designs. Frunks. But the all-new EQA changes it all with progressive luxury：",
+    "h": 0.024691358566284127,
+    "x": 0.056686041435262284,
+    "y": 0.7209876540546483,
+    "w": 0.43895349839154413
+   },
+   {
+    "t": "Using Al and Electrical Resonant Coils, we took today's hottest songs and electrified them by",
+    "h": 0.024691358566284127,
+    "x": 0.06831395676411696,
+    "y": 0.6024691355367118,
+    "w": 0.4156976677389706
+   },
+   {
+    "t": "molecules creating atmospheric changes",
+    "h": 0.024691358566284127,
+    "x": 0.3066860475063767,
+    "y": 0.2518518516062507,
+    "w": 0.1845930211684283
+   },
+   {
+    "t": "Zung Fu 仁享",
+    "h": 0.02355150222778324,
+    "x": 0.059492695641967006,
+    "y": 0.9236830412237759,
+    "w": 0.07291828379911534
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of electricity and music to generate leads and impressions for an EV launch."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "EQA Jukebox",
+   "why_it_won": "Visually striking concept of electrifying music with lightning for an electric car launch."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The board effectively communicates an innovative and engaging campaign concept for an electric vehicle, highlighting strong results."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Fused tech, music, and EVs into viral experiential campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "EQA Jukebox",
+   "why_it_won": "Turned EV launch into sensory spectacle with lightning music tech."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turned EVs into musical experience with lightning visuals and AI."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative concept that combines music and electric vehicles."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "EQA Jukebox: Making Electric Vehicles Electrifying Again",
+   "why_it_won": "Innovative concept combining music and electric vehicle appeal."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative approach to showcasing electric vehicles."
+  }
+ }
+}

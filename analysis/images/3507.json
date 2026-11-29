@@ -1,0 +1,211 @@
+{
+ "id": "3507",
+ "year": 2016,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "Takeda Pharmaceuticals (Hong Kong) Ltd.",
+ "title": "Snooze Catcher",
+ "md5": "1b2b2f34c4ed9f335a8af6830ac941c1",
+ "px": 3508,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2016/B-53-0204_1__AlinaminSnoozeCatcherKamFan2016EntryBoard.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:30:44",
+ "A": {
+  "px_w": 3508,
+  "px_h": 2480,
+  "aspect": 1.415,
+  "white_share": 0.02,
+  "dark_share": 0.408,
+  "saturation": 0.195,
+  "edge_density": 0.055,
+  "text_area": 0.196,
+  "h_seams": 6,
+  "v_seams": 19,
+  "dominant": "#454D52"
+ },
+ "B": {
+  "ocr_blocks": 21,
+  "ocr_chars": 620,
+  "ocr_zh": 0,
+  "ocr_latin": 576,
+  "zh_share": 0.0,
+  "headline_h": 0.0955,
+  "median_h": 0.0165,
+  "type_ratio": 5.78,
+  "text_coverage": 0.127,
+  "ocr_text": "544 82 「 Alinamin® Shooze Catcher BACKGROUND Hong Kongers love movies. However, as some of the most hard-working people in the world, it’s hardly surprising to find some of them dozing off during movies. Clearly not the best way to relax, but it became a great opportunity for Alinamin fatigue relief. IDEA Introducing Snooze Catcher. HD face-detecting cameras were installed in cinemas to catch movie snoozers in action. After the movie was over, these Snoozers would be surprised by images of themselves on the digital billboards outside, recommending a dose of Alinamin. The movie ticket stubs also doubled as 10% discount coupons to incentivize purchase. RESULTS 56.5% increase in sales 76% increase in brand popularity 00:00:12:12",
+  "blocks": [
+   {
+    "t": "Catcher",
+    "h": 0.0955217730614446,
+    "x": 0.10440675937035344,
+    "y": 0.6801651917845306,
+    "w": 0.29118648168026656
+   },
+   {
+    "t": "Shooze",
+    "h": 0.08969061759210406,
+    "x": 0.10689340308805773,
+    "y": 0.779559961387143,
+    "w": 0.2875745157831207
+   },
+   {
+    "t": "00:00:12:12",
+    "h": 0.06641774946643464,
+    "x": 0.5610832925396163,
+    "y": 0.03845725608360595,
+    "w": 0.142009008705548
+   },
+   {
+    "t": "「",
+    "h": 0.0533880910565776,
+    "x": 0.5843023261722917,
+    "y": 0.905544147712642,
+    "w": 0.030523254498924346
+   },
+   {
+    "t": "544 82",
+    "h": 0.04945155574429416,
+    "x": 0.6771203803785447,
+    "y": 0.9449203155551279,
+    "w": 0.10456567153147711
+   },
+   {
+    "t": "Alinamin®",
+    "h": 0.032259842657273774,
+    "x": 0.19611431182494618,
+    "y": 0.8781205923179443,
+    "w": 0.10341091003765948
+   },
+   {
+    "t": "opportunity for Alinamin fatigue relief.",
+    "h": 0.020707467294508453,
+    "x": 0.1568732917375047,
+    "y": 0.5194421192300018,
+    "w": 0.18623762663577004
+   },
+   {
+    "t": "Alinamin. The movie ticket stubs also doubled as 10% discount coupons",
+    "h": 0.016600980297211687,
+    "x": 0.07558140166238232,
+    "y": 0.34274193577818624,
+    "w": 0.3473837144562429
+   },
+   {
+    "t": "56.5% increase in sales",
+    "h": 0.016572000903467998,
+    "x": 0.1860465120577096,
+    "y": 0.11895161306254032,
+    "w": 0.11482558038378793
+   },
+   {
+    "t": "people in the world, it’s hardly surprising to find some of them dozing off",
+    "h": 0.016546333220697318,
+    "x": 0.07412790956458433,
+    "y": 0.5770020536029046,
+    "w": 0.35174417876327324
+   },
+   {
+    "t": "Introducing Snooze Catcher. HD face-detecting cameras were installed in",
+    "h": 0.01653225806451608,
+    "x": 0.07412789888879921,
+    "y": 0.4495967743445931,
+    "w": 0.3502907138593928
+   },
+   {
+    "t": "during movies. Clearly not the best way to relax, but it became a great",
+    "h": 0.016427104703841677,
+    "x": 0.08284883347955492,
+    "y": 0.5482546201373991,
+    "w": 0.33575582123672676
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of technology to engage consumers and promote a product relevant to their real-life behavior."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Snooze Catcher",
+   "why_it_won": "Innovative use of technology to engage audience and promote product in a relevant context."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of technology to engage audience and promote product, turning a common problem into a marketing opportunity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Tech-meets-humor: catches snoozers to sell fatigue relief."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Snooze Catcher",
+   "why_it_won": "Tech-meets-humor: face-detecting snoozers shamed into buying meds."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever tech twist turns snoozing into ad engagement, boosting sales and brand buzz."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative approach to engage moviegoers and boost sales."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Snooze Catcher",
+   "why_it_won": "Innovative approach to engage moviegoers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative approach to engage moviegoers and increase sales."
+  }
+ }
+}

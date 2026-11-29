@@ -1,0 +1,134 @@
+{
+ "id": "648",
+ "year": 1996,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Pearl & Dean ",
+ "title": "Seafood",
+ "md5": "ac1dbcc11cbdc41db9b859446b6dafb3",
+ "px": 927,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/078.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:35:17",
+ "A": {
+  "px_w": 927,
+  "px_h": 1301,
+  "aspect": 0.713,
+  "white_share": 0.152,
+  "dark_share": 0.113,
+  "saturation": 0.426,
+  "edge_density": 0.046,
+  "text_area": 0.175,
+  "h_seams": 14,
+  "v_seams": 9,
+  "dominant": "#68685C"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 12,
+  "ocr_zh": 10,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.032,
+  "median_h": 0.032,
+  "type_ratio": 1.0,
+  "text_coverage": 0.022,
+  "ocr_text": "如此海產，豈容天天生產！",
+  "blocks": [
+   {
+    "t": "如此海產，豈容天天生產！",
+    "h": 0.03204651165008554,
+    "x": 0.16700612550231184,
+    "y": 0.028999999962263545,
+    "w": 0.6843176971478347
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a plastic bag shaped like a fish to highlight marine pollution, creating a strong, ironic visual message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "紅膠魚",
+   "why_it_won": "Clever visual pun of a plastic bag as a fish, highlighting pollution with a stark, urgent message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a plastic bag as a fish powerfully conveys the message of plastic pollution in oceans."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Plastic bag as fish critiques pollution with sharp visual irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "紅膠魚",
+   "why_it_won": "Visual pun on plastic fish critiques pollution with bold irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Plastic fish critiques pollution with stark visual irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "如此海產，盡容天天生產！",
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of materials to convey a message."
+  }
+ }
+}

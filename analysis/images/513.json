@@ -1,0 +1,162 @@
+{
+ "id": "513",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Stelux Group ",
+ "title": "Boyfriend/Girlfriend/Brother & Sister",
+ "md5": "5ad45736ce4b2e3bde598ecfd8fb3500",
+ "px": 1692,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/061.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:24:15",
+ "A": {
+  "px_w": 1692,
+  "px_h": 3150,
+  "aspect": 0.537,
+  "white_share": 0.395,
+  "dark_share": 0.212,
+  "saturation": 0.169,
+  "edge_density": 0.091,
+  "text_area": 0.343,
+  "h_seams": 5,
+  "v_seams": 1,
+  "dominant": "#979598"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 41,
+  "ocr_zh": 8,
+  "ocr_latin": 32,
+  "zh_share": 0.2,
+  "headline_h": 0.0766,
+  "median_h": 0.0117,
+  "type_ratio": 6.53,
+  "text_coverage": 0.011,
+  "ocr_text": "Boyfriend Girlfriend Brother & Sister 以優委戰 以後雲蛋",
+  "blocks": [
+   {
+    "t": "以優委戰",
+    "h": 0.07664466979011653,
+    "x": 0.8707378107488588,
+    "y": 0.23666812147653593,
+    "w": 0.056287440847843206
+   },
+   {
+    "t": "以後雲蛋",
+    "h": 0.06094791957310264,
+    "x": 0.9157524188142455,
+    "y": 0.24935435588816535,
+    "w": 0.05019721353589501
+   },
+   {
+    "t": "Girlfriend",
+    "h": 0.011746031746031838,
+    "x": 0.018918920338861844,
+    "y": 0.6511111112867725,
+    "w": 0.07837837525856975
+   },
+   {
+    "t": "Boyfriend",
+    "h": 0.01162790692041793,
+    "x": 0.016216217640985405,
+    "y": 0.9840116279566731,
+    "w": 0.07837837525856974
+   },
+   {
+    "t": "Brother & Sister",
+    "h": 0.01162790692041793,
+    "x": 0.02162162410463863,
+    "y": 0.31831395371033366,
+    "w": 0.12432432061955156
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures intimate, relatable moments of everyday life, evoking a sense of personal connection and nostalgia."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The series of photographs effectively tells a story through evocative imagery, creating a strong emotional connection."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The board effectively uses a narrative structure to tell a story through a series of candid, documentary-style photographs."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional narrative through intimate, layered portraiture across relationships."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Emotional narrative through layered, cinematic stills with cultural texture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Intimate human moments captured with quiet emotional depth across relationships."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of relationships in urban life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Moments of Connection in Everyday Life",
+   "why_it_won": "Captures relatable emotions and interactions."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of relationships through visual storytelling."
+  }
+ }
+}

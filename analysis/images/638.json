@@ -1,0 +1,134 @@
+{
+ "id": "638",
+ "year": 1996,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Foote Cone & Belding ",
+ "advertiser": "Pearl & Dean ",
+ "title": "Fishless",
+ "md5": "58e2563287df49068b5321dac5db607b",
+ "px": 1044,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/069.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:34:39",
+ "A": {
+  "px_w": 1044,
+  "px_h": 1511,
+  "aspect": 0.691,
+  "white_share": 0.281,
+  "dark_share": 0.024,
+  "saturation": 0.378,
+  "edge_density": 0.119,
+  "text_area": 0.395,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#C2A4A6"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 1,
+  "ocr_zh": 1,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0959,
+  "median_h": 0.0959,
+  "type_ratio": 1.0,
+  "text_coverage": 0.01,
+  "ocr_text": "魚",
+  "blocks": [
+   {
+    "t": "魚",
+    "h": 0.09593022918701177,
+    "x": 0.10924369644612672,
+    "y": 0.2398255833806947,
+    "w": 0.10924369933463729
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Traditional illustration and wordplay effectively convey a message about environmental protection."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "停止污染海港, 為保年年有魚!",
+   "why_it_won": "Clever use of traditional imagery and wordplay to convey an environmental message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Vibrant colors and traditional style create a warm, inviting image with cultural significance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun merges tradition with environmental plea."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "停止污染海港，為保年年有魚！",
+   "why_it_won": "Clever visual pun merges tradition with environmental urgency, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on 'yearly fish' to demand clean seas."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of color and form to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Protect Our Waters for Future Generations!",
+   "why_it_won": "Unique cultural representation with a strong environmental message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique blend of traditional and modern artistic elements."
+  }
+ }
+}

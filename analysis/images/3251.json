@@ -1,0 +1,211 @@
+{
+ "id": "3251",
+ "year": 1999,
+ "group": "Special categories",
+ "medal": "Grand Kam Fan / Kam Fan",
+ "agency": "Saatchi & Saatchi",
+ "advertiser": "Vitasoy",
+ "title": "Wai Pak",
+ "md5": "66ecc3113d3d1dc26e32bf9118ca76b5",
+ "px": 1201,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/001.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:52:11",
+ "A": {
+  "px_w": 1201,
+  "px_h": 1563,
+  "aspect": 0.768,
+  "white_share": 0.506,
+  "dark_share": 0.103,
+  "saturation": 0.136,
+  "edge_density": 0.063,
+  "text_area": 0.216,
+  "h_seams": 8,
+  "v_seams": 6,
+  "dominant": "#C3BBB1"
+ },
+ "B": {
+  "ocr_blocks": 17,
+  "ocr_chars": 144,
+  "ocr_zh": 108,
+  "ocr_latin": 7,
+  "zh_share": 0.939,
+  "headline_h": 0.0233,
+  "median_h": 0.015,
+  "type_ratio": 1.55,
+  "text_coverage": 0.04,
+  "ocr_text": "1. 維伯 VO：知唔知呀， 香港有中國六百萬人呀， 你明唔明， 了.中國人呀，識唔識呀。 大中國呀，唔係大英，唔係大日本， 你要分清呀， 5.你搗亂我哋中國 你衰到不得了。 你自己話呢？ 2. 歷史就係咁樣㗎！ 我們是中國人呀， 你明不明呀。 城市論 4.你唔識就唔識講呀， 知唔知。 喜歡你是你 6. Super：喜歡你是你",
+  "blocks": [
+   {
+    "t": "城市論",
+    "h": 0.023255813598632713,
+    "x": 0.7788279784810358,
+    "y": 0.5668604654875053,
+    "w": 0.05482041339079535
+   },
+   {
+    "t": "喜歡你是你",
+    "h": 0.020499999999999963,
+    "x": 0.6710775058801856,
+    "y": 0.2309999998895389,
+    "w": 0.16446124513943983
+   },
+   {
+    "t": "1. 維伯 VO：知唔知呀，",
+    "h": 0.019280757904052814,
+    "x": 0.08840176958607586,
+    "y": 0.6915070304921667,
+    "w": 0.1860172947247823
+   },
+   {
+    "t": "5.你搗亂我哋中國",
+    "h": 0.019195381164550884,
+    "x": 0.0884135975980533,
+    "y": 0.06638041376129178,
+    "w": 0.1464502414067586
+   },
+   {
+    "t": "了.中國人呀，識唔識呀。",
+    "h": 0.018771838188171408,
+    "x": 0.08667275311106885,
+    "y": 0.3776413845405433,
+    "w": 0.19900643825531006
+   },
+   {
+    "t": "6. Super：喜歡你是你",
+    "h": 0.017440086364746143,
+    "x": 0.5574180746762863,
+    "y": 0.06763350659271827,
+    "w": 0.18194840351740527
+   },
+   {
+    "t": "2. 歷史就係咁樣㗎！",
+    "h": 0.016186046123504605,
+    "x": 0.5538752374514612,
+    "y": 0.6933139536199853,
+    "w": 0.16446124513943983
+   },
+   {
+    "t": "你明不明呀。",
+    "h": 0.015071856498718339,
+    "x": 0.5821679749872746,
+    "y": 0.6538012810696763,
+    "w": 0.104095051685969
+   },
+   {
+    "t": "你要分清呀，",
+    "h": 0.015046081542968825,
+    "x": 0.11147039091383577,
+    "y": 0.33986068017702764,
+    "w": 0.10220099488894145
+   },
+   {
+    "t": "你自己話呢？",
+    "h": 0.014884651660919124,
+    "x": 0.1152692949085956,
+    "y": 0.028894883855962283,
+    "w": 0.1002742648124695
+   },
+   {
+    "t": "4.你唔識就唔識講呀，",
+    "h": 0.014686046600341784,
+    "x": 0.5538752338451226,
+    "y": 0.38081395360791626,
+    "w": 0.17958412567774462
+   },
+   {
+    "t": "我們是中國人呀，",
+    "h": 0.014581395149230847,
+    "x": 0.5822306246626953,
+    "y": 0.6744186049437413,
+    "w": 0.1361058553059895
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures raw, authentic street interviews, reflecting public sentiment with direct, impactful visuals and text."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "喜歡你是你",
+   "why_it_won": "Cleverly uses real-world events and public sentiment to create a powerful, ironic message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The images and text directly convey a strong, urgent message about Chinese identity and patriotism, leaving no room for misinterpretation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns + cultural irony resonate deeply with local identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "喜歡你是你",
+   "why_it_won": "Visual puns + irony critique identity politics with cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful social commentary through raw, direct imagery and irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures social commentary through candid moments."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "香港的聲音與歷史",
+   "why_it_won": "Captures cultural dialogue and social commentary."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures cultural commentary through humor and observation."
+  }
+ }
+}

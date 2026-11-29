@@ -1,0 +1,134 @@
+{
+ "id": "456",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Best",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Duracell ",
+ "title": "Three Gods",
+ "md5": "939ff327ef20ce763cd888f8404fe3a2",
+ "px": 1638,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/002.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:18:48",
+ "A": {
+  "px_w": 1638,
+  "px_h": 1224,
+  "aspect": 1.338,
+  "white_share": 0.053,
+  "dark_share": 0.086,
+  "saturation": 0.616,
+  "edge_density": 0.052,
+  "text_area": 0.171,
+  "h_seams": 10,
+  "v_seams": 22,
+  "dominant": "#9D3F42"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 9,
+  "ocr_zh": 0,
+  "ocr_latin": 8,
+  "zh_share": 0.0,
+  "headline_h": 0.3054,
+  "median_h": 0.3054,
+  "type_ratio": 1.0,
+  "text_coverage": 0.011,
+  "ocr_text": "DURACELL®",
+  "blocks": [
+   {
+    "t": "DURACELL®",
+    "h": 0.3054474775730526,
+    "x": 0.7819767329233096,
+    "y": 0.272373538750763,
+    "w": 0.034883747100829976
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly links traditional Chinese deities of prosperity with Duracell's power, implying long-lasting good fortune."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "福祿壽有齊金霸王有禮",
+   "why_it_won": "Cleverly uses traditional Chinese deities to represent the power and longevity of the battery, creating a cultural visual pun."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly juxtaposes traditional Chinese deities with a modern battery, implying Duracell brings prosperity and good fortune."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cultural icons + battery = enduring power, clever visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "福祿壽有齊 金霸王有禮",
+   "why_it_won": "Clever visual pun: battery as deity gift, culturally resonant irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: battery as 'king of power' with Chinese deities."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever juxtaposition of tradition and modernity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Powering Tradition with Duracell",
+   "why_it_won": "Clever juxtaposition of cultural icons and modern technology."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Juxtaposition of tradition and modernity creates a humorous effect."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "3300",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "\"International Advertising\" Magazine",
+ "advertiser": "\"International Advertising\" Magazine",
+ "title": "Age",
+ "md5": "dbfc081e665f189b935fdd1a3f8bdae9",
+ "px": 1261,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/033.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:54:41",
+ "A": {
+  "px_w": 1261,
+  "px_h": 425,
+  "aspect": 2.967,
+  "white_share": 0.155,
+  "dark_share": 0.123,
+  "saturation": 0.555,
+  "edge_density": 0.081,
+  "text_area": 0.374,
+  "h_seams": 7,
+  "v_seams": 0,
+  "dominant": "#C0AA51"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a cigarette as a ruler to measure life lost, creating a powerful visual pun for anti-smoking."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a cigarette as a thermometer to visually represent the aging effects of smoking, creating a strong anti-smoking message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a cigarette as a thermometer effectively communicates the health risks of smoking."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cigarette as ruler: time lost with every puff, stark and unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual metaphor: cigarette as ruler measuring life lost, stark and unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cigarette as ruler measures life’s fleeting time, stark warning."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a strong anti-smoking message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Cost of Smoking",
+   "why_it_won": "Clever use of imagery to convey a serious message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Challenges perceptions of smoking through visual irony."
+  }
+ }
+}

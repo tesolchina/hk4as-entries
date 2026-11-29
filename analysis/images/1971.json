@@ -1,0 +1,120 @@
+{
+ "id": "1971",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DRAFTFCB",
+ "advertiser": "Chinese Medicines (HK) Co Ltd",
+ "title": "Old Inside (Front Body)",
+ "md5": "90bff99b23f290885fd201a16443534f",
+ "px": 1277,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/016.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:59:14",
+ "A": {
+  "px_w": 1277,
+  "px_h": 1926,
+  "aspect": 0.663,
+  "white_share": 0.238,
+  "dark_share": 0.422,
+  "saturation": 0.407,
+  "edge_density": 0.183,
+  "text_area": 0.516,
+  "h_seams": 9,
+  "v_seams": 2,
+  "dominant": "#826260"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the vascular system to form a face, illustrating the product's benefit for blood vessels."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "DM box design",
+   "why_it_won": "Showcases a well-designed, interactive direct mail piece, highlighting both the packaging and the engaging puzzle within."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Striking vascular metaphor for youth, visually arresting and conceptually clear."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "保持血管年青",
+   "why_it_won": "Striking vascular metaphor visually embodies youth and health."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Striking vascular metaphor for youth, blending anatomy and art with bold contrast."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative representation of human anatomy and health awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Preserve Your Vascular Health",
+   "why_it_won": "Innovative visual representation of health awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique representation of human anatomy and emotion."
+  }
+ }
+}

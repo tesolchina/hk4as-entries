@@ -1,0 +1,176 @@
+{
+ "id": "539",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "The Swank Shop ",
+ "title": "Italian Dressing",
+ "md5": "5b6902922413bfd837d0f5c272dfe86c",
+ "px": 1079,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/085b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:26:32",
+ "A": {
+  "px_w": 1079,
+  "px_h": 1439,
+  "aspect": 0.75,
+  "white_share": 0.883,
+  "dark_share": 0.013,
+  "saturation": 0.069,
+  "edge_density": 0.016,
+  "text_area": 0.06,
+  "h_seams": 43,
+  "v_seams": 31,
+  "dominant": "#F1E8E4"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 32,
+  "ocr_zh": 0,
+  "ocr_latin": 32,
+  "zh_share": 0.0,
+  "headline_h": 0.0241,
+  "median_h": 0.0135,
+  "type_ratio": 1.78,
+  "text_coverage": 0.01,
+  "ocr_text": "FINE Italian Dresding THE SW SHOP yiva",
+  "blocks": [
+   {
+    "t": "Dresding",
+    "h": 0.02406781196594243,
+    "x": 0.412453010065174,
+    "y": 0.4862358925154917,
+    "w": 0.1695179748535156
+   },
+   {
+    "t": "Italian",
+    "h": 0.022329841613769386,
+    "x": 0.42224571651517606,
+    "y": 0.5135443815388845,
+    "w": 0.1458186442057292
+   },
+   {
+    "t": "SHOP",
+    "h": 0.016058139324188203,
+    "x": 0.4728682167747005,
+    "y": 0.39244186072033427,
+    "w": 0.04457364400227859
+   },
+   {
+    "t": "THE",
+    "h": 0.013499999999999956,
+    "x": 0.47674418627389364,
+    "y": 0.41549999983253294,
+    "w": 0.034883720397949236
+   },
+   {
+    "t": "FINE",
+    "h": 0.013431081771850484,
+    "x": 0.4611755526361521,
+    "y": 0.5565112034331194,
+    "w": 0.06214501953125001
+   },
+   {
+    "t": "SW",
+    "h": 0.013151162624359114,
+    "x": 0.4651162791691007,
+    "y": 0.4040000001392099,
+    "w": 0.027131782531738258
+   },
+   {
+    "t": "yiva",
+    "h": 0.010499999999999954,
+    "x": 0.44767441869303387,
+    "y": 0.09000000008576858,
+    "w": 0.04651162719726565
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean, minimalist product shot effectively highlights the premium nature of the Italian dressing."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Viva Italia",
+   "why_it_won": "Clean, minimalist aesthetic elevates a simple product, suggesting premium quality and Italian heritage."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean, minimalist product shot with warm tones evokes quality and tradition. Simple text reinforces the Italian theme."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist elegance elevates everyday product to luxury."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "Viva Italia",
+   "why_it_won": "Minimalist elegance elevates a simple product into luxury."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist elegance highlights product purity and quality."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant presentation of a product that evokes quality."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Fine Italian Dressing",
+   "why_it_won": "Elegant presentation enhances product appeal."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design highlights the product beautifully."
+  }
+ }
+}

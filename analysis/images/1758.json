@@ -1,0 +1,141 @@
+{
+ "id": "1758",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Nike ",
+ "title": "Product as hero",
+ "md5": "f067e587daf5a0e826d918274d859410",
+ "px": 585,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/408.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:55:29",
+ "A": {
+  "px_w": 585,
+  "px_h": 409,
+  "aspect": 1.43,
+  "white_share": 0.008,
+  "dark_share": 0.0,
+  "saturation": 0.151,
+  "edge_density": 0.029,
+  "text_area": 0.068,
+  "h_seams": 8,
+  "v_seams": 26,
+  "dominant": "#9D958A"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 7,
+  "ocr_zh": 0,
+  "ocr_latin": 7,
+  "zh_share": 0.0,
+  "headline_h": 0.0251,
+  "median_h": 0.024,
+  "type_ratio": 1.05,
+  "text_coverage": 0.002,
+  "ocr_text": "TOP CORN",
+  "blocks": [
+   {
+    "t": "TOP",
+    "h": 0.025124991912186978,
+    "x": 0.9011627908807596,
+    "y": 0.6694386697842212,
+    "w": 0.03488372039794918
+   },
+   {
+    "t": "CORN",
+    "h": 0.022958250687016513,
+    "x": 0.9011627914446583,
+    "y": 0.6465696466613322,
+    "w": 0.04796511459350583
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of AR to engage consumers and showcase product in a dynamic, interactive way."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "TOP CORNER IS NEXT LEVEL",
+   "why_it_won": "Innovative use of AR to showcase product in real-world settings, engaging consumers directly with the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of AR to engage consumers and showcase products in a dynamic, interactive way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Smart visual pun links gaming to sneaker tech, driving engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Smart visual pun merges gaming and sneakers, driving engagement through interactivity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends tech and sport; clever visual pun on gaming level up"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of augmented reality in advertising."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Top Corner is Next Level",
+   "why_it_won": "Innovative use of augmented reality in advertising."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of augmented reality in advertising."
+  }
+ }
+}

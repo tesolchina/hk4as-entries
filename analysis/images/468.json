@@ -1,0 +1,141 @@
+{
+ "id": "468",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Duracell ",
+ "title": "Three Gods",
+ "md5": "b979c504571e5a09fb6129be07ae9bd4",
+ "px": 1650,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/013a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:20:02",
+ "A": {
+  "px_w": 1650,
+  "px_h": 1224,
+  "aspect": 1.348,
+  "white_share": 0.058,
+  "dark_share": 0.116,
+  "saturation": 0.703,
+  "edge_density": 0.057,
+  "text_area": 0.191,
+  "h_seams": 10,
+  "v_seams": 20,
+  "dominant": "#9A2F38"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 19,
+  "ocr_zh": 10,
+  "ocr_latin": 8,
+  "zh_share": 0.556,
+  "headline_h": 0.3042,
+  "median_h": 0.1619,
+  "type_ratio": 1.88,
+  "text_coverage": 0.014,
+  "ocr_text": "DURACELL® 福祿壽有齊 金霸王有禮",
+  "blocks": [
+   {
+    "t": "DURACELL®",
+    "h": 0.3041663362652144,
+    "x": 0.7737781413373878,
+    "y": 0.27350465345127994,
+    "w": 0.03597268295288081
+   },
+   {
+    "t": "福祿壽有齊 金霸王有禮",
+    "h": 0.01956947151862709,
+    "x": 0.40552325363031433,
+    "y": 0.12328767129734475,
+    "w": 0.15843023681640628
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly associates Duracell with traditional Chinese deities of good fortune, implying power and prosperity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "福祿壽有齊金霸王有禮",
+   "why_it_won": "Cleverly integrates cultural symbols with product, implying power and prosperity through a visual pun."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses traditional Chinese deities of fortune, prosperity, and longevity alongside a Duracell battery, implying the battery brings similar long-lasting benefits."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: battery as deity, blending tradition and modernity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "福祿壽有齊 金霸王有禮",
+   "why_it_won": "Clever visual pun: battery as deity gift, culturally resonant irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Battery as 'King of Gold'—clever cultural pun with gods."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever juxtaposition of tradition and modernity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Powering Tradition with Duracell",
+   "why_it_won": "Clever juxtaposition of cultural icons and modern technology."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous juxtaposition of traditional figures and modern technology."
+  }
+ }
+}

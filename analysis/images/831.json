@@ -1,0 +1,155 @@
+{
+ "id": "831",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Helping Hands",
+ "title": "Bed",
+ "md5": "a97438b1ec76c3fc37174c035b7ccaf7",
+ "px": 1086,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/030.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:44:47",
+ "A": {
+  "px_w": 1086,
+  "px_h": 1698,
+  "aspect": 0.64,
+  "white_share": 0.91,
+  "dark_share": 0.003,
+  "saturation": 0.043,
+  "edge_density": 0.033,
+  "text_area": 0.111,
+  "h_seams": 36,
+  "v_seams": 28,
+  "dominant": "#F5F0EC"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 142,
+  "ocr_zh": 0,
+  "ocr_latin": 133,
+  "zh_share": 0.0,
+  "headline_h": 0.0284,
+  "median_h": 0.0256,
+  "type_ratio": 1.11,
+  "text_coverage": 0.048,
+  "ocr_text": "COMFORTING Buy a delicious Cookie for only $35 and you'll be netping us help an elderly person enjoy a better I.fe. Helpirg Hlard. Heiping +he elderly to help themselves.",
+  "blocks": [
+   {
+    "t": "netping us help an elderly person enjoy a better I.fe.",
+    "h": 0.028421543121337933,
+    "x": 0.24464693646301966,
+    "y": 0.17783532432433047,
+    "w": 0.6013988494873046
+   },
+   {
+    "t": "Buy a delicious Cookie for only $35 and you'll be",
+    "h": 0.026770629882812425,
+    "x": 0.2469306267312179,
+    "y": 0.20880455918875662,
+    "w": 0.5991251468658447
+   },
+   {
+    "t": "COMFORTING",
+    "h": 0.024503684997558617,
+    "x": 0.39166015415286964,
+    "y": 0.3509684081865563,
+    "w": 0.2824264049530029
+   },
+   {
+    "t": "Helpirg Hlard. Heiping +he elderly to help themselves.",
+    "h": 0.019034884452819867,
+    "x": 0.07936507010484313,
+    "y": 0.12049999961105662,
+    "w": 0.43990931510925296
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun combining comfort food with the idea of comforting the elderly."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "COMFORTING",
+   "why_it_won": "Cleverly personifies a cookie as comforting, linking it to helping the elderly with a clear call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a clever visual pun to connect a cookie with comfort, appealing to emotions while promoting a charitable cause."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links cookie comfort to elder care."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "COMFORTING",
+   "why_it_won": "Visual pun links cookie comfort to elder care, simple, emotionally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cookie as comfort symbol, ties charity to simple joy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote a charitable cause."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "COMFORTING",
+   "why_it_won": "Clever use of humor to promote a charitable cause."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of a cookie to convey a message."
+  }
+ }
+}

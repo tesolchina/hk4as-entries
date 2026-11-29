@@ -1,0 +1,134 @@
+{
+ "id": "1141",
+ "year": 2001,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Lamp",
+ "md5": "0f1fd093d0001beb4cb7bdb4629e6997",
+ "px": 856,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/067.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:12:12",
+ "A": {
+  "px_w": 856,
+  "px_h": 1253,
+  "aspect": 0.683,
+  "white_share": 0.112,
+  "dark_share": 0.0,
+  "saturation": 0.09,
+  "edge_density": 0.013,
+  "text_area": 0.059,
+  "h_seams": 54,
+  "v_seams": 37,
+  "dominant": "#5E5C62"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 4,
+  "ocr_zh": 0,
+  "ocr_latin": 4,
+  "zh_share": 0.0,
+  "headline_h": 0.0567,
+  "median_h": 0.0567,
+  "type_ratio": 1.0,
+  "text_coverage": 0.006,
+  "ocr_text": "Vide",
+  "blocks": [
+   {
+    "t": "Vide",
+    "h": 0.05668604660034182,
+    "x": 0.446808513136281,
+    "y": 0.018895348959576008,
+    "w": 0.10851063316423404
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a shirt as a lampshade to illustrate the cleaning power of Tide, making it bright white."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun using a shirt as a lampshade to highlight the product's brightening power."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a shirt as a lampshade effectively communicates Tide's cleaning power, making whites bright."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Lampshade made of clean shirt implies Tide’s cleaning power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Brilliant visual pun: lampshade = clean shirt. Minimal, bold, unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Lampshade made of clean shirt implies Tide’s cleaning power visually."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of light to convey cleanliness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Tide: The Brightest Clean",
+   "why_it_won": "Clever use of visual pun to convey cleanliness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of light to convey a message."
+  }
+ }
+}

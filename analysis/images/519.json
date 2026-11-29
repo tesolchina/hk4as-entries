@@ -1,0 +1,211 @@
+{
+ "id": "519",
+ "year": 1995,
+ "group": "Radio / Audio",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Yaohan Food Processing & Trading Ltd ",
+ "title": "Call-In",
+ "md5": "84c68dc9da412e0cc06aabf7e42260b1",
+ "px": 1145,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/067b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:24:47",
+ "A": {
+  "px_w": 1145,
+  "px_h": 1559,
+  "aspect": 0.734,
+  "white_share": 0.935,
+  "dark_share": 0.001,
+  "saturation": 0.003,
+  "edge_density": 0.077,
+  "text_area": 0.217,
+  "h_seams": 22,
+  "v_seams": 13,
+  "dominant": "#F7F7F7"
+ },
+ "B": {
+  "ocr_blocks": 17,
+  "ocr_chars": 267,
+  "ocr_zh": 138,
+  "ocr_latin": 87,
+  "zh_share": 0.613,
+  "headline_h": 0.0473,
+  "median_h": 0.0307,
+  "type_ratio": 1.54,
+  "text_coverage": 0.251,
+  "ocr_text": "（The radio listener's voice comes out through the phone-as if she's calling into a radio programme） 聽眾：喂？喂？ 顏聯武：係，點呀。 聽眾：我係一條好普通嘅香腸， 我唔鍾意我自己。 顏聯武：MM... 聽眾：人人都話我淋“BER BER”、無性格、 （越嚟越細聲）唔出聲⋯無人鍾意我。 顏聯武：咁，改變吓啦。 聽眾：點呀？ 顏聯武：有冇諗過考入金妹牌做脆皮腸？ 你會有層純羊腸衣包住，變得爽脆，脆到卜下響。 咁，週圍嘅人自然會歡迎你喇。 聽眾：多謝你呀！ 顏聯武：金妹牌脆皮腸 脆到識響 至係靓腸",
+  "blocks": [
+   {
+    "t": "聽眾：人人都話我淋“BER BER”、無性格、",
+    "h": 0.04725184249877934,
+    "x": 0.06771474093321178,
+    "y": 0.5210311038721591,
+    "w": 0.6771082657234546
+   },
+   {
+    "t": "聽眾：喂？喂？",
+    "h": 0.039076324462890666,
+    "x": 0.07475096715198136,
+    "y": 0.8496478844545429,
+    "w": 0.2584188601626362
+   },
+   {
+    "t": "脆到識響 至係靓腸",
+    "h": 0.03785762023925787,
+    "x": 0.20450087890497898,
+    "y": 0.020654523253962886,
+    "w": 0.2784982416220517
+   },
+   {
+    "t": "你會有層純羊腸衣包住，變得爽脆，脆到卜下響。",
+    "h": 0.03766666793823248,
+    "x": 0.20454547546382493,
+    "y": 0.24149999919718423,
+    "w": 0.7159090379928048
+   },
+   {
+    "t": "（越嚟越細聲）唔出聲⋯無人鍾意我。",
+    "h": 0.03749999999999998,
+    "x": 0.20454545992412015,
+    "y": 0.4875000000225904,
+    "w": 0.5284090795698868
+   },
+   {
+    "t": "if she's calling into a radio programme）",
+    "h": 0.03485209655761712,
+    "x": 0.07312632670579287,
+    "y": 0.9174570983927595,
+    "w": 0.552726641662764
+   },
+   {
+    "t": "聽眾：點呀？",
+    "h": 0.034714401245117266,
+    "x": 0.07269099112255338,
+    "y": 0.3519348773094858,
+    "w": 0.22695012313468577
+   },
+   {
+    "t": "顏聯武：MM...",
+    "h": 0.031672809600830076,
+    "x": 0.07289182542599118,
+    "y": 0.6023634606219536,
+    "w": 0.22471109333090303
+   },
+   {
+    "t": "聽眾：我係一條好普通嘅香腸，",
+    "h": 0.03073255825042731,
+    "x": 0.07326732688359675,
+    "y": 0.712000000351094,
+    "w": 0.4811881166712789
+   },
+   {
+    "t": "咁，週圍嘅人自然會歡迎你喇。",
+    "h": 0.03069767475128171,
+    "x": 0.20990099338770674,
+    "y": 0.20930232536468496,
+    "w": 0.44356435001383687
+   },
+   {
+    "t": "聽眾：多謝你呀！",
+    "h": 0.030604651451110798,
+    "x": 0.07326732916686574,
+    "y": 0.1379999999947754,
+    "w": 0.28712870834309007
+   },
+   {
+    "t": "顏聯武：咁，改變吓啦。",
+    "h": 0.03058139514923086,
+    "x": 0.07326733274224584,
+    "y": 0.42441860441960744,
+    "w": 0.3544554333595879
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a radio call-in format to create a relatable scenario, offering a humorous solution with the product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a radio dialogue to personify a sausage, making the product's benefit relatable and memorable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a relatable metaphor of a sausage to address self-esteem, offering a solution that promises acceptance and confidence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay transforms insecurity into product benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "金妹牌脆皮腸 脆到識響 至係靚腸",
+   "why_it_won": "Witty dialogue turns sausage into self-esteem metaphor, clever wordplay wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay transforms insecurity into product appeal."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of dialogue to engage listeners."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Radio Listener's Voice",
+   "why_it_won": "Engaging dialogue captures attention effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a unique moment in a radio conversation."
+  }
+ }
+}

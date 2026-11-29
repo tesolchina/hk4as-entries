@@ -1,0 +1,148 @@
+{
+ "id": "1137",
+ "year": 2001,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Sing Tao Daily ",
+ "title": "Ali Baba/ Little Red Riding Hood/ Sleeping Beauty",
+ "md5": "c648e375c38882364a72691adabaeb15",
+ "px": 1639,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/061.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:11:57",
+ "A": {
+  "px_w": 1639,
+  "px_h": 784,
+  "aspect": 2.091,
+  "white_share": 0.721,
+  "dark_share": 0.0,
+  "saturation": 0.041,
+  "edge_density": 0.087,
+  "text_area": 0.371,
+  "h_seams": 4,
+  "v_seams": 3,
+  "dominant": "#E6E3E3"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 22,
+  "ocr_zh": 20,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0835,
+  "median_h": 0.0426,
+  "type_ratio": 1.96,
+  "text_coverage": 0.026,
+  "ocr_text": "40悍匪一網成擒 搗破賊巢 少年起獲珠寶過億 星男",
+  "blocks": [
+   {
+    "t": "40悍匪一網成擒",
+    "h": 0.0835424048132477,
+    "x": 0.07538504624292312,
+    "y": 0.7545813812085379,
+    "w": 0.20242758178710935
+   },
+   {
+    "t": "搗破賊巢 少年起獲珠寶過億",
+    "h": 0.04255319140446234,
+    "x": 0.0770348813416947,
+    "y": 0.7173252280223421,
+    "w": 0.19767442321777343
+   },
+   {
+    "t": "星男",
+    "h": 0.033873409406909416,
+    "x": 0.3459302327153248,
+    "y": 0.11506276086537726,
+    "w": 0.029069766998291002
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses classic fairy tale illustrations to represent real-life news stories, creating an ironic and engaging visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "40悍匪一網成擒 搗破賊巢 少年起獲珠寶過億",
+   "why_it_won": "Cleverly uses classic fairy tales to create humorous, attention-grabbing headlines that mimic real news stories."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The illustrations are clear and directly support the news headlines, making the content easily understandable and engaging for the target audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Reimagined fairy tales as crime reports, blending humor and social commentary."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "40悍匪一網成擒",
+   "why_it_won": "Subverts fairy tales with crime headlines, sharp visual irony wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns blend fairy tales with crime headlines for ironic humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative storytelling through visual irony."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "40年圓一個夢",
+   "why_it_won": "Engaging visuals with a clear narrative."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative visual storytelling through illustrations."
+  }
+ }
+}

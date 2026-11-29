@@ -1,0 +1,169 @@
+{
+ "id": "4264",
+ "year": 2025,
+ "group": "Design & Craft",
+ "medal": "Gold",
+ "agency": "Leo Hong Kong",
+ "advertiser": "Hong Kong Marriage Equality",
+ "title": "The Proud Pair",
+ "md5": "c40c07f2024e42ab1e4ed4f88d32dac3",
+ "px": 6000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2025/G-93-0063_1__bTheProudPair-CannesLions2025_photoboard.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:59:59",
+ "A": {
+  "px_w": 6000,
+  "px_h": 4254,
+  "aspect": 1.41,
+  "white_share": 0.006,
+  "dark_share": 0.258,
+  "saturation": 0.783,
+  "edge_density": 0.102,
+  "text_area": 0.356,
+  "h_seams": 0,
+  "v_seams": 2,
+  "dominant": "#873230"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 84,
+  "ocr_zh": 1,
+  "ocr_latin": 77,
+  "zh_share": 0.013,
+  "headline_h": 0.0703,
+  "median_h": 0.0404,
+  "type_ratio": 1.74,
+  "text_coverage": 0.039,
+  "ocr_text": "THE PLAYBACK PR韓UD PAIR RESHAPING A 700-YEAR-OLD TRADITION TO BE MORE INCLUSIVE FOR LGBTQ+ COUPLES",
+  "blocks": [
+   {
+    "t": "PAIR",
+    "h": 0.07030981637381173,
+    "x": 0.02025425450955509,
+    "y": 0.745582797047064,
+    "w": 0.11792172325981987
+   },
+   {
+    "t": "THE",
+    "h": 0.06783216783216783,
+    "x": 0.017441861277228656,
+    "y": 0.9055944052990884,
+    "w": 0.11337209126305958
+   },
+   {
+    "t": "PR韓UD",
+    "h": 0.062325473598666914,
+    "x": 0.020283252224634937,
+    "y": 0.8294930009306858,
+    "w": 0.19925907679966515
+   },
+   {
+    "t": "RESHAPING A 700-YEAR-OLD TRADITION",
+    "h": 0.01856586082831968,
+    "x": 0.020348840305418926,
+    "y": 0.6926229505847039,
+    "w": 0.2456395285470145
+   },
+   {
+    "t": "TO BE MORE INCLUSIVE FOR LGBTQ+ COUPLES",
+    "h": 0.018545798988609086,
+    "x": 0.021802330445623738,
+    "y": 0.672027971749017,
+    "w": 0.2848837110731337
+   },
+   {
+    "t": "PLAYBACK",
+    "h": 0.010245901387888279,
+    "x": 0.19040697737559012,
+    "y": 0.9569672132587783,
+    "w": 0.04069767301044769
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrates inclusivity in tradition, showcasing diverse couples and families with cultural significance."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE PROUD PAIR",
+   "why_it_won": "Successfully recontextualizes traditional wedding bangles for LGBTQ+ couples, promoting inclusivity with authentic, joyful imagery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "It celebrates inclusivity by reshaping tradition, featuring diverse LGBTQ+ couples and families with traditional gold bangles."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Reimagines tradition with inclusive LGBTQ+ wedding imagery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE PROUD PAIR",
+   "why_it_won": "Reimagines tradition with inclusive pride, visually rich and emotionally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Reimagines tradition with LGBTQ+ inclusivity through rich visuals and emotional warmth."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrating inclusivity in a traditional context."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE PROUD PAIR",
+   "why_it_won": "Celebrates inclusivity in a traditional context."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Celebrates inclusivity in a traditional context."
+  }
+ }
+}

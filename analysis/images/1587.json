@@ -1,0 +1,126 @@
+{
+ "id": "1587",
+ "year": 2006,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Shanghai",
+ "advertiser": "Slim Garden Institute",
+ "title": "Dog",
+ "md5": "d46c26c23651e57d06c8c310cf18693e",
+ "px": 365,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/059.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:44:43",
+ "A": {
+  "px_w": 365,
+  "px_h": 520,
+  "aspect": 0.702,
+  "white_share": 0.56,
+  "dark_share": 0.0,
+  "saturation": 0.155,
+  "edge_density": 0.008,
+  "text_area": 0.016,
+  "h_seams": 27,
+  "v_seams": 20,
+  "dominant": "#D9C9BA"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated features of the dog create an immediate, humorous, and memorable visual impact."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The exaggerated perspective creates a humorous and engaging image, drawing immediate attention to the dog's expression."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated features of the dog create a humorous and engaging image, drawing the viewer in with its unique expression."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Dog’s soulful gaze humanizes brand, evoking empathy and warmth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Emotional dog gaze creates instant empathy, no text needed."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Dog’s soulful gaze evokes empathy and charm."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating portrayal of a dog's personality."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Adopt a Friend Today",
+   "why_it_won": "Emotional appeal and strong visual connection."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the dog's expressive eyes and personality."
+  }
+ }
+}

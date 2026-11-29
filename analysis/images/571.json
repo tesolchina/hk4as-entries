@@ -1,0 +1,211 @@
+{
+ "id": "571",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "The Red Dust",
+ "md5": "39f0525a17f853dc2feac690de060313",
+ "px": 1650,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/115.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:29:32",
+ "A": {
+  "px_w": 1650,
+  "px_h": 2148,
+  "aspect": 0.768,
+  "white_share": 0.567,
+  "dark_share": 0.0,
+  "saturation": 0.156,
+  "edge_density": 0.053,
+  "text_area": 0.172,
+  "h_seams": 20,
+  "v_seams": 0,
+  "dominant": "#ECD4C8"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 253,
+  "ocr_zh": 28,
+  "ocr_latin": 199,
+  "zh_share": 0.123,
+  "headline_h": 0.0861,
+  "median_h": 0.0205,
+  "type_ratio": 4.19,
+  "text_coverage": 0.135,
+  "ocr_text": "他 飲美 三日早午晚場勢必擠擁 1 滾滾紅犀 RED DUST 搭地下鐵路、話叮快就到米 2 Super/VO : He has aggressive ambition to go further, in vain. VO ： She Looks forward, in despair. Super/VO : They are all trapped in... Super/VO : The Red Dust （The Title's Typeface） VO ： Enaless regret, as time goes by Super/VO : Say MTR and you're almost there.",
+  "blocks": [
+   {
+    "t": "滾滾紅犀",
+    "h": 0.08612662942271876,
+    "x": 0.039697542691646444,
+    "y": 0.45623835978388816,
+    "w": 0.425330810546875
+   },
+   {
+    "t": "他",
+    "h": 0.04651162699836142,
+    "x": 0.40831757949698744,
+    "y": 0.912790698283765,
+    "w": 0.06049149484345406
+   },
+   {
+    "t": "搭地下鐵路、話叮快就到米",
+    "h": 0.04360465008897263,
+    "x": 0.5217391325874026,
+    "y": 0.46075581450082914,
+    "w": 0.4612476325757576
+   },
+   {
+    "t": "三日早午晚場勢必擠擁",
+    "h": 0.03891067220734046,
+    "x": 0.5250227710747736,
+    "y": 0.8019897785347663,
+    "w": 0.458375762014678
+   },
+   {
+    "t": "飲美",
+    "h": 0.035067774952012964,
+    "x": 0.568998111058871,
+    "y": 0.9127906985933,
+    "w": 0.13799621582031252
+   },
+   {
+    "t": "RED DUST",
+    "h": 0.029579563957796817,
+    "x": 0.25313614780801935,
+    "y": 0.43347215962465035,
+    "w": 0.21022410999644886
+   },
+   {
+    "t": "： She Looks forward, in despair.",
+    "h": 0.02188081936685282,
+    "x": 0.06427220969895539,
+    "y": 0.21508379848057568,
+    "w": 0.2911153157552083
+   },
+   {
+    "t": "Super/VO : Say MTR and you're almost there.",
+    "h": 0.020554544317433754,
+    "x": 0.009451798499999692,
+    "y": 0.028864060029533678,
+    "w": 0.38185254646070077
+   },
+   {
+    "t": "Super/VO : The Red Dust （The Title's Typeface）",
+    "h": 0.020524771741870618,
+    "x": 0.009451796462524375,
+    "y": 0.12337057698907183,
+    "w": 0.4064272238991477
+   },
+   {
+    "t": "： Enaless regret, as time goes by",
+    "h": 0.02051123826863377,
+    "x": 0.09262760135504089,
+    "y": 0.07541899398789009,
+    "w": 0.26654063831676134
+   },
+   {
+    "t": "Super/VO : He has aggressive ambition to go further, in vain.",
+    "h": 0.020484171322160072,
+    "x": 0.01134215552282881,
+    "y": 0.2630353813215186,
+    "w": 0.5047258966619319
+   },
+   {
+    "t": "Super/VO : They are all trapped in...",
+    "h": 0.020484171322160072,
+    "x": 0.011342156840320148,
+    "y": 0.16992551252466281,
+    "w": 0.30623818137428976
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses real-life scenarios to highlight the urgency and convenience of MTR travel."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "搭地下鐵路話咁快就到",
+   "why_it_won": "The ad effectively uses a common urban problem to highlight the convenience of public transport."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The entry board presents a series of images with accompanying text, creating a narrative that is somewhat disjointed but aims to convey a message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Irony + visual pun critique urban rush, MTR as escape."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "滾滾紅塵 RED DUST",
+   "why_it_won": "Visual puns + irony critique urban struggle with poetic typography."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional contrast + urban urgency + bold typography"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the struggle and ambition in urban life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Moments of Everyday Life",
+   "why_it_won": "Captures the essence of urban solitude."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Explores themes of ambition and despair."
+  }
+ }
+}

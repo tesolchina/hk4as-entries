@@ -1,0 +1,141 @@
+{
+ "id": "1474",
+ "year": 2004,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nike ",
+ "title": "Running Tracks",
+ "md5": "134de56e3cf72bfb3eab1d1d3f11ba9c",
+ "px": 1860,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/085.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:35:28",
+ "A": {
+  "px_w": 1860,
+  "px_h": 1518,
+  "aspect": 1.225,
+  "white_share": 0.211,
+  "dark_share": 0.093,
+  "saturation": 0.281,
+  "edge_density": 0.099,
+  "text_area": 0.369,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#C0A793"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 11,
+  "ocr_zh": 1,
+  "ocr_latin": 10,
+  "zh_share": 0.091,
+  "headline_h": 0.0196,
+  "median_h": 0.0144,
+  "type_ratio": 1.36,
+  "text_coverage": 0.001,
+  "ocr_text": "金 Admtiraliv",
+  "blocks": [
+   {
+    "t": "金",
+    "h": 0.01957295338312781,
+    "x": 0.8633720930382721,
+    "y": 0.4697508900195867,
+    "w": 0.013081395149231012
+   },
+   {
+    "t": "Admtiraliv",
+    "h": 0.009191176470588203,
+    "x": 0.8590116285853423,
+    "y": 0.4571078430757265,
+    "w": 0.036337207794189474
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly transforms a mundane commute into an engaging, active experience, promoting the brand subtly."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever use of environment to create an interactive and engaging ad for a sports brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly transforms a mundane subway into an engaging, interactive race track, promoting an active lifestyle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Floor lanes mimic running tracks, merging transit with athletic aspiration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Turned subway floor into race track, merging sport and transit"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turned subway into running track, merging sport with daily commute."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of space encourages movement and engagement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Step Up Your Game",
+   "why_it_won": "Innovative use of space to inspire movement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of space to convey a message."
+  }
+ }
+}

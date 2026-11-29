@@ -1,0 +1,140 @@
+{
+ "generated": "2026-11-29T23:46:52",
+ "boards": 7,
+ "models": [
+  "gemini-2.5-flash",
+  "gpt-4o-mini",
+  "qwen3-vl-235b-a22b-instruct"
+ ],
+ "prompts": [
+  "v1_schema",
+  "v2_grammar",
+  "v3_blind"
+ ],
+ "model_prompt_scores": {
+  "gemini-2.5-flash|v1_schema": {
+   "ok": 7,
+   "total": 7,
+   "rate": 1.0
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "ok": 7,
+   "total": 7,
+   "rate": 1.0
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "ok": 7,
+   "total": 7,
+   "rate": 1.0
+  },
+  "gpt-4o-mini|v1_schema": {
+   "ok": 7,
+   "total": 7,
+   "rate": 1.0
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "ok": 7,
+   "total": 7,
+   "rate": 1.0
+  },
+  "gpt-4o-mini|v3_blind": {
+   "ok": 7,
+   "total": 7,
+   "rate": 1.0
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "ok": 7,
+   "total": 7,
+   "rate": 1.0
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "ok": 7,
+   "total": 7,
+   "rate": 1.0
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "ok": 7,
+   "total": 7,
+   "rate": 1.0
+  }
+ },
+ "prompt_stability": {
+  "gemini-2.5-flash": 0.714,
+  "gpt-4o-mini": 0.629,
+  "qwen3-vl-235b-a22b-instruct": 0.743
+ },
+ "consensus": {
+  "1": {
+   "subject": "photograph",
+   "division": "no_text",
+   "figure": "documentary",
+   "gaze": "observed",
+   "tone": "aspirational"
+  },
+  "10": {
+   "subject": "object",
+   "division": "complement",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "tone": "neutral"
+  },
+  "100": {
+   "subject": "object",
+   "division": "no_text",
+   "figure": "none",
+   "gaze": "no_person",
+   "tone": "neutral"
+  },
+  "101": {
+   "subject": "object",
+   "division": "no_text",
+   "figure": "none",
+   "gaze": "no_person",
+   "tone": "neutral"
+  },
+  "3499": {
+   "subject": "illustration",
+   "division": "irony",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "tone": "ironic"
+  },
+  "3500": {
+   "subject": "photograph",
+   "division": "complement",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "tone": "aspirational"
+  },
+  "3502": {
+   "subject": "photograph",
+   "division": "complement",
+   "figure": "documentary",
+   "gaze": "observed",
+   "tone": "aspirational"
+  }
+ },
+ "copy_length_by_regime": {
+  "advertisement board": {
+   "1980s": [
+    0,
+    58,
+    569
+   ],
+   "1990s": [
+    0,
+    237,
+    348,
+    362
+   ]
+  },
+  "entry board": {
+   "1980s": [],
+   "1990s": []
+  },
+  "case board": {
+   "1980s": [],
+   "1990s": []
+  }
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "id": "758",
+ "year": 1997,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "New World Development/ Hong Kong Resort ",
+ "title": "Family Man",
+ "md5": "d35d36ea393518e82a6fc0f0149fb5d8",
+ "px": 446,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/212.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:41:17",
+ "A": {
+  "px_w": 446,
+  "px_h": 645,
+  "aspect": 0.691,
+  "white_share": 0.547,
+  "dark_share": 0.003,
+  "saturation": 0.147,
+  "edge_density": 0.042,
+  "text_area": 0.144,
+  "h_seams": 12,
+  "v_seams": 5,
+  "dominant": "#DDD7C9"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 53,
+  "ocr_zh": 27,
+  "ocr_latin": 8,
+  "zh_share": 0.771,
+  "headline_h": 0.0235,
+  "median_h": 0.0175,
+  "type_ratio": 1.34,
+  "text_coverage": 0.017,
+  "ocr_text": "3.MVO：斯生活嘅再说 4.如茶木说巡烧您 S.兵低话： G.MN0/5022K:8 •大是生活新天地！你求新底",
+  "blocks": [
+   {
+    "t": "S.兵低话：",
+    "h": 0.023450792312622037,
+    "x": 0.0505675920151373,
+    "y": 0.042682927050693986,
+    "w": 0.10010995602642231
+   },
+   {
+    "t": "3.MVO：斯生活嘅再说",
+    "h": 0.01870104694366459,
+    "x": 0.05003989852746311,
+    "y": 0.3908002497789552,
+    "w": 0.23593557001712873
+   },
+   {
+    "t": "G.MN0/5022K:8",
+    "h": 0.017548414230346587,
+    "x": 0.5290952293958416,
+    "y": 0.044292084601492365,
+    "w": 0.17496394421015737
+   },
+   {
+    "t": "4.如茶木说巡烧您",
+    "h": 0.017515882492065482,
+    "x": 0.5312443739170799,
+    "y": 0.3922911192652393,
+    "w": 0.185305538812353
+   },
+   {
+    "t": "•大是生活新天地！你求新底",
+    "h": 0.01599999952316289,
+    "x": 0.7142857120869553,
+    "y": 0.04650000037484103,
+    "w": 0.2731092483365932
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses humor and relatable scenarios to highlight the discomfort of small living spaces."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "愉景新城",
+   "why_it_won": "The series of images effectively conveys the feeling of being trapped and then finding freedom."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of images effectively tells a story of a man's journey, leading to a hopeful conclusion."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual puns critique urban life with dark humor and stark imagery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "MVO: 新生活嘅喜悅",
+   "why_it_won": "Visual storytelling with ironic contrast between mundane and aspirational living."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Irony in daily life, subtle humor through staged realism."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative depiction of everyday scenarios."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "New Perspectives on Space",
+   "why_it_won": "Creative use of space and perspective."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of space and perspective."
+  }
+ }
+}

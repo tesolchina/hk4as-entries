@@ -1,0 +1,169 @@
+{
+ "id": "3333",
+ "year": 1999,
+ "group": "Film / TV / Cinema",
+ "medal": "Best",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "KCRC",
+ "title": "Rolling",
+ "md5": "b84a59f3cd990fd9c16b431b3f728514",
+ "px": 1164,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/092.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:57:09",
+ "A": {
+  "px_w": 1164,
+  "px_h": 1460,
+  "aspect": 0.797,
+  "white_share": 0.436,
+  "dark_share": 0.044,
+  "saturation": 0.142,
+  "edge_density": 0.055,
+  "text_area": 0.188,
+  "h_seams": 11,
+  "v_seams": 5,
+  "dominant": "#C6BAB1"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 57,
+  "ocr_zh": 38,
+  "ocr_latin": 11,
+  "zh_share": 0.776,
+  "headline_h": 0.0233,
+  "median_h": 0.0164,
+  "type_ratio": 1.42,
+  "text_coverage": 0.018,
+  "ocr_text": "搭九廣東鐵、時間預計得到 KCR 大旗腸路 6. MVO：喂咁辛苦，不如𨍭搭九廣東鐵啦！ Super：搭九廣東鐵 時間預計得到",
+  "blocks": [
+   {
+    "t": "搭九廣東鐵、時間預計得到",
+    "h": 0.023255813598632824,
+    "x": 0.6029143867930395,
+    "y": 0.19040697694237796,
+    "w": 0.27322404926065513
+   },
+   {
+    "t": "Super：搭九廣東鐵",
+    "h": 0.01737715148925789,
+    "x": 0.5571549062990554,
+    "y": 0.028670226178867386,
+    "w": 0.16254651920409535
+   },
+   {
+    "t": "6. MVO：喂咁辛苦，不如𨍭搭九廣東鐵啦！",
+    "h": 0.017193834304809585,
+    "x": 0.5336074428305391,
+    "y": 0.05077308829718319,
+    "w": 0.34442513919385187
+   },
+   {
+    "t": "KCR",
+    "h": 0.015622494220733696,
+    "x": 0.8644596203045352,
+    "y": 0.09106856461864021,
+    "w": 0.04520926960139826
+   },
+   {
+    "t": "時間預計得到",
+    "h": 0.014558139324188257,
+    "x": 0.7231329701266827,
+    "y": 0.03050000011301668,
+    "w": 0.12386156414802585
+   },
+   {
+    "t": "大旗腸路",
+    "h": 0.011627906799316468,
+    "x": 0.8615664855596022,
+    "y": 0.07994186057910824,
+    "w": 0.04553733835256235
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a multi-panel sequence to illustrate the benefit of timely transportation, creating a clear narrative."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "搭九廣東鐵 時間預計得到",
+   "why_it_won": "Effectively uses a sequential narrative to demonstrate the benefit of timely public transport."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequential narrative effectively demonstrates the problem and solution, making the message clear and relatable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Exaggerated commute chaos humorously sells punctuality promise."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "搭九廣東鐵 時間預計得到",
+   "why_it_won": "Visual storytelling makes punctuality feel like magic, not luck."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun contrasts home chaos with office calm, promoting punctual train service."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Time is precious, don't waste it!",
+   "why_it_won": "Creative depiction of urgency in daily life."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative depiction of everyday situations."
+  }
+ }
+}

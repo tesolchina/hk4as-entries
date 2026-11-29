@@ -1,0 +1,211 @@
+{
+ "id": "63",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "The Samaritans ",
+ "title": "Treadmill",
+ "md5": "b49ee930a3a1c09d38e9d9a65ff7c054",
+ "px": 534,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/064b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:55:56",
+ "A": {
+  "px_w": 534,
+  "px_h": 1374,
+  "aspect": 0.389,
+  "white_share": 0.871,
+  "dark_share": 0.045,
+  "saturation": 0.008,
+  "edge_density": 0.066,
+  "text_area": 0.198,
+  "h_seams": 22,
+  "v_seams": 14,
+  "dominant": "#E5E5E5"
+ },
+ "B": {
+  "ocr_blocks": 29,
+  "ocr_chars": 305,
+  "ocr_zh": 0,
+  "ocr_latin": 300,
+  "zh_share": 0.0,
+  "headline_h": 0.0688,
+  "median_h": 0.022,
+  "type_ratio": 3.12,
+  "text_coverage": 0.208,
+  "ocr_text": "SILVER KONG KON AAS UHVN Advertiser THE SAMARITANS Product/Sereice PUBLIC SERVICE Entry Title TREADMILL Agency DDB NEEDHAM WORLDWIDE DIK LTD. Creatiee Director HANS EBERT Writer HANS EBERT Art Director HANS EBERT Agency Producer HANS EBERT/YVONNE HO Production House SHOOTING GALLERY LTD. Director LARRY SHIU Editor PETER JONES Music ROMEO DIAZ/HANS EBERT",
+  "blocks": [
+   {
+    "t": "UHVN",
+    "h": 0.06876117706298823,
+    "x": 0.27608010753408724,
+    "y": 0.7151162819625545,
+    "w": 0.14359179499216745
+   },
+   {
+    "t": "KONG KON",
+    "h": 0.05351588821411135,
+    "x": 0.3191626649800058,
+    "y": 0.8395720375514325,
+    "w": 0.31344998710259675
+   },
+   {
+    "t": "AAS",
+    "h": 0.053220035552978495,
+    "x": 0.6508519020207705,
+    "y": 0.7945773708576255,
+    "w": 0.08199309812413391
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.025979787826538203,
+    "x": 0.3980806195154654,
+    "y": 0.554498910703416,
+    "w": 0.21106953363492126
+   },
+   {
+    "t": "WORLDWIDE DIK LTD.",
+    "h": 0.025568513870239284,
+    "x": 0.26807388926648823,
+    "y": 0.4644090342487518,
+    "w": 0.4714434312364436
+   },
+   {
+    "t": "HANS EBERT",
+    "h": 0.02493701267242432,
+    "x": 0.36149333392319555,
+    "y": 0.41485707555865203,
+    "w": 0.28074467519255103
+   },
+   {
+    "t": "THE SAMARITANS",
+    "h": 0.024828722000122094,
+    "x": 0.30162200481422535,
+    "y": 0.6346703930769415,
+    "w": 0.4005592954189428
+   },
+   {
+    "t": "Product/Sereice",
+    "h": 0.024389441490173414,
+    "x": 0.35749364393417205,
+    "y": 0.6044945149528399,
+    "w": 0.29243373135368134
+   },
+   {
+    "t": "TREADMILL",
+    "h": 0.024128515243530213,
+    "x": 0.37660910666009595,
+    "y": 0.5344473703211561,
+    "w": 0.2579758161137834
+   },
+   {
+    "t": "Production House",
+    "h": 0.024116966247558547,
+    "x": 0.33562241948777816,
+    "y": 0.23503454015014136,
+    "w": 0.32875516053030607
+   },
+   {
+    "t": "DDB NEEDHAM",
+    "h": 0.02358853054046628,
+    "x": 0.3394738028467889,
+    "y": 0.4852987585155414,
+    "w": 0.3247837370649402
+   },
+   {
+    "t": "Agency",
+    "h": 0.023407772064209076,
+    "x": 0.4290242279204413,
+    "y": 0.5042844861444622,
+    "w": 0.14568288651101075
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It clearly lists the award and credits."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It provides details about the award-winning work."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "This is an entry board, not an advertisement. It provides details about an award-winning entry."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on treadmill as award coin"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "TREADMILL",
+   "why_it_won": "Visual pun on award coin as treadmill; clever, minimal, self-referential."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on treadmill as award coin."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective public service message addressing mental health."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Effective visual metaphor for mental health awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective communication of a public service message."
+  }
+ }
+}

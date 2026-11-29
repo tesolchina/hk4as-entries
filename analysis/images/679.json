@@ -1,0 +1,211 @@
+{
+ "id": "679",
+ "year": 1996,
+ "group": "Promo & Direct",
+ "medal": "Gold",
+ "agency": "W&A",
+ "advertiser": "Avis Woo ",
+ "title": "Dictionary",
+ "md5": "94bf2f9fc7143d56447eda7d1d24e8d6",
+ "px": 1015,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/114.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:37:07",
+ "A": {
+  "px_w": 1015,
+  "px_h": 1650,
+  "aspect": 0.615,
+  "white_share": 0.302,
+  "dark_share": 0.081,
+  "saturation": 0.123,
+  "edge_density": 0.068,
+  "text_area": 0.184,
+  "h_seams": 21,
+  "v_seams": 14,
+  "dominant": "#B0ADB4"
+ },
+ "B": {
+  "ocr_blocks": 17,
+  "ocr_chars": 131,
+  "ocr_zh": 0,
+  "ocr_latin": 116,
+  "zh_share": 0.0,
+  "headline_h": 0.0721,
+  "median_h": 0.0443,
+  "type_ratio": 1.63,
+  "text_coverage": 0.074,
+  "ocr_text": "Mo that you ve seen chew over my Words， mmaybe you'd hike to see some of my work. AVIS WOO 7233.5888 Now that You ve sean hoRl Chell oVet Sike to Aee Some $1 my Work.",
+  "blocks": [
+   {
+    "t": "AVIS WOO 7233.5888",
+    "h": 0.07205841064453122,
+    "x": 0.5103808537446366,
+    "y": 0.02806394142722024,
+    "w": 0.12064478184149507
+   },
+   {
+    "t": "see some of",
+    "h": 0.06541481781005853,
+    "x": 0.47044916367394946,
+    "y": 0.06903677740177983,
+    "w": 0.1063829933724752
+   },
+   {
+    "t": "you ve seen",
+    "h": 0.06330030441284185,
+    "x": 0.30406424543346905,
+    "y": 0.1445285663369823,
+    "w": 0.10725736540507491
+   },
+   {
+    "t": "my work.",
+    "h": 0.061055171966552635,
+    "x": 0.48699763225040693,
+    "y": 0.05014101933087323,
+    "w": 0.09929078575072248
+   },
+   {
+    "t": "my Words，",
+    "h": 0.06072502517700196,
+    "x": 0.37014143227611535,
+    "y": 0.11284052711195802,
+    "w": 0.1038125728203998
+   },
+   {
+    "t": "chew over",
+    "h": 0.056093456268310526,
+    "x": 0.3484872673764628,
+    "y": 0.12706906009033514,
+    "w": 0.10122186304107916
+   },
+   {
+    "t": "Mo that",
+    "h": 0.054093826293945324,
+    "x": 0.2907523302546011,
+    "y": 0.1611627306873309,
+    "w": 0.09534139245506223
+   },
+   {
+    "t": "mmaybe",
+    "h": 0.04776969146728516,
+    "x": 0.4066621732531815,
+    "y": 0.10792221510897182,
+    "w": 0.07484783389704014
+   },
+   {
+    "t": "hike to",
+    "h": 0.04433963966369625,
+    "x": 0.4539007108974112,
+    "y": 0.08720518141407707,
+    "w": 0.07210401519527282
+   },
+   {
+    "t": "you'd",
+    "h": 0.04215982055664069,
+    "x": 0.4302600485326393,
+    "y": 0.10101311324633955,
+    "w": 0.0685579191378462
+   },
+   {
+    "t": "my Work.",
+    "h": 0.04012050247192378,
+    "x": 0.46241134555083224,
+    "y": 0.7078467252276011,
+    "w": 0.08510639221687627
+   },
+   {
+    "t": "You ve sean",
+    "h": 0.03811634445190426,
+    "x": 0.34627488500921405,
+    "y": 0.8278833011039617,
+    "w": 0.09429272907536201
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on \"chewing over words\" to showcase a copywriter's skill and invite portfolio viewing."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Now that you've seen how I chew over my words, maybe you'd like to see some of my work.",
+   "why_it_won": "Clever visual pun effectively communicates the copywriter's dedication to their craft, making a memorable impression."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a chewed book and the clever copy effectively convey the agency's dedication to their craft."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: chewed book = chewed words, inviting to see work."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Now that you've seen how I chew over my words, maybe you'd like to see some of my work.",
+   "why_it_won": "Clever visual pun merges book and resume; witty, memorable, and self-referential."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual pun: chewed book invites viewing artist's work."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a unique message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Now that you've seen how I chew over my work",
+   "why_it_won": "Clever use of imagery to convey a unique message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey a playful message."
+  }
+ }
+}

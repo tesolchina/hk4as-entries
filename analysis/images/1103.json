@@ -1,0 +1,126 @@
+{
+ "id": "1103",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Kowloon Motor Bus ",
+ "title": "I Love Nature",
+ "md5": "17d3fa53e009c5c8a8f06a3dace99217",
+ "px": 1635,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/015.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:09:54",
+ "A": {
+  "px_w": 1635,
+  "px_h": 866,
+  "aspect": 1.888,
+  "white_share": 0.079,
+  "dark_share": 0.0,
+  "saturation": 0.149,
+  "edge_density": 0.045,
+  "text_area": 0.124,
+  "h_seams": 3,
+  "v_seams": 7,
+  "dominant": "#9C8A8E"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses visual exaggeration to create an ironic and memorable message about bus numbers."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "4199部環保九巴 繁殖中",
+   "why_it_won": "Cleverly uses visual exaggeration and irony to highlight the large number of buses."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "why_it_won": "The image uses exaggeration to show an abundance of buses, implying efficient public transport. The irony is subtle but effective."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bus graveyard visual pun critiques overpopulation with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "4199部環保九巴繁殖中",
+   "why_it_won": "Visual shock of buses as invasive species critiques overpopulation with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Buses as sheep critique over-tourism with surreal visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captivating aerial view showcasing environmental impact."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "A Journey Through the Landscape",
+   "why_it_won": "Captures the essence of travel and exploration."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the vastness and isolation of the landscape."
+  }
+ }
+}

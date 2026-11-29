@@ -1,0 +1,204 @@
+{
+ "id": "1214",
+ "year": 2001,
+ "group": "Digital / Social / Interactive",
+ "medal": "Gold",
+ "agency": "D'Arcy Greater China",
+ "advertiser": "Red Cross Society of China ",
+ "title": "Empty",
+ "md5": "d076a7cde2abd2d006224b2c81646569",
+ "px": 1578,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/175.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:17:25",
+ "A": {
+  "px_w": 1578,
+  "px_h": 1086,
+  "aspect": 1.453,
+  "white_share": 0.818,
+  "dark_share": 0.0,
+  "saturation": 0.052,
+  "edge_density": 0.068,
+  "text_area": 0.258,
+  "h_seams": 7,
+  "v_seams": 0,
+  "dominant": "#F5E9EC"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 248,
+  "ocr_zh": 0,
+  "ocr_latin": 240,
+  "zh_share": 0.0,
+  "headline_h": 0.019,
+  "median_h": 0.0148,
+  "type_ratio": 1.29,
+  "text_coverage": 0.019,
+  "ocr_text": "Beting Blood Donation Contrs BEIUJING BLOOO DONATION CENTRE BETJING EEOOD DONATION CENTRE WE NEED BLOOD RED CROSS SOCIETY OF CHINA Beiiing Blood Donation Centre BEISING BLOOD DONATION CENTRE BFKIING BLOOO DONATION CENTHE For more information, piease cal 68C2 7332 e Teo x Cer Drct Beiino Chira",
+  "blocks": [
+   {
+    "t": "WE NEED BLOOD",
+    "h": 0.0190333384414052,
+    "x": 0.42441860564383654,
+    "y": 0.22151898705369388,
+    "w": 0.1395348815917969
+   },
+   {
+    "t": "For more information, piease cal 68C2 7332",
+    "h": 0.0189904085425443,
+    "x": 0.7499999981530477,
+    "y": 0.21729651159685492,
+    "w": 0.14244186401367187
+   },
+   {
+    "t": "Beting Blood",
+    "h": 0.017837153617725754,
+    "x": 0.06097882112714122,
+    "y": 0.41513205647000984,
+    "w": 0.05536793899536133
+   },
+   {
+    "t": "BEIUJING BLOOO DONATION CENTRE",
+    "h": 0.016908301170482254,
+    "x": 0.09883721137701866,
+    "y": 0.31012658223226863,
+    "w": 0.13081394958496095
+   },
+   {
+    "t": "Donation Contrs",
+    "h": 0.015261627906976716,
+    "x": 0.05668604526863987,
+    "y": 0.40261627922219834,
+    "w": 0.06686046600341797
+   },
+   {
+    "t": "BETJING EEOOD DONATION CENTRE",
+    "h": 0.014798596154811716,
+    "x": 0.4302325610533721,
+    "y": 0.31223628724199726,
+    "w": 0.12790697479248053
+   },
+   {
+    "t": "Beiiing Blood Donation Centre",
+    "h": 0.013081395348837233,
+    "x": 0.42441860280346133,
+    "y": 0.1010174421828226,
+    "w": 0.14244186401367187
+   },
+   {
+    "t": "BEISING BLOOD DONATION CENTRE",
+    "h": 0.013081395348837233,
+    "x": 0.7572674427661495,
+    "y": 0.6409883722384568,
+    "w": 0.12790697479248048
+   },
+   {
+    "t": "BFKIING BLOOO DONATION CENTHE",
+    "h": 0.012688891832218663,
+    "x": 0.7572674451589184,
+    "y": 0.31434599183165013,
+    "w": 0.12936045837402343
+   },
+   {
+    "t": "RED CROSS SOCIETY OF CHINA",
+    "h": 0.012658227321713511,
+    "x": 0.4244186028010508,
+    "y": 0.11603375555121431,
+    "w": 0.14244186401367187
+   },
+   {
+    "t": "e Teo x Cer Drct Beiino Chira",
+    "h": 0.010548522999120236,
+    "x": 0.8037790694274344,
+    "y": 0.11392405074537315,
+    "w": 0.09011627960205082
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The campaign effectively uses a familiar computer interface to visualize the urgent need for blood donations, making it relatable and impactful."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "WE NEED BLOOD",
+   "why_it_won": "Cleverly uses a familiar digital interface to illustrate a critical need for blood, making the abstract concept tangible."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses the familiar computer interface to create a compelling visual narrative about blood donation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist web window design powerfully conveys blood shortage urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "WE NEED BLOOD",
+   "why_it_won": "Visual pun: browser window as blood bag. Urgent, clear, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design powerfully conveys blood donation urgency."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of minimalism to convey urgency."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "WE NEED BLOOD",
+   "why_it_won": "Effective use of minimalism to convey urgency."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective use of minimalism to convey urgency."
+  }
+ }
+}

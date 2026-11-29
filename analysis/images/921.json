@@ -1,0 +1,169 @@
+{
+ "id": "921",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Wharf Cable Ltd ",
+ "title": "Cooking",
+ "md5": "9e39ccd7cf8feaefd09d953fc70eb3a6",
+ "px": 1219,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/084.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:50:22",
+ "A": {
+  "px_w": 1219,
+  "px_h": 1798,
+  "aspect": 0.678,
+  "white_share": 0.458,
+  "dark_share": 0.186,
+  "saturation": 0.106,
+  "edge_density": 0.041,
+  "text_area": 0.133,
+  "h_seams": 14,
+  "v_seams": 3,
+  "dominant": "#979796"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 110,
+  "ocr_zh": 6,
+  "ocr_latin": 77,
+  "zh_share": 0.072,
+  "headline_h": 0.0367,
+  "median_h": 0.0146,
+  "type_ratio": 2.52,
+  "text_coverage": 0.036,
+  "ocr_text": "C 2. Woman: Now this is more like it. 4. Woman: Oh... this is really good. 有線電視 4小時48312660 6. MVO & Super: Cable TV. You're in control.",
+  "blocks": [
+   {
+    "t": "有線電視",
+    "h": 0.0367263050079345,
+    "x": 0.7151325207844381,
+    "y": 0.20474731358706666,
+    "w": 0.21641590039638636
+   },
+   {
+    "t": "4小時48312660",
+    "h": 0.03467992019653321,
+    "x": 0.5619041599168423,
+    "y": 0.1309252701826331,
+    "w": 0.3683262602769519
+   },
+   {
+    "t": "2. Woman: Now this is more like it.",
+    "h": 0.014604650974273659,
+    "x": 0.5032119878088702,
+    "y": 0.7165000000827069,
+    "w": 0.30835118476620116
+   },
+   {
+    "t": "6. MVO & Super: Cable TV. You're in control.",
+    "h": 0.014581395149230958,
+    "x": 0.5010706576234734,
+    "y": 0.06100000009467077,
+    "w": 0.40471093281883774
+   },
+   {
+    "t": "4. Woman: Oh... this is really good.",
+    "h": 0.01456976747512817,
+    "x": 0.5010706649070622,
+    "y": 0.3894999998608868,
+    "w": 0.3190578134362325
+   },
+   {
+    "t": "C",
+    "h": 0.010174418449401812,
+    "x": 0.01070663760613531,
+    "y": 0.06395348855146177,
+    "w": 0.012847966500791477
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "This campaign cleverly uses a voyeuristic narrative to highlight the control and variety offered by Cable TV."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cable TV. You're in control.",
+   "why_it_won": "Effectively uses a sequence of images to tell a story of discovery and satisfaction."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a narrative sequence to show how cable TV enhances daily life, making it more enjoyable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Real-life scenes show comfort and control through cable TV."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cable TV. You're in control.",
+   "why_it_won": "Shows lifestyle control via TV scenes; clean, relatable, emotionally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Shows daily life improved by cable TV, relatable and subtle."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of modern living with a relatable narrative."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cable TV. You're in control.",
+   "why_it_won": "Effective storytelling through relatable scenarios."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures relatable moments of daily life."
+  }
+ }
+}

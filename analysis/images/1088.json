@@ -1,0 +1,141 @@
+{
+ "id": "1088",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Gold",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "SUNDAY",
+ "title": "Meeting Together",
+ "md5": "5cc00ac26b1f1a37bad6912d484db08f",
+ "px": 1032,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/001.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:09:02",
+ "A": {
+  "px_w": 1032,
+  "px_h": 1177,
+  "aspect": 0.877,
+  "white_share": 0.205,
+  "dark_share": 0.0,
+  "saturation": 0.115,
+  "edge_density": 0.036,
+  "text_area": 0.119,
+  "h_seams": 24,
+  "v_seams": 0,
+  "dominant": "#8B8A98"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 39,
+  "ocr_zh": 24,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0177,
+  "median_h": 0.0176,
+  "type_ratio": 1.0,
+  "text_coverage": 0.011,
+  "ocr_text": "只速用於$288/1700分建计室 500分鐘星細中人運話時間）、自動林强客戶。",
+  "blocks": [
+   {
+    "t": "只速用於$288/1700分建计室",
+    "h": 0.017674418449401763,
+    "x": 0.5215231806386859,
+    "y": 0.05232558174644297,
+    "w": 0.24337747676070765
+   },
+   {
+    "t": "500分鐘星細中人運話時間）、自動林强客戶。",
+    "h": 0.017569766998290937,
+    "x": 0.5231788087920158,
+    "y": 0.033430232696463946,
+    "w": 0.3774834418650228
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The melancholic imagery evokes a sense of nostalgia and reflection, aligning with the 'feels like SUNDAY' tagline."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "feels like: SUNDAY",
+   "why_it_won": "Evokes a sense of melancholy and reflection, hinting at a deeper narrative."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The main image evokes a sense of nostalgia and reflection, complemented by smaller, intimate scenes of daily life."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through cinematic stills evokes longing and connection."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "feels like SUNDAY",
+   "why_it_won": "Emotional contrast between solitude and connection elevates telecom offer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through layered scenes and subtle human moments."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Strong emotional narrative and visual storytelling."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Feel Like Sunda",
+   "why_it_won": "Strong emotional resonance and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of reflection and connection."
+  }
+ }
+}

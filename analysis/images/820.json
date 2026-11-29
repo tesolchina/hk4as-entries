@@ -1,0 +1,169 @@
+{
+ "id": "820",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "SUNDAY",
+ "title": "Rope Skipping",
+ "md5": "31da5cc3c1a2027cbc0042cbc3bb8e8a",
+ "px": 1164,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/021.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:43:52",
+ "A": {
+  "px_w": 1164,
+  "px_h": 1704,
+  "aspect": 0.683,
+  "white_share": 0.083,
+  "dark_share": 0.028,
+  "saturation": 0.228,
+  "edge_density": 0.033,
+  "text_area": 0.096,
+  "h_seams": 42,
+  "v_seams": 12,
+  "dominant": "#95B08E"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 388,
+  "ocr_zh": 0,
+  "ocr_latin": 376,
+  "zh_share": 0.0,
+  "headline_h": 0.0146,
+  "median_h": 0.0102,
+  "type_ratio": 1.43,
+  "text_coverage": 0.032,
+  "ocr_text": "WhoopeelI can use my SUNDAY phone on the MiTR and get clear reception, it makes me feel like this： in march, you can uise your SUNDAY phone in Central Sheung WWan, and Admirally stetions Wan Chai and Causeway Bav are coming in apri: Tsimshalsui, Jordan Yaomater Bionekak Prince Edward will aiso be covered in may together with the EFR （Enhanced Full Rate） technology which brings you erystal cfearreception, now don'tyou feet lkejumping forjoy？ feels iike! SUNDAY",
+  "blocks": [
+   {
+    "t": "feels iike! SUNDAY",
+    "h": 0.014593023300170871,
+    "x": 0.5468085124814733,
+    "y": 0.16999999986291925,
+    "w": 0.16170212395194683
+   },
+   {
+    "t": "WhoopeelI can use my SUNDAY phone on the MiTR and get clear reception, it makes me feel like this：",
+    "h": 0.011674418449401869,
+    "x": 0.10425532588680816,
+    "y": 0.8023255814856913,
+    "w": 0.7893616884379576
+   },
+   {
+    "t": "technology which brings you erystal cfearreception, now don'tyou feet lkejumping forjoy？",
+    "h": 0.010209302425384537,
+    "x": 0.1000000094949823,
+    "y": 0.20199999982467443,
+    "w": 0.5170212573921349
+   },
+   {
+    "t": "Prince Edward will aiso be covered in may together with the EFR （Enhanced Full Rate）",
+    "h": 0.010174418449401923,
+    "x": 0.12127659163971766,
+    "y": 0.21947674426596264,
+    "w": 0.4978723484111915
+   },
+   {
+    "t": "in march, you can uise your SUNDAY phone in Central Sheung WWan, and Admirally stetions",
+    "h": 0.010174418449401812,
+    "x": 0.09999999108101838,
+    "y": 0.2529069768252249,
+    "w": 0.5191489536626097
+   },
+   {
+    "t": "Wan Chai and Causeway Bav are coming in apri: Tsimshalsui, Jordan Yaomater Bionekak",
+    "h": 0.008720930099487267,
+    "x": 0.09999999114378146,
+    "y": 0.23691860471956172,
+    "w": 0.5191489536626098
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad effectively uses visual exaggeration to convey the joy of clear phone reception on the MTR."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "whoopee! i can use my SUNDAY phone on the MTR and get clear reception, it makes me feel like this:",
+   "why_it_won": "Effectively uses visual metaphor to convey the feeling of joy and freedom associated with clear phone reception."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The image of women jumping rope conveys joy and freedom, effectively linking clear phone reception to a positive, energetic feeling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Joyful exaggeration links signal strength to physical freedom."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "whoopie! i can use my SUNDAY phone on the MTR",
+   "why_it_won": "Joyful exaggeration links signal strength to physical freedom."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Joyful exaggeration links clear signal to jumping for joy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of joy and connectivity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "whoopee! i can use my SUNDAY phone",
+   "why_it_won": "Creative use of imagery to convey joy and connectivity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a message."
+  }
+ }
+}

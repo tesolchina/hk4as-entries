@@ -1,0 +1,126 @@
+{
+ "id": "1294",
+ "year": 2002,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Comb",
+ "md5": "619f960f6e233c6329ac16c1a54472a1",
+ "px": 1129,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/121.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:21:32",
+ "A": {
+  "px_w": 1129,
+  "px_h": 760,
+  "aspect": 1.486,
+  "white_share": 0.037,
+  "dark_share": 0.0,
+  "saturation": 0.095,
+  "edge_density": 0.018,
+  "text_area": 0.087,
+  "h_seams": 23,
+  "v_seams": 39,
+  "dominant": "#4A4A49"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist design effectively highlights the product's benefit of smooth, manageable hair."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "確把機就編描,全靠VS SASSOON洗髮露及護髮素",
+   "why_it_won": "Clever visual pun using hands to represent hair, effectively linking product to desired outcome."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of hands resembling a comb is clever and directly relates to the product, Sassoon hair care."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Hands mimic hair comb; clever, minimalist, brand-focused."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on hair comb + hands; minimalist, memorable, brand-focused."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Hands mimic comb teeth, cleverly linking hair care to product function."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual representation of care and attention."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Hands that hold beauty",
+   "why_it_won": "Strong visual metaphor for care and beauty."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Symbolizes openness and readiness to receive."
+  }
+ }
+}

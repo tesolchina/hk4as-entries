@@ -1,0 +1,134 @@
+{
+ "id": "1252",
+ "year": 2002,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Sing Pao Daily News ",
+ "title": "Dog",
+ "md5": "8b055ef91048b264f810a10abc0379c0",
+ "px": 1919,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/041.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:18:44",
+ "A": {
+  "px_w": 1919,
+  "px_h": 2471,
+  "aspect": 0.777,
+  "white_share": 0.364,
+  "dark_share": 0.009,
+  "saturation": 0.049,
+  "edge_density": 0.063,
+  "text_area": 0.244,
+  "h_seams": 10,
+  "v_seams": 1,
+  "dominant": "#ADACAA"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 17,
+  "ocr_zh": 10,
+  "ocr_latin": 2,
+  "zh_share": 0.833,
+  "headline_h": 0.0162,
+  "median_h": 0.0162,
+  "type_ratio": 1.0,
+  "text_coverage": 0.004,
+  "ocr_text": "6.VO：全新成報，真係好睇成咁？",
+  "blocks": [
+   {
+    "t": "6.VO：全新成報，真係好睇成咁？",
+    "h": 0.016181229773462702,
+    "x": 0.5102803726473454,
+    "y": 0.04490291236011812,
+    "w": 0.23551402091979978
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "This campaign uses a sequential narrative to humorously depict the captivating nature of the newspaper, making it memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "全新成報,真係好睇成咁?",
+   "why_it_won": "The sequential narrative effectively demonstrates the newspaper's engaging content, capturing attention through a simple, relatable scenario."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequential photographs effectively tell a story, culminating in the reveal of the newspaper, making the ad clear and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on newspaper reading with dog, clever irony wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "全新成报,真係好睇成咁?",
+   "why_it_won": "Subtle narrative in sequence; visual storytelling elevates mundane moment into brand moment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun with newspaper reveal, subtle social commentary."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures everyday life with a nostalgic touch."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "What does it mean to be modern?",
+   "why_it_won": "Clever use of sequential imagery to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures everyday moments with a nostalgic feel."
+  }
+ }
+}

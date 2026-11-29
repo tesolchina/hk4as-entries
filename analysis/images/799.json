@@ -1,0 +1,134 @@
+{
+ "id": "799",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Light Rail Transit ",
+ "title": "Tai-Chi",
+ "md5": "aca612183390842f5d74d5c66d069ff3",
+ "px": 1800,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/011.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:43:04",
+ "A": {
+  "px_w": 1800,
+  "px_h": 846,
+  "aspect": 2.128,
+  "white_share": 0.139,
+  "dark_share": 0.358,
+  "saturation": 0.433,
+  "edge_density": 0.143,
+  "text_area": 0.535,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#896D59"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 11,
+  "ocr_zh": 2,
+  "ocr_latin": 8,
+  "zh_share": 0.2,
+  "headline_h": 0.0606,
+  "median_h": 0.0606,
+  "type_ratio": 1.0,
+  "text_coverage": 0.009,
+  "ocr_text": "輕鐵 Ligh Rait.",
+  "blocks": [
+   {
+    "t": "輕鐵 Ligh Rait.",
+    "h": 0.06057942978879238,
+    "x": 0.8284039240316752,
+    "y": 0.8755744829282327,
+    "w": 0.14697122192382805
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "A clear, direct group photo for a community event, effectively communicating its purpose and participants."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "輕鐵 Light Rail",
+   "why_it_won": "A straightforward, clear image of a community group, likely for a local event or announcement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The image documents a group of people, likely a Tai Chi class, with banners providing context. The composition is straightforward."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrates community spirit through authentic group portrait."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "輕鐵 Light Rail",
+   "why_it_won": "Humanizes transit with community ritual; warm, authentic, culturally rooted."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Authentic group portrait capturing community spirit and tradition."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Showcases community spirit and teamwork."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Community Spirit in Action",
+   "why_it_won": "Celebrates local culture and unity through visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of community and tradition."
+  }
+ }
+}

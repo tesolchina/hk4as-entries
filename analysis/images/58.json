@@ -1,0 +1,148 @@
+{
+ "id": "58",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "The Ball Partnership",
+ "advertiser": "The Ball Partnership ",
+ "title": "Sing Tao Daily News - 52nd Anniversary",
+ "md5": "ca500d75bcc908de3ee16a1586d65d02",
+ "px": 1054,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/058a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:55:29",
+ "A": {
+  "px_w": 1054,
+  "px_h": 1496,
+  "aspect": 0.705,
+  "white_share": 0.975,
+  "dark_share": 0.005,
+  "saturation": 0.001,
+  "edge_density": 0.027,
+  "text_area": 0.109,
+  "h_seams": 52,
+  "v_seams": 17,
+  "dominant": "#FBFBFB"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 35,
+  "ocr_zh": 33,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0417,
+  "median_h": 0.0334,
+  "type_ratio": 1.25,
+  "text_coverage": 0.046,
+  "ocr_text": "，来爭二十正涟日蛊星塘多 。卧真中背事料安峰香門妹命 盛郊廣告有限公司数觉",
+  "blocks": [
+   {
+    "t": "，来爭二十正涟日蛊星塘多",
+    "h": 0.04166666793823248,
+    "x": 0.21301774929499695,
+    "y": 0.7999999994105134,
+    "w": 0.5384615417913342
+   },
+   {
+    "t": "。卧真中背事料安峰香門妹命",
+    "h": 0.03343023300170889,
+    "x": 0.17113401019528654,
+    "y": 0.7718023253711384,
+    "w": 0.6309278555795657
+   },
+   {
+    "t": "盛郊廣告有限公司数觉",
+    "h": 0.014180781364441009,
+    "x": 0.4080551607311205,
+    "y": 0.07171975936848873,
+    "w": 0.16328416107394167
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Minimalist design with traditional Chinese characters creates a sense of elegance and cultural depth."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist design, relying solely on typography to convey a message, which is a bold and effective choice."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design with clear, legible text. The simplicity makes it effective and easy to read."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist typography commands attention through stark contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "來羊二十五辟日息星懶冬。眯真帕對背事斗每|怪香門娃合",
+   "why_it_won": "Radical typographic disruption challenges reading norms, provoking thought."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist text design with ironic reversal, high conceptual impact."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design emphasizes clarity and focus."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist design emphasizes brand identity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design with impactful message."
+  }
+ }
+}

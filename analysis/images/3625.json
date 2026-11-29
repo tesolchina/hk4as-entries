@@ -1,0 +1,141 @@
+{
+ "id": "3625",
+ "year": 2018,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Cheil Worldwide, Hong Kong",
+ "advertiser": "JBL (iTect Ltd)",
+ "title": "BLOCK OUT THE CHAOS: WORLD LEADERS / FOOTBALL MANAGERS",
+ "md5": "3ede5b3c47d2e3ec5ae00cee1317bc0a",
+ "px": 3000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2018/A-17-0199_1__Cannes%20Print-eng01.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:35:30",
+ "A": {
+  "px_w": 3000,
+  "px_h": 2154,
+  "aspect": 1.393,
+  "white_share": 0.028,
+  "dark_share": 0.25,
+  "saturation": 0.429,
+  "edge_density": 0.034,
+  "text_area": 0.086,
+  "h_seams": 4,
+  "v_seams": 10,
+  "dominant": "#785A5A"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 29,
+  "ocr_zh": 0,
+  "ocr_latin": 28,
+  "zh_share": 0.0,
+  "headline_h": 0.083,
+  "median_h": 0.0476,
+  "type_ratio": 1.74,
+  "text_coverage": 0.01,
+  "ocr_text": "JBL NOISE-CANCELLING HEADPHONES",
+  "blocks": [
+   {
+    "t": "JBL",
+    "h": 0.0830412415740881,
+    "x": 0.44793781680125827,
+    "y": 0.03852934489976789,
+    "w": 0.10544014485677083
+   },
+   {
+    "t": "NOISE-CANCELLING HEADPHONES",
+    "h": 0.01216642438203186,
+    "x": 0.43459302259089705,
+    "y": 0.028319405611193282,
+    "w": 0.13081395467122392
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses exaggerated political figures to demonstrate the product's noise-cancelling effectiveness with humor."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses exaggerated political figures to visually represent noise, effectively showcasing the product's benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses exaggerated political figures to humorously demonstrate the effectiveness of noise-cancelling headphones."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual metaphor for noise cancellation using global leaders' shouting."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "NOISE-CANCELLING HEADPHONES",
+   "why_it_won": "Visually arresting metaphor for product benefit; global figures as noise sources."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Uses absurd exaggeration to highlight product’s noise-canceling power"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of noise-cancelling headphones."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Noise-Cancelling Headphones for Peace of Mind",
+   "why_it_won": "Clever use of satire to convey product benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on political tensions through exaggerated caricatures."
+  }
+ }
+}

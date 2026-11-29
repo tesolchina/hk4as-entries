@@ -1,0 +1,211 @@
+{
+ "id": "510",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Park'n Shop",
+ "title": "Someone To Watch",
+ "md5": "3a57e1102ae5ab1f78fe6a2dd770c9ee",
+ "px": 1656,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/057.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:23:59",
+ "A": {
+  "px_w": 1656,
+  "px_h": 3155,
+  "aspect": 0.525,
+  "white_share": 0.535,
+  "dark_share": 0.067,
+  "saturation": 0.161,
+  "edge_density": 0.073,
+  "text_area": 0.263,
+  "h_seams": 13,
+  "v_seams": 4,
+  "dominant": "#CCBEB9"
+ },
+ "B": {
+  "ocr_blocks": 27,
+  "ocr_chars": 509,
+  "ocr_zh": 101,
+  "ocr_latin": 368,
+  "zh_share": 0.215,
+  "headline_h": 0.0779,
+  "median_h": 0.0131,
+  "type_ratio": 5.93,
+  "text_coverage": 0.118,
+  "ocr_text": "eS Friskies Friskies /7 含好當然保自參 百 PARKNSIOP TCK THIEBS SKIeS/ TishiesITiSA MVO: Whenever you visit Park'N Shop, you'Il know she's there... Her presence is all around the store... It's Mrs. Wong. Making sure the staff are doing their best - giving you the best service, the best shopping environment, the best choice. And the most efficient check-outs. Only when she knows everything is running perfectuy， will Mrs. Wong rest.. and show her lighter side. Super : Tick The Best MVO：每一次嚟到百佳， 你都會感覺到黃老太無處不在⋯ 佢嚴謹嘅精神， 礭保環境寬敞整潔， 確保貨品多樣齊備， 確保店員對貨品瞭如指掌， 確保收銀員效率超群， 當每一個環節都咁完善， 你自然會見到黃老太可愛嘅一面！ Super：至好當然係百佳",
+  "blocks": [
+   {
+    "t": "TCK THIEBS",
+    "h": 0.07790725282540945,
+    "x": 0.7268698048210191,
+    "y": 0.4255812576016209,
+    "w": 0.20387811706837822
+   },
+   {
+    "t": "含好當然保自參",
+    "h": 0.05668610644128991,
+    "x": 0.6021734216789388,
+    "y": 0.5262186635069575,
+    "w": 0.22054126757930437
+   },
+   {
+    "t": "TishiesITiSA",
+    "h": 0.026757086788897877,
+    "x": 0.15196489360773818,
+    "y": 0.3358876655139996,
+    "w": 0.33054034836626284
+   },
+   {
+    "t": "eS Friskies Friskies /7",
+    "h": 0.02483457122918764,
+    "x": 0.5484764557970778,
+    "y": 0.9520348835704413,
+    "w": 0.4321329605176253
+   },
+   {
+    "t": "SKIeS/",
+    "h": 0.020391207986307114,
+    "x": 0.024930746130496236,
+    "y": 0.33575581377413655,
+    "w": 0.13296399139551726
+   },
+   {
+    "t": "Super：至好當然係百佳",
+    "h": 0.016445504395227517,
+    "x": 0.5674355426158446,
+    "y": 0.01556580605409652,
+    "w": 0.18661170996329635
+   },
+   {
+    "t": "Her presence is all around the store...",
+    "h": 0.015354357140447972,
+    "x": 0.0717871711052517,
+    "y": 0.13055789308213106,
+    "w": 0.27740622257840813
+   },
+   {
+    "t": "MVO: Whenever you visit Park'N Shop, you'Il know she's",
+    "h": 0.01472264278977542,
+    "x": 0.01096077115307209,
+    "y": 0.16003033475980744,
+    "w": 0.4739167218047064
+   },
+   {
+    "t": "Super : Tick The Best",
+    "h": 0.01462515104557327,
+    "x": 0.008310248895439831,
+    "y": 0.012991128066015989,
+    "w": 0.1717451528650551
+   },
+   {
+    "t": "environment, the best choice.",
+    "h": 0.014259899221596761,
+    "x": 0.07162987308899961,
+    "y": 0.08741357631078339,
+    "w": 0.22225648078365606
+   },
+   {
+    "t": "PARKNSIOP",
+    "h": 0.01338630635173299,
+    "x": 0.7035395412341856,
+    "y": 0.46641731226259886,
+    "w": 0.11646662357348747
+   },
+   {
+    "t": "確保貨品多樣齊備，",
+    "h": 0.013307984790874583,
+    "x": 0.631578948772467,
+    "y": 0.10456273734700638,
+    "w": 0.1523545675231639
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a personification of quality control to highlight the supermarket's commitment to excellence."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Tick The Best",
+   "why_it_won": "Cleverly uses an omnipresent, demanding figure to represent the store's commitment to excellence."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a personification of a meticulous shopper to highlight the store's commitment to quality and service, making it relatable and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Personified store matriarch creates emotional brand loyalty."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Tick The Best",
+   "why_it_won": "Personifies store spirit with charming character; visual storytelling elevates brand trust."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Personifies store spirit with warm, omnipresent Mrs. Wong."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative portrayal of customer service through humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Whenever you visit Park'N Shop, you'll know she's there...",
+   "why_it_won": "Captures warmth and community spirit effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a familiar shopping experience."
+  }
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "id": "4038",
+ "year": 2023,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Cheil HK",
+ "advertiser": "Samsung",
+ "title": "Living Room",
+ "md5": "c6f4aa454fa118282c8e1c1cb1573239",
+ "px": 1520,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/A-5-0046_1__bSamsung%20POWERbot%20Living%20Room%20_%205mb.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:50:32",
+ "A": {
+  "px_w": 1520,
+  "px_h": 1075,
+  "aspect": 1.414,
+  "white_share": 0.016,
+  "dark_share": 0.13,
+  "saturation": 0.305,
+  "edge_density": 0.095,
+  "text_area": 0.326,
+  "h_seams": 0,
+  "v_seams": 2,
+  "dominant": "#62747B"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 44,
+  "ocr_zh": 1,
+  "ocr_latin": 41,
+  "zh_share": 0.024,
+  "headline_h": 0.0274,
+  "median_h": 0.0198,
+  "type_ratio": 1.39,
+  "text_coverage": 0.009,
+  "ocr_text": "SAMSUNG OK AND CRANNY Sと日AOS POWERbot™ Robot Vacuum",
+  "blocks": [
+   {
+    "t": "SAMSUNG",
+    "h": 0.02741258586144346,
+    "x": 0.024665799800084046,
+    "y": 0.9462526400002419,
+    "w": 0.10909863281250001
+   },
+   {
+    "t": "Robot Vacuum",
+    "h": 0.02062101242734482,
+    "x": 0.5363372110268898,
+    "y": 0.024640656862120136,
+    "w": 0.11918604278564449
+   },
+   {
+    "t": "OK AND CRANNY",
+    "h": 0.019770133950585578,
+    "x": 0.6829462524906403,
+    "y": 0.5015278868317408,
+    "w": 0.0832314682006835
+   },
+   {
+    "t": "POWERbot™",
+    "h": 0.01856762347835128,
+    "x": 0.37354650987084076,
+    "y": 0.02669404537224973,
+    "w": 0.09156977081298828
+   },
+   {
+    "t": "Sと日AOS",
+    "h": 0.014879261756044482,
+    "x": 0.6918164742627132,
+    "y": 0.42069178598731427,
+    "w": 0.040785655975341784
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly visualizes the robot vacuum's thorough cleaning by showing the entire floor as a pleated, clean surface."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "EVERY NOOK AND CRANNY COVERS",
+   "why_it_won": "Visually striking exaggeration of a clean floor, clearly demonstrating the product's thoroughness."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The exaggerated, textured carpet visually demonstrates the robot vacuum's thorough cleaning capabilities in a clever, engaging way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: vacuum paths mimic rug texture, blending tech with design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun of vacuum paths as art; clean, clever, brand-integrated."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: vacuum paths mimic rug texture, highlighting cleaning precision."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative representation of a robot vacuum's efficiency."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Effortless Cleaning with Samsung POWERbot",
+   "why_it_won": "Clever visual representation of the product's functionality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative design showcasing the product in a modern setting."
+  }
+ }
+}

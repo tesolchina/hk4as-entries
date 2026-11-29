@@ -1,0 +1,211 @@
+{
+ "id": "914",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "McDonald's Restaurants (Hong Kong) Limited",
+ "title": "Bear",
+ "md5": "62b8d7533d28f04103f1bcb5c79f0c61",
+ "px": 1224,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/080.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:50:07",
+ "A": {
+  "px_w": 1224,
+  "px_h": 1817,
+  "aspect": 0.674,
+  "white_share": 0.395,
+  "dark_share": 0.245,
+  "saturation": 0.203,
+  "edge_density": 0.069,
+  "text_area": 0.236,
+  "h_seams": 8,
+  "v_seams": 2,
+  "dominant": "#948A87"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 386,
+  "ocr_zh": 7,
+  "ocr_latin": 354,
+  "zh_share": 0.019,
+  "headline_h": 0.02,
+  "median_h": 0.015,
+  "type_ratio": 1.34,
+  "text_coverage": 0.069,
+  "ocr_text": "1.Open to see wide shot of a man running through the bush. 2.Cut to see a bear hidden in the bush and it's moving fast. 3.Cut back to see the young man screaming in the bush. 4.Cut to see a close up of the bear, which is piting something in it's mouth. 5.Cut to see wide shot, revealing that in fact its the young man chasing for the pear, who IS craving for the McDonald's food 開心無價李業勞！ 6.Cut to extremely wide shot of the young man chasing for the bear. McDonald logo appears.",
+  "blocks": [
+   {
+    "t": "IS craving for the McDonald's food",
+    "h": 0.02003610992431648,
+    "x": 0.0406927518636562,
+    "y": 0.006096053888306363,
+    "w": 0.3173142158666775
+   },
+   {
+    "t": "McDonald logo appears.",
+    "h": 0.017851554870605413,
+    "x": 0.5341709301561377,
+    "y": 0.005647016808551841,
+    "w": 0.23127483967857476
+   },
+   {
+    "t": "1.Open to see wide shot of a man running",
+    "h": 0.01748517036437991,
+    "x": 0.027888305715141906,
+    "y": 0.7019828203215616,
+    "w": 0.38169702365773367
+   },
+   {
+    "t": "5.Cut to see wide shot, revealing that in fact",
+    "h": 0.01698168277740486,
+    "x": 0.025733518639618383,
+    "y": 0.052923685536471976,
+    "w": 0.4010988229813845
+   },
+   {
+    "t": "it's moving fast.",
+    "h": 0.016220929622650204,
+    "x": 0.5344827573402299,
+    "y": 0.6787790699021126,
+    "w": 0.14655172647991244
+   },
+   {
+    "t": "its the young man chasing for the pear, who",
+    "h": 0.016058139324188314,
+    "x": 0.04310344426120931,
+    "y": 0.029000000093154954,
+    "w": 0.40517242159970784
+   },
+   {
+    "t": "4.Cut to see a close up of the bear, which is",
+    "h": 0.016038486480712932,
+    "x": 0.517136645137391,
+    "y": 0.37895687755094487,
+    "w": 0.40107871941359885
+   },
+   {
+    "t": "through the bush.",
+    "h": 0.015000000000000124,
+    "x": 0.04525861959848237,
+    "y": 0.6800000000102358,
+    "w": 0.16379310539992697
+   },
+   {
+    "t": "6.Cut to extremely wide shot of the young",
+    "h": 0.014720930099487273,
+    "x": 0.5150862110470543,
+    "y": 0.053779069883881925,
+    "w": 0.3793103362403213
+   },
+   {
+    "t": "piting something in it's mouth.",
+    "h": 0.014686046600341784,
+    "x": 0.5344827616320397,
+    "y": 0.3544999998063506,
+    "w": 0.2758620627202337
+   },
+   {
+    "t": "in the bush.",
+    "h": 0.014639534950256383,
+    "x": 0.04310344663617129,
+    "y": 0.35599999984459485,
+    "w": 0.11206896863988314
+   },
+   {
+    "t": "開心無價李業勞！",
+    "h": 0.014616279125213683,
+    "x": 0.7284482773379962,
+    "y": 0.09738372105483706,
+    "w": 0.13793103136011686
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever twist on expectations, using a bear and McDonald's to create a memorable and humorous narrative."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "開心無價麥當勞",
+   "why_it_won": "Clever visual storytelling creates a surprising twist, effectively highlighting the irresistible appeal of McDonald's food."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever twist on a classic trope, making the hunter the hunted for McDonald's food."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Twist reveals bear craves McDonald’s, subverting chase trope with humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Twists fear into humor; bear craves McDonald’s, not man."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Twists fear into humor: bear craves McDonald’s, not man."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative twist on craving fast food."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Chasing a Bear for McDonald's",
+   "why_it_won": "Clever twist on expectations with humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Humorous twist on a bear chase with a McDonald's theme."
+  }
+ }
+}

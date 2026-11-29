@@ -1,0 +1,126 @@
+{
+ "id": "1743",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Kam Fan",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "MTRC",
+ "title": "Flirting with Sound",
+ "md5": "3c96c39c56ad8582e798d6216ce0eeda",
+ "px": 574,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/072.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:54:28",
+ "A": {
+  "px_w": 574,
+  "px_h": 407,
+  "aspect": 1.41,
+  "white_share": 0.019,
+  "dark_share": 0.0,
+  "saturation": 0.111,
+  "edge_density": 0.013,
+  "text_area": 0.037,
+  "h_seams": 22,
+  "v_seams": 32,
+  "dominant": "#928983"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on \"Tasting of Sound\" using earplugs and a chocolate-like object, creating intrigue."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Tasting of Sound",
+   "why_it_won": "Clever visual pun combining sound and taste, creating an intriguing and memorable concept for an event."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The visual pun of \"Tasting of Sound\" with earplugs and chocolate-like objects is clever and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merging chocolate and earplugs for sound event."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Tasting of Sound 07/06/2008",
+   "why_it_won": "Visual pun merges chocolate and sound, elegant minimalism elevates sensory concept."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merging chocolate and sound equipment."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of food shapes to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Tasting of New",
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of everyday objects in a minimalist setting."
+  }
+ }
+}

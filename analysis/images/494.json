@@ -1,0 +1,205 @@
+{
+ "id": "494",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "ICAC",
+ "title": "True Lies - Horse & Deer",
+ "md5": "b700f392430c5f799c2397c7ba4dc486",
+ "px": 1680,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/037.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:22:22",
+ "A": {
+  "px_w": 1680,
+  "px_h": 3113,
+  "aspect": 0.54,
+  "white_share": 0.444,
+  "dark_share": 0.181,
+  "saturation": 0.164,
+  "edge_density": 0.051,
+  "text_area": 0.191,
+  "h_seams": 15,
+  "v_seams": 5,
+  "dominant": "#B6AEB1"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 150,
+  "ocr_zh": 81,
+  "ocr_latin": 35,
+  "zh_share": 0.698,
+  "headline_h": 0.0335,
+  "median_h": 0.0146,
+  "type_ratio": 2.3,
+  "text_coverage": 0.051,
+  "ocr_text": "男1 男2 男4 MVO 細路 ：馬… ：馬！ ：馬！ ：馬！ ：馬！ ：如果香港市民唔同ICAC合作， 根本唔去正視真理， 貪污受賄⋯ 都變成生活嘅一部分， 咁受害嘅… 會係邊一個呢？ ：呢隻係馬！ 水魚 署政 ICAC 香港勝在有ICAC MVO Super ：打擊貪污 立即舉報 ：廉政公者 2526 6366 MVO/Super：香港 勝在有ICAC",
+  "blocks": [
+   {
+    "t": "水魚",
+    "h": 0.033500246306451875,
+    "x": 0.6981132057802213,
+    "y": 0.4287090564327629,
+    "w": 0.12129380362374442
+   },
+   {
+    "t": "署政",
+    "h": 0.03060540436320225,
+    "x": 0.7008086263200255,
+    "y": 0.3997093028547768,
+    "w": 0.12668463389078777
+   },
+   {
+    "t": "Super",
+    "h": 0.018110988227388547,
+    "x": 0.5087870615130042,
+    "y": 0.19095904063527258,
+    "w": 0.059137466975620834
+   },
+   {
+    "t": "ICAC",
+    "h": 0.017702105723670702,
+    "x": 0.6926659888592036,
+    "y": 0.3777768544394624,
+    "w": 0.13757907322474894
+   },
+   {
+    "t": "香港勝在有ICAC",
+    "h": 0.017481068272428346,
+    "x": 0.5471698132424243,
+    "y": 0.34007707125410347,
+    "w": 0.4097034999302456
+   },
+   {
+    "t": "會係邊一個呢？",
+    "h": 0.01612103069601878,
+    "x": 0.13743822844183057,
+    "y": 0.03191041490516,
+    "w": 0.12943621135893324
+   },
+   {
+    "t": "MVO/Super：香港 勝在有ICAC",
+    "h": 0.015988372577331655,
+    "x": 0.5121293781844338,
+    "y": 0.14825581372171626,
+    "w": 0.27762803577241446
+   },
+   {
+    "t": "男2",
+    "h": 0.015988371352316344,
+    "x": 0.021563342226130915,
+    "y": 0.22819767488888543,
+    "w": 0.03234501339140393
+   },
+   {
+    "t": "：呢隻係馬！",
+    "h": 0.01587846237800028,
+    "x": 0.11830781393253588,
+    "y": 0.0022351877458933744,
+    "w": 0.11109326680501304
+   },
+   {
+    "t": "立即舉報",
+    "h": 0.015763854245459674,
+    "x": 0.6330450348836827,
+    "y": 0.22467621244118852,
+    "w": 0.07892340705508272
+   },
+   {
+    "t": "咁受害嘅…",
+    "h": 0.014771997430957029,
+    "x": 0.13746630584396194,
+    "y": 0.04784842638543796,
+    "w": 0.09433962504069013
+   },
+   {
+    "t": "男4",
+    "h": 0.014607697782718643,
+    "x": 0.018867924552152877,
+    "y": 0.13953488393870583,
+    "w": 0.035040430795578725
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 154 (char 153)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "香港 勝在有ICAC",
+   "why_it_won": "Clever visual pun to convey the message of anti-corruption, engaging the audience with a simple, memorable concept."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a deer (馬) and the word 'horse' (馬) in Cantonese effectively highlights the ICAC's role in fighting corruption."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on 'horse' exposes corruption with wit and cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "香港 勝在有ICAC",
+   "why_it_won": "Visual pun on 'deer' as 'corruption'—clever, culturally sharp, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun on deer/horse reveals corruption irony"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of visual puns to convey a serious message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "A visual journey through nature",
+   "why_it_won": "Creative use of imagery to convey a message"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

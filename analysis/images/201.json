@@ -1,0 +1,135 @@
+{
+ "id": "201",
+ "year": 1992,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Jap-Buht-Lun Co",
+ "title": "",
+ "md5": "0f18dc42613d9ba9b33ba3180adbc9fb",
+ "px": 1632,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/077.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:03:57",
+ "A": {
+  "px_w": 1632,
+  "px_h": 2615,
+  "aspect": 0.624,
+  "white_share": 0.484,
+  "dark_share": 0.033,
+  "saturation": 0.268,
+  "edge_density": 0.063,
+  "text_area": 0.21,
+  "h_seams": 26,
+  "v_seams": 7,
+  "dominant": "#CEAEA4"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 14,
+  "ocr_zh": 4,
+  "ocr_latin": 10,
+  "zh_share": 0.286,
+  "headline_h": 0.0581,
+  "median_h": 0.0543,
+  "type_ratio": 1.07,
+  "text_coverage": 0.035,
+  "ocr_text": "JAP BUHI LUN 蛋飛工檬",
+  "blocks": [
+   {
+    "t": "JAP BUHI LUN",
+    "h": 0.05806223551432288,
+    "x": 0.372834335915943,
+    "y": 0.6912526310926392,
+    "w": 0.5013794618494369
+   },
+   {
+    "t": "蛋飛工檬",
+    "h": 0.05044717817860633,
+    "x": 0.28912743147691977,
+    "y": 0.22506201976012907,
+    "w": 0.12526288687014114
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes a nostalgic, aspirational Hong Kong identity through retro illustration and packaging design."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "JAP BUHT LUN",
+   "why_it_won": "Strong retro aesthetic and detailed illustration create an engaging and unique product packaging design."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "parse_error": "<seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25><seg_25>"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever retro packaging with layered visual puns and cultural references."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "JAP BUHT LUN",
+   "why_it_won": "Clever visual puns and retro packaging design create memorable brand identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever retro packaging with layered visual puns and cultural mashup."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative packaging that blends nostalgia with modern design."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Jap Buht Lun: A Taste of Nostalgia",
+   "why_it_won": "Unique design evokes cultural nostalgia and curiosity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative packaging design with cultural references."
+  }
+ }
+}

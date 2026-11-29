@@ -1,0 +1,155 @@
+{
+ "id": "1793",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "The Economist",
+ "title": "Economist Tabs",
+ "md5": "279c5ff373a53ccd8e0b6a34ab924436",
+ "px": 406,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/110.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:58:46",
+ "A": {
+  "px_w": 406,
+  "px_h": 620,
+  "aspect": 0.655,
+  "white_share": 0.265,
+  "dark_share": 0.0,
+  "saturation": 0.354,
+  "edge_density": 0.025,
+  "text_area": 0.082,
+  "h_seams": 28,
+  "v_seams": 13,
+  "dominant": "#EF9F97"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 28,
+  "ocr_zh": 0,
+  "ocr_latin": 24,
+  "zh_share": 0.0,
+  "headline_h": 0.0801,
+  "median_h": 0.0125,
+  "type_ratio": 6.39,
+  "text_coverage": 0.011,
+  "ocr_text": "ECOHOmIST 111/ he Cosais Tu rletg",
+  "blocks": [
+   {
+    "t": "111/",
+    "h": 0.08010581207275391,
+    "x": 0.44804358463416255,
+    "y": 0.09303902031844369,
+    "w": 0.09403360381381204
+   },
+   {
+    "t": "ECOHOmIST",
+    "h": 0.013081395149230901,
+    "x": 0.6385809333663939,
+    "y": 0.2994186047661769,
+    "w": 0.11308203544325501
+   },
+   {
+    "t": "Tu rletg",
+    "h": 0.0119999999999999,
+    "x": 0.7206208426056002,
+    "y": 0.10299999978372221,
+    "w": 0.059866961996063894
+   },
+   {
+    "t": "he Cosais",
+    "h": 0.011662790775299081,
+    "x": 0.45232816006394105,
+    "y": 0.07699999985027284,
+    "w": 0.08203991023638779
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses page markers to symbolize the depth and breadth of content in The Economist, making it visually engaging."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual metaphor for content density, using page markers to represent numerous topics within The Economist."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The poster effectively uses visual cues (page markers) to represent the magazine's content, making it engaging and relevant to its audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design powerfully conveys editorial density and brand identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist design turns blank space into bold brand statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold red field with colorful tabs visually signals content richness and editorial depth."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of minimalism to convey complex ideas."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Economist",
+   "why_it_won": "Bold simplicity challenges conventional advertising norms."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of color and minimalism to convey a message."
+  }
+ }
+}

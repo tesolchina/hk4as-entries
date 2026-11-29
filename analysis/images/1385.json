@@ -1,0 +1,190 @@
+{
+ "id": "1385",
+ "year": 2003,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "ICI Paints ",
+ "title": "Horse Racing",
+ "md5": "f4f0a809d0ffab87ce3b3e9c4bc31462",
+ "px": 1868,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/054.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:28:01",
+ "A": {
+  "px_w": 1868,
+  "px_h": 2371,
+  "aspect": 0.788,
+  "white_share": 0.319,
+  "dark_share": 0.001,
+  "saturation": 0.096,
+  "edge_density": 0.025,
+  "text_area": 0.069,
+  "h_seams": 35,
+  "v_seams": 23,
+  "dominant": "#E4F4DF"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 90,
+  "ocr_zh": 59,
+  "ocr_latin": 17,
+  "zh_share": 0.776,
+  "headline_h": 0.0349,
+  "median_h": 0.022,
+  "type_ratio": 1.59,
+  "text_coverage": 0.054,
+  "ocr_text": "SFX：感性音樂 MVO：各位聽眾，我係阿強，好感性個呢！ 我一生都同個「七」字結下不解之緣， 開工就用緊利登漆， 就中「三串七」， 一切都係緣份。 SLOGAN:ICI利登漆 油漆師傅心得 CI",
+  "blocks": [
+   {
+    "t": "CI",
+    "h": 0.034883721079834396,
+    "x": 0.11254612633926277,
+    "y": 0.21656976754147816,
+    "w": 0.05904058828088406
+   },
+   {
+    "t": "MVO：各位聽眾，我係阿強，好感性個呢！",
+    "h": 0.026184850760294198,
+    "x": 0.14391144292134744,
+    "y": 0.873524451808265,
+    "w": 0.5202952023491869
+   },
+   {
+    "t": "SFX：感性音樂",
+    "h": 0.022778100951325042,
+    "x": 0.15478493564284884,
+    "y": 0.914199227756562,
+    "w": 0.17937128038426792
+   },
+   {
+    "t": "我一生都同個「七」字結下不解之緣，",
+    "h": 0.02198125379282545,
+    "x": 0.2232472349068875,
+    "y": 0.8372093026855444,
+    "w": 0.4704796997331705
+   },
+   {
+    "t": "SLOGAN:ICI利登漆",
+    "h": 0.021973900207982733,
+    "x": 0.08487084521679836,
+    "y": 0.6829679599297809,
+    "w": 0.2564575718097565
+   },
+   {
+    "t": "一切都係緣份。",
+    "h": 0.02194693840374229,
+    "x": 0.2195571933642289,
+    "y": 0.7238372097071807,
+    "w": 0.1937269419112604
+   },
+   {
+    "t": "開工就用緊利登漆，",
+    "h": 0.021922428330522825,
+    "x": 0.22324723381812905,
+    "y": 0.7993254633642655,
+    "w": 0.2453874510411787
+   },
+   {
+    "t": "就中「三串七」，",
+    "h": 0.021802324870786594,
+    "x": 0.22324723563237142,
+    "y": 0.761627907348319,
+    "w": 0.2232472258410566
+   },
+   {
+    "t": "油漆師傅心得",
+    "h": 0.021802324870786594,
+    "x": 0.2214022179075519,
+    "y": 0.6453488375775842,
+    "w": 0.16789667100926794
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a conversational tone to connect with the audience, implying a personal endorsement of the product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clear, concise, and uses a conversational tone to deliver the message effectively."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a speech bubble to present a testimonial, creating a personal and relatable feel for the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay ties brand to painter’s life story with humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "SFX: 感性音樂",
+   "why_it_won": "Clever wordplay + brand voice in speech bubble format"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay ties brand to personal story with humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of language and design to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "ICI利登漆",
+   "why_it_won": "Effective use of color and text to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "id": "8",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "They Live",
+ "md5": "93342a1461042c072550f8e10172a6a5",
+ "px": 951,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/005b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:57:19",
+ "A": {
+  "px_w": 951,
+  "px_h": 1410,
+  "aspect": 0.674,
+  "white_share": 0.49,
+  "dark_share": 0.005,
+  "saturation": 0.181,
+  "edge_density": 0.039,
+  "text_area": 0.148,
+  "h_seams": 24,
+  "v_seams": 11,
+  "dominant": "#D8D5BA"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 141,
+  "ocr_zh": 0,
+  "ocr_latin": 124,
+  "zh_share": 0.0,
+  "headline_h": 0.0176,
+  "median_h": 0.0148,
+  "type_ratio": 1.19,
+  "text_coverage": 0.023,
+  "ocr_text": "Kley tire. Khey Irautfe Khcy shed teir clothes. paong hag2 panng hrg2 brimg yeu tf messagr. 9 3in s 2ae a3f ja 3no pep Plenr sve Iren RetyirCatt Frienle of thr Curil 515 5988",
+  "blocks": [
+   {
+    "t": "Kley tire. Khey Irautfe",
+    "h": 0.017604651451110898,
+    "x": 0.37068965549808885,
+    "y": 0.4009999997530276,
+    "w": 0.2219827578400292
+   },
+   {
+    "t": "paong hag2 panng hrg2",
+    "h": 0.0172739429473876,
+    "x": 0.3727100710234093,
+    "y": 0.3113349245725564,
+    "w": 0.22657873227263775
+   },
+   {
+    "t": "Khcy shed teir clothes.",
+    "h": 0.016139534473419204,
+    "x": 0.3793103400208288,
+    "y": 0.35450000029761564,
+    "w": 0.21120690591964947
+   },
+   {
+    "t": "brimg yeu tf messagr.",
+    "h": 0.013499999999999956,
+    "x": 0.3857758591480763,
+    "y": 0.18000000000148908,
+    "w": 0.19612069511979557
+   },
+   {
+    "t": "9 3in s 2ae a3f ja 3no pep",
+    "h": 0.013081427574157756,
+    "x": 0.3469827536888822,
+    "y": 0.22529068157483967,
+    "w": 0.2737069059196494
+   },
+   {
+    "t": "Plenr sve Iren RetyirCatt Frienle of thr Curil 515 5988",
+    "h": 0.011651162624359168,
+    "x": 0.26293104133755657,
+    "y": 0.030500000089024537,
+    "w": 0.43318964112052577
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful personification of a tree being cut down evokes empathy and urgency for environmental action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "And one of them gave its life to bring you this message.",
+   "why_it_won": "The personification of the tree effectively conveys the urgency of deforestation, creating a strong emotional appeal."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The personification of the tree being cut down evokes strong empathy, making the environmental message impactful and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional personification of trees drives eco-action with poetic clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Powerful personification evokes empathy; image and text unite for urgent environmental plea."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful personification evokes empathy for trees as living beings."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of nature's voice urging conservation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Save Trees, Save Life",
+   "why_it_won": "Strong emotional appeal through personification."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Conveys a powerful environmental message through personification."
+  }
+ }
+}

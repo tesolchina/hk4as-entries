@@ -1,0 +1,211 @@
+{
+ "id": "3323",
+ "year": 1999,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Saatchi & Saatchi",
+ "advertiser": "Vitasoy",
+ "title": "Wai Pak",
+ "md5": "4a05075f37f504a93ab001375b4ee90e",
+ "px": 1206,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/088.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:56:40",
+ "A": {
+  "px_w": 1206,
+  "px_h": 1587,
+  "aspect": 0.76,
+  "white_share": 0.559,
+  "dark_share": 0.085,
+  "saturation": 0.103,
+  "edge_density": 0.054,
+  "text_area": 0.173,
+  "h_seams": 12,
+  "v_seams": 7,
+  "dominant": "#CCC5BC"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 146,
+  "ocr_zh": 107,
+  "ocr_latin": 8,
+  "zh_share": 0.93,
+  "headline_h": 0.0221,
+  "median_h": 0.0147,
+  "type_ratio": 1.51,
+  "text_coverage": 0.039,
+  "ocr_text": "1.維伯vO：知唔知呀， 香港有中國六百萬人呀， 你明唔明， T1 3. 中國人呀，識唔識呀。 大中國呀，唔係大英，唔係大日本， 你要分清呀， 5. 你搗亂我哋中國 你長到不得了。 你自己話呢？ 2. 歷史就係咁樣㗎！ 我們是中國人呀， 你明不明呀。 城市論 4. 你唔識就唔識講呀， 知唔知。 喜歡你是你 6. Super：喜歡你是你",
+  "blocks": [
+   {
+    "t": "喜歡你是你",
+    "h": 0.022135789871215783,
+    "x": 0.6519691891570127,
+    "y": 0.25855419810114066,
+    "w": 0.1626008184332597
+   },
+   {
+    "t": "城市論",
+    "h": 0.020500000000000074,
+    "x": 0.7609942645322917,
+    "y": 0.5929999998126717,
+    "w": 0.053537283445659445
+   },
+   {
+    "t": "6. Super：喜歡你是你",
+    "h": 0.018948972702026334,
+    "x": 0.5350735775893489,
+    "y": 0.09855399846997948,
+    "w": 0.18225611636513162
+   },
+   {
+    "t": "5. 你搗亂我哋中國",
+    "h": 0.01762172889709468,
+    "x": 0.07051312945531621,
+    "y": 0.10006470930064792,
+    "w": 0.14581609023244757
+   },
+   {
+    "t": "4. 你唔識就唔識講呀，",
+    "h": 0.01742031669616695,
+    "x": 0.5351496005974176,
+    "y": 0.4067184975442695,
+    "w": 0.1801361284757914
+   },
+   {
+    "t": "2. 歷史就係咁樣㗎！",
+    "h": 0.017238624572754047,
+    "x": 0.5389707523279443,
+    "y": 0.7148746382720104,
+    "w": 0.16296226099917765
+   },
+   {
+    "t": "我們是中國人呀，",
+    "h": 0.015000000000000013,
+    "x": 0.5659655831997917,
+    "y": 0.6959999997794437,
+    "w": 0.13575525785747333
+   },
+   {
+    "t": "你自己話呢？",
+    "h": 0.014949956893920868,
+    "x": 0.09555144615907178,
+    "y": 0.062292463428423206,
+    "w": 0.10144012852718955
+   },
+   {
+    "t": "香港有中國六百萬人呀，",
+    "h": 0.014709302425384485,
+    "x": 0.09942638355167242,
+    "y": 0.6974999999346534,
+    "w": 0.1873804995888158
+   },
+   {
+    "t": "1.維伯vO：知唔知呀，",
+    "h": 0.014604650974273659,
+    "x": 0.07456978876439362,
+    "y": 0.716500000085978,
+    "w": 0.18546845285516034
+   },
+   {
+    "t": "3. 中國人呀，識唔識呀。",
+    "h": 0.01456976747512817,
+    "x": 0.07074569445196731,
+    "y": 0.40843023267693124,
+    "w": 0.19694073325709294
+   },
+   {
+    "t": "大中國呀，唔係大英，唔係大日本，",
+    "h": 0.01456976747512817,
+    "x": 0.0956022937505392,
+    "y": 0.389499999862828,
+    "w": 0.27533460918225744
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "This campaign uses a documentary style to convey a strong, urgent message about national identity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "喜歡你是你",
+   "why_it_won": "The ad uses a series of documentary-style images and text to create a strong, urgent message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The board uses documentary-style photos and text to convey a strong, urgent message about Chinese identity and history."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns + cultural irony resonate deeply with local audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "喜歡你是你",
+   "why_it_won": "Clever twist: political tension resolved by juice brand's simple message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever cultural commentary through layered visuals and text."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative portrayal of everyday scenarios."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "喜歡你是你",
+   "why_it_won": "Clever use of irony to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures cultural commentary through humor and observation."
+  }
+ }
+}

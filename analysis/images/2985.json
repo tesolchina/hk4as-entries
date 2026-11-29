@@ -1,0 +1,141 @@
+{
+ "id": "2985",
+ "year": 2010,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Hong Kong",
+ "advertiser": "Hong Kong International Airport",
+ "title": "strings / needles / embossed",
+ "md5": "5d008fa697374eedb0c67dc61bfd9f34",
+ "px": 2500,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/I-54-0814_1__strings3D.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:08:52",
+ "A": {
+  "px_w": 2500,
+  "px_h": 2159,
+  "aspect": 1.158,
+  "white_share": 0.03,
+  "dark_share": 0.0,
+  "saturation": 0.242,
+  "edge_density": 0.101,
+  "text_area": 0.331,
+  "h_seams": 12,
+  "v_seams": 15,
+  "dominant": "#C699B4"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 24,
+  "ocr_zh": 0,
+  "ocr_latin": 24,
+  "zh_share": 0.0,
+  "headline_h": 0.0204,
+  "median_h": 0.0168,
+  "type_ratio": 1.22,
+  "text_coverage": 0.002,
+  "ocr_text": "V XAEV WIAKTEI Art in Airport",
+  "blocks": [
+   {
+    "t": "V XAEV WIAKTEI",
+    "h": 0.0204108132256402,
+    "x": 0.7682328570696284,
+    "y": 0.28144677347532965,
+    "w": 0.07411917724609385
+   },
+   {
+    "t": "Art in Airport",
+    "h": 0.013155903639616717,
+    "x": 0.7496332711634377,
+    "y": 0.31186548727106234,
+    "w": 0.04878354492187498
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of string art to create a visually engaging and textured typographic design for an airport art program."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Art in Airport",
+   "why_it_won": "Innovative use of string art to represent connectivity and the concept of an airport as a hub."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The string art creates a unique texture, making the word \"AIRPORT\" stand out in a creative way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative thread art transforms airport signage into tactile experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Art in Airport",
+   "why_it_won": "Tactile typography transforms airport into art, inviting wonder through thread."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold text emerges from chaotic threads, merging order and disorder visually."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of airport connectivity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Art in Airport",
+   "why_it_won": "Innovative representation of airport experience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of color and form to represent an airport."
+  }
+ }
+}

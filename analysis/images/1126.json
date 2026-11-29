@@ -1,0 +1,162 @@
+{
+ "id": "1126",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Whitehall Limited",
+ "title": "Applause",
+ "md5": "815a4f99b6ef58dfc7f206675bea21ab",
+ "px": 1028,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/041.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:11:02",
+ "A": {
+  "px_w": 1028,
+  "px_h": 1180,
+  "aspect": 0.871,
+  "white_share": 0.156,
+  "dark_share": 0.0,
+  "saturation": 0.071,
+  "edge_density": 0.019,
+  "text_area": 0.059,
+  "h_seams": 38,
+  "v_seams": 33,
+  "dominant": "#7E797A"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 49,
+  "ocr_zh": 13,
+  "ocr_latin": 36,
+  "zh_share": 0.265,
+  "headline_h": 0.0272,
+  "median_h": 0.0195,
+  "type_ratio": 1.4,
+  "text_coverage": 0.013,
+  "ocr_text": "無装美人口 白宮痔濟產品系列 PREPARATIONH SURRD SIIORIES PREPARALON E",
+  "blocks": [
+   {
+    "t": "PREPARATIONH",
+    "h": 0.02719547843933101,
+    "x": 0.5829370762773066,
+    "y": 0.1425921168741392,
+    "w": 0.12128260160286308
+   },
+   {
+    "t": "白宮痔濟產品系列",
+    "h": 0.02499999999999991,
+    "x": 0.582637733878238,
+    "y": 0.21200000010106868,
+    "w": 0.20200333009494298
+   },
+   {
+    "t": "無装美人口",
+    "h": 0.019487525939941408,
+    "x": 0.5825686083920107,
+    "y": 0.2467969347206561,
+    "w": 0.10531353430414037
+   },
+   {
+    "t": "PREPARALON E",
+    "h": 0.014629206657409632,
+    "x": 0.6258959632000156,
+    "y": 0.10425693528242497,
+    "w": 0.093837654823277
+   },
+   {
+    "t": "SURRD SIIORIES",
+    "h": 0.012390246391296378,
+    "x": 0.6208802085324523,
+    "y": 0.13721610275618357,
+    "w": 0.07880469934264223
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a humorous contrast between a serious audience and the discomfort of hemorrhoids, making it memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "痔瘡又發作?",
+   "why_it_won": "Subtle visual metaphor for discomfort in public, relatable to the product's purpose."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses a relatable scenario (audience discomfort) to subtly introduce the product, creating a memorable and effective message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Juxtaposes crowd drama with product calm, smart visual contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "白宮痔瘡產品系列",
+   "why_it_won": "Irony in crowd photo vs. hemorrhoid cream; bold, dark humor wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Real crowd scene contrasts with product's clinical calm, subtly selling relief."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Captures genuine audience reaction effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "Preparation H: For When You Need Relief",
+   "why_it_won": "Clever juxtaposition of applause and product use."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of audience engagement."
+  }
+ }
+}

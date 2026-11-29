@@ -1,0 +1,126 @@
+{
+ "id": "198",
+ "year": 1992,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Cathay Pacific Airways",
+ "title": "Renaissance Brochure",
+ "md5": "9a8cc0ac7c0d6442081636113f73f939",
+ "px": 1985,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/072.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:03:39",
+ "A": {
+  "px_w": 1985,
+  "px_h": 2699,
+  "aspect": 0.735,
+  "white_share": 0.549,
+  "dark_share": 0.088,
+  "saturation": 0.151,
+  "edge_density": 0.026,
+  "text_area": 0.091,
+  "h_seams": 33,
+  "v_seams": 19,
+  "dominant": "#D4C6C2"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant design and high-quality illustrations effectively convey the premium experience of Cathay Pacific First Class."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "CATHAY PACIFIC FIRST",
+   "why_it_won": "The elegant design and curated art evoke a sense of luxury and sophistication, aligning perfectly with a premium travel experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The book's design is elegant and sophisticated, with a classic, timeless feel. The use of illustrations adds a unique touch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant personification of luxury travel through historical art"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "CATHAY PACIFIC FIRST",
+   "why_it_won": "Luxury reimagined through regal, dreamlike visuals that elevate brand prestige."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant fusion of luxury branding and classical artistry"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of cultural themes."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Gateway Pacific East",
+   "why_it_won": "Unique visual storytelling through illustrations."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative design and visual storytelling."
+  }
+ }
+}

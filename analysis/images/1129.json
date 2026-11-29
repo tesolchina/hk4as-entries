@@ -1,0 +1,148 @@
+{
+ "id": "1129",
+ "year": 2001,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Whitehall Limited",
+ "title": "Sheer",
+ "md5": "09114c395d833d90407b7f49dc44ad09",
+ "px": 1040,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/047.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:11:17",
+ "A": {
+  "px_w": 1040,
+  "px_h": 1168,
+  "aspect": 0.89,
+  "white_share": 0.106,
+  "dark_share": 0.0,
+  "saturation": 0.071,
+  "edge_density": 0.033,
+  "text_area": 0.128,
+  "h_seams": 22,
+  "v_seams": 19,
+  "dominant": "#676664"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 22,
+  "ocr_zh": 12,
+  "ocr_latin": 9,
+  "zh_share": 0.571,
+  "headline_h": 0.2602,
+  "median_h": 0.0378,
+  "type_ratio": 6.88,
+  "text_coverage": 0.019,
+  "ocr_text": "隨意識流， WHITEHALL 美國白宮優質產品",
+  "blocks": [
+   {
+    "t": "隨意識流，",
+    "h": 0.2601744079589844,
+    "x": 0.19738987330791222,
+    "y": 0.5959302388816438,
+    "w": 0.05057098731566009
+   },
+   {
+    "t": "WHITEHALL",
+    "h": 0.03779069900512699,
+    "x": 0.6965742265340064,
+    "y": 0.15988372042233956,
+    "w": 0.10766720718212341
+   },
+   {
+    "t": "美國白宮優質產品",
+    "h": 0.015000000000000013,
+    "x": 0.6802610099032895,
+    "y": 0.1175000000089722,
+    "w": 0.13703099797280982
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Elegant illustration and typography create a serene, aspirational mood, subtly promoting quality and design."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "隨意識流",
+   "why_it_won": "The ethereal illustration and flowing text create a sense of calm and sophistication, hinting at quality."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The illustration is visually appealing and the overall layout is clean and professional."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant visual metaphor for fluidity and safety in design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "隨意識流",
+   "why_it_won": "Elegant visual metaphor for fluidity; poetic text elevates brand sophistication."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant visual pun blends text and flowing form seamlessly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique visual storytelling and artistic execution."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Flowing with Intent",
+   "why_it_won": "Strong visual narrative and emotional resonance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captivating visual storytelling through abstract elements."
+  }
+ }
+}

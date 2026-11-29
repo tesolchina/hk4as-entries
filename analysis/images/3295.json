@@ -1,0 +1,183 @@
+{
+ "id": "3295",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Fat Free Advertising",
+ "advertiser": "Turner International Asia Pacific Ltd",
+ "title": "The Big Picture",
+ "md5": "d3a7d82e03630a010926a29449805761",
+ "px": 1005,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/028.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:54:15",
+ "A": {
+  "px_w": 1005,
+  "px_h": 1364,
+  "aspect": 0.737,
+  "white_share": 0.22,
+  "dark_share": 0.073,
+  "saturation": 0.454,
+  "edge_density": 0.054,
+  "text_area": 0.183,
+  "h_seams": 19,
+  "v_seams": 1,
+  "dominant": "#6D7F96"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 128,
+  "ocr_zh": 0,
+  "ocr_latin": 118,
+  "zh_share": 0.0,
+  "headline_h": 0.0536,
+  "median_h": 0.0373,
+  "type_ratio": 1.44,
+  "text_coverage": 0.088,
+  "ocr_text": "THE WORLD'S MEWS LEADER .. to gain a true understanding of world events， you need to see ... THE WOKID'S NEWS LEADER the big picture. Nd wide Web ots CNN.com",
+  "blocks": [
+   {
+    "t": "the big",
+    "h": 0.05363631820678716,
+    "x": 0.6312797680462705,
+    "y": 0.1366042665602929,
+    "w": 0.21028151699775266
+   },
+   {
+    "t": "of world events，",
+    "h": 0.04820560073852531,
+    "x": 0.3047497715021917,
+    "y": 0.6679455222481409,
+    "w": 0.3949958873733251
+   },
+   {
+    "t": "picture.",
+    "h": 0.04363563537597659,
+    "x": 0.7288035992331893,
+    "y": 0.09025463955500379,
+    "w": 0.2179903110623198
+   },
+   {
+    "t": ".. to gain a true understanding",
+    "h": 0.037832370758056566,
+    "x": 0.11433049319717983,
+    "y": 0.7310586354203175,
+    "w": 0.7437708529882548
+   },
+   {
+    "t": "you need to see ...",
+    "h": 0.03675992584228527,
+    "x": 0.2816965463620076,
+    "y": 0.6146752765651375,
+    "w": 0.44430881536475997
+   },
+   {
+    "t": "THE WORLD'S MEWS LEADER",
+    "h": 0.011732558250427183,
+    "x": 0.10059171576541265,
+    "y": 0.8559999998079444,
+    "w": 0.1558185406585238
+   },
+   {
+    "t": "Nd wide Web ots CNN.com",
+    "h": 0.009000000000000008,
+    "x": 0.8343195277297946,
+    "y": 0.026000000134259627,
+    "w": 0.10650887353449368
+   },
+   {
+    "t": "THE WOKID'S NEWS LEADER",
+    "h": 0.008720930099487267,
+    "x": 0.10453648711218715,
+    "y": 0.3662790698399505,
+    "w": 0.14595661137450178
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Effectively uses a two-panel layout to convey the importance of seeing the full context of news stories."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "... to gain a true understanding of world events, you need to see ... the big picture.",
+   "why_it_won": "Effectively uses a powerful image to convey the importance of comprehensive news coverage."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses contrast between a small TV screen and a large, impactful image to convey the importance of seeing the \"big picture\" for understanding world events."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful contrast between TV snippet and real devastation"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "to gain a true understanding of world events, you need to see ... the big picture.",
+   "why_it_won": "Powerful photo + text combo conveys urgency and scale of global crises."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful contrast between TV snippet and real devastation."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for understanding global events."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "... the big picture.",
+   "why_it_won": "Effective use of irony to convey a serious message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Powerful message about understanding global events."
+  }
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "id": "1466",
+ "year": 2004,
+ "group": "Radio / Audio",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "SPCA",
+ "title": "Mind Soothing Chant",
+ "md5": "b2dca033c6603b16bc556a7d4f01f4ab",
+ "px": 792,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/067.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:34:52",
+ "A": {
+  "px_w": 792,
+  "px_h": 1182,
+  "aspect": 0.67,
+  "white_share": 0.917,
+  "dark_share": 0.033,
+  "saturation": 0.03,
+  "edge_density": 0.053,
+  "text_area": 0.15,
+  "h_seams": 41,
+  "v_seams": 14,
+  "dominant": "#EFF0F1"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 89,
+  "ocr_zh": 46,
+  "ocr_latin": 36,
+  "zh_share": 0.561,
+  "headline_h": 0.058,
+  "median_h": 0.0476,
+  "type_ratio": 1.22,
+  "text_coverage": 0.185,
+  "ocr_text": "SPCA 愛護動物協會 SPCA “Mind Soothing Chant” Radio 30\" SFX：正氣心經 MVO：七情六慾 無比煎熬 正氣心經 難斷苦惱 情慾無崖 唯絕育是岸 善心施主 愛護動物協會見",
+  "blocks": [
+   {
+    "t": "正氣心經 難斷苦惱",
+    "h": 0.057968053817749055,
+    "x": 0.4771574422751707,
+    "y": 0.23204309032028092,
+    "w": 0.4804363649282882
+   },
+   {
+    "t": "情慾無崖 唯絕育是岸",
+    "h": 0.05739606857299806,
+    "x": 0.4214083850326226,
+    "y": 0.15311154272769023,
+    "w": 0.5360403032445196
+   },
+   {
+    "t": "善心施主 愛護動物協會見",
+    "h": 0.05016666603088382,
+    "x": 0.31677017646647754,
+    "y": 0.07900000066627055,
+    "w": 0.6459627521571828
+   },
+   {
+    "t": "MVO：七情六慾 無比煎熬",
+    "h": 0.050000000000000044,
+    "x": 0.29192546001722175,
+    "y": 0.3125000000242719,
+    "w": 0.6645962843254432
+   },
+   {
+    "t": "SPCA",
+    "h": 0.04519767379760742,
+    "x": 0.5965292871451645,
+    "y": 0.8080000007777829,
+    "w": 0.2342733126967701
+   },
+   {
+    "t": "愛護動物協會",
+    "h": 0.039399723052978564,
+    "x": 0.5985710614632384,
+    "y": 0.7635600970660548,
+    "w": 0.3494806545883862
+   },
+   {
+    "t": "SFX：正氣心經",
+    "h": 0.03779069900512699,
+    "x": 0.5639913197135397,
+    "y": 0.4752906970381342,
+    "w": 0.38611714377332096
+   },
+   {
+    "t": "SPCA “Mind Soothing Chant” Radio 30\"",
+    "h": 0.032471580505371134,
+    "x": 0.28827507278492265,
+    "y": 0.6754883721970553,
+    "w": 0.6664529373396688
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "This is a radio ad script, not a visual ad. It won for its creative use of sound and language."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "SPCA \"Mind Soothing Chant\" Radio 30\"",
+   "why_it_won": "It's a radio script, not a visual ad. The board presents the script clearly."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "This is a radio ad script, not a visual ad. It's a text-based entry for a radio spot."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist type-driven concept with cultural resonance"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever text-only execution; cultural wordplay elevates animal welfare message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design with clear message and cultural resonance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to animal welfare awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "SPCA 'Mind Soothing Chant' Radio 30",
+   "why_it_won": "Effective communication of a calming message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Promotes animal welfare in a calming manner."
+  }
+ }
+}

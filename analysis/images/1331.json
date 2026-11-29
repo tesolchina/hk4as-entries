@@ -1,0 +1,148 @@
+{
+ "id": "1331",
+ "year": 2003,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Greenpeace",
+ "title": "After School Uniform/Slippers/Spectacles",
+ "md5": "926169c269b797facbf00e73411f47bd",
+ "px": 1789,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/013.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:24:37",
+ "A": {
+  "px_w": 1789,
+  "px_h": 2318,
+  "aspect": 0.772,
+  "white_share": 0.084,
+  "dark_share": 0.056,
+  "saturation": 0.163,
+  "edge_density": 0.017,
+  "text_area": 0.051,
+  "h_seams": 45,
+  "v_seams": 38,
+  "dominant": "#A9A093"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 108,
+  "ocr_zh": 0,
+  "ocr_latin": 104,
+  "zh_share": 0.0,
+  "headline_h": 0.0945,
+  "median_h": 0.019,
+  "type_ratio": 4.97,
+  "text_coverage": 0.013,
+  "ocr_text": "www.greenpeace-china.org Who knows what long term effects Genetically Engineered food could have on your family？ GREENPERCE",
+  "blocks": [
+   {
+    "t": "www.greenpeace-china.org",
+    "h": 0.0944767409712205,
+    "x": 0.03383458124468381,
+    "y": 0.8764534911604653,
+    "w": 0.011278206276494035
+   },
+   {
+    "t": "GREENPERCE",
+    "h": 0.01902075776568357,
+    "x": 0.7932330855598875,
+    "y": 0.052200172651209686,
+    "w": 0.15601503169736386
+   },
+   {
+    "t": "Who knows what long term effects Genetically Engineered food could have on your family？",
+    "h": 0.01574926647880759,
+    "x": 0.24239780638389796,
+    "y": 0.055080952707404096,
+    "w": 0.5490337350515014
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the glasses with multiple lenses effectively highlights the unknown long-term effects of GE food."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Who knows what long term effects Genetically Engineered food could have on your family?",
+   "why_it_won": "Subtle visual metaphor for uncertainty, paired with a direct question, effectively raises concern about GE food."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The image uses a common object (glasses) to represent a person, making the message relatable and personal. The question posed creates urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Glasses on papers imply unseen risks of GMOs—quiet, powerful, and unsettling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Who knows what long term effects Genetically Engineered food could have on your family?",
+   "why_it_won": "Quiet domestic scene implies hidden danger; text delivers urgent, personal warning."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Glasses symbolize clarity; ironic contrast with GMO uncertainty."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Thought-provoking visual on food safety."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Who knows what long term effects?",
+   "why_it_won": "Effective visual metaphor for uncertainty."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about genetically engineered food."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "1467",
+ "year": 2004,
+ "group": "Radio / Audio",
+ "medal": "Silver",
+ "agency": "Foote Cone & Belding ",
+ "advertiser": "SC Johnson ",
+ "title": "Sad Music",
+ "md5": "5fdd6ab5866518ea66d176d87bab091d",
+ "px": 1152,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/069.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:34:57",
+ "A": {
+  "px_w": 1152,
+  "px_h": 1710,
+  "aspect": 0.674,
+  "white_share": 0.922,
+  "dark_share": 0.034,
+  "saturation": 0.022,
+  "edge_density": 0.062,
+  "text_area": 0.169,
+  "h_seams": 34,
+  "v_seams": 11,
+  "dominant": "#F0EFEF"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 162,
+  "ocr_zh": 93,
+  "ocr_latin": 46,
+  "zh_share": 0.669,
+  "headline_h": 0.0458,
+  "median_h": 0.0276,
+  "type_ratio": 1.66,
+  "text_coverage": 0.151,
+  "ocr_text": "拜高 Baygon® Baygon Mosquito Spray Radio 30\" SFX：蚊聲（聲音從左至右，再從右至左盤旋） 一下拍掌聲（蚊聲仍然繼續，效果煩擾） 第二下拍掌聲 噴水聲 蚊聲轉為粵語長片悲慘音樂的旋律Meditation （聲音漸少，最後有少許走音） FVO：（語氣陰沉、冷漠） 好慘哩？！ 因為用咗拜高滅蚊噴霧吖嘛…. 嘿嘿嘿嘿嘿.",
+  "blocks": [
+   {
+    "t": "因為用咗拜高滅蚊噴霧吖嘛….",
+    "h": 0.045830986022949216,
+    "x": 0.45611360595592065,
+    "y": 0.1204917126727516,
+    "w": 0.5014236857700065
+   },
+   {
+    "t": "好慘哩？！",
+    "h": 0.03949999999999998,
+    "x": 0.8060344812243869,
+    "y": 0.18000000078799228,
+    "w": 0.1573275897198686
+   },
+   {
+    "t": "SFX：蚊聲（聲音從左至右，再從右至左盤旋）",
+    "h": 0.037666666030883755,
+    "x": 0.18518520108210743,
+    "y": 0.6083333333490897,
+    "w": 0.771604905850102
+   },
+   {
+    "t": "Baygon®",
+    "h": 0.0298360939025879,
+    "x": 0.7767120921003217,
+    "y": 0.8448245420829994,
+    "w": 0.10949622134426584
+   },
+   {
+    "t": "嘿嘿嘿嘿嘿.",
+    "h": 0.029376699447631882,
+    "x": 0.7324574105528974,
+    "y": 0.07509328760568834,
+    "w": 0.22928644287833833
+   },
+   {
+    "t": "一下拍掌聲（蚊聲仍然繼續，效果煩擾）",
+    "h": 0.02766279125213611,
+    "x": 0.3038793062760931,
+    "y": 0.5609999997214039,
+    "w": 0.6551724215997079
+   },
+   {
+    "t": "FVO：（語氣陰沉、冷漠）",
+    "h": 0.02762790679931637,
+    "x": 0.5409482753058019,
+    "y": 0.23837209295437334,
+    "w": 0.41810345295982465
+   },
+   {
+    "t": "（聲音漸少，最後有少許走音）",
+    "h": 0.02761627960205071,
+    "x": 0.467672405069897,
+    "y": 0.34593023230261954,
+    "w": 0.4913793275193575
+   },
+   {
+    "t": "蚊聲轉為粵語長片悲慘音樂的旋律Meditation",
+    "h": 0.026499999999999968,
+    "x": 0.18965518944183846,
+    "y": 0.3994999996280759,
+    "w": 0.7672413449612853
+   },
+   {
+    "t": "第二下拍掌聲",
+    "h": 0.026434158325195245,
+    "x": 0.7284141936794465,
+    "y": 0.5071317580600614,
+    "w": 0.22851644000950488
+   },
+   {
+    "t": "噴水聲",
+    "h": 0.026162790298461913,
+    "x": 0.842672412124024,
+    "y": 0.45348837232235994,
+    "w": 0.11206896863988314
+   },
+   {
+    "t": "Baygon Mosquito Spray Radio 30\"",
+    "h": 0.02256178665161135,
+    "x": 0.5687401688449485,
+    "y": 0.7522656102002179,
+    "w": 0.3906211060656992
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses sound effects and dialogue to create a humorous and memorable radio ad for mosquito spray."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Baygon Mosquito Spray Radio 30\"",
+   "why_it_won": "Cleverly uses a radio script to convey the product's effectiveness with humor."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses sound effects and a dramatic narrative to humorously depict the demise of a mosquito, highlighting the product's effectiveness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Audio storytelling turns annoyance into dark humor, winning with wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Audio script as visual ad—clever, immersive, and award-worthy storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative audio storytelling turns mosquito annoyance into dark humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of sound effects to convey product benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Baygon Mosquito Spray Radio 30\"",
+   "why_it_won": "Creative use of sound effects in advertising."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of sound effects in advertising."
+  }
+ }
+}

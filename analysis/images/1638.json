@@ -1,0 +1,141 @@
+{
+ "id": "1638",
+ "year": 2005,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Cathay Pacific Airways",
+ "title": "Key Chain",
+ "md5": "1d4383a79c72724dd4110132d1255498",
+ "px": 1754,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/098.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:40:36",
+ "A": {
+  "px_w": 1754,
+  "px_h": 925,
+  "aspect": 1.896,
+  "white_share": 0.197,
+  "dark_share": 0.0,
+  "saturation": 0.055,
+  "edge_density": 0.058,
+  "text_area": 0.273,
+  "h_seams": 5,
+  "v_seams": 1,
+  "dominant": "#797675"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 10,
+  "ocr_zh": 9,
+  "ocr_latin": 1,
+  "zh_share": 0.9,
+  "headline_h": 0.0248,
+  "median_h": 0.0235,
+  "type_ratio": 1.06,
+  "text_coverage": 0.003,
+  "ocr_text": "國素航空公司 半八E受",
+  "blocks": [
+   {
+    "t": "國素航空公司",
+    "h": 0.02483782053446182,
+    "x": 0.7238372090636983,
+    "y": 0.11290322601265268,
+    "w": 0.10174418640136718
+   },
+   {
+    "t": "半八E受",
+    "h": 0.022082999263814074,
+    "x": 0.9156976737276247,
+    "y": 0.11290322619872062,
+    "w": 0.04360465240478517
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective storytelling through a sequence of emotional moments, culminating in a positive brand association."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "國泰航空公司 非凡感受",
+   "why_it_won": "Effectively uses a sequence of images to tell a story, creating an emotional connection with the viewer."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The sequence of images tells a story of comfort and care, likely for an airline, creating an emotional connection."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling elevates airline service to human experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "飛躍人生 非凡感受",
+   "why_it_won": "Emotional storytelling elevates airline service into aspirational life moments."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional narrative across frames, subtle luxury, human moments"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures emotional moments of passengers and crew."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Connecting People Through Moments",
+   "why_it_won": "Captures emotional depth in everyday interactions."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures human emotions in a relatable context."
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "3190",
+ "year": 2014,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Hong Kong",
+ "advertiser": "Coffee Academics",
+ "title": "Global Yawning Campaign",
+ "md5": "ae5091b54cd027c57365bd1f1b04879c",
+ "px": 1769,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/C-42-0138_1__Coffee%20Academics%20Office.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:24:18",
+ "A": {
+  "px_w": 1769,
+  "px_h": 1448,
+  "aspect": 1.222,
+  "white_share": 0.025,
+  "dark_share": 0.001,
+  "saturation": 0.239,
+  "edge_density": 0.178,
+  "text_area": 0.66,
+  "h_seams": 4,
+  "v_seams": 0,
+  "dominant": "#C8BBAD"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 86,
+  "ocr_zh": 0,
+  "ocr_latin": 79,
+  "zh_share": 0.0,
+  "headline_h": 0.0124,
+  "median_h": 0.0124,
+  "type_ratio": 1.0,
+  "text_coverage": 0.004,
+  "ocr_text": "A SR YIU NA STREET CAISEWAY BAY WANCRAI STORE: 35-45 IOAKSTOK BOAD WANCRRI WUW TIE-COFSEACSDENICS CON",
+  "blocks": [
+   {
+    "t": "SR YIU NA STREET CAISEWAY BAY",
+    "h": 0.012411346947899471,
+    "x": 0.6380813945819143,
+    "y": 0.021276596042799967,
+    "w": 0.09447674560546881
+   },
+   {
+    "t": "WANCRAI STORE: 35-45 IOAKSTOK BOAD WANCRRI",
+    "h": 0.01241134694789936,
+    "x": 0.7456395373105392,
+    "y": 0.021276596037870688,
+    "w": 0.13808139038085943
+   },
+   {
+    "t": "WUW TIE-COFSEACSDENICS CON",
+    "h": 0.01241134694789936,
+    "x": 0.8938953485468428,
+    "y": 0.021276596046834295,
+    "w": 0.09011627960205071
+   },
+   {
+    "t": "A",
+    "h": 0.01063829755026191,
+    "x": 0.6511627907026247,
+    "y": 0.5372340428206137,
+    "w": 0.010174418449401923
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses visual exaggeration and a pun to link coffee consumption with reducing CO2 emissions and global warming."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "REDUCE EMISSIONS. END GLOBAL YAWNING. SAVE THE PLANET ONE CUP AT A TIME",
+   "why_it_won": "Cleverly uses visual exaggeration and a pun to link coffee consumption with environmental action in a memorable way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on \"global warming\" and \"global yawning\" with CO2 clouds and coffee, effectively conveying the message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun links coffee, yawns, and CO2 emissions with satirical depth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clear, playful UI guide simplifies tech setup for mass users."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on coffee cups and CO2 emissions, blending humor with environmental message."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative approach to environmental awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "REDUCE EMISSIONS, END GLOBAL YAWNING",
+   "why_it_won": "Creative depiction of environmental awareness through humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative depiction of environmental issues through humor."
+  }
+ }
+}

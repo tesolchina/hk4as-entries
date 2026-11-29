@@ -1,0 +1,176 @@
+{
+ "id": "1259",
+ "year": 2002,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Foote Cone & Belding ",
+ "advertiser": "Watsons Water ",
+ "title": "Life",
+ "md5": "87b2d90dba6a23a8f5e0173ca27a4af6",
+ "px": 1859,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/055.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:19:28",
+ "A": {
+  "px_w": 1859,
+  "px_h": 2429,
+  "aspect": 0.765,
+  "white_share": 0.362,
+  "dark_share": 0.116,
+  "saturation": 0.089,
+  "edge_density": 0.025,
+  "text_area": 0.109,
+  "h_seams": 44,
+  "v_seams": 15,
+  "dominant": "#8F8D89"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 160,
+  "ocr_zh": 0,
+  "ocr_latin": 130,
+  "zh_share": 0.0,
+  "headline_h": 0.0251,
+  "median_h": 0.0161,
+  "type_ratio": 1.56,
+  "text_coverage": 0.03,
+  "ocr_text": "I. Vo: You're 8o%water when you're born. 3.vo:What does water do for you？ JS yOUr DOQy 5. vo: It's your body. 2. VO:65%when you grow up and 50% when you retire. 4. VO: Think about it. watsons Water",
+  "blocks": [
+   {
+    "t": "watsons Water",
+    "h": 0.025102880658436244,
+    "x": 0.6242884264094093,
+    "y": 0.18148148118605056,
+    "w": 0.2485768471994707
+   },
+   {
+    "t": "4. VO: Think about it.",
+    "h": 0.01996875339084203,
+    "x": 0.5099768090342948,
+    "y": 0.3631505361735414,
+    "w": 0.16014496177755377
+   },
+   {
+    "t": "JS yOUr DOQy",
+    "h": 0.01747884711120362,
+    "x": 0.14589287660198463,
+    "y": 0.18333150355670735,
+    "w": 0.17119462208081315
+   },
+   {
+    "t": "5. vo: It's your body.",
+    "h": 0.016111589753578737,
+    "x": 0.015180267522884816,
+    "y": 0.036213991949205604,
+    "w": 0.15939278551327285
+   },
+   {
+    "t": "2. VO:65%when you grow up and 50% when you retire.",
+    "h": 0.016079290413562153,
+    "x": 0.508538906098268,
+    "y": 0.6917695470919878,
+    "w": 0.42884249123193885
+   },
+   {
+    "t": "3.vo:What does water do for you？",
+    "h": 0.014558809382434812,
+    "x": 0.015180269735548849,
+    "y": 0.3662551440381113,
+    "w": 0.25426944199428764
+   },
+   {
+    "t": "I. Vo: You're 8o%water when you're born.",
+    "h": 0.01327040833210269,
+    "x": 0.015180262668994566,
+    "y": 0.6933139535758321,
+    "w": 0.3092979185042843
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Effectively uses visual contrast of hands to highlight the importance of water throughout life, creating a compelling message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Effectively uses visual contrast and a narrative to highlight the importance of hydration throughout life."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a compelling narrative about the body's water content throughout life, culminating in a strong call to action for Watsons Water."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor linking water to aging body, emotionally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Powerful visual metaphor linking water to aging body, subtle brand reveal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for hydration across life stages."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative portrayal of water's significance in life stages."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "It's your body.",
+   "why_it_won": "Strong visual metaphor for hydration."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Thought-provoking representation of water's role in life."
+  }
+ }
+}

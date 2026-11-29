@@ -1,0 +1,148 @@
+{
+ "id": "1722",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "HSBC",
+ "title": "Green Credit Card Launch Campaign - Bring More Green to Hong Kong",
+ "md5": "b961b1c8d5167fb1b16d7a95b0d3871a",
+ "px": 561,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/390.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:52:37",
+ "A": {
+  "px_w": 561,
+  "px_h": 414,
+  "aspect": 1.355,
+  "white_share": 0.01,
+  "dark_share": 0.0,
+  "saturation": 0.159,
+  "edge_density": 0.056,
+  "text_area": 0.179,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#A19889"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 26,
+  "ocr_zh": 12,
+  "ocr_latin": 8,
+  "zh_share": 0.6,
+  "headline_h": 0.0353,
+  "median_h": 0.032,
+  "type_ratio": 1.1,
+  "text_coverage": 0.009,
+  "ocr_text": "SF1526 •前9家薩接产用作推行起 SgaEen吸国",
+  "blocks": [
+   {
+    "t": "SF1526",
+    "h": 0.035312717199971644,
+    "x": 0.7974508038409737,
+    "y": 0.3189578144001989,
+    "w": 0.06207513427734379
+   },
+   {
+    "t": "•前9家薩接产用作推行起",
+    "h": 0.03200482417574424,
+    "x": 0.8033795814842424,
+    "y": 0.29180814117231424,
+    "w": 0.15633354187011717
+   },
+   {
+    "t": "SgaEen吸国",
+    "h": 0.026825636059934155,
+    "x": 0.8123983950430366,
+    "y": 0.25922497750606943,
+    "w": 0.08305204772949215
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective use of various outdoor media to promote a green-themed campaign, creating widespread brand presence."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Demonstrates widespread, integrated campaign execution across various urban touchpoints."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Comprehensive campaign showcasing brand integration across diverse urban environments."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Green branding unified across urban touchpoints with clever visual puns."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Creative green branding across urban spaces, unified visual identity"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative green branding across urban spaces, unified theme"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of greenery to promote sustainability."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Green Initiatives in Urban Spaces",
+   "why_it_won": "Innovative use of greenery in urban advertising."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of greenery in urban settings."
+  }
+ }
+}

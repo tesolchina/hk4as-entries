@@ -1,0 +1,134 @@
+{
+ "id": "1164",
+ "year": 2001,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Advertising",
+ "advertiser": "The Economist ",
+ "title": "Rest Your Case",
+ "md5": "563caa6e1879f04daf0cdaba5027fe37",
+ "px": 824,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/099.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:13:51",
+ "A": {
+  "px_w": 824,
+  "px_h": 1269,
+  "aspect": 0.649,
+  "white_share": 0.244,
+  "dark_share": 0.0,
+  "saturation": 0.116,
+  "edge_density": 0.039,
+  "text_area": 0.103,
+  "h_seams": 24,
+  "v_seams": 1,
+  "dominant": "#B5A1A9"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 13,
+  "ocr_zh": 0,
+  "ocr_latin": 12,
+  "zh_share": 0.0,
+  "headline_h": 0.0419,
+  "median_h": 0.0419,
+  "type_ratio": 1.0,
+  "text_coverage": 0.013,
+  "ocr_text": "Rest your case.",
+  "blocks": [
+   {
+    "t": "Rest your case.",
+    "h": 0.041886470794677666,
+    "x": 0.271593140237526,
+    "y": 0.5723447129329438,
+    "w": 0.3205842663216848
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on a luggage cart, linking the product to a moment of rest for travelers."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Rest your case.",
+   "why_it_won": "Clever use of context and wordplay to deliver a memorable message for The Economist in an unexpected location."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a visual pun, placing \"Rest your case\" on a luggage cart, cleverly linking the phrase to travel and the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever pun on luggage cart invites rest, blending utility with wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Rest your case.",
+   "why_it_won": "Clever pun on luggage cart; simple, smart, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever pun on luggage cart invites rest, blending function and wordplay."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay enhances brand message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Rest your case.",
+   "why_it_won": "Clever use of visual pun and context."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of words and imagery to convey a message."
+  }
+ }
+}

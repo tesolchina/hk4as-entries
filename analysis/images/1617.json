@@ -1,0 +1,148 @@
+{
+ "id": "1617",
+ "year": 2005,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike CHBL- Block the Steps",
+ "md5": "863ddc852a04d420851ae46463a94cb8",
+ "px": 1019,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/124.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:38:42",
+ "A": {
+  "px_w": 1019,
+  "px_h": 1466,
+  "aspect": 0.695,
+  "white_share": 0.058,
+  "dark_share": 0.017,
+  "saturation": 0.267,
+  "edge_density": 0.049,
+  "text_area": 0.142,
+  "h_seams": 15,
+  "v_seams": 2,
+  "dominant": "#8E6D67"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 24,
+  "ocr_zh": 22,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.3071,
+  "median_h": 0.06,
+  "type_ratio": 5.12,
+  "text_coverage": 0.132,
+  "ocr_text": "34 胆大就能妄为 光宗飛自五用 中国高中男子蓝球联赛",
+  "blocks": [
+   {
+    "t": "胆大就能妄为 光宗飛自五用",
+    "h": 0.30707658386230463,
+    "x": 0.3185561666939456,
+    "y": 0.3730362312030353,
+    "w": 0.32447664549024835
+   },
+   {
+    "t": "34",
+    "h": 0.06000000000000005,
+    "x": 0.3179916307349632,
+    "y": 0.7584999993700503,
+    "w": 0.1150627630220043
+   },
+   {
+    "t": "中国高中男子蓝球联赛",
+    "h": 0.04169201660156241,
+    "x": 0.3616762884872421,
+    "y": 0.019841675267626036,
+    "w": 0.6155737129046763
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic illustration and bold typography create an urgent, aspirational tone for a basketball league."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "卡住对方啦啦队的圆形",
+   "why_it_won": "Dynamic illustration and bold typography create an impactful, energetic message for a basketball league."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic composition and exaggerated figures create a powerful, energetic feel, perfectly capturing the intensity of basketball."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual metaphor merges sports intensity with brand spirit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "卡位卡住对方啦啦队的喝彩",
+   "why_it_won": "Bold visual metaphor merges sport and defiance, commanding attention with cultural punch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visuals and ironic text energize youth sports spirit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic representation of sports culture and empowerment."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Dare to be different in basketball",
+   "why_it_won": "Strong visual impact and motivational message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Dynamic representation of basketball culture and empowerment."
+  }
+ }
+}

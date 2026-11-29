@@ -1,0 +1,148 @@
+{
+ "id": "663",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Light Rail Transit ",
+ "title": "Super Bird",
+ "md5": "292191a9fc08832d139702e3dccf6e0f",
+ "px": 522,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/098.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:36:15",
+ "A": {
+  "px_w": 522,
+  "px_h": 2207,
+  "aspect": 0.237,
+  "white_share": 0.166,
+  "dark_share": 0.296,
+  "saturation": 0.291,
+  "edge_density": 0.119,
+  "text_area": 0.427,
+  "h_seams": 13,
+  "v_seams": 2,
+  "dominant": "#887972"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 15,
+  "ocr_zh": 10,
+  "ocr_latin": 5,
+  "zh_share": 0.667,
+  "headline_h": 0.0208,
+  "median_h": 0.0185,
+  "type_ratio": 1.12,
+  "text_coverage": 0.017,
+  "ocr_text": "輕便鐵路 輕鬆方便之道 OKCAC",
+  "blocks": [
+   {
+    "t": "輕鬆方便之道",
+    "h": 0.020791150521541013,
+    "x": 0.24960035521532484,
+    "y": 0.22901329187948194,
+    "w": 0.46746595243841293
+   },
+   {
+    "t": "輕便鐵路",
+    "h": 0.018542745838994623,
+    "x": 0.3203142404527324,
+    "y": 0.25000430888285474,
+    "w": 0.33483395631285917
+   },
+   {
+    "t": "OKCAC",
+    "h": 0.00698579264723731,
+    "x": 0.7791666635660579,
+    "y": 0.1920289855968268,
+    "w": 0.129166672512946
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a historical/fantasy setting to highlight the convenience of modern rail travel."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "輕便鐵路 輕鬆方便之道",
+   "why_it_won": "The ad uses a narrative sequence to subtly introduce the product, creating intrigue and a sense of journey."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a narrative sequence to show the convenience of the railway, contrasting traditional travel with modern ease."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Epic visual storytelling merges myth with modern transit"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "輕便鐵路 輕鬆方便之道",
+   "why_it_won": "Mythic visuals elevate transit into epic journey, blending culture and utility."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends myth and modern transit with ironic visual storytelling."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique storytelling through visual imagery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "A Journey Through Time and Space",
+   "why_it_won": "Strong visual storytelling with emotional depth."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a unique narrative through visual storytelling."
+  }
+ }
+}

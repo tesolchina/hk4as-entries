@@ -1,0 +1,141 @@
+{
+ "id": "1672",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Kam Fan",
+ "agency": "TBWA\\CHINA",
+ "advertiser": "adidas",
+ "title": "adidas Olympic Print- Hu Jia",
+ "md5": "5a4f73440f2a2493775fb9157b0a803a",
+ "px": 586,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/068.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:48:47",
+ "A": {
+  "px_w": 586,
+  "px_h": 413,
+  "aspect": 1.419,
+  "white_share": 0.017,
+  "dark_share": 0.0,
+  "saturation": 0.113,
+  "edge_density": 0.088,
+  "text_area": 0.32,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#BEB7AA"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 19,
+  "ocr_zh": 4,
+  "ocr_latin": 10,
+  "zh_share": 0.286,
+  "headline_h": 0.023,
+  "median_h": 0.0179,
+  "type_ratio": 1.29,
+  "text_coverage": 0.003,
+  "ocr_text": "胡佳+13亿人 NTCSSEI5WTT6",
+  "blocks": [
+   {
+    "t": "胡佳+13亿人",
+    "h": 0.022950939421958028,
+    "x": 0.7965116265923078,
+    "y": 0.880141844145284,
+    "w": 0.08720930480957034
+   },
+   {
+    "t": "NTCSSEI5WTT6",
+    "h": 0.012765957446808529,
+    "x": 0.7979651178045203,
+    "y": 0.8617021274194043,
+    "w": 0.0843023223876953
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually striking representation of collective support and national pride, effectively linking the athlete's success to the entire nation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Visually striking metaphor for collective support and individual achievement, effectively linking to the brand slogan."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad powerfully conveys collective support and aspiration, making the impossible achievable through unity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Massive crowd forms single figure, symbolizing collective power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "超越+13亿人",
+   "why_it_won": "Massive crowd forms single figure, symbolizing collective power and triumph."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Massive crowd forms single figure, symbolizing unity and human potential."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful imagery showcasing unity and aspiration."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Strength in Unity",
+   "why_it_won": "Powerful imagery showcasing teamwork and resilience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the spirit of unity and support in a crowd."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "479",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "South China Morning Post ",
+ "title": "Dog",
+ "md5": "a665b3f27fe033c5f65a398f9f2d01df",
+ "px": 1614,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/022a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:21:04",
+ "A": {
+  "px_w": 1614,
+  "px_h": 1284,
+  "aspect": 1.257,
+  "white_share": 0.617,
+  "dark_share": 0.014,
+  "saturation": 0.104,
+  "edge_density": 0.138,
+  "text_area": 0.441,
+  "h_seams": 3,
+  "v_seams": 2,
+  "dominant": "#E9DED4"
+ },
+ "B": {
+  "ocr_blocks": 24,
+  "ocr_chars": 663,
+  "ocr_zh": 0,
+  "ocr_latin": 624,
+  "zh_share": 0.0,
+  "headline_h": 0.0549,
+  "median_h": 0.0258,
+  "type_ratio": 2.13,
+  "text_coverage": 0.151,
+  "ocr_text": "AM CAN YOTL FIND THE BOOK inTHIS PICTURE？ It has alwrays been di fioult to find booka in HiONG KONG •and not just in POZZEES Like this one. Which i why we think our neir servzce at the FAMILY BOOKSHOP in TIMES SQtLARE WilL come in handy・ We call it Bookeearch™； and, as the name suggesto, it's dpecifically dedicated to SEARCHING for BOOKS. Even if yow dor't knour the fall details of the lok you're looking for, we car call ttupfrom our computerrecords ofover 2,5 million English titlcs。 Jf WEDON'Thave it in stock, We can fly it in fron our networks ino BRT TAIN and. the UE.SA within four or sis weckso プ。 （BYTHE WAY, Sf you still huaven't found Lhe laok， Lake a closer look on one of the graphos.） B oofsrarcf\" at TRE SOUTH CHIKA MORNING PO.ST EAMIIY BOOKSHOE, Bhop 212, LeteL Z,FIES SGTIARE， Causeway Bay.",
+  "blocks": [
+   {
+    "t": "AM",
+    "h": 0.05485914939612002,
+    "x": 0.06250000197593039,
+    "y": 0.7079145726270369,
+    "w": 0.06831394958496093
+   },
+   {
+    "t": "THE BOOK inTHIS PICTURE？",
+    "h": 0.03947268778355273,
+    "x": 0.5492607892799772,
+    "y": 0.8483968000111994,
+    "w": 0.34764651489257803
+   },
+   {
+    "t": "（BYTHE WAY, Sf you still huaven't found Lhe laok，",
+    "h": 0.03726974444173681,
+    "x": 0.5548430469817316,
+    "y": 0.31704470345798075,
+    "w": 0.3060083007812501
+   },
+   {
+    "t": "Jf WEDON'Thave it in stock, We can",
+    "h": 0.0340407254108831,
+    "x": 0.6319596481937155,
+    "y": 0.4395134746297632,
+    "w": 0.2433060607910157
+   },
+   {
+    "t": "the UE.SA within four or sis weckso",
+    "h": 0.031038245963091904,
+    "x": 0.6306406587447037,
+    "y": 0.3892715812726859,
+    "w": 0.20962988281249995
+   },
+   {
+    "t": "fly it in fron our networks ino BRT TAIN and.",
+    "h": 0.030109065261917478,
+    "x": 0.555085348140131,
+    "y": 0.4141411088353171,
+    "w": 0.29532733154296875
+   },
+   {
+    "t": "our computerrecords ofover 2,5 million English",
+    "h": 0.0287947618781621,
+    "x": 0.5594999869539524,
+    "y": 0.5305631299268543,
+    "w": 0.3126835327148437
+   },
+   {
+    "t": "SEARCHING for BOOKS.",
+    "h": 0.027638190954773822,
+    "x": 0.6308139525935254,
+    "y": 0.6092964823803262,
+    "w": 0.19622093200683588
+   },
+   {
+    "t": "suggesto, it's dpecifically dedicated to",
+    "h": 0.027329658144083502,
+    "x": 0.5565405469907289,
+    "y": 0.6292554461788117,
+    "w": 0.2459527282714844
+   },
+   {
+    "t": "in HiONG KONG •and not just in POZZEES Like this one.",
+    "h": 0.026795011069906338,
+    "x": 0.5478790003169485,
+    "y": 0.7538422225354205,
+    "w": 0.36935946655273433
+   },
+   {
+    "t": "Which i why we think our neir servzce",
+    "h": 0.02672326504884648,
+    "x": 0.6291515937787175,
+    "y": 0.7272725113947944,
+    "w": 0.24159992980957035
+   },
+   {
+    "t": "It has alwrays been di fioult to find booka",
+    "h": 0.025979470967048446,
+    "x": 0.6306889237249084,
+    "y": 0.7756559779499606,
+    "w": 0.26039599609374997
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a visual pun and engaging illustration to highlight the difficulty of finding books and introduce a solution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "CAN YOU FIND THE BOOK in THIS PICTURE?",
+   "why_it_won": "Clever visual pun and engaging copy make a complex service approachable and memorable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of X-raying a book for its contents is clever and memorable, effectively conveying the service's purpose."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun hides book in skeleton, engaging puzzle for readers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "CAN YOU FIND THE BOOK in THIS PICTURE?",
+   "why_it_won": "Clever visual pun: skeleton = bookshelf, dog bone = book. Engages viewer with puzzle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun hides book in skeleton; witty, engaging ad."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative engagement with the audience through humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "CAN YOU FIND THE BOOK in THIS PICTURE?",
+   "why_it_won": "Engaging visual pun encourages interaction and highlights service."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative depiction of searching for books."
+  }
+ }
+}

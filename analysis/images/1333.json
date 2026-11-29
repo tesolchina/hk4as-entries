@@ -1,0 +1,169 @@
+{
+ "id": "1333",
+ "year": 2003,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Medecins Sans Frontieres HK",
+ "title": "Picture",
+ "md5": "92e9cdb7f85c0c0d7aaca0c713c0a727",
+ "px": 1554,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/015.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:24:46",
+ "A": {
+  "px_w": 1554,
+  "px_h": 2322,
+  "aspect": 0.669,
+  "white_share": 0.0,
+  "dark_share": 0.0,
+  "saturation": 0.474,
+  "edge_density": 0.071,
+  "text_area": 0.25,
+  "h_seams": 19,
+  "v_seams": 1,
+  "dominant": "#B2B760"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 332,
+  "ocr_zh": 0,
+  "ocr_latin": 310,
+  "zh_share": 0.0,
+  "headline_h": 0.0172,
+  "median_h": 0.0121,
+  "type_ratio": 1.42,
+  "text_coverage": 0.036,
+  "ocr_text": "Find these items in the picture as quickly as possible. Shelter IF YOU THINK THIS IS HARD, IMAGINE WHAT IT'S LIKE FOR VICTIMS OF WAR AND DISASTER， SEARCHING DESPERATELY FOR THESE BASIC NECESSITIES.THAT'S HARD. To better understand their plight, please call our hotline at 2338 8277 to support the MSF Orienteering Competition 2003, and help raise funds for those in need. NEDECINS SANS FRONTERES",
+  "blocks": [
+   {
+    "t": "IF YOU THINK THIS IS HARD, IMAGINE WHAT IT'S LIKE FOR VICTIMS OF WAR AND DISASTER，",
+    "h": 0.017244907415293165,
+    "x": 0.01511657465619624,
+    "y": 0.048283958667567295,
+    "w": 0.7485108050293597
+   },
+   {
+    "t": "NEDECINS SANS FRONTERES",
+    "h": 0.014534883720930258,
+    "x": 0.830802605350653,
+    "y": 0.026162790939922353,
+    "w": 0.13449023036883145
+   },
+   {
+    "t": "To better understand their plight, please call our hotline at 2338 8277 to support the MSF Orienteering Competition 2003, and help raise funds for those in need.",
+    "h": 0.012492602083007398,
+    "x": 0.015130883381548877,
+    "y": 0.02232564091050049,
+    "w": 0.7463143249276062
+   },
+   {
+    "t": "Find these items in the picture as quickly as possible.",
+    "h": 0.01173557278208437,
+    "x": 0.04555314926888283,
+    "y": 0.8923341946632163,
+    "w": 0.3904555233595761
+   },
+   {
+    "t": "SEARCHING DESPERATELY FOR THESE BASIC NECESSITIES.THAT'S HARD.",
+    "h": 0.011681739879414232,
+    "x": 0.015184388441509237,
+    "y": 0.03919035314597896,
+    "w": 0.6008676654123432
+   },
+   {
+    "t": "Shelter",
+    "h": 0.007267441860465129,
+    "x": 0.49023861147837006,
+    "y": 0.8822674418864203,
+    "w": 0.04338394813095742
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a familiar game to highlight the difficulty of finding basic necessities for war victims."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "IF YOU THINK THIS IS HARD, IMAGINE WHAT IT'S LIKE FOR VICTIMS OF WAR AND DISASTER, SEARCHING DESPERATELY FOR THESE BASIC NECESSITIES. THAT'S HARD.",
+   "why_it_won": "Cleverly uses a familiar game to create empathy for a serious issue, making the abstract tangible."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad effectively uses an interactive puzzle to create empathy and highlight the difficulty of finding basic necessities in crisis."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Turns game into empathy tool for war victims’ struggle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Find these items in the picture as quickly as possible.",
+   "why_it_won": "Turns a game into empathy for war victims’ desperate search for basics."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns a game into empathy for war victims’ suffering."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative depiction of urgency in humanitarian needs."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "IF YOU THINK THIS IS HARD, IMAGINE...",
+   "why_it_won": "Effective use of irony to highlight a serious issue."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about basic necessities in crisis situations."
+  }
+ }
+}

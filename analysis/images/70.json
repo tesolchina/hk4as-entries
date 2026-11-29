@@ -1,0 +1,211 @@
+{
+ "id": "70",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "The Ball Partnership",
+ "advertiser": "Britannia Brands HK Ltd.",
+ "title": "British Bull Dog",
+ "md5": "0c1cca26ec178899b40ab55bc9f5ba57",
+ "px": 496,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/065b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:56:39",
+ "A": {
+  "px_w": 496,
+  "px_h": 1398,
+  "aspect": 0.355,
+  "white_share": 0.86,
+  "dark_share": 0.087,
+  "saturation": 0.056,
+  "edge_density": 0.067,
+  "text_area": 0.195,
+  "h_seams": 34,
+  "v_seams": 13,
+  "dominant": "#E2E0E0"
+ },
+ "B": {
+  "ocr_blocks": 29,
+  "ocr_chars": 333,
+  "ocr_zh": 0,
+  "ocr_latin": 330,
+  "zh_share": 0.0,
+  "headline_h": 0.0231,
+  "median_h": 0.0195,
+  "type_ratio": 1.19,
+  "text_coverage": 0.196,
+  "ocr_text": "BRONZE Advertiser BRITANNIA BRANDS HK LTD. Product/ Sereice JACOB'S BISCUIT Entry Title BRITISH BULL DOG Agency THE BALL PARTNERSHIP Creative Director SIMON HAYWARD Writer KASEY LIN Art Director SIMON YUNG Client Sereice PATRICK OSCROFT Agency Producer ANGELA LEE Production House BLEU ARC PICTURE Director RICHARD AU YEUNG Cameraman RICHARD AU YEUNG Editor TOUCHES LTD Music SCHTUNG MUSIC",
+  "blocks": [
+   {
+    "t": "Creative Director",
+    "h": 0.023146333694458066,
+    "x": 0.3226303777745488,
+    "y": 0.490279309686961,
+    "w": 0.3463033756739657
+   },
+   {
+    "t": "Production House",
+    "h": 0.022693792343139618,
+    "x": 0.31070572049576717,
+    "y": 0.2464788360718213,
+    "w": 0.354216562190526
+   },
+   {
+    "t": "SIMON YUNG",
+    "h": 0.022437556266784675,
+    "x": 0.33516465868675693,
+    "y": 0.3729689651109017,
+    "w": 0.31315703056227995
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.022194900512695348,
+    "x": 0.3850934412579046,
+    "y": 0.5884665032534627,
+    "w": 0.22161639576226894
+   },
+   {
+    "t": "JACOB'S BISCUIT",
+    "h": 0.02199999999999991,
+    "x": 0.2909836126802473,
+    "y": 0.6189999996192641,
+    "w": 0.3975409709231954
+   },
+   {
+    "t": "THE BALL PARTNERSHIP",
+    "h": 0.021688253402709967,
+    "x": 0.21273731182026684,
+    "y": 0.520553572750733,
+    "w": 0.5621727741939921
+   },
+   {
+    "t": "Art Director",
+    "h": 0.021584644317626966,
+    "x": 0.3684576425064502,
+    "y": 0.39327744545535426,
+    "w": 0.24669127128493618
+   },
+   {
+    "t": "SCHTUNG MUSIC",
+    "h": 0.020618825912475547,
+    "x": 0.28220994468477884,
+    "y": 0.02924492541995327,
+    "w": 0.40686026559749117
+   },
+   {
+    "t": "Agency",
+    "h": 0.020546511650085475,
+    "x": 0.41803278690322243,
+    "y": 0.5404999999921458,
+    "w": 0.1516393419722436
+   },
+   {
+    "t": "PATRICK OSCROFT",
+    "h": 0.020499999999999963,
+    "x": 0.2704918111447953,
+    "y": 0.3240000003441089,
+    "w": 0.43852457395741634
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.020499999999999963,
+    "x": 0.32377049523384765,
+    "y": 0.29499999990578707,
+    "w": 0.33606556637186397
+   },
+   {
+    "t": "Writer",
+    "h": 0.020407008171081542,
+    "x": 0.42400147679949024,
+    "y": 0.44252369006921843,
+    "w": 0.13948733907350347
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award certificate, not an advertisement. It won a Bronze award."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It provides credits for an ad campaign."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "This is an entry board, not an advertisement. It provides credits for a campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist trophy design with clean typography wins bronze."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist trophy design with strong brand association won bronze."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist bronze award design with clean typography and strong branding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of imagery to promote the product."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "British Bull Dog",
+   "why_it_won": "Strong visual appeal and effective branding."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a classic product."
+  }
+ }
+}

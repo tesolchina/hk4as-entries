@@ -1,0 +1,141 @@
+{
+ "id": "1737",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Monster.com",
+ "title": "Ballet",
+ "md5": "c3f456155e204e4eb3e2126503e870c1",
+ "px": 593,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/106.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:53:59",
+ "A": {
+  "px_w": 593,
+  "px_h": 418,
+  "aspect": 1.419,
+  "white_share": 0.001,
+  "dark_share": 0.0,
+  "saturation": 0.165,
+  "edge_density": 0.024,
+  "text_area": 0.062,
+  "h_seams": 12,
+  "v_seams": 14,
+  "dominant": "#8B8277"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 19,
+  "ocr_zh": 0,
+  "ocr_latin": 18,
+  "zh_share": 0.0,
+  "headline_h": 0.0257,
+  "median_h": 0.0222,
+  "type_ratio": 1.16,
+  "text_coverage": 0.004,
+  "ocr_text": "Otg Job7 TIONISTEFCOT",
+  "blocks": [
+   {
+    "t": "Otg Job7",
+    "h": 0.025715634501572215,
+    "x": 0.7451302826512963,
+    "y": 0.07898895619622315,
+    "w": 0.05956383895874018
+   },
+   {
+    "t": "TIONISTEFCOT",
+    "h": 0.018761423800853994,
+    "x": 0.8401162783775494,
+    "y": 0.0822695037180583,
+    "w": 0.10610465240478517
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun effectively conveys the feeling of being stuck in the wrong job."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stuck in the wrong job?",
+   "why_it_won": "Clever visual metaphor for job dissatisfaction, instantly relatable and memorable. Strong concept with clear execution."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a ballerina in a foosball game perfectly illustrates being 'stuck in the wrong job.'"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Ballet dancer on foosball table visually puns career mismatch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stuck in the wrong job?",
+   "why_it_won": "Visual pun on career stagnation using foosball ballet dancer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Ballerina stuck in foosball game highlights job mismatch humorously"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on career misalignment."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Stuck in the wrong job!",
+   "why_it_won": "Clever use of imagery to convey a relatable message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of being out of place."
+  }
+ }
+}

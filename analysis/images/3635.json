@@ -1,0 +1,211 @@
+{
+ "id": "3635",
+ "year": 2018,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "Grey Advertising Hong Kong Limited",
+ "advertiser": "Greenpeace",
+ "title": "Polluted Soap",
+ "md5": "6ff707f7d5fb8c003e20e28c96d22064",
+ "px": 3430,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2018/C-39-0117_1__Greenpeace_Soap_Kam_Fan.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:36:21",
+ "A": {
+  "px_w": 3430,
+  "px_h": 2029,
+  "aspect": 1.69,
+  "white_share": 0.154,
+  "dark_share": 0.014,
+  "saturation": 0.213,
+  "edge_density": 0.092,
+  "text_area": 0.332,
+  "h_seams": 1,
+  "v_seams": 4,
+  "dominant": "#D3C4AF"
+ },
+ "B": {
+  "ocr_blocks": 54,
+  "ocr_chars": 1478,
+  "ocr_zh": 10,
+  "ocr_latin": 1403,
+  "zh_share": 0.007,
+  "headline_h": 0.0663,
+  "median_h": 0.0149,
+  "type_ratio": 4.45,
+  "text_coverage": 0.144,
+  "ocr_text": "• CLEAR WATER BAY • LUNG HA WAN O GRASS ISLAND 9 LUNG HA WAN CHALLENGE Each year, 12.7 million tonnes of waste are dumped into oceans, which could ultimately end up in Hong Kong's waterways. Unfortunately, the Legislative Council has been ignoring these problems for years. • LUNG KWU TAN 100%純污水 製冰所✕ GREENPEACE POLLUTED SOAP ENCOURAGING HONG KONG'S POLITICIANS TO STOP WASHING THEIR HANDS OF POLLUTION The materials were made from the pollution collected from 10 different beaches, ranging from microplastic, plastic bags, plastic utensils， food packaging, plastic lids, plastic straw， Styrotoam, medical waste, fruit packaging and more that wash up on shore. The Pollutea Soap was aiso part of a citywide fundraising programme. GREENPEACE DELIVERED COUNCIL MEMBERS A REMINDER OF HOW THEY FEEL ABOUT THE POLLUTION ISSUE. THIS IS WHAT THE POLLUTION IN HONG KONG LOOKS LIKE. nis poLlucea soap was creavea 1ou Lne jo.karron co.Lecvea1rentne oeacnza ourcousvavuency・ Pollution such as microplastic.plastic bags， THE IDEA On April 25, the Legislative Council convened to aiscuss the citys issues. So a day betore the meeting, Greenpeace delivered Council Members a reminder of how they teel about the po",
+  "blocks": [
+   {
+    "t": "POLLUTED SOAP",
+    "h": 0.0663390662282558,
+    "x": 0.2892441797664512,
+    "y": 0.45945945952622413,
+    "w": 0.4447674542752369
+   },
+   {
+    "t": "製冰所✕ GREENPEACE",
+    "h": 0.03522950346246734,
+    "x": 0.44442503728538313,
+    "y": 0.5309760853777041,
+    "w": 0.13878329530054206
+   },
+   {
+    "t": "• CLEAR WATER BAY",
+    "h": 0.029676473081992727,
+    "x": 0.11482558064788692,
+    "y": 0.6486486496682107,
+    "w": 0.12936046366788903
+   },
+   {
+    "t": "O GRASS ISLAND",
+    "h": 0.024032504452860426,
+    "x": 0.3079135706318242,
+    "y": 0.6224270898635308,
+    "w": 0.09052689888734511
+   },
+   {
+    "t": "• LUNG HA WAN",
+    "h": 0.022293363298688584,
+    "x": 0.7950581383230875,
+    "y": 0.6511056511408718,
+    "w": 0.10029069995046003
+   },
+   {
+    "t": "collected from 10 different beaches, ranging",
+    "h": 0.02182414332046878,
+    "x": 0.2455775756255044,
+    "y": 0.3801561399705028,
+    "w": 0.17457853712076346
+   },
+   {
+    "t": "• LUNG KWU TAN",
+    "h": 0.021250581036647453,
+    "x": 0.47368043341579963,
+    "y": 0.5882900391366512,
+    "w": 0.09620786616823068
+   },
+   {
+    "t": "around Hong Kong.",
+    "h": 0.020956785455713223,
+    "x": 0.24399377892798527,
+    "y": 0.1776431861052965,
+    "w": 0.0760691740074936
+   },
+   {
+    "t": "meeting, Greenpeace delivered Council Members",
+    "h": 0.02054351092559359,
+    "x": 0.034810428451755304,
+    "y": 0.2033829169640371,
+    "w": 0.19200836270613156
+   },
+   {
+    "t": "9 LUNG HA WAN",
+    "h": 0.019751636148086393,
+    "x": 0.6569767451616344,
+    "y": 0.619164619795187,
+    "w": 0.09156976371742886
+   },
+   {
+    "t": "Greenpeace made soap infused with the essence of",
+    "h": 0.019617633161873593,
+    "x": 0.034827316807523795,
+    "y": 0.0615205840817491,
+    "w": 0.19199510579901605
+   },
+   {
+    "t": "fundraising programme.",
+    "h": 0.018964280753300145,
+    "x": 0.2440450189029724,
+    "y": 0.2686766191877151,
+    "w": 0.0932905547472895
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The campaign effectively used a tangible, shocking product to confront politicians with the reality of ocean pollution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "POLLUTED SOAP",
+   "why_it_won": "Cleverly uses a common object to highlight a serious environmental issue, making it tangible and impactful."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The campaign effectively uses a tangible, shocking product to deliver a powerful message directly to decision-makers, making the abstract problem of pollution concrete."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Turned pollution into soap to confront politicians with tangible waste."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "POLLUTED SOAP",
+   "why_it_won": "Turns beach trash into soap, forcing politicians to confront pollution visually."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns pollution into soap to confront politicians with tangible waste."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative approach to raise awareness about pollution."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "POLLUTED SOAP",
+   "why_it_won": "Creative representation of pollution issue."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights pollution issue in a creative way."
+  }
+ }
+}

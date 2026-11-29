@@ -1,0 +1,183 @@
+{
+ "id": "2733",
+ "year": 2012,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather (HK) Pte Ltd",
+ "advertiser": "China Environmental Protection Foundation",
+ "title": "Rabbit",
+ "md5": "2a3e39d423330a09a9401d842ae62caf",
+ "px": 2828,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/F-133-0107_1__rabbit.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:16:15",
+ "A": {
+  "px_w": 2828,
+  "px_h": 2000,
+  "aspect": 1.414,
+  "white_share": 0.0,
+  "dark_share": 0.063,
+  "saturation": 0.095,
+  "edge_density": 0.03,
+  "text_area": 0.086,
+  "h_seams": 10,
+  "v_seams": 13,
+  "dominant": "#9A9590"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 255,
+  "ocr_zh": 9,
+  "ocr_latin": 240,
+  "zh_share": 0.036,
+  "headline_h": 0.0207,
+  "median_h": 0.0144,
+  "type_ratio": 1.44,
+  "text_coverage": 0.016,
+  "ocr_text": "GOODBYE CRUEL WORLD This rabbit was adtually found dead at theside of the road. Could she avoid being run over or was she pushed too far by our relentless destruction of her habitat? How far can we push nature before it simply qives up？ www.cepf.org.cn China Environmental Protection Foundation 中华环境保护基金会",
+  "blocks": [
+   {
+    "t": "GOODBYE CRUEL WORLD",
+    "h": 0.020671457290649453,
+    "x": 0.7805232533396295,
+    "y": 0.32032854244702047,
+    "w": 0.12209302802402866
+   },
+   {
+    "t": "China Environmental",
+    "h": 0.016661190986633323,
+    "x": 0.8095930219297996,
+    "y": 0.20533880893775536,
+    "w": 0.07412790948633086
+   },
+   {
+    "t": "Protection Foundation",
+    "h": 0.014499999999999957,
+    "x": 0.811046512938548,
+    "y": 0.19299999987977667,
+    "w": 0.07412790409071945
+   },
+   {
+    "t": "of her habitat? How far can we push nature before it simply qives up？",
+    "h": 0.014373716354370125,
+    "x": 0.7296511703670826,
+    "y": 0.26078028785293117,
+    "w": 0.22529068964374122
+   },
+   {
+    "t": "www.cepf.org.cn",
+    "h": 0.014373716354370125,
+    "x": 0.8110465117005815,
+    "y": 0.2422997950397896,
+    "w": 0.0625
+   },
+   {
+    "t": "Could she avoid being run over or was she pushed too far by our relentless destruction",
+    "h": 0.014373716354370014,
+    "x": 0.7020348843983968,
+    "y": 0.27926078043037494,
+    "w": 0.28052325430820146
+   },
+   {
+    "t": "中华环境保护基金会",
+    "h": 0.012500000000000067,
+    "x": 0.8110465118061913,
+    "y": 0.1784999998409723,
+    "w": 0.07267441810273378
+   },
+   {
+    "t": "This rabbit was adtually found dead at theside of the road.",
+    "h": 0.012320328712463358,
+    "x": 0.7470930201710765,
+    "y": 0.2997946611105192,
+    "w": 0.19040698276719414
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful personification of a dead rabbit in a human suicide scene effectively conveys the urgency of environmental destruction."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "GOODBYE CRUEL WORLD",
+   "why_it_won": "Powerful visual metaphor for environmental destruction, creating a strong emotional impact."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The personification of the dead rabbit in a human-like suicide scene powerfully conveys the urgent message about environmental destruction."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking juxtaposition of dead rabbit in bed evokes habitat loss urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "GOODBYE CRUEL WORLD",
+   "why_it_won": "Shocking juxtaposition of dead rabbit in bed evokes habitat loss urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful personification of wildlife loss evokes empathy and action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message on environmental destruction."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "GOODBYE CRUEL WORLD",
+   "why_it_won": "Powerful message on environmental awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Powerful commentary on environmental issues."
+  }
+ }
+}

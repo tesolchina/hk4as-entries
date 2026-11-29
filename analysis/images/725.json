@@ -1,0 +1,126 @@
+{
+ "id": "725",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Inchcape Motors Ltd ",
+ "title": "Mating",
+ "md5": "ed7c99e7bc05788b40d6a8c8dc9e9dbe",
+ "px": 583,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/068.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:39:44",
+ "A": {
+  "px_w": 583,
+  "px_h": 435,
+  "aspect": 1.34,
+  "white_share": 0.873,
+  "dark_share": 0.034,
+  "saturation": 0.035,
+  "edge_density": 0.06,
+  "text_area": 0.245,
+  "h_seams": 11,
+  "v_seams": 5,
+  "dominant": "#E7E7E1"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "repeat",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the iconic Jaguar emblem to suggest anticipation for a new model, implying desirability and exclusivity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses the iconic Jaguar emblem to create anticipation for a new model, implying speed and exclusivity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "repeat",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The repeated jaguar emblem effectively conveys the brand's identity and hints at the new model's power and agility."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Iconic leaping jaguar symbolizes power and luxury with minimalist elegance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Be patient. We are working hard on the new '97 Jaguar XJ6.",
+   "why_it_won": "Iconic logo as dynamic sculpture; minimal text amplifies luxury and anticipation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Iconic leaping jaguar symbolizes power and luxury elegantly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of speed and elegance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Be patient. We are working hard on the new XJ Jaguar.",
+   "why_it_won": "Strong visual impact and clear brand messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of speed and elegance."
+  }
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "id": "295",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Gallery 13",
+ "title": "Nipple",
+ "md5": "cb90af0efd0ca6af20b62cf1c24cf14c",
+ "px": 507,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/118.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:10:07",
+ "A": {
+  "px_w": 507,
+  "px_h": 730,
+  "aspect": 0.695,
+  "white_share": 0.804,
+  "dark_share": 0.029,
+  "saturation": 0.018,
+  "edge_density": 0.087,
+  "text_area": 0.325,
+  "h_seams": 18,
+  "v_seams": 4,
+  "dominant": "#DDDEDD"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 280,
+  "ocr_zh": 0,
+  "ocr_latin": 267,
+  "zh_share": 0.0,
+  "headline_h": 0.0377,
+  "median_h": 0.0248,
+  "type_ratio": 1.52,
+  "text_coverage": 0.203,
+  "ocr_text": "IN NEW YORK THERE'S A MAN WHO HANGS HEAVY WEIGHTS FROM PINS STUCK THROUGH HIS NIPPLES AND SCROTUM. IT'S NOT A PLEASANT SIGHT AND PEOPLE. USUALLY MEN, REGULARLY FAINT. HE CALLS IT MODERN ART. SO FAR IT HASN'T SOLD VERY WELL BUT THEN ARTISTS ARE SUPPOSED TO STRUGGLE. NO WONDERMODERN CHINESEART IS SO POPULAR. Gallery 13 AT/ENE WILFON HGTEI",
+  "blocks": [
+   {
+    "t": "IN NEW YORK THERE'S A MAN WHO",
+    "h": 0.03766666793823248,
+    "x": 0.06586828473626584,
+    "y": 0.9164999993534342,
+    "w": 0.8383233159566097
+   },
+   {
+    "t": "SCROTUM. IT'S NOT A PLEASANT SIGHT",
+    "h": 0.03291366958618169,
+    "x": 0.06673823289690621,
+    "y": 0.42175945565943607,
+    "w": 0.8392676483812951
+   },
+   {
+    "t": "IT HASN'T SOLD VERY WELL BUT THEN",
+    "h": 0.030186484336853003,
+    "x": 0.06257214689770378,
+    "y": 0.19619672178150926,
+    "w": 0.8393040060139388
+   },
+   {
+    "t": "AND PEOPLE. USUALLY MEN, REGULARLY",
+    "h": 0.028489617347717267,
+    "x": 0.0626087664786883,
+    "y": 0.344771538532762,
+    "w": 0.8413234353923111
+   },
+   {
+    "t": "STUCK THROUGH HIS NIPPLES AND",
+    "h": 0.024840792655944854,
+    "x": 0.06685529481300652,
+    "y": 0.7471643886656508,
+    "w": 0.8370100501629946
+   },
+   {
+    "t": "ARTISTS ARE SUPPOSED TO STRUGGLE.",
+    "h": 0.024764627456664967,
+    "x": 0.06264459911502913,
+    "y": 0.12204124604128475,
+    "w": 0.8433722845941996
+   },
+   {
+    "t": "HANGS HEAVY WEIGHTS FROM PINS",
+    "h": 0.024234710693359363,
+    "x": 0.07105354230799567,
+    "y": 0.833502938164548,
+    "w": 0.8348839190366456
+   },
+   {
+    "t": "FAINT. HE CALLS IT MODERN ART. SO FAR",
+    "h": 0.023255813598632824,
+    "x": 0.06485354840416105,
+    "y": 0.2732558143247146,
+    "w": 0.8410042083520682
+   },
+   {
+    "t": "Gallery 13",
+    "h": 0.02029952049255379,
+    "x": 0.7466810026796825,
+    "y": 0.05162349558098556,
+    "w": 0.146805358447617
+   },
+   {
+    "t": "NO WONDERMODERN CHINESEART IS SO POPULAR.",
+    "h": 0.014581395149230958,
+    "x": 0.06276150322212305,
+    "y": 0.04941860476478721,
+    "w": 0.612970717176259
+   },
+   {
+    "t": "AT/ENE WILFON HGTEI",
+    "h": 0.007499999999999951,
+    "x": 0.7510460274039141,
+    "y": 0.04350000001203358,
+    "w": 0.13389120856635006
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking imagery and ironic copy create a memorable, provocative ad for an art gallery, challenging perceptions of art."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "NO WONDER MODERN CHINESE ART IS SO POPULAR.",
+   "why_it_won": "Shocking imagery and ironic copy effectively highlight the appeal of modern Chinese art by contrast."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses shock value and irony to highlight the perceived absurdity of modern art, making it memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking visual pun critiques art market with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Sharp irony mocks art world; visual shock + text twist elevates critique."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking image + ironic text critiques art world pretensions."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique commentary on modern art and societal perceptions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "headline_on_board": "In New York there's a man who hangs heavy weights",
+   "why_it_won": "Unique concept challenging perceptions of modern art."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provokes thought on modern art and societal norms."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "3317",
+ "year": 1999,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson - Beijing",
+ "advertiser": "Xin Fei",
+ "title": "Keep Me Fresh",
+ "md5": "8fd99a0d3d54486a5b1dc5018f778e8d",
+ "px": 1263,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/065.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:56:06",
+ "A": {
+  "px_w": 1263,
+  "px_h": 901,
+  "aspect": 1.402,
+  "white_share": 0.073,
+  "dark_share": 0.001,
+  "saturation": 0.427,
+  "edge_density": 0.01,
+  "text_area": 0.018,
+  "h_seams": 25,
+  "v_seams": 37,
+  "dominant": "#E4BB85"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 18,
+  "ocr_zh": 16,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.1034,
+  "median_h": 0.1002,
+  "type_ratio": 1.03,
+  "text_coverage": 0.026,
+  "ocr_text": "快把我吃掉 或者把我送进 「保鮮王」冰糖",
+  "blocks": [
+   {
+    "t": "快把我吃掉",
+    "h": 0.10336526279529712,
+    "x": 0.4504200482006916,
+    "y": 0.5283629266692811,
+    "w": 0.08651327514648433
+   },
+   {
+    "t": "「保鮮王」冰糖",
+    "h": 0.10018109272104825,
+    "x": 0.4814210223990416,
+    "y": 0.4744232613660264,
+    "w": 0.08327526092529292
+   },
+   {
+    "t": "或者把我送进",
+    "h": 0.10013016410495923,
+    "x": 0.46479135541898925,
+    "y": 0.5102092783315308,
+    "w": 0.08297533416748054
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever personification on a fruit sticker creates an urgent, humorous call to action for freshness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "快把我吃掉 或者把我送进 新飞「保鮮王」冰箱",
+   "why_it_won": "Clever use of personification on a product label to create an urgent, humorous call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The sticker personifies the fruit, creating a humorous and memorable message that stands out."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Personified sticker creates urgency and charm for freshness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "快把我吃掉",
+   "why_it_won": "Personified fruit label creates witty, memorable urgency for freshness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Personified sticker humorously urges consumption, blending product with playful urgency."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique presentation of everyday objects."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Freshness Guaranteed",
+   "why_it_won": "Clever use of labeling to convey freshness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique perspective on everyday objects."
+  }
+ }
+}

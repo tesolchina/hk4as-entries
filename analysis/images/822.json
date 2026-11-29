@@ -1,0 +1,148 @@
+{
+ "id": "822",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Wedding Comb",
+ "md5": "c899be159cea586b3588bb6e46142e10",
+ "px": 1164,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/024.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:44:14",
+ "A": {
+  "px_w": 1164,
+  "px_h": 1638,
+  "aspect": 0.711,
+  "white_share": 0.039,
+  "dark_share": 0.005,
+  "saturation": 0.633,
+  "edge_density": 0.039,
+  "text_area": 0.118,
+  "h_seams": 45,
+  "v_seams": 23,
+  "dominant": "#923844"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 47,
+  "ocr_zh": 42,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0285,
+  "median_h": 0.022,
+  "type_ratio": 1.29,
+  "text_coverage": 0.02,
+  "ocr_text": "一梳梳到尾大” ※全年都顺利 每次使用飄柔深層護髮二台一都有焗油效果，頭獎柔順易梳，事事順頭順路！",
+  "blocks": [
+   {
+    "t": "※全年都顺利",
+    "h": 0.028515669822692824,
+    "x": 0.5127595950767074,
+    "y": 0.7549291433782009,
+    "w": 0.21795270144520262
+   },
+   {
+    "t": "一梳梳到尾大”",
+    "h": 0.022023256301879957,
+    "x": 0.29856850522396583,
+    "y": 0.7584999998386033,
+    "w": 0.19631902209146446
+   },
+   {
+    "t": "每次使用飄柔深層護髮二台一都有焗油效果，頭獎柔順易梳，事事順頭順路！",
+    "h": 0.01454651165008547,
+    "x": 0.12678937002917715,
+    "y": 0.046499999869265896,
+    "w": 0.6605316891784239
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad cleverly uses a comb and a Chinese idiom to link smooth hair with a smooth, successful year, promoting the product's benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "一梳梳到尾 全年都顺利",
+   "why_it_won": "Clever visual pun connecting smooth hair with smooth life, using a traditional comb on luxurious fabric."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the comb and the text creates a clever and memorable message about smooth hair and good fortune."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links comb to smooth hair and life luck."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "一梳梳到尾 全年都順利",
+   "why_it_won": "Clever visual pun links comb to luck; elegant, culturally resonant, minimal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun links comb to smooth life, culturally resonant."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative use of simplicity to convey elegance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "一款梳理全年的顺滑",
+   "why_it_won": "Strong visual appeal and effective product representation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of a comb to convey a message."
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "1777",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather (Shanghai)",
+ "advertiser": "Stella Luna",
+ "title": "Eye Ball Catcher",
+ "md5": "61074dc86571f93f6cbd7ea40ff8a42d",
+ "px": 584,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/254.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:57:09",
+ "A": {
+  "px_w": 584,
+  "px_h": 602,
+  "aspect": 0.97,
+  "white_share": 0.047,
+  "dark_share": 0.0,
+  "saturation": 0.134,
+  "edge_density": 0.065,
+  "text_area": 0.246,
+  "h_seams": 2,
+  "v_seams": 2,
+  "dominant": "#B6B2AA"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 8,
+  "ocr_zh": 0,
+  "ocr_latin": 8,
+  "zh_share": 0.0,
+  "headline_h": 0.0579,
+  "median_h": 0.0579,
+  "type_ratio": 1.0,
+  "text_coverage": 0.02,
+  "ocr_text": "ULTIMATE",
+  "blocks": [
+   {
+    "t": "ULTIMATE",
+    "h": 0.057936260223388714,
+    "x": 0.08074031886867727,
+    "y": 0.19656977868833925,
+    "w": 0.3460287192433151
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Surreal, provocative imagery effectively captures attention and conveys a sense of luxury and dominance."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "ULTIMATE CATCHER",
+   "why_it_won": "Surreal, provocative imagery creates a strong, memorable brand identity for shoes."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The surreal and exaggerated imagery creates a memorable and intriguing narrative, effectively capturing attention."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Surreal visuals + ironic text create memorable brand statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "ULTIMATE EYE CATCHER",
+   "why_it_won": "Surreal visuals + bold type create unforgettable brand statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Humor in accidental text message mix-up wins hearts."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Unique visual storytelling with a strong conceptual message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "ULTIMATE EYE CATCHER",
+   "why_it_won": "Unique visual style and clever concept."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

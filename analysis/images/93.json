@@ -1,0 +1,211 @@
+{
+ "id": "93",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Lintas Hong Kong ",
+ "advertiser": "Government Info Services Dept.",
+ "title": "It Only Takes A Second",
+ "md5": "e6e73eaf2a586739f3982f3c7cba15e5",
+ "px": 536,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/070f.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:58:38",
+ "A": {
+  "px_w": 536,
+  "px_h": 1360,
+  "aspect": 0.394,
+  "white_share": 0.861,
+  "dark_share": 0.046,
+  "saturation": 0.037,
+  "edge_density": 0.067,
+  "text_area": 0.204,
+  "h_seams": 29,
+  "v_seams": 13,
+  "dominant": "#E5E4E3"
+ },
+ "B": {
+  "ocr_blocks": 29,
+  "ocr_chars": 352,
+  "ocr_zh": 0,
+  "ocr_latin": 345,
+  "zh_share": 0.0,
+  "headline_h": 0.0516,
+  "median_h": 0.0192,
+  "type_ratio": 2.68,
+  "text_coverage": 0.19,
+  "ocr_text": "GOLD AA'S Advertiser GOVERNMENT INFORMATION SERVICES Product/Sereice ROAD SAFETY CAMPAIGN Entry Title IT ONLY TAKES A SECOND Agency LINTAS : HONG KONG LTD Creative Director JIMMY LAM Writer JIMMY LAM/JIOHN FUERY/ VICTOR WONG Art Director NORMAN CHONG/BENNY CHENG Client Service HENRY CHAN/SYLVIA WONG Agency Producer JULIA KWAN Production House HONG KONG FILM Director WU HEI Cameraman WU HEI Editor MARK NORFOLK",
+  "blocks": [
+   {
+    "t": "AA'S",
+    "h": 0.051558494567871094,
+    "x": 0.6059768284845521,
+    "y": 0.8224632398108374,
+    "w": 0.07807175399083166
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.022043096542358365,
+    "x": 0.37954780216154005,
+    "y": 0.579094730820078,
+    "w": 0.2040040263064622
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.02140035629272463,
+    "x": 0.3318838422243047,
+    "y": 0.2552881939638987,
+    "w": 0.30671201986709823
+   },
+   {
+    "t": "Product/Sereice",
+    "h": 0.021359655380248976,
+    "x": 0.34242289759397154,
+    "y": 0.6307000883060112,
+    "w": 0.2819002412902522
+   },
+   {
+    "t": "Art Director",
+    "h": 0.021334943771362358,
+    "x": 0.3683946848264013,
+    "y": 0.35779183056239183,
+    "w": 0.23000029743020306
+   },
+   {
+    "t": "WU HEI",
+    "h": 0.021245718002319336,
+    "x": 0.4012536249945274,
+    "y": 0.08536309771466566,
+    "w": 0.1750460203529009
+   },
+   {
+    "t": "JIMMY LAM/JIOHN FUERY/",
+    "h": 0.02056976699829094,
+    "x": 0.21402215672244385,
+    "y": 0.40843023288296243,
+    "w": 0.5350553251159977
+   },
+   {
+    "t": "JULIA KWAN",
+    "h": 0.02053488349914545,
+    "x": 0.3394833995965229,
+    "y": 0.235465116449735,
+    "w": 0.2804427945674373
+   },
+   {
+    "t": "LINTAS : HONG KONG LTD",
+    "h": 0.020523255348205538,
+    "x": 0.1992619851140707,
+    "y": 0.5100000003261516,
+    "w": 0.5645756600471923
+   },
+   {
+    "t": "Agency",
+    "h": 0.020499999999999963,
+    "x": 0.41328413452234736,
+    "y": 0.5289999997723247,
+    "w": 0.14022139728371863
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.020499999999999963,
+    "x": 0.3247232463953423,
+    "y": 0.47949999986551484,
+    "w": 0.3173431745035395
+   },
+   {
+    "t": "Client Service",
+    "h": 0.020391030311584513,
+    "x": 0.3572436296642344,
+    "y": 0.307096742607021,
+    "w": 0.25225560919282397
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Gold award."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "This board is an award certificate, not an advertisement. It won for being an award."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The entry is a pure type layout, presenting information about a road safety campaign in a clear and organized manner."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun on road safety urgency"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist trophy design conveys prestige without clutter."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun on road safety urgency using coin design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective message on road safety awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "IT ONLY TAKES A SECOND",
+   "why_it_won": "Effective message on road safety awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the importance of road safety effectively."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "664",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Light Rail Transit ",
+ "title": "Anti-Gravity Kung Fu",
+ "md5": "b114f9c945fbb025309bc236d7a527a6",
+ "px": 505,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/099.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:36:16",
+ "A": {
+  "px_w": 505,
+  "px_h": 2190,
+  "aspect": 0.231,
+  "white_share": 0.135,
+  "dark_share": 0.125,
+  "saturation": 0.23,
+  "edge_density": 0.194,
+  "text_area": 0.613,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#8F837C"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 15,
+  "ocr_zh": 10,
+  "ocr_latin": 5,
+  "zh_share": 0.667,
+  "headline_h": 0.0241,
+  "median_h": 0.0226,
+  "type_ratio": 1.07,
+  "text_coverage": 0.021,
+  "ocr_text": "aKCRC 輕便鐵路 輕鬆方便之道",
+  "blocks": [
+   {
+    "t": "輕鬆方便之道",
+    "h": 0.02409700367548695,
+    "x": 0.26994309467197863,
+    "y": 0.06124834403194679,
+    "w": 0.4933257875706367
+   },
+   {
+    "t": "輕便鐵路",
+    "h": 0.02259189048314203,
+    "x": 0.3325717049464773,
+    "y": 0.08496131771466187,
+    "w": 0.35599710818807123
+   },
+   {
+    "t": "aKCRC",
+    "h": 0.006837120665807106,
+    "x": 0.07495446772309407,
+    "y": 0.15683168029522843,
+    "w": 0.13759106421187933
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Cleverly uses a historical martial arts theme to convey the speed and convenience of modern light rail."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "輕便鐵路 輕鬆方便之道",
+   "why_it_won": "Cleverly uses traditional martial arts imagery to convey the ease and speed of modern transportation."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a sequence of images to tell a story, which is engaging and effective in conveying the message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends martial arts myth with modern transit, witty visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "輕便鐵路 輕鬆方便之道",
+   "why_it_won": "Blends martial arts myth with transit, making utility feel heroic and cultural."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merges martial arts with railway travel."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative storytelling through visual narrative."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "A Journey Through Tradition and Modernity",
+   "why_it_won": "Innovative blend of cultural elements and storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative storytelling through visual sequences."
+  }
+ }
+}

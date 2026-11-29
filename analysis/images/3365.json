@@ -1,0 +1,183 @@
+{
+ "id": "3365",
+ "year": 1999,
+ "group": "Radio / Audio",
+ "medal": "Silver",
+ "agency": "DMB&B",
+ "advertiser": "Philips",
+ "title": "Spiritual Adviser",
+ "md5": "2330a7092285f71336c1e4076e049326",
+ "px": 1219,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/127.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:59:15",
+ "A": {
+  "px_w": 1219,
+  "px_h": 921,
+  "aspect": 1.324,
+  "white_share": 0.95,
+  "dark_share": 0.004,
+  "saturation": 0.003,
+  "edge_density": 0.057,
+  "text_area": 0.152,
+  "h_seams": 19,
+  "v_seams": 6,
+  "dominant": "#F7F7F7"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 155,
+  "ocr_zh": 116,
+  "ocr_latin": 16,
+  "zh_share": 0.879,
+  "headline_h": 0.0482,
+  "median_h": 0.0371,
+  "type_ratio": 1.3,
+  "text_coverage": 0.15,
+  "ocr_text": "SPIRITUAL ADVISER 女：巫婆，我屋企真係有啊啲嘢？ 婆：呢亭嘢成日四圍飄，最鐘意喺啲陰暗位度出出入入，佢地喺你屋企好耐㗎喇， 再由得佢地喺度，會對你同屋企人不利㗎！ 女：啋！咁…咁點算呀？ 婆：唔駛愁，等我駛出獨門法寶啦，塵歸塵，土歸土，飛利浦吸塵機一出，塵呀塵， 睇你仲匿得去邊度！ 飛利浦，讓我們做得更好！",
+  "blocks": [
+   {
+    "t": "婆：唔駛愁，等我駛出獨門法寶啦，塵歸塵，土歸土，飛利浦吸塵機一出，塵呀塵，",
+    "h": 0.04821720325126855,
+    "x": 0.05815581844563883,
+    "y": 0.28729938831588875,
+    "w": 0.9211522216796875
+   },
+   {
+    "t": "女：巫婆，我屋企真係有啊啲嘢？",
+    "h": 0.04395604512048146,
+    "x": 0.05833334782877597,
+    "y": 0.7637362637034955,
+    "w": 0.3958333129882812
+   },
+   {
+    "t": "婆：呢亭嘢成日四圍飄，最鐘意喺啲陰暗位度出出入入，佢地喺你屋企好耐㗎喇，",
+    "h": 0.040706322937415385,
+    "x": 0.056567243514386516,
+    "y": 0.625955085269706,
+    "w": 0.8912242431640626
+   },
+   {
+    "t": "再由得佢地喺度，會對你同屋企人不利㗎！",
+    "h": 0.03753275467605177,
+    "x": 0.13800298498152755,
+    "y": 0.5573633800145199,
+    "w": 0.44930029296875007
+   },
+   {
+    "t": "女：啋！咁…咁點算呀？",
+    "h": 0.036579161093979295,
+    "x": 0.05813953667591497,
+    "y": 0.4230769229693979,
+    "w": 0.29651162719726565
+   },
+   {
+    "t": "睇你仲匿得去邊度！",
+    "h": 0.035764878389065835,
+    "x": 0.13937361383610067,
+    "y": 0.21850817363232977,
+    "w": 0.2125461883544922
+   },
+   {
+    "t": "飛利浦，讓我們做得更好！",
+    "h": 0.034615382946357576,
+    "x": 0.058139540136529465,
+    "y": 0.0846153857383597,
+    "w": 0.29360464477539067
+   },
+   {
+    "t": "SPIRITUAL ADVISER",
+    "h": 0.025325599801603538,
+    "x": 0.05523255564150662,
+    "y": 0.9019230771895762,
+    "w": 0.23691860961914066
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a spiritual adviser to promote a vacuum cleaner, creating a humorous and memorable ad."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "SPIRITUAL ADVISER",
+   "why_it_won": "Cleverly uses a spiritual adviser dialogue to humorously promote a vacuum cleaner, making it memorable and engaging."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses a spiritual adviser scenario to humorously promote a vacuum cleaner as a solution to 'dust spirits.'"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay turns superstition into product benefit with humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "SPIRITUAL ADVISER",
+   "why_it_won": "Clever wordplay turns superstition into product benefit with cultural wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay blends superstition with product, humorous and memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of humor to convey a deeper message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "SPIRITUAL ADVISER",
+   "why_it_won": "Clever use of humor to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "A humorous take on spiritual advice."
+  }
+ }
+}

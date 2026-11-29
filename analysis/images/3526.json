@@ -1,0 +1,205 @@
+{
+ "id": "3526",
+ "year": 2016,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "DDB Group Hong Kong",
+ "title": "CRAFTED BY MY HEART",
+ "md5": "a498fc37044cbfc6ad3d19ff5ce025c9",
+ "px": 3333,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2016/F-93A-0308_2__CraftedByMyHeartKamFanEntryBoard.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:31:41",
+ "A": {
+  "px_w": 3333,
+  "px_h": 2178,
+  "aspect": 1.53,
+  "white_share": 0.01,
+  "dark_share": 0.038,
+  "saturation": 0.314,
+  "edge_density": 0.127,
+  "text_area": 0.459,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#4C4C4D"
+ },
+ "B": {
+  "ocr_blocks": 41,
+  "ocr_chars": 1337,
+  "ocr_zh": 0,
+  "ocr_latin": 1286,
+  "zh_share": 0.0,
+  "headline_h": 0.0271,
+  "median_h": 0.0158,
+  "type_ratio": 1.72,
+  "text_coverage": 0.124,
+  "ocr_text": "1） Heartbeat Detection Using the flash and camera on your phone, the app detects and measures your heartbeat. 3） Jewelry Crafing Your unique ring rendering is then 3D-printed into a wax model， which gets molded and finally coated in the finish ofyour choice. CRAFTED BY MY HEART 2） Design Translation The intensity and rhythm of your heartbeat translates into a unique digital rendering of your ring. 4） From Heart to Finger Your ring gets casted， plated, polished, packaged and delivered to your doorstep. SUPPORTING IMAGES THE BACKGROUND We always say that the current agency modelis doomed， we Keep talking about the need to act like start-ups, and we recommend to find new, sustainable revenue streams and growth opportunities. We were done talking. We wanted to put our money where our mouth is by launching our very own start-up business that would take uS way beyond the boundaries of marketing. THE INSPIRATION When love is young, gifts are gestures. When love matures however, gifts become chores. Thinking about them gets burdensome, so we go for the mostobvious and convenient choices. One might even say, these gifts don't come from the heart anymore. We believed that with the help of te",
+  "blocks": [
+   {
+    "t": "4） From Heart to Finger",
+    "h": 0.027102262848993308,
+    "x": 0.5753842381833294,
+    "y": 0.40623006320994415,
+    "w": 0.11957602681123924
+   },
+   {
+    "t": "3） Jewelry Crafing",
+    "h": 0.027065273596673434,
+    "x": 0.5421279843569493,
+    "y": 0.948689585454628,
+    "w": 0.09743007758311628
+   },
+   {
+    "t": "SUPPORTING IMAGES",
+    "h": 0.026666667507371233,
+    "x": 0.4316860443102459,
+    "y": 0.2777777773719182,
+    "w": 0.13662791123415946
+   },
+   {
+    "t": "2） Design Translation",
+    "h": 0.024462810232619536,
+    "x": 0.1380813963937756,
+    "y": 0.406666666311154,
+    "w": 0.10610464882121232
+   },
+   {
+    "t": "THE BACKGROUND",
+    "h": 0.022497704315886158,
+    "x": 0.7398255805825539,
+    "y": 0.9398530760253688,
+    "w": 0.09156976893195579
+   },
+   {
+    "t": "THE INSPIRATION",
+    "h": 0.022497704315886158,
+    "x": 0.7398255816446233,
+    "y": 0.7043158863644461,
+    "w": 0.08575581331487614
+   },
+   {
+    "t": "1） Heartbeat Detection",
+    "h": 0.022497704315886047,
+    "x": 0.277616281094122,
+    "y": 0.9531680443508306,
+    "w": 0.1133720887658406
+   },
+   {
+    "t": "Using the flash and camera",
+    "h": 0.02065632647609794,
+    "x": 0.2775098488812571,
+    "y": 0.9193420558638854,
+    "w": 0.12231262243645019
+   },
+   {
+    "t": "and quick way to find a gift, while still coming from the",
+    "h": 0.020415188742953783,
+    "x": 0.7397628457195237,
+    "y": 0.41334954941127966,
+    "w": 0.241402427522308
+   },
+   {
+    "t": "The intensity and rhythm of",
+    "h": 0.019661445372470276,
+    "x": 0.13944290407350152,
+    "y": 0.37378439406517294,
+    "w": 0.1208740124533687
+   },
+   {
+    "t": "Your unique ring rendering is",
+    "h": 0.01957040406674615,
+    "x": 0.5434873556720553,
+    "y": 0.9160919151245155,
+    "w": 0.12811160302119262
+   },
+   {
+    "t": "and delivered to your doorstep.",
+    "h": 0.017998163803002454,
+    "x": 0.5770348835713445,
+    "y": 0.3264462809494547,
+    "w": 0.13808139556170795
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively communicates a novel product concept through clear, sequential illustrations and supporting text."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "CRAFTED BY MY HEART",
+   "why_it_won": "Clearly explains a novel product concept and its process through a well-structured infographic."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "It clearly explains a novel product idea and its process, supported by relevant visuals and a compelling backstory."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns heartbeat into jewelry—tech meets emotion in elegant, ownable way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Tech-meets-emotion concept executed with elegant visual storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative fusion of tech, emotion, and jewelry design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Crafted by My Heart: Jewelry from Your Heartbeat",
+   "why_it_won": "Innovative concept connecting technology and personal sentiment."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative concept combining technology and jewelry design."
+  }
+ }
+}

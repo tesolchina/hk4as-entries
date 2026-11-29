@@ -1,0 +1,155 @@
+{
+ "id": "1730",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "TBWA\\Tequila Hong Kong",
+ "advertiser": "Levi Strauss (HK) Ltd",
+ "title": "Levi's Virtual World",
+ "md5": "799edfc67a7d15cc57845d8dd6f93b8c",
+ "px": 565,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/410.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:53:09",
+ "A": {
+  "px_w": 565,
+  "px_h": 397,
+  "aspect": 1.423,
+  "white_share": 0.01,
+  "dark_share": 0.0,
+  "saturation": 0.179,
+  "edge_density": 0.112,
+  "text_area": 0.375,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#8F7E73"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 81,
+  "ocr_zh": 0,
+  "ocr_latin": 78,
+  "zh_share": 0.0,
+  "headline_h": 0.1049,
+  "median_h": 0.0298,
+  "type_ratio": 3.52,
+  "text_coverage": 0.109,
+  "ocr_text": "Partying In The Levi's Virtvai World Category: Best Use of the Intemet/New Media Chalene Sueteg",
+  "blocks": [
+   {
+    "t": "Partying In The Levi's Virtvai World",
+    "h": 0.10487124251776703,
+    "x": 0.06203880956720917,
+    "y": 0.85046603817609,
+    "w": 0.874326904296875
+   },
+   {
+    "t": "Category: Best Use of the Intemet/New Media",
+    "h": 0.035570295233475546,
+    "x": 0.3000000049171809,
+    "y": 0.816500710805736,
+    "w": 0.41666665649414053
+   },
+   {
+    "t": "Sueteg",
+    "h": 0.023976232384889218,
+    "x": 0.5168231850046962,
+    "y": 0.674108869970408,
+    "w": 0.059499828338622995
+   },
+   {
+    "t": "Chalene",
+    "h": 0.021686246011877852,
+    "x": 0.4720465654951455,
+    "y": 0.7556502584630926,
+    "w": 0.05740714263916019
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of virtual world technology to engage target audience and drive brand awareness and sales for Levi's."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "Partying In The Levi's Virtual World",
+   "why_it_won": "The campaign successfully engaged a youth demographic through an innovative virtual world experience, driving significant brand interaction and market share growth."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "This entry won for its innovative use of a virtual world to engage target audiences and drive brand awareness and sales."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcased measurable ROI via immersive virtual retail experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Partying In The Levi's Virtual World",
+   "why_it_won": "Showcased immersive digital brand experience with measurable business impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative virtual world campaign boosted sales and engagement effectively."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of virtual engagement to connect with consumers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Party in the Levi's Virtual World",
+   "why_it_won": "Innovative use of virtual engagement strategies."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of virtual space for brand engagement."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "3262",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "International Fund For Animal Welfare",
+ "title": "Bear Bile",
+ "md5": "5fc60bbb6421d634242dff4e8857643b",
+ "px": 632,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/009.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:52:37",
+ "A": {
+  "px_w": 632,
+  "px_h": 501,
+  "aspect": 1.261,
+  "white_share": 0.585,
+  "dark_share": 0.023,
+  "saturation": 0.145,
+  "edge_density": 0.093,
+  "text_area": 0.346,
+  "h_seams": 13,
+  "v_seams": 0,
+  "dominant": "#ECE4CC"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 87,
+  "ocr_zh": 0,
+  "ocr_latin": 82,
+  "zh_share": 0.0,
+  "headline_h": 0.0275,
+  "median_h": 0.0213,
+  "type_ratio": 1.29,
+  "text_coverage": 0.026,
+  "ocr_text": "Two traditional remedies for sore eyes, Only problem, one comes with a painful side-effect. ced PHl.so",
+  "blocks": [
+   {
+    "t": "Two traditional remedies for sore eyes, Only problem, one comes with a painful side-effect.",
+    "h": 0.02747252850334092,
+    "x": 0.04215116059920962,
+    "y": 0.9120879115752526,
+    "w": 0.9084302368164061
+   },
+   {
+    "t": "ced PHl.so",
+    "h": 0.01513240857503162,
+    "x": 0.03197674443991018,
+    "y": 0.04918032805664729,
+    "w": 0.052325580596923826
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Effectively uses visual contrast and irony to highlight the cruelty of traditional medicine, advocating for humane alternatives."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Two traditional remedies for sore eyes. Only problem, one comes with a painful side-effect.",
+   "why_it_won": "Effectively uses visual contrast and a clear headline to highlight the ethical dilemma of traditional medicine."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively contrasts herbal remedies with animal-derived ones, highlighting the ethical dilemma with a clear, urgent message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun exposes cruel traditional remedy with dark irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Two traditional remedies for sore eyes. Only problem, one comes with a painful side-effect.",
+   "why_it_won": "Visual pun exposes cruelty with dark irony, making herbal remedy’s cost unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun contrasts herbal remedy with painful alternative."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey a serious message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Two traditional remedies for sore eyes.",
+   "why_it_won": "Clever use of irony to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of humor to convey a message."
+  }
+ }
+}

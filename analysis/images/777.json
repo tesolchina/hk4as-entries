@@ -1,0 +1,162 @@
+{
+ "id": "777",
+ "year": 1997,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Foote Cone & Belding ",
+ "advertiser": "7-Eleven Hong Kong",
+ "title": "Good Boy, Bad Boy",
+ "md5": "a653118bd986f664f56b7ce49878bce9",
+ "px": 458,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/238.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:41:59",
+ "A": {
+  "px_w": 458,
+  "px_h": 638,
+  "aspect": 0.718,
+  "white_share": 0.585,
+  "dark_share": 0.001,
+  "saturation": 0.151,
+  "edge_density": 0.063,
+  "text_area": 0.211,
+  "h_seams": 6,
+  "v_seams": 4,
+  "dominant": "#D6D0D0"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 40,
+  "ocr_zh": 19,
+  "ocr_latin": 1,
+  "zh_share": 0.95,
+  "headline_h": 0.0215,
+  "median_h": 0.018,
+  "type_ratio": 1.2,
+  "text_coverage": 0.013,
+  "ocr_text": "2.甲；反没阿。 -2:98， ：甲：反炎前， 5-而：佢活成烧育%。 G.己反花简呀。",
+  "blocks": [
+   {
+    "t": "2.甲；反没阿。",
+    "h": 0.021524133682250923,
+    "x": 0.5605599163095136,
+    "y": 0.7261565378339292,
+    "w": 0.13394089595189007
+   },
+   {
+    "t": "G.己反花简呀。",
+    "h": 0.018999429702758808,
+    "x": 0.5625187922556062,
+    "y": 0.028943403782671795,
+    "w": 0.15442899741170135
+   },
+   {
+    "t": "：甲：反炎前，",
+    "h": 0.01799620819091796,
+    "x": 0.5604558217657881,
+    "y": 0.37960673709115944,
+    "w": 0.13191035066142387
+   },
+   {
+    "t": "5-而：佢活成烧育%。",
+    "h": 0.017558139801025385,
+    "x": 0.09514170474562818,
+    "y": 0.027499999612572545,
+    "w": 0.19838055793953474
+   },
+   {
+    "t": "-2:98，",
+    "h": 0.016139534473419204,
+    "x": 0.1072874495350319,
+    "y": 0.3793604654381154,
+    "w": 0.07287449424977423
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively uses reflections to show different perspectives and interactions, creating engaging and memorable visuals."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Captures candid moments of people interacting with reflections, creating a relatable and intriguing visual narrative."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The series of photographs captures candid moments, creating a sense of authenticity and relatable human experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using glasses to reflect family moments."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun using reflections to show family bonds through glasses."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using reflections to show family bonds humorously."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures joyful moments in everyday life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "Every moment is a memory",
+   "why_it_won": "Captures genuine emotions and connections."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of reflections and perspectives."
+  }
+ }
+}

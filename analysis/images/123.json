@@ -1,0 +1,126 @@
+{
+ "id": "123",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Best",
+ "agency": "The Ball Partnership",
+ "advertiser": "Design 2000",
+ "title": "Coffee Table/Dining Table/Chesterfield/Sofa",
+ "md5": "2077733b9dc088fedea0190caa38e755",
+ "px": 1773,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/007.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:59:14",
+ "A": {
+  "px_w": 1773,
+  "px_h": 1390,
+  "aspect": 1.276,
+  "white_share": 0.973,
+  "dark_share": 0.0,
+  "saturation": 0.003,
+  "edge_density": 0.022,
+  "text_area": 0.106,
+  "h_seams": 29,
+  "v_seams": 26,
+  "dominant": "#FBFCFB"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design and ironic copy effectively highlight the product's subtle elegance and exclusivity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "ISN'T IT AWFUL WHEN YOU SPEND A LOT OF MONEY AND NO ONE NOTICES!",
+   "why_it_won": "Cleverly uses negative space and irony to highlight the subtle elegance of a glass coffee table."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad cleverly uses irony to highlight the subtle elegance of the glass table, making the viewer appreciate its design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist irony: invisible luxury table mocks status spending."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "ISN'T IT AWFUL WHEN YOU SPEND A LOT OF MONEY AND NO ONE NOTICES?",
+   "why_it_won": "Minimalist visual pun on invisibility of luxury; irony elevates mundane object to art."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design highlights luxury invisibility with witty text."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of minimalism to convey a strong message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Isn't it awful when you spend a lot of money?",
+   "why_it_won": "Clever use of irony to highlight unnoticed design."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Commentary on unnoticed luxury in design."
+  }
+ }
+}

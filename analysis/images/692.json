@@ -1,0 +1,126 @@
+{
+ "id": "692",
+ "year": 1996,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership ",
+ "advertiser": "The Association of Accredited Advertising Agencies of Hong Kong",
+ "title": "1994 4As Creative Awards Book",
+ "md5": "84f4fe96222585637a4e505a4b7c9e3f",
+ "px": 1152,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/128.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:38:03",
+ "A": {
+  "px_w": 1152,
+  "px_h": 1145,
+  "aspect": 1.006,
+  "white_share": 0.343,
+  "dark_share": 0.215,
+  "saturation": 0.158,
+  "edge_density": 0.173,
+  "text_area": 0.446,
+  "h_seams": 6,
+  "v_seams": 7,
+  "dominant": "#989597"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "contrast",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Striking visual of dense urban living, with a single pop of color for emphasis."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The striking black and white photography with a single color accent creates a powerful visual impact."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "contrast",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The stark black and white photograph of a dense apartment building creates a powerful, almost overwhelming visual. The small pink square adds a subtle, intriguing contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Striking monochrome density with single pink accent commands attention."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Striking monochrome density with single pink accent commands attention."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful urban density captured in stark monochrome detail."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of urban life in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Unique visual representation of urban density."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique perspective on urban architecture."
+  }
+ }
+}

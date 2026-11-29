@@ -1,0 +1,211 @@
+{
+ "id": "521",
+ "year": 1995,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Hong Kong Transit - Recruit ",
+ "title": "Lesson 2",
+ "md5": "863cd634bda12806a16a9c065239a6e6",
+ "px": 1038,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/068b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:24:56",
+ "A": {
+  "px_w": 1038,
+  "px_h": 1344,
+  "aspect": 0.772,
+  "white_share": 0.92,
+  "dark_share": 0.006,
+  "saturation": 0.006,
+  "edge_density": 0.099,
+  "text_area": 0.271,
+  "h_seams": 11,
+  "v_seams": 14,
+  "dominant": "#F3F3F3"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 245,
+  "ocr_zh": 158,
+  "ocr_latin": 46,
+  "zh_share": 0.775,
+  "headline_h": 0.0578,
+  "median_h": 0.04,
+  "type_ratio": 1.44,
+  "text_coverage": 0.321,
+  "ocr_text": "劉老師：面對外籍上司， 如果你發覺難以啟齒，辭不達意， 你就需要「世界通」辦公室語言課程。 聽聽例句： 當你非常同意上司嘅意見，你應該講： “Oh great'” 注意“great”字要有感情，尾音提高。 當你唔多同意，就應該講： “Oh great！” 而當你極不同意，要留意啦， “Oh great” 所以，要喺事業上一帆風順嘅話⋯ SFX：聲帶故障效果，俗稱“食帶” MVO ：應該選擇更加進取嘅途徑， Recruit逢週五同週一出版， 可於地鐵各站免費索閱， 相信實力，理想始終會實現。 Recruit，機會湧現，把握今天！",
+  "blocks": [
+   {
+    "t": "注意“great”字要有感情，尾音提高。",
+    "h": 0.057821865081787216,
+    "x": 0.3251394436393011,
+    "y": 0.6653811917431773,
+    "w": 0.5888023178812136
+   },
+   {
+    "t": "“Oh great”",
+    "h": 0.0576072883605957,
+    "x": 0.3214889804142103,
+    "y": 0.4723917870297235,
+    "w": 0.1968833646626052
+   },
+   {
+    "t": "“Oh great'”",
+    "h": 0.05416666793823244,
+    "x": 0.3225806432984996,
+    "y": 0.708333332772782,
+    "w": 0.1935483902847211
+   },
+   {
+    "t": "“Oh great！”",
+    "h": 0.04899428176879894,
+    "x": 0.32368722554621865,
+    "y": 0.5732758329782512,
+    "w": 0.19293659585745226
+   },
+   {
+    "t": "SFX：聲帶故障效果，俗稱“食帶”",
+    "h": 0.04215116119384765,
+    "x": 0.17325800220025384,
+    "y": 0.34738372176697685,
+    "w": 0.5875706252656452
+   },
+   {
+    "t": "你就需要「世界通」辦公室語言課程。",
+    "h": 0.04200000000000004,
+    "x": 0.3225806535429436,
+    "y": 0.8540000000245098,
+    "w": 0.575268799776858
+   },
+   {
+    "t": "所以，要喺事業上一帆風順嘅話⋯",
+    "h": 0.04166666793823248,
+    "x": 0.31720429164403835,
+    "y": 0.43333333272044416,
+    "w": 0.5430107709657344
+   },
+   {
+    "t": "相信實力，理想始終會實現。",
+    "h": 0.04166666793823248,
+    "x": 0.31720430625364887,
+    "y": 0.10833333272960177,
+    "w": 0.4623655803463002
+   },
+   {
+    "t": "聽聽例句：",
+    "h": 0.04166666793823237,
+    "x": 0.3172043001258515,
+    "y": 0.8083333327808838,
+    "w": 0.17741935611388843
+   },
+   {
+    "t": "當你非常同意上司嘅意見，你應該講：",
+    "h": 0.03839000701904294,
+    "x": 0.3274826477661724,
+    "y": 0.7662194422429098,
+    "w": 0.5954629769597028
+   },
+   {
+    "t": "而當你極不同意，要留意啦，",
+    "h": 0.03838278579711918,
+    "x": 0.325572984245177,
+    "y": 0.5335071077531715,
+    "w": 0.4562050221497531
+   },
+   {
+    "t": "如果你發覺難以啟齒，辭不達意，",
+    "h": 0.03820294952392578,
+    "x": 0.3274709736033017,
+    "y": 0.9058847699796025,
+    "w": 0.531496275274247
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses ironic repetition of \"Oh great!\" to highlight communication struggles, effectively promoting a language course."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is a text-only ad, so it's hard to judge without context. It seems to be a script for an audio ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses irony effectively by showing how one phrase can convey different meanings based on tone, highlighting the need for language skills."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty language play exposes office hypocrisy with deadpan delivery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Witty language play exposes office hypocrisy with deadpan delivery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty language play exposes office hypocrisy with deadpan humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of language to convey complex ideas."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Recruit: A New Way to Connect",
+   "why_it_won": "Effective communication of a complex idea."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Explores the nuances of communication in a unique way."
+  }
+ }
+}

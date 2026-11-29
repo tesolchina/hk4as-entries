@@ -1,0 +1,190 @@
+{
+ "id": "447",
+ "year": 1994,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Hwa Kay Thai (HK) Ltd",
+ "title": "Christie",
+ "md5": "c9cbd2c9a47eb22bc2dccfaf35458edc",
+ "px": 1530,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/069.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:18:11",
+ "A": {
+  "px_w": 1530,
+  "px_h": 2231,
+  "aspect": 0.686,
+  "white_share": 0.686,
+  "dark_share": 0.173,
+  "saturation": 0.1,
+  "edge_density": 0.042,
+  "text_area": 0.157,
+  "h_seams": 29,
+  "v_seams": 8,
+  "dominant": "#C2C4C2"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 225,
+  "ocr_zh": 8,
+  "ocr_latin": 199,
+  "zh_share": 0.039,
+  "headline_h": 0.0392,
+  "median_h": 0.0176,
+  "type_ratio": 2.23,
+  "text_coverage": 0.046,
+  "ocr_text": "This commercial captures the speed, victory and glory of Linford Christie's world record-breaking 9.87 seconds 100 metres run. Thus, enforcing the positioning of Puma as a performance sports brand for serious sports enthusiasts. Super: Beat the dust. 981 塵埃未定 強者已勝",
+  "blocks": [
+   {
+    "t": "981",
+    "h": 0.03924418692093168,
+    "x": 0.12500000001719122,
+    "y": 0.6482558135839407,
+    "w": 0.06779660991593905
+   },
+   {
+    "t": "塵埃未定 強者已勝",
+    "h": 0.023369006358594513,
+    "x": 0.1163434652223994,
+    "y": 0.36036292407896364,
+    "w": 0.29915789435891543
+   },
+   {
+    "t": "a performance sports brand for serious sports",
+    "h": 0.019749261999642997,
+    "x": 0.538002086240257,
+    "y": 0.8661516032127125,
+    "w": 0.3752467735140932
+   },
+   {
+    "t": "glory of Linford Christie's world record-breaking",
+    "h": 0.019721135443684035,
+    "x": 0.538002369557803,
+    "y": 0.9301770045687486,
+    "w": 0.4048870410794526
+   },
+   {
+    "t": "Super: Beat the dust.",
+    "h": 0.017598149597003898,
+    "x": 0.540254240239785,
+    "y": 0.8197674417875263,
+    "w": 0.17584745120378886
+   },
+   {
+    "t": "9.87 seconds 100 metres run.",
+    "h": 0.016201966979597637,
+    "x": 0.5381355969310633,
+    "y": 0.9156976744106631,
+    "w": 0.24576270408879686
+   },
+   {
+    "t": "Thus, enforcing the positioning of Puma as",
+    "h": 0.016196757661826267,
+    "x": 0.540254246625902,
+    "y": 0.8835125446894212,
+    "w": 0.35381354039011437
+   },
+   {
+    "t": "This commercial captures the speed, victory and",
+    "h": 0.016129032258064613,
+    "x": 0.5381355869569069,
+    "y": 0.9475806448981491,
+    "w": 0.3983050975924224
+   },
+   {
+    "t": "enthusiasts.",
+    "h": 0.014972189421294857,
+    "x": 0.5401871813412343,
+    "y": 0.8529790216914837,
+    "w": 0.09971038219975492
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Effectively uses a world record to highlight Puma's association with peak athletic performance and speed."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "塵埃未定 強者已勝",
+   "why_it_won": "Effectively uses a real-world record to convey speed and performance, aligning with the brand's athletic image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a real-world record to convey speed and performance, aligning with the brand's athletic image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrates record-breaking speed with iconic Puma branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "塵埃未定 強者已勝",
+   "why_it_won": "Dramatic timing + brand ethos fusion. Visual storytelling elevates performance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Captures record-breaking speed, positions Puma as elite performance brand."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of speed and performance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Beat the dust.",
+   "why_it_won": "Captures speed and victory effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of speed and performance."
+  }
+ }
+}

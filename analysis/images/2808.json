@@ -1,0 +1,126 @@
+{
+ "id": "2808",
+ "year": 2012,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Ogilvy and Mather Hong Kong",
+ "advertiser": "Volkswagen",
+ "title": "VW Electric Cafe",
+ "md5": "5f11a18f1b8da45602c884465fd7b7c9",
+ "px": 2592,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/A-4B-0652_2__Electric%20cafe.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:19:23",
+ "A": {
+  "px_w": 2592,
+  "px_h": 1936,
+  "aspect": 1.339,
+  "white_share": 0.024,
+  "dark_share": 0.267,
+  "saturation": 0.16,
+  "edge_density": 0.07,
+  "text_area": 0.263,
+  "h_seams": 8,
+  "v_seams": 1,
+  "dominant": "#585E5E"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustration effectively communicates a range of concepts related to technology and environment, creating an engaging backdrop for the event."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The image captures a real-world interaction, providing an authentic glimpse into an event or product display."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures a candid moment of interaction at an event, showcasing engagement with the display."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging eco-tech mural turns booth into interactive experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Real people engaging with branded environment; clean, thematic iconography"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean, thematic icons engage visitors in eco-tech narrative."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging interaction in a modern setting."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Engaging visual representation of interaction and technology."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging interaction in a modern setting."
+  }
+ }
+}

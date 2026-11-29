@@ -1,0 +1,211 @@
+{
+ "id": "3858",
+ "year": 2021,
+ "group": "Design & Craft",
+ "medal": "Gold",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Chupa Chups (Snacks to Home Limited)",
+ "title": "Joy Sticks",
+ "md5": "e599e7c041c3835b697b0c671ab00587",
+ "px": 4797,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/H-71-0143_1__Joy%20Sticks%20-%20Design%20Entry%20Board.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:43:23",
+ "A": {
+  "px_w": 4797,
+  "px_h": 3392,
+  "aspect": 1.414,
+  "white_share": 0.423,
+  "dark_share": 0.032,
+  "saturation": 0.263,
+  "edge_density": 0.079,
+  "text_area": 0.302,
+  "h_seams": 8,
+  "v_seams": 1,
+  "dominant": "#BCA3AC"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 96,
+  "ocr_zh": 0,
+  "ocr_latin": 89,
+  "zh_share": 0.0,
+  "headline_h": 0.0858,
+  "median_h": 0.0165,
+  "type_ratio": 5.2,
+  "text_coverage": 0.026,
+  "ocr_text": "Stick Joy Sticks Pure joy on a stick Cupa Chugpo Street Fighter 02150 02 Voy Suick Mupa hiins Claw Machine Racing Car",
+  "blocks": [
+   {
+    "t": "Joy",
+    "h": 0.08577923019002565,
+    "x": 0.030338915676183284,
+    "y": 0.018096008223765447,
+    "w": 0.09019426315549821
+   },
+   {
+    "t": "Sticks",
+    "h": 0.05679521386787234,
+    "x": 0.13781632864339768,
+    "y": 0.040897973459117276,
+    "w": 0.1039939834958031
+   },
+   {
+    "t": "Chugpo",
+    "h": 0.041139760492225896,
+    "x": 0.5784883717612727,
+    "y": 0.854137447524535,
+    "w": 0.052325581747388106
+   },
+   {
+    "t": "02150",
+    "h": 0.028905828403724243,
+    "x": 0.6889534868118018,
+    "y": 0.6919917866904097,
+    "w": 0.06976744485279862
+   },
+   {
+    "t": "Cupa",
+    "h": 0.027991809818219693,
+    "x": 0.5806296988276634,
+    "y": 0.8830602251853428,
+    "w": 0.050475003227354986
+   },
+   {
+    "t": "Stick",
+    "h": 0.0267458844820212,
+    "x": 0.3938953497193087,
+    "y": 0.6549789615715373,
+    "w": 0.04796511407882448
+   },
+   {
+    "t": "Voy",
+    "h": 0.01650486286692998,
+    "x": 0.7761627909043649,
+    "y": 0.48246844304205827,
+    "w": 0.02034883650522379
+   },
+   {
+    "t": "Pure joy on a stick",
+    "h": 0.01648614316300956,
+    "x": 0.2456395348968541,
+    "y": 0.04312115011988371,
+    "w": 0.09883720912630597
+   },
+   {
+    "t": "02",
+    "h": 0.01450403341905937,
+    "x": 0.7296511629652412,
+    "y": 0.46598877967371144,
+    "w": 0.02180232509734137
+   },
+   {
+    "t": "Suick",
+    "h": 0.014398915904768717,
+    "x": 0.8415697672085017,
+    "y": 0.4866529776156481,
+    "w": 0.026162790873693997
+   },
+   {
+    "t": "Racing Car",
+    "h": 0.01297936566581559,
+    "x": 0.9214703181687653,
+    "y": 0.31589224737348987,
+    "w": 0.04804773557753794
+   },
+   {
+    "t": "Claw Machine",
+    "h": 0.012374327527189366,
+    "x": 0.9098837210757657,
+    "y": 0.64060308522883,
+    "w": 0.05959302281576495
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly integrates product into arcade games, creating a playful and aspirational connection to joy."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Joy Sticks. Pure joy on a stick",
+   "why_it_won": "Cleverly integrates the product into familiar gaming contexts, creating a strong visual pun and aspirational connection."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly integrates lollipops into arcade games, creating a playful visual pun that evokes nostalgia and joy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Joy Stick lollipop merges gaming nostalgia with candy delight."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Joy Sticks Pure joy on a stick",
+   "why_it_won": "Visually inventive, merges gaming nostalgia with candy in bold, playful scenes."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative lollipop integration into arcade games, blending fun and product."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative play on words with visual elements."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Joy Sticks",
+   "why_it_won": "Clever visual pun connecting joy and gaming."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative play on words with visual elements."
+  }
+ }
+}

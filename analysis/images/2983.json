@@ -1,0 +1,162 @@
+{
+ "id": "2983",
+ "year": 2010,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Greenpeace",
+ "title": "Flood",
+ "md5": "e602b54d523536c1b54e3d4aeccda45a",
+ "px": 800,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/I-54-0686_1__Greenpeace%20Flood.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:08:36",
+ "A": {
+  "px_w": 800,
+  "px_h": 565,
+  "aspect": 1.416,
+  "white_share": 0.59,
+  "dark_share": 0.069,
+  "saturation": 0.021,
+  "edge_density": 0.265,
+  "text_area": 0.577,
+  "h_seams": 4,
+  "v_seams": 0,
+  "dominant": "#BCBCBB"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 90,
+  "ocr_zh": 40,
+  "ocr_latin": 31,
+  "zh_share": 0.563,
+  "headline_h": 0.0903,
+  "median_h": 0.035,
+  "type_ratio": 2.58,
+  "text_coverage": 0.048,
+  "ocr_text": "GREENPEACG hrp:Acartoods baco.crg.on/ 一路駕数，阿時一路拉毀、每天，私家 （車排放二氧化碳高達2992蠟，加劇氣候化，引致水患成災、9.22支持無車日",
+  "blocks": [
+   {
+    "t": "（車排放二氧化碳高達2992蠟，加劇氣候化，引致水患成災、9.22支持無車日",
+    "h": 0.09033012390136719,
+    "x": 0.6364534833127545,
+    "y": 0.23057567796963352,
+    "w": 0.3489825744628906
+   },
+   {
+    "t": "一路駕数，阿時一路拉毀、每天，私家",
+    "h": 0.05589185828190013,
+    "x": 0.4664011227080639,
+    "y": 0.3023866422410656,
+    "w": 0.17332043457031254
+   },
+   {
+    "t": "GREENPEACG",
+    "h": 0.034979423112301844,
+    "x": 0.832848835820445,
+    "y": 0.9403292185214382,
+    "w": 0.14970930480957023
+   },
+   {
+    "t": "hrp:Acartoods",
+    "h": 0.0165132827866854,
+    "x": 0.8340277650006608,
+    "y": 0.9219296698398992,
+    "w": 0.06002671813964844
+   },
+   {
+    "t": "baco.crg.on/",
+    "h": 0.014853261347870683,
+    "x": 0.9330641620632288,
+    "y": 0.9228234815620531,
+    "w": 0.05115834426879884
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses tire tracks to illustrate the destructive impact of cars on the environment, creating a powerful visual metaphor."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "一路駕駛,同時一路維毀",
+   "why_it_won": "Cleverly uses tire tracks to illustrate the destructive impact of driving on the environment."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses tire tracks to illustrate the destructive impact of cars on the environment, creating a powerful visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun powerfully links traffic to climate disaster."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on tire tracks as pollution waves, powerfully links driving to climate harm."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun shows traffic as pollution waves, urging eco-action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of environmental themes."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "A road to a sustainable future",
+   "why_it_won": "Creative representation of environmental themes."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of environmental themes."
+  }
+ }
+}

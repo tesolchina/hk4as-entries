@@ -1,0 +1,183 @@
+{
+ "id": "933",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "Speedpost ",
+ "title": "Hong Kong to Beijing",
+ "md5": "9db3347ec77ee42ca5dccf41e2f047d5",
+ "px": 1227,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/095.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:51:34",
+ "A": {
+  "px_w": 1227,
+  "px_h": 1737,
+  "aspect": 0.706,
+  "white_share": 0.384,
+  "dark_share": 0.188,
+  "saturation": 0.182,
+  "edge_density": 0.091,
+  "text_area": 0.316,
+  "h_seams": 17,
+  "v_seams": 2,
+  "dominant": "#9C9490"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 139,
+  "ocr_zh": 4,
+  "ocr_latin": 129,
+  "zh_share": 0.03,
+  "headline_h": 0.0301,
+  "median_h": 0.0176,
+  "type_ratio": 1.72,
+  "text_coverage": 0.032,
+  "ocr_text": "This packageras to be in Beijing by tomorrow moming 2. Speed Post 特快專遞 International Courier WE PUT TIME ON YOUR SIDE. The packageiromiiongKonginas arved on time. 5.",
+  "blocks": [
+   {
+    "t": "Speed Post",
+    "h": 0.030135446548461897,
+    "x": 0.6890928470458858,
+    "y": 0.19538839798951402,
+    "w": 0.1856634988325513
+   },
+   {
+    "t": "特快專遞",
+    "h": 0.025000000000000022,
+    "x": 0.7304526762857986,
+    "y": 0.16850000039833524,
+    "w": 0.1378600793249546
+   },
+   {
+    "t": "International Courier",
+    "h": 0.01764768028259278,
+    "x": 0.6437945067791845,
+    "y": 0.14750905135474712,
+    "w": 0.22060867612152524
+   },
+   {
+    "t": "WE PUT TIME ON YOUR SIDE.",
+    "h": 0.017639534950256386,
+    "x": 0.5905349829072156,
+    "y": 0.10299999980772223,
+    "w": 0.32921809988048867
+   },
+   {
+    "t": "This packageras to be in Beijing by tomorrow moming",
+    "h": 0.017469568252563406,
+    "x": 0.04928343039557261,
+    "y": 0.7510504613228772,
+    "w": 0.4075997760545769
+   },
+   {
+    "t": "2.",
+    "h": 0.016069767475128227,
+    "x": 0.500000000128851,
+    "y": 0.7209302327800484,
+    "w": 0.02263374436678356
+   },
+   {
+    "t": "5.",
+    "h": 0.014999999999999902,
+    "x": 0.010288065933892154,
+    "y": 0.03899999987716074,
+    "w": 0.022633744366783597
+   },
+   {
+    "t": "The packageiromiiongKonginas arved on time.",
+    "h": 0.014709302425384485,
+    "x": 0.07201646479620274,
+    "y": 0.07249999979368249,
+    "w": 0.37037036236554977
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively demonstrates the speed and reliability of international courier service through a narrative sequence."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "WE PUT TIME ON YOUR SIDE.",
+   "why_it_won": "Effectively demonstrates speed and reliability through a narrative sequence, highlighting the urgency of delivery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a narrative sequence to demonstrate speed and reliability, culminating in a strong tagline."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Dramatic urgency + global delivery promise wins trust."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "WE PUT TIME ON YOUR SIDE.",
+   "why_it_won": "Dramatic visuals + clear promise of speed win trust."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shows global delivery urgency with cinematic realism and cultural landmarks."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the urgency and reliability of the courier service."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "This package has to be in Beijing by tomorrow morning.",
+   "why_it_won": "Effective storytelling through visuals and text."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the urgency of delivery in a dynamic way."
+  }
+ }
+}

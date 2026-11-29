@@ -1,0 +1,134 @@
+{
+ "id": "1351",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Advance Agro",
+ "title": "Hairy",
+ "md5": "56951e36b0d67c86619d2faaec32cc4a",
+ "px": 1147,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/029.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:25:53",
+ "A": {
+  "px_w": 1147,
+  "px_h": 645,
+  "aspect": 1.778,
+  "white_share": 0.077,
+  "dark_share": 0.0,
+  "saturation": 0.104,
+  "edge_density": 0.066,
+  "text_area": 0.256,
+  "h_seams": 6,
+  "v_seams": 0,
+  "dominant": "#97978C"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 10,
+  "ocr_zh": 0,
+  "ocr_latin": 10,
+  "zh_share": 0.0,
+  "headline_h": 0.0563,
+  "median_h": 0.0563,
+  "type_ratio": 1.0,
+  "text_coverage": 0.011,
+  "ocr_text": "SexgSmaoth",
+  "blocks": [
+   {
+    "t": "SexgSmaoth",
+    "h": 0.05632451081191092,
+    "x": 0.7833390354861546,
+    "y": 0.08165686606595346,
+    "w": 0.190589370727539
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a narrative sequence to demonstrate the product's benefit of smooth skin."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Sexy Smooth",
+   "why_it_won": "Effectively uses a sequence of images to convey the product benefit of smooth skin in a playful, engaging way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The visual pun of 'sexy smooth' is cleverly executed through the sequence of images, creating a humorous and memorable ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on 'smooth' with tactile humor and bold contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Sexy Smooth",
+   "why_it_won": "Visual pun on touch and product; ironic contrast between gesture and text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on 'smooth' with skin and paper."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote a product."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Sexy Smooth",
+   "why_it_won": "Clever use of humor to convey product benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative exploration of human interaction."
+  }
+ }
+}

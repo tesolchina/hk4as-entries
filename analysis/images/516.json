@@ -1,0 +1,197 @@
+{
+ "id": "516",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Park'n Shop",
+ "title": "Price Gun/Someone To Watch/200 Million",
+ "md5": "c54e0f5e63d7b9361106e6a87e6c9518",
+ "px": 1698,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/064.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:24:32",
+ "A": {
+  "px_w": 1698,
+  "px_h": 3101,
+  "aspect": 0.548,
+  "white_share": 0.396,
+  "dark_share": 0.119,
+  "saturation": 0.21,
+  "edge_density": 0.1,
+  "text_area": 0.392,
+  "h_seams": 4,
+  "v_seams": 0,
+  "dominant": "#B2A3A2"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 79,
+  "ocr_zh": 8,
+  "ocr_latin": 58,
+  "zh_share": 0.121,
+  "headline_h": 0.0573,
+  "median_h": 0.0136,
+  "type_ratio": 4.21,
+  "text_coverage": 0.03,
+  "ocr_text": "Price Gun Someone To Watch 1e5 金好當然保自冬 中 PARK'N SHOP TCK THE BSS 200 Million s Friskies h 200.000",
+  "blocks": [
+   {
+    "t": "TCK THE BSS",
+    "h": 0.05726744542961193,
+    "x": 0.5904142836946329,
+    "y": 0.3683139518100321,
+    "w": 0.1438398776823836
+   },
+   {
+    "t": "金好當然保自冬",
+    "h": 0.043268123801334046,
+    "x": 0.5043647651371543,
+    "y": 0.4394672903596263,
+    "w": 0.15540844812831267
+   },
+   {
+    "t": "中",
+    "h": 0.03924418633250104,
+    "x": 0.5676392564705475,
+    "y": 0.4098837209180518,
+    "w": 0.07692307830558931
+   },
+   {
+    "t": "s Friskies h",
+    "h": 0.025060643848490605,
+    "x": 0.7445636861081079,
+    "y": 0.6066557250529174,
+    "w": 0.21909543454155622
+   },
+   {
+    "t": "200.000",
+    "h": 0.015424606033020316,
+    "x": 0.4448827884066253,
+    "y": 0.27725459174297273,
+    "w": 0.08950196390859655
+   },
+   {
+    "t": "Someone To Watch",
+    "h": 0.011750670727570522,
+    "x": 0.013262601277082247,
+    "y": 0.6466795617698382,
+    "w": 0.14588859027911974
+   },
+   {
+    "t": "1e5",
+    "h": 0.011684134881162822,
+    "x": 0.17506631286762922,
+    "y": 0.4593023257497919,
+    "w": 0.04774535755386622
+   },
+   {
+    "t": "200 Million",
+    "h": 0.011654146712184454,
+    "x": 0.018567641546209986,
+    "y": 0.3081395350278926,
+    "w": 0.09018567088635987
+   },
+   {
+    "t": "Price Gun",
+    "h": 0.010174418633250082,
+    "x": 0.0106100786958721,
+    "y": 0.9854651162915451,
+    "w": 0.0769230783055893
+   },
+   {
+    "t": "PARK'N SHOP",
+    "h": 0.008736861589875633,
+    "x": 0.5809018559302194,
+    "y": 0.39970930224163503,
+    "w": 0.07692307830558931
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous exaggeration of a price gun, making a mundane object playful and engaging."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Price Gun",
+   "why_it_won": "Clever visual puns and humorous scenarios effectively convey the brand's message with memorable imagery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses humor and exaggeration to highlight the brand's value and impact on everyday life."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Iconic elder mascot embodies trust, value, and community across campaigns."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Someone To Watch",
+   "why_it_won": "Iconic character, bold visuals, emotional storytelling, brand legacy"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Empowering elder as hero across scenes, blending humor and heart."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging portrayal of everyday life with humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Someone To Watch",
+   "why_it_won": "Engaging visuals with a strong narrative."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of everyday life with warmth and humor."
+  }
+ }
+}

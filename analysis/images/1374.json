@@ -1,0 +1,211 @@
+{
+ "id": "1374",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "M&M Studio ",
+ "advertiser": "The Family Planning Assocaiation",
+ "title": "Lottery",
+ "md5": "0784f834536edf442c4c1707db018927",
+ "px": 1160,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/045.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:27:23",
+ "A": {
+  "px_w": 1160,
+  "px_h": 741,
+  "aspect": 1.565,
+  "white_share": 0.25,
+  "dark_share": 0.0,
+  "saturation": 0.195,
+  "edge_density": 0.08,
+  "text_area": 0.329,
+  "h_seams": 0,
+  "v_seams": 3,
+  "dominant": "#C2D0C8"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 440,
+  "ocr_zh": 4,
+  "ocr_latin": 390,
+  "zh_share": 0.01,
+  "headline_h": 0.0502,
+  "median_h": 0.0182,
+  "type_ratio": 2.76,
+  "text_coverage": 0.064,
+  "ocr_text": "SFX: Lottery Music throughout MVO: Ladies and gentlemen, it's time for the lottery draw. Let's see the result. 女 仔 25722222 MVO: Recapping, that's son, daughter, daughter, son, son， daughter and the bonus number,twins.If vou failed to get any Iuck in the past year, you may consult our InfertilityClinio. MVO:Call our hotline 25722222 Lel's talk about it. 仔 子 MVO: Son! The fifth drawn number is a son again！ The sixth drawn number is a daughter！ And the bonus number: Twins！ SUPER: The Family Planning Association of Hong Kong.",
+  "blocks": [
+   {
+    "t": "25722222",
+    "h": 0.050206288858571924,
+    "x": 0.39244186338515163,
+    "y": 0.23161189237664115,
+    "w": 0.20058139038085943
+   },
+   {
+    "t": "子",
+    "h": 0.04318181785619313,
+    "x": 0.8023255810182044,
+    "y": 0.6818181822208933,
+    "w": 0.02470930290222173
+   },
+   {
+    "t": "仔",
+    "h": 0.040909091071903436,
+    "x": 0.7136627908710095,
+    "y": 0.6840909092367755,
+    "w": 0.029069766998291002
+   },
+   {
+    "t": "MVO: Recapping, that's son, daughter, daughter, son, son，",
+    "h": 0.030690994620882872,
+    "x": 0.007091374314924224,
+    "y": 0.09479326135816524,
+    "w": 0.30412899780273434
+   },
+   {
+    "t": "SFX: Lottery Music throughout",
+    "h": 0.021126313575183575,
+    "x": 0.007162122321175715,
+    "y": 0.5768094244922948,
+    "w": 0.15717088317871095
+   },
+   {
+    "t": "女",
+    "h": 0.020454545535951718,
+    "x": 0.1046511633753577,
+    "y": 0.2431818183115696,
+    "w": 0.018895347595214843
+   },
+   {
+    "t": "MVO: Ladies and gentlemen, it's time for the lottery draw.",
+    "h": 0.020156290236399976,
+    "x": 0.33715639111588985,
+    "y": 0.5777820370219982,
+    "w": 0.29661203002929687
+   },
+   {
+    "t": "MVO: Son! The fifth drawn number is a son again！",
+    "h": 0.019090592767897485,
+    "x": 0.6670855672167592,
+    "y": 0.5770090907383281,
+    "w": 0.25301159667968753
+   },
+   {
+    "t": "SUPER: The Family Planning Association of Hong Kong.",
+    "h": 0.018228055539078913,
+    "x": 0.6671511563241632,
+    "y": 0.10227272699285594,
+    "w": 0.2877907104492188
+   },
+   {
+    "t": "get any Iuck in the past year, you may consult our",
+    "h": 0.018181818751662027,
+    "x": 0.03924417851921166,
+    "y": 0.049999999720621524,
+    "w": 0.27325582885742195
+   },
+   {
+    "t": "InfertilityClinio.",
+    "h": 0.018181818751661916,
+    "x": 0.03779069722145258,
+    "y": 0.024999999737805312,
+    "w": 0.07848837280273438
+   },
+   {
+    "t": "仔",
+    "h": 0.01818181725921386,
+    "x": 0.13808139498501396,
+    "y": 0.24545454604571781,
+    "w": 0.01889534950256347
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a lottery format to highlight the unpredictability and desire for children, then offers a solution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a lottery format to highlight the unpredictable nature of conception, leading to a family planning message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a lottery format to ironically highlight the societal pressure for specific gender children, making it memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever lottery metaphor for family planning, dark humor wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun on lottery and baby gender, ironic twist on luck and fertility."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever twist using lottery to promote family planning with humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to family planning awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Lottery Draw Results",
+   "why_it_won": "Clever use of irony in family planning context."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on lottery results and family planning."
+  }
+ }
+}

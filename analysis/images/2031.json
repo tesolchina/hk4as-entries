@@ -1,0 +1,211 @@
+{
+ "id": "2031",
+ "year": 2009,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Respect Magazine",
+ "title": "Kill Music",
+ "md5": "97ef3e4ed0723a5a4e1268eaba6ae7c4",
+ "px": 1500,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/100.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:05:13",
+ "A": {
+  "px_w": 1500,
+  "px_h": 1740,
+  "aspect": 0.862,
+  "white_share": 0.4,
+  "dark_share": 0.212,
+  "saturation": 0.153,
+  "edge_density": 0.067,
+  "text_area": 0.298,
+  "h_seams": 7,
+  "v_seams": 5,
+  "dominant": "#9DA0A2"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 147,
+  "ocr_zh": 11,
+  "ocr_latin": 129,
+  "zh_share": 0.079,
+  "headline_h": 0.0333,
+  "median_h": 0.0153,
+  "type_ratio": 2.18,
+  "text_coverage": 0.021,
+  "ocr_text": "NHOOINAL AINY Website Freemusichk http://www.freemusichk.com Abrand newamusic dowioadsig Banner Ad YO0 旅機一綠生路 C鲜非注下素 re:Spect music magazine Saee Urtslty Wie Facebook",
+  "blocks": [
+   {
+    "t": "re:Spect",
+    "h": 0.033342348098754915,
+    "x": 0.7603460765913317,
+    "y": 0.17979049945705305,
+    "w": 0.16929582210815153
+   },
+   {
+    "t": "AINY",
+    "h": 0.022509599685668902,
+    "x": 0.1777494197135312,
+    "y": 0.7716451060852726,
+    "w": 0.0418394756980949
+   },
+   {
+    "t": "Facebook",
+    "h": 0.019046510696411167,
+    "x": 0.12310286914321299,
+    "y": 0.10450000046795982,
+    "w": 0.09106239088726707
+   },
+   {
+    "t": "Website",
+    "h": 0.016365201950073183,
+    "x": 0.11792708673780873,
+    "y": 0.7186370246219909,
+    "w": 0.08127123131276283
+   },
+   {
+    "t": "Banner Ad",
+    "h": 0.01617261028289796,
+    "x": 0.1213963684711727,
+    "y": 0.4083381140551948,
+    "w": 0.0978480735123849
+   },
+   {
+    "t": "music magazine",
+    "h": 0.01616279077529903,
+    "x": 0.7622259686658899,
+    "y": 0.16133720943833207,
+    "w": 0.16020236269780497
+   },
+   {
+    "t": "Freemusichk",
+    "h": 0.01603488397598274,
+    "x": 0.7099494077499429,
+    "y": 0.7484999996348976,
+    "w": 0.12141653003382846
+   },
+   {
+    "t": "YO0",
+    "h": 0.014616278648376446,
+    "x": 0.5750421588115081,
+    "y": 0.40988372118647376,
+    "w": 0.033726811685584224
+   },
+   {
+    "t": "NHOOINAL",
+    "h": 0.010500000000000065,
+    "x": 0.5396290043526799,
+    "y": 0.9025000000730505,
+    "w": 0.07588533016479204
+   },
+   {
+    "t": "旅機一綠生路",
+    "h": 0.009556104660034093,
+    "x": 0.17698177048997915,
+    "y": 0.201617296524795,
+    "w": 0.05581723454380258
+   },
+   {
+    "t": "http://www.freemusichk.com",
+    "h": 0.008999999999999897,
+    "x": 0.6188870160862849,
+    "y": 0.7134999999940408,
+    "w": 0.14502529312452417
+   },
+   {
+    "t": "Abrand newamusic dowioadsig",
+    "h": 0.007511627912521357,
+    "x": 0.6239460369554751,
+    "y": 0.7034883721529008,
+    "w": 0.14165261394739703
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "This campaign effectively demonstrates the reach and integration of digital advertising across multiple platforms."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "re:spect music magazine",
+   "why_it_won": "Demonstrates a multi-platform digital campaign for a music magazine, showing reach and integration."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The entry effectively documents the pervasive nature of online music piracy across various digital platforms."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever digital campaign mocking piracy with ironic platforms"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun on piracy across digital platforms, unified branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Multi-platform campaign for music piracy awareness"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective multi-platform advertising strategy."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Free Music Downloads Across Platforms",
+   "why_it_won": "Effective use of digital media representation"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcases various digital platforms effectively."
+  }
+ }
+}

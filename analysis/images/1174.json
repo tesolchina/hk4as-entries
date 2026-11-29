@@ -1,0 +1,126 @@
+{
+ "id": "1174",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Gold",
+ "agency": "TBWA\\Hong Kong",
+ "advertiser": "Association/ Concerning Sexual/ Violence Against/ Women",
+ "title": "Doll/ Miss Hong Kong/ Signage",
+ "md5": "76881633315781765babdeaa6ecb827c",
+ "px": 1636,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/113.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:14:34",
+ "A": {
+  "px_w": 1636,
+  "px_h": 1180,
+  "aspect": 1.386,
+  "white_share": 0.549,
+  "dark_share": 0.0,
+  "saturation": 0.055,
+  "edge_density": 0.037,
+  "text_area": 0.121,
+  "h_seams": 14,
+  "v_seams": 17,
+  "dominant": "#CFCAC9"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses dolls and a beauty queen to highlight the absurdity of sexual harassment in the workplace."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "老闆要你做埋呢一份?性騷擾不可忍,求助解因:2375.5322",
+   "why_it_won": "Cleverly uses visual metaphors to highlight sexual harassment in the workplace."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses humor and irony to highlight sexual harassment in the workplace, making a serious issue approachable and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking visual puns expose workplace sexism with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "老板要你做咩呢一份？性骚扰不可忍",
+   "why_it_won": "Visual puns expose workplace harassment with dark humor and stark irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Shock value + irony highlights workplace harassment issues."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to critique office culture."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Office Life: A Different Perspective",
+   "why_it_won": "Creative use of humor to critique office culture."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Challenges perceptions of femininity in the workplace."
+  }
+ }
+}

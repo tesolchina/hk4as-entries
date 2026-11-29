@@ -1,0 +1,141 @@
+{
+ "id": "336",
+ "year": 1993,
+ "group": "Design & Craft",
+ "medal": "Gold",
+ "agency": "Alan Chan Design Co ",
+ "advertiser": "Music Factory",
+ "title": "Shoudu",
+ "md5": "409f2b3479cb14fea9868a152abcf596",
+ "px": 582,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/208.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:12:47",
+ "A": {
+  "px_w": 582,
+  "px_h": 595,
+  "aspect": 0.978,
+  "white_share": 0.139,
+  "dark_share": 0.214,
+  "saturation": 0.32,
+  "edge_density": 0.076,
+  "text_area": 0.252,
+  "h_seams": 6,
+  "v_seams": 3,
+  "dominant": "#936558"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 3,
+  "ocr_zh": 1,
+  "ocr_latin": 2,
+  "zh_share": 0.333,
+  "headline_h": 0.0712,
+  "median_h": 0.0436,
+  "type_ratio": 1.63,
+  "text_coverage": 0.004,
+  "ocr_text": "首 To",
+  "blocks": [
+   {
+    "t": "首",
+    "h": 0.07122093200683588,
+    "x": 0.714710252550338,
+    "y": 0.216569766777287,
+    "w": 0.04606240707428666
+   },
+   {
+    "t": "To",
+    "h": 0.01604651117324829,
+    "x": 0.8736998515372475,
+    "y": 0.18895348859400196,
+    "w": 0.01783060881257781
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of fragmented faces to create a dynamic and engaging visual identity for the product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "首猎都",
+   "why_it_won": "Clever use of fragmented faces to create a dynamic and engaging visual identity for the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses visual puns with sliced faces to create engaging and memorable designs across various media."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun with sliced faces and bold typography."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun with sliced faces and Chinese characters, strong conceptual unity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative fragmentation of faces with bold text integration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of faces to convey identity themes."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Faces of Diversity in Music",
+   "why_it_won": "Innovative use of visual fragmentation to convey identity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast|exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique visual representation of identity and perception."
+  }
+ }
+}

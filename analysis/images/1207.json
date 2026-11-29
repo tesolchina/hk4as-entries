@@ -1,0 +1,211 @@
+{
+ "id": "1207",
+ "year": 2001,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "The Economist ",
+ "title": "What's Happened to the Economist?",
+ "md5": "491b19eee71ca7b807df2f54623f12d3",
+ "px": 1484,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/163.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:16:49",
+ "A": {
+  "px_w": 1484,
+  "px_h": 1052,
+  "aspect": 1.411,
+  "white_share": 0.282,
+  "dark_share": 0.0,
+  "saturation": 0.249,
+  "edge_density": 0.087,
+  "text_area": 0.339,
+  "h_seams": 3,
+  "v_seams": 0,
+  "dominant": "#CA9DA7"
+ },
+ "B": {
+  "ocr_blocks": 25,
+  "ocr_chars": 278,
+  "ocr_zh": 0,
+  "ocr_latin": 263,
+  "zh_share": 0.0,
+  "headline_h": 0.0854,
+  "median_h": 0.0243,
+  "type_ratio": 3.51,
+  "text_coverage": 0.173,
+  "ocr_text": "The new-look Bconomist with added colour. The Economist What's happened to The Economist？ Netscape： No more grey areas. New in full colaurnr The Economist Is there tife in Internet commerce？ © FREE COPY • SUBSCRIPTION The Economist C free copy C subscription © Economist.com homepage The Economist 9/30 Powered by eCommercisl com",
+  "blocks": [
+   {
+    "t": "No more",
+    "h": 0.08536496720630127,
+    "x": 0.030668403288620368,
+    "y": 0.46577466359055175,
+    "w": 0.20079327392578125
+   },
+   {
+    "t": "Internet commerce？",
+    "h": 0.06130515234426648,
+    "x": 0.290237850799542,
+    "y": 0.2682280371401662,
+    "w": 0.17091419982910155
+   },
+   {
+    "t": "full colaurnr",
+    "h": 0.06073762600445454,
+    "x": 0.5246027949415437,
+    "y": 0.4103910376280574,
+    "w": 0.27209478759765626
+   },
+   {
+    "t": "What's happened to The Economist？",
+    "h": 0.05960746141011353,
+    "x": 0.1830536827016722,
+    "y": 0.6580270810903455,
+    "w": 0.6164437866210937
+   },
+   {
+    "t": "grey areas.",
+    "h": 0.05327868764255883,
+    "x": 0.03633720588788674,
+    "y": 0.41803278735317007,
+    "w": 0.24563954162597657
+   },
+   {
+    "t": "with added colour.",
+    "h": 0.05305733028352688,
+    "x": 0.32500001042252596,
+    "y": 0.8235294126739099,
+    "w": 0.3333333129882812
+   },
+   {
+    "t": "Is there tife in",
+    "h": 0.05135193731956322,
+    "x": 0.2940932501658061,
+    "y": 0.3088635640106199,
+    "w": 0.12101121520996094
+   },
+   {
+    "t": "The new-look Bconomist",
+    "h": 0.047394159314326445,
+    "x": 0.2732558152962431,
+    "y": 0.8829337106052023,
+    "w": 0.4360465087890625
+   },
+   {
+    "t": "New in",
+    "h": 0.04070498408652501,
+    "x": 0.5274584892585885,
+    "y": 0.4868196399611965,
+    "w": 0.10787371826171877
+   },
+   {
+    "t": "Economist",
+    "h": 0.03688617754722345,
+    "x": 0.303582651065185,
+    "y": 0.3731165027293768,
+    "w": 0.07310653686523438
+   },
+   {
+    "t": "Economist",
+    "h": 0.031029619181946466,
+    "x": 0.8139534873973466,
+    "y": 0.8603667133053803,
+    "w": 0.133720932006836
+   },
+   {
+    "t": "The",
+    "h": 0.028983328675349473,
+    "x": 0.8575581392863887,
+    "y": 0.8934426228587914,
+    "w": 0.045058139801025465
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the concept of \"grey areas\" to highlight the addition of color to The Economist, both literally and figuratively."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "No more grey areas.",
+   "why_it_won": "Effectively communicates the addition of color and modernity to The Economist brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad effectively communicates the Economist's new colorful look and digital presence, using direct and clear messaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on 'colour' as both design and content."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "No more grey areas.",
+   "why_it_won": "Bold visual pun on color + content; smart, clean, memorable rebranding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly mocks old grey design with bold color reveal."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of color to convey transformation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "No more grey areas.",
+   "why_it_won": "Effective use of color to convey change."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of color to convey a message."
+  }
+ }
+}

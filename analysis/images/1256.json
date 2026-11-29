@@ -1,0 +1,141 @@
+{
+ "id": "1256",
+ "year": 2002,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi Guangzhou ",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Meteor",
+ "md5": "47cd5d4885bad60b6c08ea78ac20c261",
+ "px": 1877,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/049.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:19:00",
+ "A": {
+  "px_w": 1877,
+  "px_h": 2478,
+  "aspect": 0.757,
+  "white_share": 0.292,
+  "dark_share": 0.453,
+  "saturation": 0.093,
+  "edge_density": 0.038,
+  "text_area": 0.149,
+  "h_seams": 16,
+  "v_seams": 4,
+  "dominant": "#717172"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 16,
+  "ocr_zh": 11,
+  "ocr_latin": 2,
+  "zh_share": 0.846,
+  "headline_h": 0.0204,
+  "median_h": 0.0167,
+  "type_ratio": 1.22,
+  "text_coverage": 0.006,
+  "ocr_text": "HO152 去屑愿望瞬同实现海飞丝",
+  "blocks": [
+   {
+    "t": "去屑愿望瞬同实现海飞丝",
+    "h": 0.020367606981229747,
+    "x": 0.6130268235318311,
+    "y": 0.10755813939639092,
+    "w": 0.23754788562258722
+   },
+   {
+    "t": "HO152",
+    "h": 0.013081395885846225,
+    "x": 0.5478927195739736,
+    "y": 0.08139534860312947,
+    "w": 0.05555555690972569
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses dandruff as shooting stars, implying the product makes wishes come true."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "去屑愿望瞬间实现 海飞丝",
+   "why_it_won": "Cleverly uses dandruff as stars, implying the product makes them disappear like shooting stars fulfilling wishes."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses dandruff as stars, then as shooting stars, implying the product grants wishes by removing dandruff."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns dandruff flakes into stars—clever visual metaphor for wish fulfillment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "去屑愿望瞬间实现 海飞丝",
+   "why_it_won": "Visual metaphor links dandruff to stars, product to wish fulfillment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Product becomes shooting star—wish granted instantly, clever visual metaphor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of minimalism to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "A different perspective on cleanliness",
+   "why_it_won": "Creative use of minimalism to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of minimalism and contrast."
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "1704",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Coca Cola China ",
+ "title": "Happy Interactive Cinema",
+ "md5": "2fd51f5ef2cd796dd243db228a893540",
+ "px": 594,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/336.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:51:19",
+ "A": {
+  "px_w": 594,
+  "px_h": 407,
+  "aspect": 1.459,
+  "white_share": 0.007,
+  "dark_share": 0.0,
+  "saturation": 0.313,
+  "edge_density": 0.05,
+  "text_area": 0.141,
+  "h_seams": 6,
+  "v_seams": 4,
+  "dominant": "#A07470"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 22,
+  "ocr_zh": 0,
+  "ocr_latin": 22,
+  "zh_share": 0.0,
+  "headline_h": 0.0658,
+  "median_h": 0.0658,
+  "type_ratio": 1.0,
+  "text_coverage": 0.036,
+  "ocr_text": "Happy Interactive Cinema",
+  "blocks": [
+   {
+    "t": "Happy Interactive Cinema",
+    "h": 0.06575219648597885,
+    "x": 0.08284884563368161,
+    "y": 0.8495762713393078,
+    "w": 0.5537790527343749
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcases an innovative interactive cinema experience, engaging the audience and promoting the brand effectively."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Happy Interactive Cinema",
+   "why_it_won": "Effectively showcases an engaging brand experience, highlighting audience participation and excitement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "It effectively showcases the interactive cinema experience and the positive audience engagement, linking it to the Coca-Cola brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends cinema joy with brand, interactive experience wins"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Happy Interactive Cinema",
+   "why_it_won": "Blends live cinema energy with brand integration seamlessly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging audience interaction with iconic brand in cinematic setting"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging audience interaction with a vibrant atmosphere."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Happy Interactive Cinema",
+   "why_it_won": "Engaging visuals enhance the interactive cinema experience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging audience interaction with vibrant visuals."
+  }
+ }
+}

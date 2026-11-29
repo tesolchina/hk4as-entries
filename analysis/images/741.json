@@ -1,0 +1,176 @@
+{
+ "id": "741",
+ "year": 1997,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Eric Chan ",
+ "title": "Tax Bill",
+ "md5": "6658355c405e0df081deb077297f1425",
+ "px": 431,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/176.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:40:46",
+ "A": {
+  "px_w": 431,
+  "px_h": 608,
+  "aspect": 0.709,
+  "white_share": 0.333,
+  "dark_share": 0.379,
+  "saturation": 0.11,
+  "edge_density": 0.074,
+  "text_area": 0.281,
+  "h_seams": 9,
+  "v_seams": 1,
+  "dominant": "#979388"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 48,
+  "ocr_zh": 5,
+  "ocr_latin": 18,
+  "zh_share": 0.217,
+  "headline_h": 0.0301,
+  "median_h": 0.0194,
+  "type_ratio": 1.55,
+  "text_coverage": 0.013,
+  "ocr_text": "ON N 酱款通知書 PENALTY NOTICE 109.J05 コ-19、くさ0 19.T0 109.100",
+  "blocks": [
+   {
+    "t": "酱款通知書",
+    "h": 0.030143112182617116,
+    "x": 0.8299782535052106,
+    "y": 0.5329606437168853,
+    "w": 0.12746468182175053
+   },
+   {
+    "t": "PENALTY NOTICE",
+    "h": 0.024647529602050855,
+    "x": 0.8280809999583472,
+    "y": 0.5178878519961141,
+    "w": 0.12269722490620039
+   },
+   {
+    "t": "ON N",
+    "h": 0.02454475593566885,
+    "x": 0.5287614007310374,
+    "y": 0.8036145244420314,
+    "w": 0.05761793537435811
+   },
+   {
+    "t": "コ-19、くさ0",
+    "h": 0.019445987701415923,
+    "x": 0.6088636138799816,
+    "y": 0.42393245509730837,
+    "w": 0.08753070373965588
+   },
+   {
+    "t": "109.100",
+    "h": 0.01768292617797862,
+    "x": 0.6289260335815257,
+    "y": 0.39894356263971276,
+    "w": 0.05528267885969451
+   },
+   {
+    "t": "19.T0",
+    "h": 0.015742397308349587,
+    "x": 0.6377347501448644,
+    "y": 0.4124552770076987,
+    "w": 0.05044474958196521
+   },
+   {
+    "t": "109.J05",
+    "h": 0.015290698051452556,
+    "x": 0.6438917985550361,
+    "y": 0.4676453486898031,
+    "w": 0.05647869675048478
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses official documents to create a sense of urgency and consequence, highlighting the penalty notice."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "PENALTY NOTICE",
+   "why_it_won": "Effectively uses a common, anxiety-inducing object to convey an urgent message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The image documents a tax penalty notice, creating a sense of urgency and real-world consequence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Real tax documents as powerful visual proof of burden."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Real documents as visual proof; stark, credible, and legally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Raw bureaucracy, stark contrast, minimalist power."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Highlights the importance of tax compliance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Tax Notice: A Reminder of Responsibilities",
+   "why_it_won": "Effective use of real documents to convey seriousness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Documentary style captures a moment in time."
+  }
+ }
+}

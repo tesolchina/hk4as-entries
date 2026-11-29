@@ -1,0 +1,211 @@
+{
+ "id": "1019",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Vitasoy ",
+ "title": "Crying",
+ "md5": "c673ddedaa166938797e119b30282bb1",
+ "px": 905,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/063.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:00:44",
+ "A": {
+  "px_w": 905,
+  "px_h": 1488,
+  "aspect": 0.608,
+  "white_share": 0.485,
+  "dark_share": 0.078,
+  "saturation": 0.147,
+  "edge_density": 0.076,
+  "text_area": 0.268,
+  "h_seams": 17,
+  "v_seams": 3,
+  "dominant": "#C8BCBA"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 142,
+  "ocr_zh": 95,
+  "ocr_latin": 20,
+  "zh_share": 0.826,
+  "headline_h": 0.0229,
+  "median_h": 0.0168,
+  "type_ratio": 1.36,
+  "text_coverage": 0.058,
+  "ocr_text": "維血奶 補習室 2｜朋友甲：喊呀你？ 朋友乙：痴線！邊有呀，冇！吹沙入眼 之嘛。 prain 0ramm 3|FVO：各位，喊其實係對身體好嘅。 當一個傷心， 4｜腦部嘅自主神經就會指示淚腺加速分泌 眼淚，緩和激動嘅情緒。 始終有益一維個D 5｜所以要喊就要喊嘞，咪死頂呀！ 6| Tagline：始終有益 維他奶",
+  "blocks": [
+   {
+    "t": "始終有益一維個D",
+    "h": 0.02287251663208012,
+    "x": 0.5701123390677248,
+    "y": 0.1887725120013224,
+    "w": 0.25600107092606394
+   },
+   {
+    "t": "維血奶",
+    "h": 0.02180232620239253,
+    "x": 0.10978520347513872,
+    "y": 0.8822674415794292,
+    "w": 0.10023866201701918
+   },
+   {
+    "t": "補習室",
+    "h": 0.02076001930236815,
+    "x": 0.15496677006962362,
+    "y": 0.8624178497938003,
+    "w": 0.10311058947914525
+   },
+   {
+    "t": "6| Tagline：始終有益 維他奶",
+    "h": 0.019519248962402425,
+    "x": 0.5129879486284172,
+    "y": 0.06498707298117978,
+    "w": 0.3344680384585732
+   },
+   {
+    "t": "朋友乙：痴線！邊有呀，冇！吹沙入眼",
+    "h": 0.01903922367095956,
+    "x": 0.5583367121261645,
+    "y": 0.7239715031957774,
+    "w": 0.40602869736520875
+   },
+   {
+    "t": "5｜所以要喊就要喊嘞，咪死頂呀！",
+    "h": 0.01897752189636226,
+    "x": 0.040405238316845636,
+    "y": 0.06526281182937965,
+    "w": 0.3702658854032818
+   },
+   {
+    "t": "2｜朋友甲：喊呀你？",
+    "h": 0.01753488349914545,
+    "x": 0.515513122870235,
+    "y": 0.7470000001003418,
+    "w": 0.231503587020071
+   },
+   {
+    "t": "眼淚，緩和激動嘅情緒。",
+    "h": 0.01616279077529903,
+    "x": 0.5560859227509996,
+    "y": 0.3849999998099106,
+    "w": 0.262529824909411
+   },
+   {
+    "t": "3|FVO：各位，喊其實係對身體好嘅。",
+    "h": 0.016023255825042715,
+    "x": 0.04057279871135091,
+    "y": 0.40697674434000486,
+    "w": 0.4224343550832648
+   },
+   {
+    "t": "4｜腦部嘅自主神經就會指示淚腺加速分泌",
+    "h": 0.016023255825042715,
+    "x": 0.5155131254745104,
+    "y": 0.4069767443123493,
+    "w": 0.4486873526322215
+   },
+   {
+    "t": "之嘛。",
+    "h": 0.016011627674102802,
+    "x": 0.5584725529737584,
+    "y": 0.7034883722649685,
+    "w": 0.06921241157933289
+   },
+   {
+    "t": "當一個傷心，",
+    "h": 0.014709302425384485,
+    "x": 0.08114558350521496,
+    "y": 0.3849999998047672,
+    "w": 0.13842482315866572
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "A multi-panel case study showing the benefits of crying, ending with a product placement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "維他奶 補習室",
+   "why_it_won": "Cleverly uses the act of crying to promote a beverage, creating a memorable and humorous connection."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a relatable scenario of crying to promote Vitamilk as a comforting and beneficial drink, connecting emotional release with the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly links shouting to brain science with humor and local slang."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "始終有益 = 維他奶",
+   "why_it_won": "Clever visual pun links crying to brain science, making health claim memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun links shouting to brain science, humorously justifying product benefit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of visual puns to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "始終有益 維他奶",
+   "why_it_won": "Creative use of visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative visual storytelling with humor and irony."
+  }
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "id": "2047",
+ "year": 2009,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Volkswagen",
+ "title": "Love Speed - Stripping, Rice caking making, Cup stacking",
+ "md5": "51203b4a748eb67737031dddb25ea578",
+ "px": 2156,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/076.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:06:51",
+ "A": {
+  "px_w": 2156,
+  "px_h": 2224,
+  "aspect": 0.969,
+  "white_share": 0.22,
+  "dark_share": 0.329,
+  "saturation": 0.236,
+  "edge_density": 0.064,
+  "text_area": 0.276,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#737066"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 111,
+  "ocr_zh": 0,
+  "ocr_latin": 104,
+  "zh_share": 0.0,
+  "headline_h": 0.0319,
+  "median_h": 0.0221,
+  "type_ratio": 1.44,
+  "text_coverage": 0.02,
+  "ocr_text": "Rapid-fire rice cake making • World's cup stacking champion Pove Tre newea Arfeivesti 000 Love speed ARRIVES HONG KONG THIS AUGUST.",
+  "blocks": [
+   {
+    "t": "000",
+    "h": 0.03190506447991015,
+    "x": 0.529851388396572,
+    "y": 0.2958207239383076,
+    "w": 0.064735002110752
+   },
+   {
+    "t": "Tre newea",
+    "h": 0.026627985693567946,
+    "x": 0.7427152838903276,
+    "y": 0.6280963076966007,
+    "w": 0.09666446409773954
+   },
+   {
+    "t": "Pove",
+    "h": 0.02475112891025677,
+    "x": 0.737631183173514,
+    "y": 0.6497093026822467,
+    "w": 0.07346327008475617
+   },
+   {
+    "t": "THIS AUGUST.",
+    "h": 0.023645774923640173,
+    "x": 0.8022450219991076,
+    "y": 0.10130104863554024,
+    "w": 0.07178157601153035
+   },
+   {
+    "t": "speed",
+    "h": 0.023381294964028743,
+    "x": 0.8065967027432198,
+    "y": 0.16996402835136248,
+    "w": 0.06896551553305086
+   },
+   {
+    "t": "Love",
+    "h": 0.022110126001371744,
+    "x": 0.8067905593079078,
+    "y": 0.18661935634985838,
+    "w": 0.04608904497079369
+   },
+   {
+    "t": "Arfeivesti",
+    "h": 0.02171369936826406,
+    "x": 0.7498261325204991,
+    "y": 0.6134075431040369,
+    "w": 0.07139757966729843
+   },
+   {
+    "t": "HONG KONG",
+    "h": 0.019634008407592773,
+    "x": 0.8023568745042411,
+    "y": 0.11645777602465712,
+    "w": 0.06350952176746938
+   },
+   {
+    "t": "ARRIVES",
+    "h": 0.015133156193246178,
+    "x": 0.8044963371675962,
+    "y": 0.13171811519765242,
+    "w": 0.05035796722808439
+   },
+   {
+    "t": "Rapid-fire rice cake making",
+    "h": 0.013489208633093552,
+    "x": 0.0194902516029373,
+    "y": 0.5026978416394772,
+    "w": 0.18440780215006813
+   },
+   {
+    "t": "• World's cup stacking champion",
+    "h": 0.013165049415698182,
+    "x": 0.01949025384055294,
+    "y": 0.02325581395047427,
+    "w": 0.20689655367651322
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses two unrelated speed-based activities to introduce the new Golf GTI, emphasizing its speed."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Love Speed? The new Golf GTI arrives Hong Kong this August.",
+   "why_it_won": "Effectively uses visual contrast of speed in different contexts to highlight the product's key attribute."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "It effectively uses multiple images to illustrate the concept of speed, leading to the product reveal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun links speed stacking to car performance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Love Speed? The new Golf GTI. Arrives Hong Kong this August.",
+   "why_it_won": "Clever visual pun links speed stacking and car performance with cultural craft."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun linking speed stacking to car launch."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Showcases skill and speed in a unique cultural context."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Love speed? The new golf gear arrives Hong Kong this August.",
+   "why_it_won": "Effective portrayal of speed and skill in sports."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Showcases unique skills and cultural practices."
+  }
+ }
+}

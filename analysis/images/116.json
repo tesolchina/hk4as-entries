@@ -1,0 +1,211 @@
+{
+ "id": "116",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Lintas Hong Kong ",
+ "advertiser": "Government Info Services Dept.",
+ "title": "Traffic Light-Jay Walker",
+ "md5": "31d1c4180b6e581abafb781f2de93fdc",
+ "px": 528,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/075a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:50:12",
+ "A": {
+  "px_w": 528,
+  "px_h": 1383,
+  "aspect": 0.382,
+  "white_share": 0.862,
+  "dark_share": 0.044,
+  "saturation": 0.008,
+  "edge_density": 0.074,
+  "text_area": 0.222,
+  "h_seams": 19,
+  "v_seams": 12,
+  "dominant": "#E4E4E4"
+ },
+ "B": {
+  "ocr_blocks": 32,
+  "ocr_chars": 374,
+  "ocr_zh": 0,
+  "ocr_latin": 362,
+  "zh_share": 0.0,
+  "headline_h": 0.0862,
+  "median_h": 0.0211,
+  "type_ratio": 4.09,
+  "text_coverage": 0.255,
+  "ocr_text": "SILVER KONG KON Gav AA'SCA 2A114 Aavertiser GOVERNMENT INFORMATION SERVICES Product/Sereice ROAD SAFETY CAMPAIGN Entry Title TRAFFIC LIGHT-JAY WALKER Agency LINTAS: HONG KONG LTD Creatiwe Director JIMMY LAM Writer JIMMY LAM/JOHN FUERY/ VICTOR WONG Art Director NORMAN CHONG/BENNY CHENG Client Sereice HENRY CHAN/SYLVIA WONG Agency Producer JULIA KWAN Production House HONG KONG FILM Director WU HEI Cameraman WU HEI Editor MARK NORFOLK",
+  "blocks": [
+   {
+    "t": "AA'SCA",
+    "h": 0.08620030975341797,
+    "x": 0.6485805351535304,
+    "y": 0.7770065353004627,
+    "w": 0.07403467837428546
+   },
+   {
+    "t": "Gav",
+    "h": 0.055805732727050805,
+    "x": 0.26006958985440215,
+    "y": 0.749245827396355,
+    "w": 0.12472056843223367
+   },
+   {
+    "t": "KONG KON",
+    "h": 0.051903694152832025,
+    "x": 0.31075504433243417,
+    "y": 0.8602525877835112,
+    "w": 0.31117402321381094
+   },
+   {
+    "t": "2A114",
+    "h": 0.048775976181030245,
+    "x": 0.4462115622910613,
+    "y": 0.7219178091403605,
+    "w": 0.22103715067758611
+   },
+   {
+    "t": "NORMAN CHONG/BENNY CHENG",
+    "h": 0.025879081726074227,
+    "x": 0.14035204706589927,
+    "y": 0.3360244552344823,
+    "w": 0.7194130782681611
+   },
+   {
+    "t": "JIMMY LAM/JOHN FUERY/",
+    "h": 0.02477341651916498,
+    "x": 0.2277443045239927,
+    "y": 0.40543728823206426,
+    "w": 0.548259475468341
+   },
+   {
+    "t": "TRAFFIC LIGHT-JAY WALKER",
+    "h": 0.024409743309021015,
+    "x": 0.18585610978071251,
+    "y": 0.555303441346008,
+    "w": 0.6397354365643406
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.024359212875366243,
+    "x": 0.3980872159344671,
+    "y": 0.5748845089887755,
+    "w": 0.21145544002193434
+   },
+   {
+    "t": "JIMMY LAM",
+    "h": 0.02359939384460452,
+    "x": 0.3682777562842869,
+    "y": 0.45522870572426155,
+    "w": 0.26355763380440117
+   },
+   {
+    "t": "Art Director",
+    "h": 0.022045112609863193,
+    "x": 0.3839537765569287,
+    "y": 0.35743674607556664,
+    "w": 0.2358947274572562
+   },
+   {
+    "t": "VICTOR WONG",
+    "h": 0.02200000000000002,
+    "x": 0.3346007613152067,
+    "y": 0.3879999999082324,
+    "w": 0.33460075817807183
+   },
+   {
+    "t": "ROAD SAFETY CAMPAIGN",
+    "h": 0.021959623336792022,
+    "x": 0.22778696480943844,
+    "y": 0.6061274461630035,
+    "w": 0.5558075430505562
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Silver award for a road safety campaign."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award certificate, not an advertisement. It provides details about the award and the team."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "This is an entry board, not an advertisement. It provides information about an award-winning campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on traffic light as coin award"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist award design, clean hierarchy, strong typographic presence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative traffic light metaphor for pedestrian safety"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective visual communication for road safety."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Traffic Light - Jay Walker",
+   "why_it_won": "Effective visual communication for road safety."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective communication of road safety message."
+  }
+ }
+}

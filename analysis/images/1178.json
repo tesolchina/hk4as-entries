@@ -1,0 +1,162 @@
+{
+ "id": "1178",
+ "year": 2001,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "TBWA\\Hong Kong",
+ "advertiser": "Tait Asia Ltd ",
+ "title": "Happy No Father's Day",
+ "md5": "0ee238ea0a2713bb15b7008991d22296",
+ "px": 888,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/117.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:14:44",
+ "A": {
+  "px_w": 888,
+  "px_h": 1311,
+  "aspect": 0.677,
+  "white_share": 0.938,
+  "dark_share": 0.0,
+  "saturation": 0.012,
+  "edge_density": 0.025,
+  "text_area": 0.133,
+  "h_seams": 46,
+  "v_seams": 25,
+  "dominant": "#F8F7F5"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 39,
+  "ocr_zh": 0,
+  "ocr_latin": 37,
+  "zh_share": 0.0,
+  "headline_h": 0.1127,
+  "median_h": 0.0789,
+  "type_ratio": 1.43,
+  "text_coverage": 0.155,
+  "ocr_text": "Happy No Father's Day RFSU\" SAFETY FROM SWEBEN",
+  "blocks": [
+   {
+    "t": "Father's Day",
+    "h": 0.1126839065551759,
+    "x": 0.10414941022690553,
+    "y": 0.4388034218070227,
+    "w": 0.8138840645771787
+   },
+   {
+    "t": "Happy",
+    "h": 0.10446183776855467,
+    "x": 0.3033847660130132,
+    "y": 0.7448287542047185,
+    "w": 0.42230422951093977
+   },
+   {
+    "t": "No",
+    "h": 0.07892974853515633,
+    "x": 0.4147520948927172,
+    "y": 0.5986473915689223,
+    "w": 0.1876670690899938
+   },
+   {
+    "t": "RFSU\"",
+    "h": 0.03220930194854732,
+    "x": 0.8605150249997182,
+    "y": 0.0377906981848547,
+    "w": 0.10515020869155045
+   },
+   {
+    "t": "SAFETY FROM SWEBEN",
+    "h": 0.010499999999999954,
+    "x": 0.8175965678596345,
+    "y": 0.027500000047614437,
+    "w": 0.13733905245669664
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a condom to create a humorous and ironic message about Father's Day, highlighting product benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Happy No Father's Day",
+   "why_it_won": "Clever, concise, and impactful use of irony to promote safe sex and brand recall."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a visual pun and irony to deliver a clear, memorable message about contraception and avoiding unwanted pregnancies."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links condom to 'No Father's Day' for safety message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Happy No Father's Day",
+   "why_it_won": "Visual pun + irony challenges norms, memorable safety message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever twist on Father's Day with condom visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of humor to promote safe sex."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Happy No Father's Day",
+   "why_it_won": "Clever use of humor to convey a serious message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever play on words and imagery for Father's Day."
+  }
+ }
+}

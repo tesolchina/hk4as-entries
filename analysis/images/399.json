@@ -1,0 +1,141 @@
+{
+ "id": "399",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Siber Hegner",
+ "title": "Mr Chow Yuan Fa",
+ "md5": "cc6df073b3ee2cd2f900538c2abcb453",
+ "px": 1290,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/039.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:15:56",
+ "A": {
+  "px_w": 1290,
+  "px_h": 2220,
+  "aspect": 0.581,
+  "white_share": 0.909,
+  "dark_share": 0.002,
+  "saturation": 0.015,
+  "edge_density": 0.03,
+  "text_area": 0.112,
+  "h_seams": 24,
+  "v_seams": 26,
+  "dominant": "#EFEFF0"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 13,
+  "ocr_zh": 0,
+  "ocr_latin": 13,
+  "zh_share": 0.0,
+  "headline_h": 0.0133,
+  "median_h": 0.011,
+  "type_ratio": 1.21,
+  "text_coverage": 0.002,
+  "ocr_text": "GLISS COKIMIST",
+  "blocks": [
+   {
+    "t": "COKIMIST",
+    "h": 0.013277812476630624,
+    "x": 0.7674999975060067,
+    "y": 0.17567567578280086,
+    "w": 0.10250000473140752
+   },
+   {
+    "t": "GLISS",
+    "h": 0.008720929773004205,
+    "x": 0.789999999502324,
+    "y": 0.19040697702846876,
+    "w": 0.06000000118285187
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant typography and minimalist design effectively highlight the product's benefit of moisturized hair."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "周潤髮",
+   "why_it_won": "Clever use of typography to create a visual pun, linking the product to a famous person."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The large, stylized Chinese characters are visually striking and the product is clearly displayed."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Typeplay merges brand name with benefit, elegant and instantly clear."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "周潤髮",
+   "why_it_won": "Typeplay merges celebrity name with product benefit, elegant and instantly legible."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typography dominates; minimal text and product create clean, impactful visual."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of typography to convey product benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "每周有效滋潤頭髮",
+   "why_it_won": "Strong visual identity and clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective visual communication of hair care."
+  }
+ }
+}

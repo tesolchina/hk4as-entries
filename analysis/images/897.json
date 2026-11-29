@@ -1,0 +1,148 @@
+{
+ "id": "897",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Bridge/J. Walter Thompson Shanghai ",
+ "advertiser": "Nike ",
+ "title": "Mountain",
+ "md5": "8a4f16550117d6829a950a0e59171303",
+ "px": 1248,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/073.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:49:23",
+ "A": {
+  "px_w": 1248,
+  "px_h": 1788,
+  "aspect": 0.698,
+  "white_share": 0.402,
+  "dark_share": 0.313,
+  "saturation": 0.174,
+  "edge_density": 0.047,
+  "text_area": 0.157,
+  "h_seams": 11,
+  "v_seams": 4,
+  "dominant": "#86847E"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 98,
+  "ocr_zh": 0,
+  "ocr_latin": 88,
+  "zh_share": 0.0,
+  "headline_h": 0.0162,
+  "median_h": 0.0162,
+  "type_ratio": 1.0,
+  "text_coverage": 0.017,
+  "ocr_text": "4. The great mountain of China, Jolmo Lungma， 5.is not the only giant that fills people with great awe. 6. Wang Zhi Zhi.",
+  "blocks": [
+   {
+    "t": "4. The great mountain of China, Jolmo Lungma，",
+    "h": 0.016232557773590117,
+    "x": 0.4937500041844396,
+    "y": 0.38226744199036167,
+    "w": 0.4249999912557083
+   },
+   {
+    "t": "5.is not the only giant that fills people with great awe. 6.",
+    "h": 0.016174418926238943,
+    "x": 0.010416672390709297,
+    "y": 0.052325581520703546,
+    "w": 0.5041666550076109
+   },
+   {
+    "t": "Wang Zhi Zhi.",
+    "h": 0.016058139324188203,
+    "x": 0.031249999871453903,
+    "y": 0.0290000001057229,
+    "w": 0.125
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses visual metaphor to equate a basketball player's skill with the grandeur of Mount Everest."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The great mountain of China, Jolmo Lungma, is not the only giant that fills people with great awe. Wang Zhi Zhi.",
+   "why_it_won": "Clever visual metaphor comparing a basketball player to a mountain, creating a powerful and aspirational message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses visual metaphor to equate a basketball player's prowess with a mountain's grandeur, creating an aspirational message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Masterful visual metaphor linking athlete to mountain, elevating human potential."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "is not the only giant that fills people with great awe.",
+   "why_it_won": "Masterful visual pun equates athlete with mountain; awe transcends scale."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Blends mountain and athlete into one awe-inspiring giant."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful imagery connecting nature and human achievement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "The great mountain of China, Jolmo Lungma",
+   "why_it_won": "Strong visual metaphor for aspiration and achievement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a powerful message."
+  }
+ }
+}

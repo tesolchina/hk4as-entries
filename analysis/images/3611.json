@@ -1,0 +1,211 @@
+{
+ "id": "3611",
+ "year": 2017,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Birdland (Hong Kong) Ltd",
+ "title": "Golden Fortune Bucket",
+ "md5": "9e8ac835910fcb46a6cef715aeecf408",
+ "px": 3508,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2017/H-123-0446_1__KFC%20GOLDEN%20LUCKY%20BUCKET_Board%204_ambient.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:34:53",
+ "A": {
+  "px_w": 3508,
+  "px_h": 2481,
+  "aspect": 1.414,
+  "white_share": 0.457,
+  "dark_share": 0.004,
+  "saturation": 0.073,
+  "edge_density": 0.06,
+  "text_area": 0.216,
+  "h_seams": 7,
+  "v_seams": 2,
+  "dominant": "#DCD6D3"
+ },
+ "B": {
+  "ocr_blocks": 29,
+  "ocr_chars": 799,
+  "ocr_zh": 2,
+  "ocr_latin": 757,
+  "zh_share": 0.003,
+  "headline_h": 0.0965,
+  "median_h": 0.0162,
+  "type_ratio": 5.95,
+  "text_coverage": 0.099,
+  "ocr_text": "KFC GOLDEN FORTUNE BUCKET How our in-store activation made KFC a Chinese New Year tradition 20 川脆 1 Scan unique QR code 2 Connect up to six phones Chicken runs from phone to 3 phone laying lucky prize eggs 4 Redeem prizes instantly BACKGROUND Chinese New Yearis a time of celebration and tradition. Food plays a key role， with families gathering to enjoy Chinese delicacies. Western food, including KFC， is NOT on the menu. We needed to boost KFC sales during this festive period， especially given the added significance of 2017 - the Year of the Rooster. IDEA We created the KFC Golden Fortune Bucket, a web app based game that seamlessly linked smartphones together into a wheel of fortune. Every spin was a win, with prizes including KFC vouchers and items to boost your luck， including lucky red undies and solid gold roosters. RESULTS 75,986 1,000 extra KFC buckets sold Buckets sold per day compared in a month to same period previous year +54% Sales increase",
+  "blocks": [
+   {
+    "t": "20",
+    "h": 0.09650924030952535,
+    "x": 0.4462209285185684,
+    "y": 0.505133470478164,
+    "w": 0.09302325884863616
+   },
+   {
+    "t": "GOLDEN FORTUNE BUCKET",
+    "h": 0.0390813859790492,
+    "x": 0.21511627414160067,
+    "y": 0.852135374100119,
+    "w": 0.5726744283156358
+   },
+   {
+    "t": "75,986",
+    "h": 0.03135052541875727,
+    "x": 0.7107041352538138,
+    "y": 0.07980728352380373,
+    "w": 0.08149870608252563
+   },
+   {
+    "t": "3 phone laying lucky prize eggs",
+    "h": 0.03113194726149371,
+    "x": 0.8248031558991108,
+    "y": 0.4582135131371684,
+    "w": 0.12468544624006739
+   },
+   {
+    "t": "KFC",
+    "h": 0.030800821702389958,
+    "x": 0.46802325660110583,
+    "y": 0.905544147710893,
+    "w": 0.06395348665243955
+   },
+   {
+    "t": "1,000 extra",
+    "h": 0.028747432564267372,
+    "x": 0.7892441869369485,
+    "y": 0.08008213591385083,
+    "w": 0.10465116076757586
+   },
+   {
+    "t": "+54%",
+    "h": 0.026694046500034596,
+    "x": 0.9084302325548846,
+    "y": 0.08418891109099724,
+    "w": 0.05523255803837879
+   },
+   {
+    "t": "川脆",
+    "h": 0.026694043426144676,
+    "x": 0.5552325580341219,
+    "y": 0.5297741284067086,
+    "w": 0.02906976784648474
+   },
+   {
+    "t": "How our in-store activation made KFC a Chinese New Year tradition",
+    "h": 0.018480493021434063,
+    "x": 0.25726744623616815,
+    "y": 0.8213552360383628,
+    "w": 0.48546510737733395
+   },
+   {
+    "t": "BACKGROUND",
+    "h": 0.018480493021434063,
+    "x": 0.02906976852450528,
+    "y": 0.11704312107761417,
+    "w": 0.09011627684433349
+   },
+   {
+    "t": "IDEA",
+    "h": 0.018480493021433952,
+    "x": 0.3284883720095947,
+    "y": 0.11704312110735271,
+    "w": 0.034883720980810606
+   },
+   {
+    "t": "RESULTS",
+    "h": 0.018347622597054247,
+    "x": 0.7106417445449049,
+    "y": 0.11791866593020672,
+    "w": 0.05837700820975056
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear demonstration of an innovative, interactive campaign that drove significant sales during a challenging period."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "KFC GOLDEN FORTUNE BUCKET",
+   "why_it_won": "Clear visual explanation of an interactive product, demonstrating innovation and engagement for a festive campaign."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign successfully integrated a digital game with a physical product, creating an engaging and shareable experience that boosted sales during a challenging period."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Blended tech, tradition, and gamification to boost sales dramatically."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "GOLDEN FORTUNE BUCKET",
+   "why_it_won": "Bridges tradition and tech; turns bucket into interactive game with viral appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Boosted sales 54% via interactive game tied to Chinese New Year."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative engagement boosted sales during Chinese New Year."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "GOLDEN FORTUNE BUCKET",
+   "why_it_won": "Innovative engagement for Chinese New Year tradition."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging interactive campaign boosted sales during Chinese New Year."
+  }
+ }
+}

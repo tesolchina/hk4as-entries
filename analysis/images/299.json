@@ -1,0 +1,211 @@
+{
+ "id": "299",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "BSB Hong Kong",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "Fight Against Pollution",
+ "md5": "5c73d46cdc4269dd9e66ca93dc413c3b",
+ "px": 682,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/123.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:10:23",
+ "A": {
+  "px_w": 682,
+  "px_h": 1077,
+  "aspect": 0.633,
+  "white_share": 0.264,
+  "dark_share": 0.035,
+  "saturation": 0.419,
+  "edge_density": 0.039,
+  "text_area": 0.13,
+  "h_seams": 28,
+  "v_seams": 3,
+  "dominant": "#ABA28C"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 391,
+  "ocr_zh": 0,
+  "ocr_latin": 363,
+  "zh_share": 0.0,
+  "headline_h": 0.0694,
+  "median_h": 0.0284,
+  "type_ratio": 2.45,
+  "text_coverage": 0.068,
+  "ocr_text": "HEALTH WARNING Breathinrk in Hong hong can Tead tu lead poizon oronchiris ond CTuC The ale In HongKorg Ii tho most polluted in the world. For yeu and yeur chlldrea's aake, plpaso Ketn tke fight against poilutfea. JOIN FRIENDE OF THE KARTH. 52B 5508 HEALTH WARNING Eatins Hong Kons crafapd can tad to severe diarhei, venitine henatitis and tsahoid. Eachday 1.5 milllfeo（conns o. nouEh fo maxe you nfexe Jotn IFo HrAt aEalRat pOHrtoaT JOIK FRIENDS OF THE KARTH.528850016",
+  "blocks": [
+   {
+    "t": "tad to severe diarhei, venitine",
+    "h": 0.06939625549316408,
+    "x": 0.14702652490874643,
+    "y": 0.23702868319055348,
+    "w": 0.16480845711995826
+   },
+   {
+    "t": "HEALTH WARNING",
+    "h": 0.06773908996582034,
+    "x": 0.13223381900292258,
+    "y": 0.2552358252250483,
+    "w": 0.15412323094468922
+   },
+   {
+    "t": "Eatins Hong Kons crafapd can",
+    "h": 0.06447875213623044,
+    "x": 0.14680074306508614,
+    "y": 0.2462650336900819,
+    "w": 0.15333617995323914
+   },
+   {
+    "t": "henatitis and tsahoid.",
+    "h": 0.048618598937988255,
+    "x": 0.1802169421610018,
+    "y": 0.24149385951576918,
+    "w": 0.11098758643272363
+   },
+   {
+    "t": "HEALTH WARNING",
+    "h": 0.03806653594970699,
+    "x": 0.2434968555975611,
+    "y": 0.8485600558553534,
+    "w": 0.1703698036230006
+   },
+   {
+    "t": "can Tead tu lead poizon",
+    "h": 0.029073225021362337,
+    "x": 0.2605624061012459,
+    "y": 0.8272458183294671,
+    "w": 0.13595162824055218
+   },
+   {
+    "t": "Breathinrk in Hong hong",
+    "h": 0.027672182083129937,
+    "x": 0.2655184129998837,
+    "y": 0.8384391772542392,
+    "w": 0.13789401423497977
+   },
+   {
+    "t": "oronchiris ond CTuC",
+    "h": 0.024429785728454556,
+    "x": 0.2729290140579179,
+    "y": 0.82161225425636,
+    "w": 0.11866208237682663
+   },
+   {
+    "t": "tho most polluted in the world. For yeu and yeur chlldrea's aake, plpaso Ketn tke fight against poilutfea. JOIN FRIENDE OF THE KARTH. 52B 5508",
+    "h": 0.01055321693420408,
+    "x": 0.21784253969933773,
+    "y": 0.7042737165052558,
+    "w": 0.7065238771845379
+   },
+   {
+    "t": "nouEh fo maxe you nfexe Jotn IFo HrAt aEalRat pOHrtoaT JOIK FRIENDS OF THE KARTH.528850016",
+    "h": 0.008720930099487378,
+    "x": 0.42201834137858013,
+    "y": 0.04941860472271009,
+    "w": 0.5275229503758145
+   },
+   {
+    "t": "Eachday 1.5 milllfeo（conns o.",
+    "h": 0.007267441749572834,
+    "x": 0.05733944721345236,
+    "y": 0.04941860471179993,
+    "w": 0.16743119708358017
+   },
+   {
+    "t": "The ale In HongKorg Ii",
+    "h": 0.007267441749572723,
+    "x": 0.06192660685302134,
+    "y": 0.7049418605340207,
+    "w": 0.10779816204149387
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for pollution's health risks. Clear, impactful message across multiple scenarios."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "HEALTH WARNING",
+   "why_it_won": "Visually striking and uses a clear, impactful metaphor to convey the dangers of pollution."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively uses a repeated visual motif (health warning label) across different scenarios to highlight various pollution issues, creating a strong, memorable, and urgent message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual puns expose pollution’s invisible threats with brutal clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Shocking visual puns make pollution visceral and unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual puns expose pollution’s hidden dangers with dark irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual puns highlight pollution issues effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Health Warning",
+   "why_it_won": "Effective use of irony to convey pollution message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about pollution in a striking way."
+  }
+ }
+}

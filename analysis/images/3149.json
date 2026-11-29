@@ -1,0 +1,141 @@
+{
+ "id": "3149",
+ "year": 2013,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Samsung Electronics",
+ "title": "Text Cursor: Bike",
+ "md5": "160d5b9f9db5fd11174186436a7fdac8",
+ "px": 5000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2013/C-55-0218_1__Text_Cursor_Bike_Outdoor_Poster.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:22:24",
+ "A": {
+  "px_w": 5000,
+  "px_h": 3324,
+  "aspect": 1.504,
+  "white_share": 0.277,
+  "dark_share": 0.276,
+  "saturation": 0.176,
+  "edge_density": 0.043,
+  "text_area": 0.193,
+  "h_seams": 9,
+  "v_seams": 14,
+  "dominant": "#747D79"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 53,
+  "ocr_zh": 0,
+  "ocr_latin": 50,
+  "zh_share": 0.0,
+  "headline_h": 0.0176,
+  "median_h": 0.0176,
+  "type_ratio": 1.0,
+  "text_coverage": 0.008,
+  "ocr_text": "NEVER TAKE YOUR EYES OFF THE ROAD. DON'T TEXT AND DRIVE. SAMSUNG",
+  "blocks": [
+   {
+    "t": "NEVER TAKE YOUR EYES OFF THE ROAD. DON'T TEXT AND DRIVE.",
+    "h": 0.01760574810540494,
+    "x": 0.2979651130357258,
+    "y": 0.24440298519931247,
+    "w": 0.37936047145298557
+   },
+   {
+    "t": "SAMSUNG",
+    "h": 0.01760574810540494,
+    "x": 0.8648255813226744,
+    "y": 0.24440298521713444,
+    "w": 0.0625
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually impactful split image effectively conveys the danger of distracted driving, reinforcing the safety message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "NEVER TAKE YOUR EYES OFF THE ROAD. DON'T TEXT AND DRIVE.",
+   "why_it_won": "Visually impactful split image effectively conveys the danger of distracted driving with a clear, urgent message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad effectively uses a split image to show the danger of distracted driving, creating an urgent and clear message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Split-frame visual pun powerfully warns against texting while driving."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "NEVER TAKE YOUR EYES OFF THE ROAD. DON'T TEXT AND DRIVE.",
+   "why_it_won": "Visual pun powerfully warns against texting while driving with split-frame tension."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for distraction while driving, clear safety message."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message on road safety and distraction."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "NEVER TAKE YOUR EYES OFF THE ROAD.",
+   "why_it_won": "Strong visual message against texting while driving."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Powerful message about road safety."
+  }
+ }
+}

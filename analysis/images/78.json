@@ -1,0 +1,211 @@
+{
+ "id": "78",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Chase Manhattan Bank ",
+ "title": "Money In Your Pocket",
+ "md5": "4a1d98472ce46c47140912076fc6ba48",
+ "px": 486,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/067b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:57:16",
+ "A": {
+  "px_w": 486,
+  "px_h": 1404,
+  "aspect": 0.346,
+  "white_share": 0.854,
+  "dark_share": 0.087,
+  "saturation": 0.053,
+  "edge_density": 0.062,
+  "text_area": 0.202,
+  "h_seams": 37,
+  "v_seams": 11,
+  "dominant": "#DFDEDE"
+ },
+ "B": {
+  "ocr_blocks": 27,
+  "ocr_chars": 331,
+  "ocr_zh": 0,
+  "ocr_latin": 326,
+  "zh_share": 0.0,
+  "headline_h": 0.0246,
+  "median_h": 0.0197,
+  "type_ratio": 1.25,
+  "text_coverage": 0.21,
+  "ocr_text": "BRONZE Advertiser CHASE MANHATTAN BANK Product/ Sereice MASTERCARD Entry Title MONEY IN YOUR POCKET Agency DDB NEEDHAM WORLDWIDE DIK LTD. Creatiee Director PHIL HICKS/RONNIE WONG Writer PHIL HICKS/RONNIE WONG Art Director RONNIE WONG/STEPHEN HUNG Agency Producer STEPHEN HUNG Production House BLEU ARC PICTURES PRODUCTION LTD Director RICHARD AU YEUNG Editor NELSON NG Music ROMEO DIAZ",
+  "blocks": [
+   {
+    "t": "Product/ Sereice",
+    "h": 0.024596807479858374,
+    "x": 0.33704566516214,
+    "y": 0.6101799825495922,
+    "w": 0.3175753334354114
+   },
+   {
+    "t": "MONEY IN YOUR POCKET",
+    "h": 0.023408912658691383,
+    "x": 0.19961270344134488,
+    "y": 0.5415431645226256,
+    "w": 0.5882716096205518
+   },
+   {
+    "t": "CHASE MANHATTAN BANK",
+    "h": 0.023230546951293896,
+    "x": 0.17083334418893711,
+    "y": 0.6397694530072573,
+    "w": 0.6541666460864116
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.02193920326232912,
+    "x": 0.3245496381374991,
+    "y": 0.2982199215800798,
+    "w": 0.3427645071393493
+   },
+   {
+    "t": "WORLDWIDE DIK LTD.",
+    "h": 0.021793307304382337,
+    "x": 0.24123361343852448,
+    "y": 0.47511411320088404,
+    "w": 0.5176882881649657
+   },
+   {
+    "t": "PHIL HICKS/RONNIE WONG",
+    "h": 0.021626800537109414,
+    "x": 0.1750000041444297,
+    "y": 0.42650000045301006,
+    "w": 0.6374999911798906
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.02156785202026379,
+    "x": 0.38283663226550396,
+    "y": 0.5627031057156608,
+    "w": 0.23016006822530938
+   },
+   {
+    "t": "Editor",
+    "h": 0.020570528030395496,
+    "x": 0.4281317996110806,
+    "y": 0.13452741630230525,
+    "w": 0.13540306532314061
+   },
+   {
+    "t": "Creatiee Director",
+    "h": 0.020499999999999963,
+    "x": 0.32500000186648564,
+    "y": 0.4465000002161458,
+    "w": 0.3499999955899454
+   },
+   {
+    "t": "Writer",
+    "h": 0.020499999999999963,
+    "x": 0.42916666469609743,
+    "y": 0.39900000029178295,
+    "w": 0.13750000220502734
+   },
+   {
+    "t": "ROMEO DIAZ",
+    "h": 0.02040561962127685,
+    "x": 0.3412600249315306,
+    "y": 0.0654456056884335,
+    "w": 0.3091466165002371
+   },
+   {
+    "t": "RONNIE WONG/STEPHEN HUNG",
+    "h": 0.02020316982269288,
+    "x": 0.1249999968476493,
+    "y": 0.3285000002262918,
+    "w": 0.7416666725467396
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Bronze award for its advertising campaign."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The image is a bronze medal, indicating an award. The text lists credits for an advertising entry."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The entry board is a clear and concise presentation of the award details, making it easy to understand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: coin as pocket money, minimalist impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object focus, strong brand association, clean execution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: coin as pocket money, minimalist design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of financial empowerment."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "MONEY IN YOUR POCKET",
+   "why_it_won": "Strong visual representation of financial security."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey message."
+  }
+ }
+}

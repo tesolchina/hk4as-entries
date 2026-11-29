@@ -1,0 +1,211 @@
+{
+ "id": "1056",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Swire Properties ",
+ "title": "Picnic",
+ "md5": "e83392323d16584a7408a5bfd17a4624",
+ "px": 913,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/079.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:02:13",
+ "A": {
+  "px_w": 913,
+  "px_h": 1539,
+  "aspect": 0.593,
+  "white_share": 0.452,
+  "dark_share": 0.063,
+  "saturation": 0.132,
+  "edge_density": 0.083,
+  "text_area": 0.333,
+  "h_seams": 13,
+  "v_seams": 2,
+  "dominant": "#AEA8A5"
+ },
+ "B": {
+  "ocr_blocks": 21,
+  "ocr_chars": 225,
+  "ocr_zh": 55,
+  "ocr_latin": 124,
+  "zh_share": 0.307,
+  "headline_h": 0.0192,
+  "median_h": 0.0161,
+  "type_ratio": 1.19,
+  "text_coverage": 0.061,
+  "ocr_text": "1流行のファッション.com 1.00m 精米雞：com selicowscon 59pe.co15com 3湯.com 糯米雞.com 㗳糖.com 推車重，承車11com 5 有冰溜.com 推車直落停車場.com ine food com 2| la vin rouge.com fine food.com 水om 4吹.com 水.com undee theswy 6｜合家都.com VO：其實，你都可以上Cityplaza 瀏 覽下㗎，不過記住：用電样上。 SUPER: Cityplaza.用電梯上",
+  "blocks": [
+   {
+    "t": "2| la vin rouge.com",
+    "h": 0.01924690055847167,
+    "x": 0.5264856521763558,
+    "y": 0.7516271822149067,
+    "w": 0.22885839452630963
+   },
+   {
+    "t": "SUPER: Cityplaza.用電梯上",
+    "h": 0.01884556007385252,
+    "x": 0.5660104633846751,
+    "y": 0.004631852200684183,
+    "w": 0.33617160533371104
+   },
+   {
+    "t": "4吹.com",
+    "h": 0.017708570480346575,
+    "x": 0.5269071971763186,
+    "y": 0.4242852497883619,
+    "w": 0.12265619339066447
+   },
+   {
+    "t": "VO：其實，你都可以上Cityplaza 瀏",
+    "h": 0.01761627864837645,
+    "x": 0.5637254893403221,
+    "y": 0.0725000002947801,
+    "w": 0.4044117662195009
+   },
+   {
+    "t": "1流行のファッション.com",
+    "h": 0.01749999999999996,
+    "x": 0.056372552410078054,
+    "y": 0.7500000001419698,
+    "w": 0.3210784243089956
+   },
+   {
+    "t": "3湯.com",
+    "h": 0.016204046249389648,
+    "x": 0.05633198100007541,
+    "y": 0.4243107677057385,
+    "w": 0.12017917472234665
+   },
+   {
+    "t": "覽下㗎，不過記住：用電样上。",
+    "h": 0.016174418926239054,
+    "x": 0.6250000027950209,
+    "y": 0.052325581531865395,
+    "w": 0.3504901905284966
+   },
+   {
+    "t": "㗳糖.com",
+    "h": 0.016139534473419204,
+    "x": 0.09558823658966183,
+    "y": 0.3793604652852852,
+    "w": 0.10539215370937301
+   },
+   {
+    "t": "糯米雞.com",
+    "h": 0.0161283016204834,
+    "x": 0.09556384985662875,
+    "y": 0.4025463143635818,
+    "w": 0.1299507308368136
+   },
+   {
+    "t": "推車直落停車場.com",
+    "h": 0.01611627912521363,
+    "x": 0.09558823992013091,
+    "y": 0.07399999983468464,
+    "w": 0.230392147276494
+   },
+   {
+    "t": "6｜合家都.com",
+    "h": 0.01611627912521363,
+    "x": 0.5245098044475222,
+    "y": 0.09738372108697146,
+    "w": 0.17401960607724887
+   },
+   {
+    "t": "水om",
+    "h": 0.01608139562606803,
+    "x": 0.7107843145957266,
+    "y": 0.5594999998006422,
+    "w": 0.06617646756099804
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns link unrelated objects to domain names, creating memorable and humorous associations."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cityplaza. 用電梯上",
+   "why_it_won": "Cleverly uses visual puns to link everyday objects and actions to website domains, creating memorable and humorous ads."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The visual pun of a woman playing a tuba with water coming out is clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns tie mundane actions to luxury brands."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "用電梯上",
+   "why_it_won": "Visual puns + irony make mundane actions feel clever and branded."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns blend product with absurdity, making ads unforgettable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of irony in everyday scenarios."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Cityplaza: Everybody Under the Sun",
+   "why_it_won": "Creative use of imagery to convey community spirit."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique blend of everyday life and artistic expression."
+  }
+ }
+}

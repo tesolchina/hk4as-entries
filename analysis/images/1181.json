@@ -1,0 +1,141 @@
+{
+ "id": "1181",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "City Telecom ",
+ "title": "Couple",
+ "md5": "5342d721a9d494e82129857a4fc29e12",
+ "px": 1044,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/123.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:14:58",
+ "A": {
+  "px_w": 1044,
+  "px_h": 1152,
+  "aspect": 0.906,
+  "white_share": 0.156,
+  "dark_share": 0.0,
+  "saturation": 0.171,
+  "edge_density": 0.027,
+  "text_area": 0.073,
+  "h_seams": 32,
+  "v_seams": 15,
+  "dominant": "#98949E"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 21,
+  "ocr_zh": 6,
+  "ocr_latin": 15,
+  "zh_share": 0.286,
+  "headline_h": 0.1041,
+  "median_h": 0.077,
+  "type_ratio": 1.35,
+  "text_coverage": 0.06,
+  "ocr_text": "香港國際機場 Kong Intematoras",
+  "blocks": [
+   {
+    "t": "香港國際機場",
+    "h": 0.10414383697509766,
+    "x": 0.18298316047282023,
+    "y": 0.6083447490991164,
+    "w": 0.42302449544270826
+   },
+   {
+    "t": "Kong Intematoras",
+    "h": 0.04978804016113292,
+    "x": 0.3591447214806691,
+    "y": 0.5786777962031224,
+    "w": 0.31616224411044425
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad effectively uses the airport as a symbol of connection, implying the service bridges distances for people."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "邊個干跟邊個",
+   "why_it_won": "The ad effectively uses a familiar landmark to ground its message, likely about connectivity or travel."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a documentary style to show various aspects of Hong Kong life, creating a relatable and authentic feel."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Juxtaposes airport calm with street chaos, highlighting contrast in urban life."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "邊個平跟邊個",
+   "why_it_won": "Emotional human moments contrasted with airport scale, subtle branding"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures airport emotion and urban life seamlessly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of Hong Kong International Airport."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Welcome to Hong Kong International Airport",
+   "why_it_won": "Effective portrayal of the airport experience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of travel and connection."
+  }
+ }
+}

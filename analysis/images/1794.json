@@ -1,0 +1,204 @@
+{
+ "id": "1794",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "UPS",
+ "title": "Out of the box",
+ "md5": "dcf275f4985bfb7e28aa85d5e07784d8",
+ "px": 569,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/392.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:58:46",
+ "A": {
+  "px_w": 569,
+  "px_h": 419,
+  "aspect": 1.358,
+  "white_share": 0.024,
+  "dark_share": 0.0,
+  "saturation": 0.178,
+  "edge_density": 0.093,
+  "text_area": 0.338,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#877A70"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 270,
+  "ocr_zh": 2,
+  "ocr_latin": 256,
+  "zh_share": 0.008,
+  "headline_h": 0.0473,
+  "median_h": 0.027,
+  "type_ratio": 1.75,
+  "text_coverage": 0.062,
+  "ocr_text": "能 UpS マ行り2028 DELIVER OUT OF THE BOX Secnsecepraw W-Ti UR5 spxmse Hthe Olyrpiss/nd lorkeg kiton Ioctood on ihe Brand eicnce Delher Moe anef massages fmoen Hang Kong o Beping For fecunt reason. Csfeotncesd to gend atsthang fome Ffonsor UPS Tachateds Hieek Ttho vslage w/ See mese VIEooFUPSSomnt yii&opor the Oimpes us cspre",
+  "blocks": [
+   {
+    "t": "能",
+    "h": 0.047337278075840095,
+    "x": 0.0930232551130144,
+    "y": 0.7534516766622772,
+    "w": 0.043604652404785144
+   },
+   {
+    "t": "UpS",
+    "h": 0.04358143521391822,
+    "x": 0.17005813983523346,
+    "y": 0.14595660756437,
+    "w": 0.04651162719726565
+   },
+   {
+    "t": "Ioctood on ihe Brand eicnce Delher Moe anef",
+    "h": 0.028443315754766108,
+    "x": 0.36031283153991556,
+    "y": 0.24395902206922881,
+    "w": 0.31570797729492195
+   },
+   {
+    "t": "DELIVER OUT OF THE BOX",
+    "h": 0.027859959913336674,
+    "x": 0.36337209756295835,
+    "y": 0.3471400396797161,
+    "w": 0.29215115356445304
+   },
+   {
+    "t": "Ffonsor UPS Tachateds Hieek Ttho vslage w/ See mese",
+    "h": 0.027143639066944947,
+    "x": 0.36178498791812264,
+    "y": 0.1679915393039313,
+    "w": 0.31422271728515627
+   },
+   {
+    "t": "VIEooFUPSSomnt yii&opor the Oimpes us cspre",
+    "h": 0.027033295320427975,
+    "x": 0.35885830832859167,
+    "y": 0.11111316974213281,
+    "w": 0.3113012390136719
+   },
+   {
+    "t": "W-Ti UR5 spxmse Hthe Olyrpiss/nd lorkeg kiton",
+    "h": 0.025682884713877807,
+    "x": 0.36036905635350147,
+    "y": 0.26282454274700295,
+    "w": 0.3155732116699219
+   },
+   {
+    "t": "For fecunt reason. Csfeotncesd to gend atsthang fome",
+    "h": 0.021838378647099366,
+    "x": 0.36040575624699933,
+    "y": 0.18926788350505475,
+    "w": 0.3155256042480469
+   },
+   {
+    "t": "massages fmoen Hang Kong o Beping",
+    "h": 0.021816846469174256,
+    "x": 0.36191860533362097,
+    "y": 0.22682445750968738,
+    "w": 0.21802325439453119
+   },
+   {
+    "t": "マ行り2028",
+    "h": 0.021492840155311277,
+    "x": 0.06527426149097093,
+    "y": 0.1233758679145831,
+    "w": 0.06857938385009765
+   },
+   {
+    "t": "Secnsecepraw",
+    "h": 0.020954357541125734,
+    "x": 0.36167813102562457,
+    "y": 0.30272831706644676,
+    "w": 0.10213663482666013
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of sponsorship to create a unique, engaging service, delivering messages to athletes."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "DELIVER OUT OF THE BOX",
+   "why_it_won": "Innovative use of sponsorship to connect athletes with supporters, demonstrating brand essence beyond logistics."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "UPS leveraged its sponsorship of the Olympics to create a unique message delivery service, connecting fans with athletes, demonstrating its brand essence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative Olympic sponsorship using real logistics as campaign"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "DELIVER OUT OF THE BOX",
+   "why_it_won": "Creative logistics solution turned sponsorship into real athlete support."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative campaign using real logistics to engage athletes during Olympics."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative approach to Olympic marketing and engagement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "DELIVER OUT OF THE BOX",
+   "why_it_won": "Effective integration of visuals and messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to Olympic marketing and engagement."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "89",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Dentsu, Young & Rubicam ",
+ "advertiser": "Mentholatum",
+ "title": "Mentholatum Campaign",
+ "md5": "824a44fc237bb5ea8fd5b54e8053ba79",
+ "px": 472,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/070b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:58:10",
+ "A": {
+  "px_w": 472,
+  "px_h": 1352,
+  "aspect": 0.349,
+  "white_share": 0.85,
+  "dark_share": 0.049,
+  "saturation": 0.045,
+  "edge_density": 0.066,
+  "text_area": 0.206,
+  "h_seams": 28,
+  "v_seams": 9,
+  "dominant": "#E3E2E1"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 312,
+  "ocr_zh": 0,
+  "ocr_latin": 301,
+  "zh_share": 0.0,
+  "headline_h": 0.0538,
+  "median_h": 0.0193,
+  "type_ratio": 2.79,
+  "text_coverage": 0.195,
+  "ocr_text": "GOLD 4A'S Advertiser MENTHOLATUM （HK） LTD. Product/Service MENTHOLATUM OINTMENT Entry Title MENTHOLATUM CAMPAIGN Agency DENTSU, YOUNG & RUBICAM Creative Director GARY JOHNSTON/TERRY COMER Writer IRENE TSE Art Director KENDAL YIM Client Service EMILY LI Agency Producer PETER CHAN Production House COLOR AD Director C.F.HO Cameraman HARRY LAM Music SCHTUNG MUSIC",
+  "blocks": [
+   {
+    "t": "4A'S",
+    "h": 0.053813259124755874,
+    "x": 0.6520481540225961,
+    "y": 0.8179900734351137,
+    "w": 0.09513758793259763
+   },
+   {
+    "t": "GARY JOHNSTON/TERRY COMER",
+    "h": 0.02486745262145995,
+    "x": 0.1202032342341678,
+    "y": 0.4497604045484741,
+    "w": 0.7803705865810798
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.0229377174377442,
+    "x": 0.39540024292233683,
+    "y": 0.572106722698924,
+    "w": 0.23003284705744093
+   },
+   {
+    "t": "DENTSU, YOUNG & RUBICAM",
+    "h": 0.02200000000000002,
+    "x": 0.15416665771278662,
+    "y": 0.49999999969606834,
+    "w": 0.7125000174885835
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.021260351181030313,
+    "x": 0.3372667727288258,
+    "y": 0.2675917649787368,
+    "w": 0.3546459777307373
+   },
+   {
+    "t": "Agency",
+    "h": 0.020871389389038097,
+    "x": 0.42889379737725886,
+    "y": 0.5229945380295131,
+    "w": 0.15887906968081233
+   },
+   {
+    "t": "Art Director",
+    "h": 0.02055949020385739,
+    "x": 0.3832654888133776,
+    "y": 0.3705342085321802,
+    "w": 0.2584690214228152
+   },
+   {
+    "t": "MENTHOLATUM （HK） LTD.",
+    "h": 0.020500000000000074,
+    "x": 0.18749999104038398,
+    "y": 0.6539999996519729,
+    "w": 0.6500000174885835
+   },
+   {
+    "t": "SCHTUNG MUSIC",
+    "h": 0.020499999999999963,
+    "x": 0.30000000320547926,
+    "y": 0.04499999995693715,
+    "w": 0.4249999912557083
+   },
+   {
+    "t": "MENTHOLATUM CAMPAIGN",
+    "h": 0.020348836898803735,
+    "x": 0.16666666066922844,
+    "y": 0.553779069930284,
+    "w": 0.6833333449923891
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.020348836898803735,
+    "x": 0.3333333315474258,
+    "y": 0.472383721105048,
+    "w": 0.3583333362480972
+   },
+   {
+    "t": "KENDAL YIM",
+    "h": 0.02005985164642332,
+    "x": 0.3580488864164098,
+    "y": 0.34970844676093227,
+    "w": 0.30890222675137674
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It clearly lists the award and credits."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "GOLD",
+   "why_it_won": "This is an award entry board, not an advertisement. It presents award details clearly."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "This entry board is a pure type layout, presenting information clearly and directly without any visual figures or complex divisions."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist award design with clean typography and symbolic icon."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist award design with strong typographic hierarchy and symbolic iconography."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on coin and product shape"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Effective branding and clear messaging."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Mentholatum Campaign",
+   "why_it_won": "Effective visual representation of the product benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective branding and clear communication of product benefits."
+  }
+ }
+}

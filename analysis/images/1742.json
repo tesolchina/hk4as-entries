@@ -1,0 +1,148 @@
+{
+ "id": "1742",
+ "year": 2008,
+ "group": "Special categories",
+ "medal": "Grand Kam Fan / Kam Fan",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "MTRC",
+ "title": "Flirting with Sound",
+ "md5": "57f4ec40f0ba6468c0511e74856dce17",
+ "px": 575,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/066.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:54:10",
+ "A": {
+  "px_w": 575,
+  "px_h": 404,
+  "aspect": 1.423,
+  "white_share": 0.005,
+  "dark_share": 0.0,
+  "saturation": 0.118,
+  "edge_density": 0.052,
+  "text_area": 0.143,
+  "h_seams": 4,
+  "v_seams": 2,
+  "dominant": "#898984"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 58,
+  "ocr_zh": 0,
+  "ocr_latin": 57,
+  "zh_share": 0.0,
+  "headline_h": 0.0464,
+  "median_h": 0.0421,
+  "type_ratio": 1.1,
+  "text_coverage": 0.03,
+  "ocr_text": "ftirting arclra souural Can you imagine SOUND being something else？",
+  "blocks": [
+   {
+    "t": "souural",
+    "h": 0.0463851396932371,
+    "x": 0.09338572082484796,
+    "y": 0.8638384187967402,
+    "w": 0.12180757904052734
+   },
+   {
+    "t": "Can you imagine SOUND being something else？",
+    "h": 0.04209177795887664,
+    "x": 0.24554509027600296,
+    "y": 0.8774395223877062,
+    "w": 0.5089465026855469
+   },
+   {
+    "t": "ftirting arclra",
+    "h": 0.02775857797896719,
+    "x": 0.09553176474379418,
+    "y": 0.902505512675784,
+    "w": 0.11280912780761718
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Effectively visualizes the abstract concept of sound in various tangible forms, sparking imagination and curiosity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Flirting with sound. Can you imagine SOUND being something else?",
+   "why_it_won": "Visually explores the concept of sound in various abstract and tangible forms, sparking imagination."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "It showcases various interpretations of sound, from visual representations to physical objects, sparking imagination and curiosity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Reimagines sound as tangible forms, sparking curiosity and wonder."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Can you imagine SOUND being something else?",
+   "why_it_won": "Reimagines sound as tangible forms, sparking curiosity and sensory wonder."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Reimagines sound visually, sparking curiosity through creative abstraction."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of sound as visual forms."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Can you imagine SOUND being something else?",
+   "why_it_won": "Creative representation of sound through visual metaphors."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of sound through visual metaphors."
+  }
+ }
+}

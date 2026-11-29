@@ -1,0 +1,148 @@
+{
+ "id": "1458",
+ "year": 2004,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson-Bridge Advertising Co Ltd ",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Anytime (Globe/Popcorn/Telegraph Pole/Bus Station/Send Flowers)",
+ "md5": "981314efaafa9fdc4e87c6ceebc0b52c",
+ "px": 1440,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/049.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:34:35",
+ "A": {
+  "px_w": 1440,
+  "px_h": 975,
+  "aspect": 1.477,
+  "white_share": 0.46,
+  "dark_share": 0.108,
+  "saturation": 0.132,
+  "edge_density": 0.101,
+  "text_area": 0.404,
+  "h_seams": 7,
+  "v_seams": 3,
+  "dominant": "#B1B4A9"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 6,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0.0216,
+  "median_h": 0.0194,
+  "type_ratio": 1.11,
+  "text_coverage": 0.001,
+  "ocr_text": "2. 5. 3.",
+  "blocks": [
+   {
+    "t": "2.",
+    "h": 0.02162405447910598,
+    "x": 0.6482558140027955,
+    "y": 0.892703862960178,
+    "w": 0.0159883718490601
+   },
+   {
+    "t": "5.",
+    "h": 0.01939571837026577,
+    "x": 0.6482558139755427,
+    "y": 0.04283604161265275,
+    "w": 0.0159883718490601
+   },
+   {
+    "t": "3.",
+    "h": 0.017262474296716235,
+    "x": 0.9534883720848379,
+    "y": 0.8948497857593678,
+    "w": 0.011627906799316357
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses a classroom setting to show how sports can ignite passion, contrasting with traditional learning."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a sequence of images to tell a story of youthful energy and aspiration, subtly integrating the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequence of images effectively builds up to the punchline of the Nike swoosh, creating a humorous and memorable ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Subverts classroom authority with Nike swoosh, blending education and brand satire."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on globe-to-sports-ball with Nike logo reveal"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Subtle Nike logo disrupts classroom, blending brand with education."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey a brand message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Just Do It, Even in Class",
+   "why_it_won": "Clever use of classroom setting to convey brand message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor to convey a message."
+  }
+ }
+}

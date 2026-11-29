@@ -1,0 +1,169 @@
+{
+ "id": "1600",
+ "year": 2006,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Shanghai",
+ "advertiser": "Sunshine Family Consulting Association",
+ "title": "Father & Son",
+ "md5": "1df3d7162f6d9dad4324ada68a7d3f73",
+ "px": 367,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/099.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:45:41",
+ "A": {
+  "px_w": 367,
+  "px_h": 1301,
+  "aspect": 0.282,
+  "white_share": 0.104,
+  "dark_share": 0.0,
+  "saturation": 0.234,
+  "edge_density": 0.043,
+  "text_area": 0.107,
+  "h_seams": 29,
+  "v_seams": 0,
+  "dominant": "#806D64"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 42,
+  "ocr_zh": 15,
+  "ocr_latin": 2,
+  "zh_share": 0.882,
+  "headline_h": 0.0262,
+  "median_h": 0.0216,
+  "type_ratio": 1.21,
+  "text_coverage": 0.047,
+  "ocr_text": "313B8888 51388888 51388888 天在不商续。 ※C応料末用 不再做旁观者",
+  "blocks": [
+   {
+    "t": "不再做旁观者",
+    "h": 0.02615014648437497,
+    "x": 0.09103603404225732,
+    "y": 0.07414861973330322,
+    "w": 0.5470532897516345
+   },
+   {
+    "t": "51388888",
+    "h": 0.02333157730102542,
+    "x": 0.5764362194557279,
+    "y": 0.7337533939166985,
+    "w": 0.31813330684147834
+   },
+   {
+    "t": "51388888",
+    "h": 0.021636299133300785,
+    "x": 0.6192042825454149,
+    "y": 0.5413921847449343,
+    "w": 0.33229305727262026
+   },
+   {
+    "t": "天在不商续。",
+    "h": 0.02162912559509278,
+    "x": 0.12002417551006268,
+    "y": 0.2799860720609768,
+    "w": 0.5596615946884695
+   },
+   {
+    "t": "313B8888",
+    "h": 0.020503261566162,
+    "x": 0.6017236222477951,
+    "y": 0.9382146767025505,
+    "w": 0.259368842375194
+   },
+   {
+    "t": "※C応料末用",
+    "h": 0.007499999999999951,
+    "x": 0.09166666373943341,
+    "y": 0.21949999992676272,
+    "w": 0.1375000054109181
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Powerful social commentary on domestic violence, urging intervention with stark, realistic imagery."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "You can watch or you can help.",
+   "why_it_won": "Effectively uses a sequence of images to build a narrative, culminating in a powerful call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequential images and text effectively convey a powerful message about domestic violence and the need for intervention."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful social message through sequential street scenes"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "这样的演出每天在不同家庭上演",
+   "why_it_won": "Powerful documentary sequence exposing domestic abuse, urging public intervention."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful social message urging action against domestic violence."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Highlights social issues with impactful imagery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Scenes like this happen in Hong Kong everyday.",
+   "why_it_won": "Powerful depiction of social issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures everyday life with a poignant message."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "687",
+ "year": 1996,
+ "group": "Special categories",
+ "medal": "Gold",
+ "agency": "Dentsu, Young & Rubicam ",
+ "advertiser": "Dentsu, Young & Rubicam ",
+ "title": "Santa Clause",
+ "md5": "7c0b2ddaa64231a059a5d6de5b7c9070",
+ "px": 1111,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/124.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:37:45",
+ "A": {
+  "px_w": 1111,
+  "px_h": 1493,
+  "aspect": 0.744,
+  "white_share": 0.278,
+  "dark_share": 0.532,
+  "saturation": 0.343,
+  "edge_density": 0.024,
+  "text_area": 0.102,
+  "h_seams": 33,
+  "v_seams": 21,
+  "dominant": "#6F5459"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses abstract shapes to form a festive Santa Claus, demonstrating creative visual communication."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses abstract shapes and colors to evoke Santa Claus, creating a festive and minimalist design."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses abstract shapes to form a Santa Claus, creating a festive and engaging visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold shapes and color contrast create striking visual harmony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Bold geometric abstraction with layered cultural motifs creates visual harmony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold geometric abstraction with striking color contrast and balance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of shapes to convey holiday spirit."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Creative Holiday Spirit",
+   "why_it_won": "Clever use of shapes to evoke festive imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of shapes to convey a festive theme."
+  }
+ }
+}

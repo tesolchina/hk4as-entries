@@ -1,0 +1,141 @@
+{
+ "id": "1481",
+ "year": 2004,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson-Bridge Advertising Co Ltd ",
+ "advertiser": "LongXi Advertising Awards",
+ "title": "Country",
+ "md5": "55ff4b26d626ed9a5bcbe5286f0bafb2",
+ "px": 1536,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/101.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:36:02",
+ "A": {
+  "px_w": 1536,
+  "px_h": 1230,
+  "aspect": 1.249,
+  "white_share": 0.158,
+  "dark_share": 0.172,
+  "saturation": 0.273,
+  "edge_density": 0.09,
+  "text_area": 0.323,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#89816C"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 19,
+  "ocr_zh": 16,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.2657,
+  "median_h": 0.1601,
+  "type_ratio": 1.66,
+  "text_coverage": 0.22,
+  "ocr_text": "不 正菜店世来！说出来！就是不能生下来！",
+  "blocks": [
+   {
+    "t": "正菜店世来！说出来！就是不能生下来！",
+    "h": 0.2657027321957173,
+    "x": 0.07531058725380665,
+    "y": 0.36584530289109674,
+    "w": 0.8178304443359375
+   },
+   {
+    "t": "不",
+    "h": 0.0544464597094817,
+    "x": 0.5712209305147393,
+    "y": 0.5898366614224824,
+    "w": 0.04651162719726554
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The stark contrast between the banner's message and the everyday scene creates powerful, dark irony."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "打出来!堕出来!流出来!就是不能生下来!",
+   "why_it_won": "The ad uses a real-world, shocking banner to create a powerful and ironic message about birth control."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The stark, almost brutal, message of the banner creates a powerful and unsettling contrast with the mundane street scene."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Brutal banner irony against mundane street life wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "打出来!堕出来!流出来!就是不能生下来!",
+   "why_it_won": "Raw street photo + brutal banner creates visceral social commentary."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful social commentary through stark street scene and bold banner."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures urban life with a striking visual narrative."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "不！流出来！就是不能生下来！",
+   "why_it_won": "Strong visual message with impactful text."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of urban life with a striking visual message."
+  }
+ }
+}

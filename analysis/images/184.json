@@ -1,0 +1,134 @@
+{
+ "id": "184",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "Chinese Obituary - Fresh Air",
+ "md5": "d86138d205ef8c1b3077a895471203ce",
+ "px": 1403,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/052.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:02:14",
+ "A": {
+  "px_w": 1403,
+  "px_h": 1787,
+  "aspect": 0.785,
+  "white_share": 0.757,
+  "dark_share": 0.185,
+  "saturation": 0.06,
+  "edge_density": 0.103,
+  "text_area": 0.405,
+  "h_seams": 1,
+  "v_seams": 11,
+  "dominant": "#CBCCCB"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 1,
+  "ocr_zh": 1,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.2834,
+  "median_h": 0.2834,
+  "type_ratio": 1.0,
+  "text_coverage": 0.086,
+  "ocr_text": "聞",
+  "blocks": [
+   {
+    "t": "聞",
+    "h": 0.2834302368164062,
+    "x": 0.18518518417485716,
+    "y": 0.6351744171196775,
+    "w": 0.30185185329169983
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses typography to create a visual pun, making the message impactful and memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "先母清新空氣",
+   "why_it_won": "Clever visual pun on the character for 'smell' to represent air pollution, combined with a powerful, urgent message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the character for \"door\" as a gas mask is clever and impactful, conveying the message of air pollution effectively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Masterful typographic satire on pollution using funeral notice format."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "先母清新空氣",
+   "why_it_won": "Type as tombstone: stark, poetic, unforgettable environmental warning."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful typographic pun mourns Earth as if it were a person."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative design addressing environmental issues."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Environmental Awareness Campaign",
+   "why_it_won": "Effective visual communication of a critical message"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights environmental issues through stark visuals."
+  }
+ }
+}

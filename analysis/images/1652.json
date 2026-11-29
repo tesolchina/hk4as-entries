@@ -1,0 +1,149 @@
+{
+ "id": "1652",
+ "year": 2005,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nestle Hong Kong Limited",
+ "title": "Son",
+ "md5": "04d7efa2c24d63efaa91e78f81f1dff5",
+ "px": 1746,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/089.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:41:38",
+ "A": {
+  "px_w": 1746,
+  "px_h": 910,
+  "aspect": 1.919,
+  "white_share": 0.169,
+  "dark_share": 0.039,
+  "saturation": 0.172,
+  "edge_density": 0.067,
+  "text_area": 0.245,
+  "h_seams": 2,
+  "v_seams": 4,
+  "dominant": "#95898C"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 18,
+  "ocr_zh": 11,
+  "ocr_latin": 6,
+  "zh_share": 0.647,
+  "headline_h": 0.0728,
+  "median_h": 0.0409,
+  "type_ratio": 1.78,
+  "text_coverage": 0.013,
+  "ocr_text": "雀巢 雪の果実 選品質 選雀巢 S Neste",
+  "blocks": [
+   {
+    "t": "雪の果実",
+    "h": 0.07281819231908293,
+    "x": 0.725331526197454,
+    "y": 0.18515194577886673,
+    "w": 0.09122448730468746
+   },
+   {
+    "t": "雀巢",
+    "h": 0.04798464491362764,
+    "x": 0.751453489234108,
+    "y": 0.2725527839815304,
+    "w": 0.04215116119384765
+   },
+   {
+    "t": "S Neste",
+    "h": 0.033845881354099494,
+    "x": 0.8430232550473866,
+    "y": 0.03621170013016273,
+    "w": 0.066860466003418
+   },
+   {
+    "t": "選品質 選雀巢",
+    "h": 0.029380826712112285,
+    "x": 0.7499320250381959,
+    "y": 0.0354488628925157,
+    "w": 0.08298478698730472
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses personification of fruit to illustrate the deliciousness and natural ingredients of the ice cream."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "雪の果実",
+   "why_it_won": "Cleverly uses personification of fruit to create a playful and memorable narrative for the ice cream product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The personification of fruits and ice cream creates a playful and engaging narrative, making the product memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Whimsical personification of fruit and ice cream creates memorable, playful brand story."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Personified fruits humorously interact with ice cream, blending whimsy and product appeal."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of personification to engage viewers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Fruits Come to Life in a Fun Way",
+   "why_it_won": "Creative use of personification and humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of personification in food items."
+  }
+ }
+}

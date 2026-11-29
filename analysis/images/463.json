@@ -1,0 +1,190 @@
+{
+ "id": "463",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Oxfam HK",
+ "title": "Shelter",
+ "md5": "07ca98938d9d839f6de2346d51c5b94f",
+ "px": 1650,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/008a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:19:29",
+ "A": {
+  "px_w": 1650,
+  "px_h": 600,
+  "aspect": 2.75,
+  "white_share": 0.426,
+  "dark_share": 0.504,
+  "saturation": 0.104,
+  "edge_density": 0.117,
+  "text_area": 0.598,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#777777"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 84,
+  "ocr_zh": 59,
+  "ocr_latin": 6,
+  "zh_share": 0.908,
+  "headline_h": 0.0359,
+  "median_h": 0.0247,
+  "type_ratio": 1.45,
+  "text_coverage": 0.016,
+  "ocr_text": "的請南2391.6305 剪下表終•即可今世界各地無數法離失所的， 去年，數以百薰無位貧窮的一混 飽受母， 自力拼作 1.950可助束埔寨難民建一所房屋 建新生。 樂施會 Oxfasn",
+  "blocks": [
+   {
+    "t": "Oxfasn",
+    "h": 0.03585657444629042,
+    "x": 0.8808139536938966,
+    "y": 0.1235059758246636,
+    "w": 0.04069767379760736
+   },
+   {
+    "t": "樂施會",
+    "h": 0.03187250829004973,
+    "x": 0.8822674428034866,
+    "y": 0.16733067844461658,
+    "w": 0.036337207794189474
+   },
+   {
+    "t": "剪下表終•即可今世界各地無數法離失所的，",
+    "h": 0.02472527472527475,
+    "x": 0.027616276855398667,
+    "y": 0.11126373620020558,
+    "w": 0.15843023681640625
+   },
+   {
+    "t": "去年，數以百薰無位貧窮的一混",
+    "h": 0.02472527472527475,
+    "x": 0.23982557981863267,
+    "y": 0.11126373620228402,
+    "w": 0.1148255844116211
+   },
+   {
+    "t": "飽受母，",
+    "h": 0.02472527472527475,
+    "x": 0.36046511635550565,
+    "y": 0.11126373658385624,
+    "w": 0.029069766998291002
+   },
+   {
+    "t": "1.950可助束埔寨難民建一所房屋",
+    "h": 0.02472527472527475,
+    "x": 0.5988372110954743,
+    "y": 0.1071428568713294,
+    "w": 0.11918604278564449
+   },
+   {
+    "t": "建新生。",
+    "h": 0.02472527472527475,
+    "x": 0.8357558141421105,
+    "y": 0.1071428569354883,
+    "w": 0.03488372039794929
+   },
+   {
+    "t": "自力拼作",
+    "h": 0.02060439560439553,
+    "x": 0.5523255815700981,
+    "y": 0.11126373612849738,
+    "w": 0.03197674369812009
+   },
+   {
+    "t": "的請南2391.6305",
+    "h": 0.019920318991273334,
+    "x": 0.15843023341514412,
+    "y": 0.21513944212288927,
+    "w": 0.05959302139282227
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad cleverly uses the Chinese character for 'home' to create a visual of a house, which is then 'cut out' by the donation form."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "無家可歸",
+   "why_it_won": "Cleverly integrates the donation form into the Chinese characters for 'homeless', creating a powerful and direct call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of the donation form as a house highlights the urgency of homelessness, making the call to action impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Type as donation form: clever, urgent, actionable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "無家可歸",
+   "why_it_won": "Type as form: donation form becomes homeless person. Brutal, clear, unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: donation form becomes 'homeless' character, urging action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative design effectively communicates the message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "無家可歸",
+   "why_it_won": "Strong visual impact with a poignant message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of typography on a contrasting background."
+  }
+ }
+}

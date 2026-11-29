@@ -1,0 +1,126 @@
+{
+ "id": "60",
+ "year": 1991,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nestle China Ltd",
+ "title": "Nescafe \"World Cup\"",
+ "md5": "8bb8aebc0a8540d35a2da1b97b434505",
+ "px": 1079,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/061a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:55:47",
+ "A": {
+  "px_w": 1079,
+  "px_h": 1494,
+  "aspect": 0.722,
+  "white_share": 0.953,
+  "dark_share": 0.017,
+  "saturation": 0.007,
+  "edge_density": 0.033,
+  "text_area": 0.102,
+  "h_seams": 32,
+  "v_seams": 11,
+  "dominant": "#F6F6F5"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "This ad uses a sports commentary style to describe a person's late-night coffee experience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "凌晨3時15分,Amy睡得迷人,比賽逐漸吸引,我的雀巢咖啡",
+   "why_it_won": "Cleverly uses sports commentary to represent the excitement of staying up late with coffee."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses a dynamic, game-like narrative to engage the viewer, making the coffee the ultimate reward for staying awake and focused."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Cleverly maps soccer tactics to coffee’s energizing effect with witty text flow."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "凌晨3時15分, Amy睡得迷人,比賽逐漸吸引",
+   "why_it_won": "Visualizes game strategy as sleep patterns, cleverly linking coffee to late-night focus."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever visual pun on coffee and soccer strategy, witty and unexpected."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of irony to engage the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Wake Up to a New Day!",
+   "why_it_won": "Clever use of humor to convey the message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

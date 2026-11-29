@@ -1,0 +1,211 @@
+{
+ "id": "1144",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Partnership",
+ "advertiser": "Sara Lee Hong Kong Ltd.",
+ "title": "Employment",
+ "md5": "180e4a20e301d07591ddd3d81355d331",
+ "px": 869,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/073.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:12:27",
+ "A": {
+  "px_w": 869,
+  "px_h": 1210,
+  "aspect": 0.718,
+  "white_share": 0.766,
+  "dark_share": 0.0,
+  "saturation": 0.043,
+  "edge_density": 0.034,
+  "text_area": 0.145,
+  "h_seams": 31,
+  "v_seams": 19,
+  "dominant": "#F3EDEB"
+ },
+ "B": {
+  "ocr_blocks": 23,
+  "ocr_chars": 217,
+  "ocr_zh": 25,
+  "ocr_latin": 163,
+  "zh_share": 0.133,
+  "headline_h": 0.0945,
+  "median_h": 0.0112,
+  "type_ratio": 8.42,
+  "text_coverage": 0.087,
+  "ocr_text": "tKHior Desener Y, GEMERAA CAARK 3、A88 #4、 FSESTANY Buperotsor EXPORT ASSISTA 唔識擦鞋 呢度冇一份工 會請你！ ACCOUNTING ASSESTANY S Cesrer 本期 T18-7 Junior Secretary Fく CKatuttr •Fheot th sgnihen Frgltn CTneke & Fn こっなだはかのに CONATEN IYKROHAH R/PRODI CHION 1.効理文食及會對 27理祝费",
+  "blocks": [
+   {
+    "t": "唔識擦鞋",
+    "h": 0.09454651260375968,
+    "x": 0.2894736812540397,
+    "y": 0.5639534879997989,
+    "w": 0.2935222742617296
+   },
+   {
+    "t": "會請你！",
+    "h": 0.06831394958496084,
+    "x": 0.2935222668398806,
+    "y": 0.4404069789586377,
+    "w": 0.24696356473194858
+   },
+   {
+    "t": "呢度冇一份工",
+    "h": 0.06237772750854487,
+    "x": 0.2891922767204427,
+    "y": 0.512415787437571,
+    "w": 0.2778907499605566
+   },
+   {
+    "t": "Junior Secretary",
+    "h": 0.024711053848266662,
+    "x": 0.2868691670237459,
+    "y": 0.30926427947014223,
+    "w": 0.217796283180003
+   },
+   {
+    "t": "Buperotsor",
+    "h": 0.015169198036193876,
+    "x": 0.6147737365692955,
+    "y": 0.6066229777553671,
+    "w": 0.07205681548477216
+   },
+   {
+    "t": "1.効理文食及會對",
+    "h": 0.014616278648376446,
+    "x": 0.07287449522535143,
+    "y": 0.15988372118647387,
+    "w": 0.10323886286913518
+   },
+   {
+    "t": "S Cesrer",
+    "h": 0.014320102214813168,
+    "x": 0.44895944763529133,
+    "y": 0.3788957191171043,
+    "w": 0.07585299181074817
+   },
+   {
+    "t": "EXPORT ASSISTA",
+    "h": 0.013220930099487327,
+    "x": 0.07692307708642539,
+    "y": 0.5537790700307624,
+    "w": 0.15182185903565132
+   },
+   {
+    "t": "Fく CKatuttr",
+    "h": 0.0127929601669311,
+    "x": 0.2989649587872823,
+    "y": 0.29760881337885625,
+    "w": 0.07417424342758477
+   },
+   {
+    "t": "27理祝费",
+    "h": 0.011662790775299081,
+    "x": 0.19433198422069142,
+    "y": 0.16133720940979424,
+    "w": 0.06680161840072246
+   },
+   {
+    "t": "本期",
+    "h": 0.011627906799316357,
+    "x": 0.1639676119903906,
+    "y": 0.300872093208869,
+    "w": 0.04251012031746443
+   },
+   {
+    "t": "CONATEN",
+    "h": 0.011229866027832047,
+    "x": 0.3074053861779906,
+    "y": 0.1802810107128815,
+    "w": 0.06319826492692104
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a visual pun with a shoe polish tin to ironically suggest that even unskilled people can find jobs."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "唔識擦鞋, 呢度冇一份工 會請你!",
+   "why_it_won": "Clever visual pun on 'shoe-shining' to attract job applicants, standing out in a busy classifieds page."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The board is a collection of job advertisements, primarily text-based with minimal imagery, making it a pure type subject."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold ironic headline disrupts job ads, grabs attention instantly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "唔識擦鞋, 呢度有一份工會請你!",
+   "why_it_won": "Brutal irony cuts through job ad clutter with unforgettable punch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual pun mocks job ads with absurd humor and cultural twist."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective use of bold visuals to attract job seekers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "唔識擦鞋，呢度有一份工會請你！",
+   "why_it_won": "Effective use of bold visuals to attract job seekers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Displays a variety of job listings effectively."
+  }
+ }
+}

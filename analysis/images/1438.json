@@ -1,0 +1,169 @@
+{
+ "id": "1438",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nestle Hong Kong Limited",
+ "title": "Roof/Harbour/Classroom",
+ "md5": "49dd416cab8c8ed111a8bd481cdf3a77",
+ "px": 1157,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/107.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:32:39",
+ "A": {
+  "px_w": 1157,
+  "px_h": 693,
+  "aspect": 1.67,
+  "white_share": 0.187,
+  "dark_share": 0.001,
+  "saturation": 0.133,
+  "edge_density": 0.135,
+  "text_area": 0.546,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#B0B0A5"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 70,
+  "ocr_zh": 35,
+  "ocr_latin": 22,
+  "zh_share": 0.614,
+  "headline_h": 0.0634,
+  "median_h": 0.0234,
+  "type_ratio": 2.7,
+  "text_coverage": 0.023,
+  "ocr_text": "縫會吃い VO：雀集變色吹BB驾條 VO：支概籤變色，又可以吹BB.. SFX: Veeee.， VO：都諗到 VO：真係雀巢變色吹BB雪條，快啲買啦。",
+  "blocks": [
+   {
+    "t": "縫會吃い",
+    "h": 0.0633584406220653,
+    "x": 0.069057787039943,
+    "y": 0.7347272091633341,
+    "w": 0.1312150115966797
+   },
+   {
+    "t": "VO：都諗到",
+    "h": 0.024951621168642912,
+    "x": 0.3399033298054181,
+    "y": 0.03875909313239467,
+    "w": 0.07013803863525386
+   },
+   {
+    "t": "VO：支概籤變色，又可以吹BB..",
+    "h": 0.024324521397509513,
+    "x": 0.34011627725489424,
+    "y": 0.5509181967873793,
+    "w": 0.1656976776123047
+   },
+   {
+    "t": "VO：真係雀巢變色吹BB雪條，快啲買啦。",
+    "h": 0.022537562604340478,
+    "x": 0.6700581396353305,
+    "y": 0.0409015022031165,
+    "w": 0.21075581359863282
+   },
+   {
+    "t": "VO：雀集變色吹BB驾條",
+    "h": 0.02184466010143038,
+    "x": 0.00872093060165875,
+    "y": 0.5533980583122837,
+    "w": 0.12063953399658202
+   },
+   {
+    "t": "SFX: Veeee.，",
+    "h": 0.017529215358931483,
+    "x": 0.010174419444239418,
+    "y": 0.04340567585312671,
+    "w": 0.06540697479248048
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The storyboard effectively uses a whimsical character and exaggerated scenarios to promote a color-changing, bubble-blowing ice cream."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The sequential illustrations effectively convey the product's unique features in an engaging and memorable way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The storyboard effectively uses a sequence of illustrations to convey a narrative, making it easy to follow the product's features."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun + cityscape irony made product unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "雀巢變色吹BB雪條",
+   "why_it_won": "Visual pun + cityscape scale creates absurd, memorable product magic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun with cityscape, blending product and fantasy humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Colorful Fun with a Twist",
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual storytelling."
+  }
+ }
+}

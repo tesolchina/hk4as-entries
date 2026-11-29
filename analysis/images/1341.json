@@ -1,0 +1,141 @@
+{
+ "id": "1341",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Saatchi & Saatchi Guangzhou ",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Massage",
+ "md5": "b40fc8c671c24292438cf4fcfeacd81d",
+ "px": 2334,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/025.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:25:21",
+ "A": {
+  "px_w": 2334,
+  "px_h": 1338,
+  "aspect": 1.744,
+  "white_share": 0.246,
+  "dark_share": 0.04,
+  "saturation": 0.17,
+  "edge_density": 0.056,
+  "text_area": 0.194,
+  "h_seams": 5,
+  "v_seams": 0,
+  "dominant": "#A9AAB1"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 38,
+  "ocr_zh": 10,
+  "ocr_latin": 26,
+  "zh_share": 0.278,
+  "headline_h": 0.0509,
+  "median_h": 0.0333,
+  "type_ratio": 1.53,
+  "text_coverage": 0.014,
+  "ocr_text": "玉兰油多效啊护沐淄乳 SUPEB• Silkv smooth skin bv Olav.",
+  "blocks": [
+   {
+    "t": "玉兰油多效啊护沐淄乳",
+    "h": 0.05092808163219498,
+    "x": 0.7223837162964327,
+    "y": 0.08071748739188234,
+    "w": 0.22093024168039055
+   },
+   {
+    "t": "SUPEB• Silkv smooth skin bv Olav.",
+    "h": 0.015695067264574036,
+    "x": 0.6744186035061508,
+    "y": 0.002242152576893419,
+    "w": 0.15988372305875787
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequential panels humorously exaggerate the effort needed for smooth skin, contrasting it with the ease of Olay."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Silky smooth skin by Olay",
+   "why_it_won": "The ad uses a humorous, exaggerated sequence to demonstrate the product's benefit of silky smooth skin."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses exaggeration to show the product's effectiveness in making skin silky smooth, making it memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun: massage turns into acrobatics, highlighting product’s smoothness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "玉兰油多效呵护沐浴乳",
+   "why_it_won": "Visual absurdity makes product benefit unforgettable through surreal massage."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun shows product’s smoothness through absurd massage"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to convey product benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Silky smooth skin by Olay.",
+   "why_it_won": "Creative use of humor to convey product benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on beauty treatments."
+  }
+ }
+}

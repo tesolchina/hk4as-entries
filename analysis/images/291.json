@@ -1,0 +1,134 @@
+{
+ "id": "291",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Enterprise (AJWT Enterprise)",
+ "advertiser": "Hutchison Whampoa Ltd",
+ "title": "Competitiveness",
+ "md5": "5ee03498a8e72083c15169e8d0b3ee50",
+ "px": 996,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/103.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:09:50",
+ "A": {
+  "px_w": 996,
+  "px_h": 505,
+  "aspect": 1.972,
+  "white_share": 0.147,
+  "dark_share": 0.081,
+  "saturation": 0.601,
+  "edge_density": 0.025,
+  "text_area": 0.047,
+  "h_seams": 15,
+  "v_seams": 23,
+  "dominant": "#D74A5A"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 8,
+  "ocr_zh": 8,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0258,
+  "median_h": 0.0258,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "和就黃編有限公司",
+  "blocks": [
+   {
+    "t": "和就黃編有限公司",
+    "h": 0.025787964845315092,
+    "x": 0.8880813944636718,
+    "y": 0.4871060176189359,
+    "w": 0.08284883880615235
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold, traditional calligraphy on a vibrant red background creates a powerful and culturally resonant visual impact."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Bold, minimalist design with strong cultural resonance and clear brand identity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold, calligraphic text on a vibrant red background creates a striking and culturally rich visual impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typographic metaphor evokes cultural identity with striking minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Bold typographic statement with cultural depth and visual impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold calligraphy and red background create strong cultural impact."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Striking visual impact with cultural significance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "一條守護字 一條無本卷",
+   "why_it_won": "Strong visual impact with cultural significance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Bold use of color and form creates a striking visual impact."
+  }
+ }
+}

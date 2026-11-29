@@ -1,0 +1,141 @@
+{
+ "id": "604",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Duracell ",
+ "title": "Lantern",
+ "md5": "4b4f8872105ce70a3dddca41738594d3",
+ "px": 1062,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/024.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:31:56",
+ "A": {
+  "px_w": 1062,
+  "px_h": 1548,
+  "aspect": 0.686,
+  "white_share": 0.303,
+  "dark_share": 0.486,
+  "saturation": 0.149,
+  "edge_density": 0.034,
+  "text_area": 0.153,
+  "h_seams": 27,
+  "v_seams": 15,
+  "dominant": "#75706D"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 12,
+  "ocr_zh": 3,
+  "ocr_latin": 8,
+  "zh_share": 0.273,
+  "headline_h": 0.038,
+  "median_h": 0.0358,
+  "type_ratio": 1.06,
+  "text_coverage": 0.018,
+  "ocr_text": "金霸王 DURACELL®",
+  "blocks": [
+   {
+    "t": "DURACELL®",
+    "h": 0.03799999999999992,
+    "x": 0.4004237336113213,
+    "y": 0.5275000007215951,
+    "w": 0.3538135495199753
+   },
+   {
+    "t": "金霸王",
+    "h": 0.03352325630187991,
+    "x": 0.03601694970819053,
+    "y": 0.9344999997626775,
+    "w": 0.14618643935845824
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on the Mid-Autumn Festival moon and a Duracell battery, implying long-lasting power."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "今年中秋 冇人係我對手",
+   "why_it_won": "Cleverly links the battery's power to the moon, creating a strong visual pun for Mid-Autumn Festival."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun of a battery as a mooncake, linking product longevity to a cultural festival."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Battery as moon: clever visual pun for Mid-Autumn Festival."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "金霸王",
+   "why_it_won": "Battery as moon: clever visual pun for Mid-Autumn Festival."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Battery as moon: clever visual pun for Mid-Autumn Festival."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey battery longevity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Duracell: Power that lasts",
+   "why_it_won": "Clever visual pun on battery life."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of battery imagery to convey energy."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "3573",
+ "year": 2017,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Vitasoy International Holdings Ltd.",
+ "title": "One Stage For All",
+ "md5": "456ad659ba33da48232283ced6748ab3",
+ "px": 4928,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2017/F-82E-0194_2__Vita%20Lemon%20Tea_Image%20of%20Campaign_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:33:53",
+ "A": {
+  "px_w": 4928,
+  "px_h": 2466,
+  "aspect": 1.998,
+  "white_share": 0.047,
+  "dark_share": 0.001,
+  "saturation": 0.183,
+  "edge_density": 0.032,
+  "text_area": 0.109,
+  "h_seams": 13,
+  "v_seams": 17,
+  "dominant": "#DDD4BB"
+ },
+ "B": {
+  "ocr_blocks": 27,
+  "ocr_chars": 134,
+  "ocr_zh": 31,
+  "ocr_latin": 94,
+  "zh_share": 0.248,
+  "headline_h": 0.0743,
+  "median_h": 0.0356,
+  "type_ratio": 2.09,
+  "text_coverage": 0.051,
+  "ocr_text": "AVLT dd奶達业 即時間SHOW！ FART SVET FAR］ IMOHS 即時開 dd互僅业 SVET 下載UETFPP 印時質SHIOW！ FART SVT m=_ 下載 DETFPP 即時間SHOW！ IART AVET T載UFPP 卵時開 GHOWE IAR］ おVLT 不載VETFPI 即時蘭 FAR］",
+  "blocks": [
+   {
+    "t": "SVET",
+    "h": 0.0742583865571187,
+    "x": 0.4085216053825891,
+    "y": 0.34913828355216403,
+    "w": 0.06392779425969197
+   },
+   {
+    "t": "SVT",
+    "h": 0.07173400969642363,
+    "x": 0.5324767445004622,
+    "y": 0.34860835867412987,
+    "w": 0.06380232553633425
+   },
+   {
+    "t": "SVET",
+    "h": 0.0672248258108662,
+    "x": 0.2742379008795415,
+    "y": 0.35236486935292777,
+    "w": 0.06336423328944618
+   },
+   {
+    "t": "おVLT",
+    "h": 0.06376811274215655,
+    "x": 0.7892441857467297,
+    "y": 0.353623190404284,
+    "w": 0.0625
+   },
+   {
+    "t": "AVLT",
+    "h": 0.061097945637698214,
+    "x": 0.14825581326254303,
+    "y": 0.35629335950917573,
+    "w": 0.05813953611585829
+   },
+   {
+    "t": "T載UFPP",
+    "h": 0.05269797658778519,
+    "x": 0.663731189986854,
+    "y": 0.11235518926626997,
+    "w": 0.053095075819227455
+   },
+   {
+    "t": "AVET",
+    "h": 0.05252725470763131,
+    "x": 0.6627906969875389,
+    "y": 0.35926659989992427,
+    "w": 0.058139536115858315
+   },
+   {
+    "t": "dd奶達业",
+    "h": 0.04365053356461768,
+    "x": 0.149549669524756,
+    "y": 0.12165299418642406,
+    "w": 0.05700531081547813
+   },
+   {
+    "t": "dd互僅业",
+    "h": 0.04168149950010458,
+    "x": 0.27624135656655185,
+    "y": 0.11954311269022722,
+    "w": 0.05389691912938677
+   },
+   {
+    "t": "下載UETFPP",
+    "h": 0.039879404754185055,
+    "x": 0.41279069960253834,
+    "y": 0.12189343524812046,
+    "w": 0.052600561626373776
+   },
+   {
+    "t": "下載 DETFPP",
+    "h": 0.03980096716828807,
+    "x": 0.5348837252765828,
+    "y": 0.1194649685643433,
+    "w": 0.05373978236364929
+   },
+   {
+    "t": "即時間SHOW！",
+    "h": 0.03947044576714842,
+    "x": 0.5367285329752097,
+    "y": 0.10467949271198262,
+    "w": 0.05333184439038474
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Engaging packaging design with AR integration, promoting interaction and a modern brand image."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "下载VLT APP 即时开SHOW!",
+   "why_it_won": "Engaging packaging design with AR integration, promoting interaction and brand experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "repeat",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The vibrant illustrations of musical instruments create a playful and engaging visual, appealing to a youthful audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative product-as-instrument AR campaign drives app downloads."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "repeat",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "下載 VLT APP 即時開SHOW!",
+   "why_it_won": "Playful product design turns juice boxes into musical instruments, driving app engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "repeat",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative product packaging with musical instruments and AR integration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative packaging design that engages and entertains."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "VLT: Music in Every Sip!",
+   "why_it_won": "Creative packaging design that engages consumers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative packaging design that stands out."
+  }
+ }
+}

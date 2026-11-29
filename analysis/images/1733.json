@@ -1,0 +1,141 @@
+{
+ "id": "1733",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "McDonald's Restaurants (Hong Kong) Limited",
+ "title": "Haircut",
+ "md5": "a0f78389f220267a2e2675798a52d2d2",
+ "px": 565,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/084.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:53:33",
+ "A": {
+  "px_w": 565,
+  "px_h": 404,
+  "aspect": 1.399,
+  "white_share": 0.008,
+  "dark_share": 0.0,
+  "saturation": 0.233,
+  "edge_density": 0.012,
+  "text_area": 0.024,
+  "h_seams": 21,
+  "v_seams": 28,
+  "dominant": "#CEB2A0"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 13,
+  "ocr_zh": 0,
+  "ocr_latin": 13,
+  "zh_share": 0.0,
+  "headline_h": 0.0703,
+  "median_h": 0.0685,
+  "type_ratio": 1.03,
+  "text_coverage": 0.012,
+  "ocr_text": "need Hopey Meoh",
+  "blocks": [
+   {
+    "t": "need",
+    "h": 0.07028328422066221,
+    "x": 0.6619657556026259,
+    "y": 0.18864983218132703,
+    "w": 0.08731142425537108
+   },
+   {
+    "t": "Hopey Meoh",
+    "h": 0.06672958694137898,
+    "x": 0.8006490306950366,
+    "y": 0.24348986227692615,
+    "w": 0.09461512756347656
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous depiction of a bad haircut, implying a Happy Meal can cheer up the child."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "need a Happy Meal",
+   "why_it_won": "Cleverly uses a relatable childhood experience to suggest a solution."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the bowl cut and the McDonald's Happy Meal box creates a humorous and relatable scenario, effectively linking the product to a common childhood experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: haircut bowl mimics Happy Meal box."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "need a",
+   "why_it_won": "Visual pun: haircut bowl = Happy Meal. Irony + kid’s expression."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Kid’s bowl cut mimics Happy Meal box—clever, relatable, funny."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to promote a product."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Need a haircut?",
+   "why_it_won": "Clever use of humor to promote a product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on a common childhood experience."
+  }
+ }
+}

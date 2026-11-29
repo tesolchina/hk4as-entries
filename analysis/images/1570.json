@@ -1,0 +1,183 @@
+{
+ "id": "1570",
+ "year": 2006,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Cathay Pacific Airways",
+ "title": "\"My First Love\" / \"My Brother & Me\" & \"Kai Tak Boys\" Giant Mo",
+ "md5": "d3fafb85a6bca9ee0643a6c4b8270e7d",
+ "px": 367,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/048.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:43:24",
+ "A": {
+  "px_w": 367,
+  "px_h": 1589,
+  "aspect": 0.231,
+  "white_share": 0.127,
+  "dark_share": 0.0,
+  "saturation": 0.303,
+  "edge_density": 0.064,
+  "text_area": 0.201,
+  "h_seams": 9,
+  "v_seams": 0,
+  "dominant": "#A3A087"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 46,
+  "ocr_zh": 40,
+  "ocr_latin": 6,
+  "zh_share": 0.87,
+  "headline_h": 0.0983,
+  "median_h": 0.014,
+  "type_ratio": 7.03,
+  "text_coverage": 0.101,
+  "ocr_text": "童夢時律 疗華真 心節模月 藝岡國泰别空六十国年 奉賀國本堂六十関年 E世無甲者 Bayar 容業藝春頓地",
+  "blocks": [
+   {
+    "t": "童夢時律",
+    "h": 0.09828431701660156,
+    "x": -0.008575939079470907,
+    "y": 0.8678921538278733,
+    "w": 0.7261855220381832
+   },
+   {
+    "t": "藝岡國泰别空六十国年",
+    "h": 0.016023255825042715,
+    "x": 0.044025158787730445,
+    "y": 0.6394999998766782,
+    "w": 0.52830188305347
+   },
+   {
+    "t": "容業藝春頓地",
+    "h": 0.014867588043212865,
+    "x": 0.049496647881760135,
+    "y": 0.20433263470800478,
+    "w": 0.3161945425586783
+   },
+   {
+    "t": "心節模月",
+    "h": 0.014464783191680985,
+    "x": 0.12483025851023134,
+    "y": 0.8130356579285601,
+    "w": 0.22817752061984242
+   },
+   {
+    "t": "疗華真",
+    "h": 0.013499999999999956,
+    "x": 0.1320754721724296,
+    "y": 0.8370000000204397,
+    "w": 0.2201257846056125
+   },
+   {
+    "t": "E世無甲者",
+    "h": 0.013197674274444626,
+    "x": 0.654088050848836,
+    "y": 0.2718023257054233,
+    "w": 0.2201257846056125
+   },
+   {
+    "t": "奉賀國本堂六十関年",
+    "h": 0.011720930099487381,
+    "x": 0.22641508998255364,
+    "y": 0.3037790698635151,
+    "w": 0.5220125867174817
+   },
+   {
+    "t": "Bayar",
+    "h": 0.011627906799316357,
+    "x": 0.2578616341057413,
+    "y": 0.2514534884995667,
+    "w": 0.11320754872772082
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustrations effectively convey a sense of nostalgia and community, celebrating Cathay Pacific's 60th anniversary."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "MY FIRST LOVE",
+   "why_it_won": "Evokes nostalgia and a sense of shared history through classic movie poster aesthetics."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The illustrations are detailed and realistic, effectively conveying the movie's themes and characters. The composition is well-balanced."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Nostalgic storytelling with emotional depth and cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "童夢情緣",
+   "why_it_won": "Nostalgic visuals + emotional storytelling resonate deeply with local identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Nostalgic youth imagery evokes cultural memory and emotional resonance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "nostalgic",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of Hong Kong's cinematic history."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "nostalgic",
+   "clarity_1_5": 3,
+   "headline_on_board": "My First Love",
+   "why_it_won": "Captures the essence of childhood memories."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Celebrates cultural heritage through nostalgic imagery."
+  }
+ }
+}

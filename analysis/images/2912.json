@@ -1,0 +1,211 @@
+{
+ "id": "2912",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Evergreen Travel Co Ltd",
+ "title": "Letter",
+ "md5": "545b6ef049ded34187e367912c5f55ae",
+ "px": 2920,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/A-5-0936_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:46:15",
+ "A": {
+  "px_w": 2920,
+  "px_h": 2336,
+  "aspect": 1.25,
+  "white_share": 0.689,
+  "dark_share": 0.004,
+  "saturation": 0.014,
+  "edge_density": 0.033,
+  "text_area": 0.114,
+  "h_seams": 23,
+  "v_seams": 14,
+  "dominant": "#EAEBEC"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 300,
+  "ocr_zh": 13,
+  "ocr_latin": 254,
+  "zh_share": 0.049,
+  "headline_h": 0.0491,
+  "median_h": 0.0219,
+  "type_ratio": 2.24,
+  "text_coverage": 0.06,
+  "ocr_text": "Evergreen Travel Co Ltd Air Mail （Print） \"Letter\" M EUKICE 228 rue de Rivai 7500） FRANGE 機票價格 低如郵寄 爨产諧费菇 EvergreenTrave/ licence number: 352361 Headline So cheap it's like posting yourself. Call 2317 6660 for discount tickets. Brief statement of Strategy / Objective To promote discounted plane tickets available on various routes from Evergreen Travel.",
+  "blocks": [
+   {
+    "t": "M EUKICE 228",
+    "h": 0.04913397357888416,
+    "x": 0.4029507121409075,
+    "y": 0.4584572575472462,
+    "w": 0.10220229266441028
+   },
+   {
+    "t": "rue de Rivai 7500）",
+    "h": 0.0484987823930505,
+    "x": 0.4018813016250413,
+    "y": 0.43603551138765806,
+    "w": 0.10236947046567313
+   },
+   {
+    "t": "FRANGE",
+    "h": 0.03022509731658518,
+    "x": 0.4127619149162554,
+    "y": 0.42326232380733597,
+    "w": 0.053994933873006745
+   },
+   {
+    "t": "Evergreen Travel Co Ltd Air Mail （Print） \"Letter\"",
+    "h": 0.027873535678811234,
+    "x": 0.16850048009686228,
+    "y": 0.9038608050924044,
+    "w": 0.38834951740421664
+   },
+   {
+    "t": "To promote discounted plane tickets available",
+    "h": 0.021948730292385643,
+    "x": 0.47819767798427015,
+    "y": 0.1343012700386872,
+    "w": 0.350290690382866
+   },
+   {
+    "t": "So cheap it's like posting yourself.",
+    "h": 0.021948730292385532,
+    "x": 0.16860465036014446,
+    "y": 0.13430127003974002,
+    "w": 0.2674418619234268
+   },
+   {
+    "t": "Call 2317 6660 for discount tickets.",
+    "h": 0.02194238035646201,
+    "x": 0.1685263771034775,
+    "y": 0.10517576012072627,
+    "w": 0.2676071376016695
+   },
+   {
+    "t": "on various routes from Evergreen Travel.",
+    "h": 0.021877253708774025,
+    "x": 0.47819767191638174,
+    "y": 0.10526315751819604,
+    "w": 0.30813953974475594
+   },
+   {
+    "t": "機票價格 低如郵寄 爨产諧费菇",
+    "h": 0.021778585159615282,
+    "x": 0.5377906962213549,
+    "y": 0.3756805803952028,
+    "w": 0.15697674685961582
+   },
+   {
+    "t": "Brief statement of Strategy / Objective",
+    "h": 0.019963702110395,
+    "x": 0.4796511620453925,
+    "y": 0.16333938307567564,
+    "w": 0.2674418619234268
+   },
+   {
+    "t": "Headline",
+    "h": 0.017628641977702086,
+    "x": 0.16850026636749277,
+    "y": 0.1663217953151529,
+    "w": 0.06270876845268353
+   },
+   {
+    "t": "EvergreenTrave/",
+    "h": 0.014665117002513273,
+    "x": 0.7514534881171299,
+    "y": 0.24486301366919172,
+    "w": 0.06686046548085667
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun of a person as a letter, effectively conveying cheap travel."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "So cheap it's like posting yourself.",
+   "why_it_won": "Clever visual pun effectively communicates the low cost of air travel, making it memorable and engaging."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The visual pun of a person as a letter effectively conveys the message of cheap air travel, making it memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Human body as envelope visually puns cheap airfare, memorable and clever."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "機票價格 低如郵寄",
+   "why_it_won": "Visual pun turns body into mail; price message sticks."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual pun: human as air mail, emphasizing low cost."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of visual pun to convey affordability."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "So cheap it's like posting yourself.",
+   "why_it_won": "Clever visual pun effectively communicates affordability."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of travel as a playful concept."
+  }
+ }
+}

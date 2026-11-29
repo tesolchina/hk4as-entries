@@ -1,0 +1,211 @@
+{
+ "id": "86",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Lane Crawford Limited ",
+ "title": "Sale 90",
+ "md5": "a3be822af54d31f46286a6911dc238a2",
+ "px": 468,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/068f.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:58:07",
+ "A": {
+  "px_w": 468,
+  "px_h": 1464,
+  "aspect": 0.32,
+  "white_share": 0.86,
+  "dark_share": 0.088,
+  "saturation": 0.056,
+  "edge_density": 0.064,
+  "text_area": 0.194,
+  "h_seams": 37,
+  "v_seams": 11,
+  "dominant": "#E1E0E0"
+ },
+ "B": {
+  "ocr_blocks": 29,
+  "ocr_chars": 319,
+  "ocr_zh": 0,
+  "ocr_latin": 315,
+  "zh_share": 0.0,
+  "headline_h": 0.0213,
+  "median_h": 0.0187,
+  "type_ratio": 1.14,
+  "text_coverage": 0.184,
+  "ocr_text": "BRONZE Adoertiser LANE CRAWFORD LIMITED Product/ Sereice DEPARTMENT STORES Entry Title SALE 90 Agency LEO BURNETT LTD. Creative Director DAVID WONG Writer MARYBETH CROWE Art Director MARYBETH CROWE Client Sereice ELAINE IP Agency Producer ALICE WAN Production House KEVIN ORPIN ASSOCIATES Director KEVIN ORPIN Cameraman KEVIN ORPIN Editor GARNET CHU Music MAHMOOD RUMJAHN",
+  "blocks": [
+   {
+    "t": "LEO BURNETT LTD.",
+    "h": 0.021333333969116186,
+    "x": 0.28333332520011556,
+    "y": 0.5253333330269114,
+    "w": 0.4708333492279053
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.02115633964538577,
+    "x": 0.39941836842224454,
+    "y": 0.5906309356689563,
+    "w": 0.23465106487274168
+   },
+   {
+    "t": "DAVID WONG",
+    "h": 0.02056138801574703,
+    "x": 0.34151215954163694,
+    "y": 0.47971930601984825,
+    "w": 0.35030901432037354
+   },
+   {
+    "t": "Agency",
+    "h": 0.020219915390014664,
+    "x": 0.4332050890273522,
+    "y": 0.5438900424287536,
+    "w": 0.1669231534004212
+   },
+   {
+    "t": "Client Sereice",
+    "h": 0.019343793869018522,
+    "x": 0.37400046740811366,
+    "y": 0.3574741196663097,
+    "w": 0.2936291456222534
+   },
+   {
+    "t": "Product/ Sereice",
+    "h": 0.019294860839843775,
+    "x": 0.3539933598642694,
+    "y": 0.6396859029326177,
+    "w": 0.3253466129302979
+   },
+   {
+    "t": "Art Director",
+    "h": 0.01906668663024902,
+    "x": 0.39090352443288107,
+    "y": 0.4052284838442006,
+    "w": 0.25987660884857183
+   },
+   {
+    "t": "MARYBETH CROWE",
+    "h": 0.019000000000000017,
+    "x": 0.283333333173516,
+    "y": 0.3865000000127854,
+    "w": 0.47500000000000003
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.019000000000000017,
+    "x": 0.3416666703670856,
+    "y": 0.31050000001530065,
+    "w": 0.3583333253860474
+   },
+   {
+    "t": "DEPARTMENT STORES",
+    "h": 0.01866666603088385,
+    "x": 0.24999999795833333,
+    "y": 0.6213333338378915,
+    "w": 0.5375000000000001
+   },
+   {
+    "t": "MAHMOOD RUMJAHN",
+    "h": 0.01866666603088385,
+    "x": 0.24999999988970584,
+    "y": 0.057333333662205166,
+    "w": 0.5375000000000001
+   },
+   {
+    "t": "LANE CRAWFORD LIMITED",
+    "h": 0.01866666603088374,
+    "x": 0.19166666639492763,
+    "y": 0.6680000003584711,
+    "w": 0.6499999999999999
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The bronze medal is a literal representation of the award received, clearly communicating the achievement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "BRONZE",
+   "why_it_won": "The bronze coin visually represents the award, clearly communicating the achievement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an entry board, not an advertisement. It won a Bronze award."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist bronze award design with clean typography"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object focus, strong brand symbol, clean typographic hierarchy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist bronze medal design with clean typography wins."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective visual representation of the sale event."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "SALE 90",
+   "why_it_won": "Strong visual impact and effective branding."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective branding for department store sale."
+  }
+ }
+}

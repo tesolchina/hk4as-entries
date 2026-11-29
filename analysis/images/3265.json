@@ -1,0 +1,141 @@
+{
+ "id": "3265",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "International Fund For Animal Welfare",
+ "title": "Rhino Horn",
+ "md5": "0dc90bc1c9060fe5fd15a7a7517e3dc3",
+ "px": 632,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/010.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:52:44",
+ "A": {
+  "px_w": 632,
+  "px_h": 495,
+  "aspect": 1.277,
+  "white_share": 0.695,
+  "dark_share": 0.003,
+  "saturation": 0.068,
+  "edge_density": 0.078,
+  "text_area": 0.303,
+  "h_seams": 11,
+  "v_seams": 0,
+  "dominant": "#F0EBE3"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 79,
+  "ocr_zh": 0,
+  "ocr_latin": 75,
+  "zh_share": 0.0,
+  "headline_h": 0.0315,
+  "median_h": 0.0269,
+  "type_ratio": 1.17,
+  "text_coverage": 0.029,
+  "ocr_text": "Two natural cures for high fever. Unfortunately, one expires the minute you prescribe to it. ②",
+  "blocks": [
+   {
+    "t": "Two natural cures for high fever. Unfortunately, one expires the minute you prescribe to it.",
+    "h": 0.03149537443353456,
+    "x": 0.04646649241469328,
+    "y": 0.912160087903384,
+    "w": 0.9099711914062499
+   },
+   {
+    "t": "②",
+    "h": 0.022263450184087707,
+    "x": 0.6409883717098502,
+    "y": 0.4879406312468554,
+    "w": 0.02180232620239253
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual contrast and ironic headline effectively convey the urgent message about endangered species in traditional medicine."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Two natural cures for high fever. Unfortunately, one expires the minute you prescribe to it.",
+   "why_it_won": "Cleverly uses visual contrast and wordplay to highlight the urgency of rhino conservation."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses contrast to highlight the ethical dilemma of using endangered animal parts for medicine, promoting herbal alternatives."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun exposes rhino horn myth with stark irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Two natural cures for high fever. Unfortunately, one expires the minute you prescribe to it.",
+   "why_it_won": "Sharp visual pun exposes rhino horn myth with dry wit and elegant minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun highlights absurdity of rhino horn as fake cure."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey a serious message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Two natural cures for high fever.",
+   "why_it_won": "Clever use of irony to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of humor to convey a message."
+  }
+ }
+}

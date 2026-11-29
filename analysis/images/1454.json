@@ -1,0 +1,163 @@
+{
+ "id": "1454",
+ "year": 2004,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "I.T",
+ "title": "Unisex Apparel - Girl",
+ "md5": "6f518b3d33de1c632713b3a54e257014",
+ "px": 1452,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/035.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:34:11",
+ "A": {
+  "px_w": 1452,
+  "px_h": 1932,
+  "aspect": 0.752,
+  "white_share": 0.206,
+  "dark_share": 0.286,
+  "saturation": 0.451,
+  "edge_density": 0.047,
+  "text_area": 0.13,
+  "h_seams": 12,
+  "v_seams": 7,
+  "dominant": "#705649"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 218,
+  "ocr_zh": 0,
+  "ocr_latin": 205,
+  "zh_share": 0.0,
+  "headline_h": 0.0588,
+  "median_h": 0.0102,
+  "type_ratio": 5.79,
+  "text_coverage": 0.026,
+  "ocr_text": "5cm unisex apparer Hong korg Chins pelerson streel / lestivol wclk / granville rocd /whempoe garden/toi po mega mall / yuen Iong slcra / ten min fowr piaza / langham place shongror hustsg iseten /snargtai lashion I00 / bering orenta bigz / Fergzhol lane crowfors",
+  "blocks": [
+   {
+    "t": "5cm",
+    "h": 0.058830465316772385,
+    "x": 0.16641567796712653,
+    "y": 0.5177468859296723,
+    "w": 0.160048190583574
+   },
+   {
+    "t": "unisex apparer",
+    "h": 0.017522460937500095,
+    "x": 0.17147829228661116,
+    "y": 0.5093662679738372,
+    "w": 0.15306893815385536
+   },
+   {
+    "t": "pelerson streel / lestivol wclk / granville rocd /whempoe garden/toi po mega mall / yuen Iong slcra / ten min fowr piaza / langham place",
+    "h": 0.011013103008270297,
+    "x": 0.1601991791760112,
+    "y": 0.03179965635190907,
+    "w": 0.7761221540735123
+   },
+   {
+    "t": "Hong korg",
+    "h": 0.009322759151458748,
+    "x": 0.06363376577911016,
+    "y": 0.033129318355677895,
+    "w": 0.06192165739992832
+   },
+   {
+    "t": "shongror hustsg iseten /snargtai lashion I00 / bering orenta bigz / Fergzhol lane crowfors",
+    "h": 0.008744185924529968,
+    "x": 0.15830116619270226,
+    "y": 0.02325581402169452,
+    "w": 0.5231660071839678
+   },
+   {
+    "t": "Chins",
+    "h": 0.007914900779724121,
+    "x": 0.06521849794027348,
+    "y": 0.024890018025827576,
+    "w": 0.033610242478390964
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 171 (char 170)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "5cm unisex apparel",
+   "why_it_won": "The ad uses nudity to create a striking image, contrasting with the 'unisex apparel' claim."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "The stark contrast of a nude model for \"unisex apparel\" creates a memorable and ironic visual statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold nudity contrasts ornate wallpaper, symbolizing unisex freedom."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "5cm unisex apparel",
+   "why_it_won": "Bold nudity + minimal text creates unforgettable brand statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold minimalism contrasts patterned backdrop with nude form, evoking quiet confidence."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Unique portrayal of fashion and body positivity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "5cm unisex apparel",
+   "why_it_won": "Strong visual impact and unique presentation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique blend of fashion and art."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "3502",
+ "year": 1985,
+ "group": "Special categories",
+ "medal": "Grand Kam Fan / Kam Fan",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "HongKong Land",
+ "title": "Exchange Square",
+ "md5": "0412c0b5a78255578af49446e663257f",
+ "px": 1242,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1985/3502.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:32:31",
+ "A": {
+  "px_w": 1242,
+  "px_h": 1160,
+  "aspect": 1.071,
+  "white_share": 0.553,
+  "dark_share": 0.084,
+  "saturation": 0.106,
+  "edge_density": 0.069,
+  "text_area": 0.226,
+  "h_seams": 3,
+  "v_seams": 9,
+  "dominant": "#BAB7B8"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcases the building's grandeur and modern design through various perspectives, including its human element."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Exchange Square",
+   "why_it_won": "Comprehensive visual presentation of a prestigious building, showcasing its scale, design, and human element."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Comprehensive visual storytelling of a building's concept, design, and human interaction, creating a strong aspirational message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elevates architecture with human scale and grand visuals"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Exchange Square: The great office building of the world",
+   "why_it_won": "Elevated real estate with cinematic scale and global ambition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcases architectural grandeur and human scale with cinematic flair."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of urban life and architecture."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Exchange Square",
+   "why_it_won": "Effective representation of a prominent building."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Showcases the architectural beauty of Exchange Square."
+  }
+ }
+}

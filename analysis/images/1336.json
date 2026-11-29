@@ -1,0 +1,141 @@
+{
+ "id": "1336",
+ "year": 2003,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nike ",
+ "title": "Titled Magazine",
+ "md5": "2cd58dd7f8eab6c61f638da54e19fc09",
+ "px": 2400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/019.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:24:49",
+ "A": {
+  "px_w": 2400,
+  "px_h": 1590,
+  "aspect": 1.509,
+  "white_share": 0.205,
+  "dark_share": 0.316,
+  "saturation": 0.196,
+  "edge_density": 0.076,
+  "text_area": 0.346,
+  "h_seams": 1,
+  "v_seams": 1,
+  "dominant": "#817F79"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 11,
+  "ocr_zh": 3,
+  "ocr_latin": 5,
+  "zh_share": 0.375,
+  "headline_h": 0.0156,
+  "median_h": 0.0144,
+  "type_ratio": 1.08,
+  "text_coverage": 0.001,
+  "ocr_text": "TUT000S L滿晶料",
+  "blocks": [
+   {
+    "t": "L滿晶料",
+    "h": 0.015615488448233017,
+    "x": 0.7393165771094543,
+    "y": 0.49945384344257815,
+    "w": 0.030031220118204804
+   },
+   {
+    "t": "TUT000S",
+    "h": 0.013207547169811318,
+    "x": 0.10465116275995082,
+    "y": 0.8289308176037984,
+    "w": 0.0625
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of a fold-out page to create a dynamic, interactive visual of a basketball player, enhancing engagement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "OH MY GOODS",
+   "why_it_won": "Innovative use of print media to create an interactive and surprising visual experience for the reader."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The folded page creates a dynamic, interactive element, revealing a new perspective of the subject and adding depth to the image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Dynamic layout breaks page, merges action with product seamlessly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "OH MY GOODS",
+   "why_it_won": "Innovative die-cut reveals athlete in motion, merging product and action seamlessly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative page fold reveals hidden athlete, blending motion and stillness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic portrayal of athleticism and style."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Elevate Your Game with Nike",
+   "why_it_won": "Strong visual impact and effective brand messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Dynamic composition showcasing athleticism and style."
+  }
+ }
+}

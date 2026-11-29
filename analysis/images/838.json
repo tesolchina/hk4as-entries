@@ -1,0 +1,211 @@
+{
+ "id": "838",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Fat Free Advertising ",
+ "advertiser": "Fat Free Advertising ",
+ "title": "Fat Man",
+ "md5": "5ebb7c10b76fb177add71dd90721a817",
+ "px": 1698,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/037.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:45:27",
+ "A": {
+  "px_w": 1698,
+  "px_h": 1173,
+  "aspect": 1.448,
+  "white_share": 0.429,
+  "dark_share": 0.147,
+  "saturation": 0.226,
+  "edge_density": 0.106,
+  "text_area": 0.357,
+  "h_seams": 1,
+  "v_seams": 3,
+  "dominant": "#9AA8B5"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 355,
+  "ocr_zh": 0,
+  "ocr_latin": 332,
+  "zh_share": 0.0,
+  "headline_h": 0.271,
+  "median_h": 0.0291,
+  "type_ratio": 9.31,
+  "text_coverage": 0.109,
+  "ocr_text": "HE EATS MONEY. He talks fast hut Works Slow. His Idieas are predictable at best and he has hody odor. Me's the personification of a big advertising agency dealing with a smal advertising budget. At Fat Free, We helieve any sized ad budget can get results if you dare to be different. For advertising thars bold, off the wall， daring orjust plain fun, call us. First we'Wl listen,then We'll talk. 2540 5529 FAT FREE ADVERTISING LTD",
+  "blocks": [
+   {
+    "t": "ADVERTISING LTD",
+    "h": 0.27100839352642236,
+    "x": 0.9331395273066478,
+    "y": 0.04201681314575234,
+    "w": 0.017441875457763767
+   },
+   {
+    "t": "FAT FREE",
+    "h": 0.26050420780430306,
+    "x": 0.8968023181313646,
+    "y": 0.05042016645265712,
+    "w": 0.03197675895690921
+   },
+   {
+    "t": "HE EATS",
+    "h": 0.07644571892259433,
+    "x": 0.6037245532190725,
+    "y": 0.8111747323861549,
+    "w": 0.15921755981445318
+   },
+   {
+    "t": "MONEY.",
+    "h": 0.07224871004714628,
+    "x": 0.6070509984615537,
+    "y": 0.7307237982814117,
+    "w": 0.14648173522949215
+   },
+   {
+    "t": "daring orjust plain fun, call us. First",
+    "h": 0.044686796351210534,
+    "x": 0.6078546856575011,
+    "y": 0.23779959426538722,
+    "w": 0.2424740295410156
+   },
+   {
+    "t": "At Fat Free, We helieve any sized ad",
+    "h": 0.03634509129393115,
+    "x": 0.6041666690014648,
+    "y": 0.4216867464061774,
+    "w": 0.23333332824707032
+   },
+   {
+    "t": "For advertising thars bold, off the wall，",
+    "h": 0.0362056050390307,
+    "x": 0.6083333305198116,
+    "y": 0.2771084331581498,
+    "w": 0.2541666717529296
+   },
+   {
+    "t": "2540 5529",
+    "h": 0.030335339381967308,
+    "x": 0.6060408020192228,
+    "y": 0.1634037589934101,
+    "w": 0.1004183959960937
+   },
+   {
+    "t": "advertising agency dealing with a smal",
+    "h": 0.027869248010660375,
+    "x": 0.60601415690465,
+    "y": 0.5315887123103453,
+    "w": 0.264698486328125
+   },
+   {
+    "t": "we'Wl listen,then We'll talk.",
+    "h": 0.027310924833659267,
+    "x": 0.6061046500332363,
+    "y": 0.20378151238621656,
+    "w": 0.17296511840820317
+   },
+   {
+    "t": "budget can get results if you dare to be",
+    "h": 0.027144806084860584,
+    "x": 0.6060028690784526,
+    "y": 0.3869694244808246,
+    "w": 0.2560109558105469
+   },
+   {
+    "t": "are predictable at best and he has hody",
+    "h": 0.0253858469674626,
+    "x": 0.6060222957655215,
+    "y": 0.6068313043295077,
+    "w": 0.26033172607421873
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly personifies a bad ad agency as an overweight, slow swimmer, contrasting with the agency's name, \"Fat Free.\""
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "HE EATS MONEY.",
+   "why_it_won": "Cleverly uses visual contrast and irony to highlight the agency's unique selling proposition."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a striking visual and ironic text to personify a bad ad agency, effectively promoting their alternative approach."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold personification mocks big agencies with humor and visual punch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "HE EATS MONEY.",
+   "why_it_won": "Bold visual metaphor critiques big agencies with dark humor and clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold personification mocks big agencies, champions small-budget creativity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual pun on advertising budgets."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "HE EATS MONEY.",
+   "why_it_won": "Strong visual pun on advertising budgets."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on advertising budgets."
+  }
+ }
+}

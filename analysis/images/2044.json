@@ -1,0 +1,198 @@
+{
+ "id": "2044",
+ "year": 2009,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "Mindshare HK Ltd. / She.com",
+ "advertiser": "Unilever Hong Kong Limited",
+ "title": "Dove - ''Fulfills your Dream Hair''",
+ "md5": "0bc20c644d3dbd813d7cf5de35911e1b",
+ "px": 1458,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/164.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:06:38",
+ "A": {
+  "px_w": 1458,
+  "px_h": 2190,
+  "aspect": 0.666,
+  "white_share": 0.525,
+  "dark_share": 0.127,
+  "saturation": 0.16,
+  "edge_density": 0.082,
+  "text_area": 0.352,
+  "h_seams": 7,
+  "v_seams": 3,
+  "dominant": "#BAB8B2"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 212,
+  "ocr_zh": 9,
+  "ocr_latin": 194,
+  "zh_share": 0.044,
+  "headline_h": 0.0234,
+  "median_h": 0.0119,
+  "type_ratio": 1.97,
+  "text_coverage": 0.034,
+  "ocr_text": "and we help them to TRY IT ON ！！！ ILEMN 2 醬擇髮機） Due 就選你參师 and we help them to TRY IT ON I！！ AND saved onto their Mobile also playing this simulation anytime. anywhere with their iPhone apart from building the site in Dove campaign color tone & applying Dove logo",
+  "blocks": [
+   {
+    "t": "and we help them to TRY IT ON ！！！",
+    "h": 0.023359350091246123,
+    "x": 0.251091708348769,
+    "y": 0.9273255812993627,
+    "w": 0.5218340503499015
+   },
+   {
+    "t": "就選你參师",
+    "h": 0.014611871710650925,
+    "x": 0.707423580082741,
+    "y": 0.5726027400223377,
+    "w": 0.13318777411399396
+   },
+   {
+    "t": "anywhere with their iPhone",
+    "h": 0.013754114821621255,
+    "x": 0.16793201098819602,
+    "y": 0.22360615254175986,
+    "w": 0.19469909249346282
+   },
+   {
+    "t": "and we help them to TRY IT ON I！！",
+    "h": 0.013280503172852676,
+    "x": 0.1397379995667724,
+    "y": 0.47945205480613073,
+    "w": 0.25545850212191357
+   },
+   {
+    "t": "Due",
+    "h": 0.01324200913242013,
+    "x": 0.8406113529405339,
+    "y": 0.8589041095674848,
+    "w": 0.06331877845795553
+   },
+   {
+    "t": "apart from building the site in Dove campaign",
+    "h": 0.01187214611872145,
+    "x": 0.5764192172058918,
+    "y": 0.23242009143223286,
+    "w": 0.3187772858126501
+   },
+   {
+    "t": "also playing this simulation anytime.",
+    "h": 0.011643835616438336,
+    "x": 0.1441048066501612,
+    "y": 0.23835616419252814,
+    "w": 0.2620087297855581
+   },
+   {
+    "t": "AND saved onto their Mobile",
+    "h": 0.011627907078015753,
+    "x": 0.6266375591796787,
+    "y": 0.48255813949049964,
+    "w": 0.21397378971220204
+   },
+   {
+    "t": "color tone & applying Dove logo",
+    "h": 0.011627907078015753,
+    "x": 0.6200873315359312,
+    "y": 0.21947674414994556,
+    "w": 0.22707424503949114
+   },
+   {
+    "t": "2 醬擇髮機）",
+    "h": 0.008811138100820015,
+    "x": 0.21395761704239874,
+    "y": 0.8793153611994095,
+    "w": 0.05461751678843557
+   },
+   {
+    "t": "ILEMN",
+    "h": 0.008767388835889567,
+    "x": 0.10043668200470941,
+    "y": 0.8793604652207112,
+    "w": 0.050218338829009126
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "This campaign effectively uses technology to allow consumers to virtually try on hairstyles, enhancing engagement and product relevance."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "and we help them to TRY IT ON !!!",
+   "why_it_won": "It effectively demonstrates a practical, interactive digital tool for beauty product engagement, showcasing innovation and utility."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "This entry showcases a digital campaign for Dove, highlighting interactive features like virtual try-on and mobile integration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Interactive hair try-on tech drove engagement and brand loyalty."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "and we help them to TRY IT ON !!!",
+   "why_it_won": "Seamless digital try-on experience drives engagement and brand integration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Interactive hair try-on tool boosts engagement and brand integration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "and we help them to TRY IT ON !!!",
+   "why_it_won": "Innovative use of technology for customer engagement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of technology for customer engagement."
+  }
+ }
+}

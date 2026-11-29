@@ -1,0 +1,169 @@
+{
+ "id": "4036",
+ "year": 2023,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Cheil HK",
+ "advertiser": "Penguin Random House ",
+ "title": "Hamlet",
+ "md5": "aae7ff02910d14b545cbb5e35a4d96c7",
+ "px": 1075,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/A-3-0038_1__bPenguin%20Classics%20Timeless%20Stories%20-%20Hamlet%205MB.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:50:18",
+ "A": {
+  "px_w": 1075,
+  "px_h": 1520,
+  "aspect": 0.707,
+  "white_share": 0.688,
+  "dark_share": 0.054,
+  "saturation": 0.107,
+  "edge_density": 0.06,
+  "text_area": 0.203,
+  "h_seams": 18,
+  "v_seams": 9,
+  "dominant": "#C2B6B4"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 37,
+  "ocr_zh": 0,
+  "ocr_latin": 37,
+  "zh_share": 0.0,
+  "headline_h": 0.0472,
+  "median_h": 0.019,
+  "type_ratio": 2.48,
+  "text_coverage": 0.017,
+  "ocr_text": "Ce Great Rtories Stand tfe PENGUIN CLASSICS",
+  "blocks": [
+   {
+    "t": "Stand tfe",
+    "h": 0.04719946098327632,
+    "x": 0.40832349213078883,
+    "y": 0.16748633776328614,
+    "w": 0.16020933202503423
+   },
+   {
+    "t": "Great",
+    "h": 0.04166666603088387,
+    "x": 0.44705882328748175,
+    "y": 0.22499999971143936,
+    "w": 0.09411764617013457
+   },
+   {
+    "t": "Rtories",
+    "h": 0.026385902404785222,
+    "x": 0.47633345163778296,
+    "y": 0.21209774666049663,
+    "w": 0.11098812594272123
+   },
+   {
+    "t": "CLASSICS",
+    "h": 0.011651163101196294,
+    "x": 0.45174538434422173,
+    "y": 0.03049999979458584,
+    "w": 0.09240245684201509
+   },
+   {
+    "t": "Ce",
+    "h": 0.010244185924529914,
+    "x": 0.710472279166993,
+    "y": 0.6482558140819852,
+    "w": 0.022587268996609677
+   },
+   {
+    "t": "PENGUIN",
+    "h": 0.009000000000000008,
+    "x": 0.45174537976858764,
+    "y": 0.044999999810304,
+    "w": 0.0903490759864386
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually striking representation of timeless stories appealing to diverse audiences, effectively conveying the brand message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Great Stories Stand the Test of Time.",
+   "why_it_won": "Cleverly visualizes the timeless appeal of classic literature across different eras and demographics."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly illustrates timelessness of classic literature by showing diverse characters from different eras engrossed in a book."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Timeless stories unite eras; bold visual metaphor wins hearts."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Great Stories Stand the Test of Time.",
+   "why_it_won": "Timeless classics embraced by modern culture, visually unified."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Timeless stories unite eras; bold visual metaphor captivates."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of timeless literature."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Great Stories Stand the Test of Time.",
+   "why_it_won": "Creative representation of timeless literature."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of timeless literature."
+  }
+ }
+}

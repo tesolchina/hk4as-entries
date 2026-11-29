@@ -1,0 +1,211 @@
+{
+ "id": "3028",
+ "year": 2010,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "JWT Hong Kong",
+ "advertiser": "HKUSPACE",
+ "title": "Safety Cushion",
+ "md5": "a16ee03c25ad9ce38c9b3871e813b5d7",
+ "px": 1654,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/B-14-0294_1__B14%20HKU%20Space.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:10:47",
+ "A": {
+  "px_w": 1654,
+  "px_h": 1169,
+  "aspect": 1.415,
+  "white_share": 0.007,
+  "dark_share": 0.528,
+  "saturation": 0.77,
+  "edge_density": 0.105,
+  "text_area": 0.336,
+  "h_seams": 5,
+  "v_seams": 1,
+  "dominant": "#25546A"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 454,
+  "ocr_zh": 20,
+  "ocr_latin": 418,
+  "zh_share": 0.046,
+  "headline_h": 0.0618,
+  "median_h": 0.0248,
+  "type_ratio": 2.5,
+  "text_coverage": 0.137,
+  "ocr_text": "升學安全氟塑 為你打開 H/L 升學安全氣墊 為你打開 The safety cushion for education is here for you Brief To cheer up Hong Kong F.5 students and remind them HKUSpace Community College is their best choice. Creative Solution We want our target audience of Hong Kong F.5 students to know that, no matter how they perform in the H.K.C.E.E. exams, the HKUSpace Community College is their safety net. We portrayed our message across a bus top for it to be seen across town by students on summer holiday. Result Admission response rate doubled compared with the previous year.",
+  "blocks": [
+   {
+    "t": "升學安全氣墊 為你打開",
+    "h": 0.06175992984582879,
+    "x": 0.04069766873053365,
+    "y": 0.48444130179767064,
+    "w": 0.38081396484375
+   },
+   {
+    "t": "升學安全氟塑",
+    "h": 0.043256202546676836,
+    "x": 0.2732558131289048,
+    "y": 0.7268993844449004,
+    "w": 0.15697674560546876
+   },
+   {
+    "t": "為你打開",
+    "h": 0.043040498142701056,
+    "x": 0.587019678154423,
+    "y": 0.7279664040962107,
+    "w": 0.10503041076660158
+   },
+   {
+    "t": "The safety cushion for education is here for you",
+    "h": 0.04127631261628617,
+    "x": 0.03749999933333333,
+    "y": 0.4469589817030094,
+    "w": 0.47500000000000003
+   },
+   {
+    "t": "To cheer up Hong Kong F.5 students and remind them",
+    "h": 0.030452212990594862,
+    "x": 0.04349033646281145,
+    "y": 0.3615129353718227,
+    "w": 0.37377606201171876
+   },
+   {
+    "t": "HKUSpace Community College is their best choice.",
+    "h": 0.029221844976659805,
+    "x": 0.04348728158605513,
+    "y": 0.3367369825448123,
+    "w": 0.3592626953125
+   },
+   {
+    "t": "be seen across town by students on summer holiday.",
+    "h": 0.028383441153476352,
+    "x": 0.0435239893899369,
+    "y": 0.16616660965703312,
+    "w": 0.351946533203125
+   },
+   {
+    "t": "Admission response rate doubled compared with the previous year.",
+    "h": 0.024752475247524774,
+    "x": 0.04360466111680148,
+    "y": 0.08415841619878373,
+    "w": 0.44186044311523437
+   },
+   {
+    "t": "We want our target audience of Hong Kong F.5 students to",
+    "h": 0.024752475247524663,
+    "x": 0.043604656675515316,
+    "y": 0.25459688863514607,
+    "w": 0.3851744079589844
+   },
+   {
+    "t": "H/L",
+    "h": 0.022751366400819872,
+    "x": 0.04360465135814836,
+    "y": 0.5480905228202775,
+    "w": 0.02906976699829101
+   },
+   {
+    "t": "net. We portrayed our message across a bus top for it to",
+    "h": 0.022672947933515375,
+    "x": 0.04505814514143145,
+    "y": 0.1888260253785894,
+    "w": 0.36918603515625
+   },
+   {
+    "t": "know that, no matter how they perform in the H.K.C.E.E.",
+    "h": 0.022632286605942853,
+    "x": 0.043604655380682714,
+    "y": 0.23408624230501407,
+    "w": 0.37063952636718756
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a bus top as a visual metaphor for a safety cushion, directly addressing student anxieties."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The safety cushion for education is here for you",
+   "why_it_won": "Clever use of a bus top to create a visual metaphor for a safety cushion, effectively conveying the message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a bus top as a visual metaphor for a safety cushion, directly addressing student anxieties about exams."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: bus-top airbag = safety net for students."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "升學安全氣墊 為你打開",
+   "why_it_won": "Clever visual pun: airbag as safety net for students’ future."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative bus-top airbag metaphor boosted student admissions significantly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of bus design to convey safety message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The safety cushion for education is here for you",
+   "why_it_won": "Creative visual pun effectively communicates safety in education."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of bus advertising to convey safety message."
+  }
+ }
+}

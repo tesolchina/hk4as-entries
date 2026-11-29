@@ -1,0 +1,211 @@
+{
+ "id": "217",
+ "year": 1992,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Movie",
+ "md5": "1c1a0fb9389a4d1c9729bbdd57d1f703",
+ "px": 1851,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/093.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:04:45",
+ "A": {
+  "px_w": 1851,
+  "px_h": 2135,
+  "aspect": 0.867,
+  "white_share": 0.209,
+  "dark_share": 0.219,
+  "saturation": 0.362,
+  "edge_density": 0.093,
+  "text_area": 0.401,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#768EA4"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 13,
+  "ocr_zh": 0,
+  "ocr_latin": 2,
+  "zh_share": 0.0,
+  "headline_h": 0.0654,
+  "median_h": 0.0334,
+  "type_ratio": 1.96,
+  "text_coverage": 0.014,
+  "ocr_text": "4 4 4 5 5 C 5 5 C 5 5 5 6",
+  "blocks": [
+   {
+    "t": "6",
+    "h": 0.06540697790710215,
+    "x": 0.8994974883584881,
+    "y": 0.20058139513075124,
+    "w": 0.05025125425268717
+   },
+   {
+    "t": "4",
+    "h": 0.034883720597970846,
+    "x": 0.4204355112404709,
+    "y": 0.4375000003599293,
+    "w": 0.031825794771989546
+   },
+   {
+    "t": "5",
+    "h": 0.034883720597970846,
+    "x": 0.8559463985247118,
+    "y": 0.39534883754985184,
+    "w": 0.02847571197905241
+   },
+   {
+    "t": "5",
+    "h": 0.034883720597970846,
+    "x": 0.9296482410896196,
+    "y": 0.4985465120120611,
+    "w": 0.02847571197905241
+   },
+   {
+    "t": "5",
+    "h": 0.034883720597970735,
+    "x": 0.9313232829551974,
+    "y": 0.3968023259413246,
+    "w": 0.02847571197905241
+   },
+   {
+    "t": "5",
+    "h": 0.03343023164441972,
+    "x": 0.6348408711207263,
+    "y": 0.5000000005961526,
+    "w": 0.030150753375520978
+   },
+   {
+    "t": "5",
+    "h": 0.033430231644419606,
+    "x": 0.8576214401693446,
+    "y": 0.5494186052751739,
+    "w": 0.02680067058258384
+   },
+   {
+    "t": "5",
+    "h": 0.030523253737317457,
+    "x": 0.5594639862236904,
+    "y": 0.39825581516138,
+    "w": 0.02680067058258384
+   },
+   {
+    "t": "C",
+    "h": 0.02906977192739424,
+    "x": 0.6281407015874761,
+    "y": 0.3982558118560704,
+    "w": 0.030150757495064462
+   },
+   {
+    "t": "4",
+    "h": 0.02906977014148726,
+    "x": 0.34673366614668194,
+    "y": 0.3866279057722797,
+    "w": 0.028475716098595893
+   },
+   {
+    "t": "5",
+    "h": 0.029069766569673305,
+    "x": 0.5594639870335619,
+    "y": 0.5537790703852215,
+    "w": 0.025125627126343586
+   },
+   {
+    "t": "4",
+    "h": 0.02616279402029209,
+    "x": 0.19932998209281574,
+    "y": 0.5930232542715664,
+    "w": 0.02847571403882415
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic visuals and expressive subject create an engaging, memorable advertisement for a credit card."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Dynamic imagery and clear visual narrative of a person interacting with numbers."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The grid layout and repeated numbers create a dynamic, engaging visual. The man's expressions add personality."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Energetic, playful visuals with bold number grids create memorable brand moments."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "High-energy performance against digital grid, pure visual storytelling wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Energetic, playful poses against digital grid create dynamic, memorable visual rhythm."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging visuals with playful energy and strong emotional connection."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Celebrate the Numbers with Joy!",
+   "why_it_won": "Engaging visuals that convey excitement and positivity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures joy and energy in a playful manner."
+  }
+ }
+}

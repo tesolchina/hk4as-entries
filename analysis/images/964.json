@@ -1,0 +1,204 @@
+{
+ "id": "964",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "New World Mobility ",
+ "title": "Hello Kitty",
+ "md5": "7dfba591f7188491fb6f732371b17065",
+ "px": 1108,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/016.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:06:03",
+ "A": {
+  "px_w": 1108,
+  "px_h": 1481,
+  "aspect": 0.748,
+  "white_share": 0.203,
+  "dark_share": 0.005,
+  "saturation": 0.177,
+  "edge_density": 0.065,
+  "text_area": 0.25,
+  "h_seams": 20,
+  "v_seams": 1,
+  "dominant": "#D8BBBE"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 167,
+  "ocr_zh": 79,
+  "ocr_latin": 38,
+  "zh_share": 0.675,
+  "headline_h": 0.0295,
+  "median_h": 0.0168,
+  "type_ratio": 1.76,
+  "text_coverage": 0.062,
+  "ocr_text": "NEC988D備有卡通screen saver咁cutie， 其他玩意仲邊再有人鍾意！ 嚟出機仲可以收聽免費（12娛樂消閒資訊，包你幾時都咁有fun！ 機價：$1,388 預緻：$300* 分期：S140x12個月 •只須技請糕時料收費●張機費$300由首月美は相用$30910袋月日粒 銷售熱線 2133 9999 New Moria Nobmt 歡世界得動造",
+  "blocks": [
+   {
+    "t": "其他玩意仲邊再有人鍾意！",
+    "h": 0.02950000000000008,
+    "x": 0.3514563204388691,
+    "y": 0.1655000000967488,
+    "w": 0.4252427045036765
+   },
+   {
+    "t": "NEC988D備有卡通screen saver咁cutie，",
+    "h": 0.023255813598632824,
+    "x": 0.22135921157375207,
+    "y": 0.20639534902039347,
+    "w": 0.6873786640677223
+   },
+   {
+    "t": "機價：$1,388",
+    "h": 0.020514606475830144,
+    "x": 0.22854484477793274,
+    "y": 0.09907357376664294,
+    "w": 0.1292798761377998
+   },
+   {
+    "t": "嚟出機仲可以收聽免費（12娛樂消閒資訊，包你幾時都咁有fun！",
+    "h": 0.020499999999999963,
+    "x": 0.2135922201705942,
+    "y": 0.13650000034050347,
+    "w": 0.7009708996125084
+   },
+   {
+    "t": "銷售熱線",
+    "h": 0.019069767951965355,
+    "x": 0.5281553408690507,
+    "y": 0.09593023224203723,
+    "w": 0.12038834719734393
+   },
+   {
+    "t": "預緻：$300*",
+    "h": 0.01677955245971674,
+    "x": 0.37854593017676935,
+    "y": 0.10280208425349124,
+    "w": 0.11669454727580841
+   },
+   {
+    "t": "分期：S140x12個月",
+    "h": 0.014662790775299084,
+    "x": 0.2582524264685112,
+    "y": 0.07399999981882388,
+    "w": 0.20970873909200577
+   },
+   {
+    "t": "2133 9999",
+    "h": 0.014534883499145446,
+    "x": 0.5262135936593382,
+    "y": 0.0784883722158295,
+    "w": 0.12427184161017923
+   },
+   {
+    "t": "New Moria Nobmt",
+    "h": 0.013104650974273713,
+    "x": 0.7398058232332365,
+    "y": 0.0930000000966903,
+    "w": 0.16893204265737272
+   },
+   {
+    "t": "歡世界得動造",
+    "h": 0.013081395149230901,
+    "x": 0.7825242729061824,
+    "y": 0.07848837220337601,
+    "w": 0.12038834719734393
+   },
+   {
+    "t": "•只須技請糕時料收費●張機費$300由首月美は相用$30910袋月日粒",
+    "h": 0.010174418449401923,
+    "x": 0.21553397898485974,
+    "y": 0.0508720931071609,
+    "w": 0.3611650517917572
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The shocking image of Hello Kitty with a gun creates a memorable, ironic contrast, highlighting the phone's 'cutie' screensaver."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "NEC988D備有卡通screen saver咁cutie, 其他玩意仲邊再有人鍾意!",
+   "why_it_won": "Cleverly uses dark humor with a cute character to highlight the phone's unique features."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses dark humor with a cute character to grab attention, creating a memorable and ironic visual that stands out."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Subverts cute icon with gun, ironic twist on phone features."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "NEC988D備有卡通screen saver咁cutie",
+   "why_it_won": "Subversive twist on cute branding with toy gun, memorable irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cute toy with gun creates ironic contrast, highlighting phone's fun feature."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote a product."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "NEC988D帶有卡通screen saver嘅cutie",
+   "why_it_won": "Clever use of irony to attract attention."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous juxtaposition of a cute toy with a toy gun."
+  }
+ }
+}

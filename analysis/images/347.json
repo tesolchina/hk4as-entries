@@ -1,0 +1,148 @@
+{
+ "id": "347",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Best",
+ "agency": "BSB Hong Kong",
+ "advertiser": "Whitehall Limited",
+ "title": "Stool",
+ "md5": "3934dc0563181dbc4b5b89e6dfaab1bf",
+ "px": 1463,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/005.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:13:01",
+ "A": {
+  "px_w": 1463,
+  "px_h": 2010,
+  "aspect": 0.728,
+  "white_share": 0.117,
+  "dark_share": 0.608,
+  "saturation": 0.625,
+  "edge_density": 0.022,
+  "text_area": 0.098,
+  "h_seams": 46,
+  "v_seams": 22,
+  "dominant": "#4F3F40"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 44,
+  "ocr_zh": 0,
+  "ocr_latin": 44,
+  "zh_share": 0.0,
+  "headline_h": 0.0191,
+  "median_h": 0.0149,
+  "type_ratio": 1.28,
+  "text_coverage": 0.008,
+  "ocr_text": "BE PREPARED PREPARATIONLHP HEMORRMOIDAL OINTMENT",
+  "blocks": [
+   {
+    "t": "PREPARATIONLHP",
+    "h": 0.019050099007525856,
+    "x": 0.7145708585774521,
+    "y": 0.0681592036944928,
+    "w": 0.17165668675156898
+   },
+   {
+    "t": "BE PREPARED",
+    "h": 0.014925373134328401,
+    "x": 0.5548902197633173,
+    "y": 0.0681592038927068,
+    "w": 0.14171656624215545
+   },
+   {
+    "t": "HEMORRMOIDAL OINTMENT",
+    "h": 0.014543561318620446,
+    "x": 0.7145708603872682,
+    "y": 0.055223880613531784,
+    "w": 0.16367265044665735
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a hot stove burner as a stool effectively communicates the product's purpose."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "BE PREPARED",
+   "why_it_won": "Clever visual metaphor for discomfort, instantly communicating the product's purpose with a striking image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a hot stove burner as a stool effectively communicates the pain hemorrhoids cause."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Hot seat visual pun instantly communicates product benefit with wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "BE PREPARED",
+   "why_it_won": "Visual pun on burning sensation; ironic text-image clash; instantly memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Hot seat visual pun for hemorrhoid cream, clever and memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun effectively communicates the product's purpose."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "BE PREPARED",
+   "why_it_won": "Clever visual pun effectively communicates the product's purpose."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey a humorous message."
+  }
+ }
+}

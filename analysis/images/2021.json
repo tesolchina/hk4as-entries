@@ -1,0 +1,169 @@
+{
+ "id": "2021",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Orbis",
+ "title": "Braille Poster Campaign : Obama/Chinese Astronaut/Beijing Olympics",
+ "md5": "cb69577f844512fc0350cd627d30a573",
+ "px": 2202,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/048.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:04:12",
+ "A": {
+  "px_w": 2202,
+  "px_h": 2334,
+  "aspect": 0.943,
+  "white_share": 0.363,
+  "dark_share": 0.0,
+  "saturation": 0.032,
+  "edge_density": 0.054,
+  "text_area": 0.195,
+  "h_seams": 12,
+  "v_seams": 3,
+  "dominant": "#DDDBDF"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 170,
+  "ocr_zh": 0,
+  "ocr_latin": 160,
+  "zh_share": 0.0,
+  "headline_h": 0.016,
+  "median_h": 0.0143,
+  "type_ratio": 1.12,
+  "text_coverage": 0.017,
+  "ocr_text": "felpiien seewiaslappeninge ORBIS Help Whenisee wirle lapperins. OPBIS • Help them see what's happening. Donate now and bring light to 45 million blind people around the world.Visit www. orpis.org.hk",
+  "blocks": [
+   {
+    "t": "felpiien seewiaslappeninge ORBIS",
+    "h": 0.016010791088846288,
+    "x": 0.5793528466820721,
+    "y": 0.417151162852306,
+    "w": 0.2727272802867422
+   },
+   {
+    "t": "• Help them see what's happening.",
+    "h": 0.014822586438751784,
+    "x": 0.6701540262828055,
+    "y": 0.0769696517465599,
+    "w": 0.21746077784400542
+   },
+   {
+    "t": "Help Whenisee wirle lapperins. OPBIS",
+    "h": 0.014418558678058968,
+    "x": 0.7595621468763796,
+    "y": 0.15134331060889483,
+    "w": 0.18353372655274325
+   },
+   {
+    "t": "orpis.org.hk",
+    "h": 0.014087525002447698,
+    "x": 0.6855739895260272,
+    "y": 0.03147367937352308,
+    "w": 0.07415248306094246
+   },
+   {
+    "t": "blind people around the world.Visit www.",
+    "h": 0.011774874591582218,
+    "x": 0.6887519281483647,
+    "y": 0.0492716368505528,
+    "w": 0.2480739555393534
+   },
+   {
+    "t": "Donate now and bring light to 45 million",
+    "h": 0.01174249215930978,
+    "x": 0.6887519238435811,
+    "y": 0.0638389030035178,
+    "w": 0.23728813982139818
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The braille illustration of Obama is a powerful visual pun, effectively communicating the message of sight and blindness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Help them see what's happening. ORBIS",
+   "why_it_won": "Innovative use of braille-like texture to convey the message of sight and blindness effectively."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative use of braille to convey the message of sight and blindness, creating a powerful and empathetic experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "tactile",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Tactile braille art lets sighted feel blindness—powerful empathy tool."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Help them see what's happening.",
+   "why_it_won": "Tactile braille art lets sighted feel blindness—powerful empathy tool."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Tactile braille art lets blind feel imagery, powerfully inclusive."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative design raises awareness for the visually impaired."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Help them see what's happening.",
+   "why_it_won": "Innovative tactile design raises awareness for blindness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative way to raise awareness for the blind."
+  }
+ }
+}

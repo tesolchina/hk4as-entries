@@ -1,0 +1,162 @@
+{
+ "id": "3747",
+ "year": 2019,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "Cheil Worldwide Hong Kong",
+ "advertiser": "Penguin Random House North Asia",
+ "title": "Gatsby",
+ "md5": "c43bebea20df2355844d6fd87e0cd141",
+ "px": 2121,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/G-92-0016_1__Gatsby.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:40:12",
+ "A": {
+  "px_w": 2121,
+  "px_h": 3000,
+  "aspect": 0.707,
+  "white_share": 0.168,
+  "dark_share": 0.341,
+  "saturation": 0.353,
+  "edge_density": 0.218,
+  "text_area": 0.683,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#736450"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 28,
+  "ocr_zh": 0,
+  "ocr_latin": 28,
+  "zh_share": 0.0,
+  "headline_h": 0.088,
+  "median_h": 0.0724,
+  "type_ratio": 1.22,
+  "text_coverage": 0.03,
+  "ocr_text": "GDEAT GATSBY LOSE ARRA BO MOURSEL",
+  "blocks": [
+   {
+    "t": "ARRA BO",
+    "h": 0.08802640279134122,
+    "x": 0.7568230710192412,
+    "y": 0.07946260385877635,
+    "w": 0.10110495564625244
+   },
+   {
+    "t": "MOURSEL",
+    "h": 0.08391201527913417,
+    "x": 0.7535787362100577,
+    "y": 0.13191286136047453,
+    "w": 0.15991576228020443
+   },
+   {
+    "t": "LOSE",
+    "h": 0.07239875539143881,
+    "x": 0.7168029600285224,
+    "y": 0.0705443089497978,
+    "w": 0.06731456501319877
+   },
+   {
+    "t": "GATSBY",
+    "h": 0.01764563242594408,
+    "x": 0.4660808082169935,
+    "y": 0.36763067222622214,
+    "w": 0.09247904066540635
+   },
+   {
+    "t": "GDEAT",
+    "h": 0.017492247899373425,
+    "x": 0.4702258739723663,
+    "y": 0.3851744187619468,
+    "w": 0.08418890892841363
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly integrates the book into the scene, creating an immersive and aspirational visual for reading."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "LOSE YOURSELF IN A BOOK!",
+   "why_it_won": "Visually stunning Art Deco illustration perfectly captures the book's essence, inviting immersion into its world."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustration's Art Deco style and golden hues perfectly capture the opulence and allure of \"The Great Gatsby\" era."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Luxurious Art Deco style immerses viewer in Gatsby’s world."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Lose Yourself In A Book",
+   "why_it_won": "Opulent Art Deco fantasy immerses viewer in Gatsby’s world, merging book and spectacle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Opulent Art Deco style captures Gatsby’s glamour and tragedy perfectly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Captivating design that evokes the essence of the story."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Lose Yourself in a Book",
+   "why_it_won": "Captures the essence of Gatsby's opulence and allure."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of the Jazz Age with vibrant detail."
+  }
+ }
+}

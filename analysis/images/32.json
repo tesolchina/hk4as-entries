@@ -1,0 +1,211 @@
+{
+ "id": "32",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Salvation Army ",
+ "title": "Right Of Abode, Boxes, Rain Forests",
+ "md5": "c9e9233b667599b20b1a24694d0f76ed",
+ "px": 1556,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/028.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:53:00",
+ "A": {
+  "px_w": 1556,
+  "px_h": 2235,
+  "aspect": 0.696,
+  "white_share": 0.739,
+  "dark_share": 0.06,
+  "saturation": 0.172,
+  "edge_density": 0.044,
+  "text_area": 0.155,
+  "h_seams": 17,
+  "v_seams": 12,
+  "dominant": "#DECCC8"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 304,
+  "ocr_zh": 0,
+  "ocr_latin": 252,
+  "zh_share": 0.0,
+  "headline_h": 0.0251,
+  "median_h": 0.0175,
+  "type_ratio": 1.43,
+  "text_coverage": 0.07,
+  "ocr_text": "AANY HONG KUNG RESIDENTS WILL TELL YOU THEY'RE LIVING IN A BOX. 10,000 PECPLE ARE TELLING THE TRUITH. 3324531 OYER 10,000 HONG KONG PEOPLE DON'T HAYE TO WAIT UNTIL 1997 TO BE DENIED THE RIGHT （F AEOPE. THE HOMELESS NEED YOUR HELF 3324531| PLEASE CAEL THE SALVATION ARNY OVER 10,000 HGNG KONG FEAPLE AREN'T RECYCLING NEIVSPAPERS JUST TO SAVE TIE RAIV FORESTS. 3324531",
+  "blocks": [
+   {
+    "t": "AANY HONG KUNG RESIDENTS WILL TELL",
+    "h": 0.02505901418559664,
+    "x": 0.0768554079347958,
+    "y": 0.6059539746668388,
+    "w": 0.39330187799997995
+   },
+   {
+    "t": "OVER 10,000 HGNG KONG FEAPLE AREN'T",
+    "h": 0.024795752305250884,
+    "x": 0.06450488933566399,
+    "y": 0.09016106141283409,
+    "w": 0.4116764019571417
+   },
+   {
+    "t": "OYER 10,000 HONG KONG PEOPLE DON'T",
+    "h": 0.023286176282306004,
+    "x": 0.5759956614277534,
+    "y": 0.6003714271168132,
+    "w": 0.4117029185160267
+   },
+   {
+    "t": "YOU THEY'RE LIVING IN A BOX.",
+    "h": 0.020726763498377987,
+    "x": 0.11038572343516818,
+    "y": 0.5841603235230867,
+    "w": 0.31773576515805757
+   },
+   {
+    "t": "JUST TO SAVE TIE RAIV FORESTS.",
+    "h": 0.02038534212197729,
+    "x": 0.08547681572965905,
+    "y": 0.043558715476267995,
+    "w": 0.3635322551187942
+   },
+   {
+    "t": "RECYCLING NEIVSPAPERS",
+    "h": 0.019903858573790734,
+    "x": 0.129100763789895,
+    "y": 0.06671352981024348,
+    "w": 0.26164943822551817
+   },
+   {
+    "t": "10,000 PECPLE ARE TELLING THE TRUITH.",
+    "h": 0.017553667262969697,
+    "x": 0.08141961959942354,
+    "y": 0.5625000000083056,
+    "w": 0.3841336208627891
+   },
+   {
+    "t": "TO BE DENIED THE RIGHT （F AEOPE.",
+    "h": 0.0174418604651162,
+    "x": 0.5991649206812304,
+    "y": 0.5552325581446649,
+    "w": 0.3716075279412355
+   },
+   {
+    "t": "HAYE TO WAIT UNTIL 1997",
+    "h": 0.015988372093023284,
+    "x": 0.6263047996226134,
+    "y": 0.5799418604772287,
+    "w": 0.2734864340343328
+   },
+   {
+    "t": "3324531",
+    "h": 0.008944543828264706,
+    "x": 0.2546972855000348,
+    "y": 0.536225402548077,
+    "w": 0.03340292344669449
+   },
+   {
+    "t": "3324531|",
+    "h": 0.007379248658318516,
+    "x": 0.7640918590336013,
+    "y": 0.5304114490388109,
+    "w": 0.04175365124386199
+   },
+   {
+    "t": "PLEASE CAEL THE SALVATION ARNY",
+    "h": 0.007379248658318516,
+    "x": 0.8162839245797316,
+    "y": 0.5304114490212911,
+    "w": 0.1565762007450997
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful, direct imagery and ironic headlines highlight the plight of the homeless in Hong Kong."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Many Hong Kong residents will tell you they're living in a box.",
+   "why_it_won": "Powerful imagery and stark headlines effectively highlight the plight of the homeless, creating immediate impact."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful, direct imagery and text highlight the harsh reality of homelessness, creating an urgent call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual puns expose homelessness with stark, urgent clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Powerful visual puns expose homelessness with stark, unforgettable imagery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphors expose homelessness with stark irony and emotional impact."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful depiction of homelessness in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Over 10,000 Hong Kong people don't have a home.",
+   "why_it_won": "Powerful imagery highlights urgent social issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights social issues faced by Hong Kong residents."
+  }
+ }
+}

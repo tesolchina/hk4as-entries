@@ -1,0 +1,126 @@
+{
+ "id": "1397",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "BBDO CNUAC Advertising Co Ltd ",
+ "advertiser": "Bayer China Co Ltd ",
+ "title": "Frogs - Survival/Famine /Tongue",
+ "md5": "3261234aa8dbf711d78a1acb5717a7e4",
+ "px": 2357,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/064.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:28:56",
+ "A": {
+  "px_w": 2357,
+  "px_h": 1548,
+  "aspect": 1.523,
+  "white_share": 0.261,
+  "dark_share": 0.222,
+  "saturation": 0.109,
+  "edge_density": 0.032,
+  "text_area": 0.109,
+  "h_seams": 6,
+  "v_seams": 11,
+  "dominant": "#87857D"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The image effectively captures the struggle of a mosquito larva, creating an urgent and impactful visual for pest control."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visually striking depiction of a mosquito larva being eliminated, effectively communicating the product's efficacy."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image effectively captures the mosquito larva's struggle, highlighting the product's purpose with clear, realistic detail."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun: mosquito larva as drowning victim, urging pest control."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun: mosquito larva as syringe, ironic health message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shows mosquito larva as giant threat, cleverly linking to insecticide product."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative visual representation of product use."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Cleanliness Starts with Nature",
+   "why_it_won": "Innovative visual representation of cleanliness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the beauty of nature in a unique way."
+  }
+ }
+}

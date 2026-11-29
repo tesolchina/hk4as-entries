@@ -1,0 +1,211 @@
+{
+ "id": "2927",
+ "year": 2007,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "JWT HK",
+ "advertiser": "Monster.com",
+ "title": "Wrong jobs",
+ "md5": "b2bd4be02417dc8c0c4e31577f2b69f7",
+ "px": 2520,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/E-30-0310_2.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:47:08",
+ "A": {
+  "px_w": 2520,
+  "px_h": 1800,
+  "aspect": 1.4,
+  "white_share": 0.393,
+  "dark_share": 0.132,
+  "saturation": 0.286,
+  "edge_density": 0.149,
+  "text_area": 0.548,
+  "h_seams": 4,
+  "v_seams": 0,
+  "dominant": "#ADA391"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 290,
+  "ocr_zh": 20,
+  "ocr_latin": 253,
+  "zh_share": 0.073,
+  "headline_h": 0.1266,
+  "median_h": 0.0195,
+  "type_ratio": 6.51,
+  "text_coverage": 0.111,
+  "ocr_text": "Monster.com- Ambient 份工唔啱？ monster.com 一拍即合一搵就啱 H/L: Stuck in the wrong job？ Monster.com.Sharp search. Right jobs. 份工唔呢？ 份工唔啱？ In different business districts in Hong Kong, we see different people stuck in the wrong jobs. This reminds everyone to put their talent to good use and that monster.com is the best platform for finding the right job.",
+  "blocks": [
+   {
+    "t": "份工唔啱？",
+    "h": 0.12664732191297734,
+    "x": 0.13695046345979728,
+    "y": 0.46312970961432764,
+    "w": 0.31223917158823167
+   },
+   {
+    "t": "一拍即合一搵就啱",
+    "h": 0.06520979139539929,
+    "x": 0.1510630119046039,
+    "y": 0.3470851632150914,
+    "w": 0.2662683880518353
+   },
+   {
+    "t": "monster.com",
+    "h": 0.06499266094631628,
+    "x": 0.21063296254589645,
+    "y": 0.39604917624092784,
+    "w": 0.2078950912233383
+   },
+   {
+    "t": "Monster.com- Ambient",
+    "h": 0.034661246405707447,
+    "x": 0.021802323809950327,
+    "y": 0.930894309004485,
+    "w": 0.3023255847749256
+   },
+   {
+    "t": "份工唔呢？",
+    "h": 0.02048684438069659,
+    "x": 0.2782206991862786,
+    "y": 0.09534701478584917,
+    "w": 0.04677067105732269
+   },
+   {
+    "t": "monster.com is the best platform for finding the right job.",
+    "h": 0.02032520294189455,
+    "x": 0.6933139553688766,
+    "y": 0.04878048821401204,
+    "w": 0.2863372076125372
+   },
+   {
+    "t": "份工唔啱？",
+    "h": 0.01858748541937938,
+    "x": 0.5080793905216684,
+    "y": 0.10012593743414289,
+    "w": 0.043394146268329936
+   },
+   {
+    "t": "everyone to put their talent to good use and that",
+    "h": 0.01852303504943842,
+    "x": 0.6933139542945463,
+    "y": 0.08536585338174041,
+    "w": 0.2863372076125372
+   },
+   {
+    "t": "In different business districts in Hong Kong, we see",
+    "h": 0.01849593480428069,
+    "x": 0.6933139522733733,
+    "y": 0.15833333377932335,
+    "w": 0.2848837231832838
+   },
+   {
+    "t": "H/L: Stuck in the wrong job？",
+    "h": 0.018292683495415685,
+    "x": 0.02180232677606221,
+    "y": 0.28861788590371495,
+    "w": 0.14825581141880578
+   },
+   {
+    "t": "Monster.com.Sharp search. Right jobs.",
+    "h": 0.018292683495415574,
+    "x": 0.17441860427907493,
+    "y": 0.2886178859042987,
+    "w": 0.1962209307958209
+   },
+   {
+    "t": "different people stuck in the wrong jobs. This reminds",
+    "h": 0.018292683495415574,
+    "x": 0.6933139542590699,
+    "y": 0.1219512192326907,
+    "w": 0.2863372076125371
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses unexpected job roles in public to highlight the need for Monster.com's job matching services."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stuck in the wrong job?",
+   "why_it_won": "Cleverly uses street theatre to highlight the problem of job dissatisfaction, making the brand memorable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Cleverly uses exaggerated scenarios of people in the wrong jobs to highlight the need for Monster.com's job search services."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative role reversal highlights job mismatch with humor and local relevance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "份工唔啱？",
+   "why_it_won": "Visual puns highlight job mismatch; clever, culturally resonant, and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual puns highlight job mismatch, making Monster.com memorable and relevant."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of job mismatches in a humorous way."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Stuck in the wrong job?",
+   "why_it_won": "Effective portrayal of job mismatch in urban settings."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative depiction of job search challenges."
+  }
+ }
+}

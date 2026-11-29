@@ -1,0 +1,190 @@
+{
+ "id": "503",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "VTech ",
+ "title": "Duster",
+ "md5": "22b903d2ed448091a34e175997fedec2",
+ "px": 1668,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/049.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:23:22",
+ "A": {
+  "px_w": 1668,
+  "px_h": 2627,
+  "aspect": 0.635,
+  "white_share": 0.422,
+  "dark_share": 0.21,
+  "saturation": 0.219,
+  "edge_density": 0.092,
+  "text_area": 0.305,
+  "h_seams": 12,
+  "v_seams": 0,
+  "dominant": "#9591A0"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 147,
+  "ocr_zh": 45,
+  "ocr_latin": 85,
+  "zh_share": 0.346,
+  "headline_h": 0.021,
+  "median_h": 0.0161,
+  "type_ratio": 1.3,
+  "text_coverage": 0.035,
+  "ocr_text": "「VTECH 檸品達 3 6 Boy ：He Lett his toys in the rain. SFX ： Some teenagers gasped in awe. MVO：雖然唔會真係咁，但發噩夢都唔想㗎！V-Tech獨有Grammar Check功能，幫你錯都改番啱！ MVO：有V-Tech偉易達萬用電腦發聲辭典，勝利在手。",
+  "blocks": [
+   {
+    "t": "「VTECH",
+    "h": 0.020987495439781956,
+    "x": 0.844238943036318,
+    "y": 0.22061090390079952,
+    "w": 0.10328412684891142
+   },
+   {
+    "t": "Boy",
+    "h": 0.020177839734964342,
+    "x": 0.014126084475575977,
+    "y": 0.11405608748024243,
+    "w": 0.04430133718952572
+   },
+   {
+    "t": "MVO：有V-Tech偉易達萬用電腦發聲辭典，勝利在手。",
+    "h": 0.016149870699762037,
+    "x": 0.01830663902833569,
+    "y": 0.011627907197052312,
+    "w": 0.45766589853117506
+   },
+   {
+    "t": "：He Lett his toys in the rain.",
+    "h": 0.016141021269822975,
+    "x": 0.054919910579070995,
+    "y": 0.1162790699789672,
+    "w": 0.2540045722211294
+   },
+   {
+    "t": "檸品達",
+    "h": 0.016105624275846164,
+    "x": 0.8421052631431276,
+    "y": 0.19901065461041179,
+    "w": 0.10983981674523668
+   },
+   {
+    "t": "SFX ： Some teenagers gasped in awe.",
+    "h": 0.016090138317787495,
+    "x": 0.020594973233740745,
+    "y": 0.07838660567304989,
+    "w": 0.3157894582771283
+   },
+   {
+    "t": "MVO：雖然唔會真係咁，但發噩夢都唔想㗎！V-Tech獨有Grammar Check功能，幫你錯都改番啱！",
+    "h": 0.016030405935812952,
+    "x": 0.01830662619017961,
+    "y": 0.049418604856540704,
+    "w": 0.8123569991662919
+   },
+   {
+    "t": "3",
+    "h": 0.010174418148929054,
+    "x": 0.020594965856326933,
+    "y": 0.15843023295557435,
+    "w": 0.01144164700588162
+   },
+   {
+    "t": "6",
+    "h": 0.010174418148929054,
+    "x": 0.5171624716057548,
+    "y": 0.15988372128527384,
+    "w": 0.011441647005881683
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a narrative sequence to demonstrate the product's benefit and impact on students."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "V-Tech獨有Grammar Check功能,幫你錯都改番啱!",
+   "why_it_won": "Effectively uses visual exaggeration to highlight the product's benefit in a relatable, humorous way for students."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively contrasts struggle with success, highlighting the product's benefit in achieving academic excellence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns + teen angst = memorable tech ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual puns + student struggle narrative make tech feel essential, not just useful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on school stress and tech rescue, ironic twist wins."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to highlight product features."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "He left his toys in the rain.",
+   "why_it_won": "Creative use of imagery to convey product benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of a child's imagination."
+  }
+ }
+}

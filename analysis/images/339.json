@@ -1,0 +1,148 @@
+{
+ "id": "339",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Live Communications Ltd",
+ "advertiser": "Style Dimension Ltd",
+ "title": "Cooking With A Real Hot Stuff",
+ "md5": "e667adf577fb349131dfa7181befd979",
+ "px": 903,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/215.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:12:57",
+ "A": {
+  "px_w": 903,
+  "px_h": 672,
+  "aspect": 1.344,
+  "white_share": 0.439,
+  "dark_share": 0.022,
+  "saturation": 0.131,
+  "edge_density": 0.143,
+  "text_area": 0.459,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#C2C0AA"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 87,
+  "ocr_zh": 0,
+  "ocr_latin": 85,
+  "zh_share": 0.0,
+  "headline_h": 0.0315,
+  "median_h": 0.0305,
+  "type_ratio": 1.03,
+  "text_coverage": 0.024,
+  "ocr_text": "Cooking with a real het stuff NIAKCAE INY SEESEO RSY EATEIER& GP RAIE MIRAIIEJEFFERY-WEST NORTHAMITON",
+  "blocks": [
+   {
+    "t": "Cooking with a real het stuff",
+    "h": 0.03145251991928255,
+    "x": 0.2091689762731288,
+    "y": 0.8717384766763341,
+    "w": 0.27215005493164063
+   },
+   {
+    "t": "NIAKCAE INY SEESEO RSY EATEIER& GP RAIE MIRAIIEJEFFERY-WEST",
+    "h": 0.030454722783898824,
+    "x": 0.5115191370753333,
+    "y": 0.8687551698522726,
+    "w": 0.4479192810058593
+   },
+   {
+    "t": "NORTHAMITON",
+    "h": 0.01171875,
+    "x": 0.8270348845383017,
+    "y": 0.8574218750078125,
+    "w": 0.11627906799316401
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on \"hot stuff\" for shoes, creating an unexpected and memorable image."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cooking with a real hot stuff",
+   "why_it_won": "Clever visual pun combining 'hot stuff' with a shoe being boiled, creating an intriguing and memorable image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The visual pun of \"cooking with a real hot stuff\" and a shoe in a boiling pot is clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Shoe in pot visually puns 'hot stuff' with bold irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Cooking with a real hot stuff",
+   "why_it_won": "Visual pun + irony: shoe in pot shocks, sells luxury footwear as 'hot'"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shoe in boiling pot humorously implies 'hot stuff' fashion."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey a unique message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cooking with a real hot stuff",
+   "why_it_won": "Clever visual pun that captures attention."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor in a cooking context."
+  }
+ }
+}

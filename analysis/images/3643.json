@@ -1,0 +1,211 @@
+{
+ "id": "3643",
+ "year": 2018,
+ "group": "Radio / Audio",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Hong Kong",
+ "advertiser": "Hong Kong Transplant Sports Association",
+ "title": "SOS Waiting",
+ "md5": "bbb39ec1883bb64539c76d7949a55780",
+ "px": 2821,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2018/E-77-0029_2__SOS%20presentation%20board_rgb.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:36:35",
+ "A": {
+  "px_w": 2821,
+  "px_h": 2000,
+  "aspect": 1.411,
+  "white_share": 0.001,
+  "dark_share": 0.422,
+  "saturation": 0.155,
+  "edge_density": 0.034,
+  "text_area": 0.092,
+  "h_seams": 19,
+  "v_seams": 7,
+  "dominant": "#41413A"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 707,
+  "ocr_zh": 0,
+  "ocr_latin": 683,
+  "zh_share": 0.0,
+  "headline_h": 0.2353,
+  "median_h": 0.0145,
+  "type_ratio": 16.23,
+  "text_coverage": 0.245,
+  "ocr_text": "SoS Waiting Background In Hong Kong, Over 2,000 people are waiting for an organ donation. On average, they wait more than 4 years. Knowing that if a donorisn't found they could die. Idea To raise awareness of the urgent need for more donors, we spoke to people while they were experiencing a slightly frustrating wait of their own. We recorded real patients who were waiting for organ donations and gave their messages to Hong Kong's largest call waiting IT service provider. So while you're waiting for your call to be answered, you hear a message from people who have been waiting years for something far more important. Results So far, three companies are already using the messages. And Active IT Solutions, the call waiting service provider, is now offering the messages to all new and renewing clients. Hong Kong Transplant Sports Association",
+  "blocks": [
+   {
+    "t": "SoS Waiting",
+    "h": 0.23527468109130867,
+    "x": 0.06997522677408859,
+    "y": 0.4127996041584243,
+    "w": 0.8617775617635984
+   },
+   {
+    "t": "Idea",
+    "h": 0.016543914794921788,
+    "x": 0.3902084529787572,
+    "y": 0.3536332795229695,
+    "w": 0.02194412712675725
+   },
+   {
+    "t": "your call to be answered, you hear a message from people who have been waiting",
+    "h": 0.016276544570922757,
+    "x": 0.3545991153628292,
+    "y": 0.2561156884610447,
+    "w": 0.2849734256995814
+   },
+   {
+    "t": "So far, three companies are already using the messages. And Active IT",
+    "h": 0.015495069503784209,
+    "x": 0.6830900778524802,
+    "y": 0.3124243010685509,
+    "w": 0.24136443378061878
+   },
+   {
+    "t": "Solutions, the call waiting service provider, is now offering the messages",
+    "h": 0.014524590492248635,
+    "x": 0.6831395361249223,
+    "y": 0.29899999982476977,
+    "w": 0.252906977750155
+   },
+   {
+    "t": "On average, they wait more than 4 years. Knowing that if a donorisn't",
+    "h": 0.014524590015411398,
+    "x": 0.07703488488849053,
+    "y": 0.29900000006784877,
+    "w": 0.24273255562461243
+   },
+   {
+    "t": "they were experiencing a slightly frustrating wait of their own. We recorded real",
+    "h": 0.014524590015411398,
+    "x": 0.3546511576837123,
+    "y": 0.2990000000665427,
+    "w": 0.2790697775015503
+   },
+   {
+    "t": "Hong Kong Transplant",
+    "h": 0.014516393184661913,
+    "x": 0.8938953497901065,
+    "y": 0.040983606882435075,
+    "w": 0.08866278893722868
+   },
+   {
+    "t": "To raise awareness of the urgent need for more donors, we spoke to people while",
+    "h": 0.014500000000000068,
+    "x": 0.3546511679985954,
+    "y": 0.31350000023828484,
+    "w": 0.28197673362337217
+   },
+   {
+    "t": "Sports Association",
+    "h": 0.014500000000000068,
+    "x": 0.9011627906770688,
+    "y": 0.026499999799494578,
+    "w": 0.07412790559353688
+   },
+   {
+    "t": "In Hong Kong, Over 2,000 people are waiting for an organ donation.",
+    "h": 0.014499999999999957,
+    "x": 0.07703488638322485,
+    "y": 0.3134999997645693,
+    "w": 0.2340116223741473
+   },
+   {
+    "t": "patients who were waiting for organ donations and gave their messages to",
+    "h": 0.01434426212310791,
+    "x": 0.3546511599423703,
+    "y": 0.2848360656658355,
+    "w": 0.2659883776258527
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the common frustration of waiting on hold to highlight the critical wait for organ donations."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "SOS Waiting",
+   "why_it_won": "Effectively uses a common frustration to highlight a critical, life-or-death waiting period, creating empathy."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of 'SOS' as a phone icon combined with 'Waiting' effectively conveys the urgency of organ donation waitlists."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Turns mundane call wait into life-or-death organ donor plea."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "SOS Waiting",
+   "why_it_won": "Powerful visual pun links call wait to organ wait, driving urgent action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Turns mundane call wait into life-or-death organ donor plea."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Highlights the urgency of organ donation through personal stories."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "SOS Waiting",
+   "why_it_won": "Effectively raises awareness about organ donation urgency."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about organ donation waiting times."
+  }
+ }
+}

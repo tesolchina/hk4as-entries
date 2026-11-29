@@ -1,0 +1,148 @@
+{
+ "id": "14",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Conrad International ",
+ "title": "Wine",
+ "md5": "d9675b7fca8ab8b1ffa6d88b63f18775",
+ "px": 787,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/011a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:51:21",
+ "A": {
+  "px_w": 787,
+  "px_h": 1231,
+  "aspect": 0.639,
+  "white_share": 0.304,
+  "dark_share": 0.214,
+  "saturation": 0.293,
+  "edge_density": 0.046,
+  "text_area": 0.159,
+  "h_seams": 5,
+  "v_seams": 11,
+  "dominant": "#987D75"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 19,
+  "ocr_zh": 0,
+  "ocr_latin": 19,
+  "zh_share": 0.0,
+  "headline_h": 0.0189,
+  "median_h": 0.009,
+  "type_ratio": 2.1,
+  "text_coverage": 0.004,
+  "ocr_text": "HOTEI CONRAD HONG KONG",
+  "blocks": [
+   {
+    "t": "CONRAD",
+    "h": 0.01889534759521483,
+    "x": 0.8272727291814206,
+    "y": 0.05232558220529948,
+    "w": 0.13409090713715888
+   },
+   {
+    "t": "HONG KONG",
+    "h": 0.009000000000000008,
+    "x": 0.8522727265078408,
+    "y": 0.043499999791040134,
+    "w": 0.07727272857522749
+   },
+   {
+    "t": "HOTEI",
+    "h": 0.008720930099487267,
+    "x": 0.8727272722880113,
+    "y": 0.06831395358055725,
+    "w": 0.038636364287613745
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes a sophisticated, indulgent experience through classic food and drink, appealing to luxury hotel guests."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "COOKING IS LIKE LOVE IT SHOULD BE ENTERED INTO WITH ABANDON OR NOT AT ALL",
+   "why_it_won": "Evokes a sophisticated, luxurious dining experience, aligning with the hotel's brand image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Evokes a classic, luxurious dining experience with warm tones and inviting food imagery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant still life evokes luxury dining with minimal text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cooking is like love. It should be entered into with abandon, or not at all.",
+   "why_it_won": "Elevates dining to romance with minimalist elegance and poetic copy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant still life evokes luxury dining with minimal, rich composition."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating composition evokes a sense of indulgence."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cooking is like love...",
+   "why_it_won": "Strong visual appeal and effective messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captivating composition of food and wine."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "1193",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Communion W Ltd",
+ "advertiser": "Communion W Ltd ",
+ "title": "W.W. Magazine Poster Campaign",
+ "md5": "62ef14add6ea57d95a4cd4e5bfe9ec28",
+ "px": 1641,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/143.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:16:05",
+ "A": {
+  "px_w": 1641,
+  "px_h": 1203,
+  "aspect": 1.364,
+  "white_share": 0.547,
+  "dark_share": 0.0,
+  "saturation": 0.099,
+  "edge_density": 0.089,
+  "text_area": 0.29,
+  "h_seams": 5,
+  "v_seams": 1,
+  "dominant": "#CCC3BB"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 131,
+  "ocr_zh": 0,
+  "ocr_latin": 124,
+  "zh_share": 0.0,
+  "headline_h": 0.1003,
+  "median_h": 0.0365,
+  "type_ratio": 2.75,
+  "text_coverage": 0.083,
+  "ocr_text": "DON'T ENTER AUARDS CDMPETITIONS.. IT'S JUST NOT GOOO FUR YOU\" BRUCE ORT “ADUERTISING IS UERY LIMITED IT CAN NEUER SELL PRODUCTS BY ITSELF” DNUKI TAKUYA TITE",
+  "blocks": [
+   {
+    "t": "TITE",
+    "h": 0.10033661346643719,
+    "x": 0.5701444707021649,
+    "y": 0.026444600529276774,
+    "w": 0.10177342987060545
+   },
+   {
+    "t": "FUR YOU\"",
+    "h": 0.04636684381295031,
+    "x": 0.20692117823293824,
+    "y": 0.7310152701742487,
+    "w": 0.13035305786132814
+   },
+   {
+    "t": "CDMPETITIONS..",
+    "h": 0.043787088433196786,
+    "x": 0.2061569126315341,
+    "y": 0.8115058777704813,
+    "w": 0.25637792968750006
+   },
+   {
+    "t": "“ADUERTISING",
+    "h": 0.039842489796803715,
+    "x": 0.2791666667097983,
+    "y": 0.3465211463543245,
+    "w": 0.2083333282470703
+   },
+   {
+    "t": "IT'S JUST NOT GOOO",
+    "h": 0.039772728455505724,
+    "x": 0.2041666715445964,
+    "y": 0.7727272721664779,
+    "w": 0.27916665649414063
+   },
+   {
+    "t": "DON'T ENTER",
+    "h": 0.03970121459128262,
+    "x": 0.20494185995639533,
+    "y": 0.8949522511540732,
+    "w": 0.18749999999999997
+   },
+   {
+    "t": "AUARDS",
+    "h": 0.03646315201242811,
+    "x": 0.20633004299496047,
+    "y": 0.8550357514068097,
+    "w": 0.11931665802001953
+   },
+   {
+    "t": "BY ITSELF”",
+    "h": 0.03194596237245062,
+    "x": 0.3326719257918902,
+    "y": 0.21978094756351974,
+    "w": 0.15301675415039062
+   },
+   {
+    "t": "IT CAN NEUER",
+    "h": 0.031129077219214984,
+    "x": 0.30799572785952956,
+    "y": 0.28300824781345024,
+    "w": 0.17762049865722657
+   },
+   {
+    "t": "IS UERY LIMITED",
+    "h": 0.028046951450072077,
+    "x": 0.25581395039846916,
+    "y": 0.3165075034352186,
+    "w": 0.2296511688232422
+   },
+   {
+    "t": "SELL PRODUCTS",
+    "h": 0.027722771138481317,
+    "x": 0.2790697641749555,
+    "y": 0.25346534711414437,
+    "w": 0.2063953552246094
+   },
+   {
+    "t": "BRUCE ORT",
+    "h": 0.013706853900404603,
+    "x": 0.20759995320652008,
+    "y": 0.696739411608774,
+    "w": 0.04552206039428708
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Uses ironic quotes from industry figures to promote an awards competition, creating intrigue and engagement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "DON'T ENTER AWARDS COMPETITIONS... IT'S JUST NOT GOOD FOR YOU",
+   "why_it_won": "Cleverly uses irony and quotes from industry figures to promote an awards competition."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses quotes from industry figures to ironically promote entering awards, creating a clever and engaging message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold irony challenges industry norms with raw, candid authority."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "DON'T ENTER AWARDS COMPETITIONS... IT'S JUST NOT GOOD FOR YOU",
+   "why_it_won": "Bold irony challenges industry norms with raw, candid portraits."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold ironic quotes challenge advertising norms with striking visuals."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Thought-provoking commentary on the limitations of advertising."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Don't enter awards competitions... it's just not good for you",
+   "why_it_won": "Strong commentary on the nature of advertising"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Thought-provoking quotes on advertising."
+  }
+ }
+}

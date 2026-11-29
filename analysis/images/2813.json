@@ -1,0 +1,134 @@
+{
+ "id": "2813",
+ "year": 2012,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "Well Synergy International Limited",
+ "title": "Tofu / Fish / Shrimp",
+ "md5": "b00f8787643f3c3072f7d87139d492b2",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/B-26-0234_1__Kikkoman-Fish_72dpi.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:19:34",
+ "A": {
+  "px_w": 3400,
+  "px_h": 1831,
+  "aspect": 1.857,
+  "white_share": 0.735,
+  "dark_share": 0.056,
+  "saturation": 0.04,
+  "edge_density": 0.152,
+  "text_area": 0.479,
+  "h_seams": 3,
+  "v_seams": 5,
+  "dominant": "#DCD7D6"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 11,
+  "ocr_zh": 1,
+  "ocr_latin": 5,
+  "zh_share": 0.167,
+  "headline_h": 0.4124,
+  "median_h": 0.4124,
+  "type_ratio": 1.0,
+  "text_coverage": 0.011,
+  "ocr_text": "工RRモSェStェ..",
+  "blocks": [
+   {
+    "t": "工RRモSェStェ..",
+    "h": 0.412398925514721,
+    "x": 0.8590116190339229,
+    "y": 0.36388140183832685,
+    "w": 0.027616301143870703
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Dynamic chopsticks create a sense of irresistible urgency around the dish, highlighting the product's appeal."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "IRRESISTIBLE",
+   "why_it_won": "Cleverly uses chopsticks to create a dynamic, irresistible visual that highlights the product's appeal to Asian cuisine."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of chopsticks as speed lines creates an irresistible, dynamic image for the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Dramatic chopstick burst frames dish, elevating soy sauce to star status."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Dramatic chopstick burst frames dish, elevating soy sauce as essential luxury."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Dramatic chopsticks radiate around fish, emphasizing soy sauce’s bold flavor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative use of visual elements to highlight the dish."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Irresistible Flavor Awaits",
+   "why_it_won": "Strong visual impact and clever use of design elements."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to highlight the dish."
+  }
+ }
+}

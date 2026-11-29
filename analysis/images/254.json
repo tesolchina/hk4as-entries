@@ -1,0 +1,148 @@
+{
+ "id": "254",
+ "year": 1992,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Pounds & Shanks (Hong Kong)",
+ "advertiser": "Canadian Airlines International",
+ "title": "Here I Go Again",
+ "md5": "e6a54c01b29e7c2877df79d21d631046",
+ "px": 1823,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/133.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:07:03",
+ "A": {
+  "px_w": 1823,
+  "px_h": 2160,
+  "aspect": 0.844,
+  "white_share": 0.232,
+  "dark_share": 0.005,
+  "saturation": 0.351,
+  "edge_density": 0.027,
+  "text_area": 0.073,
+  "h_seams": 29,
+  "v_seams": 23,
+  "dominant": "#A1ACBD"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 40,
+  "ocr_zh": 0,
+  "ocr_latin": 37,
+  "zh_share": 0.0,
+  "headline_h": 0.0444,
+  "median_h": 0.0176,
+  "type_ratio": 2.52,
+  "text_coverage": 0.016,
+  "ocr_text": "881 Canadiszn Camadian Airlines Internatioml",
+  "blocks": [
+   {
+    "t": "Canadiszn",
+    "h": 0.04439902835422094,
+    "x": 0.6350133537151409,
+    "y": 0.06355629980045929,
+    "w": 0.24460324069909878
+   },
+   {
+    "t": "Camadian Airlines Internatioml",
+    "h": 0.01763565893526431,
+    "x": 0.6351118748814275,
+    "y": 0.04069767424831905,
+    "w": 0.24440619820042664
+   },
+   {
+    "t": "881",
+    "h": 0.01457794948860447,
+    "x": 0.1394148018211886,
+    "y": 0.276162791130522,
+    "w": 0.02925989711493776
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses birds in flight to symbolize the airline, creating a strong visual metaphor for travel."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly links natural flight with air travel, creating a sense of freedom and aspiration."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of birds transforming into an airplane effectively conveys the airline's brand and aspiration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Geese form airline logo; nature meets brand in elegant visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Geese form airline logo; elegant visual metaphor for flight and brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Geese form airline logo, merging nature and brand seamlessly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating imagery that evokes a sense of freedom and travel."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Fly with Canadian Airlines",
+   "why_it_won": "Effective use of imagery to evoke freedom and travel."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of flight and freedom."
+  }
+ }
+}

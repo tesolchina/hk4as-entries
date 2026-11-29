@@ -1,0 +1,126 @@
+{
+ "id": "3256",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Adidas",
+ "title": "Ball-Beckham",
+ "md5": "b4e5c3b1f74f833b6dc548c6260bf216",
+ "px": 1303,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/007.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:52:26",
+ "A": {
+  "px_w": 1303,
+  "px_h": 1092,
+  "aspect": 1.193,
+  "white_share": 0.953,
+  "dark_share": 0.029,
+  "saturation": 0.022,
+  "edge_density": 0.01,
+  "text_area": 0.045,
+  "h_seams": 32,
+  "v_seams": 41,
+  "dominant": "#F2F2F2"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a visual pun of a football-shaped missile to convey the idea that football isn't always round, implying unpredictability."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "足球,未必是圓的。",
+   "why_it_won": "Clever visual pun on a football, implying it's not always round when kicked hard."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a soccer ball as a missile is clever and unexpected, creating a memorable image that challenges perceptions."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Deconstructs soccer ball into missile—sharp visual pun on precision."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "足球,未必是圓的。",
+   "why_it_won": "Visual pun redefines soccer ball as missile—bold, ironic, unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Deconstructs soccer ball into missile, critiquing violence in sports."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a powerful message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "A different kind of missile",
+   "why_it_won": "Clever use of imagery to convey a strong message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a message."
+  }
+ }
+}

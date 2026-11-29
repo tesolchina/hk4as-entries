@@ -1,0 +1,211 @@
+{
+ "id": "607",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Gallery 13",
+ "title": "Urinal",
+ "md5": "c2358b9869680dccecc997042a6564f0",
+ "px": 484,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/027.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:32:16",
+ "A": {
+  "px_w": 484,
+  "px_h": 753,
+  "aspect": 0.643,
+  "white_share": 0.068,
+  "dark_share": 0.359,
+  "saturation": 0.12,
+  "edge_density": 0.1,
+  "text_area": 0.435,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#51514D"
+ },
+ "B": {
+  "ocr_blocks": 26,
+  "ocr_chars": 432,
+  "ocr_zh": 0,
+  "ocr_latin": 414,
+  "zh_share": 0.0,
+  "headline_h": 0.0396,
+  "median_h": 0.0158,
+  "type_ratio": 2.51,
+  "text_coverage": 0.113,
+  "ocr_text": "Some galleries would callit a symbolof tfe proletarian struggle ofthe everyday obyect fo assert ils relevance in a socrely obsessed wih malerial luxury. IF YOU'D UIKE THE CHANCE TO BUY FINE ANY WITHOUY HAVING TO KNOUR THE PRETENIE THE ARY SCENE,THENWE INVITE YOU TO CONE TO THE QALLIRY U AUCTION, OUR COLLECTION REPRESENTS SOHE OF THE DEST CONTEHFORARY ANT THON CHINA AND HONGOLIA, LOCATIONI CITY HALL EXHIDIYION HALL （LOWER BLOCKA PREVICUI NOV. 23RD & ZAYH, AUCTIONI NOV. 2STH. Gallery13 OOe call if ourmen's poom.",
+  "blocks": [
+   {
+    "t": "malerial luxury.",
+    "h": 0.039641803741455095,
+    "x": 0.1545299667353671,
+    "y": 0.4013210391019054,
+    "w": 0.2629342086578417
+   },
+   {
+    "t": "ofthe everyday",
+    "h": 0.03500816726684575,
+    "x": 0.15980612365292468,
+    "y": 0.6445163421106815,
+    "w": 0.251657844887551
+   },
+   {
+    "t": "a symbolof tfe",
+    "h": 0.0334277725219726,
+    "x": 0.1662847362309166,
+    "y": 0.7430314607881097,
+    "w": 0.24066916743110905
+   },
+   {
+    "t": "proletarian struggle",
+    "h": 0.030744186401367224,
+    "x": 0.12189615869226804,
+    "y": 0.6959999999029818,
+    "w": 0.32505644090809677
+   },
+   {
+    "t": "Some galleries",
+    "h": 0.030593023300170885,
+    "x": 0.16704288976262394,
+    "y": 0.8415000002217246,
+    "w": 0.23927765129884332
+   },
+   {
+    "t": "obyect fo assert",
+    "h": 0.030341245651245075,
+    "x": 0.16911508653090734,
+    "y": 0.5996549587256312,
+    "w": 0.23739059234666599
+   },
+   {
+    "t": "in a socrely",
+    "h": 0.02761627960205082,
+    "x": 0.19638826425956232,
+    "y": 0.4999999997535842,
+    "w": 0.18058690238703465
+   },
+   {
+    "t": "obsessed wih",
+    "h": 0.027410518646240223,
+    "x": 0.17815291806917286,
+    "y": 0.4572249732503987,
+    "w": 0.2193149311546219
+   },
+   {
+    "t": "Gallery13",
+    "h": 0.026728968620300275,
+    "x": 0.6161579262340895,
+    "y": 0.8572750510703142,
+    "w": 0.18754870709883475
+   },
+   {
+    "t": "ils relevance",
+    "h": 0.02493051147460934,
+    "x": 0.18487717490733885,
+    "y": 0.5558486978785999,
+    "w": 0.20360908093014923
+   },
+   {
+    "t": "OOe call if",
+    "h": 0.023255813598632824,
+    "x": 0.6320541774107065,
+    "y": 0.22238372112806015,
+    "w": 0.15801354107181909
+   },
+   {
+    "t": "would callit",
+    "h": 0.02180232620239264,
+    "x": 0.1896162554477659,
+    "y": 0.8008720927393453,
+    "w": 0.1963882564942166
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a urinal to mock art world pretentiousness, inviting people to an auction without the usual snobbery."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Some galleries would call it a symbol of the proletarian struggle... We call it our men's room.",
+   "why_it_won": "Cleverly uses a urinal to mock art world pretension, while promoting an accessible art auction."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad cleverly uses irony by presenting a urinal as high art, then revealing its true purpose, making it memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty visual pun elevates urinal to high art, mocking pretension."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "We call it our men's room.",
+   "why_it_won": "Sharp visual pun mocks art world pretension with urinal as high art."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty visual pun recontextualizes urinal as high art, mocking pretension."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of everyday object to challenge art norms."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "We call it our men's room.",
+   "why_it_won": "Clever use of irony to challenge art norms."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Challenges perceptions of art and everyday objects."
+  }
+ }
+}

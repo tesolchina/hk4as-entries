@@ -1,0 +1,126 @@
+{
+ "id": "614",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Pearl & Dean ",
+ "title": "Big Ego",
+ "md5": "b4017d10922c75c7bd0970bcd9a50b73",
+ "px": 1080,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/035.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:32:44",
+ "A": {
+  "px_w": 1080,
+  "px_h": 1554,
+  "aspect": 0.695,
+  "white_share": 0.13,
+  "dark_share": 0.074,
+  "saturation": 0.426,
+  "edge_density": 0.068,
+  "text_area": 0.241,
+  "h_seams": 8,
+  "v_seams": 6,
+  "dominant": "#6880AF"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly illustrates the power of subway advertising by showing a person's head as a poster, emphasizing reach."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "唯有用貝營地鐵海報方可實現的想法。",
+   "why_it_won": "Clever visual pun illustrating the power of advertising to bring ideas to life."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a photograph as a head, symbolizing the power of photography to capture ideas."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold caricature + text synergy creates memorable brand statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "猜 唯有用貝登地鐵海報方可實現的想法。",
+   "why_it_won": "Bold caricature + ironic text creates memorable, witty brand statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Satirical take on oversized ego and media self-image."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey the message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Creative vision through a unique lens",
+   "why_it_won": "Clever use of visual pun to convey message"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

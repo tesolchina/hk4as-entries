@@ -1,0 +1,169 @@
+{
+ "id": "478",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "South China Morning Post ",
+ "title": "Flower",
+ "md5": "590f6606ee16548ba36909b082d5bbd8",
+ "px": 1614,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/021b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:20:58",
+ "A": {
+  "px_w": 1614,
+  "px_h": 1224,
+  "aspect": 1.319,
+  "white_share": 0.854,
+  "dark_share": 0.006,
+  "saturation": 0.086,
+  "edge_density": 0.047,
+  "text_area": 0.152,
+  "h_seams": 6,
+  "v_seams": 13,
+  "dominant": "#F3E4E1"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 183,
+  "ocr_zh": 0,
+  "ocr_latin": 174,
+  "zh_share": 0.0,
+  "headline_h": 0.6149,
+  "median_h": 0.0186,
+  "type_ratio": 33.06,
+  "text_coverage": 0.035,
+  "ocr_text": "ELNEWHSINnd TWLIdYO HOYE ONIHE M GINOHS HO OR IS THIS JUST A PAIR OF BIRDS PREPARING FOR SPRING？ OR IS GINSENG REALLY AN APHRODISIAC？ IS THIS WHAT MOUNT PINATUBO IS UP TO IN 1994？ South China Mornine Prst- GET IT IN WRITING.",
+  "blocks": [
+   {
+    "t": "OR IS THIS JUST A PAIR OF BIRDS PREPARING FOR SPRING？",
+    "h": 0.614942525496269,
+    "x": 0.09738370094128984,
+    "y": 0.2279693541220762,
+    "w": 0.014534923553466805
+   },
+   {
+    "t": "OR IS GINSENG REALLY AN APHRODISIAC？",
+    "h": 0.4386973116831918,
+    "x": 0.8779069600951084,
+    "y": 0.31609195992708217,
+    "w": 0.015988402843475358
+   },
+   {
+    "t": "ELNEWHSINnd TWLIdYO HOYE ONIHE M GINOHS HO",
+    "h": 0.019387074070429722,
+    "x": 0.29069767082797443,
+    "y": 0.8678160922491767,
+    "w": 0.4098837280273438
+   },
+   {
+    "t": "GET IT IN WRITING.",
+    "h": 0.01781002638522433,
+    "x": 0.7979651197520146,
+    "y": 0.05145118740887655,
+    "w": 0.15261627197265626
+   },
+   {
+    "t": "IS THIS WHAT MOUNT PINATUBO IS UP TO IN 1994？",
+    "h": 0.01734247245385967,
+    "x": 0.2965116218066219,
+    "y": 0.18582375453236022,
+    "w": 0.39680233764648437
+   },
+   {
+    "t": "South China Mornine Prst-",
+    "h": 0.01385224274406327,
+    "x": 0.8183139528763487,
+    "y": 0.09168865424959316,
+    "w": 0.11773255920410164
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses ambiguous imagery and questions to highlight the need for reliable information from the newspaper."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "GET IT IN WRITING.",
+   "why_it_won": "Cleverly uses ambiguous imagery and questions to highlight the need for clear, written information from the newspaper."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the birds/volcano/ginseng root is clever, and the text highlights the ambiguity effectively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns provoke thought on serious topics with wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "IS THIS WHAT MOUNT PINATUBO IS UP TO IN 1994?",
+   "why_it_won": "Visual pun on birds/ginseng with dark political irony, bold and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on Mount Pinatubo’s eruption with birds and ginseng."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to provoke thought."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Is this just a pair of birds preparing for spring?",
+   "why_it_won": "Clever use of imagery to provoke thought."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to provoke thought."
+  }
+ }
+}

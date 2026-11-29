@@ -1,0 +1,148 @@
+{
+ "id": "1613",
+ "year": 2005,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike CHBL",
+ "md5": "00751725e3b801401ae8cdf6c8d2b9b4",
+ "px": 496,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/047.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:38:29",
+ "A": {
+  "px_w": 496,
+  "px_h": 724,
+  "aspect": 0.685,
+  "white_share": 0.024,
+  "dark_share": 0.0,
+  "saturation": 0.282,
+  "edge_density": 0.072,
+  "text_area": 0.275,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#8D796C"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 31,
+  "ocr_zh": 31,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.6606,
+  "median_h": 0.4104,
+  "type_ratio": 1.61,
+  "text_coverage": 0.508,
+  "ocr_text": "盖帽盖掉也仰臾論贝 但大就能衰为 光就来自无題 中国高中男子监蓮联寶",
+  "blocks": [
+   {
+    "t": "盖帽盖掉也仰臾論贝",
+    "h": 0.6605740356445313,
+    "x": 0.5209737249222745,
+    "y": 0.3533408761491539,
+    "w": 0.49738729435161944
+   },
+   {
+    "t": "但大就能衰为 光就来自无題",
+    "h": 0.4103581848144531,
+    "x": 0.4628704875203912,
+    "y": 0.5900825409693853,
+    "w": 0.29597147920705974
+   },
+   {
+    "t": "中国高中男子监蓮联寶",
+    "h": 0.27701651000976557,
+    "x": 0.7866762356773542,
+    "y": 0.21132296610518464,
+    "w": 0.21024096412380255
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Boldly uses propaganda art style to promote basketball, challenging norms and inspiring action with strong visual impact."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "盖帽盖掉他们的偏见",
+   "why_it_won": "Strong visual metaphor and bold design effectively convey a message of defiance and aspiration in sports."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The bold, propaganda-style illustration and text create a powerful, aspirational message for basketball players."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold scale contrast inspires youth to defy limits"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "盖帽盖掉地心的偏见",
+   "why_it_won": "Bold visual metaphor challenges prejudice through sport's universal power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor challenges bias in sports"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative blend of sports and cultural commentary."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Unleash Your Potential",
+   "why_it_won": "Strong visual impact and cultural commentary."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a powerful message."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "114",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "The Ball Partnership",
+ "advertiser": "Hwa Kay Thai (HK) Ltd",
+ "title": "I Didn't Mean to Turn You On",
+ "md5": "5954a2550303c6d346c0249c3bc21fe5",
+ "px": 504,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/074c.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:48:42",
+ "A": {
+  "px_w": 504,
+  "px_h": 1497,
+  "aspect": 0.337,
+  "white_share": 0.864,
+  "dark_share": 0.077,
+  "saturation": 0.048,
+  "edge_density": 0.06,
+  "text_area": 0.196,
+  "h_seams": 37,
+  "v_seams": 13,
+  "dominant": "#E4E3E2"
+ },
+ "B": {
+  "ocr_blocks": 32,
+  "ocr_chars": 380,
+  "ocr_zh": 0,
+  "ocr_latin": 375,
+  "zh_share": 0.0,
+  "headline_h": 0.0231,
+  "median_h": 0.0197,
+  "type_ratio": 1.17,
+  "text_coverage": 0.22,
+  "ocr_text": "B RONZ E Advertiser HWA KAY THAI DEVELOPMENT CO LTD Product/ Seruice PUMA JEANS Entry Title I DIDN'T MEAN TO TURN YOU ON Agency THE BALL PARTNERSHIP Creative Director MIKE CHU Writer MIKE CHU Art Director MIKE CHU/SHEILA SHEE Client Sereice RONALD YUE Agency Producer ANGELA LEE Production House SHOOTING GALLERY Director LARRY SHIU Cameraman LARRY SHIU Editor NELSON NG - TOUCHES LTD. Song Singer ROBERT PALMER Production House Producer EDMUND CHEUNG",
+  "blocks": [
+   {
+    "t": "NELSON NG - TOUCHES LTD.",
+    "h": 0.02308278846740719,
+    "x": 0.18257184349432762,
+    "y": 0.12177595917407691,
+    "w": 0.6428466706318389
+   },
+   {
+    "t": "EDMUND CHEUNG",
+    "h": 0.022601123809814383,
+    "x": 0.2875000022813357,
+    "y": 0.030898876288425803,
+    "w": 0.4291666636481129
+   },
+   {
+    "t": "I DIDN'T MEAN TO TURN YOU ON",
+    "h": 0.022041729927062992,
+    "x": 0.11215086225257327,
+    "y": 0.5812932172586853,
+    "w": 0.7548819069338835
+   },
+   {
+    "t": "THE BALL PARTNERSHIP",
+    "h": 0.02136398029327391,
+    "x": 0.2160178907891477,
+    "y": 0.5351984290466028,
+    "w": 0.5514027400257325
+   },
+   {
+    "t": "Production House Producer",
+    "h": 0.021224719047546303,
+    "x": 0.2375000059624219,
+    "y": 0.04899999982699699,
+    "w": 0.5291666545924518
+   },
+   {
+    "t": "Production House",
+    "h": 0.021157302856445348,
+    "x": 0.3166666710909005,
+    "y": 0.2780000003995574,
+    "w": 0.35416665912028233
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.020812889099121046,
+    "x": 0.3827638456927014,
+    "y": 0.5997262659992955,
+    "w": 0.21797388455988043
+   },
+   {
+    "t": "RONALD YUE",
+    "h": 0.020549181938171346,
+    "x": 0.341423138190658,
+    "y": 0.3520849601354894,
+    "w": 0.3088203905597992
+   },
+   {
+    "t": "MIKE CHU/SHEILA SHEE",
+    "h": 0.020376516342163087,
+    "x": 0.22881426164314148,
+    "y": 0.3982459191289881,
+    "w": 0.5340872291995086
+   },
+   {
+    "t": "LARRY SHIU",
+    "h": 0.02033601284027098,
+    "x": 0.35396428921705286,
+    "y": 0.2145510952101488,
+    "w": 0.283738088183304
+   },
+   {
+    "t": "PUMA JEANS",
+    "h": 0.020316089630126877,
+    "x": 0.3456424775471693,
+    "y": 0.627482404644917,
+    "w": 0.29204837787752685
+   },
+   {
+    "t": "ANGELA LEE",
+    "h": 0.020222984313964854,
+    "x": 0.3498359722874373,
+    "y": 0.30730423837768284,
+    "w": 0.29199472308512614
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The bronze medal is clearly displayed, indicating an award. The text provides all necessary details about the winning entry."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It provides credits for an ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "This is an entry board for an award, not an advertisement. It provides credits for a campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on coin and jeans, minimalist impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "I DIDN'T MEAN TO TURN YOU ON",
+   "why_it_won": "Minimalist object with double entendre headline creates intrigue."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'turn you on' with coin design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative concept and execution resonated with the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "I DIDN'T MEAN TO TURN YOU ON",
+   "why_it_won": "Strong visual representation of the product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative concept and execution stood out in the competition."
+  }
+ }
+}

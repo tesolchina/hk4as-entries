@@ -1,0 +1,134 @@
+{
+ "id": "1608",
+ "year": 2005,
+ "group": "Design & Craft",
+ "medal": "Gold",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike 2008ing- Bicycle",
+ "md5": "52939af7806bafbff1c3d81fec37f65d",
+ "px": 1758,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/219.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:38:20",
+ "A": {
+  "px_w": 1758,
+  "px_h": 942,
+  "aspect": 1.866,
+  "white_share": 0.183,
+  "dark_share": 0.188,
+  "saturation": 0.162,
+  "edge_density": 0.054,
+  "text_area": 0.236,
+  "h_seams": 4,
+  "v_seams": 0,
+  "dominant": "#7D6F6C"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 5,
+  "ocr_zh": 5,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0369,
+  "median_h": 0.0369,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "各部进行时",
+  "blocks": [
+   {
+    "t": "各部进行时",
+    "h": 0.03689244434015071,
+    "x": 0.8647384567912598,
+    "y": 0.11028006606207708,
+    "w": 0.09465099334716798
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the grit and determination of everyday athletes, aligning with the brand's spirit of perseverance."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "备战进行时",
+   "why_it_won": "Captures the grit and determination of everyday people, aligning with the brand's ethos of perseverance."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The series of photos effectively captures the daily grind and effort, culminating in a powerful brand message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Raw urban grit, motion blur, and Nike’s bold red logo create visceral energy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "备战进行时",
+   "why_it_won": "Raw urban grit meets brand energy; visual storytelling elevates mundane to epic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Raw urban life, motion blur, gritty realism captures daily struggle."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of everyday life and movement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Running Through Life's Challenges",
+   "why_it_won": "Captures the essence of perseverance in daily life."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of everyday life with a unique perspective."
+  }
+ }
+}

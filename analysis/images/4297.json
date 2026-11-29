@@ -1,0 +1,183 @@
+{
+ "id": "4297",
+ "year": 2025,
+ "group": "Promo & Direct",
+ "medal": "Merit",
+ "agency": "Dentsu Creative",
+ "advertiser": "Lee Kum Kee Group",
+ "title": "UNESCO x LKK Global - Forever Flavors Project",
+ "md5": "8660ab1c4b5ffbd2cd53b3eb9a0a2ad5",
+ "px": 800,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2025/J-198-0129_2__bUNESCO%20x%20LKK_Campaign%20KV.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T03:00:44",
+ "A": {
+  "px_w": 800,
+  "px_h": 450,
+  "aspect": 1.778,
+  "white_share": 0.004,
+  "dark_share": 0.274,
+  "saturation": 0.472,
+  "edge_density": 0.071,
+  "text_area": 0.243,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#604A37"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 88,
+  "ocr_zh": 13,
+  "ocr_latin": 71,
+  "zh_share": 0.155,
+  "headline_h": 0.1534,
+  "median_h": 0.0367,
+  "type_ratio": 4.18,
+  "text_coverage": 0.145,
+  "ocr_text": "。FOREVER FLAVCORS PROJECT F 忘不了的味道。档案计划 VING ARCHIVE OF UNFORGETTABLE FLAVORS unesco •李錦記： LEE KUMKEE",
+  "blocks": [
+   {
+    "t": "FLAVCORS",
+    "h": 0.153388407895239,
+    "x": 0.2662924098276094,
+    "y": 0.4746991153403426,
+    "w": 0.4674527893066407
+   },
+   {
+    "t": "。FOREVER",
+    "h": 0.087599264791973,
+    "x": 0.31703148599493836,
+    "y": 0.6355902396000079,
+    "w": 0.29277883911132807
+   },
+   {
+    "t": "PROJECT F",
+    "h": 0.07384761993245592,
+    "x": 0.39487806820937565,
+    "y": 0.3963853209243988,
+    "w": 0.284444091796875
+   },
+   {
+    "t": "•李錦記：",
+    "h": 0.03692892897827793,
+    "x": 0.5390418660569102,
+    "y": 0.08076233968258961,
+    "w": 0.0861604537963867
+   },
+   {
+    "t": "忘不了的味道。档案计划",
+    "h": 0.03643954498941482,
+    "x": 0.3851744203140971,
+    "y": 0.25222024808708654,
+    "w": 0.23255813598632813
+   },
+   {
+    "t": "unesco",
+    "h": 0.031473796702193524,
+    "x": 0.41712208915453153,
+    "y": 0.07704660685771791,
+    "w": 0.09162791442871088
+   },
+   {
+    "t": "VING ARCHIVE OF UNFORGETTABLE FLAVORS",
+    "h": 0.025869330546783975,
+    "x": 0.31540697880426477,
+    "y": 0.21391752583052237,
+    "w": 0.4040697631835937
+   },
+   {
+    "t": "LEE KUMKEE",
+    "h": 0.0225502644296649,
+    "x": 0.5493195558860954,
+    "y": 0.06346713600894838,
+    "w": 0.0612446098327637
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Evokes nostalgia and cultural preservation through authentic, heartwarming family moments centered around food."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "FOREVER FLAVORS PROJECT",
+   "why_it_won": "Effectively uses a collage of authentic moments to evoke warmth and connection through food, aligning with the project's theme."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "The collage of diverse, happy people enjoying food creates a warm, inviting, and aspirational feeling, effectively conveying the project's theme."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotionally resonant cultural archive of shared meals"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "FOREVER FLAVORS PROJECT",
+   "why_it_won": "Emotionally resonant collage celebrating cultural heritage through food and family."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrates global food heritage with emotional, authentic human moments."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Celebrates cultural heritage through shared culinary experiences."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "FOREVER FLAVOURS PROJECT",
+   "why_it_won": "Celebrates cultural heritage through shared culinary experiences."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Celebrates cultural diversity through shared culinary experiences."
+  }
+ }
+}

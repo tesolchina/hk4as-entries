@@ -1,0 +1,141 @@
+{
+ "id": "655",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Government Info Services Dept.",
+ "title": "This Film",
+ "md5": "239a895eecfada3c59b23801ae081e20",
+ "px": 522,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/090.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:35:48",
+ "A": {
+  "px_w": 522,
+  "px_h": 2220,
+  "aspect": 0.235,
+  "white_share": 0.146,
+  "dark_share": 0.575,
+  "saturation": 0.24,
+  "edge_density": 0.094,
+  "text_area": 0.357,
+  "h_seams": 31,
+  "v_seams": 1,
+  "dominant": "#4E4B49"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 20,
+  "ocr_zh": 15,
+  "ocr_latin": 4,
+  "zh_share": 0.789,
+  "headline_h": 0.0195,
+  "median_h": 0.015,
+  "type_ratio": 1.3,
+  "text_coverage": 0.017,
+  "ocr_text": "生命冇 TAKE2 請小心演繹 防止灣少年舞行",
+  "blocks": [
+   {
+    "t": "生命冇 TAKE2 請小心演繹",
+    "h": 0.019481762035472916,
+    "x": 0.13703681558570593,
+    "y": 0.11195927463182831,
+    "w": 0.725878309929508
+   },
+   {
+    "t": "防止灣少年舞行",
+    "h": 0.010566811948209187,
+    "x": 0.38304066399625214,
+    "y": 0.04270875857916001,
+    "w": 0.22558533825636828
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful sequence of images from a well-known film effectively conveys the message of no second chances in life."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "生命冇 TAKE 2 請小心演繹",
+   "why_it_won": "Powerful visual narrative using film stills to convey the irreversible consequences of violence, effectively supporting the headline."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequential images create a narrative of danger and consequence, effectively conveying the urgent message about life's finality."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful film stills warn youth against crime with cinematic gravity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "生命冇TAKE 2 請小心演繹",
+   "why_it_won": "Dramatic film stills + stark warning create visceral anti-gang violence impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful anti-gambling message through cinematic drama and stark visuals."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures intense emotions and storytelling through powerful imagery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Life Take 2: A Heartfelt Reminder",
+   "why_it_won": "Strong emotional narrative and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures intense emotions and storytelling through visual narrative."
+  }
+ }
+}

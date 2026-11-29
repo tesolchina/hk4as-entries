@@ -1,0 +1,204 @@
+{
+ "id": "1306",
+ "year": 2002,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "SPCA",
+ "title": "Recycle Bin",
+ "md5": "b0cc14da5c7b6935f87dce7df6050417",
+ "px": 2326,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/143.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:22:15",
+ "A": {
+  "px_w": 2326,
+  "px_h": 1794,
+  "aspect": 1.297,
+  "white_share": 0.121,
+  "dark_share": 0.071,
+  "saturation": 0.153,
+  "edge_density": 0.047,
+  "text_area": 0.127,
+  "h_seams": 13,
+  "v_seams": 6,
+  "dominant": "#80877C"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 72,
+  "ocr_zh": 65,
+  "ocr_latin": 4,
+  "zh_share": 0.942,
+  "headline_h": 0.0284,
+  "median_h": 0.0208,
+  "type_ratio": 1.37,
+  "text_coverage": 0.019,
+  "ocr_text": "廢紙回收 鋁罐回收 膠樽回收 寵物生命恕無回收 变物續境衛生署 食物河境街牛聚 食物環境衛生署 愛護動物協會 請勿愛完即棄，養之前，想清楚。 SPCA 愛護動物協會",
+  "blocks": [
+   {
+    "t": "請勿愛完即棄，養之前，想清楚。",
+    "h": 0.02842809364548493,
+    "x": 0.6017441911573344,
+    "y": 0.0696766999351528,
+    "w": 0.2238371989282163
+   },
+   {
+    "t": "鋁罐回收",
+    "h": 0.024793438821067437,
+    "x": 0.3269995935217399,
+    "y": 0.5328010213711637,
+    "w": 0.06402406831906976
+   },
+   {
+    "t": "膠樽回收",
+    "h": 0.024308554437779684,
+    "x": 0.5361636127004172,
+    "y": 0.5339850825114691,
+    "w": 0.06430068143154155
+   },
+   {
+    "t": "SPCA",
+    "h": 0.02282856672238076,
+    "x": 0.8735178942762385,
+    "y": 0.09216387111310387,
+    "w": 0.05383630426198582
+   },
+   {
+    "t": "廢紙回收",
+    "h": 0.020970270120712176,
+    "x": 0.12206680887698919,
+    "y": 0.534712605610477,
+    "w": 0.05964545186798016
+   },
+   {
+    "t": "寵物生命恕無回收",
+    "h": 0.020766017960598293,
+    "x": 0.7499999987057574,
+    "y": 0.5310734464993168,
+    "w": 0.10174418848747846
+   },
+   {
+    "t": "愛護動物協會",
+    "h": 0.019794568303170945,
+    "x": 0.873479451396567,
+    "y": 0.07296523958292656,
+    "w": 0.07862249162826473
+   },
+   {
+    "t": "食物環境衛生署",
+    "h": 0.013486971158779393,
+    "x": 0.5784685481216028,
+    "y": 0.3764956862849633,
+    "w": 0.059632672796142816
+   },
+   {
+    "t": "变物續境衛生署",
+    "h": 0.013440910921979299,
+    "x": 0.16424418601868104,
+    "y": 0.38015607588823197,
+    "w": 0.06104651178046741
+   },
+   {
+    "t": "食物河境街牛聚",
+    "h": 0.011312031825649216,
+    "x": 0.3706395346452726,
+    "y": 0.3766478341839532,
+    "w": 0.05959302356093482
+   },
+   {
+    "t": "愛護動物協會",
+    "h": 0.011299435244488953,
+    "x": 0.7979651158074521,
+    "y": 0.37288135584356485,
+    "w": 0.055232558902337026
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the familiar recycling bin format to deliver a powerful message about pet abandonment, creating a strong visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "寵物生命恕無回收",
+   "why_it_won": "Clever visual pun using recycling bins to highlight the irreversible nature of pet abandonment."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses irony by placing pets in a \"no recycling\" bin, highlighting that pets are not disposable items like other waste."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns trash bins into anti-pet-abuse statement with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "請勿愛完即棄, 養之前, 想清楚。",
+   "why_it_won": "Uses recycling bins to shock viewers into responsible pet ownership."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Contrasts recycling bins with pet abandonment, urging responsible ownership."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative recycling awareness through clever visual representation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "請勿要亮即棄，養之前，想清楚。",
+   "why_it_won": "Effective visual communication of recycling message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Promotes recycling through clear visual representation."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "2922",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong Ltd",
+ "advertiser": "Liby",
+ "title": "Roach at Higway",
+ "md5": "2c1bfe52149ada0db5e0a05c098f1dc1",
+ "px": 3175,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/A-4-0412.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:46:49",
+ "A": {
+  "px_w": 3175,
+  "px_h": 2531,
+  "aspect": 1.254,
+  "white_share": 0.005,
+  "dark_share": 0.421,
+  "saturation": 0.463,
+  "edge_density": 0.011,
+  "text_area": 0.031,
+  "h_seams": 29,
+  "v_seams": 39,
+  "dominant": "#5D4738"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses irony by placing a kitchen cleaner in a desolate outdoor setting, humorously implying its power to clean anything, anywhere."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The ad uses a visual pun to humorously connect a dirty road with the need for cleaning, creating an unexpected and memorable message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses personification and irony to suggest that even a bear would leave its home for a cleaner kitchen."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Giant cockroach with suitcase on road—absurd, memorable visual pun for cleaning."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "LIBY. For cleaner kitchens.",
+   "why_it_won": "Visual pun: cockroach with suitcase implies escape from clean kitchens."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Giant cockroach with suitcase on road implies kitchen infestation humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual metaphor for cleanliness in unexpected places."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "LIBY. For cleaner kitchens.",
+   "why_it_won": "Strong visual impact with a clear message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captivating sunset evokes a sense of tranquility."
+  }
+ }
+}

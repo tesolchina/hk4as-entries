@@ -1,0 +1,211 @@
+{
+ "id": "3120",
+ "year": 2013,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Leo Burnett, Hong Kong",
+ "advertiser": "Casablanca",
+ "title": "Sleep Mode",
+ "md5": "21a094a13e45d51adc6bba61d6fed477",
+ "px": 1000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2013/A-2-0076.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:20:42",
+ "A": {
+  "px_w": 1000,
+  "px_h": 715,
+  "aspect": 1.399,
+  "white_share": 0.346,
+  "dark_share": 0.035,
+  "saturation": 0.025,
+  "edge_density": 0.058,
+  "text_area": 0.23,
+  "h_seams": 5,
+  "v_seams": 5,
+  "dominant": "#D5D5D4"
+ },
+ "B": {
+  "ocr_blocks": 24,
+  "ocr_chars": 715,
+  "ocr_zh": 0,
+  "ocr_latin": 673,
+  "zh_share": 0.0,
+  "headline_h": 0.0725,
+  "median_h": 0.0204,
+  "type_ratio": 3.55,
+  "text_coverage": 0.129,
+  "ocr_text": "SELLING SLEEPING PRODUCTS ON SLEEPING COMPUTERS 10:30 SLEEP MODE BY CASABLANCA Topromote Casablanca as a brand focused on quality bedding products, we created a direct channel by turning your computer's generic sleep mode into a personalized Casablanca showroom. RESULT - Thousands of downtoads in the first week. -11,500 computers became interactive showrooms for our brand. for $0rent. - Sales increased 10% in the first week and continue to grow. SCASABLANCA™ • DOWNLOAD THE SLEEP MODE Tradftional screen saver transforrs into personalized Casablanca showroom 1.With face-mapping technology, wo took your portrait picture. 2 Parscnalized your computer's sloep mado. 3.See yourself sleepinc perfectty on Casabtanca products in slees mode and fil your dreams with content fromn your faccbook feed. A.Push promotion offers In real-time.",
+  "blocks": [
+   {
+    "t": "SELLING SLEEPING",
+    "h": 0.07250637774700885,
+    "x": 0.02025813293848728,
+    "y": 0.8753321770414608,
+    "w": 0.27198373413085936
+   },
+   {
+    "t": "SLEEPING COMPUTERS",
+    "h": 0.07137699794102392,
+    "x": 0.020348841054820297,
+    "y": 0.6971544703069086,
+    "w": 0.32412789916992185
+   },
+   {
+    "t": "PRODUCTS ON",
+    "h": 0.07102138812725356,
+    "x": 0.021639314062590755,
+    "y": 0.7876600376802572,
+    "w": 0.20526788330078125
+   },
+   {
+    "t": "SLEEP MODE BY CASABLANCA",
+    "h": 0.03252032620089873,
+    "x": 0.021802324441535348,
+    "y": 0.6178861783776141,
+    "w": 0.1729651184082031
+   },
+   {
+    "t": "SCASABLANCA™",
+    "h": 0.02898262797535711,
+    "x": 0.024539219059351778,
+    "y": 0.326424292878299,
+    "w": 0.10493275451660156
+   },
+   {
+    "t": "RESULT",
+    "h": 0.02896256346802606,
+    "x": 0.02317176207254336,
+    "y": 0.47535611672515465,
+    "w": 0.04377275466918945
+   },
+   {
+    "t": "bedding products, we created a direct channel by turning",
+    "h": 0.0244145133278586,
+    "x": 0.02317820931744549,
+    "y": 0.5649795048084088,
+    "w": 0.28214025878906257
+   },
+   {
+    "t": "- Sales increased 10% in the first week and continue to grow.",
+    "h": 0.024233595307890377,
+    "x": 0.02174667374379598,
+    "y": 0.3737604534147072,
+    "w": 0.3024584655761719
+   },
+   {
+    "t": "10:30",
+    "h": 0.022576610191718638,
+    "x": 0.4796511630258302,
+    "y": 0.753846153920089,
+    "w": 0.04069767379760747
+   },
+   {
+    "t": "Casablanca showroom.",
+    "h": 0.021877135430182548,
+    "x": 0.02309602033721633,
+    "y": 0.5201840819359085,
+    "w": 0.12099191284179686
+   },
+   {
+    "t": "-11,500 computers became interactive showrooms for",
+    "h": 0.020527034039263925,
+    "x": 0.021802331898117557,
+    "y": 0.42073170734434495,
+    "w": 0.2747092895507813
+   },
+   {
+    "t": "our brand. for $0rent.",
+    "h": 0.020507134924401815,
+    "x": 0.03052325706552746,
+    "y": 0.3983739837841088,
+    "w": 0.11191860198974608
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of screensavers as a personalized showroom, driving engagement and sales effectively."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "SELLING SLEEPING PRODUCTS ON SLEEPING COMPUTERS",
+   "why_it_won": "Innovative use of screensaver for product promotion, creating interactive showrooms and driving sales."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly transforms a computer's sleep mode into a personalized showroom, creating an engaging and direct marketing channel."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns screensavers into branded sleep showrooms cleverly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Selling Sleeping Products on Sleeping Computers",
+   "why_it_won": "Clever tech twist turns screensavers into immersive brand experiences."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns sleep mode into branded showroom, clever tech integration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of technology to engage consumers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Selling Sleeping Products on Sleeping Computers",
+   "why_it_won": "Innovative approach to engage users with sleep products."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of technology to engage consumers."
+  }
+ }
+}

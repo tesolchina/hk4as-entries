@@ -1,0 +1,127 @@
+{
+ "id": "989",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "TBWA\\Hong Kong",
+ "advertiser": "Samsonite Asia Ltd ",
+ "title": "Souvenirproof",
+ "md5": "d8852fe76b73f66464c13600d08cedf1",
+ "px": 1093,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/038.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:08:00",
+ "A": {
+  "px_w": 1093,
+  "px_h": 592,
+  "aspect": 1.846,
+  "white_share": 0.13,
+  "dark_share": 0.308,
+  "saturation": 0.221,
+  "edge_density": 0.067,
+  "text_area": 0.201,
+  "h_seams": 3,
+  "v_seams": 0,
+  "dominant": "#575860"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 13,
+  "ocr_zh": 0,
+  "ocr_latin": 13,
+  "zh_share": 0.0,
+  "headline_h": 0.0592,
+  "median_h": 0.0592,
+  "type_ratio": 1.0,
+  "text_coverage": 0.023,
+  "ocr_text": "SOUVENIRPROOF",
+  "blocks": [
+   {
+    "t": "SOUVENIRPROOF",
+    "h": 0.05915188701390339,
+    "x": 0.030523255143093963,
+    "y": 0.08025830138157486,
+    "w": 0.39389535522460933
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The image humorously depicts the struggle of overpacking, highlighting the suitcase's capacity and durability."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "SOUVENIRPROOF",
+   "why_it_won": "Cleverly illustrates the problem of overpacking with a relatable, slightly humorous scenario."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The image humorously exaggerates the struggle of packing, effectively highlighting the product's benefit of durability for over-packers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Exaggerated pose humorously proves suitcase durability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: suitcase crushes souvenirs, proving durability."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of durability in luggage."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "SOUVEN IRPROOF",
+   "why_it_won": "Clever visual pun on durability and travel."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of luggage durability."
+  }
+ }
+}

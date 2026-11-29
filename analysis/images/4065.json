@@ -1,0 +1,162 @@
+{
+ "id": "4065",
+ "year": 2023,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "Dentsu Creative Hong Kong",
+ "advertiser": "Game to Grow ",
+ "title": "Critical Core",
+ "md5": "b3d15ed982f83b813016e8cd3f4d047d",
+ "px": 4800,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/H-97-0071_1__C&C1%20(1)_4800L_0515.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:52:17",
+ "A": {
+  "px_w": 4800,
+  "px_h": 3200,
+  "aspect": 1.5,
+  "white_share": 0.001,
+  "dark_share": 0.267,
+  "saturation": 0.12,
+  "edge_density": 0.069,
+  "text_area": 0.235,
+  "h_seams": 10,
+  "v_seams": 11,
+  "dominant": "#524A47"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 48,
+  "ocr_zh": 0,
+  "ocr_latin": 47,
+  "zh_share": 0.0,
+  "headline_h": 0.0614,
+  "median_h": 0.0433,
+  "type_ratio": 1.42,
+  "text_coverage": 0.024,
+  "ocr_text": "CRITICNI CORl： TANE AGE OR GREEN TOVERUS THE NOW AND EVERS",
+  "blocks": [
+   {
+    "t": "TOVERUS",
+    "h": 0.06140534650711782,
+    "x": 0.3674186074371523,
+    "y": 0.1292711830384634,
+    "w": 0.13755813477531315
+   },
+   {
+    "t": "THE NOW AND EVERS",
+    "h": 0.049027863002958694,
+    "x": 0.3795563005443328,
+    "y": 0.12213016811861421,
+    "w": 0.12180017289661221
+   },
+   {
+    "t": "TANE AGE OR GREEN",
+    "h": 0.04330789759045561,
+    "x": 0.323411283987881,
+    "y": 0.46114419975978393,
+    "w": 0.14007504781087238
+   },
+   {
+    "t": "CRITICNI",
+    "h": 0.04013957579930627,
+    "x": 0.3787455279833283,
+    "y": 0.6106072690063518,
+    "w": 0.07217128693111363
+   },
+   {
+    "t": "CORl：",
+    "h": 0.019521457808358345,
+    "x": 0.40151162831954945,
+    "y": 0.6084963513821829,
+    "w": 0.031162789889744358
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear product shot showcasing the game's components and premium packaging, appealing to target audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "CRITICAL CORE",
+   "why_it_won": "Clear product shot showcasing the contents of a tabletop game, appealing to its target audience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The image clearly displays the components of the board game, highlighting the product's contents effectively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Luxury unboxing experience elevates tabletop gaming to collectible art."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Luxury unboxing aesthetic elevates tabletop gaming to premium collectible status."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Stunning product photography showcasing premium RPG components with dramatic lighting."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative design enhances user engagement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Critical Core: A New Role-Playing Experience",
+   "why_it_won": "Innovative design for tabletop gaming."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcases a well-organized tabletop game setup."
+  }
+ }
+}

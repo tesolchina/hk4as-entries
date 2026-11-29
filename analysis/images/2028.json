@@ -1,0 +1,183 @@
+{
+ "id": "2028",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Penguin Group",
+ "title": "Gripping Novel : Guy",
+ "md5": "ff8e02e868e6d1fa8f201c71b13913b3",
+ "px": 1428,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/024.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:05:02",
+ "A": {
+  "px_w": 1428,
+  "px_h": 864,
+  "aspect": 1.653,
+  "white_share": 0.22,
+  "dark_share": 0.152,
+  "saturation": 0.266,
+  "edge_density": 0.105,
+  "text_area": 0.396,
+  "h_seams": 6,
+  "v_seams": 2,
+  "dominant": "#887D6B"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 42,
+  "ocr_zh": 5,
+  "ocr_latin": 31,
+  "zh_share": 0.139,
+  "headline_h": 0.0772,
+  "median_h": 0.0373,
+  "type_ratio": 2.07,
+  "text_coverage": 0.024,
+  "ocr_text": "腦阿 GOLDENCONPUTER 阿場 ARGADE PECW 牛 100%E1 One/mee",
+  "blocks": [
+   {
+    "t": "腦阿",
+    "h": 0.07718295262864805,
+    "x": 0.15316002869470224,
+    "y": 0.6851611230063877,
+    "w": 0.08616108703613282
+   },
+   {
+    "t": "100%E1",
+    "h": 0.057174562816777574,
+    "x": 0.8350373221759394,
+    "y": 0.8167899384258835,
+    "w": 0.1145630950927734
+   },
+   {
+    "t": "One/mee",
+    "h": 0.055099310756714814,
+    "x": 0.7614036249739488,
+    "y": 0.5639344234795587,
+    "w": 0.06256732177734381
+   },
+   {
+    "t": "阿場",
+    "h": 0.0458515119946693,
+    "x": 0.483171177688299,
+    "y": 0.791762490683041,
+    "w": 0.05699137496948237
+   },
+   {
+    "t": "牛",
+    "h": 0.028846154331175766,
+    "x": 0.9331395350030093,
+    "y": 0.8966346152863351,
+    "w": 0.023255813598632824
+   },
+   {
+    "t": "GOLDENCONPUTER",
+    "h": 0.021678321617694007,
+    "x": 0.3517441859847881,
+    "y": 0.7692307690637042,
+    "w": 0.125
+   },
+   {
+    "t": "ARGADE",
+    "h": 0.021467965496473118,
+    "x": 0.48522550877805465,
+    "y": 0.7716476732531304,
+    "w": 0.05272877120971681
+   },
+   {
+    "t": "PECW",
+    "h": 0.012019230708603112,
+    "x": 0.5857558141286022,
+    "y": 0.5841346154465588,
+    "w": 0.03197674369812009
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the vibrant, dense urban landscape of Hong Kong, showcasing its unique visual identity and energy."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Authentic street scene captures the essence of Hong Kong's urban landscape, subtly integrating the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the bustling, authentic atmosphere of a Hong Kong street, rich in detail and cultural signage."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures Hong Kong’s tech street vibe with nostalgic authenticity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Authentic urban decay captured with layered signage and quiet human presence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures urban density and cultural texture with striking realism."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of urban life in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "A glimpse into Hong Kong's vibrant streets",
+   "why_it_won": "Captures the essence of urban life in Hong Kong."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of urban life with a nostalgic touch."
+  }
+ }
+}

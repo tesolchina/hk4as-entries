@@ -1,0 +1,204 @@
+{
+ "id": "1201",
+ "year": 2001,
+ "group": "Digital / Social / Interactive",
+ "medal": "Gold",
+ "agency": "Fingers 10, BBDO Hong Kong",
+ "advertiser": "Sun Hung Kai Properties ",
+ "title": "International Financial Centre",
+ "md5": "bd7745cfaf972b5fa75a78e06c2125d6",
+ "px": 1588,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/153.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:16:23",
+ "A": {
+  "px_w": 1588,
+  "px_h": 1177,
+  "aspect": 1.349,
+  "white_share": 0.214,
+  "dark_share": 0.0,
+  "saturation": 0.1,
+  "edge_density": 0.038,
+  "text_area": 0.155,
+  "h_seams": 9,
+  "v_seams": 7,
+  "dominant": "#85807D"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 95,
+  "ocr_zh": 0,
+  "ocr_latin": 94,
+  "zh_share": 0.0,
+  "headline_h": 0.106,
+  "median_h": 0.0162,
+  "type_ratio": 6.54,
+  "text_coverage": 0.025,
+  "ocr_text": "ifc INTERNATIONAL FINANCE CENTRE ifc Design： ABOUTIFE OFFICE TOUER SHDPPING MALL HITE An Elite Hotel C OTerings",
+  "blocks": [
+   {
+    "t": "ifc",
+    "h": 0.10596967483499908,
+    "x": 0.01744185874429226,
+    "y": 0.41764705871099195,
+    "w": 0.1031976776123047
+   },
+   {
+    "t": "ifc",
+    "h": 0.04135111501181499,
+    "x": 0.013081395020004393,
+    "y": 0.28609986543078014,
+    "w": 0.03924418640136719
+   },
+   {
+    "t": "INTERNATIONAL FINANCE CENTRE",
+    "h": 0.03438336582158097,
+    "x": 0.025820177329887072,
+    "y": 0.395381871332119,
+    "w": 0.1884587554931641
+   },
+   {
+    "t": "C",
+    "h": 0.025490195805888183,
+    "x": 0.6845930233162103,
+    "y": 0.29215686309378797,
+    "w": 0.017441860198974646
+   },
+   {
+    "t": "HITE",
+    "h": 0.018218623481781382,
+    "x": 0.4098837218397983,
+    "y": 0.2840755736865689,
+    "w": 0.030523254394531296
+   },
+   {
+    "t": "OTerings",
+    "h": 0.0161943319838056,
+    "x": 0.6860465108187086,
+    "y": 0.21929824589687386,
+    "w": 0.04941860580444335
+   },
+   {
+    "t": "OFFICE TOUER",
+    "h": 0.015725966568096217,
+    "x": 0.34302325492382035,
+    "y": 0.7980392156898073,
+    "w": 0.08284883880615235
+   },
+   {
+    "t": "An Elite Hotel",
+    "h": 0.015702151093888395,
+    "x": 0.3590116287820231,
+    "y": 0.20782726071125912,
+    "w": 0.06540697479248048
+   },
+   {
+    "t": "SHDPPING MALL",
+    "h": 0.013725490544328145,
+    "x": 0.345930232132686,
+    "y": 0.7745098037670516,
+    "w": 0.07848837280273441
+   },
+   {
+    "t": "ABOUTIFE",
+    "h": 0.012145748987854255,
+    "x": 0.345930232886754,
+    "y": 0.8252361670402701,
+    "w": 0.052325580596923826
+   },
+   {
+    "t": "Design：",
+    "h": 0.011764705261559927,
+    "x": 0.19622093117007233,
+    "y": 0.2588235298398084,
+    "w": 0.04360464859008789
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The design is clean and modern, effectively showcasing the IFC's offerings with a sophisticated aesthetic."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "INTERNATIONAL FINANCE CENTRE",
+   "why_it_won": "The design effectively communicates the brand identity and offerings of the International Finance Centre."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The entry board effectively showcases the website's design and content, providing a clear overview of the IFC project."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean, modular layout effectively communicates IFC’s multifunctional prestige."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clean, modular layout elegantly unifies complex real estate offerings."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean, structured UI with consistent branding and intuitive navigation."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective visual representation of the International Finance Centre."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "International Finance Centre Overview",
+   "why_it_won": "Effective visual representation of a complex structure."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective visual communication of the IFC's offerings."
+  }
+ }
+}

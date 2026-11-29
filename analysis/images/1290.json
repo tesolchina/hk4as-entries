@@ -1,0 +1,134 @@
+{
+ "id": "1290",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "TBWA\\Hong Kong",
+ "advertiser": "Bentley Hong Kong ",
+ "title": "Mansion",
+ "md5": "36f8b16226c08b6250d142e2fea91c2c",
+ "px": 2289,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/111.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:21:05",
+ "A": {
+  "px_w": 2289,
+  "px_h": 1587,
+  "aspect": 1.442,
+  "white_share": 0.144,
+  "dark_share": 0.145,
+  "saturation": 0.114,
+  "edge_density": 0.04,
+  "text_area": 0.169,
+  "h_seams": 11,
+  "v_seams": 2,
+  "dominant": "#8F8882"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 23,
+  "ocr_zh": 0,
+  "ocr_latin": 23,
+  "zh_share": 0.0,
+  "headline_h": 0.0151,
+  "median_h": 0.0151,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "THE TURBO CHARGED VB ARNAGE",
+  "blocks": [
+   {
+    "t": "THE TURBO CHARGED VB ARNAGE",
+    "h": 0.015113350125944613,
+    "x": 0.7034883709356374,
+    "y": 0.9389168765199891,
+    "w": 0.17441860682058552
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes luxury and power through the grand estate and dramatic sky, hinting at performance with the track elements."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE TURBO CHARGED VB ARNAGE",
+   "why_it_won": "Evokes luxury and performance through a dramatic, high-contrast setting, subtly hinting at speed and power."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic lighting and composition create a sense of anticipation and power, hinting at the car's performance without showing it."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Luxury estate + racing elements imply power and heritage."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE TURBO CHARGED V8 ARNAGE",
+   "why_it_won": "Elegant contrast of heritage mansion and racing elements implies power and prestige."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Juxtaposes grand estate with racing tires, implying power and heritage."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Striking contrast highlights luxury and performance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE TURBO CHARGED V8 ARNAGE",
+   "why_it_won": "Strong visual impact and effective brand messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Striking contrast between the house and the dramatic sky."
+  }
+ }
+}

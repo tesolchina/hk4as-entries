@@ -1,0 +1,142 @@
+{
+ "id": "3622",
+ "year": 2018,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group, HK",
+ "advertiser": "Birdland (Hong Kong) Ltd",
+ "title": "Heroes",
+ "md5": "6bb6ee6c6f7325b86f14cd889c7bf911",
+ "px": 2821,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2018/A-10-0049_1__KFC_Heroes%20print.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:35:26",
+ "A": {
+  "px_w": 2821,
+  "px_h": 2000,
+  "aspect": 1.411,
+  "white_share": 0.001,
+  "dark_share": 0.319,
+  "saturation": 0.637,
+  "edge_density": 0.085,
+  "text_area": 0.346,
+  "h_seams": 4,
+  "v_seams": 0,
+  "dominant": "#71412D"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 12,
+  "ocr_zh": 0,
+  "ocr_latin": 11,
+  "zh_share": 0.0,
+  "headline_h": 0.0583,
+  "median_h": 0.0561,
+  "type_ratio": 1.04,
+  "text_coverage": 0.009,
+  "ocr_text": "HOT& KFC SPICY",
+  "blocks": [
+   {
+    "t": "SPICY",
+    "h": 0.058318588256836,
+    "x": 0.9023000482137357,
+    "y": 0.030006864948211587,
+    "w": 0.07625602543734222
+   },
+   {
+    "t": "HOT&",
+    "h": 0.05609611892700195,
+    "x": 0.9042065678086306,
+    "y": 0.07541625875658242,
+    "w": 0.07019835647161254
+   },
+   {
+    "t": "KFC",
+    "h": 0.01653278636932376,
+    "x": 0.8764534886068507,
+    "y": 0.02650000041802425,
+    "w": 0.03052325556246127
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses Ant-Man characters to exaggerate the explosive flavor of KFC's Hot & Spicy chicken."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Visually striking, it cleverly uses exaggeration to convey the intense heat and flavor of the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 197 (char 196)"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Giant fried chicken mountain with heroes: bold, memorable, crave-worthy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Epic scale + hero pose makes spicy chicken feel legendary."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Giant fried chicken explosion with Power Rangers—bold, spicy, unforgettable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of flavor explosion in a humorous way."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Unleash the Flavor Explosion!",
+   "why_it_won": "Creative visual pun on spicy chicken."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of food with a humorous twist."
+  }
+ }
+}

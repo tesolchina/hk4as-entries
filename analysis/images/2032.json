@@ -1,0 +1,141 @@
+{
+ "id": "2032",
+ "year": 2009,
+ "group": "Digital / Social / Interactive",
+ "medal": "Gold",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Respect Magazine",
+ "title": "Music Everyone",
+ "md5": "6cf9205de3f50fe2222fb15f7332f5ce",
+ "px": 1890,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/122.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:05:21",
+ "A": {
+  "px_w": 1890,
+  "px_h": 2418,
+  "aspect": 0.782,
+  "white_share": 0.286,
+  "dark_share": 0.077,
+  "saturation": 0.186,
+  "edge_density": 0.076,
+  "text_area": 0.315,
+  "h_seams": 4,
+  "v_seams": 2,
+  "dominant": "#99958A"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 17,
+  "ocr_zh": 0,
+  "ocr_latin": 12,
+  "zh_share": 0.0,
+  "headline_h": 0.0723,
+  "median_h": 0.0578,
+  "type_ratio": 1.25,
+  "text_coverage": 0.013,
+  "ocr_text": "AIES 0909 Hre:spect",
+  "blocks": [
+   {
+    "t": "Hre:spect",
+    "h": 0.07233502156878424,
+    "x": 0.7491569288597046,
+    "y": 0.10493153190175841,
+    "w": 0.08557457494988019
+   },
+   {
+    "t": "AIES 0909",
+    "h": 0.0431705976538268,
+    "x": 0.34971374122191967,
+    "y": 0.694755494913301,
+    "w": 0.14723951551649306
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures genuine public engagement with the product, demonstrating widespread appeal and positive reception."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "re:spect",
+   "why_it_won": "Captures genuine public interaction with the product, demonstrating engagement and positive reception."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The board effectively documents a public engagement campaign, showing diverse participants interacting with the same promotional item."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic street moments spark joy and community connection."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Authentic street moments capture real human joy and spontaneity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic street moments, candid joy, urban life captured naturally."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures genuine moments of joy and community engagement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Celebrating Diversity in Everyday Life",
+   "why_it_won": "Authentic representation of community engagement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures diverse expressions of joy and engagement."
+  }
+ }
+}

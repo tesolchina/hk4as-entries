@@ -1,0 +1,211 @@
+{
+ "id": "65",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Joyce Boutique ",
+ "title": "Language Of Dress",
+ "md5": "8e2772f289e2bc7bcf41c16130f35ef8",
+ "px": 504,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/064d.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:56:13",
+ "A": {
+  "px_w": 504,
+  "px_h": 1392,
+  "aspect": 0.362,
+  "white_share": 0.863,
+  "dark_share": 0.039,
+  "saturation": 0.006,
+  "edge_density": 0.062,
+  "text_area": 0.202,
+  "h_seams": 18,
+  "v_seams": 13,
+  "dominant": "#E6E6E6"
+ },
+ "B": {
+  "ocr_blocks": 33,
+  "ocr_chars": 320,
+  "ocr_zh": 0,
+  "ocr_latin": 313,
+  "zh_share": 0.0,
+  "headline_h": 0.0507,
+  "median_h": 0.0203,
+  "type_ratio": 2.49,
+  "text_coverage": 0.209,
+  "ocr_text": "SILVE' R AONG KONO 4A'S Advertiser JOYCE BOUTIQUE Product/Sereice JOYCE Entry Title LANGUAGE OF DRESS Agency OGILVY & MATHER （HK） PTE LTD Creative Director MARK HILLTOUT Writer RICHARD WALLACE Art Director ANNA LAM Client Sereice KATHY TRAVIS Agency Producer ROWENA CHU Production House FILM FACTORY Director LOUIS NG Cameraman LESTER WONG Editor NELSON NG Music SCHTUNG MUSIC",
+  "blocks": [
+   {
+    "t": "4A'S",
+    "h": 0.05073145294189452,
+    "x": 0.6104417628529082,
+    "y": 0.8300848538961285,
+    "w": 0.08955823782399208
+   },
+   {
+    "t": "AONG",
+    "h": 0.048278545379638715,
+    "x": 0.26358554225960856,
+    "y": 0.8755215097680087,
+    "w": 0.18953026197233253
+   },
+   {
+    "t": "KONO",
+    "h": 0.047458084106445364,
+    "x": 0.4403581491175828,
+    "y": 0.8770096163821429,
+    "w": 0.1980775653986641
+   },
+   {
+    "t": "SILVE'",
+    "h": 0.030733034133911152,
+    "x": 0.1350039591864359,
+    "y": 0.9594278962887642,
+    "w": 0.5540142164704549
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.023501979827880937,
+    "x": 0.2850753365113739,
+    "y": 0.2934815684193677,
+    "w": 0.3334637847394574
+   },
+   {
+    "t": "ROWENA CHU",
+    "h": 0.02251641845703134,
+    "x": 0.2729230342036912,
+    "y": 0.2743522559127475,
+    "w": 0.3457201962971556
+   },
+   {
+    "t": "JOYCE",
+    "h": 0.022374769210815493,
+    "x": 0.3758208012049808,
+    "y": 0.621577540881175,
+    "w": 0.16024511558574867
+   },
+   {
+    "t": "Director",
+    "h": 0.02235283660888676,
+    "x": 0.3710225536924997,
+    "y": 0.19654771183802333,
+    "w": 0.1695539463949467
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.021661300659179705,
+    "x": 0.3490857425797981,
+    "y": 0.5915239403578665,
+    "w": 0.22165751588937332
+   },
+   {
+    "t": "Art Director",
+    "h": 0.02077165889739996,
+    "x": 0.33681446948897015,
+    "y": 0.3944106826942779,
+    "w": 0.2420337107958715
+   },
+   {
+    "t": "RICHARD WALLACE",
+    "h": 0.020581395149230852,
+    "x": 0.22489960242217052,
+    "y": 0.42441860487908667,
+    "w": 0.4618473790627158
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.02053488349914545,
+    "x": 0.28915662217973986,
+    "y": 0.4940000002118843,
+    "w": 0.33734940165314226
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear presentation of award details and credits, easy to read and understand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "This is an award entry board, not an advertisement. It lists credits for an award-winning piece of work."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The entry board is a pure type layout, clearly presenting information about the award and the team involved."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist award design with elegant typography and symbolic coin."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist award presentation; clean hierarchy and typographic discipline."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design, elegant typography, clear hierarchy"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative portrayal of fashion through visual storytelling."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Language of Dress",
+   "why_it_won": "Strong visual representation of fashion concept."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of fashion and identity."
+  }
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "id": "729",
+ "year": 1997,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "UNICEF",
+ "title": "Mark A Cross",
+ "md5": "0ffa9fe50f39a4a938e0929917615095",
+ "px": 429,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/126.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:39:52",
+ "A": {
+  "px_w": 429,
+  "px_h": 653,
+  "aspect": 0.657,
+  "white_share": 0.169,
+  "dark_share": 0.472,
+  "saturation": 0.179,
+  "edge_density": 0.109,
+  "text_area": 0.384,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#54595C"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 178,
+  "ocr_zh": 0,
+  "ocr_latin": 162,
+  "zh_share": 0.0,
+  "headline_h": 0.0407,
+  "median_h": 0.0182,
+  "type_ratio": 2.24,
+  "text_coverage": 0.09,
+  "ocr_text": "IF YOU DO NOT WISH TO MAKE A DONATION， MARK A CROSS IN ONE OF THE BOXES BELOW. Chiktren frsr unicef @ For Fittr reis vi'se gun chicen of ta note tte one tting tfer nsst. A cree Kenieee Yoat Sp8a, Doecrian bofite:2833 6139",
+  "blocks": [
+   {
+    "t": "IF YOU DO NOT WISH TO MAKE A DONATION，",
+    "h": 0.04071007156372075,
+    "x": 0.054956920981386236,
+    "y": 0.9126188772658294,
+    "w": 0.8967621453457952
+   },
+   {
+    "t": "MARK A CROSS IN ONE OF THE BOXES BELOW.",
+    "h": 0.03979189491271973,
+    "x": 0.046063397916100514,
+    "y": 0.8733383179008529,
+    "w": 0.9168986374203291
+   },
+   {
+    "t": "unicef @",
+    "h": 0.01889534950256344,
+    "x": 0.4269911520075192,
+    "y": 0.05232558119763853,
+    "w": 0.10840707717965187
+   },
+   {
+    "t": "For Fittr reis vi'se gun chicen of ta note tte one tting tfer nsst. A cree",
+    "h": 0.017412162780761742,
+    "x": 0.03751307725040453,
+    "y": 0.024879105607401475,
+    "w": 0.5223101611551084
+   },
+   {
+    "t": "Chiktren frsr",
+    "h": 0.014874869346618635,
+    "x": 0.42652571594747396,
+    "y": 0.07084171497050828,
+    "w": 0.10699236447408317
+   },
+   {
+    "t": "Kenieee Yoat Sp8a, Doecrian bofite:2833 6139",
+    "h": 0.013244185924530028,
+    "x": 0.6216814187786576,
+    "y": 0.0260000000296966,
+    "w": 0.33628318008585434
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a powerful, ironic call to action, forcing viewers to confront their inaction by 'crossing out' a child's face."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "IF YOU DO NOT WISH TO MAKE A DONATION, MARK A CROSS IN ONE OF THE BOXES BELOW.",
+   "why_it_won": "Powerful, direct challenge to the viewer, using the children's faces as implicit 'boxes' to mark, creating strong emotional impact."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a powerful, guilt-inducing headline and imagery of children to create an urgent call to action for donations."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful faces demand action; simple call to donate."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Forces donor to 'mark a child'—powerful moral choice."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful portrayal of children's needs."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "If you do not wish to make a donation...",
+   "why_it_won": "Powerful emotional appeal through stark imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about children's needs."
+  }
+ }
+}

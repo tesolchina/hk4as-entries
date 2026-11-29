@@ -1,0 +1,211 @@
+{
+ "id": "1080",
+ "year": 2000,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Caltex ",
+ "title": "One Million Winner",
+ "md5": "1a520c55872284510ec6231e3d18dae8",
+ "px": 1105,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/097.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:04:05",
+ "A": {
+  "px_w": 1105,
+  "px_h": 1112,
+  "aspect": 0.994,
+  "white_share": 0.937,
+  "dark_share": 0.001,
+  "saturation": 0.004,
+  "edge_density": 0.077,
+  "text_area": 0.22,
+  "h_seams": 9,
+  "v_seams": 14,
+  "dominant": "#F7F7F7"
+ },
+ "B": {
+  "ocr_blocks": 31,
+  "ocr_chars": 278,
+  "ocr_zh": 139,
+  "ocr_latin": 86,
+  "zh_share": 0.618,
+  "headline_h": 0.046,
+  "median_h": 0.0277,
+  "type_ratio": 1.66,
+  "text_coverage": 0.203,
+  "ocr_text": "Caltex 'One Million Winner' 客戶：加德士 產品：無鉛汽油（金多寶一百萬大獎） 媒介：電台廣告 時間：30秒 Man： Woman： Man： Woman： Man： Woman： Man： Woman： Man： Woman： Man： Anncr： 喂？ （飲泣） 你喺邊呀？ （繼續飲泣）喺喺你屋企附近間油站！ 唉！你俾啲時間我丫… （繼續飲泣） 喺邊間油站呀？ （繼續飲泣）加..加德士！ 你學吓控制自己啦… （非常激動）我.我控制唔到自己呀！我中咗加德士金多寶一百萬 大獎呀！ 我即刻嚟！（掛線） 記得帶埋 VISA 或者 Mastercard 嚟簽賬呀。 加德士以你做 No.1，不停為你加油！",
+  "blocks": [
+   {
+    "t": "Caltex 'One Million Winner'",
+    "h": 0.046036163330078206,
+    "x": 0.04957054608765903,
+    "y": 0.9460521744838837,
+    "w": 0.34885914608746227
+   },
+   {
+    "t": "你學吓控制自己啦…",
+    "h": 0.04196684646606441,
+    "x": 0.17519873232001065,
+    "y": 0.25378800250084055,
+    "w": 0.2564408975827622
+   },
+   {
+    "t": "你喺邊呀？",
+    "h": 0.039244186401367176,
+    "x": 0.179824561029461,
+    "y": 0.5188953488778048,
+    "w": 0.14035087907818003
+   },
+   {
+    "t": "喂？",
+    "h": 0.03799999999999992,
+    "x": 0.18128655023148196,
+    "y": 0.6060000002099484,
+    "w": 0.05555555470272808
+   },
+   {
+    "t": "（繼續飲泣）喺喺你屋企附近間油站！",
+    "h": 0.037666666030883755,
+    "x": 0.17573221832565852,
+    "y": 0.4708333333494972,
+    "w": 0.48953974702708436
+   },
+   {
+    "t": "（繼續飲泣）加..加德士！",
+    "h": 0.03749999999999998,
+    "x": 0.1757322184066349,
+    "y": 0.30000000002678573,
+    "w": 0.32217573016222334
+   },
+   {
+    "t": "唉！你俾啲時間我丫…",
+    "h": 0.03352325630187991,
+    "x": 0.18128654651907353,
+    "y": 0.43449999997264577,
+    "w": 0.2777777811890877
+   },
+   {
+    "t": "我即刻嚟！（掛線）",
+    "h": 0.03343023300170889,
+    "x": 0.17836257372781447,
+    "y": 0.1322674418476194,
+    "w": 0.23976608061454666
+   },
+   {
+    "t": "加德士以你做 No.1，不停為你加油！",
+    "h": 0.03200000000000003,
+    "x": 0.17690059086193444,
+    "y": 0.04650000026647283,
+    "w": 0.46052631094182284
+   },
+   {
+    "t": "（非常激動）我.我控制唔到自己呀！我中咗加德士金多寶一百萬",
+    "h": 0.03199999904632567,
+    "x": 0.17690058161467234,
+    "y": 0.21800000071518666,
+    "w": 0.7997076084436305
+   },
+   {
+    "t": "大獎呀！",
+    "h": 0.030674418449401886,
+    "x": 0.1798245631088425,
+    "y": 0.17732558134215604,
+    "w": 0.10526315547091139
+   },
+   {
+    "t": "記得帶埋 VISA 或者 Mastercard 嚟簽賬呀。",
+    "h": 0.028962326049804643,
+    "x": 0.1782816889692337,
+    "y": 0.09108716454909449,
+    "w": 0.5367020850690079
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The radio script effectively builds suspense and excitement, culminating in the reveal of a million-dollar prize, creating a strong aspirational tone."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Caltex 'One Million Winner'",
+   "why_it_won": "Clear, concise, and effectively conveys the excitement of winning through dialogue."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The dialogue creates a sense of urgency and excitement, effectively conveying the thrill of winning a large prize from Caltex."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional script drives brand loyalty through relatable drama."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Caltex ‘One Million Winner’",
+   "why_it_won": "Emotional script drives brand recall through relatable drama and reward."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional payoff + brand integration in radio script format."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey brand message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Caltex 'One Million Winner'",
+   "why_it_won": "Engaging dialogue highlights the promotion effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging dialogue and relatable humor."
+  }
+ }
+}

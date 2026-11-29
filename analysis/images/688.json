@@ -1,0 +1,126 @@
+{
+ "id": "688",
+ "year": 1996,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Bates",
+ "title": "Secret of Love",
+ "md5": "898e90fa620cb1b45420799d060a6645",
+ "px": 751,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/125.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:37:46",
+ "A": {
+  "px_w": 751,
+  "px_h": 544,
+  "aspect": 1.381,
+  "white_share": 0.065,
+  "dark_share": 0.01,
+  "saturation": 0.47,
+  "edge_density": 0.034,
+  "text_area": 0.104,
+  "h_seams": 14,
+  "v_seams": 16,
+  "dominant": "#C08D66"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant packaging and presentation of a traditional Chinese product, suggesting quality and cultural richness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "爱中國奧秘",
+   "why_it_won": "Elegant packaging design that subtly hints at the product's intimate nature and cultural roots."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The image clearly presents a product with cultural and aesthetic appeal, using warm tones and good lighting to highlight its details."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant 3D pop-up merges tradition and luxury packaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Elegant object-as-message; craftsmanship elevates brand luxury."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant 3D pop-up with cultural motifs and refined craftsmanship."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative design showcasing cultural heritage."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Artistry in Every Detail",
+   "why_it_won": "Unique presentation of cultural heritage."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique presentation of a sculpture with artistic elements."
+  }
+ }
+}

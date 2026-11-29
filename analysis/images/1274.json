@@ -1,0 +1,148 @@
+{
+ "id": "1274",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "M&C Saatchi ",
+ "advertiser": "M&C Saatchi",
+ "title": "Man",
+ "md5": "8cf021d503603ca3f46a78b88ad64c0e",
+ "px": 757,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/081.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:19:59",
+ "A": {
+  "px_w": 757,
+  "px_h": 1132,
+  "aspect": 0.669,
+  "white_share": 0.132,
+  "dark_share": 0.0,
+  "saturation": 0.251,
+  "edge_density": 0.028,
+  "text_area": 0.08,
+  "h_seams": 49,
+  "v_seams": 11,
+  "dominant": "#B2A09F"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 58,
+  "ocr_zh": 0,
+  "ocr_latin": 55,
+  "zh_share": 0.0,
+  "headline_h": 0.1238,
+  "median_h": 0.0407,
+  "type_ratio": 3.04,
+  "text_coverage": 0.165,
+  "ocr_text": "Does your agency speak to your consumers， or insult them？ M&GSAATCHI",
+  "blocks": [
+   {
+    "t": "M&GSAATCHI",
+    "h": 0.1238083724975586,
+    "x": 0.027203601895616845,
+    "y": 0.028212093109733605,
+    "w": 0.9564387801873131
+   },
+   {
+    "t": "Does your agency speak to your consumers，",
+    "h": 0.04074228668212887,
+    "x": 0.04954510449216125,
+    "y": 0.31671140130502684,
+    "w": 0.8987745162439276
+   },
+   {
+    "t": "or insult them？",
+    "h": 0.030674419403076136,
+    "x": 0.04989154079464837,
+    "y": 0.2919999996363085,
+    "w": 0.31236442714172274
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual of a person sticking out their tongue, combined with the text, creates a memorable and ironic message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Does your agency speak to your consumers, or insult them?",
+   "why_it_won": "Bold visual and direct question effectively challenge potential clients to consider their agency's communication style."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated illustration and ironic question effectively grab attention and challenge agencies to consider their communication approach."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold visual pun critiques ad agencies with shocking humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Does your agency speak to your consumers, or insult them?",
+   "why_it_won": "Bold visual metaphor + sharp copy challenges ad norms with humor and provocation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Provocative visual pun challenges ad agency ethics with bold, ironic imagery."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Provocative visual commentary on agency-client relationships."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Does your agency speak to your consumers, or insult them?",
+   "why_it_won": "Strong visual pun highlighting communication issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provokes thought on agency-consumer communication."
+  }
+ }
+}

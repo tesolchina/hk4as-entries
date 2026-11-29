@@ -1,0 +1,155 @@
+{
+ "id": "269",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Jardine Riche Monde",
+ "title": "Turf",
+ "md5": "05156efda9494cc50933c24ad5b04a54",
+ "px": 786,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/054.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:08:17",
+ "A": {
+  "px_w": 786,
+  "px_h": 628,
+  "aspect": 1.252,
+  "white_share": 0.591,
+  "dark_share": 0.008,
+  "saturation": 0.158,
+  "edge_density": 0.081,
+  "text_area": 0.367,
+  "h_seams": 8,
+  "v_seams": 4,
+  "dominant": "#BDB0A9"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 31,
+  "ocr_zh": 22,
+  "ocr_latin": 4,
+  "zh_share": 0.846,
+  "headline_h": 0.019,
+  "median_h": 0.0173,
+  "type_ratio": 1.1,
+  "text_coverage": 0.007,
+  "ocr_text": "第六箱 第七鍤 盛地一鍋！ 此事無絕對，只有旗們軒尼詩V.S.O.P",
+  "blocks": [
+   {
+    "t": "盛地一鍋！",
+    "h": 0.01895741616679969,
+    "x": 0.8037084310361576,
+    "y": 0.3068849283020372,
+    "w": 0.06264127731323244
+   },
+   {
+    "t": "此事無絕對，只有旗們軒尼詩V.S.O.P",
+    "h": 0.0181818175524735,
+    "x": 0.6075581419045807,
+    "y": 0.09636363686012683,
+    "w": 0.241279067993164
+   },
+   {
+    "t": "第六箱",
+    "h": 0.016377290288855928,
+    "x": 0.3706395351215451,
+    "y": 0.3072590736328843,
+    "w": 0.040697673797607414
+   },
+   {
+    "t": "第七鍤",
+    "h": 0.01636363687145248,
+    "x": 0.5901162797955181,
+    "y": 0.30909090886972834,
+    "w": 0.04215116119384765
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses abstract patterns to represent a game, leading to the product as the ultimate reward."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "盡地一鋪!",
+   "why_it_won": "Cleverly visualizes a game of Go, linking strategic depth to the brand's character."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a visual puzzle to engage the viewer, subtly linking the complexity and satisfaction of the puzzle to the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on VSOP with carpet patterns and luxury branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "世事無絕對,只有真情趣. 軒尼詩V.S.O.P",
+   "why_it_won": "Visual pun on chess and brand prestige, elegant minimalism wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on carpet tiles as whiskey, blending product with art."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey brand message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Art of Perfection in Every Drop",
+   "why_it_won": "Clever use of visual pun to convey quality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of visual elements to convey a message."
+  }
+ }
+}

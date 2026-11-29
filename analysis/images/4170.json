@@ -1,0 +1,211 @@
+{
+ "id": "4170",
+ "year": 2024,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Durian Limited",
+ "advertiser": "Reckitt Hong Kong",
+ "title": "愛做選擇 Love is a matter of choices - 0 系",
+ "md5": "efa66aec760d2350b364c086ca46e8f7",
+ "px": 2300,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2024/H-111-0164_1__b1KV_A.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:56:58",
+ "A": {
+  "px_w": 2300,
+  "px_h": 3484,
+  "aspect": 0.66,
+  "white_share": 0.032,
+  "dark_share": 0.763,
+  "saturation": 0.435,
+  "edge_density": 0.067,
+  "text_area": 0.231,
+  "h_seams": 9,
+  "v_seams": 2,
+  "dominant": "#342A25"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 59,
+  "ocr_zh": 20,
+  "ocr_latin": 25,
+  "zh_share": 0.444,
+  "headline_h": 0.0974,
+  "median_h": 0.0318,
+  "type_ratio": 3.07,
+  "text_coverage": 0.182,
+  "ocr_text": "戴咗。 我真係 已經戴咗。 O系 O套感 durex 101 aurex 選擇最愛 愛 做選擇 「 durex® 2024-DurexFeb02",
+  "blocks": [
+   {
+    "t": "已經戴咗。",
+    "h": 0.09742377245056644,
+    "x": 0.0792951534096103,
+    "y": 0.6394948319245478,
+    "w": 0.6916299571161686
+   },
+   {
+    "t": "我真係",
+    "h": 0.09453181585406056,
+    "x": 0.07268723777196585,
+    "y": 0.7543053942891869,
+    "w": 0.46916296917459244
+   },
+   {
+    "t": "戴咗。",
+    "h": 0.0930566316904623,
+    "x": 0.07268723037555343,
+    "y": 0.8662456932975937,
+    "w": 0.3920704717221468
+   },
+   {
+    "t": "101",
+    "h": 0.08295063145809423,
+    "x": 0.4493392072897495,
+    "y": 0.21067738208607145,
+    "w": 0.107929515009341
+   },
+   {
+    "t": "O系",
+    "h": 0.03647237858733954,
+    "x": 0.44273127479258567,
+    "y": 0.43023255795947013,
+    "w": 0.11233480702275822
+   },
+   {
+    "t": "O套感",
+    "h": 0.03214695752009189,
+    "x": 0.42731277590810024,
+    "y": 0.38949483312437694,
+    "w": 0.14757709005604625
+   },
+   {
+    "t": "愛 做選擇 「",
+    "h": 0.03140027651693733,
+    "x": 0.2969403709936725,
+    "y": 0.04868403491039308,
+    "w": 0.23668348229449726
+   },
+   {
+    "t": "durex®",
+    "h": 0.028409154215307875,
+    "x": 0.5591435784049811,
+    "y": 0.0526413648575349,
+    "w": 0.14378153925356663
+   },
+   {
+    "t": "durex",
+    "h": 0.016083491245449277,
+    "x": 0.46475770981850584,
+    "y": 0.34011627934305166,
+    "w": 0.07048457933508834
+   },
+   {
+    "t": "aurex",
+    "h": 0.015187166588451428,
+    "x": 0.6846304832962102,
+    "y": 0.3376443716609,
+    "w": 0.07117229295813521
+   },
+   {
+    "t": "選擇最愛",
+    "h": 0.013368275901890825,
+    "x": 0.8501752461743625,
+    "y": 0.10014725741997377,
+    "w": 0.09480369236158293
+   },
+   {
+    "t": "2024-DurexFeb02",
+    "h": 0.007267441733148972,
+    "x": 0.055066078903019726,
+    "y": 0.01889534891258904,
+    "w": 0.08810572748598844
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a playful, suggestive headline to promote Durex's thin condoms, implying comfort and pleasure."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "戴咗。我真係已經戴咗。",
+   "why_it_won": "Clever wordplay on \"wearing\" and \"wearing a condom\" with a sleek product display."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear product display and direct messaging. The text emphasizes comfort and choice, appealing to consumer needs."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay + sleek design makes condom choice feel bold, not awkward."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "戴咗。我真係已經戴咗。",
+   "why_it_won": "Clever wordplay + bold typography + product focus wins attention."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay + bold design makes safe sex memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative design and effective branding for a product launch."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "0 系 0 套感",
+   "why_it_won": "Strong visual appeal and clever messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective use of minimalism and color contrast."
+  }
+ }
+}

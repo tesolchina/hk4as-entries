@@ -1,0 +1,126 @@
+{
+ "id": "2038",
+ "year": 2009,
+ "group": "Design & Craft",
+ "medal": "Best",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "The Dairy Farm Company, Limited",
+ "title": "What a Gold",
+ "md5": "02829dda7ac622a5827682ddd057c2c4",
+ "px": 1386,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/200.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:05:57",
+ "A": {
+  "px_w": 1386,
+  "px_h": 1074,
+  "aspect": 1.291,
+  "white_share": 0.209,
+  "dark_share": 0.219,
+  "saturation": 0.142,
+  "edge_density": 0.027,
+  "text_area": 0.1,
+  "h_seams": 12,
+  "v_seams": 17,
+  "dominant": "#787A7B"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The image uses exaggeration to create a sense of urgency and highlight a dramatic, impossible situation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The image creates a dramatic and surreal scene, likely to grab attention and imply a powerful message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The image uses exaggeration to create a humorous and absurd scene, making it memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic exaggeration of strength in crisis, visually arresting."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visually arresting exaggeration of strength conveys empowerment message powerfully."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures raw human effort amid chaos, visceral and real."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a moment of urgency and heroism."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Heroism in Everyday Life",
+   "why_it_won": "Captures a powerful moment of human resilience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of human struggle and resilience."
+  }
+ }
+}

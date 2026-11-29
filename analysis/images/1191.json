@@ -1,0 +1,211 @@
+{
+ "id": "1191",
+ "year": 2001,
+ "group": "Radio / Audio",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Dumpling House ",
+ "title": "Secret Recipe",
+ "md5": "f919d719afa1ccb4dd9e298e905ef1a7",
+ "px": 1140,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/139.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:15:47",
+ "A": {
+  "px_w": 1140,
+  "px_h": 992,
+  "aspect": 1.149,
+  "white_share": 0.916,
+  "dark_share": 0.0,
+  "saturation": 0.006,
+  "edge_density": 0.1,
+  "text_area": 0.292,
+  "h_seams": 17,
+  "v_seams": 9,
+  "dominant": "#F5F4F5"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 464,
+  "ocr_zh": 91,
+  "ocr_latin": 321,
+  "zh_share": 0.221,
+  "headline_h": 0.0429,
+  "median_h": 0.032,
+  "type_ratio": 1.34,
+  "text_coverage": 0.253,
+  "ocr_text": "MVO： 北方小館秘製擔擔麵嘅秘方係一小匙咩咩咩、一大匙咩咩咩、加埋小 許咩咩咩、同大“住”咩咩咩、伴以一大茶匙咩咩咩、同埋一小匙咩咩 咩、再配合啲咩咩咩，撈埋啲咩咩咩，就完成！ FVO：咁啫咩呀？ MVO： 講到咁白都唔知？就要嚟北方小館試試！ MVO： Dumpling House's Secret Recipe for Sichuan Noodles is: 1 small spoon of something, 1 table-spoon of something, a little bit of something and a lot of something, and 1 tea-spoon of something, and then combine something, mix something thoroughly, and there you have it！ FVO: Um, what was that？ MVO： If you're wondering what's in it, come and try it for yourself！ Service Hotline is something, no no, it's 2793 9497.",
+  "blocks": [
+   {
+    "t": "FVO：咁啫咩呀？",
+    "h": 0.04288407029776742,
+    "x": 0.03334581315683096,
+    "y": 0.7289753284726942,
+    "w": 0.21237814331054686
+   },
+   {
+    "t": "許咩咩咩、同大“住”咩咩咩、伴以一大茶匙咩咩咩、同埋一小匙咩咩",
+    "h": 0.03530788860101808,
+    "x": 0.03488372529544023,
+    "y": 0.8497495822903434,
+    "w": 0.7761627807617186
+   },
+   {
+    "t": "something, mix something thoroughly, and there you have it！",
+    "h": 0.035296532203411224,
+    "x": 0.03189194902314819,
+    "y": 0.32410409238545734,
+    "w": 0.694946533203125
+   },
+   {
+    "t": "a lot of something, and 1 tea-spoon of something, and then combine",
+    "h": 0.03527194494488595,
+    "x": 0.031902107698183274,
+    "y": 0.3578831299976406,
+    "w": 0.7748638305664063
+   },
+   {
+    "t": "FVO: Um, what was that？",
+    "h": 0.034761084633311956,
+    "x": 0.033288114102996674,
+    "y": 0.24421302415368162,
+    "w": 0.2923820190429688
+   },
+   {
+    "t": "Dumpling House's Secret Recipe for Sichuan Noodles is: 1 small spoon",
+    "h": 0.03399368154591531,
+    "x": 0.0333832496437999,
+    "y": 0.4289144549866344,
+    "w": 0.7777109375
+   },
+   {
+    "t": "咩、再配合啲咩咩咩，撈埋啲咩咩咩，就完成！",
+    "h": 0.03331319765112861,
+    "x": 0.03337672307580067,
+    "y": 0.8146533574969054,
+    "w": 0.532095703125
+   },
+   {
+    "t": "Service Hotline is something, no no, it's 2793 9497.",
+    "h": 0.03218390804597693,
+    "x": 0.03197675475618513,
+    "y": 0.04482758659901087,
+    "w": 0.5828488159179687
+   },
+   {
+    "t": "of something, 1 table-spoon of something, a little bit of something and",
+    "h": 0.031872085045123955,
+    "x": 0.03197674421687225,
+    "y": 0.3939899835052326,
+    "w": 0.7805232543945313
+   },
+   {
+    "t": "北方小館秘製擔擔麵嘅秘方係一小匙咩咩咩、一大匙咩咩咩、加埋小",
+    "h": 0.03180396419832077,
+    "x": 0.03343024565505397,
+    "y": 0.8831385645009131,
+    "w": 0.7674418334960939
+   },
+   {
+    "t": "If you're wondering what's in it, come and try it for yourself！",
+    "h": 0.03171953223217494,
+    "x": 0.030523243660150173,
+    "y": 0.12520868130058782,
+    "w": 0.6686046752929689
+   },
+   {
+    "t": "講到咁白都唔知？就要嚟北方小館試試！",
+    "h": 0.030050082590388105,
+    "x": 0.03343023886838523,
+    "y": 0.6176961607132904,
+    "w": 0.4622092895507812
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of vague language to create intrigue and encourage customers to try the product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Dumpling House's Secret Recipe for Sichuan Noodles",
+   "why_it_won": "Cleverly uses ambiguity to create intrigue and drive customer engagement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses humor and mystery to engage the audience, making them curious about the secret recipe and encouraging them to visit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorously hides recipe, drives trial with absurd vagueness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Humor in vagueness invites curiosity; clever wordplay drives trial."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Humor in vagueness, invites curiosity and trial."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative presentation of a recipe engaging the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Dumpling House’s Secret Recipe for Sichuan Noodles",
+   "why_it_won": "Engaging and humorous approach to food advertising."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "A unique recipe shared in a conversational format."
+  }
+ }
+}

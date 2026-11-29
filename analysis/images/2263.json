@@ -1,0 +1,211 @@
+{
+ "id": "2263",
+ "year": 2015,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Cheil",
+ "advertiser": "Samsung Electronics",
+ "title": "Lightweight Challenge",
+ "md5": "ca8dd84a1b8b010c26c5049799c7cae6",
+ "px": 9921,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2015/C-61-0355_1__Lightweight%20challenge%20final.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:28:24",
+ "A": {
+  "px_w": 9921,
+  "px_h": 7016,
+  "aspect": 1.414,
+  "white_share": 0.278,
+  "dark_share": 0.019,
+  "saturation": 0.069,
+  "edge_density": 0.091,
+  "text_area": 0.312,
+  "h_seams": 4,
+  "v_seams": 5,
+  "dominant": "#DAD8D4"
+ },
+ "B": {
+  "ocr_blocks": 38,
+  "ocr_chars": 850,
+  "ocr_zh": 0,
+  "ocr_latin": 777,
+  "zh_share": 0.0,
+  "headline_h": 0.0938,
+  "median_h": 0.0145,
+  "type_ratio": 6.45,
+  "text_coverage": 0.142,
+  "ocr_text": "SAMSUNG presents THE LIGHTWEIGHT CHALLENGE Howlight is light? Guess right and win a Galaxy Tab S2 12 13.7 macaroons SAMSUNG Galaxy Tab S2 265g 265g Please see the case study video at:www.huntforawards.com/lightweightchallenge At just 265g, the new Tab S2 is one of the world's lightest tablets. It's as light as 5 and a half golf balls， 13.7 macaroons, 6.6 pencils or 10.4 strawberries. But not everyone knows that.So we asked our audience to guess how light the tablet is using ranaom everyaay opjects. Guess right and they won a brand new Tab S2. Guess wrong ana they got to take nome their everyaay objects. To make it harder, 100s of random objects were featured-so no two answers were the same. Random everyday objects： ◎ Cup Cake Macaroon Tennis Ball Coffee Cup Gramophone wecoro Bow Tie Golf Ball DDnCi Strawberry And lots more ... ice Lolly Thousands of people played. And 265g soon became the talk of the town. Sales were 20% higher than anticipated. Best of all, everyone walked home with something.All 265g of it.",
+  "blocks": [
+   {
+    "t": "THE LIGHTWEIGHT CHALLENGE",
+    "h": 0.09377019167949574,
+    "x": 0.12456457357866059,
+    "y": 0.8268137000733932,
+    "w": 0.5219007825094556
+   },
+   {
+    "t": "265g",
+    "h": 0.03927068723702665,
+    "x": 0.1133720931928085,
+    "y": 0.2524544177367477,
+    "w": 0.04651162737891787
+   },
+   {
+    "t": "◎",
+    "h": 0.03901437221703663,
+    "x": 0.7340116280377698,
+    "y": 0.5605749495776555,
+    "w": 0.0465116273789179
+   },
+   {
+    "t": "265g",
+    "h": 0.03716690042075743,
+    "x": 0.5872093024948182,
+    "y": 0.2524544176097012,
+    "w": 0.0465116273789179
+   },
+   {
+    "t": "Howlight is light? Guess right and win a Galaxy Tab S2",
+    "h": 0.035294116797320196,
+    "x": 0.12500000584504792,
+    "y": 0.8000000004392165,
+    "w": 0.5166666545565166
+   },
+   {
+    "t": "SAMSUNG",
+    "h": 0.021051996720622967,
+    "x": 0.33862985726562783,
+    "y": 0.9442994636726111,
+    "w": 0.0800077271839929
+   },
+   {
+    "t": "audience to guess how light the tablet is using",
+    "h": 0.019294586288644777,
+    "x": 0.7063278574245727,
+    "y": 0.7863799009648742,
+    "w": 0.24869749281141484
+   },
+   {
+    "t": "Please see the case study video at:www.huntforawards.com/lightweightchallenge",
+    "h": 0.01884133284088607,
+    "x": 0.3298956146350486,
+    "y": 0.024550462295479525,
+    "w": 0.3314965263245597
+   },
+   {
+    "t": "SAMSUNG Galaxy Tab S2",
+    "h": 0.018600009768407144,
+    "x": 0.5406976745601996,
+    "y": 0.4435318278515801,
+    "w": 0.1351744182526119
+   },
+   {
+    "t": "something.All 265g of it.",
+    "h": 0.01858345021037866,
+    "x": 0.7034883718656303,
+    "y": 0.22580645137340893,
+    "w": 0.1148255817473881
+   },
+   {
+    "t": "the talk of the town. Sales were 20% higher than",
+    "h": 0.018239502819858533,
+    "x": 0.7063278441809852,
+    "y": 0.2745766479163264,
+    "w": 0.24868515559605198
+   },
+   {
+    "t": "13.7 macaroons",
+    "h": 0.017044597053260335,
+    "x": 0.0986727273429435,
+    "y": 0.4453930227554165,
+    "w": 0.08460698052058144
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Effectively uses visual comparison and a challenge to highlight the product's key feature (lightweight)."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE LIGHTWEIGHT CHALLENGE",
+   "why_it_won": "Effectively demonstrates the product's key feature (lightness) through a relatable and engaging visual comparison."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad effectively uses a visual metaphor to highlight the product's key feature (lightweight) in a memorable and engaging way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Made weight tangible through playful, interactive comparison."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE LIGHTWEIGHT CHALLENGE",
+   "why_it_won": "Made weight tangible through playful comparison, driving engagement and sales."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Made weight tangible, playful, and memorable through clever comparison."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging concept that creatively highlights product's lightweight feature."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE LIGHT WEIGHT CHALLENGE",
+   "why_it_won": "Engaging concept that creatively highlights product's lightweight feature."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging visual representation of a fun challenge."
+  }
+ }
+}

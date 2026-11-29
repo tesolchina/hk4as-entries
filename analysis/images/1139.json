@@ -1,0 +1,176 @@
+{
+ "id": "1139",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Standard Chartered Bank ",
+ "title": "Number Cloth/ Starting Line/ Staircase/ Bus Stop Route Map",
+ "md5": "1193fa5a19ec692672b8f3163ae4ab2a",
+ "px": 1492,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/063.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:11:58",
+ "A": {
+  "px_w": 1492,
+  "px_h": 992,
+  "aspect": 1.504,
+  "white_share": 0.088,
+  "dark_share": 0.0,
+  "saturation": 0.092,
+  "edge_density": 0.065,
+  "text_area": 0.291,
+  "h_seams": 0,
+  "v_seams": 4,
+  "dominant": "#898382"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 51,
+  "ocr_zh": 42,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0919,
+  "median_h": 0.0203,
+  "type_ratio": 4.53,
+  "text_coverage": 0.024,
+  "ocr_text": "你龍可段號與輕熱手！ 立海班存號打分行蛋取推表格 3162 投術好末？ 流打腸拉松 42公無線 踏出呢步就去報名！",
+  "blocks": [
+   {
+    "t": "3162",
+    "h": 0.09193758856981327,
+    "x": 0.09241853262743296,
+    "y": 0.738298714360625,
+    "w": 0.1479477996826172
+   },
+   {
+    "t": "投術好末？",
+    "h": 0.027970286778041253,
+    "x": 0.5983756900283034,
+    "y": 0.606104443181667,
+    "w": 0.11000060272216794
+   },
+   {
+    "t": "踏出呢步就去報名！",
+    "h": 0.02205404338980066,
+    "x": 0.7994186054365575,
+    "y": 0.6067669171835561,
+    "w": 0.11627906799316412
+   },
+   {
+    "t": "42公無線",
+    "h": 0.020300751879699264,
+    "x": 0.6308139537112925,
+    "y": 0.4428571431153009,
+    "w": 0.0595930213928223
+   },
+   {
+    "t": "流打腸拉松",
+    "h": 0.015486599628190434,
+    "x": 0.5857411448196316,
+    "y": 0.4453134687692013,
+    "w": 0.04654096603393554
+   },
+   {
+    "t": "立海班存號打分行蛋取推表格",
+    "h": 0.015293692825432137,
+    "x": 0.10755814034934821,
+    "y": 0.8406015036596033,
+    "w": 0.11627906799316406
+   },
+   {
+    "t": "你龍可段號與輕熱手！",
+    "h": 0.013533834586466176,
+    "x": 0.12354651173136255,
+    "y": 0.8601503760204332,
+    "w": 0.08575581359863282
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses everyday scenes to promote marathon participation, making it relatable and inspiring."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "預備好未? 起點 踏出呢步就去報名!",
+   "why_it_won": "Effectively uses everyday urban scenes to symbolize the marathon journey, making it relatable and inspiring for potential participants."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "The board uses real-world elements to create a sense of authenticity and relatability, encouraging participation in the marathon."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends transit imagery with marathon prep, clever visual metaphor for starting journey."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "起點 踏出呢步就去報名!",
+   "why_it_won": "Blends daily transit with marathon spirit, turning commutes into starting lines."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative integration of marathon elements into daily transit scenes."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative representation of public transport experience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "預備好未？踏出呢步就去報名！",
+   "why_it_won": "Effective use of everyday scenes to promote engagement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of urban transit life."
+  }
+ }
+}

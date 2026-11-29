@@ -1,0 +1,126 @@
+{
+ "id": "809",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "",
+ "advertiser": "Aids Concern ",
+ "title": "This is My First Time!",
+ "md5": "1c79afae78884a91029d46136ea51fd4",
+ "px": 1640,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/016.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:43:29",
+ "A": {
+  "px_w": 1640,
+  "px_h": 1256,
+  "aspect": 1.306,
+  "white_share": 0.891,
+  "dark_share": 0.02,
+  "saturation": 0.009,
+  "edge_density": 0.083,
+  "text_area": 0.261,
+  "h_seams": 9,
+  "v_seams": 11,
+  "dominant": "#F3F3F2"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The campaign uses simple, direct illustrations to promote safe sex, making it accessible and memorable across diverse audiences."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a flipbook-like sequence to illustrate the progression of AIDS, making a complex topic accessible."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of illustrations effectively communicates the message of safe sex through diverse, relatable scenarios, making it impactful and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Shockingly humorous AIDS awareness through repeated visual puns."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Shock value through absurdity; makes safe sex unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Shockingly humorous AIDS awareness through absurd, repeated intimacy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to a sensitive topic."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Playful depictions of intimacy",
+   "why_it_won": "Creative approach to a sensitive topic"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of intimacy and relationships."
+  }
+ }
+}

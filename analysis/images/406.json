@@ -1,0 +1,126 @@
+{
+ "id": "406",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Wedding Invitation",
+ "md5": "009283f42a34ea2f80c1e1376c23ffcc",
+ "px": 1608,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/046.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:16:27",
+ "A": {
+  "px_w": 1608,
+  "px_h": 1170,
+  "aspect": 1.374,
+  "white_share": 0.177,
+  "dark_share": 0.0,
+  "saturation": 0.62,
+  "edge_density": 0.036,
+  "text_area": 0.114,
+  "h_seams": 10,
+  "v_seams": 14,
+  "dominant": "#CF555E"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Traditional design with clear information for a wedding invitation, using auspicious symbols and colors."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "滋油淡定賀龍鳳配",
+   "why_it_won": "Cleverly integrates traditional wedding motifs with modern transportation, creating a unique and memorable invitation."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Traditional Chinese wedding invitation with auspicious symbols (dragon, phoenix, double happiness) and warm colors."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever fusion of wedding tradition and MTR ad, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun: dragon/phoenix frame as wedding invitation, tradition meets modern transit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Rich cultural symbolism, elegant layout, harmonious color contrast."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Captivating design celebrating cultural heritage."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Celebrating Love and Tradition",
+   "why_it_won": "Elegant design captures cultural significance beautifully."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Traditional wedding invitation design with cultural significance."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "1160",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Gold",
+ "agency": "Ogilvy & Mather Advertising",
+ "advertiser": "Kimberly-Clark (Hong Kong) Limited",
+ "title": "Thin",
+ "md5": "0652ae2a44003bd20c6db41271149bb3",
+ "px": 1472,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/095.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:13:33",
+ "A": {
+  "px_w": 1472,
+  "px_h": 908,
+  "aspect": 1.621,
+  "white_share": 0.936,
+  "dark_share": 0.0,
+  "saturation": 0.009,
+  "edge_density": 0.007,
+  "text_area": 0.019,
+  "h_seams": 24,
+  "v_seams": 41,
+  "dominant": "#F9F8F9"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 36,
+  "ocr_zh": 0,
+  "ocr_latin": 36,
+  "zh_share": 0.0,
+  "headline_h": 0.0525,
+  "median_h": 0.0405,
+  "type_ratio": 1.29,
+  "text_coverage": 0.011,
+  "ocr_text": "Our detirtiory or rhin Tneir cfefi Kixtexx",
+  "blocks": [
+   {
+    "t": "Our detirtiory or rhin",
+    "h": 0.05247948274040526,
+    "x": 0.621096608348081,
+    "y": 0.555710548969358,
+    "w": 0.14642816162109373
+   },
+   {
+    "t": "Kixtexx",
+    "h": 0.040546865478713445,
+    "x": 0.7262969586009995,
+    "y": 0.23827860363188746,
+    "w": 0.06216458129882818
+   },
+   {
+    "t": "Tneir cfefi",
+    "h": 0.018649772848070567,
+    "x": 0.22939194068717977,
+    "y": 0.5332813332600359,
+    "w": 0.06451267242431641
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the physical thickness of a book to contrast with the product's thinness, creating a memorable visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "Their definition of thin. Our definition of thin.",
+   "why_it_won": "Cleverly uses the physical thickness of a book to illustrate the product's thinness, creating a strong visual contrast."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the physical thickness of a book to contrast with the product's thinness, creating a memorable visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun on thinness via ultra-thin booklet form."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on thinness via book pages; minimalist irony wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun on thinness using book's physical form."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Challenged societal definitions of thinness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Their definition of thin. Our definition of thin.",
+   "why_it_won": "Clever use of contrast to challenge perceptions."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Contrasts definitions of thin in a thought-provoking way."
+  }
+ }
+}

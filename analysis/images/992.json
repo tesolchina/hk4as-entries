@@ -1,0 +1,211 @@
+{
+ "id": "992",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "The Economist ",
+ "title": "Head Support/Great Thinkers/Never one-sided",
+ "md5": "e33d3aa295d2c9ad4f4db00e5b73bdbf",
+ "px": 1152,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/041.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:08:27",
+ "A": {
+  "px_w": 1152,
+  "px_h": 1531,
+  "aspect": 0.752,
+  "white_share": 0.282,
+  "dark_share": 0.141,
+  "saturation": 0.323,
+  "edge_density": 0.074,
+  "text_area": 0.281,
+  "h_seams": 8,
+  "v_seams": 7,
+  "dominant": "#947385"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 111,
+  "ocr_zh": 0,
+  "ocr_latin": 103,
+  "zh_share": 0.0,
+  "headline_h": 0.044,
+  "median_h": 0.0281,
+  "type_ratio": 1.57,
+  "text_coverage": 0.04,
+  "ocr_text": "Behindl cer great thinker. Never one-sicel Head support. Bhioadnen Behind every great thinker. Never oe-sided. Never one-sided.",
+  "blocks": [
+   {
+    "t": "great thinker.",
+    "h": 0.044018035888671814,
+    "x": 0.4543613531351038,
+    "y": 0.43238228897638264,
+    "w": 0.14674448459706407
+   },
+   {
+    "t": "support.",
+    "h": 0.0416251029968262,
+    "x": 0.37402348107307026,
+    "y": 0.8262780560046539,
+    "w": 0.1473664425789042
+   },
+   {
+    "t": "Head",
+    "h": 0.037666666030883866,
+    "x": 0.3977900573835786,
+    "y": 0.8708333338020833,
+    "w": 0.10497237266378195
+   },
+   {
+    "t": "Behind every",
+    "h": 0.03322714233398438,
+    "x": 0.4567334129752982,
+    "y": 0.4607120103695631,
+    "w": 0.1398150261412276
+   },
+   {
+    "t": "great thinker.",
+    "h": 0.032246978759765677,
+    "x": 0.20084223164818,
+    "y": 0.5516670512396455,
+    "w": 0.10852211079698926
+   },
+   {
+    "t": "oe-sided.",
+    "h": 0.028162261962890622,
+    "x": 0.7742340022985108,
+    "y": 0.1438068104900886,
+    "w": 0.11283179546924349
+   },
+   {
+    "t": "Never",
+    "h": 0.02809603500366209,
+    "x": 0.13764585477247793,
+    "y": 0.16381062705353922,
+    "w": 0.06855003884498109
+   },
+   {
+    "t": "Behindl cer",
+    "h": 0.02517898750305181,
+    "x": 0.19664359190279468,
+    "y": 0.5701038394067335,
+    "w": 0.1045799965554095
+   },
+   {
+    "t": "one-sicel",
+    "h": 0.024675371170043925,
+    "x": 0.11098865254716243,
+    "y": 0.14462491996324367,
+    "w": 0.10680895663322286
+   },
+   {
+    "t": "Bhioadnen",
+    "h": 0.02315911293029793,
+    "x": 0.5461223540115989,
+    "y": 0.5903022422011077,
+    "w": 0.08481611089503516
+   },
+   {
+    "t": "Never",
+    "h": 0.019046511650085418,
+    "x": 0.7915057912296358,
+    "y": 0.16700000034199092,
+    "w": 0.06563706600919683
+   },
+   {
+    "t": "Never",
+    "h": 0.014708529472351128,
+    "x": 0.47015147422616305,
+    "y": 0.12278117931405563,
+    "w": 0.048122583551609754
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses everyday objects and locations to deliver witty, memorable messages that resonate with the target audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Head support.",
+   "why_it_won": "Clever use of everyday objects to deliver a witty, memorable brand message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever wordplay and placement make the ads memorable and relevant to the target audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on headrests ties brand to intellectual support."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Head support.",
+   "why_it_won": "Clever visual pun on headrests; smart, simple, memorable branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on headrests, reinforcing brand's intellectual positioning."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of puns to convey thoughtful messaging."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Head support.",
+   "why_it_won": "Clever use of visual puns to convey messages."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of words to convey a deeper message."
+  }
+ }
+}

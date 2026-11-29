@@ -1,0 +1,148 @@
+{
+ "id": "471",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Still Life, Kowloon",
+ "md5": "b800ac8a6f396c8c6873160fa3593289",
+ "px": 1656,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/016a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:20:24",
+ "A": {
+  "px_w": 1656,
+  "px_h": 1344,
+  "aspect": 1.232,
+  "white_share": 0.382,
+  "dark_share": 0.189,
+  "saturation": 0.349,
+  "edge_density": 0.105,
+  "text_area": 0.387,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#B29587"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 22,
+  "ocr_zh": 16,
+  "ocr_latin": 6,
+  "zh_share": 0.727,
+  "headline_h": 0.1607,
+  "median_h": 0.0711,
+  "type_ratio": 2.26,
+  "text_coverage": 0.136,
+  "ocr_text": "香港十景之 mnnudt 搭地下鐵路 話咁快就到米",
+  "blocks": [
+   {
+    "t": "mnnudt",
+    "h": 0.16069838801041025,
+    "x": 0.04404603913302145,
+    "y": 0.011546490322585923,
+    "w": 0.6858325805664063
+   },
+   {
+    "t": "香港十景之",
+    "h": 0.07105143316860862,
+    "x": 0.060809825077639684,
+    "y": 0.8333233283796027,
+    "w": 0.29555450439453124
+   },
+   {
+    "t": "搭地下鐵路 話咁快就到米",
+    "h": 0.023399014778325067,
+    "x": 0.7718023260410043,
+    "y": 0.41317733987064253,
+    "w": 0.19476744079589847
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a stamp of traffic to promote the subway, highlighting the irony of slow surface travel."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "香港十景之一",
+   "why_it_won": "Cleverly uses a stamp format to ironically highlight traffic congestion versus the speed of the MTR."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The image uses a stamp to ironically depict a traffic jam, contrasting the idea of swift postal delivery with slow-moving traffic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Irony in calling traffic jam a 'scenic view' wins award."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "香港十景之一",
+   "why_it_won": "Ironic stamp design mocks traffic as scenic; clever, culturally sharp."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Ironic take on Hong Kong's traffic as a 'scenic view'."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of urban congestion in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Hong Kong Traffic Scene",
+   "why_it_won": "Captures the essence of urban congestion creatively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the chaos of urban life in a unique format."
+  }
+ }
+}

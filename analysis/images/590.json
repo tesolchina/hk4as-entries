@@ -1,0 +1,148 @@
+{
+ "id": "590",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DMB&B",
+ "advertiser": "Man Po Vegetarian Restaurant",
+ "title": "No Escapte",
+ "md5": "c89adaf2b1ce89c3e448236a0bb24109",
+ "px": 1475,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/008.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:30:45",
+ "A": {
+  "px_w": 1475,
+  "px_h": 1061,
+  "aspect": 1.39,
+  "white_share": 0.067,
+  "dark_share": 0.375,
+  "saturation": 0.553,
+  "edge_density": 0.061,
+  "text_area": 0.176,
+  "h_seams": 6,
+  "v_seams": 14,
+  "dominant": "#68373C"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 59,
+  "ocr_zh": 28,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0409,
+  "median_h": 0.0245,
+  "type_ratio": 1.67,
+  "text_coverage": 0.014,
+  "ocr_text": "色戒 新界大埔8號花圖18號地舖 電話：2667 8978 九简美乎顏部吉利徑23號地下 電話：27443182 2743 7781",
+  "blocks": [
+   {
+    "t": "色戒",
+    "h": 0.040869874649153926,
+    "x": 0.53561172774322,
+    "y": 0.2938780374078269,
+    "w": 0.06115482711791986
+   },
+   {
+    "t": "新界大埔8號花圖18號地舖 電話：2667 8978",
+    "h": 0.024467202983744718,
+    "x": 0.3706395381500953,
+    "y": 0.046464646259986364,
+    "w": 0.2311046447753906
+   },
+   {
+    "t": "九简美乎顏部吉利徑23號地下 電話：27443182 2743 7781",
+    "h": 0.022380972107527763,
+    "x": 0.7223837217266651,
+    "y": 0.046464646679327926,
+    "w": 0.241279067993164
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on palmistry and temptation, with a strong, culturally resonant message for a vegetarian restaurant."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "萬般色香味,誘盡是眾生。",
+   "why_it_won": "Clever visual pun on the Buddha's palm story, effectively promoting vegetarianism with cultural depth."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the hand and the text creates a clever and memorable message about temptation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on '色戒' with hand and text, culturally resonant irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "逃不過色戒",
+   "why_it_won": "Visual pun on temptation and restraint, bold color, layered meaning."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on '色戒' with hand and text, ironic moral warning."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of imagery to convey a culinary experience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Taste the Colors of Life",
+   "why_it_won": "Unique visual representation of culinary experience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique blend of colors and cultural elements."
+  }
+ }
+}

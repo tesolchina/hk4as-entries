@@ -1,0 +1,211 @@
+{
+ "id": "1691",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather (Shanghai)",
+ "advertiser": "adidas",
+ "title": "The Rook",
+ "md5": "6dfa75da34801f0a20017f62a60233e0",
+ "px": 578,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/284.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:50:15",
+ "A": {
+  "px_w": 578,
+  "px_h": 416,
+  "aspect": 1.389,
+  "white_share": 0.048,
+  "dark_share": 0.0,
+  "saturation": 0.214,
+  "edge_density": 0.082,
+  "text_area": 0.292,
+  "h_seams": 5,
+  "v_seams": 2,
+  "dominant": "#A38D7F"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 73,
+  "ocr_zh": 0,
+  "ocr_latin": 56,
+  "zh_share": 0.0,
+  "headline_h": 0.0427,
+  "median_h": 0.0205,
+  "type_ratio": 2.08,
+  "text_coverage": 0.019,
+  "ocr_text": "01 02:56 33:02 mル IASIDE RDDK ROOK ROOK ROCKETS 21 RODH ADIIS NEA PROOSM TRACY MCORADY 11",
+  "blocks": [
+   {
+    "t": "IASIDE",
+    "h": 0.042652330133649996,
+    "x": 0.2994186043247351,
+    "y": 0.3004032256998479,
+    "w": 0.06104651260375976
+   },
+   {
+    "t": "ROCKETS",
+    "h": 0.03390813138749871,
+    "x": 0.6466235785472125,
+    "y": 0.41852980548512286,
+    "w": 0.07593888854980468
+   },
+   {
+    "t": "01 02:56 33:02",
+    "h": 0.02620967759026427,
+    "x": 0.03924418703760526,
+    "y": 0.6310483870257204,
+    "w": 0.13953488159179686
+   },
+   {
+    "t": "11",
+    "h": 0.024193549156188987,
+    "x": 0.9229651159745447,
+    "y": 0.5907258061342712,
+    "w": 0.03052325630187991
+   },
+   {
+    "t": "mル",
+    "h": 0.022222222884496046,
+    "x": 0.3197674415609274,
+    "y": 0.35277777720209524,
+    "w": 0.03052325630187991
+   },
+   {
+    "t": "ROOK",
+    "h": 0.021443660391701647,
+    "x": 0.6118167278594717,
+    "y": 0.5921007508063845,
+    "w": 0.06415724182128901
+   },
+   {
+    "t": "ROOK",
+    "h": 0.020474910073810193,
+    "x": 0.41279069796436396,
+    "y": 0.5944444446246937,
+    "w": 0.05668604660034182
+   },
+   {
+    "t": "21",
+    "h": 0.020474910073810193,
+    "x": 0.43750000001829636,
+    "y": 0.1350806457047219,
+    "w": 0.029069766998291002
+   },
+   {
+    "t": "RDDK",
+    "h": 0.018391576740476867,
+    "x": 0.13372092962760035,
+    "y": 0.13508064522921914,
+    "w": 0.055232559204101556
+   },
+   {
+    "t": "PROOSM",
+    "h": 0.01827956967883637,
+    "x": 0.7863372090647851,
+    "y": 0.2983870968736245,
+    "w": 0.045058139801025465
+   },
+   {
+    "t": "RODH",
+    "h": 0.01818996402952411,
+    "x": 0.6090116273502008,
+    "y": 0.12903225813111874,
+    "w": 0.06104651260375982
+   },
+   {
+    "t": "ADIIS NEA",
+    "h": 0.018189964029523997,
+    "x": 0.7848837222403877,
+    "y": 0.316532258288695,
+    "w": 0.06540697479248048
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "This campaign effectively integrates product placement within a sports-themed interactive experience, engaging users with relevant content."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Showcases a multi-faceted digital experience for aspiring athletes, leveraging NBA branding."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The entry board effectively uses multiple images to showcase different aspects of the Adidas NBA product, creating a comprehensive and engaging experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Immersive NBA experience through authentic locker room visuals."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Authentic NBA moments, clean layout, strong brand integration"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean layout, strong branding, seamless NBA integration"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging visual storytelling for sports branding."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Inside the Game: A Unique Perspective",
+   "why_it_won": "Innovative presentation of sports content."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Showcases the essence of sports culture and teamwork."
+  }
+ }
+}

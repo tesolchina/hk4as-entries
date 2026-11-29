@@ -1,0 +1,162 @@
+{
+ "id": "41",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Gaastra Sails ",
+ "title": "New Wave",
+ "md5": "9995e78600f7f5270392fab609dfff38",
+ "px": 1259,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/039.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:53:58",
+ "A": {
+  "px_w": 1259,
+  "px_h": 2734,
+  "aspect": 0.46,
+  "white_share": 0.368,
+  "dark_share": 0.097,
+  "saturation": 0.309,
+  "edge_density": 0.029,
+  "text_area": 0.09,
+  "h_seams": 57,
+  "v_seams": 10,
+  "dominant": "#A597AC"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 122,
+  "ocr_zh": 0,
+  "ocr_latin": 121,
+  "zh_share": 0.0,
+  "headline_h": 0.0102,
+  "median_h": 0.0088,
+  "type_ratio": 1.16,
+  "text_coverage": 0.008,
+  "ocr_text": "IN CANBERSWITCI THE ONUYTINE TOU ME GTOFE YOOR ROARD F WAENYOURE COIKG RON OUR HEW DIRECTOR'S FIRST DAY AT THE OFHICE N WINDSURFING WE DIDNT CREATE",
+  "blocks": [
+   {
+    "t": "N WINDSURFING WE DIDNT CREATE",
+    "h": 0.01024140453547917,
+    "x": 0.1608832782285721,
+    "y": 0.15691294819002932,
+    "w": 0.18611987885974704
+   },
+   {
+    "t": "GTOFE YOOR ROARD F WAENYOURE COIKG RON",
+    "h": 0.008892116532678074,
+    "x": 0.1388012617290359,
+    "y": 0.7950581396721205,
+    "w": 0.26813880072699653
+   },
+   {
+    "t": "FIRST DAY AT THE OFHICE",
+    "h": 0.008840016404816797,
+    "x": 0.08201892655727809,
+    "y": 0.5929041696607081,
+    "w": 0.12933754088386656
+   },
+   {
+    "t": "OUR HEW DIRECTOR'S",
+    "h": 0.008778346744696464,
+    "x": 0.08832807803044206,
+    "y": 0.6031455742958447,
+    "w": 0.11356466384161086
+   },
+   {
+    "t": "IN CANBERSWITCI THE ONUYTINE TOU ME",
+    "h": 0.008720930248782288,
+    "x": 0.16088328499317922,
+    "y": 0.8037790697669798,
+    "w": 0.22397475469680062
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively uses aspirational imagery and clever headlines to promote windsurfing equipment, highlighting freedom and performance."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WITH CAMBERSWITCH, THE ONLY TIME YOU NEED TO GET OFF YOUR BOARD, IS WHEN YOU'RE GOING HOME.",
+   "why_it_won": "Strong visual appeal and aspirational messaging effectively convey the brand's promise of performance and freedom."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses aspirational imagery and clever headlines to promote windsurfing equipment, creating a strong desire for the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Dramatic visuals + witty copy elevate windsurfing to poetic adventure."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "WITH CAMBERSWITCH, THE ONLY TIME YOU NEED TO GET OFF YOUR BOARD, IS WHEN YOU'RE GOING HOME.",
+   "why_it_won": "Visually stunning, emotionally resonant, and cleverly ties product to freedom and adventure."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Stunning visuals + bold copy evoke freedom and mastery of nature."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating visuals and clever messaging resonate with the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "There are some elements in windsurfing we didn't create.",
+   "why_it_won": "Strong visuals paired with clever messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery and text to convey a message."
+  }
+ }
+}

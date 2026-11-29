@@ -1,0 +1,141 @@
+{
+ "id": "3148",
+ "year": 2013,
+ "group": "Design & Craft",
+ "medal": "Best Work",
+ "agency": "JWT Hong Kong",
+ "advertiser": "Samsonite Asia Ltd",
+ "title": "The Dark Side Campaign",
+ "md5": "c8c5472d662c656202f655e4fe6aff20",
+ "px": 2001,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2013/G-135-0501__The%20dark%20side-Eiffel%20Tower.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:22:24",
+ "A": {
+  "px_w": 2001,
+  "px_h": 3001,
+  "aspect": 0.667,
+  "white_share": 0.257,
+  "dark_share": 0.57,
+  "saturation": 0.04,
+  "edge_density": 0.214,
+  "text_area": 0.559,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#626262"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 65,
+  "ocr_zh": 0,
+  "ocr_latin": 63,
+  "zh_share": 0.0,
+  "headline_h": 0.0215,
+  "median_h": 0.0182,
+  "type_ratio": 1.18,
+  "text_coverage": 0.012,
+  "ocr_text": "Samssnie Leave the dark Side to uS. Travel security features from Samsonite.",
+  "blocks": [
+   {
+    "t": "Samssnie",
+    "h": 0.021464234110039948,
+    "x": 0.01926208596440636,
+    "y": 0.007828062448689832,
+    "w": 0.18582773732615038
+   },
+   {
+    "t": "Leave the dark Side to uS. Travel security features from Samsonite.",
+    "h": 0.014838133550817978,
+    "x": 0.4726294062720546,
+    "y": 0.007015753749203157,
+    "w": 0.5100568072064653
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses negative space to create a powerful visual metaphor for travel security, effectively highlighting the brand's benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Leave the dark side to us.",
+   "why_it_won": "Clever use of negative space and stark contrast to convey a sense of security against potential threats."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The stark contrast between light and dark, good and bad, effectively highlights the product's benefit of security."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Eiffel Tower split into safe/unsafe travel zones, clever visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Leave the dark side to us.",
+   "why_it_won": "Striking visual pun merges Eiffel Tower with security, making danger memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Eiffel Tower split: tourist vs. threat, clever security message."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Strong visual narrative on travel security."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Leave the dark side to us.",
+   "why_it_won": "Strong visual narrative highlighting security concerns."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures urban tension with striking visual elements."
+  }
+ }
+}

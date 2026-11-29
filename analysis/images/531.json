@@ -1,0 +1,169 @@
+{
+ "id": "531",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Oxfam HK",
+ "title": "Home",
+ "md5": "496901ce9969b0ffac2f6a02fa159890",
+ "px": 1638,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/080a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:25:56",
+ "A": {
+  "px_w": 1638,
+  "px_h": 588,
+  "aspect": 2.786,
+  "white_share": 0.39,
+  "dark_share": 0.53,
+  "saturation": 0.222,
+  "edge_density": 0.113,
+  "text_area": 0.488,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#7B7A77"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 143,
+  "ocr_zh": 104,
+  "ocr_latin": 5,
+  "zh_share": 0.954,
+  "headline_h": 0.6378,
+  "median_h": 0.0309,
+  "type_ratio": 20.65,
+  "text_coverage": 0.617,
+  "ocr_text": "居無定所 寄回香港郵箝8428號樂 御請電2391-6305 樂施會 Oxham 剪下表格，即可令世界各地無數流離失所的人，得以安居。去年，數以百萬無依貧窮一群，飽受戰火天災蹂躪，亟待支援。$300可助盧旺達婦女自力耕作，$1.950可助束埔寨難民建一所房屋。請即捐助樂施會，並脣助他們重建新生。",
+  "blocks": [
+   {
+    "t": "居無定所",
+    "h": 0.6377654859282511,
+    "x": 0.040881468379891886,
+    "y": 0.23577312764957714,
+    "w": 0.9196905517578124
+   },
+   {
+    "t": "Oxham",
+    "h": 0.035961303870326033,
+    "x": 0.8865142898353827,
+    "y": 0.11199900230989157,
+    "w": 0.04530142974853513
+   },
+   {
+    "t": "樂施會",
+    "h": 0.03342618384401108,
+    "x": 0.8880813950987348,
+    "y": 0.153203343258552,
+    "w": 0.03924418640136729
+   },
+   {
+    "t": "剪下表格，即可令世界各地無數流離失所的人，得以安居。去年，數以百萬無依貧窮一群，飽受戰火天災蹂躪，亟待支援。$300可助盧旺達婦女自力耕作，$1.950可助束埔寨難民建一所房屋。請即捐助樂施會，並脣助他們重建新生。",
+    "h": 0.02834008198262583,
+    "x": 0.027616272637604196,
+    "y": 0.09311740840482241,
+    "w": 0.8502907104492187
+   },
+   {
+    "t": "寄回香港郵箝8428號樂",
+    "h": 0.025069637883008422,
+    "x": 0.29651162605717457,
+    "y": 0.2019498606835195,
+    "w": 0.07994186401367187
+   },
+   {
+    "t": "御請電2391-6305",
+    "h": 0.02089136490250698,
+    "x": 0.4055232565546789,
+    "y": 0.2061281339791342,
+    "w": 0.0595930213928223
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad cleverly integrates a donation form into the Chinese characters for \"homeless,\" making the call to action intrinsic to the message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "居無定所",
+   "why_it_won": "Cleverly integrates a donation form into the Chinese characters for 'homeless', making the call to action integral to the message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of the donation form creating the missing part of the character for \"home\" is incredibly clever and impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Type as donation form: clever, urgent, actionable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "居無定所",
+   "why_it_won": "Type as action: cut-out form invites donation, merging message and mechanism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever type pun turns donation form into homeless shelter."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of irony to convey a social message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "居無定所",
+   "why_it_won": "Strong visual impact with a clear message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective use of typography to convey a message."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "1741",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "M&C Saatchi",
+ "advertiser": "MTRC",
+ "title": "Metal",
+ "md5": "4fc0e861455e11e250ee148028cdd25d",
+ "px": 596,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/242.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:54:03",
+ "A": {
+  "px_w": 596,
+  "px_h": 629,
+  "aspect": 0.948,
+  "white_share": 0.008,
+  "dark_share": 0.0,
+  "saturation": 0.163,
+  "edge_density": 0.052,
+  "text_area": 0.155,
+  "h_seams": 8,
+  "v_seams": 4,
+  "dominant": "#AEA193"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 35,
+  "ocr_zh": 0,
+  "ocr_latin": 34,
+  "zh_share": 0.0,
+  "headline_h": 0.0377,
+  "median_h": 0.0343,
+  "type_ratio": 1.1,
+  "text_coverage": 0.017,
+  "ocr_text": "WHY BE NORMAL？ SALVATIONHAS ARF SARRINED",
+  "blocks": [
+   {
+    "t": "SARRINED",
+    "h": 0.037666666030883755,
+    "x": 0.32456140501179376,
+    "y": 0.17083333395833322,
+    "w": 0.09649122214015526
+   },
+   {
+    "t": "WHY BE NORMAL？",
+    "h": 0.034264934539794956,
+    "x": 0.14090323425652138,
+    "y": 0.7881149934680989,
+    "w": 0.27652190003214006
+   },
+   {
+    "t": "SALVATIONHAS ARF",
+    "h": 0.020581395149230963,
+    "x": 0.1932515306361621,
+    "y": 0.18000000012262174,
+    "w": 0.17791411645301788
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic visual metaphor for breaking free from conformity, effectively conveying the brand's message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHY BE NORMAL?",
+   "why_it_won": "Visually impactful sequence showing a dramatic transformation from mundane to exciting, effectively linking to the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The dynamic sequence and bold text create an urgent call to action, effectively conveying a message of transformation and breaking from the norm."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic destruction contrasts with calm text for ironic impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHY BE NORMAL?",
+   "why_it_won": "Dramatic visual escalation rewards nonconformity with chaotic style."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic explosion contrasts with calm text, ironic twist wins."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of breaking free from norms."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHY BE NORMAL?",
+   "why_it_won": "Creative use of chaos to challenge norms."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of irony to challenge norms."
+  }
+ }
+}

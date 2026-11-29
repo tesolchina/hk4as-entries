@@ -1,0 +1,197 @@
+{
+ "id": "724",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "M&C Saatchi ",
+ "advertiser": "Qantas Airways ",
+ "title": "Flight's Delayed",
+ "md5": "1b630233ddf21c6437e0c319dbc1db5e",
+ "px": 438,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/066.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:39:42",
+ "A": {
+  "px_w": 438,
+  "px_h": 646,
+  "aspect": 0.678,
+  "white_share": 0.838,
+  "dark_share": 0.017,
+  "saturation": 0.037,
+  "edge_density": 0.083,
+  "text_area": 0.339,
+  "h_seams": 8,
+  "v_seams": 4,
+  "dominant": "#E2E2DD"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 114,
+  "ocr_zh": 0,
+  "ocr_latin": 108,
+  "zh_share": 0.0,
+  "headline_h": 0.1376,
+  "median_h": 0.1129,
+  "type_ratio": 1.22,
+  "text_coverage": 0.544,
+  "ocr_text": "Good news if you're traveling to Syaney. Your flights delayed. frontir Shr（ dHKYT Snye/ can hneafuf He T/Srg KrY Thr Auatian Aire QANTAS",
+  "blocks": [
+   {
+    "t": "if you're",
+    "h": 0.13761094665527351,
+    "x": 0.17992747711904739,
+    "y": 0.6960548843930215,
+    "w": 0.6092652177388689
+   },
+   {
+    "t": "Your flights",
+    "h": 0.13718237304687497,
+    "x": 0.06296569934029676,
+    "y": 0.2736524149385393,
+    "w": 0.8522786278288625
+   },
+   {
+    "t": "delayed.",
+    "h": 0.13013385009765632,
+    "x": 0.22846773570458476,
+    "y": 0.13297271550975243,
+    "w": 0.5772787898691003
+   },
+   {
+    "t": "Syaney.",
+    "h": 0.12926609802246092,
+    "x": 0.23679333408074382,
+    "y": 0.4182102057509729,
+    "w": 0.5114564248594211
+   },
+   {
+    "t": "traveling to",
+    "h": 0.12193840789794919,
+    "x": 0.058549353502875774,
+    "y": 0.5679450921962612,
+    "w": 0.8526011779245022
+   },
+   {
+    "t": "Good news",
+    "h": 0.10389337921142583,
+    "x": 0.08304222384923744,
+    "y": 0.8630242409420905,
+    "w": 0.8253502409718381
+   },
+   {
+    "t": "Thr Auatian Aire QANTAS",
+    "h": 0.01750000000000007,
+    "x": 0.5289079291824141,
+    "y": 0.06100000028531094,
+    "w": 0.32976444210626377
+   },
+   {
+    "t": "can hneafuf He T/Srg KrY",
+    "h": 0.01689650630950923,
+    "x": 0.6742200230808681,
+    "y": 0.07765848508649187,
+    "w": 0.2042355607744516
+   },
+   {
+    "t": "frontir Shr（",
+    "h": 0.014940381050109863,
+    "x": 0.05093208676278925,
+    "y": 0.07911605574630498,
+    "w": 0.10369237263997395
+   },
+   {
+    "t": "dHKYT Snye/",
+    "h": 0.013081395149231012,
+    "x": 0.5417558888056743,
+    "y": 0.07994186059606567,
+    "w": 0.12847965656831906
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly reframes a negative (flight delay) into a positive (more time in Hong Kong) with a simple, impactful headline."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Good news if you're travelling to Sydney. Your flight's delayed.",
+   "why_it_won": "Cleverly subverts expectations with an ironic headline, turning bad news into a positive for the target audience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses irony effectively, turning bad news (a delayed flight) into good news by offering more time in Hong Kong."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Ironic twist turns delay into perk, memorable and clever."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Good news if you're travelling to Sydney. Your flight's delayed.",
+   "why_it_won": "Turns delay into perk with bold irony and minimalist type."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Uses irony to turn bad news into good, cleverly promoting Qantas."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of irony to convey a travel message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Good news if you’re travelling to Sydney.",
+   "why_it_won": "Clever use of irony in messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous twist on travel expectations."
+  }
+ }
+}

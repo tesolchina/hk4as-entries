@@ -1,0 +1,211 @@
+{
+ "id": "2950",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Eight Partnership Ltd",
+ "advertiser": "Virgin Atlantic",
+ "title": "Seating Chart",
+ "md5": "cd470753f37479124178bb336363aa4a",
+ "px": 2828,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/E-27-0547_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:47:54",
+ "A": {
+  "px_w": 2828,
+  "px_h": 2000,
+  "aspect": 1.414,
+  "white_share": 0.531,
+  "dark_share": 0.132,
+  "saturation": 0.175,
+  "edge_density": 0.108,
+  "text_area": 0.451,
+  "h_seams": 3,
+  "v_seams": 5,
+  "dominant": "#BAA4A3"
+ },
+ "B": {
+  "ocr_blocks": 36,
+  "ocr_chars": 702,
+  "ocr_zh": 37,
+  "ocr_latin": 643,
+  "zh_share": 0.054,
+  "headline_h": 0.0547,
+  "median_h": 0.0166,
+  "type_ratio": 3.29,
+  "text_coverage": 0.081,
+  "ocr_text": "Communication Task To promote ana reinforce the superior in-flight entertainment offering on Virgin Atlantic flights. The ldea Electronic LCD posters were adapted to mimic actual seating Chart screens in selected theatres. The LCD posters were located adjacent to ticketing counters and television seating chart screens where movie patrons could select any seat they Wished in relation to the actual movie screen. Randomly and quickly, seats on the Virgin Atlantic charts would fill up until every single one of them were taken. Results Unsuspecting cinema goers were given the impression that seats for their favourite movie were being snappea up in a hurry until it was revealed that any and every seat on Virgin Atlantic flights were the best seats in the house. 靚位， 通通都係！ •椅背有9吋半熒幕 •60套猛片 •300小時視聽節目隨意自選 • 18個TV game 維珍航空至強機艙娛樂！",
+  "blocks": [
+   {
+    "t": "通通都係！",
+    "h": 0.05472478485107424,
+    "x": 0.7586040511191313,
+    "y": 0.32992713562227893,
+    "w": 0.15139655041728362
+   },
+   {
+    "t": "靚位，",
+    "h": 0.04319609832763671,
+    "x": 0.7601744183049134,
+    "y": 0.39630390120881565,
+    "w": 0.08575581357705042
+   },
+   {
+    "t": "• 18個TV game",
+    "h": 0.021634969711303742,
+    "x": 0.758336716321704,
+    "y": 0.18902940729564843,
+    "w": 0.07777793808738787
+   },
+   {
+    "t": "located adjacent to ticketing",
+    "h": 0.02065107154846202,
+    "x": 0.6045346066352759,
+    "y": 0.8171071323977732,
+    "w": 0.13832985798405462
+   },
+   {
+    "t": "them were taken.",
+    "h": 0.0187462882995606,
+    "x": 0.6059206505634595,
+    "y": 0.6055710011280755,
+    "w": 0.08473212041139933
+   },
+   {
+    "t": "flights.",
+    "h": 0.018717658996581954,
+    "x": 0.43895348853814237,
+    "y": 0.8377823405578294,
+    "w": 0.03488372036557558
+   },
+   {
+    "t": "fill up until every single one of",
+    "h": 0.0187166328430175,
+    "x": 0.6061046492086756,
+    "y": 0.6262833671997989,
+    "w": 0.14244186422949634
+   },
+   {
+    "t": "Randomly and quickly, seats on",
+    "h": 0.01864887142181393,
+    "x": 0.6046511625545796,
+    "y": 0.6673511290110459,
+    "w": 0.15116279094863305
+   },
+   {
+    "t": "offering on Virgin Atlantic",
+    "h": 0.018630390167236333,
+    "x": 0.43895348980421434,
+    "y": 0.8603696095022257,
+    "w": 0.12354650861640293
+   },
+   {
+    "t": "Atlantic flights were the best",
+    "h": 0.01860780334472656,
+    "x": 0.7718023266276529,
+    "y": 0.7739999999072124,
+    "w": 0.1395348814623022
+   },
+   {
+    "t": "adapted to mimic actual seating",
+    "h": 0.01854312038421635,
+    "x": 0.6061046530237454,
+    "y": 0.8829568797455899,
+    "w": 0.15116279094863316
+   },
+   {
+    "t": "To promote ana reinforce the",
+    "h": 0.018479993820190388,
+    "x": 0.4402794039620038,
+    "y": 0.9035825131162153,
+    "w": 0.1383056856449456
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly used cinema seat booking to highlight Virgin Atlantic's superior in-flight entertainment."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "靚位, 通通都係!",
+   "why_it_won": "Cleverly uses a familiar context to highlight the superior entertainment on Virgin Atlantic flights."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly used cinema seat booking anxiety to highlight Virgin Atlantic's superior in-flight entertainment, making every seat desirable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever seat chart mimicry creates urgency for Virgin’s superior in-flight entertainment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "靚位，通通都係！",
+   "why_it_won": "Clever mimicry of cinema seats implies Virgin Atlantic seats are always best."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly mimics cinema seating to highlight Virgin’s superior in-flight entertainment."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly highlights Virgin Atlantic's superior entertainment offering."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Best Seats in the House",
+   "why_it_won": "Cleverly highlights Virgin Atlantic's superior offerings."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of seating charts to promote Virgin Atlantic."
+  }
+ }
+}

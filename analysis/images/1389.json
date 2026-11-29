@@ -1,0 +1,141 @@
+{
+ "id": "1389",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "WWF",
+ "title": "Tiger",
+ "md5": "04c3388327a3441a88f906ec260780c4",
+ "px": 2099,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/059.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:28:24",
+ "A": {
+  "px_w": 2099,
+  "px_h": 1613,
+  "aspect": 1.301,
+  "white_share": 0.369,
+  "dark_share": 0.223,
+  "saturation": 0.096,
+  "edge_density": 0.027,
+  "text_area": 0.091,
+  "h_seams": 16,
+  "v_seams": 18,
+  "dominant": "#908C8C"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 36,
+  "ocr_zh": 0,
+  "ocr_latin": 35,
+  "zh_share": 0.0,
+  "headline_h": 0.0188,
+  "median_h": 0.0179,
+  "type_ratio": 1.05,
+  "text_coverage": 0.006,
+  "ocr_text": "wWF mindle ss def oresta tion wrecks homes.",
+  "blocks": [
+   {
+    "t": "mindle ss def oresta tion wrecks homes.",
+    "h": 0.018761628917897344,
+    "x": 0.4549055652279148,
+    "y": 0.11714555898764678,
+    "w": 0.3009727841331845
+   },
+   {
+    "t": "wWF",
+    "h": 0.01703782772929252,
+    "x": 0.02616279071609618,
+    "y": 0.8903345727650531,
+    "w": 0.03488372076125373
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor of a tiger displaced into a human environment, effectively conveying the impact of deforestation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "mindless deforestation wrecks homes.",
+   "why_it_won": "Powerful visual metaphor of a tiger displaced into a human, derelict environment, effectively conveying urgency."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor of a tiger displaced by deforestation, creating a strong emotional impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Tiger in urban decay powerfully symbolizes habitat loss."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "mindless deforestation wrecks homes.",
+   "why_it_won": "Shocking visual metaphor forces empathy for displaced wildlife."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Tiger in urban decay symbolizes habitat loss, urging action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message on deforestation's impact on wildlife."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Mindless deforestation wrecks homes.",
+   "why_it_won": "Powerful visual message about environmental impact."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the impact of deforestation on wildlife."
+  }
+ }
+}

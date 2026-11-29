@@ -1,0 +1,169 @@
+{
+ "id": "366",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "Family Tree",
+ "md5": "686581df412f56297be555a3f2dce4b6",
+ "px": 1463,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/012.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:13:47",
+ "A": {
+  "px_w": 1463,
+  "px_h": 1997,
+  "aspect": 0.733,
+  "white_share": 0.159,
+  "dark_share": 0.767,
+  "saturation": 0.458,
+  "edge_density": 0.046,
+  "text_area": 0.215,
+  "h_seams": 20,
+  "v_seams": 7,
+  "dominant": "#373431"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 26,
+  "ocr_zh": 26,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.1715,
+  "median_h": 0.0828,
+  "type_ratio": 2.07,
+  "text_coverage": 0.14,
+  "ocr_text": "森 林 林 木 十十十十十十十十 上一代濫用木材下一代等着受害",
+  "blocks": [
+   {
+    "t": "木",
+    "h": 0.17151162719726554,
+    "x": 0.15247524752265723,
+    "y": 0.31395348926292244,
+    "w": 0.09702970288785387
+   },
+   {
+    "t": "林",
+    "h": 0.10465116119384765,
+    "x": 0.6554455457978329,
+    "y": 0.6148255825015714,
+    "w": 0.10495049241132326
+   },
+   {
+    "t": "林",
+    "h": 0.08284883880615235,
+    "x": 0.2514851497066439,
+    "y": 0.61337209242209,
+    "w": 0.10495049241132332
+   },
+   {
+    "t": "十十十十十十十十",
+    "h": 0.08284883880615235,
+    "x": 0.10297029132351485,
+    "y": 0.14825581316596448,
+    "w": 0.8039604072518758
+   },
+   {
+    "t": "森",
+    "h": 0.07122093200683599,
+    "x": 0.4514851494197699,
+    "y": 0.8531976736862938,
+    "w": 0.10297029503045596
+   },
+   {
+    "t": "上一代濫用木材下一代等着受害",
+    "h": 0.04069767379760736,
+    "x": 0.08514850465747432,
+    "y": 0.03343023312299864,
+    "w": 0.7425742780365365
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses Chinese characters to illustrate deforestation and its consequences for future generations."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "上一代濫用木材 下一代等着受害",
+   "why_it_won": "Clever use of Chinese characters to visually represent deforestation and its consequences across generations."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses kanji characters to illustrate deforestation and its consequences, making a powerful visual statement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun on deforestation using Chinese characters as family tree."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "上一代滥用木材 下一代等着受害",
+   "why_it_won": "Visual pun on deforestation using Chinese characters; stark, scalable message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun on deforestation using Chinese characters as family tree."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey environmental message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "上代濫用木材 下代等著受害",
+   "why_it_won": "Clever use of visual pun to convey environmental message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of visual elements to convey a message."
+  }
+ }
+}

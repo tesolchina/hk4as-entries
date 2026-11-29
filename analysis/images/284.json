@@ -1,0 +1,211 @@
+{
+ "id": "284",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Pearl & Dean ",
+ "title": "Double Happiness",
+ "md5": "aebd17dc447de7c06addaccfeb31d865",
+ "px": 741,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/084.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:09:11",
+ "A": {
+  "px_w": 741,
+  "px_h": 546,
+  "aspect": 1.357,
+  "white_share": 0.143,
+  "dark_share": 0.001,
+  "saturation": 0.616,
+  "edge_density": 0.048,
+  "text_area": 0.156,
+  "h_seams": 8,
+  "v_seams": 6,
+  "dominant": "#EE7E5D"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 139,
+  "ocr_zh": 4,
+  "ocr_latin": 121,
+  "zh_share": 0.032,
+  "headline_h": 0.1444,
+  "median_h": 0.0299,
+  "type_ratio": 4.83,
+  "text_coverage": 0.189,
+  "ocr_text": "THE SECRET TO DOUBLE HAPPINESS ADVERTISE ON MTR POSTERS 認真 FLEXIBLE PACKAGES •ENORMOUS IMPACT OVER 2,200,000 STRIKES A DAY！ PEOREAT PESRLXDE EI2S MADE IN HONG 犀利 2N＆",
+  "blocks": [
+   {
+    "t": "DOUBLE HAPPINESS",
+    "h": 0.14439892089512485,
+    "x": 0.16089018213903863,
+    "y": 0.6960346913102456,
+    "w": 0.6474099731445313
+   },
+   {
+    "t": "OVER 2,200,000 STRIKES A DAY！",
+    "h": 0.09435047579264544,
+    "x": 0.19733355631549324,
+    "y": 0.18808959185733165,
+    "w": 0.5840693359375001
+   },
+   {
+    "t": "認真",
+    "h": 0.033530570435232776,
+    "x": 0.1366279069371119,
+    "y": 0.19723865979506316,
+    "w": 0.04505813980102538
+   },
+   {
+    "t": "犀利",
+    "h": 0.03188602442333788,
+    "x": 0.7921511621633786,
+    "y": 0.20488466746092227,
+    "w": 0.05523255920410153
+   },
+   {
+    "t": "ADVERTISE",
+    "h": 0.03124909290950373,
+    "x": 0.14520929183760387,
+    "y": 0.5331997242349149,
+    "w": 0.11366218566894534
+   },
+   {
+    "t": "POSTERS",
+    "h": 0.029965057787125327,
+    "x": 0.7165377008134917,
+    "y": 0.5067137250525405,
+    "w": 0.09454087829589852
+   },
+   {
+    "t": "ON",
+    "h": 0.02989356585726488,
+    "x": 0.18168604685846373,
+    "y": 0.500678426131829,
+    "w": 0.040697673797607414
+   },
+   {
+    "t": "MTR",
+    "h": 0.02958579820402607,
+    "x": 0.7398255812365561,
+    "y": 0.5384615388206412,
+    "w": 0.050872093200683643
+   },
+   {
+    "t": "FLEXIBLE PACKAGES •ENORMOUS IMPACT",
+    "h": 0.027815468113975617,
+    "x": 0.2049418633035803,
+    "y": 0.3134328352742841,
+    "w": 0.559593017578125
+   },
+   {
+    "t": "PEOREAT PESRLXDE",
+    "h": 0.025641025972819254,
+    "x": 0.34738372117541405,
+    "y": 0.11637080872627925,
+    "w": 0.178779067993164
+   },
+   {
+    "t": "EI2S MADE IN HONG",
+    "h": 0.023902808956731136,
+    "x": 0.6075581386869889,
+    "y": 0.12008141172921849,
+    "w": 0.196220932006836
+   },
+   {
+    "t": "THE SECRET TO",
+    "h": 0.019832253941363898,
+    "x": 0.4316860482132313,
+    "y": 0.8560157788792483,
+    "w": 0.10755813598632813
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the Chinese character for double happiness to promote MTR advertising, implying success and widespread reach."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE SECRET TO DOUBLE HAPPINESS",
+   "why_it_won": "Cleverly uses a cultural symbol to represent the benefit of advertising, with clear, impactful messaging."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses the Chinese character for \"double happiness\" as a visual pun to promote MTR posters, implying they bring double the impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of double happiness symbol for MTR ad impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE SECRET TO DOUBLE HAPPINESS",
+   "why_it_won": "Clever visual pun on 'double happiness' with Chinese character, bold colors, high impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of Chinese double happiness character for advertising impact."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey advertising impact."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE SECRET TO DOUBLE HAPPINESS",
+   "why_it_won": "Effective use of color and typography to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of color and typography to convey a message."
+  }
+ }
+}

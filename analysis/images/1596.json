@@ -1,0 +1,148 @@
+{
+ "id": "1596",
+ "year": 2006,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Grey Worldwide Beijing",
+ "advertiser": "ShineWay",
+ "title": "ShineWay - Supermarket",
+ "md5": "03c03cff463f3ca9c501b18db47f1bea",
+ "px": 375,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/102.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:45:16",
+ "A": {
+  "px_w": 375,
+  "px_h": 1494,
+  "aspect": 0.251,
+  "white_share": 0.172,
+  "dark_share": 0.002,
+  "saturation": 0.111,
+  "edge_density": 0.045,
+  "text_area": 0.114,
+  "h_seams": 25,
+  "v_seams": 0,
+  "dominant": "#7D7E7D"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 28,
+  "ocr_zh": 5,
+  "ocr_latin": 22,
+  "zh_share": 0.185,
+  "headline_h": 0.0586,
+  "median_h": 0.0197,
+  "type_ratio": 2.97,
+  "text_coverage": 0.013,
+  "ocr_text": "Fever？ 销开w钛胶囊 For Instant Relief",
+  "blocks": [
+   {
+    "t": "销开w钛胶囊",
+    "h": 0.058577404022216895,
+    "x": 0.4958333221636576,
+    "y": 0.09205021061092777,
+    "w": 0.058333355117129115
+   },
+   {
+    "t": "Fever？",
+    "h": 0.019730989456176684,
+    "x": 0.39052633434707357,
+    "y": 0.295050823422626,
+    "w": 0.231447333833611
+   },
+   {
+    "t": "For Instant Relief",
+    "h": 0.011560669422149616,
+    "x": 0.2833333402194212,
+    "y": 0.05543933055949424,
+    "w": 0.44166665248186937
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual exaggeration of the man's fever effectively communicates the product's benefit for instant relief."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Fever?",
+   "why_it_won": "The visual exaggeration effectively communicates the discomfort of fever and the product's instant relief."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses visual exaggeration to depict the severity of fever, creating an urgent and relatable problem for the viewer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun + urgency sells medicine with humor and clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Fever?",
+   "why_it_won": "Visual pun on fever + corn creates memorable, urgent product hook."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun links fever to corn, cleverly selling relief."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey a health message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Fever?",
+   "why_it_won": "Creative use of humor to convey urgency."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of humor to convey a message."
+  }
+ }
+}

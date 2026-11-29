@@ -1,0 +1,211 @@
+{
+ "id": "4006",
+ "year": 2022,
+ "group": "Media / Integrated",
+ "medal": "Merit",
+ "agency": "Wunderman Thompson Hong Kong",
+ "advertiser": "HSBC",
+ "title": "EveryMile Campaign",
+ "md5": "14fefc1b0aa69dea63a10f63f4e4ffb8",
+ "px": 7016,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2022/I-134-0319_1__HSBC%20AiRplane.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:49:03",
+ "A": {
+  "px_w": 7016,
+  "px_h": 4961,
+  "aspect": 1.414,
+  "white_share": 0.011,
+  "dark_share": 0.743,
+  "saturation": 0.695,
+  "edge_density": 0.067,
+  "text_area": 0.217,
+  "h_seams": 11,
+  "v_seams": 3,
+  "dominant": "#1E2136"
+ },
+ "B": {
+  "ocr_blocks": 31,
+  "ocr_chars": 1007,
+  "ocr_zh": 0,
+  "ocr_latin": 960,
+  "zh_share": 0.0,
+  "headline_h": 0.1772,
+  "median_h": 0.0145,
+  "type_ratio": 12.19,
+  "text_coverage": 0.184,
+  "ocr_text": "HSBC > AiRplane An AR-enabled activation that rewards consumers for travel locally. Background For the past 3 years, everyone in Hong Kong has been grounded. The government has no intention to open borders. Bad newsf or HSBC travel card. This story is about how. HSBC furnarounds its travel card business by'reimagining its positioning - from a travel card for oversea travel to a card that rewards you for traveling locally. Idea HSBC presents: AiRplane an' AR-enabled'activation.that rewards. consumers for travel locally: The story: started with\"our protagonists' AiRplane being stranded 'in Hong Kong as some, of its parts •have fallen at different iconic spots scattered around the city -including cultural spaces， museums, shopping malls, restaurants and even hiking paths. To help them. continue their journey“and \"fly again\"， we enlisted our cardholders\" to travel locally to these spots with their travel cards to' retrieve the parts and win extra rewards for their own adventures. Result Through this AR adventure, we introduced a new way to uise our HSBC travel card and let them experience first-hand how traveling locally with us Can be so rewarding. +40% applications 10x uptake",
+  "blocks": [
+   {
+    "t": "> AiRplane",
+    "h": 0.1771904409015328,
+    "x": 0.31285723585618824,
+    "y": 0.5770744605466751,
+    "w": 0.4866384475950211
+   },
+   {
+    "t": "+40%",
+    "h": 0.035460184533331884,
+    "x": 0.7753257835865534,
+    "y": 0.169482255941645,
+    "w": 0.06728147325061618
+   },
+   {
+    "t": "An AR-enabled activation that",
+    "h": 0.03541374474053294,
+    "x": 0.44166667309302915,
+    "y": 0.546984572891493,
+    "w": 0.337499981834775
+   },
+   {
+    "t": "rewards consumers for travel locally.",
+    "h": 0.035294116797320085,
+    "x": 0.4041666792976501,
+    "y": 0.5058823538072224,
+    "w": 0.4083333091130333
+   },
+   {
+    "t": "10x",
+    "h": 0.030855539971949453,
+    "x": 0.8633720936728285,
+    "y": 0.1704067321317938,
+    "w": 0.04069767301044769
+   },
+   {
+    "t": "HSBC",
+    "h": 0.02649910754274687,
+    "x": 0.0811709458375268,
+    "y": 0.9251488035552258,
+    "w": 0.04986741050841316
+   },
+   {
+    "t": "Background",
+    "h": 0.020687237026647987,
+    "x": 0.07267442010471395,
+    "y": 0.29768583474427646,
+    "w": 0.06540697339981322
+   },
+   {
+    "t": "This story is about how. HSBC furnarounds its",
+    "h": 0.01777620168421079,
+    "x": 0.07696573471933005,
+    "y": 0.21096700885502495,
+    "w": 0.19781085423060824
+   },
+   {
+    "t": "Result",
+    "h": 0.016525021776410687,
+    "x": 0.7456395346374284,
+    "y": 0.30184804965569334,
+    "w": 0.036337209126306
+   },
+   {
+    "t": "Idea",
+    "h": 0.016525021776410576,
+    "x": 0.37209302290335866,
+    "y": 0.30184804959409184,
+    "w": 0.027616279465811633
+   },
+   {
+    "t": "us Can be so rewarding.",
+    "h": 0.016460141159207464,
+    "x": 0.7411559260234506,
+    "y": 0.2113255916552591,
+    "w": 0.0932904122367737
+   },
+   {
+    "t": "them. continue their journey“and \"fly again\"， we enlisted our cardholders\"",
+    "h": 0.016427104302576212,
+    "x": 0.3604651266077728,
+    "y": 0.17659137625391375,
+    "w": 0.29941858564104346
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative AR activation for local travel, boosting card applications and uptake significantly."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "An AR-enabled activation that rewards consumers for travel locally.",
+   "why_it_won": "Visually striking and clearly communicates the core concept of an AR-enabled travel rewards program."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "abstract",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative AR activation reimagined travel cards for local exploration, boosting applications and uptake significantly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative AR concept turns local travel into adventure with measurable results."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "AiRplane: AR-enabled activation for local travel",
+   "why_it_won": "Turned travel card into AR game, boosting local engagement creatively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative AR campaign turned local travel into adventure, boosting card usage dramatically."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of AR to engage consumers locally."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "AiRplane",
+   "why_it_won": "Creative use of AR to engage consumers locally."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of AR to engage consumers locally."
+  }
+ }
+}

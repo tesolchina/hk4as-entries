@@ -1,0 +1,141 @@
+{
+ "id": "2030",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Planet Yoga",
+ "title": "Foot in Pocket",
+ "md5": "17008ebbec34e007c3d054f7e714c523",
+ "px": 1422,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/023.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:05:12",
+ "A": {
+  "px_w": 1422,
+  "px_h": 990,
+  "aspect": 1.436,
+  "white_share": 0.193,
+  "dark_share": 0.391,
+  "saturation": 0.191,
+  "edge_density": 0.056,
+  "text_area": 0.248,
+  "h_seams": 2,
+  "v_seams": 17,
+  "dominant": "#4E4C4A"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 23,
+  "ocr_zh": 0,
+  "ocr_latin": 20,
+  "zh_share": 0.0,
+  "headline_h": 0.0251,
+  "median_h": 0.023,
+  "type_ratio": 1.09,
+  "text_coverage": 0.003,
+  "ocr_text": "Ca www.PianelYoga.com.hk",
+  "blocks": [
+   {
+    "t": "Ca",
+    "h": 0.025143678160919558,
+    "x": 0.8866279071903437,
+    "y": 0.8663793099347735,
+    "w": 0.04069767379760736
+   },
+   {
+    "t": "www.PianelYoga.com.hk",
+    "h": 0.020830926538883965,
+    "x": 0.8312146059838085,
+    "y": 0.07599381419327,
+    "w": 0.10064579010009767
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a visual pun to demonstrate flexibility, a key benefit of yoga, in an unexpected and memorable way."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun effectively communicates the flexibility achieved through yoga without explicit text."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using a foot in a pocket to represent flexibility, directly linking to yoga."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun merges yoga pose with hoodie design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun: feet in pockets mimic hands, subverting expectations with humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Foot in pocket mimics hand, clever visual pun for yoga flexibility."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey yoga's flexibility."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Yoga for Everyone",
+   "why_it_won": "Clever use of visual pun to convey flexibility."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of hands to convey a message."
+  }
+ }
+}

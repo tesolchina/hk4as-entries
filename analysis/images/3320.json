@@ -1,0 +1,183 @@
+{
+ "id": "3320",
+ "year": 1999,
+ "group": "Design & Craft",
+ "medal": "Gold",
+ "agency": "Sandy Choi Associates Limited",
+ "advertiser": "HK4As",
+ "title": "Little Red Book",
+ "md5": "dabf113cb9954c01836ac0510310230d",
+ "px": 1362,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/085.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:56:28",
+ "A": {
+  "px_w": 1362,
+  "px_h": 1092,
+  "aspect": 1.247,
+  "white_share": 0.686,
+  "dark_share": 0.023,
+  "saturation": 0.181,
+  "edge_density": 0.041,
+  "text_area": 0.148,
+  "h_seams": 11,
+  "v_seams": 16,
+  "dominant": "#E7C6C7"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 47,
+  "ocr_zh": 4,
+  "ocr_latin": 33,
+  "zh_share": 0.108,
+  "headline_h": 0.0332,
+  "median_h": 0.0111,
+  "type_ratio": 2.98,
+  "text_coverage": 0.007,
+  "ocr_text": "丸む香港 Bestsy Fcrn Fir： Potaxexe KanAE Nrh Fres ？くえ大 19497",
+  "blocks": [
+   {
+    "t": "19497",
+    "h": 0.033180553122351686,
+    "x": 0.8222043060128267,
+    "y": 0.6841699922808933,
+    "w": 0.0706600112915039
+   },
+   {
+    "t": "？くえ大",
+    "h": 0.027602859268759383,
+    "x": 0.8281473958522884,
+    "y": 0.745292647122052,
+    "w": 0.05439804840087892
+   },
+   {
+    "t": "丸む香港",
+    "h": 0.02513119466881497,
+    "x": 0.18296245106803302,
+    "y": 0.8050932908848895,
+    "w": 0.06277949523925783
+   },
+   {
+    "t": "Nrh Fres",
+    "h": 0.01293701423968463,
+    "x": 0.6492647062372273,
+    "y": 0.6073209213173784,
+    "w": 0.027205883026123034
+   },
+   {
+    "t": "Bestsy",
+    "h": 0.009351620947630979,
+    "x": 0.6511627903321378,
+    "y": 0.856608478676196,
+    "w": 0.02470930290222173
+   },
+   {
+    "t": "Fcrn Fir：",
+    "h": 0.009351620947630979,
+    "x": 0.6497093030050944,
+    "y": 0.7300498751717834,
+    "w": 0.021802324295043918
+   },
+   {
+    "t": "KanAE",
+    "h": 0.009351620947630979,
+    "x": 0.6482558142817415,
+    "y": 0.6701995012729052,
+    "w": 0.02180232429504403
+   },
+   {
+    "t": "Potaxexe",
+    "h": 0.009057970712904373,
+    "x": 0.6482558135638002,
+    "y": 0.6793478262830406,
+    "w": 0.02761627960205071
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The design of the yearbook is elegant and sophisticated, using a classic red and gold color scheme. The calligraphy adds an artistic touch."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "九七香港广告年鉴",
+   "why_it_won": "The design is clean and uses traditional Chinese elements effectively to represent the advertising industry."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The design effectively uses a red book format to present an annual report, with clear typography and a historical illustration, creating a sense of importance and tradition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant book design with symbolic red and gold, honoring Hong Kong's 1997 legacy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "九七香港广告年鉴",
+   "why_it_won": "Elegant object design with cultural symbolism and typographic precision."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant red binding with symbolic star and historic imagery conveys cultural weight."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative design showcasing Hong Kong's advertising history."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Hong Kong Advertising Annual 1997",
+   "why_it_won": "Strong visual identity and cultural resonance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcases the design and cultural significance of the book."
+  }
+ }
+}

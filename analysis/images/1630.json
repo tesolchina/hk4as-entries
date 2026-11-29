@@ -1,0 +1,141 @@
+{
+ "id": "1630",
+ "year": 2005,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "TBWA Shanghai",
+ "advertiser": "adidas China",
+ "title": "Diving / Weight Lifting / Hurdles",
+ "md5": "1850e34b8e1774e3107695f6bd652892",
+ "px": 1059,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/117.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:39:57",
+ "A": {
+  "px_w": 1059,
+  "px_h": 1459,
+  "aspect": 0.726,
+  "white_share": 0.172,
+  "dark_share": 0.003,
+  "saturation": 0.117,
+  "edge_density": 0.039,
+  "text_area": 0.125,
+  "h_seams": 23,
+  "v_seams": 7,
+  "dominant": "#86827F"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 26,
+  "ocr_zh": 16,
+  "ocr_latin": 6,
+  "zh_share": 0.727,
+  "headline_h": 0.0773,
+  "median_h": 0.0666,
+  "type_ratio": 1.16,
+  "text_coverage": 0.035,
+  "ocr_text": "没有下能奇朋金 adidas飯来备北京2008年與运会",
+  "blocks": [
+   {
+    "t": "没有下能奇朋金",
+    "h": 0.0773163375854492,
+    "x": 0.3802540910017003,
+    "y": 0.15228085525312252,
+    "w": 0.2665369123138343
+   },
+   {
+    "t": "adidas飯来备北京2008年與运会",
+    "h": 0.05588392257690422,
+    "x": 0.38856914478667914,
+    "y": 0.1276037839502573,
+    "w": 0.2560445191774815
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the building's architecture to create an immersive, dramatic visual of a diver, linking Adidas to Olympic aspiration."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "没有不能夺的金",
+   "why_it_won": "Clever use of building architecture to create a dramatic and aspirational visual for Adidas."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses the building's height to exaggerate a diver's jump, creating a striking visual that aligns with the aspirational message of the Olympics."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Giant ad mimics diving board, merging architecture with Olympic ambition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "没有不能夺的金",
+   "why_it_won": "Massive scale + minimalist athlete = bold Olympic ambition"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative 3D illusion merges building with diver, symbolizing Olympic ambition."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative use of space and visual impact."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "没有不可能的金",
+   "why_it_won": "Strong visual impact and motivational message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of space and visual impact."
+  }
+ }
+}

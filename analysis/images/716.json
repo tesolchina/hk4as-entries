@@ -1,0 +1,162 @@
+{
+ "id": "716",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Hakuhodo HK Ltd",
+ "advertiser": "NEC",
+ "title": "Empty Page",
+ "md5": "3bc344d144134240e95f739a842b5e5d",
+ "px": 436,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/050.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:39:01",
+ "A": {
+  "px_w": 436,
+  "px_h": 644,
+  "aspect": 0.677,
+  "white_share": 0.846,
+  "dark_share": 0.001,
+  "saturation": 0.055,
+  "edge_density": 0.041,
+  "text_area": 0.152,
+  "h_seams": 21,
+  "v_seams": 0,
+  "dominant": "#F8F6EA"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 46,
+  "ocr_zh": 32,
+  "ocr_latin": 5,
+  "zh_share": 0.865,
+  "headline_h": 0.0265,
+  "median_h": 0.0205,
+  "type_ratio": 1.29,
+  "text_coverage": 0.022,
+  "ocr_text": "對不起，這蔡唇訊您已全部放進右下色的小方格內。 關釀蘭廳 ・こ9でメくr 妊R产大5筚也飞创 NEC",
+  "blocks": [
+   {
+    "t": "關釀蘭廳",
+    "h": 0.02650000000000008,
+    "x": 0.03433476377055292,
+    "y": 0.3065000001632179,
+    "w": 0.16738197405546068
+   },
+   {
+    "t": "NEC",
+    "h": 0.02474418640136722,
+    "x": 0.800429184076978,
+    "y": 0.023255813692026117,
+    "w": 0.1223175972920224
+   },
+   {
+    "t": "對不起，這蔡唇訊您已全部放進右下色的小方格內。",
+    "h": 0.020523255348205538,
+    "x": 0.2081545167837205,
+    "y": 0.5725000003149223,
+    "w": 0.5772531979897526
+   },
+   {
+    "t": "妊R产大5筚也飞创",
+    "h": 0.012605461120605455,
+    "x": 0.6091694573201765,
+    "y": 0.023447698613883294,
+    "w": 0.12508233435220872
+   },
+   {
+    "t": "・こ9でメくr",
+    "h": 0.011627906799316357,
+    "x": 0.6523605158331284,
+    "y": 0.034883721038326265,
+    "w": 0.09012875352687644
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses negative space and a tiny text box to demonstrate the product's compact information display."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "對不起,這整版訊息已全部放進右下角的小方格內。",
+   "why_it_won": "Cleverly uses negative space and a tiny product image to convey the product's compact message delivery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses a visual pun, shrinking all content into a tiny box, mirroring the small size of the advertised product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Self-referential layout mocks info overload with minimalist irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "對不起，選舉訊息已全部放進右下角的小方格內。",
+   "why_it_won": "Visual pun on media marginalization; ironic text-image clash critiques censorship."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses empty space to mock information overload."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of minimalism to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "不懂？信息已被放置在小方格内。",
+   "why_it_won": "Clever use of minimalism to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of minimalism to convey a message."
+  }
+ }
+}

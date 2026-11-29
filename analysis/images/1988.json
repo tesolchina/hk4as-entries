@@ -1,0 +1,126 @@
+{
+ "id": "1988",
+ "year": 2009,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "M&C Saatchi",
+ "advertiser": "Hong Kong Broadband Network",
+ "title": "Hongkong Broadband Internet Service Provider 18 districts campaign",
+ "md5": "e63ae9d7ab7d89d8ac9bedaf73afd32f",
+ "px": 1869,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/074.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:01:01",
+ "A": {
+  "px_w": 1869,
+  "px_h": 2854,
+  "aspect": 0.655,
+  "white_share": 0.261,
+  "dark_share": 0.183,
+  "saturation": 0.17,
+  "edge_density": 0.099,
+  "text_area": 0.4,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#89877E"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses a surreal, glowing object to create humorous and memorable scenarios, effectively capturing attention."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Creative and humorous demonstration of product versatility and impact in various scenarios."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses humor and exaggeration to showcase the product's versatility and fun, making it memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Unexpected object transformation creates viral visual puns across cultures."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Surreal visual puns transform mundane objects into absurd narratives, winning for wit and execution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual puns with everyday objects, universally engaging and witty."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Unexpected Uses for Everyday Objects",
+   "why_it_won": "Creative humor and clever visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor and unexpected imagery."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "1493",
+ "year": 2004,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ping Pong ",
+ "advertiser": "Nike ",
+ "title": "Lift",
+ "md5": "790f256b28f644d9f88e4c6316741c6c",
+ "px": 1620,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/141.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:37:13",
+ "A": {
+  "px_w": 1620,
+  "px_h": 1356,
+  "aspect": 1.195,
+  "white_share": 0.346,
+  "dark_share": 0.277,
+  "saturation": 0.211,
+  "edge_density": 0.063,
+  "text_area": 0.278,
+  "h_seams": 6,
+  "v_seams": 3,
+  "dominant": "#7C7C73"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 7,
+  "ocr_zh": 0,
+  "ocr_latin": 3,
+  "zh_share": 0.0,
+  "headline_h": 0.0332,
+  "median_h": 0.0176,
+  "type_ratio": 1.89,
+  "text_coverage": 0.002,
+  "ocr_text": "24 RUn 8.",
+  "blocks": [
+   {
+    "t": "24",
+    "h": 0.03315412186379929,
+    "x": 0.13081395421715078,
+    "y": 0.750000000068721,
+    "w": 0.04215116119384765
+   },
+   {
+    "t": "RUn",
+    "h": 0.017585125448028704,
+    "x": 0.8488372090491952,
+    "y": 0.2150537634770292,
+    "w": 0.039244186401367176
+   },
+   {
+    "t": "8.",
+    "h": 0.014019563918757472,
+    "x": 0.648255814015931,
+    "y": 0.03285543619698339,
+    "w": 0.014534883499145557
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a mundane scenario to promote running, highlighting the effort and choice."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "RUN",
+   "why_it_won": "Effectively uses a visual narrative to convey the effort and reward of running, even in urban settings."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequence effectively tells a story of choosing to run down stairs instead of taking the elevator, culminating in the Nike logo."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shows urban struggle with elevator vs stairs, ending with Nike's call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "RUN",
+   "why_it_won": "Shows urban struggle with stark visuals and powerful minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shows daily struggle vs. aspirational brand message"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures urban life and the urgency of movement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Elevate Your Run",
+   "why_it_won": "Strong narrative and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the urgency of urban life and the need to escape."
+  }
+ }
+}

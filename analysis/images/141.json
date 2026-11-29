@@ -1,0 +1,176 @@
+{
+ "id": "141",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "BSB Hong Kong",
+ "advertiser": "Garden Bread",
+ "title": "Bagels",
+ "md5": "9e61ecb716ac10f532cf726947e8854e",
+ "px": 1487,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/018.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:59:39",
+ "A": {
+  "px_w": 1487,
+  "px_h": 1758,
+  "aspect": 0.846,
+  "white_share": 0.844,
+  "dark_share": 0.073,
+  "saturation": 0.018,
+  "edge_density": 0.12,
+  "text_area": 0.365,
+  "h_seams": 8,
+  "v_seams": 4,
+  "dominant": "#DFDFDF"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 318,
+  "ocr_zh": 0,
+  "ocr_latin": 293,
+  "zh_share": 0.0,
+  "headline_h": 0.095,
+  "median_h": 0.028,
+  "type_ratio": 3.39,
+  "text_coverage": 0.209,
+  "ocr_text": "1001 USES for a STALE BAgEL fig.243 Sturdy training wheels Or alternatively, set a fresh Basel. That's risht. A real American Basel from Petrofsky's baked fresh every day. They re tasty, they re delicious, they re unique！ T hey re in flavours Like cinnamon-raisin, onion, sarlic, Dlueberry and plain. And they re coming to a store near you. So go out and bag a bagel today: PetOFsky's",
+  "blocks": [
+   {
+    "t": "for a STALE BAgEL",
+    "h": 0.09498513793945318,
+    "x": 0.09603229427687442,
+    "y": 0.7496012454821308,
+    "w": 0.7924897755291445
+   },
+   {
+    "t": "1001 USES",
+    "h": 0.07482375335693359,
+    "x": 0.25565662411347323,
+    "y": 0.8659311468087953,
+    "w": 0.4904049632115285
+   },
+   {
+    "t": "from Petrofsky's baked fresh every day. They re tasty, they re delicious, they re unique！",
+    "h": 0.03190209388732912,
+    "x": 0.0909326992115073,
+    "y": 0.14314086122807768,
+    "w": 0.8164243585392656
+   },
+   {
+    "t": "Or alternatively, set a fresh Basel. That's risht. A real American Basel",
+    "h": 0.028000000000000025,
+    "x": 0.1494845226039289,
+    "y": 0.18299999967067448,
+    "w": 0.7577319855385639
+   },
+   {
+    "t": "fig.243 Sturdy training wheels",
+    "h": 0.02623255825042725,
+    "x": 0.34364261125692785,
+    "y": 0.2572674420702912,
+    "w": 0.31271477737607123
+   },
+   {
+    "t": "they re coming to a store near you. So go out and bag a bagel today: PetOFsky's",
+    "h": 0.02618604660034185,
+    "x": 0.09106528574703407,
+    "y": 0.06831395369414872,
+    "w": 0.8161512153932107
+   },
+   {
+    "t": "T hey re in flavours Like cinnamon-raisin, onion, sarlic, Dlueberry and plain. And",
+    "h": 0.025000000000000022,
+    "x": 0.09106528865992844,
+    "y": 0.10750000040194596,
+    "w": 0.814432996384641
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using stale bagels as training wheels, effectively contrasting with the desire for fresh bagels."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "1001 USES for a STALE BAGEL",
+   "why_it_won": "Clever visual pun and ironic headline grab attention, leading to a clear call to action for fresh bagels."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of bagels as training wheels is clever and memorable, effectively linking the product to a humorous, relatable image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun turns stale bagel into training wheels."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "1001 USES for a STALE BAGEL",
+   "why_it_won": "Witty visual pun turns waste into humor, driving fresh product desire."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun turns stale bagel into training wheels, witty and memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote fresh bagels."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "1001 USES for a STALE BAGEL",
+   "why_it_won": "Clever use of humor to promote fresh bagels."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of humor to highlight a common object."
+  }
+ }
+}

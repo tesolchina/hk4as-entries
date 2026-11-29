@@ -1,0 +1,126 @@
+{
+ "id": "1745",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Gold",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "MTRC",
+ "title": "Flirting with Sounds",
+ "md5": "350d09d5426325e0fca93443bb3c64ac",
+ "px": 578,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/332.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:54:31",
+ "A": {
+  "px_w": 578,
+  "px_h": 419,
+  "aspect": 1.379,
+  "white_share": 0.0,
+  "dark_share": 0.0,
+  "saturation": 0.098,
+  "edge_density": 0.016,
+  "text_area": 0.015,
+  "h_seams": 20,
+  "v_seams": 32,
+  "dominant": "#84817F"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Visually intriguing abstract form, possibly a product or art piece, with good lighting and composition."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "The image is a photograph of an object, likely an insulator, with no discernible text or clear advertising message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The image features an abstract, sculptural object with a clean, minimalist aesthetic. Its form is intriguing and visually engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist object focus, strong form and shadow contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object focus creates quiet visual rhythm and sculptural elegance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean form and gradient scale evoke industrial elegance"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative design showcasing modern aesthetics."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Unique visual representation of a common object."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique form and design create visual interest."
+  }
+ }
+}

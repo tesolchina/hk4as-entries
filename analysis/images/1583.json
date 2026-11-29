@@ -1,0 +1,126 @@
+{
+ "id": "1583",
+ "year": 2006,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Epson Hong Kong Ltd",
+ "title": "Sneeze",
+ "md5": "4c36bc3cd8ede722537fb6a7b75c625e",
+ "px": 375,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/103.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:44:24",
+ "A": {
+  "px_w": 375,
+  "px_h": 1221,
+  "aspect": 0.307,
+  "white_share": 0.117,
+  "dark_share": 0.0,
+  "saturation": 0.334,
+  "edge_density": 0.014,
+  "text_area": 0.005,
+  "h_seams": 67,
+  "v_seams": 20,
+  "dominant": "#486E7C"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Demonstrates product benefit (lightness) through a relatable, everyday business scenario."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "very light projectors",
+   "why_it_won": "Cleverly demonstrates the product's key benefit (lightness) through visual exaggeration."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a visual pun to highlight the projector's lightness by showing a man struggling to hold a projected image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear narrative, professional tone, strong visual storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "very light projections",
+   "why_it_won": "Subtle humor in corporate setting, visual storytelling with minimal text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear corporate narrative with subtle humor in final frame."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective visual communication of data presentation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "very light projectors",
+   "why_it_won": "Clever use of irony in presentation context."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective use of visuals in a presentation."
+  }
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "id": "1405",
+ "year": 2003,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "GlaxoSmithKline Ltd ",
+ "title": "Nail",
+ "md5": "42904f09de69be74374379b899b12463",
+ "px": 1806,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/075.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:29:29",
+ "A": {
+  "px_w": 1806,
+  "px_h": 2430,
+  "aspect": 0.743,
+  "white_share": 0.609,
+  "dark_share": 0.051,
+  "saturation": 0.06,
+  "edge_density": 0.165,
+  "text_area": 0.423,
+  "h_seams": 19,
+  "v_seams": 8,
+  "dominant": "#D5D3CF"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 354,
+  "ocr_zh": 0,
+  "ocr_latin": 338,
+  "zh_share": 0.0,
+  "headline_h": 0.0945,
+  "median_h": 0.0197,
+  "type_ratio": 4.8,
+  "text_coverage": 0.111,
+  "ocr_text": "17 2005 Your fever reliever could be deadlier than the fever itself. According to the Worid Heaith Organization, using aspirin-based relievers against Dengue Fever may cause internal bleeding and even death. Instead, they and medical authorities around the worid recommend a paracetamol-based reliever such as Panadol. This will relieve the symptoms of this deadly Ilness, without the deadly side effects. Panadol'",
+  "blocks": [
+   {
+    "t": "17 2005",
+    "h": 0.09447674535429518,
+    "x": 0.8535156175217267,
+    "y": 0.7383720930296112,
+    "w": 0.021484388729530512
+   },
+   {
+    "t": "Panadol'",
+    "h": 0.03488637351204826,
+    "x": 0.5602991764145657,
+    "y": 0.14644283384385814,
+    "w": 0.27419036831438615
+   },
+   {
+    "t": "deadlier than the fever itself.",
+    "h": 0.0347815148624373,
+    "x": 0.1736033514251562,
+    "y": 0.30800073790304927,
+    "w": 0.6548438932940546
+   },
+   {
+    "t": "Your fever reliever could be",
+    "h": 0.02990890942483282,
+    "x": 0.1737396870307111,
+    "y": 0.34878099162123233,
+    "w": 0.6369113858752077
+   },
+   {
+    "t": "against Dengue Fever may cause internal bleeding and even death.",
+    "h": 0.019697195610391738,
+    "x": 0.17377905342427613,
+    "y": 0.25869360654464724,
+    "w": 0.6485571370172343
+   },
+   {
+    "t": "Instead, they and medical authorities around the worid recommend a",
+    "h": 0.017695473251028826,
+    "x": 0.17187499988585628,
+    "y": 0.2382716049055391,
+    "w": 0.6484375
+   },
+   {
+    "t": "paracetamol-based reliever such as Panadol. This will relieve the",
+    "h": 0.017695473251028826,
+    "x": 0.17382812506772935,
+    "y": 0.21934156352626588,
+    "w": 0.646484375
+   },
+   {
+    "t": "symptoms of this deadly Ilness, without the deadly side effects.",
+    "h": 0.017695473251028826,
+    "x": 0.1738281249167521,
+    "y": 0.1975308644384055,
+    "w": 0.6484375
+   },
+   {
+    "t": "According to the Worid Heaith Organization, using aspirin-based relievers",
+    "h": 0.016184563499419324,
+    "x": 0.17382812492504457,
+    "y": 0.2805232555253976,
+    "w": 0.646484375
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a visual pun to highlight the danger of aspirin, effectively promoting Panadol as a safer alternative."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Your fever reliever could be deadlier than the fever itself.",
+   "why_it_won": "Visually striking and immediately conveys the danger of incorrect medication, creating urgency and highlighting Panadol's safety."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The visual pun of nails in pills effectively conveys the danger of incorrect fever relievers, creating an urgent and memorable message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun warns of deadly aspirin risks, promotes safer Panadol."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Your fever reliever could be deadlier than the fever itself.",
+   "why_it_won": "Visual shock + medical warning creates unforgettable, life-saving message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual warns of deadly aspirin risks vs safe Panadol."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun highlighting medication risks."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Your fever reliever could be deadlier than the fever itself.",
+   "why_it_won": "Effective use of irony to convey a serious message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey a serious message."
+  }
+ }
+}

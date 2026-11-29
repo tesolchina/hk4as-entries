@@ -1,0 +1,211 @@
+{
+ "id": "385",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Gallery 13",
+ "title": "Loaded Bottom",
+ "md5": "3e598653a67a3e61d91f337b09a7c32a",
+ "px": 1075,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/024.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:14:51",
+ "A": {
+  "px_w": 1075,
+  "px_h": 1559,
+  "aspect": 0.69,
+  "white_share": 0.781,
+  "dark_share": 0.136,
+  "saturation": 0.041,
+  "edge_density": 0.071,
+  "text_area": 0.26,
+  "h_seams": 24,
+  "v_seams": 3,
+  "dominant": "#D0CFCE"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 327,
+  "ocr_zh": 0,
+  "ocr_latin": 318,
+  "zh_share": 0.0,
+  "headline_h": 0.0295,
+  "median_h": 0.0219,
+  "type_ratio": 1.35,
+  "text_coverage": 0.2,
+  "ocr_text": "THERE IS A GENTLEMAN IN AUSTRALIA WHO GLEEFULLY LOADS HIS BOTTOM WITH AN ASSORTMENT OF PAINT PELLETS. THEN CALLING ON HIS GASEOUS RESERVES， HE FIRES THEM WITH REMARKABLE VIGOUR AND ACCURACY ONTO AN AWAITING PIECE OF CANVAS. HE CALLS THE RESULT MODERN ART. HIS WORK HAS NOT SOLD AT ALL WELL. PEOPLE USUALLY TURN THEIR NOSES UP AT IT. NO WONDER MODERN CHINESE ART IS SO POPULAR. Gallery 13 TON HOTEL",
+  "blocks": [
+   {
+    "t": "THEN CALLING ON HIS GASEOUS RESERVES，",
+    "h": 0.02946055412292481,
+    "x": 0.05456207611537978,
+    "y": 0.49121198956041634,
+    "w": 0.8972916312839674
+   },
+   {
+    "t": "WITH AN ASSORTMENT OF PAINT PELLETS.",
+    "h": 0.029156612396240122,
+    "x": 0.07352615799045575,
+    "y": 0.7935390844200101,
+    "w": 0.8614791206691577
+   },
+   {
+    "t": "THERE IS A GENTLEMAN IN AUSTRALIA WHO",
+    "h": 0.0238693590164184,
+    "x": 0.04833523312489776,
+    "y": 0.9479005957060628,
+    "w": 0.90333154650702
+   },
+   {
+    "t": "CANVAS. HE CALLS THE RESULT MODERN ART.",
+    "h": 0.023499999999999965,
+    "x": 0.054736843864846514,
+    "y": 0.26450000040208355,
+    "w": 0.8989473646965579
+   },
+   {
+    "t": "AND ACCURACY ONTO AN AWAITING PIECE OF",
+    "h": 0.022902706146240237,
+    "x": 0.052574034522875256,
+    "y": 0.3428805753850759,
+    "w": 0.8990702311197917
+   },
+   {
+    "t": "GLEEFULLY LOADS HIS BOTTOM",
+    "h": 0.02200000000000002,
+    "x": 0.18105262340631167,
+    "y": 0.8734999996778048,
+    "w": 0.6421052794525588
+   },
+   {
+    "t": "HIS WORK HAS NOT SOLD AT ALL WELL.",
+    "h": 0.02180232620239264,
+    "x": 0.058947377667922296,
+    "y": 0.19040697643737026,
+    "w": 0.8947368234827899
+   },
+   {
+    "t": "PEOPLE USUALLY TURN THEIR NOSES UP AT IT.",
+    "h": 0.02180232620239253,
+    "x": 0.05684209267885589,
+    "y": 0.11482558108989704,
+    "w": 0.8821052882982338
+   },
+   {
+    "t": "Gallery 13",
+    "h": 0.020630213737487857,
+    "x": 0.7850994894357953,
+    "y": 0.0372076134942001,
+    "w": 0.15830787990404205
+   },
+   {
+    "t": "HE FIRES THEM WITH REMARKABLE VIGOUR",
+    "h": 0.020500000000000074,
+    "x": 0.056842110759510886,
+    "y": 0.4199999998918724,
+    "w": 0.8968420940896739
+   },
+   {
+    "t": "NO WONDER MODERN CHINESE ART IS SO POPULAR.",
+    "h": 0.014616279125213683,
+    "x": 0.061052626659486874,
+    "y": 0.034883721045096294,
+    "w": 0.6652631676715354
+   },
+   {
+    "t": "TON HOTEL",
+    "h": 0.007500000000000062,
+    "x": 0.8652631572845598,
+    "y": 0.02899999990488389,
+    "w": 0.07789473602737207
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Humorous, provocative ad for an art gallery, using a shocking story to highlight the value of 'real' art."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "THERE IS A GENTLEMAN IN AUSTRALIA WHO GLEEFULLY LOADS HIS BOTTOM",
+   "why_it_won": "Cleverly uses a shocking, humorous narrative to highlight the value of modern Chinese art."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses humor and irony to create a memorable and engaging message, subtly promoting the gallery by contrasting with \"modern art.\""
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Sharp visual pun mocks modern art with absurdity and wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun + irony mocks modern art; bold, witty, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Sharp satire on modern art via absurd bodily metaphor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to critique modern art."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Modern Art or Just Gas?",
+   "why_it_won": "Clever use of humor and irony in visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on modern art and societal perceptions."
+  }
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "id": "3501",
+ "year": 1986,
+ "group": "Special categories",
+ "medal": "Grand Kam Fan / Kam Fan",
+ "agency": "Synergie/HK",
+ "advertiser": "Crocodile",
+ "title": "Long Hot City Summer",
+ "md5": "7158d50f5a2ee8f382cacf761f45dbea",
+ "px": 1264,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1986/3501.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:47:12",
+ "A": {
+  "px_w": 1264,
+  "px_h": 1107,
+  "aspect": 1.142,
+  "white_share": 0.548,
+  "dark_share": 0.002,
+  "saturation": 0.125,
+  "edge_density": 0.045,
+  "text_area": 0.19,
+  "h_seams": 11,
+  "v_seams": 5,
+  "dominant": "#C9B9B2"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively captures the essence of a hot summer, creating a strong aspirational mood."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "Crocodile \"Long hot city summer\"",
+   "why_it_won": "Evokes summer heat and leisure through diverse, warm-toned imagery, subtly promoting the brand's lifestyle."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 239 (char 238)"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Vivid summer scenes evoke luxury and escape through bold composition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Long hot city summer",
+   "why_it_won": "Visually rich montage evokes summer’s heat and leisure with elegant restraint."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Vivid summer scenes evoke heat, leisure, and Crocodile’s cool escape."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of summer's heat and leisure."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "Crocodile 'Long hot city summer'",
+   "why_it_won": "Effective portrayal of summer lifestyle and brand essence."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of summer heat."
+  }
+ }
+}

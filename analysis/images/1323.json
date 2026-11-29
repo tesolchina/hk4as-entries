@@ -1,0 +1,134 @@
+{
+ "id": "1323",
+ "year": 2003,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Janssen Pharmaceutica ",
+ "title": "Waiter",
+ "md5": "57ba5ff232a0d033d94cc2a58c5d216f",
+ "px": 1608,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/006.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:24:02",
+ "A": {
+  "px_w": 1608,
+  "px_h": 2424,
+  "aspect": 0.663,
+  "white_share": 0.138,
+  "dark_share": 0.047,
+  "saturation": 0.175,
+  "edge_density": 0.02,
+  "text_area": 0.044,
+  "h_seams": 36,
+  "v_seams": 27,
+  "dominant": "#A4968D"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 18,
+  "ocr_zh": 8,
+  "ocr_latin": 7,
+  "zh_share": 0.533,
+  "headline_h": 0.0596,
+  "median_h": 0.0371,
+  "type_ratio": 1.61,
+  "text_coverage": 0.005,
+  "ocr_text": "合ニロロ 專治頭皮與尷尬 Nizoral",
+  "blocks": [
+   {
+    "t": "合ニロロ",
+    "h": 0.059593024426954355,
+    "x": 0.35229758896394514,
+    "y": 0.35755813944592196,
+    "w": 0.03063458233923466
+   },
+   {
+    "t": "專治頭皮與尷尬 Nizoral",
+    "h": 0.014582853506107107,
+    "x": 0.673960613390099,
+    "y": 0.040697674344364665,
+    "w": 0.2188183798718809
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a visual pun to highlight the embarrassing problem of dandruff, making the product memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous visual pun on dandruff as food crumbs, effectively linking the problem to the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Waiter scrapes dandruff like fine dining—clever, memorable visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "專治頭皮與尷尬 Nizoral",
+   "why_it_won": "Visual pun on dandruff as restaurant crumbs, clever irony with product claim."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Humorously links dandruff to restaurant service, making product memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey the product's message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "The unexpected side of dandruff",
+   "why_it_won": "Clever use of humor to convey a serious message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on dining etiquette."
+  }
+ }
+}

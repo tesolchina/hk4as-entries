@@ -1,0 +1,120 @@
+{
+ "id": "1012",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "D'Arcy Masius Benton & Bowles (Hong Kong)",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Banana",
+ "md5": "a1e67f49caea187e64199bfb52f150ba",
+ "px": 1112,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/060.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:00:26",
+ "A": {
+  "px_w": 1112,
+  "px_h": 954,
+  "aspect": 1.166,
+  "white_share": 0.781,
+  "dark_share": 0.0,
+  "saturation": 0.128,
+  "edge_density": 0.03,
+  "text_area": 0.131,
+  "h_seams": 15,
+  "v_seams": 25,
+  "dominant": "#F5EBD4"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using banana peels to suggest slipping, implying the product prevents such mishaps."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "醒吓啦!男人洗喇!",
+   "why_it_won": "Clever visual pun on slipping and washing, using a banana peel to suggest a need for cleanliness."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 198 (char 197)"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Banana X-shape + text creates witty, memorable visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "醒吓啦！男人跌喇！",
+   "why_it_won": "Visual pun on banana shape + bold irony wins attention."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Banana shaped as X with product label, clever visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Banana or Mustard? You Decide!",
+   "why_it_won": "Clever use of visual pun to engage viewers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of bananas to convey humor."
+  }
+ }
+}

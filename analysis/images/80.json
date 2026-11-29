@@ -1,0 +1,211 @@
+{
+ "id": "80",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Best",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Philip Morris ",
+ "title": "Marlboro - CNY '91",
+ "md5": "8ac8d90f9c854741072e1f881001d581",
+ "px": 477,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/067d.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:57:40",
+ "A": {
+  "px_w": 477,
+  "px_h": 1036,
+  "aspect": 0.46,
+  "white_share": 0.941,
+  "dark_share": 0.018,
+  "saturation": 0.005,
+  "edge_density": 0.073,
+  "text_area": 0.246,
+  "h_seams": 15,
+  "v_seams": 10,
+  "dominant": "#F3F3F3"
+ },
+ "B": {
+  "ocr_blocks": 29,
+  "ocr_chars": 340,
+  "ocr_zh": 0,
+  "ocr_latin": 328,
+  "zh_share": 0.0,
+  "headline_h": 0.0308,
+  "median_h": 0.0227,
+  "type_ratio": 1.35,
+  "text_coverage": 0.244,
+  "ocr_text": "Advertiser PHILIP MORRIS ASIA INC. Product/Service CIGARETTE Entry Title MARLBORO -CNY '91 Agency LEO BURNETT LTD. Creative Director JOHN IMMEL/JET LAM/ALEX CHAN Writer JET LAM Art Director ALEX CHAN/RON CHEUNG/ WONG KIN HO Client Service STEPHEN TUNG Agency Producer TAMMY HUI Production House THE FILM FACTORY Director LOUIS NG Cameraman LESTER WONG/OCEANIC CHAN Editor NELSON NG Music ROMEO DIAZ",
+  "blocks": [
+   {
+    "t": "Agency",
+    "h": 0.03077140903472897,
+    "x": 0.41934814047070745,
+    "y": 0.7514180412589386,
+    "w": 0.1609959477963655
+   },
+   {
+    "t": "LEO BURNETT LTD.",
+    "h": 0.029847984313964737,
+    "x": 0.2739293894348037,
+    "y": 0.729477973529135,
+    "w": 0.45874683545983364
+   },
+   {
+    "t": "PHILIP MORRIS ASIA INC.",
+    "h": 0.029565736770629902,
+    "x": 0.20164366080381707,
+    "y": 0.9287081702243386,
+    "w": 0.5999873949133832
+   },
+   {
+    "t": "JOHN IMMEL/JET LAM/ALEX CHAN",
+    "h": 0.029209301948547317,
+    "x": 0.08832807646844015,
+    "y": 0.6627906979045568,
+    "w": 0.8138801242994225
+   },
+   {
+    "t": "LESTER WONG/OCEANIC CHAN",
+    "h": 0.02761627960205082,
+    "x": 0.12302838733189995,
+    "y": 0.1729651160253678,
+    "w": 0.7444795028023098
+   },
+   {
+    "t": "MARLBORO -CNY '91",
+    "h": 0.02761627960205071,
+    "x": 0.2586750765433787,
+    "y": 0.7979651160242462,
+    "w": 0.4794952724290931
+   },
+   {
+    "t": "NELSON NG",
+    "h": 0.026703522682189895,
+    "x": 0.35319532861607794,
+    "y": 0.10728777406639667,
+    "w": 0.28414562059485393
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.026572252273559638,
+    "x": 0.39069723217066277,
+    "y": 0.8217429436594306,
+    "w": 0.22491468346637222
+   },
+   {
+    "t": "ROMEO DIAZ",
+    "h": 0.02652834606170651,
+    "x": 0.34062189664630815,
+    "y": 0.040514897255510496,
+    "w": 0.31244705863620925
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.025934384346008255,
+    "x": 0.32488757533393753,
+    "y": 0.3970428019867691,
+    "w": 0.3503356601880945
+   },
+   {
+    "t": "Cameraman",
+    "h": 0.02547950172424318,
+    "x": 0.3707502379949706,
+    "y": 0.19768640519403513,
+    "w": 0.25527992248535153
+   },
+   {
+    "t": "ALEX CHAN/RON CHEUNG/",
+    "h": 0.02419474506378172,
+    "x": 0.17637493629970397,
+    "y": 0.5318893638321299,
+    "w": 0.6472916312839674
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is a text-only entry board, providing credits for an advertisement. It does not contain visual elements."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "This is a credits list, not an advertisement. It provides production details for an entry."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an entry board, not an advertisement. It provides production credits for a Marlboro campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist credit roll, clean hierarchy, typographic excellence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist credit roll honored for typographic precision and restraint."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist typography won for bold, clean execution"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captivating imagery that resonates with the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Marlboro - CNY '91",
+   "why_it_won": "Strong visual appeal and cultural relevance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective portrayal of the product in a culturally relevant context."
+  }
+ }
+}

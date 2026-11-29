@@ -1,0 +1,190 @@
+{
+ "id": "277",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Gallery 13",
+ "title": "Nipple/Tits/TinCan",
+ "md5": "51d4feba17dcc3d270bef35cd589d71b",
+ "px": 513,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/078.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:08:48",
+ "A": {
+  "px_w": 513,
+  "px_h": 742,
+  "aspect": 0.691,
+  "white_share": 0.812,
+  "dark_share": 0.003,
+  "saturation": 0.008,
+  "edge_density": 0.072,
+  "text_area": 0.23,
+  "h_seams": 19,
+  "v_seams": 5,
+  "dominant": "#E6E7E6"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 265,
+  "ocr_zh": 0,
+  "ocr_latin": 251,
+  "zh_share": 0.0,
+  "headline_h": 0.0377,
+  "median_h": 0.0283,
+  "type_ratio": 1.33,
+  "text_coverage": 0.215,
+  "ocr_text": "IN NEW YORK THERE'S A MAN WHO HANGS HEAVY WEIGHTS FROM PINS STUCK THROUGH HIS NIPPLES AND SCROTUM. IT'S NOT A PLEASANT SIGHT AND PEOPLE. USUALLY MEN, REGULARLY FAINT. HE CALLS IT MODERN ART. SO FAR IT HASN'T SOLD VERY WELL. BUT THEN ARTISTS ARE SUPPOSED TO STRUGGLE. NO WONDER MODERN CHINESEARTIS SO POPULAR.、Gallery 13",
+  "blocks": [
+   {
+    "t": "IN NEW YORK THERE'S A MAN WHO",
+    "h": 0.03766666793823237,
+    "x": 0.07831324860477777,
+    "y": 0.9039999993534342,
+    "w": 0.8253012186538984
+   },
+   {
+    "t": "SCROTUM. IT'S NOT A PLEASANT SIGHT",
+    "h": 0.03290606689453124,
+    "x": 0.07756444255438275,
+    "y": 0.41594930164066024,
+    "w": 0.8280645831448987
+   },
+   {
+    "t": "IT HASN'T SOLD VERY WELL. BUT THEN",
+    "h": 0.030122863769531216,
+    "x": 0.07540234785175574,
+    "y": 0.19481175009426988,
+    "w": 0.8260641139426557
+   },
+   {
+    "t": "NO WONDER MODERN CHINESEARTIS SO POPULAR.、Gallery 13",
+    "h": 0.029221081733703635,
+    "x": 0.07538404206655154,
+    "y": 0.04466298325468232,
+    "w": 0.81361621023087
+   },
+   {
+    "t": "AND PEOPLE. USUALLY MEN, REGULARLY",
+    "h": 0.02830242824554452,
+    "x": 0.07548603576518574,
+    "y": 0.34068627015427133,
+    "w": 0.8300808631908013
+   },
+   {
+    "t": "ARTISTS ARE SUPPOSED TO STRUGGLE.",
+    "h": 0.02825585079193116,
+    "x": 0.07545024484251356,
+    "y": 0.12200274444865067,
+    "w": 0.8323632777168506
+   },
+   {
+    "t": "FAINT. HE CALLS IT MODERN ART. SO FAR",
+    "h": 0.024697971343994096,
+    "x": 0.07764402029910097,
+    "y": 0.269920122268828,
+    "w": 0.8279085062692203
+   },
+   {
+    "t": "STUCK THROUGH HIS NIPPLES AND",
+    "h": 0.024611360549926742,
+    "x": 0.08181112430155493,
+    "y": 0.7374531772334948,
+    "w": 0.8237601472051375
+   },
+   {
+    "t": "HANGS HEAVY WEIGHTS FROM PINS",
+    "h": 0.02442468833923339,
+    "x": 0.08394412063596875,
+    "y": 0.8222037771677697,
+    "w": 0.8237095348396798
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking imagery and copy create a memorable, provocative ad that highlights the value of Chinese art by contrast."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "IN NEW YORK THERE'S A MAN WHO HANGS HEAVY WEIGHTS FROM PINS",
+   "why_it_won": "Cleverly uses shock value and irony to highlight the appeal of modern Chinese art."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The shocking image and ironic text create a memorable, provocative ad that stands out in the art world."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Sharp irony mocks art world; bold text + image shock"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Sharp irony mocks art world; visual punchline elevates critique."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Sharp irony mocks art world pretensions with absurd body modification."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever commentary on modern art and societal norms."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "headline_on_board": "Modern Art or Just Pain?",
+   "why_it_won": "Provocative commentary on modern art."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provokes thought on modern art and societal norms."
+  }
+ }
+}

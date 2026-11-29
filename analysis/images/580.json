@@ -1,0 +1,211 @@
+{
+ "id": "580",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Stelux Group ",
+ "title": "Brother & Sister",
+ "md5": "759a3abd07a3ae3882029804ec9c0cad",
+ "px": 1680,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/127.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:30:14",
+ "A": {
+  "px_w": 1680,
+  "px_h": 3017,
+  "aspect": 0.557,
+  "white_share": 0.451,
+  "dark_share": 0.192,
+  "saturation": 0.14,
+  "edge_density": 0.067,
+  "text_area": 0.227,
+  "h_seams": 14,
+  "v_seams": 3,
+  "dominant": "#A09E9A"
+ },
+ "B": {
+  "ocr_blocks": 17,
+  "ocr_chars": 148,
+  "ocr_zh": 117,
+  "ocr_latin": 11,
+  "zh_share": 0.914,
+  "headline_h": 0.0408,
+  "median_h": 0.0153,
+  "type_ratio": 2.66,
+  "text_coverage": 0.05,
+  "ocr_text": "禮義 廉爽 賣 書書 MVO ：我好憎我家姐， 由細到大，我哋都好陌生， 我做親咩，佢都睇唔過眼， 唔係鬧，就係打， 我試過避開佢，亦都試過反抗。 直至嗰日， 我第一次睇到佢流眼淚， 我先至發覺，原來呢個世界真係有人關心我。 假如嗰一眼未睇真， 我而家仲會唔會時時都諗起佢？ MVO/Super：看出一點真 看出可觀人生 眼鏡88",
+  "blocks": [
+   {
+    "t": "書書",
+    "h": 0.040755467196819106,
+    "x": 0.046997390100971106,
+    "y": 0.2819748174361115,
+    "w": 0.10704960595993769
+   },
+   {
+    "t": "賣",
+    "h": 0.034883720342334,
+    "x": 0.06788511744143354,
+    "y": 0.32267441911662365,
+    "w": 0.02872062637692406
+   },
+   {
+    "t": "廉爽",
+    "h": 0.0248508946322068,
+    "x": 0.8224543104377872,
+    "y": 0.909874089035815,
+    "w": 0.10443863641648066
+   },
+   {
+    "t": "禮義",
+    "h": 0.021868787276341894,
+    "x": 0.6057441236027802,
+    "y": 0.9098740886562229,
+    "w": 0.10443864549909321
+   },
+   {
+    "t": "MVO/Super：看出一點真 看出可觀人生",
+    "h": 0.017819543008064875,
+    "x": 0.01021214193264861,
+    "y": 0.029993710871199952,
+    "w": 0.3450965518043154
+   },
+   {
+    "t": "我先至發覺，原來呢個世界真係有人關心我。",
+    "h": 0.01728119290846719,
+    "x": 0.1303839924271637,
+    "y": 0.0972236837750814,
+    "w": 0.37109956287202384
+   },
+   {
+    "t": "我做親咩，佢都睇唔過眼，",
+    "h": 0.016043274982470157,
+    "x": 0.133159266598433,
+    "y": 0.1976744188339008,
+    "w": 0.21932115100678942
+   },
+   {
+    "t": "：我好憎我家姐，",
+    "h": 0.016017268555617803,
+    "x": 0.1201044397535709,
+    "y": 0.22962226631820626,
+    "w": 0.1409921646118164
+   },
+   {
+    "t": "唔係鬧，就係打，",
+    "h": 0.015335750390236602,
+    "x": 0.1330342261916682,
+    "y": 0.181285613194212,
+    "w": 0.1464641843523298
+   },
+   {
+    "t": "假如嗰一眼未睇真，",
+    "h": 0.014694776971107881,
+    "x": 0.13054830645301796,
+    "y": 0.08139534876200205,
+    "w": 0.16449085417247955
+   },
+   {
+    "t": "我試過避開佢，亦都試過反抗。",
+    "h": 0.014682255334771965,
+    "x": 0.13054830100032155,
+    "y": 0.16424418596631296,
+    "w": 0.2610966092064267
+   },
+   {
+    "t": "我而家仲會唔會時時都諗起佢？",
+    "h": 0.014666844235894816,
+    "x": 0.13054830729467784,
+    "y": 0.0652750163248984,
+    "w": 0.2584856305803571
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes empathy through a personal narrative, highlighting the emotional impact of seeing clearly for the first time."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "看出一點真 看出可觀人生",
+   "why_it_won": "The ad uses a compelling narrative and realistic imagery to evoke empathy and connect with the audience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a series of photographs to tell a story, creating a sense of authenticity and emotional depth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional narrative + visual intimacy elevates eyewear beyond function."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "看出一點真 看出可觀人生",
+   "why_it_won": "Emotional narrative + visual intimacy elevates eyewear beyond function."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Raw family portraits evoke quiet emotional truth through intimate framing."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captivating portrayal of personal identity and societal expectations."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Seeing Life Clearly",
+   "why_it_won": "Strong emotional connection through relatable imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of human emotion and connection."
+  }
+ }
+}

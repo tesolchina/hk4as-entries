@@ -1,0 +1,169 @@
+{
+ "id": "934",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Western Harbour Tunnel ",
+ "title": "Condom",
+ "md5": "151f8df39cbb5f597d4b4aca43eb65e8",
+ "px": 1215,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/096.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:51:35",
+ "A": {
+  "px_w": 1215,
+  "px_h": 1725,
+  "aspect": 0.704,
+  "white_share": 0.597,
+  "dark_share": 0.002,
+  "saturation": 0.049,
+  "edge_density": 0.024,
+  "text_area": 0.08,
+  "h_seams": 38,
+  "v_seams": 22,
+  "dominant": "#E7EAEB"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 97,
+  "ocr_zh": 70,
+  "ocr_latin": 6,
+  "zh_share": 0.921,
+  "headline_h": 0.0247,
+  "median_h": 0.0175,
+  "type_ratio": 1.41,
+  "text_coverage": 0.036,
+  "ocr_text": "1.FVO：歡迎收看避孕套使用示範， 3.唔用西隧，請將避孕套放回陰涼處， 西隧過海速速到 5.MVO： 西隧 過海速速到 2. 聽朝用西隧嘅觀眾，可以咁樣，展開愉快嘅一晚， 4.收拾心情，早睡早起，迎接塞車。",
+  "blocks": [
+   {
+    "t": "西隧過海速速到",
+    "h": 0.02470930290222162,
+    "x": 0.1092783525127785,
+    "y": 0.18749999972044207,
+    "w": 0.31134020198475226
+   },
+   {
+    "t": "4.收拾心情，早睡早起，迎接塞車。",
+    "h": 0.02069585609436031,
+    "x": 0.5090427711683687,
+    "y": 0.3676379482559736,
+    "w": 0.30152691494334827
+   },
+   {
+    "t": "3.唔用西隧，請將避孕套放回陰涼處，",
+    "h": 0.017627906799316473,
+    "x": 0.014432984691747575,
+    "y": 0.36900000005106537,
+    "w": 0.32783506133339624
+   },
+   {
+    "t": "2. 聽朝用西隧嘅觀眾，可以咁樣，展開愉快嘅一晚，",
+    "h": 0.017441860198974646,
+    "x": 0.5072164901362739,
+    "y": 0.710755814090752,
+    "w": 0.4453608339483087
+   },
+   {
+    "t": "1.FVO：歡迎收看避孕套使用示範，",
+    "h": 0.017441860198974535,
+    "x": 0.014432985820142165,
+    "y": 0.7107558140947865,
+    "w": 0.309278358112682
+   },
+   {
+    "t": "5.MVO： 西隧 過海速速到",
+    "h": 0.014604650974273659,
+    "x": 0.012371134557399658,
+    "y": 0.029000000088006628,
+    "w": 0.23505154522982508
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, sequential demonstration of product use with a direct, instructional tone, effectively communicating the message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "西隧過海速速到",
+   "why_it_won": "Cleverly uses a double entendre to promote a tunnel, creating a memorable and humorous ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a condom demonstration as a metaphor for using the Western Harbour Tunnel, creating a humorous and memorable comparison."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay on tunnel + condom, humorous yet clear message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "西隧 過海速速到",
+   "why_it_won": "Clever visual pun on tunnel + condom, ironic text-image contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay and visual pun on condom use with train service."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective visual communication of the product's benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Welcome to a refreshing experience",
+   "why_it_won": "Effective visual storytelling with clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative presentation of a product in a professional setting."
+  }
+ }
+}

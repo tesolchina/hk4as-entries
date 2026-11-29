@@ -1,0 +1,197 @@
+{
+ "id": "3856",
+ "year": 2021,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Ogilvy Hong Kong",
+ "advertiser": "Foundry 852",
+ "title": "Space to Create",
+ "md5": "8dbb5d4a7dbf61cbf2241132e94e6591",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/H-70-0156_1__Foundry%20852_Self%20Promotion_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:43:21",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2411,
+  "aspect": 1.41,
+  "white_share": 0.096,
+  "dark_share": 0.042,
+  "saturation": 0.314,
+  "edge_density": 0.099,
+  "text_area": 0.317,
+  "h_seams": 0,
+  "v_seams": 1,
+  "dominant": "#918D9F"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 507,
+  "ocr_zh": 0,
+  "ocr_latin": 495,
+  "zh_share": 0.0,
+  "headline_h": 0.0574,
+  "median_h": 0.0124,
+  "type_ratio": 4.61,
+  "text_coverage": 0.034,
+  "ocr_text": "RU SPACE TO CREATE To spark interest in Foundry 852 - A WPP Campus, we collaborated with designers from Hong Kong and around the world to create typographic posters that brought our Space To Create' campus launch idea to life. Each poster featured traditional Chinese characters that had been playfully reinterpreted using dynamic， colourful illustrations that reflected the meaning of each headline. We also created digital animations of the illustrations, including an interactive installation where the Chinese characters would respond to the movements of people in the new campus in real-time.",
+  "blocks": [
+   {
+    "t": "RU",
+    "h": 0.05737705135819926,
+    "x": 0.7703488354406269,
+    "y": 0.23360655664672003,
+    "w": 0.02034884172327378
+   },
+   {
+    "t": "SPACE TO CREATE",
+    "h": 0.03908734930490776,
+    "x": 0.0188953575195753,
+    "y": 0.022388060489999972,
+    "w": 0.3255813778147978
+   },
+   {
+    "t": "To spark interest in Foundry 852 - A WPP Campus, we collaborated with designers",
+    "h": 0.012458200676128905,
+    "x": 0.3604651132789957,
+    "y": 0.05721393031325894,
+    "w": 0.24563954072840072
+   },
+   {
+    "t": "colourful illustrations that reflected the meaning of each headline.",
+    "h": 0.012458200676128794,
+    "x": 0.6279069745818371,
+    "y": 0.05721393031420885,
+    "w": 0.1933139576631433
+   },
+   {
+    "t": "traditional Chinese characters that had been playfully reinterpreted using dynamic，",
+    "h": 0.012448005613007518,
+    "x": 0.35901162491423344,
+    "y": 0.02238805980256109,
+    "w": 0.24563954072840077
+   },
+   {
+    "t": "brought our Space To Create' campus launch idea to life. Each poster featured",
+    "h": 0.01243781094527363,
+    "x": 0.360465113492794,
+    "y": 0.03482587068037768,
+    "w": 0.23255814496208638
+   },
+   {
+    "t": "of people in the new campus in real-time.",
+    "h": 0.010375037122128616,
+    "x": 0.6264534888154512,
+    "y": 0.02446102825753793,
+    "w": 0.12354651058421418
+   },
+   {
+    "t": "installation where the Chinese characters would respond to the movements",
+    "h": 0.01036484245439473,
+    "x": 0.6264534887168959,
+    "y": 0.03482587071491039,
+    "w": 0.22383720846737132
+   },
+   {
+    "t": "from Hong Kong and around the world to create typographic posters that",
+    "h": 0.010245901237475152,
+    "x": 0.3590116303391651,
+    "y": 0.04713114774537963,
+    "w": 0.21802325080422796
+   },
+   {
+    "t": "We also created digital animations of the illustrations, including an interactive",
+    "h": 0.010245901237475152,
+    "x": 0.6264534866295101,
+    "y": 0.047131147745201996,
+    "w": 0.22965116613051473
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of 3D typography and interactive installations to promote a creative campus."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "SPACE TO CREATE",
+   "why_it_won": "Visually engaging and dynamic typography, showcasing a modern interpretation of traditional Chinese characters across various media."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic, playful typography and vibrant illustrations create an engaging, modern aesthetic that effectively communicates creativity and innovation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold 3D typography and immersive installations energize campus identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "SPACE TO CREATE",
+   "why_it_won": "Bold abstract forms + cultural typography create immersive brand world."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold, dynamic typographic illustrations energize campus identity across media."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative design that merges traditional and modern aesthetics."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "SPACE TO CREATE",
+   "why_it_won": "Innovative design showcasing cultural reinterpretation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative design showcasing cultural reinterpretation."
+  }
+ }
+}

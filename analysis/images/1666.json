@@ -1,0 +1,126 @@
+{
+ "id": "1666",
+ "year": 2005,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Vigconic (International) Ltd",
+ "title": "Graduation",
+ "md5": "a3a47da00dc30e542515d51a2d40742d",
+ "px": 1775,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/037.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:42:49",
+ "A": {
+  "px_w": 1775,
+  "px_h": 1320,
+  "aspect": 1.345,
+  "white_share": 0.09,
+  "dark_share": 0.0,
+  "saturation": 0.216,
+  "edge_density": 0.062,
+  "text_area": 0.235,
+  "h_seams": 10,
+  "v_seams": 1,
+  "dominant": "#6B5B5C"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual exaggeration of faceless people effectively highlights memory loss, creating a memorable and impactful ad."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "需要增強記憶力?",
+   "why_it_won": "The visual metaphor of missing faces effectively communicates memory loss, making the product's benefit clear and impactful."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses an exaggerated visual of faceless people to ironically highlight memory loss, making the product's benefit clear."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Faces erased to symbolize memory loss, powerfully ironic for memory aid ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "需要增強記憶力？",
+   "why_it_won": "Visual pun on faceless crowd highlights memory loss with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Faces erased to highlight memory loss, ironic twist on group photo."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Commentary on conformity and individuality."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "需要增強記憶力？",
+   "why_it_won": "Clever use of anonymity to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Challenges perceptions of identity and conformity."
+  }
+ }
+}

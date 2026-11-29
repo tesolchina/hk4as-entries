@@ -1,0 +1,162 @@
+{
+ "id": "5",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Salvation Army",
+ "title": "Rain Forests",
+ "md5": "e07cebed345b0ea53a6a7a292c9556d6",
+ "px": 925,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/004a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:54:43",
+ "A": {
+  "px_w": 925,
+  "px_h": 1398,
+  "aspect": 0.662,
+  "white_share": 0.676,
+  "dark_share": 0.093,
+  "saturation": 0.212,
+  "edge_density": 0.036,
+  "text_area": 0.111,
+  "h_seams": 34,
+  "v_seams": 9,
+  "dominant": "#D1B7B1"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 133,
+  "ocr_zh": 0,
+  "ocr_latin": 118,
+  "zh_share": 0.0,
+  "headline_h": 0.0518,
+  "median_h": 0.0351,
+  "type_ratio": 1.48,
+  "text_coverage": 0.109,
+  "ocr_text": "OVER 10,000 HONG KONG PEAPLE AREN'T RECYCLINIG NEIVSPAPERS JUST TO SAVE THE RAIV FORESTS. TTNE HOMELEBS WEED YOUR HELP 324531< PLEASE CALL THE SAEVATION AAMY",
+  "blocks": [
+   {
+    "t": "OVER 10,000 HONG KONG PEAPLE AREN'T",
+    "h": 0.05175552940368655,
+    "x": 0.08043406846641687,
+    "y": 0.20881354457162316,
+    "w": 0.8676075546402946
+   },
+   {
+    "t": "RECYCLINIG NEIVSPAPERS",
+    "h": 0.035801208496093806,
+    "x": 0.21470342331034087,
+    "y": 0.1653230381523625,
+    "w": 0.5574108020056411
+   },
+   {
+    "t": "JUST TO SAVE THE RAIV FORESTS.",
+    "h": 0.03506976699829101,
+    "x": 0.12061403645507016,
+    "y": 0.1190000004265972,
+    "w": 0.7719298302226917
+   },
+   {
+    "t": "TTNE HOMELEBS WEED YOUR HELP 324531<",
+    "h": 0.029162790298461916,
+    "x": 0.10087719288075121,
+    "y": 0.059500000468125425,
+    "w": 0.4473684259051643
+   },
+   {
+    "t": "PLEASE CALL THE SAEVATION AAMY",
+    "h": 0.013109319210052428,
+    "x": 0.5700864908534187,
+    "y": 0.06910594973127437,
+    "w": 0.3291446190226114
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual and copy create a stark, ironic contrast, highlighting the immediate human need for recycled newspapers."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "OVER 10,000 HONG KONG PEOPLE AREN'T RECYCLING NEWSPAPERS JUST TO SAVE THE RAIN FORESTS.",
+   "why_it_won": "Powerful visual and ironic headline highlight the plight of the homeless, creating an urgent call to action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful irony highlights the plight of the homeless, using newspapers for survival rather than recycling, creating an urgent call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful irony: homeless person uses newspapers for shelter, not recycling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "OVER 10,000 HONG KONG PEOPLE AREN'T RECYCLING NEWSPAPERS",
+   "why_it_won": "Visual pun + irony exposes hypocrisy; homeless person uses newspapers for survival, not forests."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful irony: homeless person uses newspapers for shelter, not recycling."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message on recycling and homelessness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Over 10,000 Hong Kong people aren't recycling newspapers",
+   "why_it_won": "Strong visual impact highlighting social issue."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the importance of recycling in a striking way."
+  }
+ }
+}

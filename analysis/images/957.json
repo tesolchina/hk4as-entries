@@ -1,0 +1,162 @@
+{
+ "id": "957",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Sing Tao Daily ",
+ "title": "Drainer",
+ "md5": "fcd242bc277fe01740ce91271eb7923c",
+ "px": 1093,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/011.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:05:33",
+ "A": {
+  "px_w": 1093,
+  "px_h": 1428,
+  "aspect": 0.765,
+  "white_share": 0.563,
+  "dark_share": 0.015,
+  "saturation": 0.108,
+  "edge_density": 0.036,
+  "text_area": 0.109,
+  "h_seams": 14,
+  "v_seams": 9,
+  "dominant": "#D7CCC3"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 47,
+  "ocr_zh": 33,
+  "ocr_latin": 5,
+  "zh_share": 0.868,
+  "headline_h": 0.1825,
+  "median_h": 0.0857,
+  "type_ratio": 2.13,
+  "text_coverage": 0.162,
+  "ocr_text": "面霸渠 ，LU/ 渠王）一 周街都係.COm，唔膳星烏日報【每日雜誌］深入剖析，點知灣間買得過？ 星島",
+  "blocks": [
+   {
+    "t": "面霸渠",
+    "h": 0.1824523315429687,
+    "x": 0.28785282414414565,
+    "y": 0.50441218977691,
+    "w": 0.4365014169730393
+   },
+   {
+    "t": "渠王）一",
+    "h": 0.10548463439941413,
+    "x": 0.3120026555424805,
+    "y": 0.3242638209994638,
+    "w": 0.43104487400428926
+   },
+   {
+    "t": "，LU/",
+    "h": 0.08565987396240238,
+    "x": 0.4539271885299194,
+    "y": 0.41827067369395676,
+    "w": 0.28149515787760426
+   },
+   {
+    "t": "星島",
+    "h": 0.030558139801025397,
+    "x": 0.8368121455775922,
+    "y": 0.07994186027038408,
+    "w": 0.08538899141199441
+   },
+   {
+    "t": "周街都係.COm，唔膳星烏日報【每日雜誌］深入剖析，點知灣間買得過？",
+    "h": 0.016232557773590117,
+    "x": 0.1783681252107271,
+    "y": 0.16400000024643813,
+    "w": 0.639468682981005
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic street art highlights the prevalence of .com, subtly promoting the newspaper's in-depth analysis."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "周街都係.com,唔睇星島日報【每日雜誌】深入剖析,點知邊間買得過?",
+   "why_it_won": "It uses a common street sight to highlight the need for informed choices, linking it to the newspaper's analysis."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a real-world, gritty image to highlight the prevalence of .coms, making the newspaper's analysis seem essential."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Street graffiti mimics domain name, blending urban decay with digital irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "周街都係.com",
+   "why_it_won": "Visual pun on street graffiti + domain name, ironic commentary on digital saturation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Street graffiti mimics web domain, blending urban decay with digital culture."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of graffiti to convey a modern message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "What does this wall say about us?",
+   "why_it_won": "Clever use of urban context to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of text and imagery to convey a message."
+  }
+ }
+}

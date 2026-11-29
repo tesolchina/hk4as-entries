@@ -1,0 +1,135 @@
+{
+ "id": "3681",
+ "year": 2019,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Ogilvy Hong Kong",
+ "advertiser": "KFC Hong Kong, Jardine Restaurant Group",
+ "title": "Game of Thrones (HBO)",
+ "md5": "c93f054e23746eb1a9ff259815624108",
+ "px": 2820,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/A-8-0055_1__Hot%20&%20Spicy%20(Season%202)_Game%20of%20Thrones%20(HBO).jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:37:21",
+ "A": {
+  "px_w": 2820,
+  "px_h": 2000,
+  "aspect": 1.41,
+  "white_share": 0.006,
+  "dark_share": 0.509,
+  "saturation": 0.501,
+  "edge_density": 0.077,
+  "text_area": 0.287,
+  "h_seams": 9,
+  "v_seams": 0,
+  "dominant": "#54362B"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 9,
+  "ocr_zh": 0,
+  "ocr_latin": 8,
+  "zh_share": 0.0,
+  "headline_h": 0.0886,
+  "median_h": 0.0814,
+  "type_ratio": 1.09,
+  "text_coverage": 0.017,
+  "ocr_text": "HOT& SPICY",
+  "blocks": [
+   {
+    "t": "SPICY",
+    "h": 0.08864817047119145,
+    "x": 0.8675872113283322,
+    "y": 0.03471280057809856,
+    "w": 0.11363371720550752
+   },
+   {
+    "t": "HOT&",
+    "h": 0.07414678955078124,
+    "x": 0.8738596870014695,
+    "y": 0.10737480568102187,
+    "w": 0.09647866107047876
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 184 (char 183)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Visually striking, clearly communicates product benefit with a memorable, exaggerated concept."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a dragon breathing fire made of fried chicken perfectly conveys \"Hot & Spicy\" in a memorable way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Dragon breaths fried chicken fire—spicy flavor visualized brilliantly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Dragon breath = fried chicken fire. Bold, funny, unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Dragon breaths fried chicken fire—spicy, bold, unforgettable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of spicy chicken as a dragon."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Hot & Spicy",
+   "why_it_won": "Creative depiction of flavor and excitement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative depiction of spicy chicken with a humorous twist."
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "1599",
+ "year": 2006,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Shanghai",
+ "advertiser": "Sunshine Family Consulting Association",
+ "title": "Car Crash",
+ "md5": "18ea00c90368b99e3f13f311afa02709",
+ "px": 369,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/100.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:45:30",
+ "A": {
+  "px_w": 369,
+  "px_h": 906,
+  "aspect": 0.407,
+  "white_share": 0.134,
+  "dark_share": 0.001,
+  "saturation": 0.201,
+  "edge_density": 0.042,
+  "text_area": 0.078,
+  "h_seams": 13,
+  "v_seams": 1,
+  "dominant": "#5D6C6C"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 6,
+  "ocr_zh": 6,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0205,
+  "median_h": 0.0205,
+  "type_ratio": 1.0,
+  "text_coverage": 0.006,
+  "ocr_text": "長力已让地习",
+  "blocks": [
+   {
+    "t": "長力已让地习",
+    "h": 0.020499999999999963,
+    "x": 0.3035714311602584,
+    "y": 0.12050000020176299,
+    "w": 0.2999999962509118
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual narrative depicting the normalization of domestic violence, effectively conveying the urgent message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "She's used to the pain",
+   "why_it_won": "Powerful visual narrative and headline effectively convey the devastating impact of domestic violence."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful narrative sequence depicting domestic violence's impact, culminating in a poignant message. Evokes strong empathy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful social message through raw, sequential storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "She's used to the pain",
+   "why_it_won": "Raw visuals + text expose domestic violence with chilling realism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful social message on domestic violence through stark visuals."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Powerful depiction of urban struggle and resilience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "She's used to the pain",
+   "why_it_won": "Powerful depiction of resilience in adversity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Powerful depiction of resilience in adversity."
+  }
+ }
+}

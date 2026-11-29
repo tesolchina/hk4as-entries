@@ -1,0 +1,155 @@
+{
+ "id": "997",
+ "year": 2000,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Communion W Ltd",
+ "advertiser": "Warp & Woof ",
+ "title": "Warp & Woof",
+ "md5": "8a6d9b78b5712e88ab6d4b0f37380d99",
+ "px": 1109,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/047.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:08:56",
+ "A": {
+  "px_w": 1109,
+  "px_h": 885,
+  "aspect": 1.253,
+  "white_share": 0.472,
+  "dark_share": 0.089,
+  "saturation": 0.179,
+  "edge_density": 0.143,
+  "text_area": 0.491,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#BFB6B4"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 40,
+  "ocr_zh": 0,
+  "ocr_latin": 40,
+  "zh_share": 0.0,
+  "headline_h": 0.0456,
+  "median_h": 0.0339,
+  "type_ratio": 1.34,
+  "text_coverage": 0.018,
+  "ocr_text": "PhilipLord akiko Suso BRUTUS Hiroshi Morinaga",
+  "blocks": [
+   {
+    "t": "BRUTUS",
+    "h": 0.04560065687748427,
+    "x": 0.7597584691815066,
+    "y": 0.2724177916181576,
+    "w": 0.14340391540527342
+   },
+   {
+    "t": "Hiroshi Morinaga",
+    "h": 0.04023754148554981,
+    "x": 0.2525403658335547,
+    "y": 0.14893797613452753,
+    "w": 0.16808512878417964
+   },
+   {
+    "t": "akiko Suso",
+    "h": 0.027582617929405973,
+    "x": 0.06976744110652482,
+    "y": 0.619047618482467,
+    "w": 0.11773255920410157
+   },
+   {
+    "t": "PhilipLord",
+    "h": 0.018510275914854213,
+    "x": 0.3386373652318729,
+    "y": 0.9342785596988854,
+    "w": 0.06691131591796873
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The panels showcase diverse content, demonstrating versatility and strong visual storytelling across different subjects."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "akiko suso",
+   "why_it_won": "Visually striking and abstract, it creates intrigue and a sense of artistic expression."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The layout is clean and organized, with a good balance of images and text. The use of white space enhances readability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual storytelling through candid, culturally rich photography."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Strong editorial design, layered storytelling, visual rhythm across panels."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual storytelling through candid, culturally rich documentary photography."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative visual storytelling through diverse imagery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Interview with Hiroshi Morinaga",
+   "why_it_won": "Strong visual storytelling and engaging layout."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative layout and visual storytelling."
+  }
+ }
+}

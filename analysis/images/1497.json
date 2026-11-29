@@ -1,0 +1,211 @@
+{
+ "id": "1497",
+ "year": 2004,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson-Bridge Advertising Co Ltd ",
+ "advertiser": "999 Pharmaceuticals (Trade) Co., Ltd ",
+ "title": "Dialog Box",
+ "md5": "57b6064b0a1bfba42d16e735d93a3373",
+ "px": 1386,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/153.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:37:35",
+ "A": {
+  "px_w": 1386,
+  "px_h": 1644,
+  "aspect": 0.843,
+  "white_share": 0.663,
+  "dark_share": 0.045,
+  "saturation": 0.066,
+  "edge_density": 0.08,
+  "text_area": 0.27,
+  "h_seams": 19,
+  "v_seams": 1,
+  "dominant": "#D0D1CD"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 88,
+  "ocr_zh": 66,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0364,
+  "median_h": 0.0157,
+  "type_ratio": 2.33,
+  "text_coverage": 0.026,
+  "ocr_text": "痒死了！ 你什么毛腐 止痒 快人一步 你有病？ 你才有病呢？ 怎麼啦！ 怎麼啦！ 太吵了，不讓人睡覺了。 癢死我了。 啊~～ 鳴～～ 話音未落，999牌皮炎瓶就是這麼快。 止癢快人一步。999牌皮炎瓶。",
+  "blocks": [
+   {
+    "t": "痒死了！",
+    "h": 0.03643240737915043,
+    "x": 0.6885120815863776,
+    "y": 0.8493131915480376,
+    "w": 0.1660985618582258
+   },
+   {
+    "t": "止痒",
+    "h": 0.018895349502563552,
+    "x": 0.7017241382308685,
+    "y": 0.5828488369947211,
+    "w": 0.05344827545636632
+   },
+   {
+    "t": "你有病？",
+    "h": 0.017627906799316362,
+    "x": 0.906896552453575,
+    "y": 0.36900000021877555,
+    "w": 0.06379310092043622
+   },
+   {
+    "t": "怎麼啦！",
+    "h": 0.01758139514923096,
+    "x": 0.912068965737936,
+    "y": 0.2994186048569081,
+    "w": 0.06034482727412793
+   },
+   {
+    "t": "你才有病呢？",
+    "h": 0.01675867271423348,
+    "x": 0.874050260134776,
+    "y": 0.3455450822632924,
+    "w": 0.09672706576853041
+   },
+   {
+    "t": "怎麼啦！",
+    "h": 0.016151162624359117,
+    "x": 0.912068966328997,
+    "y": 0.2760000001170314,
+    "w": 0.05862068818840127
+   },
+   {
+    "t": "太吵了，不讓人睡覺了。",
+    "h": 0.01609302282333369,
+    "x": 0.7862068998725738,
+    "y": 0.23100000047038227,
+    "w": 0.18103447277209372
+   },
+   {
+    "t": "快人一步",
+    "h": 0.01521538448333748,
+    "x": 0.6911864765240331,
+    "y": 0.564118092508952,
+    "w": 0.07971063797159983
+   },
+   {
+    "t": "話音未落，999牌皮炎瓶就是這麼快。",
+    "h": 0.014720930099487384,
+    "x": 0.6913793083820418,
+    "y": 0.11627906988327796,
+    "w": 0.2758620727104648
+   },
+   {
+    "t": "癢死我了。",
+    "h": 0.01465116262435917,
+    "x": 0.8862068987208743,
+    "y": 0.20784883734156945,
+    "w": 0.08103447820226772
+   },
+   {
+    "t": "啊~～",
+    "h": 0.01462790679931647,
+    "x": 0.9310344827821072,
+    "y": 0.18450000018765944,
+    "w": 0.039655171820842994
+   },
+   {
+    "t": "止癢快人一步。999牌皮炎瓶。",
+    "h": 0.014558139324188146,
+    "x": 0.7413793138105255,
+    "y": 0.09300000010591025,
+    "w": 0.2258620618501168
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of a comic strip format to illustrate the urgent need for itch relief."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "痒死了!",
+   "why_it_won": "The sequential narrative effectively conveys the urgency of itch relief, leading to a clear product solution."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a visual pun to show how quickly the product relieves itching, making it memorable and effective."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual puns + irony make itch relief memorable and humorous."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "止痒快人一步",
+   "why_it_won": "Visual puns turn urban noise into product benefit, witty and culturally sharp."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual puns + urban chaos highlight product’s fast relief humorously."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey a health message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Stop the pain, step forward!",
+   "why_it_won": "Clever use of visual puns to convey urgency."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of visual puns to convey a message."
+  }
+ }
+}

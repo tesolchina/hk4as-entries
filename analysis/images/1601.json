@@ -1,0 +1,148 @@
+{
+ "id": "1601",
+ "year": 2005,
+ "group": "Special categories",
+ "medal": "Gold",
+ "agency": "Fallon Asia",
+ "advertiser": "",
+ "title": "America at your feet",
+ "md5": "88faa355e386e1472c4093b42fce4f79",
+ "px": 1758,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/121.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:37:47",
+ "A": {
+  "px_w": 1758,
+  "px_h": 1194,
+  "aspect": 1.472,
+  "white_share": 0.308,
+  "dark_share": 0.001,
+  "saturation": 0.126,
+  "edge_density": 0.106,
+  "text_area": 0.451,
+  "h_seams": 0,
+  "v_seams": 3,
+  "dominant": "#AAA9A3"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 43,
+  "ocr_zh": 0,
+  "ocr_latin": 41,
+  "zh_share": 0.0,
+  "headline_h": 0.0271,
+  "median_h": 0.0151,
+  "type_ratio": 1.8,
+  "text_coverage": 0.005,
+  "ocr_text": "UNITED HOLL United Airlines \"America at your feet”",
+  "blocks": [
+   {
+    "t": "HOLL",
+    "h": 0.02707056655097262,
+    "x": 0.5743974466346962,
+    "y": 0.36918312119590135,
+    "w": 0.04768051528930661
+   },
+   {
+    "t": "United Airlines \"America at your feet”",
+    "h": 0.015076019275873098,
+    "x": 0.04796511270448154,
+    "y": 0.03426124171052758,
+    "w": 0.15988372802734377
+   },
+   {
+    "t": "UNITED",
+    "h": 0.012859003884451825,
+    "x": 0.10465116271802327,
+    "y": 0.8479657384413635,
+    "w": 0.0625
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative floor decal creates an immersive experience, inviting interaction and promoting travel to the USA."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "United Airlines \"America at your feet\"",
+   "why_it_won": "Engaging interactive floor art creates a memorable brand experience, inviting travelers to imagine their journey."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Interactive, immersive experience that creatively showcases destinations, engaging travelers and promoting the airline."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Immersive 3D floor art turns travel dreams into tangible experiences."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "America at your feet",
+   "why_it_won": "Massive floor illusion immerses travelers in US landmarks, blending art and travel desire."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Interactive floor art immerses travelers in iconic U.S. landmarks."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging visual experience promoting travel with interactive elements."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "America at your feet",
+   "why_it_won": "Innovative use of space to engage travelers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of space to engage travelers."
+  }
+ }
+}

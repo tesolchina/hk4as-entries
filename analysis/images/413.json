@@ -1,0 +1,204 @@
+{
+ "id": "413",
+ "year": 1994,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Park'N Shop",
+ "title": "Mrs. Wong/Boot Camp/Perfection/Happy Happy",
+ "md5": "d1a84883a90a7060b5ac6947a09126ec",
+ "px": 1501,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/050.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:16:44",
+ "A": {
+  "px_w": 1501,
+  "px_h": 1617,
+  "aspect": 0.928,
+  "white_share": 0.664,
+  "dark_share": 0.003,
+  "saturation": 0.14,
+  "edge_density": 0.03,
+  "text_area": 0.082,
+  "h_seams": 31,
+  "v_seams": 19,
+  "dominant": "#EADCCF"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 247,
+  "ocr_zh": 0,
+  "ocr_latin": 232,
+  "zh_share": 0.0,
+  "headline_h": 0.0226,
+  "median_h": 0.0205,
+  "type_ratio": 1.1,
+  "text_coverage": 0.054,
+  "ocr_text": "（Mrs. Wong） At Park'N Shop she was known as the grand dame of groceries. A fresh food fanatic. The woman who single handedly raised cleanliness in Park'N Shop meat departments throughout Hong Kong. Respected from Sheung Shui to Shanghai. Her name, Wong. Mrs. Wong. Super : We go one better for you！",
+  "blocks": [
+   {
+    "t": "At Park'N Shop she was known as the grand dame",
+    "h": 0.022582997322082465,
+    "x": 0.5476607612048083,
+    "y": 0.9152422227790912,
+    "w": 0.4211252804460196
+   },
+   {
+    "t": "Super : We go one better for you！",
+    "h": 0.022023256301879846,
+    "x": 0.5477308272974922,
+    "y": 0.6959999998288735,
+    "w": 0.27230047357493437
+   },
+   {
+    "t": "The woman who single handedly raised cleanliness",
+    "h": 0.02180232620239253,
+    "x": 0.5477308321051233,
+    "y": 0.8488372089967596,
+    "w": 0.4225352057095232
+   },
+   {
+    "t": "of groceries.",
+    "h": 0.02074164009094237,
+    "x": 0.5476862344963852,
+    "y": 0.8936989474193562,
+    "w": 0.10337557463810354
+   },
+   {
+    "t": "in Park'N Shop meat departments throughout",
+    "h": 0.020511628150939876,
+    "x": 0.5461658877425083,
+    "y": 0.8284883722531176,
+    "w": 0.38497651856521076
+   },
+   {
+    "t": "Her name, Wong.",
+    "h": 0.020500000000000074,
+    "x": 0.5477308266423636,
+    "y": 0.7630000003691857,
+    "w": 0.1486698019093481
+   },
+   {
+    "t": "Respected from Sheung Shui to Shanghai.",
+    "h": 0.020348836898803735,
+    "x": 0.5477308316575139,
+    "y": 0.784883721090149,
+    "w": 0.3521126714246027
+   },
+   {
+    "t": "（Mrs. Wong）",
+    "h": 0.019969649314880322,
+    "x": 0.5382348270271502,
+    "y": 0.9398698269969722,
+    "w": 0.10819388258046114
+   },
+   {
+    "t": "Hong Kong.",
+    "h": 0.019223749160766634,
+    "x": 0.5476961781640882,
+    "y": 0.8079753347459595,
+    "w": 0.10335568724007438
+   },
+   {
+    "t": "A fresh food fanatic.",
+    "h": 0.018638317108154334,
+    "x": 0.5491422059580354,
+    "y": 0.8748435462589638,
+    "w": 0.17870487015822833
+   },
+   {
+    "t": "Mrs. Wong.",
+    "h": 0.018341337203979458,
+    "x": 0.5475081866481406,
+    "y": 0.7422147528112563,
+    "w": 0.09903225405462857
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of a real person's story to build trust and credibility for the brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Mrs. Wong: We go one better for you!",
+   "why_it_won": "Effective use of a real person's story to convey a brand's commitment to quality and cleanliness."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "It uses a personal story to build trust and credibility for the brand's commitment to quality."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Humanizes brand through authentic employee stories."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "We go one better for you!",
+   "why_it_won": "Humanizes brand through authentic employee stories with emotional warmth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Humanizes brand through real employee stories, builds trust and warmth."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Celebrated a local hero in a relatable way."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Mrs. Wong: The Grand Dame of Groceries",
+   "why_it_won": "Celebrates a local hero in a relatable way."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Celebrates a local hero in a humorous and engaging way."
+  }
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "id": "2917",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup (Hong Kong)",
+ "advertiser": "HK4AS",
+ "title": "Believe in Creativity (Version 1)",
+ "md5": "0de58807a5c499395e12b59e4b7537e3",
+ "px": 2829,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/G-36-0244_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:46:37",
+ "A": {
+  "px_w": 2829,
+  "px_h": 2000,
+  "aspect": 1.415,
+  "white_share": 0.014,
+  "dark_share": 0.204,
+  "saturation": 0.496,
+  "edge_density": 0.046,
+  "text_area": 0.164,
+  "h_seams": 8,
+  "v_seams": 12,
+  "dominant": "#986555"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 29,
+  "ocr_zh": 17,
+  "ocr_latin": 6,
+  "zh_share": 0.739,
+  "headline_h": 0.2096,
+  "median_h": 0.0537,
+  "type_ratio": 3.9,
+  "text_coverage": 0.174,
+  "ocr_text": "香港廣告商會 第七誡， 毋行飛機。 金帆前書2:11 Beliee",
+  "blocks": [
+   {
+    "t": "第七誡，",
+    "h": 0.20959822845458986,
+    "x": 0.6089265954427844,
+    "y": 0.484073719355142,
+    "w": 0.36682775922040634
+   },
+   {
+    "t": "毋行飛機。",
+    "h": 0.16321510314941412,
+    "x": 0.5018516257598049,
+    "y": 0.3534425604790076,
+    "w": 0.4714806654428003
+   },
+   {
+    "t": "金帆前書2:11",
+    "h": 0.053678585052490235,
+    "x": 0.7134522333473177,
+    "y": 0.26893433665602773,
+    "w": 0.2446012139741608
+   },
+   {
+    "t": "Beliee",
+    "h": 0.05040340042114255,
+    "x": 0.044693390150282834,
+    "y": 0.05258957733247438,
+    "w": 0.11282896439515239
+   },
+   {
+    "t": "香港廣告商會",
+    "h": 0.016598765373229907,
+    "x": 0.8575581406715893,
+    "y": 0.9154999999402139,
+    "w": 0.07994185808269383
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The serene landscape and bold text create a memorable, almost spiritual, call to believe in creativity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "第七誡, 毋行飛機。",
+   "why_it_won": "Visually appealing landscape with a clear, impactful headline that evokes thought and aspiration."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The warm, inviting landscape complements the text, creating a serene and aspirational mood. The text is clear and well-integrated."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on 'don't fly' with serene nature, cleverly subverts expectation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "第七誡，毋行飛機。",
+   "why_it_won": "Irony + serene image subverts commandment, memorable twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Serene nature contrasts with bold command, evoking spiritual reflection."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating imagery that inspires creativity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Believe in Creativity",
+   "why_it_won": "Strong visual appeal and inspirational message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captivating landscape with inspiring message."
+  }
+ }
+}

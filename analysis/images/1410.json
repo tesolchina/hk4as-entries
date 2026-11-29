@@ -1,0 +1,204 @@
+{
+ "id": "1410",
+ "year": 2003,
+ "group": "Digital / Social / Interactive",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nike ",
+ "title": "Bounce Back",
+ "md5": "f9aa6744f130ee612f594dfcd9788cfe",
+ "px": 2340,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/080.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:29:49",
+ "A": {
+  "px_w": 2340,
+  "px_h": 1577,
+  "aspect": 1.484,
+  "white_share": 0.359,
+  "dark_share": 0.053,
+  "saturation": 0.13,
+  "edge_density": 0.058,
+  "text_area": 0.204,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#C6C8B7"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 81,
+  "ocr_zh": 7,
+  "ocr_latin": 65,
+  "zh_share": 0.097,
+  "headline_h": 0.052,
+  "median_h": 0.0267,
+  "type_ratio": 1.94,
+  "text_coverage": 0.029,
+  "ocr_text": "Life's a BALL Life's'a BALL 起起铁铁 與變不。 Life'sa BALL Life's a BAL Life's Life's a BALL VLife's a BALL",
+  "blocks": [
+   {
+    "t": "Life's'a BALL",
+    "h": 0.05196451204055763,
+    "x": 0.039244191200475016,
+    "y": 0.5602027873291944,
+    "w": 0.23982556987012554
+   },
+   {
+    "t": "Life's",
+    "h": 0.03245706280223615,
+    "x": 0.15799418806503532,
+    "y": 0.1965085381202315,
+    "w": 0.04438953236636953
+   },
+   {
+    "t": "a BAL",
+    "h": 0.02985775999545448,
+    "x": 0.16021815542986342,
+    "y": 0.1737106918768443,
+    "w": 0.04273641211354837
+   },
+   {
+    "t": "Life'sa BALL",
+    "h": 0.028142891607054854,
+    "x": 0.7543604665639887,
+    "y": 0.49556400541820955,
+    "w": 0.1453488341763488
+   },
+   {
+    "t": "Life's",
+    "h": 0.028017239878839417,
+    "x": 0.5406976744268407,
+    "y": 0.1982758630993734,
+    "w": 0.04796511658236513
+   },
+   {
+    "t": "a BALL",
+    "h": 0.026726167918158183,
+    "x": 0.539160209799031,
+    "y": 0.1698265712757624,
+    "w": 0.05976097563393101
+   },
+   {
+    "t": "Life's a BALL",
+    "h": 0.026058738524771807,
+    "x": 0.6889534864848377,
+    "y": 0.7756653993830558,
+    "w": 0.13808139898838134
+   },
+   {
+    "t": "VLife's",
+    "h": 0.02408111533586821,
+    "x": 0.42005813936830394,
+    "y": 0.11406844073381672,
+    "w": 0.04215116256322615
+   },
+   {
+    "t": "a BALL",
+    "h": 0.01726596285937254,
+    "x": 0.4316860464936364,
+    "y": 0.09695817490873626,
+    "w": 0.03488372085440872
+   },
+   {
+    "t": "Life's",
+    "h": 0.01520912547528519,
+    "x": 0.46656976733442357,
+    "y": 0.20468948040947077,
+    "w": 0.03488372085440872
+   },
+   {
+    "t": "起起铁铁 與變不。",
+    "h": 0.010915169999928809,
+    "x": 0.04069767518946654,
+    "y": 0.5494296576930634,
+    "w": 0.05232557965140057
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the phrase \"Life's a Ball\" with images of balls in everyday settings to promote Nike."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Life's a BALL",
+   "why_it_won": "Clever visual metaphor for life's playful nature, effectively integrating product into everyday scenes."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively uses a simple, repetitive visual motif of a ball in various settings to convey a playful and universal message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative grid of everyday balls ties to Nike’s life metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Life's a BALL",
+   "why_it_won": "Unified visual pun across media, turning everyday objects into brand moments."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Unified theme across diverse objects, reinforcing brand message creatively."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of imagery to convey a playful message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Life's a BALL",
+   "why_it_won": "Clever visual play on life's challenges and sports."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a message."
+  }
+ }
+}

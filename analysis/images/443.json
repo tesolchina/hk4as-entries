@@ -1,0 +1,211 @@
+{
+ "id": "443",
+ "year": 1994,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Cross Harbour/Bus Stop/Road Works",
+ "md5": "356661c28dfc0ac5c58c67732c2552e9",
+ "px": 1523,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/066.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:17:48",
+ "A": {
+  "px_w": 1523,
+  "px_h": 1960,
+  "aspect": 0.777,
+  "white_share": 0.429,
+  "dark_share": 0.113,
+  "saturation": 0.188,
+  "edge_density": 0.053,
+  "text_area": 0.173,
+  "h_seams": 20,
+  "v_seams": 5,
+  "dominant": "#BFB4AF"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 292,
+  "ocr_zh": 20,
+  "ocr_latin": 249,
+  "zh_share": 0.074,
+  "headline_h": 0.0585,
+  "median_h": 0.0175,
+  "type_ratio": 3.35,
+  "text_coverage": 0.103,
+  "ocr_text": "搭地下鐵路 話咁快就到 （Cross Harlrour） Song lvrics ：... blame that water （harbour） that separates heaven and earth. I dont know when we can meet. MVO : Sav MTR and you re almost there. 搭地下鐵路 話咁快就到 （Road works） Song Iyrics : The emotions of love and hate stir in my heart. This trap, this trap, this trap, why have Ifallen into it. MVO: Say MTR and vou're almost there.",
+  "blocks": [
+   {
+    "t": "搭地下鐵路",
+    "h": 0.05853029251098629,
+    "x": 0.6272300848840309,
+    "y": 0.33184636448133664,
+    "w": 0.27081960631460145
+   },
+   {
+    "t": "搭地下鐵路",
+    "h": 0.05709573364257814,
+    "x": 0.12672434022514423,
+    "y": 0.3290258110120833,
+    "w": 0.2717235864666285
+   },
+   {
+    "t": "話咁快就到",
+    "h": 0.04897197341918935,
+    "x": 0.13072590423192992,
+    "y": 0.263695867153646,
+    "w": 0.26756606721816684
+   },
+   {
+    "t": "話咁快就到",
+    "h": 0.04895153808593744,
+    "x": 0.6333750333722337,
+    "y": 0.2665853771106941,
+    "w": 0.26410664247883486
+   },
+   {
+    "t": "MVO: Say MTR and vou're almost there.",
+    "h": 0.01901162815093993,
+    "x": 0.5532710360732779,
+    "y": 0.015988371768706933,
+    "w": 0.3420560583951697
+   },
+   {
+    "t": "my heart. This trap, this trap, this trap, why have",
+    "h": 0.01766279029846185,
+    "x": 0.5514018730664502,
+    "y": 0.07100000027085573,
+    "w": 0.40934578639046415
+   },
+   {
+    "t": "MVO : Sav MTR and you re almost there.",
+    "h": 0.017558139801025496,
+    "x": 0.048598138922428834,
+    "y": 0.01744186060350461,
+    "w": 0.3420560583951697
+   },
+   {
+    "t": "（Road works）",
+    "h": 0.01739265441894533,
+    "x": 0.539941825138912,
+    "y": 0.10889291200427398,
+    "w": 0.12577907213679917
+   },
+   {
+    "t": "separates heaven and earth. I dont know when we",
+    "h": 0.01709097862243658,
+    "x": 0.048483626600862924,
+    "y": 0.07393988187789158,
+    "w": 0.40954884414967424
+   },
+   {
+    "t": "Song Iyrics : The emotions of love and hate stir in",
+    "h": 0.016104650974273715,
+    "x": 0.5551401813299033,
+    "y": 0.09000000007115638,
+    "w": 0.4037383286956041
+   },
+   {
+    "t": "（Cross Harlrour）",
+    "h": 0.016034883022308377,
+    "x": 0.037383179302543576,
+    "y": 0.11046511656093505,
+    "w": 0.1383177513014549
+   },
+   {
+    "t": "Ifallen into it.",
+    "h": 0.015390369415283267,
+    "x": 0.551221565412089,
+    "y": 0.05642888488650166,
+    "w": 0.12199753377121525
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses common frustrations (traffic, separation) and ironic song lyrics to promote MTR as a solution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "搭地下鐵路 話咁快就到",
+   "why_it_won": "Effectively uses common frustrations to highlight the MTR's convenience and speed."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph|pure_type",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses real-life scenarios and relatable emotions to connect with the audience, subtly promoting MTR as a solution to urban frustrations."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling with cultural lyrics elevates transit ads to art."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "搭地下鐵路 話咁快就到",
+   "why_it_won": "Emotional storytelling + iconic MTR branding = urban romance solved."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through everyday scenes paired with poetic lyrics."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of urban challenges and emotions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Say MTR and you're almost there.",
+   "why_it_won": "Effective use of relatable imagery and lyrics."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Explores themes of connection and separation through visual storytelling."
+  }
+ }
+}

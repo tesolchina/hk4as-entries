@@ -1,0 +1,148 @@
+{
+ "id": "3811",
+ "year": 2021,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Volkswagen",
+ "title": "Abandoned Station 1",
+ "md5": "0f06b0b90c12ca88409e6b68847a37af",
+ "px": 4796,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/A-6-0078_1__Abandoned%20Station%201.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:41:23",
+ "A": {
+  "px_w": 4796,
+  "px_h": 3392,
+  "aspect": 1.414,
+  "white_share": 0.01,
+  "dark_share": 0.009,
+  "saturation": 0.213,
+  "edge_density": 0.052,
+  "text_area": 0.153,
+  "h_seams": 10,
+  "v_seams": 7,
+  "dominant": "#A8B0AA"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 42,
+  "ocr_zh": 0,
+  "ocr_latin": 38,
+  "zh_share": 0.0,
+  "headline_h": 0.0609,
+  "median_h": 0.0299,
+  "type_ratio": 2.03,
+  "text_coverage": 0.013,
+  "ocr_text": "ROY'S VACANCY_ The all-electric ID. range is here",
+  "blocks": [
+   {
+    "t": "ROY'S",
+    "h": 0.06088316223230139,
+    "x": 0.5414668380557117,
+    "y": 0.519658690584608,
+    "w": 0.07660505506727433
+   },
+   {
+    "t": "The all-electric ID. range is here",
+    "h": 0.029932434060630397,
+    "x": 0.02460690722209967,
+    "y": 0.032402985367513515,
+    "w": 0.26619133116706967
+   },
+   {
+    "t": "VACANCY_",
+    "h": 0.01660134046642836,
+    "x": 0.5668604653628198,
+    "y": 0.507012622425659,
+    "w": 0.03343023194207084
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a desolate, gas-powered past to highlight the arrival and future of electric vehicles."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "The all-electric ID. range is here",
+   "why_it_won": "Cleverly uses a desolate, gas-dependent scene to highlight the arrival of electric vehicles."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The image ironically contrasts an abandoned gas station with the arrival of an all-electric car range."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Desolate gas station contrasts with electric future, ironic and visually stark."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The all-electric ID. range is here",
+   "why_it_won": "Desolate gas station implies electric future; quiet, powerful contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Deserted gas station contrasts with electric car future."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures nostalgia while promoting electric vehicles."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Karaoke: Heavy Metal to Help Teens Release Their Negativity",
+   "why_it_won": "Unique concept resonated with target audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of nostalgia and desolation."
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "684",
+ "year": 1996,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "Ringo & Steven ",
+ "advertiser": "A&J Treatment Centre ",
+ "title": "Acne, Rough, Wrinkle",
+ "md5": "c08917f815ab037f6c996f32b8d7bee0",
+ "px": 1020,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/118.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:37:24",
+ "A": {
+  "px_w": 1020,
+  "px_h": 1662,
+  "aspect": 0.614,
+  "white_share": 0.425,
+  "dark_share": 0.427,
+  "saturation": 0.122,
+  "edge_density": 0.056,
+  "text_area": 0.219,
+  "h_seams": 27,
+  "v_seams": 5,
+  "dominant": "#8D8781"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 90,
+  "ocr_zh": 0,
+  "ocr_latin": 86,
+  "zh_share": 0.0,
+  "headline_h": 0.0244,
+  "median_h": 0.0232,
+  "type_ratio": 1.05,
+  "text_coverage": 0.032,
+  "ocr_text": "setare before betore after imooth treatment 01B E］ B after acne troatment after anti•wrinkle treatment by",
+  "blocks": [
+   {
+    "t": "after",
+    "h": 0.024421436309814526,
+    "x": 0.6546021787848688,
+    "y": 0.09970788669434405,
+    "w": 0.14469635059468522
+   },
+   {
+    "t": "01B E］ B",
+    "h": 0.024413726806640557,
+    "x": 0.23567168663374827,
+    "y": 0.24105380089124984,
+    "w": 0.18090318313250714
+   },
+   {
+    "t": "setare",
+    "h": 0.024168715476989733,
+    "x": 0.6332423536397356,
+    "y": 0.8738168055623725,
+    "w": 0.19923633239944905
+   },
+   {
+    "t": "before",
+    "h": 0.023500000000000076,
+    "x": 0.39716311832380496,
+    "y": 0.7744999996349872,
+    "w": 0.19148936566778424
+   },
+   {
+    "t": "after",
+    "h": 0.023457820892333947,
+    "x": 0.43940053215575425,
+    "y": 0.20556760134279672,
+    "w": 0.14720366288474018
+   },
+   {
+    "t": "after",
+    "h": 0.022956274032592705,
+    "x": 0.21254337044054122,
+    "y": 0.31337651430620694,
+    "w": 0.14701727702485623
+   },
+   {
+    "t": "betore",
+    "h": 0.02293612480163576,
+    "x": 0.17948956239724412,
+    "y": 0.6718624389445013,
+    "w": 0.19426473810152434
+   },
+   {
+    "t": "anti•wrinkle treatment by",
+    "h": 0.007500000000000062,
+    "x": 0.6028368772458951,
+    "y": 0.07249999998136125,
+    "w": 0.1914893656677843
+   },
+   {
+    "t": "acne troatment",
+    "h": 0.007267441749572834,
+    "x": 0.3877068541920226,
+    "y": 0.17732558145606125,
+    "w": 0.16548463653663853
+   },
+   {
+    "t": "imooth treatment",
+    "h": 0.007267441749572723,
+    "x": 0.16548463549490638,
+    "y": 0.2848837209911844,
+    "w": 0.15839243090502214
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses different textured papers to represent skin conditions before and after treatment, effectively communicating product benefits."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses sandpaper textures to represent skin conditions before and after treatment, demonstrating product efficacy."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Simple, clear message using 'before' and 'after' to show product effectiveness. Good use of texture and color."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever text-as-material pun contrasts skin textures before/after treatment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist contrast powerfully implies transformation without showing skin."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever typographic contrast shows transformation without images."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively showcases transformation through visual contrast."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Before and After Treatment",
+   "why_it_won": "Effective visual representation of transformation"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effectively contrasts before and after treatments."
+  }
+ }
+}

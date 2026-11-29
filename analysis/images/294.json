@@ -1,0 +1,211 @@
+{
+ "id": "294",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Pearl & Dean ",
+ "title": "Double Happiness/Postah/Great And Small",
+ "md5": "cd0f225b1c7f5c363bb66676d7ec1028",
+ "px": 720,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/114.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:10:05",
+ "A": {
+  "px_w": 720,
+  "px_h": 559,
+  "aspect": 1.288,
+  "white_share": 0.138,
+  "dark_share": 0.001,
+  "saturation": 0.571,
+  "edge_density": 0.043,
+  "text_area": 0.112,
+  "h_seams": 8,
+  "v_seams": 8,
+  "dominant": "#EE866A"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 158,
+  "ocr_zh": 4,
+  "ocr_latin": 140,
+  "zh_share": 0.028,
+  "headline_h": 0.1408,
+  "median_h": 0.0291,
+  "type_ratio": 4.84,
+  "text_coverage": 0.189,
+  "ocr_text": "THESECRET TO DOUBLE HAPPINESS ADVERTISE ON MTR POSTERS 認真 FLEXIBLE PACKAGES •ENORMOUS IMPACT OVER 2,200,000 STRIKES A DAY！ 犀利 2H CALEEHE FRIENDLYEPEOPEE AT PEARL & PEAN 1 MADEIN HONG KONG",
+  "blocks": [
+   {
+    "t": "DOUBLE HAPPINESS",
+    "h": 0.14079903081520317,
+    "x": 0.1582753015875465,
+    "y": 0.6833471279491337,
+    "w": 0.6648373413085937
+   },
+   {
+    "t": "OVER 2,200,000 STRIKES A DAY！",
+    "h": 0.080954767994045,
+    "x": 0.19318258347177925,
+    "y": 0.1907359335394685,
+    "w": 0.6008068237304687
+   },
+   {
+    "t": "認真",
+    "h": 0.03221649484536082,
+    "x": 0.13081395389167727,
+    "y": 0.19652061840676072,
+    "w": 0.04651162719726562
+   },
+   {
+    "t": "犀利",
+    "h": 0.03183520454721356,
+    "x": 0.8066860471484438,
+    "y": 0.20037453273471617,
+    "w": 0.05377906799316401
+   },
+   {
+    "t": "POSTERS",
+    "h": 0.030595668812388066,
+    "x": 0.728140441516899,
+    "y": 0.49406546157482345,
+    "w": 0.09895167541503902
+   },
+   {
+    "t": "ON",
+    "h": 0.029086503785910045,
+    "x": 0.1783668713525894,
+    "y": 0.4929437416342861,
+    "w": 0.042885070800781244
+   },
+   {
+    "t": "ADVERTISE",
+    "h": 0.029049947089755723,
+    "x": 0.14092051183927415,
+    "y": 0.5257371987576609,
+    "w": 0.11786827850341794
+   },
+   {
+    "t": "MTR",
+    "h": 0.028089887088107002,
+    "x": 0.7529069766340974,
+    "y": 0.528089887999238,
+    "w": 0.05087209320068353
+   },
+   {
+    "t": "2H CALEEHE FRIENDLYEPEOPEE AT PEARL & PEAN",
+    "h": 0.026774089360974473,
+    "x": 0.12349089384928606,
+    "y": 0.11422329828989064,
+    "w": 0.4318094177246094
+   },
+   {
+    "t": "FLEXIBLE PACKAGES •ENORMOUS IMPACT",
+    "h": 0.02621722712959207,
+    "x": 0.2020349014637082,
+    "y": 0.30898876497452976,
+    "w": 0.5755813598632812
+   },
+   {
+    "t": "1 MADEIN HONG KONG",
+    "h": 0.02448453608247414,
+    "x": 0.6424418627072614,
+    "y": 0.11791237085329387,
+    "w": 0.2398255767822265
+   },
+   {
+    "t": "THESECRET TO",
+    "h": 0.0187603769843111,
+    "x": 0.4374999988607402,
+    "y": 0.8389175258759561,
+    "w": 0.11046511840820317
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a cultural symbol for 'double happiness' to promote advertising, implying success."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE SECRET TO DOUBLE HAPPINESS",
+   "why_it_won": "Cleverly uses a cultural symbol to represent a business benefit, making it highly memorable and relevant."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses the auspicious Chinese character for \"double happiness\" to promote advertising, cleverly linking good fortune with MTR posters."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of double happiness character for MTR ad impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "DOUBLE HAPPINESS",
+   "why_it_won": "Clever visual pun on 'double happiness' with Chinese character, bold color, high impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of Chinese double happiness character in Western ad context"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of cultural references to convey advertising impact."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE SECRET TO DOUBLE HAPPINESS",
+   "why_it_won": "Clever use of visual pun and cultural reference."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of double meaning in advertising."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "396",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "NMD & D Advertising Ltd ",
+ "advertiser": "Swatches Watches ",
+ "title": "April Fool",
+ "md5": "e0b49c7a1465f2280a32faeb6f169726",
+ "px": 1505,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/035.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:15:37",
+ "A": {
+  "px_w": 1505,
+  "px_h": 2249,
+  "aspect": 0.669,
+  "white_share": 0.568,
+  "dark_share": 0.153,
+  "saturation": 0.056,
+  "edge_density": 0.104,
+  "text_area": 0.35,
+  "h_seams": 8,
+  "v_seams": 4,
+  "dominant": "#B2B1AF"
+ },
+ "B": {
+  "ocr_blocks": 36,
+  "ocr_chars": 864,
+  "ocr_zh": 0,
+  "ocr_latin": 831,
+  "zh_share": 0.0,
+  "headline_h": 0.0765,
+  "median_h": 0.0131,
+  "type_ratio": 5.84,
+  "text_coverage": 0.347,
+  "ocr_text": "Hong Kong Isiand Time From noon today, Island Time （IT） comes into effect. IT is being introduced - for a trial period- as a result of Hong Kong's shift towards a service-based economy. Kowloon residents are seeing the Island's prosperity develop at a faster pace, IT addresses this growing imbalance. How IT works: From this afternoon, those who enter the Cross Harbour Tunnel on Kowloon shortly before 1:00pm will emerge in Causeway Bay to the sound of the Noon Day Gun. Star Ferries leaving Tsim Sha Tsui will arrive in Central 50 minutes earlier. Shops on the Golden Mile will be open for business a full hour before stores in Central. Remember, more fime means more money. With fimes changing in Hong Kong, it's another good reason to buy another Swatch. Set your right wrist to IT and the left to Kowloon Standard Time and you'll always have more time on your hands. On the Island, in Kowloon, and around the world. Swatchf SWISS MADE Kowloon remains on Standard Time HONG KONG TO TURN CLOCKS BACK ONE HOUR KOWLOON TO REMAIN ON STANDARD TIME",
+  "blocks": [
+   {
+    "t": "TO TURN",
+    "h": 0.076484853108724,
+    "x": 0.2227185097028823,
+    "y": 0.2662633893210392,
+    "w": 0.5719165574031997
+   },
+   {
+    "t": "HONG KONG",
+    "h": 0.07267441813151043,
+    "x": 0.09544470400326517,
+    "y": 0.35755813992944185,
+    "w": 0.8351409628413429
+   },
+   {
+    "t": "ONE HOUR",
+    "h": 0.07122092692057291,
+    "x": 0.16919741687715942,
+    "y": 0.09011628091318347,
+    "w": 0.6963123255675215
+   },
+   {
+    "t": "CLOCKS BACK",
+    "h": 0.06976744249131939,
+    "x": 0.07809109150013473,
+    "y": 0.18023255783328773,
+    "w": 0.8720173829421896
+   },
+   {
+    "t": "Swatchf",
+    "h": 0.035111111111111204,
+    "x": 0.38177874784714433,
+    "y": 0.5346666664115491,
+    "w": 0.262472874614822
+   },
+   {
+    "t": "KOWLOON TO REMAIN ON STANDARD TIME",
+    "h": 0.020444444444444487,
+    "x": 0.08676789146231746,
+    "y": 0.03777777819438477,
+    "w": 0.8546637830189658
+   },
+   {
+    "t": "Remember, more fime means more money.",
+    "h": 0.015155454847547656,
+    "x": 0.34908884596289624,
+    "y": 0.6658140989624699,
+    "w": 0.3452264752837608
+   },
+   {
+    "t": "SWISS MADE",
+    "h": 0.014678293863932268,
+    "x": 0.3817787466038164,
+    "y": 0.5159883724915655,
+    "w": 0.25813447463401606
+   },
+   {
+    "t": "With fimes changing in Hong Kong, it's",
+    "h": 0.014666666666666606,
+    "x": 0.34707158732434634,
+    "y": 0.6511111111009593,
+    "w": 0.3492407729109603
+   },
+   {
+    "t": "in Causeway Bay to the sound of the Noon",
+    "h": 0.014328350490993902,
+    "x": 0.3296152156722717,
+    "y": 0.7579543563334133,
+    "w": 0.3667862323492489
+   },
+   {
+    "t": "From noon today, Island Time （IT） comes into",
+    "h": 0.01385060840182839,
+    "x": 0.3318018781125301,
+    "y": 0.9252452489943772,
+    "w": 0.3646005577300175
+   },
+   {
+    "t": "Hong Kong",
+    "h": 0.013654091729058071,
+    "x": 0.1620064448786148,
+    "y": 0.8442628890767726,
+    "w": 0.08163784477973524
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a fictional time zone change to promote buying two watches, playing on local rivalry."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "HONG KONG TO TURN CLOCKS BACK ONE HOUR",
+   "why_it_won": "Cleverly uses a fictional time change to promote buying two watches, highlighting the product's utility."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a visual pun with two watches to illustrate the concept of different time zones within Hong Kong, promoting Swatch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever time zone joke sells watches with local cultural insight."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "HONG KONG TO TURN CLOCKS BACK ONE HOUR",
+   "why_it_won": "Clever visual pun on time zones sells watches with local satire."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on time zones sells Swatch with wit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly highlights time differences in a humorous way."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "HONG KONG TO TURN CLOCKS BACK ONE HOUR",
+   "why_it_won": "Clever visual pun on time and location."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of time change in Hong Kong."
+  }
+ }
+}

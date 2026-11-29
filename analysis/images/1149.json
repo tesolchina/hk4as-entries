@@ -1,0 +1,134 @@
+{
+ "id": "1149",
+ "year": 2001,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Euro RSCG Partnership",
+ "advertiser": "Vita Green ",
+ "title": "MTR",
+ "md5": "58ad30cbee40633d66c56b57c50c558f",
+ "px": 1036,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/081.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:12:49",
+ "A": {
+  "px_w": 1036,
+  "px_h": 1176,
+  "aspect": 0.881,
+  "white_share": 0.148,
+  "dark_share": 0.0,
+  "saturation": 0.108,
+  "edge_density": 0.056,
+  "text_area": 0.216,
+  "h_seams": 18,
+  "v_seams": 0,
+  "dominant": "#7B7D76"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 39,
+  "ocr_zh": 0,
+  "ocr_latin": 33,
+  "zh_share": 0.0,
+  "headline_h": 0.0131,
+  "median_h": 0.0131,
+  "type_ratio": 1.0,
+  "text_coverage": 0.006,
+  "ocr_text": "UNN OF CANCEA BESEARCH CENTER AVS FUSSA123199",
+  "blocks": [
+   {
+    "t": "UNN OF CANCEA BESEARCH CENTER AVS FUSSA123199",
+    "h": 0.013116279125213515,
+    "x": 0.5379537996997487,
+    "y": 0.03488372103262105,
+    "w": 0.4372937205701086
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a relatable scenario to highlight the product's benefit of maintaining youth and vitality."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "保持青春改首抵抗力",
+   "why_it_won": "Effectively uses a narrative sequence to highlight the product's benefit of maintaining youth and vitality."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a narrative sequence to show a transformation, implying the product's effectiveness in restoring youth and vitality."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on youth vs aging, ironic product placement in transit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "保持青春 改善抵抗力",
+   "why_it_won": "Visual pun on youth vs aging in transit, ironic product placement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotionally resonant narrative with symbolic product integration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of subway setting to convey a health message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Cancer Awareness in Everyday Life",
+   "why_it_won": "Effective use of irony to convey a serious message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Highlights societal norms in a humorous way."
+  }
+ }
+}

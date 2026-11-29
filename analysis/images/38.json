@@ -1,0 +1,155 @@
+{
+ "id": "38",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Backer Spielvogel Bates Ltd",
+ "advertiser": "Mandarin Oriental",
+ "title": "Sooner Or Later",
+ "md5": "a6eaf964affb091e870eef3bb9c866a2",
+ "px": 2192,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/036.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:53:32",
+ "A": {
+  "px_w": 2192,
+  "px_h": 2581,
+  "aspect": 0.849,
+  "white_share": 0.982,
+  "dark_share": 0.001,
+  "saturation": 0.0,
+  "edge_density": 0.016,
+  "text_area": 0.043,
+  "h_seams": 38,
+  "v_seams": 30,
+  "dominant": "#FDFDFD"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 48,
+  "ocr_zh": 0,
+  "ocr_latin": 48,
+  "zh_share": 0.0,
+  "headline_h": 0.0102,
+  "median_h": 0.0044,
+  "type_ratio": 2.32,
+  "text_coverage": 0.001,
+  "ocr_text": "HANNARIN ORIEKTAL MANDARIN ORIENTAI B VANDARIS OKLESTA",
+  "blocks": [
+   {
+    "t": "B",
+    "h": 0.010174418123630846,
+    "x": 1.7418241139781485e-10,
+    "y": 0.055232558507225304,
+    "w": 0.011986300893073534
+   },
+   {
+    "t": "MANDARIN ORIENTAI",
+    "h": 0.0044111289505253115,
+    "x": 0.08732876668350378,
+    "y": 0.9403563130002623,
+    "w": 0.04452054866038971
+   },
+   {
+    "t": "VANDARIS OKLESTA",
+    "h": 0.004360464910127537,
+    "x": 0.7294520570333743,
+    "y": 0.13081395370045956,
+    "w": 0.04452054517982651
+   },
+   {
+    "t": "HANNARIN ORIEKTAL",
+    "h": 0.003098373261650411,
+    "x": 0.8801369858693286,
+    "y": 0.9446165763467116,
+    "w": 0.04452054866038979
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Minimalist design with extensive copy creates an exclusive, high-end feel, appealing to a discerning audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist design with extensive copy effectively conveys exclusivity and luxury through detailed text."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses pure text to convey information, with no imagery. The text is clear and easy to read, making it highly effective."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist text-only design conveys luxury through restraint and repetition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist elegance; lets copy and logo speak with quiet authority."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist text-only ads convey luxury through restraint and wit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative approach to visual storytelling."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist design emphasizes the concept effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Thought-provoking insights on the human experience."
+  }
+ }
+}

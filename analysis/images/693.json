@@ -1,0 +1,134 @@
+{
+ "id": "693",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Channel {V}, Star TV",
+ "advertiser": "Channel {V}, Star TV",
+ "title": "Sony Yalla Show Promo",
+ "md5": "2be686ff07e4dd88f2b5b6e93257c15c",
+ "px": 1385,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/129.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:38:13",
+ "A": {
+  "px_w": 1385,
+  "px_h": 1248,
+  "aspect": 1.11,
+  "white_share": 0.478,
+  "dark_share": 0.002,
+  "saturation": 0.189,
+  "edge_density": 0.011,
+  "text_area": 0.016,
+  "h_seams": 36,
+  "v_seams": 34,
+  "dominant": "#E8D1BD"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 9,
+  "ocr_zh": 0,
+  "ocr_latin": 8,
+  "zh_share": 0.0,
+  "headline_h": 0.0371,
+  "median_h": 0.0371,
+  "type_ratio": 1.0,
+  "text_coverage": 0.008,
+  "ocr_text": "A］ TeDUETO",
+  "blocks": [
+   {
+    "t": "A］ TeDUETO",
+    "h": 0.03709681740611559,
+    "x": 0.39244185578745916,
+    "y": 0.12096772034403891,
+    "w": 0.2078488464355469
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic portrayal of a local holding the channel's logo, connecting the brand to diverse audiences."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "channel [v]",
+   "why_it_won": "The image subtly integrates the brand logo into a documentary-style photograph, creating a memorable and authentic feel."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The image is a photograph of a man holding a 'V' shape, which complements the 'channel [v]' text. The warm tone and direct gaze create an engaging feel."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merges letter V with channel branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "channel [v]",
+   "why_it_won": "Visual pun merges letter V with channel branding, culturally resonant and minimalist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merging man, letter V, and channel branding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Channel Your Vision",
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of communication through visual elements."
+  }
+ }
+}

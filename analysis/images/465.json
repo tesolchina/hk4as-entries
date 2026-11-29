@@ -1,0 +1,155 @@
+{
+ "id": "465",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Oxfam HK",
+ "title": "Love",
+ "md5": "2abaafdcad46c285ce62ebb542331b43",
+ "px": 1662,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/009a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:19:53",
+ "A": {
+  "px_w": 1662,
+  "px_h": 588,
+  "aspect": 2.827,
+  "white_share": 0.408,
+  "dark_share": 0.521,
+  "saturation": 0.104,
+  "edge_density": 0.117,
+  "text_area": 0.524,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#757675"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 110,
+  "ocr_zh": 89,
+  "ocr_latin": 7,
+  "zh_share": 0.927,
+  "headline_h": 0.0451,
+  "median_h": 0.0339,
+  "type_ratio": 1.33,
+  "text_coverage": 0.031,
+  "ocr_text": "剪下表格•即可令世界各地無數流離失所的人•得以安居•去年，數以百萬無依貧窮一群•飽受戰火天災蹂蹤-亟待支援 S300可助盧旺逢婦女自力辦作 950可助束埔寨難民建一所房屋，請即捐助樂施會•並肩助他們重建新生 您选會 oxfasn",
+  "blocks": [
+   {
+    "t": "oxfasn",
+    "h": 0.045081965667379764,
+    "x": 0.8779069760193684,
+    "y": 0.1024590174883242,
+    "w": 0.04360465240478506
+   },
+   {
+    "t": "剪下表格•即可令世界各地無數流離失所的人•得以安居•去年，數以百萬無依貧窮一群•飽受戰火天災蹂蹤-亟待支援 S300可助盧旺逢婦女自力辦作",
+    "h": 0.0381947722138658,
+    "x": 0.030489585068680526,
+    "y": 0.07989017373292773,
+    "w": 0.5523909301757813
+   },
+   {
+    "t": "您选會",
+    "h": 0.029661016949152463,
+    "x": 0.8808139531491902,
+    "y": 0.1511299433040184,
+    "w": 0.033430233001709
+   },
+   {
+    "t": "950可助束埔寨難民建一所房屋，請即捐助樂施會•並肩助他們重建新生",
+    "h": 0.02868852507596642,
+    "x": 0.6061046530575765,
+    "y": 0.08606557353762145,
+    "w": 0.25581394958496095
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typography and a clear call to action make this ad highly effective in soliciting donations."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "愛莫能助",
+   "why_it_won": "Cleverly integrates a donation form into the Chinese character for 'love', transforming 'helpless' into 'able to help'."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The stark contrast and large text create an urgent call to action, making the message immediately clear and impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Giant type forms donation form; visual pun drives action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "愛莫能助",
+   "why_it_won": "Visual pun turns idiom into actionable donation form, powerful and immediate."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: '愛莫能助' becomes donation form, urging action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Strong visual impact with clear messaging."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "愛能助",
+   "why_it_won": "Strong visual impact with clear message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Strong visual impact with clear message."
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "407",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Siber Hegner",
+ "title": "Miss Mo Shun Kwan",
+ "md5": "5394e93ec9f7af01931cce62ec59213f",
+ "px": 1092,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/047.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:16:28",
+ "A": {
+  "px_w": 1092,
+  "px_h": 2153,
+  "aspect": 0.507,
+  "white_share": 0.912,
+  "dark_share": 0.001,
+  "saturation": 0.019,
+  "edge_density": 0.025,
+  "text_area": 0.077,
+  "h_seams": 35,
+  "v_seams": 24,
+  "dominant": "#F0F0F1"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 8,
+  "ocr_zh": 0,
+  "ocr_latin": 8,
+  "zh_share": 0.0,
+  "headline_h": 0.012,
+  "median_h": 0.012,
+  "type_ratio": 1.0,
+  "text_coverage": 0.001,
+  "ocr_text": "CORIMIST",
+  "blocks": [
+   {
+    "t": "CORIMIST",
+    "h": 0.012006962421102108,
+    "x": 0.7503789095593814,
+    "y": 0.21044285357154613,
+    "w": 0.11550651801811473
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant typography and minimalist design effectively convey the product's benefit of smooth, balanced hair."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "毛順均",
+   "why_it_won": "Elegant typography and minimalist design effectively convey the product's benefit of smooth, balanced hair."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The large, stylized characters create a strong visual anchor, while the product image and smaller text provide context and detail."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typography mirrors product benefit; clean, impactful, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "毛順均",
+   "why_it_won": "Bold typography conveys product benefit instantly; minimalism elevates premium feel."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typography commands attention, clean layout enhances product clarity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective visual communication of hair care benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Moisturising treatment for dry, damaged hair",
+   "why_it_won": "Effective visual communication of product benefits"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective branding through minimalistic design."
+  }
+ }
+}

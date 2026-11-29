@@ -1,0 +1,211 @@
+{
+ "id": "1984",
+ "year": 2009,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Greenpeace",
+ "title": "Suicide on air",
+ "md5": "44e09e11e6cc7d18fe8a25c7e8ceb0df",
+ "px": 1428,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/116.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:00:40",
+ "A": {
+  "px_w": 1428,
+  "px_h": 1788,
+  "aspect": 0.799,
+  "white_share": 0.299,
+  "dark_share": 0.515,
+  "saturation": 0.219,
+  "edge_density": 0.042,
+  "text_area": 0.197,
+  "h_seams": 32,
+  "v_seams": 5,
+  "dominant": "#6B6A60"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 288,
+  "ocr_zh": 37,
+  "ocr_latin": 215,
+  "zh_share": 0.147,
+  "headline_h": 0.0243,
+  "median_h": 0.0176,
+  "type_ratio": 1.38,
+  "text_coverage": 0.054,
+  "ocr_text": "私家車每日排放3,000顺二氧化碳， 繼續開車，結果誰來承受？ Keep driving, who will suffer？ Cars pump 3,000 tons of carbon dioxide into our air every day. Keep driving, who will suffer？ 支持9.22無車日，阻止氣候變化 GREENPEACE 綠色和平 http://www.greenpeace.org.cn Support Car Free Day on 22 Sept Combat the climate crisis. Support Car Free Day on 22 Sept. Combat the climate crisIs.",
+  "blocks": [
+   {
+    "t": "GREENPEACE",
+    "h": 0.024276686668395997,
+    "x": 0.6742898623983596,
+    "y": 0.21533258757069684,
+    "w": 0.15687481781120438
+   },
+   {
+    "t": "繼續開車，結果誰來承受？",
+    "h": 0.0233733940124512,
+    "x": 0.641634849800865,
+    "y": 0.5216839879824766,
+    "w": 0.21678444261992535
+   },
+   {
+    "t": "私家車每日排放3,000顺二氧化碳，",
+    "h": 0.022034883499145508,
+    "x": 0.6054545507863769,
+    "y": 0.547965116124302,
+    "w": 0.2927272639077656
+   },
+   {
+    "t": "綠色和平",
+    "h": 0.020348836898803735,
+    "x": 0.7145454544658235,
+    "y": 0.19476744204478424,
+    "w": 0.07636363634627508
+   },
+   {
+    "t": "支持9.22無車日，阻止氣候變化",
+    "h": 0.01913953495025633,
+    "x": 0.15454545601775588,
+    "y": 0.19186046479086938,
+    "w": 0.24545454232952324
+   },
+   {
+    "t": "Cars pump 3,000 tons of carbon dioxide",
+    "h": 0.018999999999999906,
+    "x": 0.5636363697237231,
+    "y": 0.38799999987177414,
+    "w": 0.3709090785478919
+   },
+   {
+    "t": "into our air every day. Keep driving, who",
+    "h": 0.017627906799316473,
+    "x": 0.5618181884982446,
+    "y": 0.36900000005028954,
+    "w": 0.3690908954797012
+   },
+   {
+    "t": "Support Car Free Day on 22 Sept. Combat",
+    "h": 0.017593023300170985,
+    "x": 0.08909090769941408,
+    "y": 0.04199999982805702,
+    "w": 0.39272727536618035
+   },
+   {
+    "t": "will suffer？",
+    "h": 0.016902210235595683,
+    "x": 0.5632683452644541,
+    "y": 0.35152379369930375,
+    "w": 0.09886546606414759
+   },
+   {
+    "t": "the climate crisIs.",
+    "h": 0.016618286132812465,
+    "x": 0.0870975492747223,
+    "y": 0.023150757741811967,
+    "w": 0.16403687134552958
+   },
+   {
+    "t": "Support Car Free Day on 22 Sept Combat the climate crisis.",
+    "h": 0.01200000000000001,
+    "x": 0.10545454113387703,
+    "y": 0.08699999999414854,
+    "w": 0.34545455378793805
+   },
+   {
+    "t": "Keep driving, who will suffer？",
+    "h": 0.011674418449401869,
+    "x": 0.6654545407773691,
+    "y": 0.43600000007272044,
+    "w": 0.18000000916673187
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of grainy, low-light photography to evoke a sense of unease and danger, highlighting the environmental impact."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Cars pump 3,000 tons of carbon dioxide into our air every day. Keep driving, who will suffer?",
+   "why_it_won": "The ad effectively uses grainy, night-time photography to evoke a sense of unease and urgency about climate change."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a series of images and text to highlight the environmental impact of cars and promote Car Free Day."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking stats + real footage drive climate action urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Keep driving, who will suffer?",
+   "why_it_won": "Shocking stats + gritty visuals force reflection on car pollution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking stats + stark visuals drive climate action urgency."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Highlights the urgent need for environmental awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Keep driving, who will suffer?",
+   "why_it_won": "Effective visual message on climate crisis awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about climate change and car emissions."
+  }
+ }
+}

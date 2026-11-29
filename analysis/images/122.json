@@ -1,0 +1,126 @@
+{
+ "id": "122",
+ "year": 1992,
+ "group": "Special categories",
+ "medal": "Grand Kam Fan / Kam Fan",
+ "agency": "The Ball Partnership",
+ "advertiser": "Hwa Kay Thai (HK) Ltd",
+ "title": "Fly First Class",
+ "md5": "6f683fecc918c5bf1fc5a88259e536ca",
+ "px": 1855,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/003.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:59:06",
+ "A": {
+  "px_w": 1855,
+  "px_h": 2161,
+  "aspect": 0.858,
+  "white_share": 0.319,
+  "dark_share": 0.11,
+  "saturation": 0.21,
+  "edge_density": 0.031,
+  "text_area": 0.106,
+  "h_seams": 15,
+  "v_seams": 20,
+  "dominant": "#AAA8AE"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic photography captures the athleticism and grace of diving, evoking a sense of freedom and achievement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Captures the drama and athleticism of diving through dynamic compositions and varied perspectives."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The board effectively captures the athleticism and grace of diving through a series of dynamic shots, creating a sense of aspiration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Dynamic diving sequence captures peak athleticism and grace."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Dynamic diving sequence captures peak athleticism and skyward grace."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Dynamic diving sequence captures grace, athleticism, and sky-bound freedom."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the thrill and beauty of diving."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Perestroika",
+   "why_it_won": "Strong visual identity and branding."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of diving with dynamic angles."
+  }
+ }
+}

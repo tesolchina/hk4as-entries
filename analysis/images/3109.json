@@ -1,0 +1,169 @@
+{
+ "id": "3109",
+ "year": 2011,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Publicis Worldwide (Hong Kong) Limited",
+ "advertiser": "Sanofi Aventis",
+ "title": "3rd Hand",
+ "md5": "606340e0a11a5ff7cf8149b6923ad461",
+ "px": 2997,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2011/A-13-0671_1__Anthisan-game%20center-hi.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:14:20",
+ "A": {
+  "px_w": 2997,
+  "px_h": 2000,
+  "aspect": 1.498,
+  "white_share": 0.079,
+  "dark_share": 0.549,
+  "saturation": 0.533,
+  "edge_density": 0.064,
+  "text_area": 0.238,
+  "h_seams": 6,
+  "v_seams": 0,
+  "dominant": "#49442D"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 73,
+  "ocr_zh": 3,
+  "ocr_latin": 64,
+  "zh_share": 0.045,
+  "headline_h": 0.0342,
+  "median_h": 0.0111,
+  "type_ratio": 3.09,
+  "text_coverage": 0.006,
+  "ocr_text": "Gaihie 32\" L0Rrate Camestair Srd STACE 薬門消 Anthisan and stings. wwwsanofi_aventishk",
+  "blocks": [
+   {
+    "t": "Gaihie 32\" L0Rrate Camestair",
+    "h": 0.034151908874511694,
+    "x": 0.14715587879946093,
+    "y": 0.7924394435767192,
+    "w": 0.06933531656195277
+   },
+   {
+    "t": "Anthisan",
+    "h": 0.027525777816772456,
+    "x": 0.9009478164481644,
+    "y": 0.021814165983362277,
+    "w": 0.08325960796781195
+   },
+   {
+    "t": "Srd STACE",
+    "h": 0.011127450942993167,
+    "x": 0.08575581432871679,
+    "y": 0.5574999998224869,
+    "w": 0.027616278182036727
+   },
+   {
+    "t": "薬門消",
+    "h": 0.01100000000000001,
+    "x": 0.9607558137987873,
+    "y": 0.04349999987682096,
+    "w": 0.02180232581812347
+   },
+   {
+    "t": "and stings.",
+    "h": 0.010893245697021436,
+    "x": 0.9622093017753106,
+    "y": 0.015250545043646091,
+    "w": 0.023255814545308784
+   },
+   {
+    "t": "wwwsanofi_aventishk",
+    "h": 0.008714596748352066,
+    "x": 0.017441861357523236,
+    "y": 0.010893246299026549,
+    "w": 0.07558139345501168
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually depicts the intense itch of insect bites, making the product's relief highly relatable and urgent."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly visualizes the irritation of insect bites as a physical manifestation during an engaging activity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The image effectively uses exaggeration to depict the pain, making the product's solution clear and urgent."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Player’s back pain mirrors game’s explosion—clever visual pun for pain relief."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun: gamer’s back pain mirrors game explosion. Clever, relatable, brand-relevant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Player’s back pain mirrors game’s fighting action—clever visual pun for pain relief ad."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the intensity of gaming culture with a humorous twist."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Gaming can be a pain",
+   "why_it_won": "Clever visual representation of gaming struggles."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the intensity of gaming culture."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "640",
+ "year": 1996,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Neil Pryde",
+ "title": "Nipple",
+ "md5": "514fbce9ecacd503eab7d743ac04f8a3",
+ "px": 1128,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/070.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:34:52",
+ "A": {
+  "px_w": 1128,
+  "px_h": 1541,
+  "aspect": 0.732,
+  "white_share": 0.127,
+  "dark_share": 0.081,
+  "saturation": 0.205,
+  "edge_density": 0.418,
+  "text_area": 0.917,
+  "h_seams": 1,
+  "v_seams": 2,
+  "dominant": "#727571"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 69,
+  "ocr_zh": 0,
+  "ocr_latin": 68,
+  "zh_share": 0.0,
+  "headline_h": 0.0267,
+  "median_h": 0.0207,
+  "type_ratio": 1.29,
+  "text_coverage": 0.026,
+  "ocr_text": "The height of exhilaration or the beginning of hypothermia？ NNEILPRYDEAETSUITS",
+  "blocks": [
+   {
+    "t": "The height of exhilaration or the beginning of hypothermia？",
+    "h": 0.02670291709899908,
+    "x": 0.05349493028103822,
+    "y": 0.06801281978030349,
+    "w": 0.8890486753703466
+   },
+   {
+    "t": "NNEILPRYDEAETSUITS",
+    "h": 0.01470930194854736,
+    "x": 0.7837301601051612,
+    "y": 0.037790697889131475,
+    "w": 0.15873015773752353
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a close-up of goosebumps to create an intriguing visual pun, highlighting the product's benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The height of exhilaration or the beginning of hypothermia?",
+   "why_it_won": "Cleverly uses a close-up of skin to evoke both pleasure and danger, highlighting the product's benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The image is a close-up of goosebumps, creating an immediate, visceral connection to the text's question about exhilaration vs. hypothermia."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking visual pun links pleasure and danger with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "The height of exhilaration or the beginning of hypothermia?",
+   "why_it_won": "Visual pun + irony: nipple as mountain peak, humorously warns of cold exposure."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun links pleasure and danger with dark humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to provoke thought."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "The height of exhilaration or the beginning of hypothermia?",
+   "why_it_won": "Clever use of imagery and text to provoke thought."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provokes thought through visual pun and irony."
+  }
+ }
+}

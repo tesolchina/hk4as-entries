@@ -1,0 +1,169 @@
+{
+ "id": "842",
+ "year": 1998,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Light Rail Transit ",
+ "title": "Family",
+ "md5": "ee7450e19b893010b27ff33d5f71fa7f",
+ "px": 1840,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/041.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:45:56",
+ "A": {
+  "px_w": 1840,
+  "px_h": 885,
+  "aspect": 2.079,
+  "white_share": 0.151,
+  "dark_share": 0.295,
+  "saturation": 0.351,
+  "edge_density": 0.202,
+  "text_area": 0.635,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#8E7C67"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 42,
+  "ocr_zh": 30,
+  "ocr_latin": 9,
+  "zh_share": 0.769,
+  "headline_h": 0.0641,
+  "median_h": 0.0311,
+  "type_ratio": 2.06,
+  "text_coverage": 0.039,
+  "ocr_text": "丸月份第28次宗親聯歡 輕鐵 Light Rail 村務告示 密密相見散。 輕便嫩 路 態鬆方僅之滴",
+  "blocks": [
+   {
+    "t": "丸月份第28次宗親聯歡",
+    "h": 0.06412740457578403,
+    "x": 0.3210861700229571,
+    "y": 0.8562545171378096,
+    "w": 0.36509576416015627
+   },
+   {
+    "t": "輕鐵 Light Rail",
+    "h": 0.048338368627980355,
+    "x": 0.8270348822149399,
+    "y": 0.8821752265976857,
+    "w": 0.12645349121093752
+   },
+   {
+    "t": "村務告示",
+    "h": 0.03484561388804852,
+    "x": 0.7862465556685636,
+    "y": 0.8209457735493353,
+    "w": 0.06704177093505859
+   },
+   {
+    "t": "密密相見散。",
+    "h": 0.027367300402349803,
+    "x": 0.3487070704104092,
+    "y": 0.008614643047325954,
+    "w": 0.1121520080566406
+   },
+   {
+    "t": "態鬆方僅之滴",
+    "h": 0.021276795194947073,
+    "x": 0.5494186062981183,
+    "y": 0.015105741018926255,
+    "w": 0.09738372039794918
+   },
+   {
+    "t": "輕便嫩 路",
+    "h": 0.021179440115692616,
+    "x": 0.4607558154071187,
+    "y": 0.012084592656640303,
+    "w": 0.0726744155883789
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Effectively uses a family gathering to convey the convenience and community aspect of Light Rail."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "九月份第28次宗親聯歡",
+   "why_it_won": "Effectively uses a family gathering to convey the convenience and community aspect of Light Rail."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The image evokes a sense of community and tradition, subtly linking it to the convenience of Light Rail for family gatherings."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Authentic community moment, warm human connection, subtle brand integration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "九月份第28次宗親聯歡",
+   "why_it_won": "Authentic family gathering evokes community warmth, subtly tied to transit convenience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Captures community warmth and tradition with authentic, joyful gathering."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Celebrates community and heritage through a heartfelt gathering."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Celebrating 28 Years of Togetherness",
+   "why_it_won": "Captures community spirit and nostalgia effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of togetherness and celebration."
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "286",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "AD Hoc",
+ "advertiser": "Jimmy Wong",
+ "title": "Shoebox",
+ "md5": "7800f3c6c2f6671482b781cbb1ace79d",
+ "px": 871,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/089.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:09:22",
+ "A": {
+  "px_w": 871,
+  "px_h": 573,
+  "aspect": 1.52,
+  "white_share": 0.823,
+  "dark_share": 0.004,
+  "saturation": 0.015,
+  "edge_density": 0.074,
+  "text_area": 0.277,
+  "h_seams": 9,
+  "v_seams": 5,
+  "dominant": "#DEDFDE"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 90,
+  "ocr_zh": 0,
+  "ocr_latin": 81,
+  "zh_share": 0.0,
+  "headline_h": 0.0653,
+  "median_h": 0.0573,
+  "type_ratio": 1.14,
+  "text_coverage": 0.063,
+  "ocr_text": "Hong Kong SHots Discovery Bay Wake up in a slightly more accommodating apartment. Call Jimmy Wong 987 4646.",
+  "blocks": [
+   {
+    "t": "Hong Kong",
+    "h": 0.06527951713028657,
+    "x": 0.17486283333606606,
+    "y": 0.16356277319283108,
+    "w": 0.19610766601562496
+   },
+   {
+    "t": "SHots",
+    "h": 0.05775075987841938,
+    "x": 0.6046511619059072,
+    "y": 0.3001519744193718,
+    "w": 0.09447674560546881
+   },
+   {
+    "t": "Discovery Bay",
+    "h": 0.05693674812200944,
+    "x": 0.5534886713088012,
+    "y": 0.16430921953543054,
+    "w": 0.22297416687011717
+   },
+   {
+    "t": "Wake up in a slightly more accommodating apartment. Call Jimmy Wong 987 4646.",
+    "h": 0.04483282674772027,
+    "x": 0.13750000996294517,
+    "y": 0.044072948414916935,
+    "w": 0.7083333129882812
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses visual contrast to highlight the benefit of larger living spaces in Discovery Bay."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Wake up in a slightly more accommodating apartment.",
+   "why_it_won": "Cleverly uses visual metaphor and contrast to highlight the benefit of more spacious living in Discovery Bay."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses visual contrast between small and large boxes to represent apartment sizes, effectively conveying the benefit of more space."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun contrasts cramped HK living with Discovery Bay's space."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on cramped Hong Kong apartments with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun contrasts tiny Hong Kong flat with larger Discovery Bay unit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly contrasts living spaces in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Wake up in a slightly more accommodating apartment.",
+   "why_it_won": "Clever contrast between living spaces."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous contrast between living spaces."
+  }
+ }
+}

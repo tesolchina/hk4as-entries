@@ -1,0 +1,141 @@
+{
+ "id": "289",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Euro RSCG Ball Partnership",
+ "title": "Hong Kong Economic Times 5th Anniversary",
+ "md5": "12e6bff3fa8d6d04c9944a73d2c125da",
+ "px": 624,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/097.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:09:39",
+ "A": {
+  "px_w": 624,
+  "px_h": 430,
+  "aspect": 1.451,
+  "white_share": 0.773,
+  "dark_share": 0.006,
+  "saturation": 0.031,
+  "edge_density": 0.085,
+  "text_area": 0.279,
+  "h_seams": 10,
+  "v_seams": 11,
+  "dominant": "#EAE9E3"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 8,
+  "ocr_zh": 8,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0549,
+  "median_h": 0.0499,
+  "type_ratio": 1.1,
+  "text_coverage": 0.011,
+  "ocr_text": "靈智廣告大酒樓 蟹",
+  "blocks": [
+   {
+    "t": "蟹",
+    "h": 0.0548523181754722,
+    "x": 0.6308139531302063,
+    "y": 0.39662447421545866,
+    "w": 0.03052325630187991
+   },
+   {
+    "t": "靈智廣告大酒樓",
+    "h": 0.04499274310595058,
+    "x": 0.39680232234616697,
+    "y": 0.8751814225040623,
+    "w": 0.2063953552246094
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses traditional calligraphy to evoke a sense of heritage and authenticity, appealing to a sophisticated audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "靈智廣告大酒樓",
+   "why_it_won": "Classic, elegant calligraphy creates a sophisticated and traditional brand image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The image is a document with handwritten text, likely an advertisement or notice, presented in a straightforward manner."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Elegant calligraphy conveys tradition and trust in advertising."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Elegant calligraphy as ad; cultural weight elevates mundane menu"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant calligraphy conveys tradition and trustworthiness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique presentation of traditional elements."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "Unique presentation of traditional elements."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "document|object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique presentation of traditional text."
+  }
+ }
+}

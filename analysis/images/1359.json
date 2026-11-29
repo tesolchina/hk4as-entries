@@ -1,0 +1,126 @@
+{
+ "id": "1359",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Grey Worldwide Guangzhou",
+ "advertiser": "GD Midea Holding Co Ltd ",
+ "title": "Football",
+ "md5": "b00f1d9b08cbfddf9fc66d6048036c59",
+ "px": 2352,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/035.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:26:26",
+ "A": {
+  "px_w": 2352,
+  "px_h": 1446,
+  "aspect": 1.627,
+  "white_share": 0.246,
+  "dark_share": 0.104,
+  "saturation": 0.135,
+  "edge_density": 0.085,
+  "text_area": 0.329,
+  "h_seams": 4,
+  "v_seams": 0,
+  "dominant": "#AAA796"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively contrasts active lifestyle with convenience, implying more time for life with the product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "现有24小时预约功能",
+   "why_it_won": "Effectively links product benefit to a desired lifestyle, using a relatable narrative sequence."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a series of photographs to tell a story, culminating in the product's benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun links soccer to rice cooker timing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "现有24小时预约功能",
+   "why_it_won": "Visual pun links soccer play to rice cooker timer, clever and culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual pun links soccer to rice cooker timing."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures joyful moments of community and play."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Now with 24-hour pre-timer",
+   "why_it_won": "Captures everyday joy and functionality of the product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures joyful moments of play and community."
+  }
+ }
+}

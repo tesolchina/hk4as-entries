@@ -1,0 +1,126 @@
+{
+ "id": "1771",
+ "year": 2008,
+ "group": "Digital / Social / Interactive",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson - Beijing",
+ "advertiser": "Nokia ",
+ "title": "lively five elements (“Gold” “Wood”  “Water”  “Fire”  “Earth”)",
+ "md5": "9acafb23edb30cb6a517c60628166b22",
+ "px": 580,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/356.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:56:34",
+ "A": {
+  "px_w": 580,
+  "px_h": 424,
+  "aspect": 1.368,
+  "white_share": 0.061,
+  "dark_share": 0.0,
+  "saturation": 0.107,
+  "edge_density": 0.041,
+  "text_area": 0.131,
+  "h_seams": 9,
+  "v_seams": 6,
+  "dominant": "#ABA39F"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Demonstrates a product's function through a clear, sequential visual narrative, highlighting growth and interaction."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Effectively demonstrates a product's function through a clear, sequential visual narrative without needing text."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clearly demonstrates the product's function and growth over time, making it highly informative and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual metaphor for growth through modular design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual metaphor for growth through analysis, clean and clever."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, step-by-step visual storytelling of growth process."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative representation of growth and transformation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Transforming Spaces with Nature",
+   "why_it_won": "Innovative representation of urban greening."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Illustrates growth and transformation through simple visuals."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "1172",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi Hong Kong",
+ "advertiser": "AXA",
+ "title": "Marriage Proposal",
+ "md5": "6d41445c65218463f4bd508f2199e541",
+ "px": 876,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/109.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:14:25",
+ "A": {
+  "px_w": 876,
+  "px_h": 1292,
+  "aspect": 0.678,
+  "white_share": 0.358,
+  "dark_share": 0.0,
+  "saturation": 0.077,
+  "edge_density": 0.03,
+  "text_area": 0.111,
+  "h_seams": 37,
+  "v_seams": 17,
+  "dominant": "#DBCFCD"
+ },
+ "B": {
+  "ocr_blocks": 19,
+  "ocr_chars": 620,
+  "ocr_zh": 0,
+  "ocr_latin": 573,
+  "zh_share": 0.0,
+  "headline_h": 0.025,
+  "median_h": 0.0175,
+  "type_ratio": 1.43,
+  "text_coverage": 0.14,
+  "ocr_text": "Marriage Proposal Dearest Ms Michele Reis Ever since youwon the heauty contest, I have oeen attraeted by your elegance. Your captivating eyes and Wholesome image have touched my heart in ways1 never thought possible. Which is why T plucked up all my courage to propose to you. T hope vou'll want to spend the rest of your life with me, too. Will you marry mel My name is Joseph Au-Yeung. T'm 48 years old, 5'3\"， slightly over 180 pounds. l am honest-looking nnd currently seeking a worthwhile career to support uis. 1 have no bad habits and T've always wanted a good companion for Hife. Hope you will seriously consider my proposal. Please reply to me as soon as possible on 9096 5858. Joseph Au-leung February 28,2001 What have you got to lose? Go ahead",
+  "blocks": [
+   {
+    "t": "Marriage Proposal",
+    "h": 0.02499999999999991,
+    "x": 0.3383297691915653,
+    "y": 0.7584999998527733,
+    "w": 0.3426124100136546
+   },
+   {
+    "t": "habits and T've always wanted a good",
+    "h": 0.020586082458496024,
+    "x": 0.22457668217967797,
+    "y": 0.40510602647104,
+    "w": 0.36882174331530004
+   },
+   {
+    "t": "never thought possible. Which is why T plucked up all my",
+    "h": 0.019188666343688987,
+    "x": 0.22475923227025454,
+    "y": 0.5929883506215312,
+    "w": 0.5612206923223174
+   },
+   {
+    "t": "February 28,2001",
+    "h": 0.01856170845031735,
+    "x": 0.6185212956816971,
+    "y": 0.21993464716876,
+    "w": 0.17615412259172203
+   },
+   {
+    "t": "companion for Hife. Hope you will",
+    "h": 0.01849338626861574,
+    "x": 0.22472462968078905,
+    "y": 0.38162775331770304,
+    "w": 0.3685513611740067
+   },
+   {
+    "t": "Ever since youwon the heauty contest, I have oeen",
+    "h": 0.018104051589965864,
+    "x": 0.22684524260405367,
+    "y": 0.6649605183064199,
+    "w": 0.5612742556231564
+   },
+   {
+    "t": "Please reply to me as soon as possible",
+    "h": 0.017818456649780212,
+    "x": 0.22256359726620265,
+    "y": 0.33398847720835423,
+    "w": 0.37068993222396984
+   },
+   {
+    "t": "My name is Joseph Au-Yeung. T'm 48 years old, 5'3\"，",
+    "h": 0.017686046600341787,
+    "x": 0.2248394199928595,
+    "y": 0.4764999999526338,
+    "w": 0.5631691361598912
+   },
+   {
+    "t": "courage to propose to you. T hope vou'll want to spend the",
+    "h": 0.01759102630615239,
+    "x": 0.22687880129278623,
+    "y": 0.570780839732303,
+    "w": 0.5612011124602461
+   },
+   {
+    "t": "slightly over 180 pounds. l am honest-looking nnd currently",
+    "h": 0.01749999999999996,
+    "x": 0.22269806453432067,
+    "y": 0.452000000358893,
+    "w": 0.5631691811710684
+   },
+   {
+    "t": "rest of your life with me, too. Will you marry mel",
+    "h": 0.016377067565917947,
+    "x": 0.22691499136999516,
+    "y": 0.5477867060690119,
+    "w": 0.559018160389588
+   },
+   {
+    "t": "Wholesome image have touched my heart in ways1",
+    "h": 0.016220930576324455,
+    "x": 0.2269807368185442,
+    "y": 0.617499999538718,
+    "w": 0.5610278194281204
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a personal ad to highlight the financial risks of marriage without insurance."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Marriage Proposal",
+   "why_it_won": "The ad cleverly uses a personal ad format to highlight the brand's message about taking chances."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses a personal, slightly awkward marriage proposal to grab attention, making the insurance message memorable and relatable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Subverts romance with absurd sincerity, making insurance relatable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "What have you got to lose? Go ahead",
+   "why_it_won": "Subverts dating ad tropes with raw honesty, making insurance relatable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Irony in personal ad format for insurance, blending humor and relatability."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique approach to a marriage proposal."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Marriage Proposal",
+   "why_it_won": "Unique approach to personal advertising."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique and heartfelt marriage proposal."
+  }
+ }
+}

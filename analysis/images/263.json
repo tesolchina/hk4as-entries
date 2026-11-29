@@ -1,0 +1,126 @@
+{
+ "id": "263",
+ "year": 1993,
+ "group": "Film / TV / Cinema",
+ "medal": "Best",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Man On Toshiba",
+ "title": "Rabbit",
+ "md5": "f88c3ebd07f6715ec1538925d2dce1ee",
+ "px": 839,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/040.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:07:53",
+ "A": {
+  "px_w": 839,
+  "px_h": 625,
+  "aspect": 1.342,
+  "white_share": 0.123,
+  "dark_share": 0.077,
+  "saturation": 0.309,
+  "edge_density": 0.084,
+  "text_area": 0.185,
+  "h_seams": 15,
+  "v_seams": 23,
+  "dominant": "#99A5B5"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Humorous personification of a rabbit wearing sunglasses in front of an AC unit effectively conveys coolness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a cool rabbit to imply the air conditioner's effectiveness in a humorous way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The image is humorous and memorable, using personification to create a playful association with the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Rabbit + AC = cool visual pun, instantly memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Witty visual pun: rabbit ears mimic AC vents, cool vibe sells comfort."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Rabbit with sunglasses under AC unit implies cool comfort humorously."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote air conditioning."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cool Comfort for Hot Days",
+   "why_it_won": "Creative use of humor to convey product benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous and unexpected combination of elements."
+  }
+ }
+}

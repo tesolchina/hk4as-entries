@@ -1,0 +1,134 @@
+{
+ "id": "3938",
+ "year": 2022,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "McDonald's",
+ "title": "#DearMyFriend",
+ "md5": "fa33dc5f191e20f4362d146ce9a976b5",
+ "px": 2990,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2022/B-17-0337_1__b20230111_bff_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:45:22",
+ "A": {
+  "px_w": 2990,
+  "px_h": 1500,
+  "aspect": 1.993,
+  "white_share": 0.0,
+  "dark_share": 0.432,
+  "saturation": 0.458,
+  "edge_density": 0.04,
+  "text_area": 0.097,
+  "h_seams": 1,
+  "v_seams": 9,
+  "dominant": "#4E432C"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 7,
+  "ocr_zh": 0,
+  "ocr_latin": 7,
+  "zh_share": 0.0,
+  "headline_h": 0.0306,
+  "median_h": 0.0306,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "BFF TIME",
+  "blocks": [
+   {
+    "t": "BFF TIME",
+    "h": 0.030605885823567713,
+    "x": 0.6481810938864794,
+    "y": 0.4020883614682762,
+    "w": 0.07718432372230344
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The image evokes a sense of shared, casual moments, making McDonald's relevant to everyday life."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "BFF TIME",
+   "why_it_won": "Subtle product placement in a realistic, relatable urban setting, evoking a sense of shared, casual moments."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The contrast between the urban environment and the McDonald's cups creates a relatable, modern scene."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Reimagines urban loneliness with playful McDonald’s twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "BFF TIME",
+   "why_it_won": "Clever visual pun on friendship and McDonald’s arches in urban Hong Kong."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Juxtaposes mundane housing with branded joy, ironic warmth."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of urban setting to convey friendship."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "BFF TIME",
+   "why_it_won": "Strong visual contrast and relatable theme."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures urban life with a playful twist."
+  }
+ }
+}

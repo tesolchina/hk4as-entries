@@ -1,0 +1,148 @@
+{
+ "id": "676",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Light Rail Transit ",
+ "title": "Anti-Gravity Kung Fu, Shaolin Tripod, Super Bird",
+ "md5": "6cce0b6c6652340841aab2b9889173e1",
+ "px": 522,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/108.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:36:50",
+ "A": {
+  "px_w": 522,
+  "px_h": 2202,
+  "aspect": 0.237,
+  "white_share": 0.218,
+  "dark_share": 0.057,
+  "saturation": 0.184,
+  "edge_density": 0.174,
+  "text_area": 0.531,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#A99E95"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 15,
+  "ocr_zh": 10,
+  "ocr_latin": 5,
+  "zh_share": 0.667,
+  "headline_h": 0.0246,
+  "median_h": 0.0228,
+  "type_ratio": 1.08,
+  "text_coverage": 0.02,
+  "ocr_text": "wKCRC 輕便鐵路 輕鬆方便之道",
+  "blocks": [
+   {
+    "t": "輕鬆方便之道",
+    "h": 0.02456794707586729,
+    "x": 0.2829510450691393,
+    "y": 0.06274070622967143,
+    "w": 0.47576457056505933
+   },
+   {
+    "t": "輕便鐵路",
+    "h": 0.022757288545613763,
+    "x": 0.3499999938412207,
+    "y": 0.0858310630128929,
+    "w": 0.3416666783592254
+   },
+   {
+    "t": "wKCRC",
+    "h": 0.006988618072870101,
+    "x": 0.09579731423673638,
+    "y": 0.15790746787675747,
+    "w": 0.13340537118729048
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a martial arts theme to convey the speed and convenience of the Light Rail."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "輕便鐵路 輕鬆方便之道",
+   "why_it_won": "Cleverly uses traditional martial arts imagery to convey the ease and speed of modern transportation."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a visual pun of a martial artist practicing \"lightness skill\" to promote the convenience of light rail."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merges martial arts with railway branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "輕便鐵路 輕鬆方便之道",
+   "why_it_won": "Clever visual pun merges martial arts with transit, making utility feel heroic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merges martial arts with railway branding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative storytelling through visual elements."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "A Journey Through Tradition and Modernity",
+   "why_it_won": "Innovative blend of cultural elements and storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative storytelling through visual elements."
+  }
+ }
+}

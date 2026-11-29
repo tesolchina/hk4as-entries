@@ -1,0 +1,155 @@
+{
+ "id": "650",
+ "year": 1996,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Light Rail Transit ",
+ "title": "Corn Remover, Foot Massager, Medicated Plaster",
+ "md5": "7c231c040eaa7d525b191f571c6e85db",
+ "px": 1512,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/084.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:35:42",
+ "A": {
+  "px_w": 1512,
+  "px_h": 817,
+  "aspect": 1.851,
+  "white_share": 0.782,
+  "dark_share": 0.041,
+  "saturation": 0.176,
+  "edge_density": 0.057,
+  "text_area": 0.18,
+  "h_seams": 4,
+  "v_seams": 11,
+  "dominant": "#E9D7C6"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 29,
+  "ocr_zh": 23,
+  "ocr_latin": 4,
+  "zh_share": 0.852,
+  "headline_h": 0.0923,
+  "median_h": 0.0616,
+  "type_ratio": 1.5,
+  "text_coverage": 0.045,
+  "ocr_text": "輕鐵咁就腳， 呢啲嘢 點會用得著。 容便録路 模繫方使之道 SLAT",
+  "blocks": [
+   {
+    "t": "呢啲嘢 點會用得著。",
+    "h": 0.092307691220884,
+    "x": 0.30833332808040365,
+    "y": 0.7384615390888587,
+    "w": 0.30833334350585934
+   },
+   {
+    "t": "SLAT",
+    "h": 0.06759259259259254,
+    "x": 0.8895348835567883,
+    "y": 0.07777777765804095,
+    "w": 0.08575581359863282
+   },
+   {
+    "t": "輕鐵咁就腳，",
+    "h": 0.055574955763640244,
+    "x": 0.14372206681121913,
+    "y": 0.8409861408580872,
+    "w": 0.14881036376953122
+   },
+   {
+    "t": "容便録路 模繫方使之道",
+    "h": 0.022222222222222143,
+    "x": 0.7761627919547521,
+    "y": 0.07499999992869355,
+    "w": 0.11191860198974612
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun connecting the LRT (Light Rail Transit) to a foot, implying convenience and ease of travel."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "輕鐵咁就腳, 呢啲嘢點會用得著。",
+   "why_it_won": "Clever visual pun connecting the LRT's convenience to not needing to walk, using a foot as a visual metaphor."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a foot with a train wheel for a big toe cleverly communicates the convenience of the LRT."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links foot to train, witty local dialect"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "輕鐵咁就腳，呢啲點會用得著。",
+   "why_it_won": "Clever visual pun merges foot and train, making transit feel intuitive and witty."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever foot-eye pun highlights LRT convenience with humor and simplicity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun that engages viewers effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Light rail is just a step away!",
+   "why_it_won": "Clever use of imagery to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual pun to convey a message."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "1588",
+ "year": 2006,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Grey Worldwide Beijing",
+ "advertiser": "China Mobile",
+ "title": "CMCC - Green Box - Water",
+ "md5": "a01ce3f459eb96a1c79b70794dfe5c73",
+ "px": 365,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/040.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:44:43",
+ "A": {
+  "px_w": 365,
+  "px_h": 495,
+  "aspect": 0.737,
+  "white_share": 0.559,
+  "dark_share": 0.109,
+  "saturation": 0.109,
+  "edge_density": 0.027,
+  "text_area": 0.102,
+  "h_seams": 13,
+  "v_seams": 6,
+  "dominant": "#BEBCB9"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The abstract imagery effectively conveys a sense of depth and mystery, drawing the viewer in."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The abstract imagery effectively conveys a sense of depth and transformation, creating an intriguing visual metaphor."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The abstract imagery creates a sense of mystery and depth, drawing the viewer into its complex visual texture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Powerful visual metaphor for pollution’s hidden impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Evocative abstraction implies environmental decay without literal imagery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Evokes environmental decay through abstract ink swirls and subtle text."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of color and form to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Strong visual impact and innovative design."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique visual representation of abstract concepts."
+  }
+ }
+}

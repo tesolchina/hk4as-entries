@@ -1,0 +1,155 @@
+{
+ "id": "1170",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi Hong Kong",
+ "advertiser": "Vita International ",
+ "title": "Cold Orange",
+ "md5": "bb5cbae8df25665c6207b15c4be56bb0",
+ "px": 1020,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/105.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:14:07",
+ "A": {
+  "px_w": 1020,
+  "px_h": 1265,
+  "aspect": 0.806,
+  "white_share": 0.311,
+  "dark_share": 0.0,
+  "saturation": 0.153,
+  "edge_density": 0.052,
+  "text_area": 0.158,
+  "h_seams": 17,
+  "v_seams": 0,
+  "dominant": "#C5B8AF"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 8,
+  "ocr_zh": 7,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0969,
+  "median_h": 0.0642,
+  "type_ratio": 1.51,
+  "text_coverage": 0.037,
+  "ocr_text": "始 1終有 益熱 特地",
+  "blocks": [
+   {
+    "t": "益熱",
+    "h": 0.0968830413818359,
+    "x": 0.4446673916233274,
+    "y": 0.8015932268230771,
+    "w": 0.1620188824296293
+   },
+   {
+    "t": "1終有",
+    "h": 0.07612807464599614,
+    "x": 0.23664874206580078,
+    "y": 0.8207385745426952,
+    "w": 0.2083496396654001
+   },
+   {
+    "t": "始",
+    "h": 0.052325580596923826,
+    "x": 0.1729729728776564,
+    "y": 0.8343023261550264,
+    "w": 0.07567567565009256
+   },
+   {
+    "t": "特地",
+    "h": 0.023499999999999965,
+    "x": 0.7531531535027891,
+    "y": 0.13799999956870856,
+    "w": 0.0684684677691968
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "The main image is a simple, clear product shot with a warm, inviting tone, effectively promoting the brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "始終看熱他系",
+   "why_it_won": "The ad uses a simple, direct visual to convey warmth and comfort, likely for a beverage."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The board presents a collection of images and text, creating a collage-like effect that is visually engaging and informative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns on warmth, community, and product benefit"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "始終有益熱他",
+   "why_it_won": "Clever pun on heat/enthusiasm with bulletin board aesthetic"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative visual puns on bulletin board theme"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "Finally, there's warmth",
+   "why_it_won": "Creative use of visuals to convey warmth and community."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor and visual elements."
+  }
+ }
+}

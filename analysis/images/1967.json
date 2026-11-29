@@ -1,0 +1,211 @@
+{
+ "id": "1967",
+ "year": 2009,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Communion W Ltd",
+ "advertiser": "61minutes.org",
+ "title": "Switch On The Night",
+ "md5": "2aabfb51d297424b3b6a420b3d0ae448",
+ "px": 1365,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/110.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:58:55",
+ "A": {
+  "px_w": 1365,
+  "px_h": 1609,
+  "aspect": 0.848,
+  "white_share": 0.15,
+  "dark_share": 0.347,
+  "saturation": 0.23,
+  "edge_density": 0.055,
+  "text_area": 0.258,
+  "h_seams": 29,
+  "v_seams": 3,
+  "dominant": "#5C5554"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 122,
+  "ocr_zh": 22,
+  "ocr_latin": 82,
+  "zh_share": 0.212,
+  "headline_h": 0.0417,
+  "median_h": 0.0137,
+  "type_ratio": 3.05,
+  "text_coverage": 0.029,
+  "ocr_text": "一日有十二个时原 Two fwetve hour cycles i a cay TOPIDGANERS （OLOSE/ 10a020 4184 0.18 1点9 TOA Om 冬天裝 Rest in witee 免速囊时候乾寶或告好 Te ouiceme couks De a digaster.",
+  "blocks": [
+   {
+    "t": "TOPIDGANERS （OLOSE/",
+    "h": 0.041703430175781264,
+    "x": 0.7891373850433498,
+    "y": 0.25141762464198947,
+    "w": 0.12964891937543754
+   },
+   {
+    "t": "一日有十二个时原",
+    "h": 0.029069766998291002,
+    "x": 0.37842465650938495,
+    "y": 0.392441860929149,
+    "w": 0.22602739873922095
+   },
+   {
+    "t": "Two fwetve hour cycles i a cay",
+    "h": 0.026945310592651373,
+    "x": 0.3303133448479426,
+    "y": 0.36556530116015984,
+    "w": 0.3273825015661851
+   },
+   {
+    "t": "10a020",
+    "h": 0.023251956939697283,
+    "x": 0.8676583350099208,
+    "y": 0.24240484933546225,
+    "w": 0.0576550555679034
+   },
+   {
+    "t": "TOA Om",
+    "h": 0.014375398635864234,
+    "x": 0.8709718300447804,
+    "y": 0.11410789915640984,
+    "w": 0.05077061563167928
+   },
+   {
+    "t": "冬天裝",
+    "h": 0.014234580039978018,
+    "x": 0.22732417363028712,
+    "y": 0.044846332969742164,
+    "w": 0.04016136673261533
+   },
+   {
+    "t": "免速囊时候乾寶或告好",
+    "h": 0.013139534950256326,
+    "x": 0.6797945192310457,
+    "y": 0.04499999984262126,
+    "w": 0.12671233123203496
+   },
+   {
+    "t": "Rest in witee",
+    "h": 0.012859182357788046,
+    "x": 0.20860845916764945,
+    "y": 0.03264524036149685,
+    "w": 0.07061470229670688
+   },
+   {
+    "t": "0.18",
+    "h": 0.01200000000000001,
+    "x": 0.9006849312884629,
+    "y": 0.22799999983909336,
+    "w": 0.020547945544404755
+   },
+   {
+    "t": "1点9",
+    "h": 0.011627906799316468,
+    "x": 0.9023972602468041,
+    "y": 0.15988372110200288,
+    "w": 0.017123287578798774
+   },
+   {
+    "t": "Te ouiceme couks De a digaster.",
+    "h": 0.011627906799316357,
+    "x": 0.6626712338923418,
+    "y": 0.03343023265361378,
+    "w": 0.16095890189116857
+   },
+   {
+    "t": "4184",
+    "h": 0.010209302425384537,
+    "x": 0.871575342698953,
+    "y": 0.22529069778383837,
+    "w": 0.030821917191991233
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the relentless pace of Hong Kong life and finance, reflecting the city's dynamic energy."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Two twelve hour cycles in a day",
+   "why_it_won": "Effectively captures the relentless pace of Hong Kong life and financial markets."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image effectively uses multiple panels to tell a story, with the text complementing the visuals to create a cohesive narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Glasses reflect stock chaos; irony in calm vs market frenzy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "一日有十二个时辰",
+   "why_it_won": "Visual pun on time cycles; reflection in glasses critiques modern pace."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Reflects modern life’s duality through glasses’ reflections."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of Hong Kong's vibrant life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Two twelve hour cycles in a day",
+   "why_it_won": "Captures the essence of urban life and time."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of urban life and time perception."
+  }
+ }
+}

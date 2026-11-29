@@ -1,0 +1,204 @@
+{
+ "id": "54",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Backer Spielvogel Bates Ltd",
+ "advertiser": "Air New Zealand ",
+ "title": "Flying",
+ "md5": "11bca99ff36399e8afa4644ebec64089",
+ "px": 1188,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/054.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:55:09",
+ "A": {
+  "px_w": 1188,
+  "px_h": 2970,
+  "aspect": 0.4,
+  "white_share": 0.563,
+  "dark_share": 0.226,
+  "saturation": 0.058,
+  "edge_density": 0.162,
+  "text_area": 0.51,
+  "h_seams": 3,
+  "v_seams": 11,
+  "dominant": "#A9A8A7"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 145,
+  "ocr_zh": 0,
+  "ocr_latin": 140,
+  "zh_share": 0.0,
+  "headline_h": 0.028,
+  "median_h": 0.0145,
+  "type_ratio": 1.93,
+  "text_coverage": 0.035,
+  "ocr_text": "Wher to without a plane Don't pan The Iest iv Ge BI NEW ZEaLano （o2hen wallig apare Refr Tike u irep treath. After all, Nete sie fur frow ths y the eorth Frn H u Chang Gar nEW ZEaLanD",
+  "blocks": [
+   {
+    "t": "（o2hen wallig",
+    "h": 0.028015216352160976,
+    "x": 0.5803986261343684,
+    "y": 0.147436032101108,
+    "w": 0.3224975894195865
+   },
+   {
+    "t": "without a plane",
+    "h": 0.0198269442677097,
+    "x": 0.09016758973144332,
+    "y": 0.13051290176113406,
+    "w": 0.3142633406000105
+   },
+   {
+    "t": "apare",
+    "h": 0.018946245623758795,
+    "x": 0.7163636379850424,
+    "y": 0.13367003353199225,
+    "w": 0.14181817822183418
+   },
+   {
+    "t": "Wher to",
+    "h": 0.01889632767699778,
+    "x": 0.0727272731212121,
+    "y": 0.1468013468800774,
+    "w": 0.1818181818181818
+   },
+   {
+    "t": "Ge BI NEW ZEaLano",
+    "h": 0.014814814814814836,
+    "x": 0.09818181992829336,
+    "y": 0.052188552130456256,
+    "w": 0.29818180996159516
+   },
+   {
+    "t": "Gar nEW ZEaLanD",
+    "h": 0.014548586835764876,
+    "x": 0.5927272775866346,
+    "y": 0.05521885533997928,
+    "w": 0.29454544016006423
+   },
+   {
+    "t": "Refr Tike u irep treath. After all, Nete",
+    "h": 0.007429919258914008,
+    "x": 0.6036363643801652,
+    "y": 0.1235465115638632,
+    "w": 0.2727272727272727
+   },
+   {
+    "t": "Don't pan",
+    "h": 0.007413280050361237,
+    "x": 0.0945454539696554,
+    "y": 0.11918604643185382,
+    "w": 0.08000000077064591
+   },
+   {
+    "t": "sie fur frow ths",
+    "h": 0.007267442054620155,
+    "x": 0.770909088236375,
+    "y": 0.11337209294348172,
+    "w": 0.10909091422854855
+   },
+   {
+    "t": "The Iest iv",
+    "h": 0.005874637963394491,
+    "x": 0.09454545406397363,
+    "y": 0.10168350173047147,
+    "w": 0.08363636415012757
+   },
+   {
+    "t": "y the eorth Frn H u Chang",
+    "h": 0.0058266777783531065,
+    "x": 0.5999999995491786,
+    "y": 0.08575581381806596,
+    "w": 0.17454545505921848
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustrations are highly creative and engaging, using visual metaphors to convey the excitement of travel with Air New Zealand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "When flying without a plane. When walking in space.",
+   "why_it_won": "The unique, hand-drawn style and clever headlines create an aspirational and adventurous mood for travel."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustrations are unique and engaging, using visual puns to convey the adventurous spirit of New Zealand. The black and white contrast is striking."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns contrast Hong Kong and NZ adventures."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "When flying without a plane",
+   "why_it_won": "Visual puns turn travel clichés into witty, immersive experiences."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns contrast travel modes with NZ landscapes."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of travel experiences."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "When flying without a plane",
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of travel experiences."
+  }
+ }
+}

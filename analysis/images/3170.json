@@ -1,0 +1,211 @@
+{
+ "id": "3170",
+ "year": 2013,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "Wunderman | AGENDA (Hong Kong) Limited",
+ "advertiser": "Wunderman | AGENDA Hong Kong",
+ "title": "M vs W",
+ "md5": "6e56214fb09265a5e553ff4d5172b610",
+ "px": 4963,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2013/H-150-0678_1__nike_awardboard_01a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:23:29",
+ "A": {
+  "px_w": 4963,
+  "px_h": 3508,
+  "aspect": 1.415,
+  "white_share": 0.016,
+  "dark_share": 0.732,
+  "saturation": 0.644,
+  "edge_density": 0.093,
+  "text_area": 0.301,
+  "h_seams": 3,
+  "v_seams": 0,
+  "dominant": "#291C28"
+ },
+ "B": {
+  "ocr_blocks": 21,
+  "ocr_chars": 149,
+  "ocr_zh": 28,
+  "ocr_latin": 87,
+  "zh_share": 0.243,
+  "headline_h": 0.1089,
+  "median_h": 0.0166,
+  "type_ratio": 6.58,
+  "text_coverage": 0.078,
+  "ocr_text": "WOMEN AVERAGE PACE 06:58= 335樓 東京TOKYO 距離香港2890KM From Hang Kong 2890KM Y MEN AVERAGE PACE 05a-Z72種 HR5 Avs W 抂您派鬥 A烤W 証奔派鬥 4,590,190驚加意 2山✕豆阿圖 人口數量 Vanuatu The total population",
+  "blocks": [
+   {
+    "t": "A烤W",
+    "h": 0.10891674911766724,
+    "x": 0.39534883669682,
+    "y": 0.4640657077757365,
+    "w": 0.20930232698955226
+   },
+   {
+    "t": "証奔派鬥",
+    "h": 0.08146842554995881,
+    "x": 0.3749133745675572,
+    "y": 0.31039455519937964,
+    "w": 0.24734441060868523
+   },
+   {
+    "t": "05a-Z72種",
+    "h": 0.04145836010313875,
+    "x": 0.04016695640306102,
+    "y": 0.8021040749939873,
+    "w": 0.12586702619280138
+   },
+   {
+    "t": "335樓",
+    "h": 0.041070643642492466,
+    "x": 0.20058139668031721,
+    "y": 0.9034907599772857,
+    "w": 0.08720930038936553
+   },
+   {
+    "t": "Avs W",
+    "h": 0.040446786713181915,
+    "x": 0.20443307453311518,
+    "y": 0.7979940806046615,
+    "w": 0.07091566872975183
+   },
+   {
+    "t": "2山✕豆阿圖",
+    "h": 0.03945751792506169,
+    "x": 0.8427428841635344,
+    "y": 0.2704659938854139,
+    "w": 0.1253567725893051
+   },
+   {
+    "t": "東京TOKYO",
+    "h": 0.03206397876404887,
+    "x": 0.3225922573587786,
+    "y": 0.9418735548351116,
+    "w": 0.11644339183020214
+   },
+   {
+    "t": "4,590,190驚加意",
+    "h": 0.026723584626850316,
+    "x": 0.7892441839025637,
+    "y": 0.3182456140621035,
+    "w": 0.12790698096865705
+   },
+   {
+    "t": "抂您派鬥",
+    "h": 0.026707014117324568,
+    "x": 0.19767441779675207,
+    "y": 0.7494736835588023,
+    "w": 0.08430232698955234
+   },
+   {
+    "t": "Y",
+    "h": 0.018480492307428653,
+    "x": 0.04215116278403062,
+    "y": 0.8665297745341707,
+    "w": 0.011627906844729467
+   },
+   {
+    "t": "MEN",
+    "h": 0.01656399710136547,
+    "x": 0.04069767414790816,
+    "y": 0.8501026693057909,
+    "w": 0.02761627946581159
+   },
+   {
+    "t": "Vanuatu",
+    "h": 0.016556071900484914,
+    "x": 0.9113372092942158,
+    "y": 0.25256673510278727,
+    "w": 0.05668604563152979
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic visual storytelling of a running event, effectively using light trails and data visualization."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "M vs W",
+   "why_it_won": "Dynamic visual style and clear data presentation effectively convey the campaign's competitive spirit and scale."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Dynamic composition and neon graphics create an energetic, competitive atmosphere, effectively conveying the running event's spirit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic gender rivalry visualized with light trails and data"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "M vs W 挑戰派對",
+   "why_it_won": "Visually explosive gender rivalry with data-driven storytelling and neon energy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic light trails and bold graphics energize gender rivalry theme."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging visual representation of competition and community."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Men vs Women Running Challenge",
+   "why_it_won": "Engaging visual representation of competition and community."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging visual representation of competition and community."
+  }
+ }
+}

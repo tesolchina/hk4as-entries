@@ -1,0 +1,120 @@
+{
+ "id": "1186",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi Guangzhou",
+ "advertiser": "Xian Janssen ",
+ "title": "Robber",
+ "md5": "fb587db9d3db315ddacd43ab6837b01a",
+ "px": 883,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/131.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:15:27",
+ "A": {
+  "px_w": 883,
+  "px_h": 1311,
+  "aspect": 0.674,
+  "white_share": 0.109,
+  "dark_share": 0.001,
+  "saturation": 0.096,
+  "edge_density": 0.019,
+  "text_area": 0.032,
+  "h_seams": 42,
+  "v_seams": 32,
+  "dominant": "#95919A"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 155 (char 154)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "脚臭?先除脚气。",
+   "why_it_won": "Clever visual pun on 'foot odor' and 'foot bandit' with a clear product solution."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The visual pun of a 'foot odor' crime scene is clever and memorable, directly linking the product to solving a problem."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun links labor and foot odor humorously."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "脚臭？先除脚气。",
+   "why_it_won": "Shocking visual + ironic headline creates memorable, humorous product link."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun links labor and foot odor humorously."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a strong message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Cleanliness? Remove the dirt first.",
+   "why_it_won": "Strong visual metaphor for cleanliness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Provokes thought about urban life and safety."
+  }
+ }
+}

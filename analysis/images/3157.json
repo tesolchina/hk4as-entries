@@ -1,0 +1,190 @@
+{
+ "id": "3157",
+ "year": 2013,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "Publicis Hong Kong",
+ "advertiser": "Society of Community Organization",
+ "title": "Man in the Cage",
+ "md5": "417e273df9bbd1616f36c42bfa32bdfc",
+ "px": 4961,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2013/C-87-0137_2__SoCO_MAN%20IN%20THE%20CAGE.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:22:51",
+ "A": {
+  "px_w": 4961,
+  "px_h": 3307,
+  "aspect": 1.5,
+  "white_share": 0.002,
+  "dark_share": 0.187,
+  "saturation": 0.271,
+  "edge_density": 0.141,
+  "text_area": 0.5,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#7B7870"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 498,
+  "ocr_zh": 0,
+  "ocr_latin": 473,
+  "zh_share": 0.0,
+  "headline_h": 0.0655,
+  "median_h": 0.0153,
+  "type_ratio": 4.29,
+  "text_coverage": 0.073,
+  "ocr_text": "MAN IN THE CAGE SoCO Behind the prosperity of Hong Kong, there are over 100,000 people living in cage homes and other inhumane environments. Working with local artists, we brought these conditions to the public eye with street installations, exhibitions and online. We desiqned a mini cage in which a mini resident is trapped. People could take immediate action by scanning a QR code petition to the government. Over 10,000 people responded, sending their QR code petition directly to the leader of HK. Consequently, the government committed to changing the situation. Please Watch the Video.",
+  "blocks": [
+   {
+    "t": "MAN IN THE CAGE",
+    "h": 0.06547619047619047,
+    "x": 0.3023255918838518,
+    "y": 0.3005952381043412,
+    "w": 0.5479650951567151
+   },
+   {
+    "t": "SoCO",
+    "h": 0.04739603684062055,
+    "x": 0.8743014839289674,
+    "y": 0.3194029672307408,
+    "w": 0.08715123221987775
+   },
+   {
+    "t": "Please Watch the Video.",
+    "h": 0.02425804024650935,
+    "x": 0.7934767571431738,
+    "y": 0.06085559213927216,
+    "w": 0.16015582614474821
+   },
+   {
+    "t": "Behind the prosperity of Hong Kong, there are over 100,000 people living in cage",
+    "h": 0.015342942305973661,
+    "x": 0.03197675087167392,
+    "y": 0.08705357165492056,
+    "w": 0.3052325475783575
+   },
+   {
+    "t": "petition directly to the leader of HK. Consequently, the government committed to changing the situation.",
+    "h": 0.015260271373249146,
+    "x": 0.3590116292416142,
+    "y": 0.045751633734806285,
+    "w": 0.3938953460208954
+   },
+   {
+    "t": "homes and other inhumane environments. Working with local artists, we brought",
+    "h": 0.013191040782701391,
+    "x": 0.03197674939396076,
+    "y": 0.06753812604476173,
+    "w": 0.3052325475783575
+   },
+   {
+    "t": "scanning a QR code petition to the government. Over 10,000 people responded, sending their QR code",
+    "h": 0.013191040782701391,
+    "x": 0.35901162608197923,
+    "y": 0.06753812604437281,
+    "w": 0.39825581747388084
+   },
+   {
+    "t": "We desiqned a mini cage in which a mini resident is trapped. People could take immediate action by",
+    "h": 0.013164293907937608,
+    "x": 0.36046511655419283,
+    "y": 0.08705357133835923,
+    "w": 0.39534883650522384
+   },
+   {
+    "t": "these conditions to the public eye with street installations, exhibitions and online.",
+    "h": 0.013081621556054968,
+    "x": 0.03197674939145474,
+    "y": 0.04793028290761436,
+    "w": 0.30523254757835755
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for Hong Kong's housing crisis, driving significant public and government action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "MAN IN THE CAGE",
+   "why_it_won": "Powerful visual metaphor for a social issue, effectively using scale and context to provoke thought and action."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "It effectively uses miniature installations to highlight a serious social issue, prompting public action and government response."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual metaphor forced public action on housing crisis."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "MAN IN THE CAGE",
+   "why_it_won": "Shocking visual metaphor forced public action on housing crisis."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocked public into action on inhumane housing via QR petition."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual commentary on housing crisis."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "MAN IN THE CAGE",
+   "why_it_won": "Powerful visual commentary on housing crisis."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights social issues faced by marginalized communities."
+  }
+ }
+}

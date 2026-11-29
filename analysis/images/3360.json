@@ -1,0 +1,162 @@
+{
+ "id": "3360",
+ "year": 1999,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "IKEA",
+ "title": "Calligraphy",
+ "md5": "d3b61be4c9e72a3ca0b9ceefb0600bf2",
+ "px": 1212,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/109.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:58:44",
+ "A": {
+  "px_w": 1212,
+  "px_h": 1491,
+  "aspect": 0.813,
+  "white_share": 0.543,
+  "dark_share": 0.254,
+  "saturation": 0.139,
+  "edge_density": 0.046,
+  "text_area": 0.189,
+  "h_seams": 14,
+  "v_seams": 8,
+  "dominant": "#A19E9C"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 93,
+  "ocr_zh": 0,
+  "ocr_latin": 79,
+  "zh_share": 0.0,
+  "headline_h": 0.0202,
+  "median_h": 0.0181,
+  "type_ratio": 1.12,
+  "text_coverage": 0.021,
+  "ocr_text": "DESKS FROM $699 IKEA 5. MOV:Need more work space at home？ 6. Super ：IKEA's got the answer. Furniture that works.",
+  "blocks": [
+   {
+    "t": "6. Super ：IKEA's got the answer.",
+    "h": 0.020214105606079058,
+    "x": 0.5391654126934985,
+    "y": 0.04619230177777456,
+    "w": 0.3073395263371579
+   },
+   {
+    "t": "Furniture that works.",
+    "h": 0.018947128295898397,
+    "x": 0.5622328464904851,
+    "y": 0.026000854388616657,
+    "w": 0.20413286835505073
+   },
+   {
+    "t": "DESKS FROM $699",
+    "h": 0.018124204635620145,
+    "x": 0.6230686485917596,
+    "y": 0.2146660334905921,
+    "w": 0.21102073828965828
+   },
+   {
+    "t": "IKEA",
+    "h": 0.016104650974273715,
+    "x": 0.6803571442425248,
+    "y": 0.15250000008354436,
+    "w": 0.09107142562209314
+   },
+   {
+    "t": "5. MOV:Need more work space at home？",
+    "h": 0.014581395149230958,
+    "x": 0.07678570779933726,
+    "y": 0.049418604767102026,
+    "w": 0.36964287001268453
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Effectively uses a multi-panel narrative to highlight the problem and offer a solution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "DESKS FROM $699",
+   "why_it_won": "Effectively demonstrates the problem and solution with a clear, relatable narrative."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a narrative sequence to highlight the problem of limited workspace and offers IKEA as the solution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun on ink dots as facial marks ties family chaos to IKEA solution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Need more work space at home?",
+   "why_it_won": "Visual storytelling shows cramped home life; IKEA solves it with humor and clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Uses ink dots as visual pun for cramped space, cleverly ties to IKEA solution."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Need more work space at home?",
+   "why_it_won": "Clever use of humor to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor to convey a message."
+  }
+ }
+}

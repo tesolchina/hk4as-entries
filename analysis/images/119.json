@@ -1,0 +1,211 @@
+{
+ "id": "119",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Lintas Hong Kong ",
+ "advertiser": "Government Info Services Dept.",
+ "title": "Van-Light-Goods Vehicle",
+ "md5": "51ea9e4a43ab8a930085adc6321d4b4b",
+ "px": 510,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/075d.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:50:43",
+ "A": {
+  "px_w": 510,
+  "px_h": 1428,
+  "aspect": 0.357,
+  "white_share": 0.861,
+  "dark_share": 0.079,
+  "saturation": 0.056,
+  "edge_density": 0.065,
+  "text_area": 0.205,
+  "h_seams": 36,
+  "v_seams": 10,
+  "dominant": "#E3E2E1"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 353,
+  "ocr_zh": 0,
+  "ocr_latin": 345,
+  "zh_share": 0.0,
+  "headline_h": 0.0217,
+  "median_h": 0.019,
+  "type_ratio": 1.14,
+  "text_coverage": 0.199,
+  "ocr_text": "BRONZ E Advertiser GOVERNMENT INFORMATION SERVICES Product/Sereice ROAD SAFETY CAMPAIGN Entry Title VAN - LIGHT - GOODS VEHICLE Agency LINTAS: HONG KONG LTD Creative Director JIMMY LAM Writer JIMMY LAM/JOHN FUERY/ VICTOR WONG Art Director NORMAN CHONG/BENNY CHENG Client Seruice HENRY CHAN/SYLVIA WONG Agency Producer JULIA KWAN Production House HONG KONG FILM Director WU HEI Cameraman WU HEI Editor MARK NORFOLK",
+  "blocks": [
+   {
+    "t": "MARK NORFOLK",
+    "h": 0.021747395515441914,
+    "x": 0.3205462746584816,
+    "y": 0.06415150919031021,
+    "w": 0.366999137301405
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.021156921386718874,
+    "x": 0.40214419111736854,
+    "y": 0.5838982835142135,
+    "w": 0.2160368206120339
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.020813102722167964,
+    "x": 0.34080997556465215,
+    "y": 0.48920378281867427,
+    "w": 0.3347464596190038
+   },
+   {
+    "t": "JIMMY LAM/JOHN FUERY/",
+    "h": 0.020799243927001942,
+    "x": 0.22725677186242896,
+    "y": 0.4199793596449144,
+    "w": 0.5576437300994617
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.02077522754669192,
+    "x": 0.3413607675532319,
+    "y": 0.27594959602332014,
+    "w": 0.3294735863095238
+   },
+   {
+    "t": "Production House",
+    "h": 0.020500000000000074,
+    "x": 0.3333333382747338,
+    "y": 0.229499999861708,
+    "w": 0.34146340420934
+   },
+   {
+    "t": "Editor",
+    "h": 0.02047853279113776,
+    "x": 0.43701447279099853,
+    "y": 0.08480322052457423,
+    "w": 0.1340511012144116
+   },
+   {
+    "t": "JULIA KWAN",
+    "h": 0.020348836898803735,
+    "x": 0.3536585316802535,
+    "y": 0.2572674420424892,
+    "w": 0.292682936211594
+   },
+   {
+    "t": "Product/Sereice",
+    "h": 0.01994894504547129,
+    "x": 0.3615317057702786,
+    "y": 0.6331941326251185,
+    "w": 0.29726179106896666
+   },
+   {
+    "t": "JIMMY LAM",
+    "h": 0.0193029766082764,
+    "x": 0.3694529006904273,
+    "y": 0.46975341112070346,
+    "w": 0.2652564168978138
+   },
+   {
+    "t": "VAN - LIGHT - GOODS VEHICLE",
+    "h": 0.01913953495025633,
+    "x": 0.16666665792339708,
+    "y": 0.5668604647979166,
+    "w": 0.6869918865983893
+   },
+   {
+    "t": "HENRY CHAN/SYLVIA WONG",
+    "h": 0.019081396102905268,
+    "x": 0.18699187273824436,
+    "y": 0.30649999958796326,
+    "w": 0.6382113758589373
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The bronze medal is clearly displayed, indicating recognition for the road safety campaign."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It displays award details and credits."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an entry board, not an advertisement. It won a Bronze award."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on van light as coin, minimalist impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object symbolizes road safety with quiet authority."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on van light as coin, minimalist design"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective visual communication for road safety."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Road Safety Campaign",
+   "why_it_won": "Effective visual communication of road safety message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective visual communication for road safety."
+  }
+ }
+}

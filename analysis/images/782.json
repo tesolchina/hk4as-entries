@@ -1,0 +1,211 @@
+{
+ "id": "782",
+ "year": 1997,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "Foote Cone & Belding ",
+ "advertiser": "7-Eleven Hong Kong",
+ "title": "Slurpee (Highness)",
+ "md5": "892faf9123a4543d22e31cc535689a47",
+ "px": 397,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/264.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:42:12",
+ "A": {
+  "px_w": 397,
+  "px_h": 446,
+  "aspect": 0.89,
+  "white_share": 0.962,
+  "dark_share": 0.003,
+  "saturation": 0.028,
+  "edge_density": 0.04,
+  "text_area": 0.125,
+  "h_seams": 10,
+  "v_seams": 13,
+  "dominant": "#FAFAF3"
+ },
+ "B": {
+  "ocr_blocks": 20,
+  "ocr_chars": 117,
+  "ocr_zh": 19,
+  "ocr_latin": 72,
+  "zh_share": 0.209,
+  "headline_h": 0.064,
+  "median_h": 0.0277,
+  "type_ratio": 2.31,
+  "text_coverage": 0.084,
+  "ocr_text": "FCB COPY Cltent Product Media Duration Date Slurpee SFX MVO ： 7-Eleven ：思樂冰 ：Radio ：15sec ： 30 December 1997 ：吸管髮 ：呀.. 微咩呀！ 有嘢呀！ 飲7-11嘅思樂冰囉！",
+  "blocks": [
+   {
+    "t": "FCB",
+    "h": 0.06401162910461422,
+    "x": 0.13376835312989782,
+    "y": 0.9199999983636311,
+    "w": 0.1288743865623903
+   },
+   {
+    "t": "飲7-11嘅思樂冰囉！",
+    "h": 0.044007337570190486,
+    "x": 0.33093351443331936,
+    "y": 0.083659111229472,
+    "w": 0.30078358168012637
+   },
+   {
+    "t": "COPY",
+    "h": 0.033666965484619116,
+    "x": 0.13699074479633824,
+    "y": 0.7862188428984376,
+    "w": 0.12406092440144398
+   },
+   {
+    "t": "Slurpee",
+    "h": 0.03278953552246089,
+    "x": 0.13426273075871945,
+    "y": 0.38760220961547,
+    "w": 0.11769311454858675
+   },
+   {
+    "t": "：思樂冰",
+    "h": 0.030639534950256397,
+    "x": 0.3017944543926614,
+    "y": 0.6525000002339523,
+    "w": 0.1288743865623903
+   },
+   {
+    "t": "：吸管髮",
+    "h": 0.030616279602050822,
+    "x": 0.3050570989264584,
+    "y": 0.30949999988125354,
+    "w": 0.12561174028375172
+   },
+   {
+    "t": "有嘢呀！",
+    "h": 0.030568164825439448,
+    "x": 0.33402085766708245,
+    "y": 0.1353192994831034,
+    "w": 0.1215918894564168
+   },
+   {
+    "t": "： 30 December 1997",
+    "h": 0.030488279342651303,
+    "x": 0.3047378346131499,
+    "y": 0.5230703207024894,
+    "w": 0.28934977670733847
+   },
+   {
+    "t": "：Radio",
+    "h": 0.028068834304809553,
+    "x": 0.3047982519326542,
+    "y": 0.6099501412848328,
+    "w": 0.11488828337594365
+   },
+   {
+    "t": "微咩呀！",
+    "h": 0.027720930099487284,
+    "x": 0.33442088260915037,
+    "y": 0.17877906954732725,
+    "w": 0.11908645629882814
+   },
+   {
+    "t": "：呀..",
+    "h": 0.02761627960205082,
+    "x": 0.30505709735973624,
+    "y": 0.22238372080217228,
+    "w": 0.12398042143060917
+   },
+   {
+    "t": "Product",
+    "h": 0.027592327117919924,
+    "x": 0.13357738484956264,
+    "y": 0.6548084877678174,
+    "w": 0.12109971635797054
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is a radio script, not a visual ad. It's a clear, concise script for a 15-second radio spot."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "This is a radio script, not a visual ad. It cannot be judged as a design piece."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is a radio script, not a visual ad. It's a clear, concise script for a 15-second radio spot."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist copywriting with cultural resonance won award."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist copy-only board won for strategic clarity and restraint."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist copywriting, clear branding, effective radio script."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of sound to engage listeners."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Effective radio ad for a popular product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "document|none|pure_type|object|abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clear presentation of information."
+  }
+ }
+}

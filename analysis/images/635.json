@@ -1,0 +1,183 @@
+{
+ "id": "635",
+ "year": 1996,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Outward Bound ",
+ "title": "First Day",
+ "md5": "78b3e2f66d24fdd9be8b7366c9ba9316",
+ "px": 1464,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/067.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:34:39",
+ "A": {
+  "px_w": 1464,
+  "px_h": 1046,
+  "aspect": 1.4,
+  "white_share": 0.089,
+  "dark_share": 0.134,
+  "saturation": 0.485,
+  "edge_density": 0.101,
+  "text_area": 0.355,
+  "h_seams": 0,
+  "v_seams": 3,
+  "dominant": "#9E8451"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 197,
+  "ocr_zh": 0,
+  "ocr_latin": 185,
+  "zh_share": 0.0,
+  "headline_h": 0.0703,
+  "median_h": 0.0541,
+  "type_ratio": 1.3,
+  "text_coverage": 0.128,
+  "ocr_text": "ON THE FIRST DAY YOU WANT TO GO LAST. ON THE LAST DAY YOU WANT TO GO FIRST. Ouwward Bound adventures are nol only exciting and fun, fney can give you the conticance to Foce almost any challege in life For more information call now on 2792 4333.",
+  "blocks": [
+   {
+    "t": "TO GO FIRST.",
+    "h": 0.07026194190444734,
+    "x": 0.6112735788795532,
+    "y": 0.26411387974443756,
+    "w": 0.3198331909179688
+   },
+   {
+    "t": "TO GO LAST.",
+    "h": 0.06800587972005201,
+    "x": 0.6172234027394058,
+    "y": 0.6063779907689355,
+    "w": 0.30788333129882806
+   },
+   {
+    "t": "DAY YOU WANT",
+    "h": 0.05532212885154064,
+    "x": 0.5857558167083161,
+    "y": 0.7023809519180686,
+    "w": 0.3720930175781251
+   },
+   {
+    "t": "DAY YOU WANT",
+    "h": 0.05498981742965747,
+    "x": 0.5843023254975083,
+    "y": 0.3625254578996606,
+    "w": 0.375
+   },
+   {
+    "t": "ON THE FIRST",
+    "h": 0.053221288515406084,
+    "x": 0.6061046507352608,
+    "y": 0.7941176463804696,
+    "w": 0.32848837280273435
+   },
+   {
+    "t": "ON THE LAST",
+    "h": 0.05295315376516807,
+    "x": 0.6090116338335667,
+    "y": 0.454175154481978,
+    "w": 0.3226744079589844
+   },
+   {
+    "t": "Foce almost any challege in life For more information call now on 2792 4333.",
+    "h": 0.014273733651938514,
+    "x": 0.6220930249574174,
+    "y": 0.05295315692972924,
+    "w": 0.29505813598632813
+   },
+   {
+    "t": "Ouwward Bound adventures are nol only exciting and fun, fney can give you the conticance to",
+    "h": 0.014256618937858345,
+    "x": 0.5973837173086972,
+    "y": 0.06720977607378076,
+    "w": 0.34738372802734374
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad effectively uses a visual metaphor of rappelling to convey the journey of overcoming fear and building confidence."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "ON THE FIRST DAY YOU WANT TO GO LAST. ON THE LAST DAY YOU WANT TO GO FIRST.",
+   "why_it_won": "The ad effectively uses a relatable human experience to convey the aspirational message of personal growth through adventure."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The image and text work together to create an aspirational message about overcoming challenges."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever text contrasts fear and confidence through climbing metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "ON THE FIRST DAY YOU WANT TO GO LAST.",
+   "why_it_won": "Powerful contrast in text mirrors visual struggle, inspiring confidence through adventure."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful contrast in text mirrors climbing challenge, inspiring confidence."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of irony to convey a motivational message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "On the first day you want to go last.",
+   "why_it_won": "Clever use of irony to convey adventure."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of contrasting ideas to convey a message."
+  }
+ }
+}

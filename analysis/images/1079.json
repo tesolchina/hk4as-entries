@@ -1,0 +1,211 @@
+{
+ "id": "1079",
+ "year": 2000,
+ "group": "Radio / Audio",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "KCRC",
+ "title": "Cheater",
+ "md5": "8de099001f89f1d7f485fbad49f77af1",
+ "px": 933,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/096.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:04:01",
+ "A": {
+  "px_w": 933,
+  "px_h": 1305,
+  "aspect": 0.715,
+  "white_share": 0.958,
+  "dark_share": 0.001,
+  "saturation": 0.004,
+  "edge_density": 0.051,
+  "text_area": 0.128,
+  "h_seams": 33,
+  "v_seams": 18,
+  "dominant": "#F9F9F9"
+ },
+ "B": {
+  "ocr_blocks": 19,
+  "ocr_chars": 207,
+  "ocr_zh": 109,
+  "ocr_latin": 44,
+  "zh_share": 0.712,
+  "headline_h": 0.034,
+  "median_h": 0.025,
+  "type_ratio": 1.36,
+  "text_coverage": 0.149,
+  "ocr_text": "EastRail- LoWu Train Media: Radio 30\" Title： Cheater SFX： （硬幣跌出之聲音） 婆婆：…因也打唔到…？哥哥仔幫我睇吓！ 年青人：.00-86..？ 長途電話入1蚊打唔到㗎阿婆！ 婆婆： 長途？深圳蛇口搭火車咁快到， 你話長途？！！ 有陰功呀…阿婆你都呃！！！ 年青人：.... V/O： 搭慣東鐵羅湖列車，連接廣東各路話到就到， 難怪，邊度都唔覺得長途！ 每日400班，預計得到，按時抵步， 九廣東鐵。",
+  "blocks": [
+   {
+    "t": "年青人：....",
+    "h": 0.03403192138671873,
+    "x": 0.10045288015343767,
+    "y": 0.28422418993787324,
+    "w": 0.2544248781004152
+   },
+   {
+    "t": "Media: Radio 30\"",
+    "h": 0.03391469955444337,
+    "x": 0.09889422199388388,
+    "y": 0.9113005800603653,
+    "w": 0.2865593330009834
+   },
+   {
+    "t": "難怪，邊度都唔覺得長途！",
+    "h": 0.030558139801025286,
+    "x": 0.2398373970601948,
+    "y": 0.1394999999866946,
+    "w": 0.3617886203152316
+   },
+   {
+    "t": "每日400班，預計得到，按時抵步，",
+    "h": 0.02922093009948734,
+    "x": 0.24186992687984848,
+    "y": 0.10449999993820258,
+    "w": 0.4796747807856206
+   },
+   {
+    "t": "長途？深圳蛇口搭火車咁快到，",
+    "h": 0.029116278648376404,
+    "x": 0.21138210656022144,
+    "y": 0.43600000034495523,
+    "w": 0.4715447272454108
+   },
+   {
+    "t": "你話長途？！！",
+    "h": 0.029015513420105,
+    "x": 0.2396263412794465,
+    "y": 0.3990096856674762,
+    "w": 0.17521886225346917
+   },
+   {
+    "t": "年青人：.00-86..？",
+    "h": 0.026451684951782184,
+    "x": 0.10138426936334725,
+    "y": 0.5846551506146883,
+    "w": 0.2829970566542832
+   },
+   {
+    "t": "婆婆：…因也打唔到…？哥哥仔幫我睇吓！",
+    "h": 0.026162790298461913,
+    "x": 0.10162601005661295,
+    "y": 0.6584302327702043,
+    "w": 0.6463414759069055
+   },
+   {
+    "t": "（硬幣跌出之聲音）",
+    "h": 0.025000000000000022,
+    "x": 0.21951219051520518,
+    "y": 0.7310000003891465,
+    "w": 0.27235773259943186
+   },
+   {
+    "t": "搭慣東鐵羅湖列車，連接廣東各路話到就到，",
+    "h": 0.025000000000000022,
+    "x": 0.23983740694367803,
+    "y": 0.18149999962724084,
+    "w": 0.6300812834626311
+   },
+   {
+    "t": "九廣東鐵。",
+    "h": 0.025000000000000022,
+    "x": 0.24186992087107942,
+    "y": 0.07099999986681249,
+    "w": 0.15447154011759726
+   },
+   {
+    "t": "長途電話入1蚊打唔到㗎阿婆！",
+    "h": 0.02470930290222162,
+    "x": 0.2398373973854815,
+    "y": 0.5494186043712472,
+    "w": 0.4369918716537369
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of dialogue to highlight the speed and convenience of the train service."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cheater",
+   "why_it_won": "Cleverly uses a common misunderstanding to highlight the speed and convenience of the train service."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a humorous misunderstanding about \"long distance\" to highlight the speed and convenience of the train service."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever dialogue exposes travel pain, positions train as effortless solution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cheater",
+   "why_it_won": "Clever audio script exposes generational gap, positions train as fast, reliable solution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humor in miscommunication highlights train reliability."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging narrative highlighting the urgency of train travel."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Cheater",
+   "why_it_won": "Engaging narrative with relatable humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of sound to convey a narrative."
+  }
+ }
+}

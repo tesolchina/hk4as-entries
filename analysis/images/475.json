@@ -1,0 +1,141 @@
+{
+ "id": "475",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Hong Kong Language Learning Centre ",
+ "title": "Tongue In Cheek",
+ "md5": "632b827de75e7959b529a94203fc5e72",
+ "px": 1092,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/020a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:20:35",
+ "A": {
+  "px_w": 1092,
+  "px_h": 1494,
+  "aspect": 0.731,
+  "white_share": 0.076,
+  "dark_share": 0.588,
+  "saturation": 0.301,
+  "edge_density": 0.036,
+  "text_area": 0.115,
+  "h_seams": 34,
+  "v_seams": 16,
+  "dominant": "#493D3C"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 34,
+  "ocr_zh": 0,
+  "ocr_latin": 33,
+  "zh_share": 0.0,
+  "headline_h": 0.0454,
+  "median_h": 0.0413,
+  "type_ratio": 1.1,
+  "text_coverage": 0.053,
+  "ocr_text": "SHE WANTS TO PUT HER TONGUE IN YOUR MOUTH.",
+  "blocks": [
+   {
+    "t": "IN YOUR MOUTH.",
+    "h": 0.04540942382812496,
+    "x": 0.28166685252388113,
+    "y": 0.06502292316626757,
+    "w": 0.45282391549461354
+   },
+   {
+    "t": "SHE WANTS TO PUT HER TONGUE",
+    "h": 0.037164682388305614,
+    "x": 0.07341170609990956,
+    "y": 0.1188033358260252,
+    "w": 0.8631095834045828
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a double entendre to grab attention and promote language learning."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "SHE WANTS TO PUT HER TONGUE IN YOUR MOUTH.",
+   "why_it_won": "Clever visual pun and suggestive headline create immediate intrigue and memorability for a language school."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a provocative double entendre to grab attention, creating a memorable and humorous connection to language learning."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold visual pun + cultural twist wins attention"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "SHE WANTS TO PUT HER TONGUE IN YOUR MOUTH.",
+   "why_it_won": "Bold visual pun + double entendre shocks, then reveals language school offer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful historical imagery with bold text evokes revolutionary spirit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Bold and provocative messaging captured attention."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "SHE WANTS TO PUT HER TONGUE IN YOUR MOUTH.",
+   "why_it_won": "Bold use of irony to provoke thought."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provocative and humorous visual pun."
+  }
+ }
+}

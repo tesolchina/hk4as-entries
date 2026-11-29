@@ -1,0 +1,169 @@
+{
+ "id": "387",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Dentsu, Young & Rubicam ",
+ "advertiser": "NEC",
+ "title": "Easy Redialing",
+ "md5": "5c29851f4f6294affb10e09e769959e8",
+ "px": 1385,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/026.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:14:58",
+ "A": {
+  "px_w": 1385,
+  "px_h": 1872,
+  "aspect": 0.74,
+  "white_share": 0.081,
+  "dark_share": 0.271,
+  "saturation": 0.438,
+  "edge_density": 0.048,
+  "text_area": 0.175,
+  "h_seams": 20,
+  "v_seams": 8,
+  "dominant": "#946C4B"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 41,
+  "ocr_zh": 14,
+  "ocr_latin": 16,
+  "zh_share": 0.467,
+  "headline_h": 0.219,
+  "median_h": 0.083,
+  "type_ratio": 2.64,
+  "text_coverage": 0.314,
+  "ocr_text": "通打到通 蓟重撥功能 目 NEC SK308V電語者店 HOTLINE:3112555 NEC",
+  "blocks": [
+   {
+    "t": "通打到通",
+    "h": 0.2190057067871094,
+    "x": 0.2169211345424152,
+    "y": 0.6661333712194983,
+    "w": 0.6525661571605785
+   },
+   {
+    "t": "NEC SK308V電語者店",
+    "h": 0.21034790039062512,
+    "x": 0.3813412484656384,
+    "y": 0.3710670497281462,
+    "w": 0.517888661977407
+   },
+   {
+    "t": "蓟重撥功能",
+    "h": 0.12401557922363293,
+    "x": 0.12303372772136087,
+    "y": 0.3968653194157782,
+    "w": 0.20582533140440243
+   },
+   {
+    "t": "HOTLINE:3112555",
+    "h": 0.04202986526489261,
+    "x": 0.12956788237310132,
+    "y": 0.14530044538682418,
+    "w": 0.736961488466005
+   },
+   {
+    "t": "NEC",
+    "h": 0.0336511631011962,
+    "x": 0.4243614917494509,
+    "y": 0.08284883701246559,
+    "w": 0.15127701630463475
+   },
+   {
+    "t": "目",
+    "h": 0.020348836898803735,
+    "x": 0.13359528551888247,
+    "y": 0.37790697704478426,
+    "w": 0.029469546756228898
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear product display with prominent headline and contact information. Effective use of color contrast."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "吾通打到!!!",
+   "why_it_won": "Clear product focus with a bold headline and essential information, making it easy to understand the offering."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The bold, large text in a speech bubble immediately grabs attention, emphasizing the product's key benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on call success with bold typography."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "唔通打到通!!!",
+   "why_it_won": "Clever visual pun on call success; bold, clear, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on phone connectivity with bold, clear design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote a phone."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "自動重撥功能",
+   "why_it_won": "Effective use of color and design to highlight features."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative design for a telephone advertisement."
+  }
+ }
+}

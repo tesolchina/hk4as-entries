@@ -1,0 +1,169 @@
+{
+ "id": "2019",
+ "year": 2009,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Orbis",
+ "title": "Special Bus Stop Installation : ''Obama''",
+ "md5": "3d91bb39678975938946d1256059b863",
+ "px": 1494,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/080.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:04:01",
+ "A": {
+  "px_w": 1494,
+  "px_h": 1278,
+  "aspect": 1.169,
+  "white_share": 0.391,
+  "dark_share": 0.018,
+  "saturation": 0.053,
+  "edge_density": 0.049,
+  "text_area": 0.182,
+  "h_seams": 6,
+  "v_seams": 4,
+  "dominant": "#C9C6C7"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 134,
+  "ocr_zh": 0,
+  "ocr_latin": 124,
+  "zh_share": 0.0,
+  "headline_h": 0.0341,
+  "median_h": 0.0243,
+  "type_ratio": 1.4,
+  "text_coverage": 0.038,
+  "ocr_text": "Aamasswians Nappeulng. ORBIS • Help them see what's happening. Donate now and bring light to 45 million blind people around the world. Visit www. orbis.org.nk",
+  "blocks": [
+   {
+    "t": "ORBIS",
+    "h": 0.03409714726676727,
+    "x": 0.831395348621714,
+    "y": 0.2380116962883766,
+    "w": 0.10174418640136718
+   },
+   {
+    "t": "• Help them see what's happening.",
+    "h": 0.025469362805461304,
+    "x": 0.5231794190449532,
+    "y": 0.08669404797520064,
+    "w": 0.3184801635742187
+   },
+   {
+    "t": "blind people around the world. Visit www.",
+    "h": 0.024615097045898482,
+    "x": 0.5479092722277282,
+    "y": 0.0319907189476788,
+    "w": 0.3649297180175781
+   },
+   {
+    "t": "orbis.org.nk",
+    "h": 0.02402816237064831,
+    "x": 0.5478249788801861,
+    "y": 0.0041423814177001805,
+    "w": 0.1063849258422852
+   },
+   {
+    "t": "Donate now and bring light to 45 million",
+    "h": 0.02380952444690021,
+    "x": 0.5494186010141175,
+    "y": 0.059523809211289636,
+    "w": 0.34738372802734385
+   },
+   {
+    "t": "Aamasswians Nappeulng.",
+    "h": 0.022222222222222143,
+    "x": 0.5232558127998836,
+    "y": 0.23976608137787025,
+    "w": 0.29796511840820317
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative use of braille-like texture for an outdoor ad, engaging the blind and sighted."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Help them see what's happening.",
+   "why_it_won": "Innovative use of braille-like texture for visual and tactile engagement, effectively conveying the message of sight."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative use of braille-like texture for a visually impaired audience, creating an immersive and empathetic experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Tactile art lets blind feel images, powerfully merging form and cause."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Help them see what's happening.",
+   "why_it_won": "Tactile art lets sighted feel blindness—powerful empathy trigger."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Tactile art lets blind feel images, powerfully merging form and function."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative approach to raise awareness for blindness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Help them see what's happening.",
+   "why_it_won": "Innovative tactile design raises awareness for blindness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness for blindness through tactile art."
+  }
+ }
+}

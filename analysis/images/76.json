@@ -1,0 +1,211 @@
+{
+ "id": "76",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Wheel",
+ "md5": "48a986069a5b9229ac5528356602cd0d",
+ "px": 468,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/066c.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:57:10",
+ "A": {
+  "px_w": 468,
+  "px_h": 1422,
+  "aspect": 0.329,
+  "white_share": 0.847,
+  "dark_share": 0.046,
+  "saturation": 0.011,
+  "edge_density": 0.08,
+  "text_area": 0.243,
+  "h_seams": 22,
+  "v_seams": 9,
+  "dominant": "#E2E2E3"
+ },
+ "B": {
+  "ocr_blocks": 31,
+  "ocr_chars": 342,
+  "ocr_zh": 0,
+  "ocr_latin": 331,
+  "zh_share": 0.0,
+  "headline_h": 0.0554,
+  "median_h": 0.0199,
+  "type_ratio": 2.78,
+  "text_coverage": 0.234,
+  "ocr_text": "SILVER y HV 211145 Advertiser MASS TRANSIT RAILWAY CORPORATICN Product/Service UNDERGROUND RAILWAY Entry Title WHEEL Agency J. WALTER THOMPSON HK LTD Creative Director GARY CHUI/STANLEY WONG Writer GARY CHUI/DEBORAH HOSKING Art Director STANLEY WONG Client Sereice BENJAMIN NG/TOM KAO Agency Producer SODY KO Production House MOVIOLA Director MAISY CHOI Cameraman RICHARD WONG Editor CHAN CHUN YAT",
+  "blocks": [
+   {
+    "t": "211145",
+    "h": 0.055361944198608404,
+    "x": 0.42222421922284353,
+    "y": 0.7257454649387569,
+    "w": 0.28653227739421067
+   },
+   {
+    "t": "HV",
+    "h": 0.038518405914306664,
+    "x": 0.2473526692507877,
+    "y": 0.7526283314299478,
+    "w": 0.11296040961082943
+   },
+   {
+    "t": "J. WALTER THOMPSON HK LTD",
+    "h": 0.025132058143615743,
+    "x": 0.13222495110634286,
+    "y": 0.4984451137722684,
+    "w": 0.7478019459269329
+   },
+   {
+    "t": "Art Director",
+    "h": 0.02189799308776852,
+    "x": 0.37832334516593935,
+    "y": 0.37535237348455497,
+    "w": 0.2683533085878135
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.021495685577392565,
+    "x": 0.33271266544689676,
+    "y": 0.2774200825342359,
+    "w": 0.35960332528436073
+   },
+   {
+    "t": "GARY CHUI/DEBORAH HOSKING",
+    "h": 0.02144541168212888,
+    "x": 0.12052765347506518,
+    "y": 0.4033785960570533,
+    "w": 0.7798178072758358
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.02120717430114749,
+    "x": 0.3955639814050564,
+    "y": 0.5681635361649701,
+    "w": 0.22970536994354335
+   },
+   {
+    "t": "MOVIOLA",
+    "h": 0.020860599517822265,
+    "x": 0.38738197580676786,
+    "y": 0.21080257710078343,
+    "w": 0.2502360474374881
+   },
+   {
+    "t": "MAISY CHOI",
+    "h": 0.020846963882446334,
+    "x": 0.349620334138446,
+    "y": 0.16295478053464763,
+    "w": 0.32194301060267855
+   },
+   {
+    "t": "Director",
+    "h": 0.02073972606658936,
+    "x": 0.42500000207632826,
+    "y": 0.18199999999778438,
+    "w": 0.1791666604827602
+   },
+   {
+    "t": "Writer",
+    "h": 0.020712328910827638,
+    "x": 0.4374999974425292,
+    "y": 0.42328767143848023,
+    "w": 0.14583333719827485
+   },
+   {
+    "t": "Editor",
+    "h": 0.020698630332946832,
+    "x": 0.4458333325562142,
+    "y": 0.08630137001867433,
+    "w": 0.1416666674396549
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It simply lists credits for an award-winning campaign."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "This is an award entry board, not an advertisement. It presents information clearly and concisely."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image is a silver award for an underground railway advertisement titled \"WHEEL\"."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: coin as wheel for railway award."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "Clever visual pun: coin as wheel, honoring transit design with award."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: coin as wheel for subway, minimalist elegance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of urban transport."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Wheel of Progress",
+   "why_it_won": "Effective visual metaphor for transportation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of the underground railway."
+  }
+ }
+}

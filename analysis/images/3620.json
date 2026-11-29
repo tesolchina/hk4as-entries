@@ -1,0 +1,155 @@
+{
+ "id": "3620",
+ "year": 2018,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group, HK",
+ "advertiser": "Birdland (Hong Kong) Ltd",
+ "title": "Dragster",
+ "md5": "1c5c64ef1d0885ed6b383845019ff302",
+ "px": 2821,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2018/A-10-0047_1__KFC_Dragster%20print.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:35:04",
+ "A": {
+  "px_w": 2821,
+  "px_h": 2000,
+  "aspect": 1.411,
+  "white_share": 0.003,
+  "dark_share": 0.31,
+  "saturation": 0.41,
+  "edge_density": 0.058,
+  "text_area": 0.184,
+  "h_seams": 9,
+  "v_seams": 0,
+  "dominant": "#644A43"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 16,
+  "ocr_zh": 0,
+  "ocr_latin": 15,
+  "zh_share": 0.0,
+  "headline_h": 0.0604,
+  "median_h": 0.0574,
+  "type_ratio": 1.05,
+  "text_coverage": 0.015,
+  "ocr_text": "CNaL HOT& KFC SPICY",
+  "blocks": [
+   {
+    "t": "CNaL",
+    "h": 0.06041164207458494,
+    "x": 0.4229888638121548,
+    "y": 0.7013635121023974,
+    "w": 0.09237198319357393
+   },
+   {
+    "t": "SPICY",
+    "h": 0.058444080352783256,
+    "x": 0.9023000472844188,
+    "y": 0.030006865584184417,
+    "w": 0.07703488875077524
+   },
+   {
+    "t": "HOT&",
+    "h": 0.05642431831359862,
+    "x": 0.9043007342293298,
+    "y": 0.07539776718263047,
+    "w": 0.0702811389168807
+   },
+   {
+    "t": "KFC",
+    "h": 0.020631147384643556,
+    "x": 0.8779069767928587,
+    "y": 0.02649999982970186,
+    "w": 0.03197674443753873
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually striking and clever, it perfectly conveys the \"hot and spicy\" message with a dynamic, memorable image."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visually striking, clearly communicates \"hot & spicy\" with an exciting, dynamic image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually striking exaggeration of \"hot & spicy\" with fried chicken as jet fuel. Dynamic and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Fried chicken exhaust visual pun sells spicy speed"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Visual pun merges speed and spice; bold, memorable, brand-aligned."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Fried chicken exhaust humorously implies extreme spice and speed."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative blend of racing and food imagery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Fuel Your Drive with Flavor",
+   "why_it_won": "Creative use of humor to connect food and speed."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of food to depict speed."
+  }
+ }
+}

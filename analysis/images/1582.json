@@ -1,0 +1,126 @@
+{
+ "id": "1582",
+ "year": 2006,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Medecins Sans Frontieres HK",
+ "title": "Medicine Bag",
+ "md5": "5f9df8c283523e713f3f6d6d0b08338c",
+ "px": 365,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/070.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:44:17",
+ "A": {
+  "px_w": 365,
+  "px_h": 543,
+  "aspect": 0.672,
+  "white_share": 0.071,
+  "dark_share": 0.0,
+  "saturation": 0.179,
+  "edge_density": 0.04,
+  "text_area": 0.125,
+  "h_seams": 7,
+  "v_seams": 5,
+  "dominant": "#635E5B"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Documents the creative process and physical output of a design project, showcasing the evolution of ideas."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "Medicine bag",
+   "why_it_won": "The ad effectively documents the use of the medicine bag in various settings, showcasing its practical application."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The layout effectively presents multiple related images and text, creating a cohesive and informative display."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Compelling documentary layout with layered visual storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Strong visual narrative through curated documentary photos"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Compelling narrative through sequential documentary photos."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Showcased innovative design process and creativity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Effective presentation of design process."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcases the process of documentation effectively."
+  }
+ }
+}

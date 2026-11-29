@@ -1,0 +1,211 @@
+{
+ "id": "1048",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "CTI",
+ "title": "CTI Superman",
+ "md5": "3655fa1e945f085d30694311fbdda6d9",
+ "px": 888,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/074.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:01:46",
+ "A": {
+  "px_w": 888,
+  "px_h": 1500,
+  "aspect": 0.592,
+  "white_share": 0.497,
+  "dark_share": 0.0,
+  "saturation": 0.106,
+  "edge_density": 0.038,
+  "text_area": 0.096,
+  "h_seams": 38,
+  "v_seams": 11,
+  "dominant": "#E7E3D9"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 192,
+  "ocr_zh": 61,
+  "ocr_latin": 65,
+  "zh_share": 0.484,
+  "headline_h": 0.0523,
+  "median_h": 0.0178,
+  "type_ratio": 2.94,
+  "text_coverage": 0.091,
+  "ocr_text": "CIF～殺價 1唱：CTI～殺價！ GO, Go, Ler's GO 3|唱：Go，Go，Let's Go， ／藥底價」 無底，殺價！ 5唱：無底～殺價！ 無底～殺價！ 殺到去英、美、澳、加 2｜唱：殺到去英，美，澳，加， 美國，Canada 三毫八 澳洲，英國 thirty eight cents。 GO, GiO, LAT's Go 4唱：CTI價更low！ 6｜芳日：登記熱線：2272 1666 字幕：登記熱線：2272 1666",
+  "blocks": [
+   {
+    "t": "／藥底價」",
+    "h": 0.05232652282714845,
+    "x": 0.10579283855533773,
+    "y": 0.1731296429065874,
+    "w": 0.29079396015888936
+   },
+   {
+    "t": "CIF～殺價",
+    "h": 0.024658975601196342,
+    "x": 0.17091315833524484,
+    "y": 0.7768745458267314,
+    "w": 0.1923655432623786
+   },
+   {
+    "t": "GO, Go, Ler's GO",
+    "h": 0.02204651165008542,
+    "x": 0.13235294357399574,
+    "y": 0.43895348807384293,
+    "w": 0.24019607337745458
+   },
+   {
+    "t": "GO, GiO, LAT's Go",
+    "h": 0.02200000000000002,
+    "x": 0.6225490207376327,
+    "y": 0.43749999970188913,
+    "w": 0.24509803668872732
+   },
+   {
+    "t": "澳洲，英國 thirty eight cents。",
+    "h": 0.02193773460388182,
+    "x": 0.5412124998038162,
+    "y": 0.679732299099544,
+    "w": 0.3512762172802074
+   },
+   {
+    "t": "殺到去英、美、澳、加",
+    "h": 0.020500000000000074,
+    "x": 0.5808823538314037,
+    "y": 0.7774999996312378,
+    "w": 0.32107842935098185
+   },
+   {
+    "t": "無底，殺價！",
+    "h": 0.019046511650085418,
+    "x": 0.16421568904017425,
+    "y": 0.10450000032573681,
+    "w": 0.18872548438407283
+   },
+   {
+    "t": "無底～殺價！",
+    "h": 0.017983263015747042,
+    "x": 0.05362973848321365,
+    "y": 0.030979298740072547,
+    "w": 0.14764248358236778
+   },
+   {
+    "t": "3|唱：Go，Go，Let's Go，",
+    "h": 0.017604650497436536,
+    "x": 0.012254907540438426,
+    "y": 0.3938953491446987,
+    "w": 0.36029411006618195
+   },
+   {
+    "t": "1唱：CTI～殺價！",
+    "h": 0.017593023300170874,
+    "x": 0.014705880223242545,
+    "y": 0.7294999998328322,
+    "w": 0.23284314129803632
+   },
+   {
+    "t": "5唱：無底～殺價！",
+    "h": 0.016220930576324455,
+    "x": 0.012254897290985705,
+    "y": 0.05499999954257939,
+    "w": 0.2426470679205817
+   },
+   {
+    "t": "6｜芳日：登記熱線：2272 1666",
+    "h": 0.016220930576324455,
+    "x": 0.4975490135884469,
+    "y": 0.054999999544500966,
+    "w": 0.3725490312318544
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses action figures to represent the brand's competitive pricing, making it engaging and memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "CTI~殺價!",
+   "why_it_won": "Dynamic imagery and clear messaging effectively convey aggressive pricing, making it memorable and impactful."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses exaggerated superhero imagery to convey a sense of urgency and power in its message about low prices."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Action-packed parody with bold pricing punchline"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "CTI～殺價",
+   "why_it_won": "Action-packed parody with bold pricing hooks and visual humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Action-packed, humorous, and memorable campaign for price war."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "Go, Go, Let's Go",
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements and humor."
+  }
+ }
+}

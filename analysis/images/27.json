@@ -1,0 +1,141 @@
+{
+ "id": "27",
+ "year": 1991,
+ "group": "Promo & Direct",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Le Meridien ",
+ "title": "",
+ "md5": "d170f7de198e277d23a91becebfdc218",
+ "px": 807,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/025a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:52:29",
+ "A": {
+  "px_w": 807,
+  "px_h": 544,
+  "aspect": 1.483,
+  "white_share": 0.093,
+  "dark_share": 0.006,
+  "saturation": 0.188,
+  "edge_density": 0.06,
+  "text_area": 0.177,
+  "h_seams": 10,
+  "v_seams": 13,
+  "dominant": "#B1958E"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 10,
+  "ocr_zh": 0,
+  "ocr_latin": 8,
+  "zh_share": 0.0,
+  "headline_h": 0.0446,
+  "median_h": 0.0288,
+  "type_ratio": 1.55,
+  "text_coverage": 0.004,
+  "ocr_text": "MERIDIEN ●1",
+  "blocks": [
+   {
+    "t": "MERIDIEN",
+    "h": 0.044637747971169706,
+    "x": 0.28955318120824236,
+    "y": 0.14986070528235884,
+    "w": 0.07555783081054684
+   },
+   {
+    "t": "●1",
+    "h": 0.012931037019905056,
+    "x": 0.21511627849688864,
+    "y": 0.21767241274004745,
+    "w": 0.01598837280273438
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of shadow puppetry to evoke elegance and cultural richness for a hotel opening."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Le Meridien Jakarta Opens. Bravo!",
+   "why_it_won": "The use of a traditional art form (shadow puppet) to announce a new hotel opening is culturally relevant and visually engaging."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The use of shadow puppets and vibrant colors creates a dynamic and engaging visual, effectively promoting the opera event."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic 3D illustration elevates luxury hotel launch with theatrical flair."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Le Meridien Jakarta Opens. Bravo!",
+   "why_it_won": "Dramatic 3D illustration elevates hotel launch with theatrical flair."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold 3D design merges art and luxury branding seamlessly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of illustration to convey elegance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Le Meridien Jakarta Opens... Bravo!",
+   "why_it_won": "Creative use of illustration and design elements."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a story."
+  }
+ }
+}

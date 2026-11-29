@@ -1,0 +1,211 @@
+{
+ "id": "273",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Man On Toshiba",
+ "title": "Incomplete Character - Cold Wind",
+ "md5": "013bcb684af3a813fe2e723a0ec3de69",
+ "px": 612,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/070.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:08:43",
+ "A": {
+  "px_w": 612,
+  "px_h": 916,
+  "aspect": 0.668,
+  "white_share": 0.602,
+  "dark_share": 0.001,
+  "saturation": 0.182,
+  "edge_density": 0.037,
+  "text_area": 0.109,
+  "h_seams": 13,
+  "v_seams": 20,
+  "dominant": "#C3D3EE"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 95,
+  "ocr_zh": 56,
+  "ocr_latin": 20,
+  "zh_share": 0.737,
+  "headline_h": 0.0132,
+  "median_h": 0.0075,
+  "type_ratio": 1.76,
+  "text_coverage": 0.01,
+  "ocr_text": "冷氣脂隊東芝 冷屬郁層復一 四食動比身区具不製 ※XKA産： 托肉な右す ★芝M口 【朝菜り4 注内袋・き コ •全熱料 に用縄A約計 HUak・v32。 約上H可量設，歡麼汁作五，四强有才 料容素 TOSHIBANN",
+  "blocks": [
+   {
+    "t": "冷氣脂隊東芝",
+    "h": 0.01323255825042724,
+    "x": 0.8043478275937437,
+    "y": 0.9169999998069821,
+    "w": 0.10434782290886979
+   },
+   {
+    "t": "TOSHIBANN",
+    "h": 0.013220930099487327,
+    "x": 0.7826086977267408,
+    "y": 0.05800000004333039,
+    "w": 0.14347825649969592
+   },
+   {
+    "t": "冷屬郁層復一",
+    "h": 0.013081395149231012,
+    "x": 0.7978260848636121,
+    "y": 0.8909883722054046,
+    "w": 0.11956522136391279
+   },
+   {
+    "t": "コ",
+    "h": 0.011627906799316468,
+    "x": 0.8130434784229457,
+    "y": 0.4389534886061558,
+    "w": 0.01956521679541312
+   },
+   {
+    "t": "四食動比身区具不製",
+    "h": 0.010220930099487324,
+    "x": 0.8108695658831666,
+    "y": 0.7412790699298533,
+    "w": 0.09130434504526097
+   },
+   {
+    "t": "•全熱料",
+    "h": 0.007500000000000062,
+    "x": 0.9021739134313587,
+    "y": 0.2950000000519478,
+    "w": 0.03260869465902183
+   },
+   {
+    "t": "※XKA産：",
+    "h": 0.007499999999999951,
+    "x": 0.7782608683040448,
+    "y": 0.713499999995125,
+    "w": 0.050000002284249945
+   },
+   {
+    "t": "約上H可量設，歡麼汁作五，四强有才",
+    "h": 0.007499999999999951,
+    "x": 0.7760869550241403,
+    "y": 0.24850000003831452,
+    "w": 0.15869565495473892
+   },
+   {
+    "t": "托肉な右す",
+    "h": 0.007267441749572834,
+    "x": 0.7782608701517283,
+    "y": 0.6904069768169356,
+    "w": 0.04565217252263054
+   },
+   {
+    "t": "★芝M口",
+    "h": 0.007267441749572834,
+    "x": 0.7782608700460191,
+    "y": 0.6438953489140302,
+    "w": 0.03913043359082624
+   },
+   {
+    "t": "に用縄A約計",
+    "h": 0.007267441749572834,
+    "x": 0.7782608684093641,
+    "y": 0.2718023256513764,
+    "w": 0.056521741216054244
+   },
+   {
+    "t": "料容素",
+    "h": 0.007267441749572834,
+    "x": 0.7782608699259238,
+    "y": 0.22529069776014576,
+    "w": 0.03260869465902183
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of typography to form a house, symbolizing home comfort and the product's benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "冷無關係東芝 冷風都儲埋一適",
+   "why_it_won": "Strong visual metaphor for air conditioning, using negative space to form Chinese characters related to cooling."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The design uses negative space to form a house, creating a clever and memorable visual for a home appliance brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typographic pun visually embodies product function with minimalist elegance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Bold typographic illusion creates memorable brand impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typographic play creates visual pun with high clarity and impact."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of typography to convey the message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Toshiba: Innovation in Every Detail",
+   "why_it_won": "Strong visual identity and effective communication."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of typography and color."
+  }
+ }
+}

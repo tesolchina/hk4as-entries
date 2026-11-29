@@ -1,0 +1,163 @@
+{
+ "id": "846",
+ "year": 1998,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Light Rail Transit ",
+ "title": "Tai-Chi",
+ "md5": "4ef7223127d69ce69ed5f271e109860f",
+ "px": 1844,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/043.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:46:22",
+ "A": {
+  "px_w": 1844,
+  "px_h": 893,
+  "aspect": 2.065,
+  "white_share": 0.201,
+  "dark_share": 0.296,
+  "saturation": 0.294,
+  "edge_density": 0.125,
+  "text_area": 0.506,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#967D69"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 30,
+  "ocr_zh": 17,
+  "ocr_latin": 11,
+  "zh_share": 0.607,
+  "headline_h": 0.0602,
+  "median_h": 0.024,
+  "type_ratio": 2.51,
+  "text_coverage": 0.015,
+  "ocr_text": "KGB 輕鐵 Ligh Rait. 密密相見嶽。 輕便洗 路 輕鬆方便之道",
+  "blocks": [
+   {
+    "t": "輕鐵 Ligh Rait.",
+    "h": 0.060226889681225027,
+    "x": 0.8196619063539053,
+    "y": 0.8547869555942568,
+    "w": 0.1426451263427735
+   },
+   {
+    "t": "KGB",
+    "h": 0.039256198347107474,
+    "x": 0.10029069778955403,
+    "y": 0.8708677690573223,
+    "w": 0.02325581359863281
+   },
+   {
+    "t": "密密相見嶽。",
+    "h": 0.024024023497400182,
+    "x": 0.34156976868611133,
+    "y": 0.0030030032870252965,
+    "w": 0.11191860198974607
+   },
+   {
+    "t": "路",
+    "h": 0.024024023497400182,
+    "x": 0.5174418604811558,
+    "y": 0.0030030035666150923,
+    "w": 0.011627906799316357
+   },
+   {
+    "t": "輕鬆方便之道",
+    "h": 0.021021021299125753,
+    "x": 0.5465116295383912,
+    "y": 0.006006005887562393,
+    "w": 0.09593022918701166
+   },
+   {
+    "t": "輕便洗",
+    "h": 0.018018017130449815,
+    "x": 0.4622093026596375,
+    "y": 0.006006006480855697,
+    "w": 0.05232558059692388
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a group photo of tai chi practitioners to promote Light Rail as a convenient transport option."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "輕鐵 Light Rail",
+   "why_it_won": "Effectively uses a community group to promote public transport, implying accessibility and convenience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The image documents a group of people, likely a tai chi sword class, with text providing context about the event and location."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Celebrates community spirit with authentic group portrait and cultural context."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "輕鐵 Light Rail",
+   "why_it_won": "Authentic community moment, subtle transit branding, cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Celebrates community spirit through authentic group portrait with cultural context."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Community Spirit in Action",
+   "why_it_won": "Showcases unity and cultural heritage effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of community and tradition."
+  }
+ }
+}

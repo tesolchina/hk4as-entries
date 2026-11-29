@@ -1,0 +1,148 @@
+{
+ "id": "1166",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Advertising",
+ "advertiser": "American Online ",
+ "title": "Cinema",
+ "md5": "fb42d1b886450d880ad439d140e8d312",
+ "px": 1028,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/101.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:13:58",
+ "A": {
+  "px_w": 1028,
+  "px_h": 1168,
+  "aspect": 0.88,
+  "white_share": 0.103,
+  "dark_share": 0.0,
+  "saturation": 0.115,
+  "edge_density": 0.029,
+  "text_area": 0.062,
+  "h_seams": 30,
+  "v_seams": 14,
+  "dominant": "#B1A2A1"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 24,
+  "ocr_zh": 2,
+  "ocr_latin": 16,
+  "zh_share": 0.111,
+  "headline_h": 0.186,
+  "median_h": 0.1068,
+  "type_ratio": 1.74,
+  "text_coverage": 0.019,
+  "ocr_text": "文院 STaAliic Cinct 7:30p.ml.",
+  "blocks": [
+   {
+    "t": "STaAliic Cinct",
+    "h": 0.18600616455078123,
+    "x": 0.41274973052983627,
+    "y": 0.45879759390652297,
+    "w": 0.056866236166520534
+   },
+   {
+    "t": "7:30p.ml.",
+    "h": 0.10682152557373048,
+    "x": 0.5434306393237559,
+    "y": 0.537077422138995,
+    "w": 0.054614361849698145
+   },
+   {
+    "t": "文院",
+    "h": 0.04941860580444335,
+    "x": 0.38118811489223525,
+    "y": 0.5726744182526409,
+    "w": 0.044554463299837976
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The dominant panel shows a hand holding a cinema ticket over a seating chart, suggesting a simple, direct message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The dominant image clearly shows a cinema ticket and seating plan, conveying the subject directly."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The image effectively documents the process of buying movie tickets, showing the ticket and seating chart."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Nostalgic cinema experience with emotional family moments captured."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Nostalgic cinema ticket evokes shared memory and emotional connection."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Nostalgic cinema experience captured with emotional warmth and detail."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative depiction of ticket purchasing experience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Enjoy the Show with Friends",
+   "why_it_won": "Creative depiction of social experiences."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of a unique cultural experience."
+  }
+ }
+}

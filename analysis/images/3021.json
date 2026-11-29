@@ -1,0 +1,183 @@
+{
+ "id": "3021",
+ "year": 2010,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Organic Town",
+ "title": "Organic Poo Campaign",
+ "md5": "253d4471d24fdef790b4e1ba2bbb3d7c",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/A-11-0093_1__Organic%20Town%20Orchard%20Fruit.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:10:23",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2404,
+  "aspect": 1.414,
+  "white_share": 0.001,
+  "dark_share": 0.012,
+  "saturation": 0.057,
+  "edge_density": 0.018,
+  "text_area": 0.053,
+  "h_seams": 18,
+  "v_seams": 27,
+  "dominant": "#BBC0BB"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 116,
+  "ocr_zh": 3,
+  "ocr_latin": 100,
+  "zh_share": 0.029,
+  "headline_h": 0.0384,
+  "median_h": 0.0187,
+  "type_ratio": 2.05,
+  "text_coverage": 0.01,
+  "ocr_text": "有機堂 ORGANIC TOwN Shop B4, Basement One, Laguna Plaza DOORGANIC BABY FOOD PREMIUM ORGANIC BABY FOOD］ Orchard Fruit Peekaboo TNT 402 11301 8",
+  "blocks": [
+   {
+    "t": "有機堂",
+    "h": 0.03835681274210945,
+    "x": 0.01959937572961062,
+    "y": 0.9402580655671644,
+    "w": 0.06490197574391085
+   },
+   {
+    "t": "Orchard Fruit",
+    "h": 0.021228047654950122,
+    "x": 0.8865775525578591,
+    "y": 0.04277406655143057,
+    "w": 0.06986815059886253
+   },
+   {
+    "t": "ORGANIC TOwN",
+    "h": 0.018718801996672307,
+    "x": 0.017441861512552267,
+    "y": 0.9217970046618433,
+    "w": 0.08430232328527114
+   },
+   {
+    "t": "DOORGANIC BABY FOOD",
+    "h": 0.018718801996672196,
+    "x": 0.8822674434595161,
+    "y": 0.15806988366459684,
+    "w": 0.08284883386948527
+   },
+   {
+    "t": "Peekaboo",
+    "h": 0.018718801996672196,
+    "x": 0.9011627916948382,
+    "y": 0.0287021631976474,
+    "w": 0.052325578577378185
+   },
+   {
+    "t": "TNT 402 11301 8",
+    "h": 0.015426051795185192,
+    "x": 0.8657118563544707,
+    "y": 0.013046227273897704,
+    "w": 0.02878615659825945
+   },
+   {
+    "t": "Shop B4, Basement One, Laguna Plaza",
+    "h": 0.012320328869557806,
+    "x": 0.015988372641079655,
+    "y": 0.911704311962881,
+    "w": 0.08575581270105698
+   },
+   {
+    "t": "PREMIUM ORGANIC BABY FOOD］",
+    "h": 0.010399334442595665,
+    "x": 0.8880813950659993,
+    "y": 0.0944259566804092,
+    "w": 0.0755813957663144
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a miniature landscape on a diaper to symbolize natural, organic baby food, creating a memorable visual metaphor."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses a visual pun to suggest natural, healthy baby food, contrasting with typical diaper contents."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a natural landscape in a diaper effectively communicates the organic nature of the baby food."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Miniature orchard in diaper visually links purity and organic baby food."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Miniature orchard in diaper visually links purity and organic baby food."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Diaper becomes organic orchard—clever visual pun for baby food brand."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative use of materials to convey organic freshness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Nature's Goodness in Every Bite",
+   "why_it_won": "Clever use of imagery to convey organic quality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of materials to convey a message."
+  }
+ }
+}

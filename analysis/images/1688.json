@@ -1,0 +1,141 @@
+{
+ "id": "1688",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "TBWA\\CHINA",
+ "advertiser": "adidas",
+ "title": "adidas Olympic TVC- Hu Jia",
+ "md5": "b00720149c2cde9f177363259859724b",
+ "px": 601,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/196.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:49:55",
+ "A": {
+  "px_w": 601,
+  "px_h": 610,
+  "aspect": 0.985,
+  "white_share": 0.085,
+  "dark_share": 0.0,
+  "saturation": 0.122,
+  "edge_density": 0.022,
+  "text_area": 0.057,
+  "h_seams": 23,
+  "v_seams": 20,
+  "dominant": "#CABFB3"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 23,
+  "ocr_zh": 1,
+  "ocr_latin": 19,
+  "zh_share": 0.05,
+  "headline_h": 0.0295,
+  "median_h": 0.0206,
+  "type_ratio": 1.43,
+  "text_coverage": 0.007,
+  "ocr_text": "ミ定スを IMPOSSIBLEIS NOTHING",
+  "blocks": [
+   {
+    "t": "IMPOSSIBLEIS NOTHING",
+    "h": 0.02949999999999997,
+    "x": 0.6238938021646506,
+    "y": 0.1800000001265213,
+    "w": 0.21828909162337407
+   },
+   {
+    "t": "ミ定スを",
+    "h": 0.011627914428711028,
+    "x": 0.7050147494258002,
+    "y": 0.1773255777856445,
+    "w": 0.04572271356727875
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually compelling, it uses surreal imagery to powerfully convey the brand's aspirational message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Visually compelling and aspirational, effectively conveying the brand's message of overcoming challenges."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively uses surreal imagery to convey the idea that with determination, anything is possible, resonating with the brand's message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphors for overcoming limits, unified by bold slogan."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Visually epic, emotionally charged, and universally resonant with bold minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for overcoming limits, unified by bold slogan."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful imagery conveying determination and overcoming challenges."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Strong visual narrative of overcoming challenges."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Inspires belief in overcoming challenges."
+  }
+ }
+}

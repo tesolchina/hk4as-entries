@@ -1,0 +1,211 @@
+{
+ "id": "172",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "The Ball Partnership",
+ "advertiser": "Intel Semiconductor Ltd",
+ "title": "Shark/Arrow/Chain/Ladder",
+ "md5": "ae615f6dc838845452bb294fc463ef40",
+ "px": 1805,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/038.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:01:10",
+ "A": {
+  "px_w": 1805,
+  "px_h": 1358,
+  "aspect": 1.329,
+  "white_share": 0.26,
+  "dark_share": 0.175,
+  "saturation": 0.231,
+  "edge_density": 0.028,
+  "text_area": 0.11,
+  "h_seams": 26,
+  "v_seams": 9,
+  "dominant": "#7C8492"
+ },
+ "B": {
+  "ocr_blocks": 20,
+  "ocr_chars": 696,
+  "ocr_zh": 0,
+  "ocr_latin": 653,
+  "zh_share": 0.0,
+  "headline_h": 0.031,
+  "median_h": 0.012,
+  "type_ratio": 2.59,
+  "text_coverage": 0.042,
+  "ocr_text": "WHAT A COMPUTER LOOKS LIKE WITHOUT AN INTEL CHIP. Look again. It may seem impressive, but ifyour PC doesn'thavc an Intel microprocessor inside. vou Tl never see it at irs best. Because the microprocessor is the one most important 2N6. i186 and sax6 are the regIered Tral factor in how your PC performs. not to mention what soft- ware it can use. Now and in the future. And in microprocessor development. there is only one tnue leader Intel Since inventing the microprocessor. we've developed every generation of the industry standard.From the 286 and i386TM, to the exciting new i486TM chip family. Good reason why 80% of the world's PCs are already based on Intel designed architecture. So. if you want to see what your PC can really do. first make sure there's an Intel inside. intel. Tt conld make all the difference The Cxnpxter Insxle-",
+  "blocks": [
+   {
+    "t": "intel.",
+    "h": 0.030950949547138618,
+    "x": 0.8917096784174887,
+    "y": 0.07385477145279262,
+    "w": 0.049541843414306674
+   },
+   {
+    "t": "i386TM, to the exciting new i486TM chip family.",
+    "h": 0.017260739143858506,
+    "x": 0.5057396788389847,
+    "y": 0.07576169050039483,
+    "w": 0.17021395874023437
+   },
+   {
+    "t": "And in microprocessor development. there is only one",
+    "h": 0.016694605350494385,
+    "x": 0.28769277803728155,
+    "y": 0.07565578999245126,
+    "w": 0.1963976593017578
+   },
+   {
+    "t": "factor in how your PC performs. not to mention what soft-",
+    "h": 0.015444014934783201,
+    "x": 0.27034883447317837,
+    "y": 0.10424710450712038,
+    "w": 0.2136627960205078
+   },
+   {
+    "t": "what your PC can really do. first make",
+    "h": 0.013962765957446832,
+    "x": 0.7340116274610222,
+    "y": 0.09042553196847836,
+    "w": 0.14098837280273446
+   },
+   {
+    "t": "Look again.",
+    "h": 0.013810599103887045,
+    "x": 0.061021523239241544,
+    "y": 0.10602906340787188,
+    "w": 0.04510811614990235
+   },
+   {
+    "t": "WHAT A COMPUTER LOOKS LIKE WITHOUT AN INTEL CHIP.",
+    "h": 0.013626468308428508,
+    "x": 0.5581395348104787,
+    "y": 0.31648936158725194,
+    "w": 0.375
+   },
+   {
+    "t": "Good reason why 80% of the world's PCs are already",
+    "h": 0.013513513067935357,
+    "x": 0.526162791122171,
+    "y": 0.06370656393694463,
+    "w": 0.19476744079589847
+   },
+   {
+    "t": "based on Intel designed architecture. So. if you want to see",
+    "h": 0.013513513067935357,
+    "x": 0.7267441838322959,
+    "y": 0.10424710447538665,
+    "w": 0.22093023681640622
+   },
+   {
+    "t": "It may seem impressive, but ifyour PC doesn'thavc an",
+    "h": 0.01196808510638292,
+    "x": 0.06104651065832232,
+    "y": 0.09242021284671942,
+    "w": 0.1962209320068359
+   },
+   {
+    "t": "ware it can use. Now and in the future.",
+    "h": 0.01196808510638292,
+    "x": 0.27034883820119454,
+    "y": 0.09242021285012625,
+    "w": 0.1395348815917969
+   },
+   {
+    "t": "every generation of the industry standard.From the 286 and",
+    "h": 0.01196808510638292,
+    "x": 0.5072674473757722,
+    "y": 0.09242021298664027,
+    "w": 0.21220928955078122
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a shark to represent a powerful but incomplete computer, creating a memorable visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHAT A COMPUTER LOOKS LIKE WITHOUT AN INTEL CHIP.",
+   "why_it_won": "The image of a shark creates a powerful, visceral metaphor for a computer lacking Intel, effectively conveying urgency and risk."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The striking visual of a shark combined with the text creates a powerful, memorable, and urgent message about the necessity of Intel chips."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shark mouth = PC without Intel chip. Brutal, memorable visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "WHAT A COMPUTER LOOKS LIKE WITHOUT AN INTEL CHIP.",
+   "why_it_won": "Shark as failed PC: bold visual pun, ironic text, unforgettable tech metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shark = weak PC; visual pun powerfully sells Intel’s necessity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun highlighting the importance of Intel chips."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "WHAT A COMPUTER LOOKS LIKE WITHOUT AN INTEL CHIP.",
+   "why_it_won": "Clever visual metaphor for performance without Intel."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative visual metaphor for technology without Intel."
+  }
+ }
+}

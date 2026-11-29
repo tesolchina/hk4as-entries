@@ -1,0 +1,142 @@
+{
+ "id": "3679",
+ "year": 2019,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Cheil Worldwide Hong Kong",
+ "advertiser": "Chupa Chups (Snack To Home Limited)",
+ "title": "Tidy-up",
+ "md5": "19c141c4bbf2f5b735dca0375a26f0b5",
+ "px": 2121,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/A-2-0012_1__Tidy-up.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:37:07",
+ "A": {
+  "px_w": 2121,
+  "px_h": 3000,
+  "aspect": 0.707,
+  "white_share": 0.017,
+  "dark_share": 0.028,
+  "saturation": 0.269,
+  "edge_density": 0.036,
+  "text_area": 0.109,
+  "h_seams": 31,
+  "v_seams": 5,
+  "dominant": "#B6B5AE"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 20,
+  "ocr_zh": 0,
+  "ocr_latin": 20,
+  "zh_share": 0.0,
+  "headline_h": 0.0861,
+  "median_h": 0.0246,
+  "type_ratio": 3.5,
+  "text_coverage": 0.004,
+  "ocr_text": "Chupa Chups adpse tans D",
+  "blocks": [
+   {
+    "t": "adpse tans D",
+    "h": 0.08613038126627603,
+    "x": 0.9083689909214306,
+    "y": 0.8283073920663403,
+    "w": 0.018135764708954838
+   },
+   {
+    "t": "Chups",
+    "h": 0.02460320409138994,
+    "x": 0.888601172178504,
+    "y": 0.9266518871461121,
+    "w": 0.060579995632621064
+   },
+   {
+    "t": "Chupa",
+    "h": 0.018182896931966175,
+    "x": 0.8902885420589277,
+    "y": 0.9446020015557401,
+    "w": 0.06094073440307268
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 171 (char 170)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "a sweet escape.",
+   "why_it_won": "Clever visual metaphor for escaping mundane tasks with a Chupa Chups, executed with high clarity and charm."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun of a lollipop head on a child's body, perfectly illustrating \"a sweet escape\" from chores."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Whimsical exaggeration turns chore into sweet escape, perfectly branding Chupa Chups."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "a sweet escape.",
+   "why_it_won": "Whimsical exaggeration turns chore into fantasy, perfectly embodying brand escapism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Whimsical escape from chores via candy fantasy, visually arresting and emotionally resonant."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of childhood joy and imagination."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "A sweet escape",
+   "why_it_won": "Creative use of exaggeration to convey joy."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of childhood chaos."
+  }
+ }
+}

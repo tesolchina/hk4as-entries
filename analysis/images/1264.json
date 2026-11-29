@@ -1,0 +1,126 @@
+{
+ "id": "1264",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "China Light & Power Ltd ",
+ "title": "Cowboy/Snail/Goalie/Candles",
+ "md5": "b5035d3e8aedbfcfdf1eb30a8b2f669d",
+ "px": 2376,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/069.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:19:33",
+ "A": {
+  "px_w": 2376,
+  "px_h": 1740,
+  "aspect": 1.366,
+  "white_share": 0.171,
+  "dark_share": 0.017,
+  "saturation": 0.292,
+  "edge_density": 0.059,
+  "text_area": 0.204,
+  "h_seams": 6,
+  "v_seams": 1,
+  "dominant": "#A3A57D"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a visual pun of a 'loading' child to highlight the slow speed of 56k internet versus broadband."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Kids can think faster than 56k. Oxygen Broadband",
+   "why_it_won": "Cleverly visualizes slow internet speed as a child's frustration, using a relatable and humorous scenario."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The visual pun of the loading bar and darts highlights the slow speed of 56k internet, making the ad memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Kid as cowboy with loading bar: tech speed vs child innocence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Kids can think faster than 56k. OxygenBroadband",
+   "why_it_won": "Visual metaphor of kid as loaded server; tech speed vs child innocence"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Kid as cowboy with loading bar: tech speed vs child innocence."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of children's potential."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Kids can think faster than 56k.",
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of childhood imagination."
+  }
+ }
+}

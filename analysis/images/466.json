@@ -1,0 +1,169 @@
+{
+ "id": "466",
+ "year": 1995,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Oxfam HK",
+ "title": "Refuge",
+ "md5": "6cbe7136eea3fd7d7b7fd9917cd870d5",
+ "px": 1668,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/009b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:19:57",
+ "A": {
+  "px_w": 1668,
+  "px_h": 552,
+  "aspect": 3.022,
+  "white_share": 0.475,
+  "dark_share": 0.455,
+  "saturation": 0.098,
+  "edge_density": 0.11,
+  "text_area": 0.543,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#868786"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 401,
+  "ocr_zh": 2,
+  "ocr_latin": 377,
+  "zh_share": 0.005,
+  "headline_h": 0.5681,
+  "median_h": 0.034,
+  "type_ratio": 16.71,
+  "text_coverage": 0.578,
+  "ocr_text": "REFUGEE The moment you cut oout this coupon. you give al refugee family what they need most. Refuge. Last year. millions of peeple were forced to keave their homes in the face of war and niaturill disaster. Thy w.mt nothing more thim toresume a normal hife. All they need is fintle help. HK$.300） cin give a Rwandan agricultural training Andi HKS1.950 can buikl a house tor ： a Caamlxxiaan family. Please give to Oxfam. You ran he a partner in helping these people rebuild their lives 與施",
+  "blocks": [
+   {
+    "t": "REFUGEE",
+    "h": 0.5680895110991786,
+    "x": 0.042542343308811494,
+    "y": 0.2886727744827975,
+    "w": 0.9186536254882813
+   },
+   {
+    "t": "The moment you cut oout this coupon. you give al refugee family what they need most. Refuge. Last year. millions of peeple were forced to keave their homes in the face of war and niaturill disaster. Thy w.mt nothing more thim toresume",
+    "h": 0.03894962356890075,
+    "x": 0.0427398217226351,
+    "y": 0.15628228478979567,
+    "w": 0.8372812499999999
+   },
+   {
+    "t": "與施",
+    "h": 0.03776435045317217,
+    "x": 0.8896551726656937,
+    "y": 0.1706948646131281,
+    "w": 0.0248275852203369
+   },
+   {
+    "t": "a normal hife. All they need is fintle help. HK$.300） cin give a Rwandan agricultural training",
+    "h": 0.030211480362537735,
+    "x": 0.04137931396434871,
+    "y": 0.09969788472322116,
+    "w": 0.3213793029785157
+   },
+   {
+    "t": "a Caamlxxiaan family. Please give to Oxfam. You ran he a partner in helping these people rebuild their lives",
+    "h": 0.024999998847523464,
+    "x": 0.49793102864029015,
+    "y": 0.10833333391546773,
+    "w": 0.38068966674804683
+   },
+   {
+    "t": "Andi HKS1.950 can buikl a house tor ：",
+    "h": 0.021576032177559212,
+    "x": 0.36551723999655467,
+    "y": 0.10833333310548898,
+    "w": 0.13379310607910155
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of the cut-out coupon forming the 'E' in REFUGEE powerfully links action to impact, creating an urgent call to donate."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "REFUGE",
+   "why_it_won": "Clever visual pun turning 'REFUGEE' into 'REFUGE' with a cut-out coupon, directly linking action to outcome."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of the missing 'E' in REFUGEE, replaced by a cut-out coupon, powerfully engages the viewer to take action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun turns coupon into refugee aid call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun: coupon cutout = refugee’s lost home. High-impact, minimal, unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns donation coupon into powerful refugee plea with bold type and irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful call to action for refugee support."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "REFUGE",
+   "why_it_won": "Strong call to action for humanitarian aid."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness for refugees in a compelling way."
+  }
+ }
+}

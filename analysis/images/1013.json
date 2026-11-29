@@ -1,0 +1,211 @@
+{
+ "id": "1013",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Vitasoy ",
+ "title": "DUMB",
+ "md5": "3032c57a6f105fe7f6f0d3c494f1c9c3",
+ "px": 912,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/061.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:00:29",
+ "A": {
+  "px_w": 912,
+  "px_h": 1568,
+  "aspect": 0.582,
+  "white_share": 0.577,
+  "dark_share": 0.023,
+  "saturation": 0.092,
+  "edge_density": 0.075,
+  "text_area": 0.28,
+  "h_seams": 14,
+  "v_seams": 2,
+  "dominant": "#D4CCD1"
+ },
+ "B": {
+  "ocr_blocks": 17,
+  "ocr_chars": 181,
+  "ocr_zh": 108,
+  "ocr_latin": 33,
+  "zh_share": 0.766,
+  "headline_h": 0.0446,
+  "median_h": 0.0174,
+  "type_ratio": 2.56,
+  "text_coverage": 0.091,
+  "ocr_text": "維也吗。 補習室 3｜FVO：各位，用「削」呢個字唔係 咁好，試吓用其他字代替。 Super：例句一： 技遜一等 5 | Super：例句二： 球員甲：喂，也你咁技遜一籌㗎！ Super：技遜一籌 2｜球員甲：喂，也你咁「削」㗎！ 強差人意 4|球員甲：喂，也你咁強差人意㗎！ Super：強差人意 始终有尊 維吧吧。 6|FVO：嗱，以後用字，大家就要留意 修辭嘞。 Tagline：始終有益 維他奶",
+  "blocks": [
+   {
+    "t": "始终有尊 維吧吧。",
+    "h": 0.04457045745849619,
+    "x": 0.5872898007290209,
+    "y": 0.25603535426458035,
+    "w": 0.33388794574540914
+   },
+   {
+    "t": "技遜一等",
+    "h": 0.030832574844360416,
+    "x": 0.2717515753677463,
+    "y": 0.2963569684130667,
+    "w": 0.20213275922532753
+   },
+   {
+    "t": "強差人意",
+    "h": 0.03032608795166014,
+    "x": 0.7503510746156656,
+    "y": 0.6258253281390518,
+    "w": 0.1950584490274645
+   },
+   {
+    "t": "維也吗。",
+    "h": 0.028876913070678634,
+    "x": 0.11614943572363498,
+    "y": 0.8889492354895882,
+    "w": 0.15182374515074634
+   },
+   {
+    "t": "補習室",
+    "h": 0.027111838340759364,
+    "x": 0.14685321868699655,
+    "y": 0.8628975697332044,
+    "w": 0.13023371221273625
+   },
+   {
+    "t": "Tagline：始終有益 維他奶",
+    "h": 0.02019473457336418,
+    "x": 0.5556909996847376,
+    "y": 0.05614868915909599,
+    "w": 0.2926000745845414
+   },
+   {
+    "t": "5 | Super：例句二：",
+    "h": 0.017923934936523445,
+    "x": 0.04449618892758133,
+    "y": 0.11970052204772519,
+    "w": 0.21778775244644005
+   },
+   {
+    "t": "Super：例句一：",
+    "h": 0.01768308258056639,
+    "x": 0.08439241217471752,
+    "y": 0.37810040430803926,
+    "w": 0.17781945192527113
+   },
+   {
+    "t": "Super：強差人意",
+    "h": 0.0174125604629517,
+    "x": 0.5582246413777227,
+    "y": 0.40071464030169623,
+    "w": 0.18523454174553
+   },
+   {
+    "t": "Super：技遜一籌",
+    "h": 0.016646297454833925,
+    "x": 0.08461720359647418,
+    "y": 0.035427043602888286,
+    "w": 0.1824228083554822
+   },
+   {
+    "t": "4|球員甲：喂，也你咁強差人意㗎！",
+    "h": 0.016232557773590006,
+    "x": 0.5162094749241083,
+    "y": 0.44476744200148055,
+    "w": 0.3965087313832286
+   },
+   {
+    "t": "3｜FVO：各位，用「削」呢個字唔係",
+    "h": 0.016186046123504605,
+    "x": 0.04488778001906787,
+    "y": 0.44331395361755566,
+    "w": 0.39900249468092247
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses basketball slang to promote proper language usage, linking it to the brand's educational message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "維他奶補習室",
+   "why_it_won": "Cleverly uses visual puns and wordplay to promote the brand's educational message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses visual puns and wordplay related to basketball to promote Vitamilk as a 'tutoring room' for language."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay ties basketball slang to milk’s benefit, memorable and culturally sharp."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "始終有益 維他奶",
+   "why_it_won": "Visual puns on slang + product tagline create clever, culturally resonant wordplay."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay with basketball puns, engaging and educational."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor and visual puns to engage the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "技藝一等",
+   "why_it_won": "Engaging visuals with a clear message about skill improvement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visuals to convey messages."
+  }
+ }
+}

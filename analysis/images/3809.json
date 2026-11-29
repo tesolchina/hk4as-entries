@@ -1,0 +1,190 @@
+{
+ "id": "3809",
+ "year": 2021,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Chupa Chups (Snacks to Home Limited)",
+ "title": "Joy Sticks: Claw Machine",
+ "md5": "c134fdc7bdccf1a3ba671f0acafcefd8",
+ "px": 4796,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2021/A-2-0082_1__Joy%20Stick%20-%20Claw%20Machine.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:41:03",
+ "A": {
+  "px_w": 4796,
+  "px_h": 3392,
+  "aspect": 1.414,
+  "white_share": 0.022,
+  "dark_share": 0.019,
+  "saturation": 0.327,
+  "edge_density": 0.051,
+  "text_area": 0.144,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#BB9394"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 41,
+  "ocr_zh": 0,
+  "ocr_latin": 27,
+  "zh_share": 0.0,
+  "headline_h": 0.0806,
+  "median_h": 0.0472,
+  "type_ratio": 1.71,
+  "text_coverage": 0.043,
+  "ocr_text": "※めまいマジントク！ ROUND 77 TIME 20 Joy Stick Chupa Chups",
+  "blocks": [
+   {
+    "t": "Chups",
+    "h": 0.08061518408305846,
+    "x": 0.8766734329810686,
+    "y": 0.8220610284801613,
+    "w": 0.08748790952894414
+   },
+   {
+    "t": "Joy",
+    "h": 0.07958974209607561,
+    "x": 0.3534170683570115,
+    "y": 0.49102532260867815,
+    "w": 0.07868034120589967
+   },
+   {
+    "t": "Stick",
+    "h": 0.061815291266956396,
+    "x": 0.576912563251475,
+    "y": 0.5016863787513471,
+    "w": 0.084084707593161
+   },
+   {
+    "t": "※めまいマジントク！",
+    "h": 0.048577810236648644,
+    "x": 0.06941951504355631,
+    "y": 0.24886674799390984,
+    "w": 0.21845838758680558
+   },
+   {
+    "t": "20",
+    "h": 0.04722792637465212,
+    "x": 0.18750000151586263,
+    "y": 0.13141683768125711,
+    "w": 0.09156976427350724
+   },
+   {
+    "t": "77",
+    "h": 0.04517453850402409,
+    "x": 0.0828488387278947,
+    "y": 0.13347022566960864,
+    "w": 0.09156976427350727
+   },
+   {
+    "t": "Chupa",
+    "h": 0.03905397177076941,
+    "x": 0.8851744181570231,
+    "y": 0.8911704320639663,
+    "w": 0.0784883726210821
+   },
+   {
+    "t": "ROUND",
+    "h": 0.018716287144771915,
+    "x": 0.09155354040561128,
+    "y": 0.1826336432369986,
+    "w": 0.06689291908627465
+   },
+   {
+    "t": "TIME",
+    "h": 0.016479663394109445,
+    "x": 0.20203488443754233,
+    "y": 0.18478260878164754,
+    "w": 0.043604650194682765
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a claw machine to represent the joy of Chupa Chups, with the lollipop as the prize."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "Joy Stick",
+   "why_it_won": "Clever visual pun on 'joystick' using product and context, creating a playful and memorable ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "The visual pun of \"Joy Stick\" and the vibrant, playful aesthetic effectively convey the brand's fun and sweet image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Playful fusion of candy and plush toys in claw machine"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Vivid candy fantasy transforms claw machine into joyful, crave-worthy experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Playful fusion of candy and plush toys in claw machine"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Captivating visuals that evoke nostalgia and joy."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Joy Stick: A Sweet Game",
+   "why_it_won": "Clever visual pun and vibrant colors attract attention."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the playful essence of a claw machine with vibrant colors."
+  }
+ }
+}

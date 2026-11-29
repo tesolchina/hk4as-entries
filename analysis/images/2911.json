@@ -1,0 +1,211 @@
+{
+ "id": "2911",
+ "year": 2007,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "JWT Shanghai",
+ "advertiser": "DTC",
+ "title": "Sparkle",
+ "md5": "a444d7117ed2dbb72be7f03a1edd2527",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/E-29-0339_2.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:46:10",
+ "A": {
+  "px_w": 3400,
+  "px_h": 1844,
+  "aspect": 1.844,
+  "white_share": 0.175,
+  "dark_share": 0.616,
+  "saturation": 0.522,
+  "edge_density": 0.089,
+  "text_area": 0.25,
+  "h_seams": 0,
+  "v_seams": 6,
+  "dominant": "#45434A"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 189,
+  "ocr_zh": 65,
+  "ocr_latin": 111,
+  "zh_share": 0.369,
+  "headline_h": 0.0493,
+  "median_h": 0.0286,
+  "type_ratio": 1.72,
+  "text_coverage": 0.056,
+  "ocr_text": "闪亮篇 H/L：并非每颗钻石，都能拥有FOREVERMARK 永恒印记！尊贵承诺.DTC诚意献上！ Sparkie H/IL: Not every diamond is deemed worthy enough to carry a FOREVERMARK! DTC 并非每颗钻石 都能拥有FOREVERMARK永恒印记！ 尊贵承诺•DTC诚意献上！ 自DTC，隶属戴比尔斯集 FOREVERMARK 钻石恒久远一颗永留传",
+  "blocks": [
+   {
+    "t": "并非每颗钻石",
+    "h": 0.04931805294144431,
+    "x": 0.2956819056559941,
+    "y": 0.21380251280958407,
+    "w": 0.13780285105985757
+   },
+   {
+    "t": "都能拥有FOREVERMARK永恒印记！",
+    "h": 0.03253796095444683,
+    "x": 0.18313953920947865,
+    "y": 0.17678958821857949,
+    "w": 0.3691860423368566
+   },
+   {
+    "t": "尊贵承诺•DTC诚意献上！",
+    "h": 0.03253796095444683,
+    "x": 0.23982557919696953,
+    "y": 0.13394793919667747,
+    "w": 0.2558139576631434
+   },
+   {
+    "t": "闪亮篇",
+    "h": 0.032171582451611336,
+    "x": 0.7398255815341046,
+    "y": 0.9544235922117874,
+    "w": 0.049418604233685604
+   },
+   {
+    "t": "Sparkie",
+    "h": 0.03091197210382235,
+    "x": 0.7397191668089793,
+    "y": 0.8008979019129154,
+    "w": 0.05689887551700368
+   },
+   {
+    "t": "to carry a FOREVERMARK! DTC",
+    "h": 0.030101240327714995,
+    "x": 0.7382521167713476,
+    "y": 0.7337400958863658,
+    "w": 0.1775718778722427
+   },
+   {
+    "t": "永恒印记！尊贵承诺.DTC诚意献上！",
+    "h": 0.02711496746203912,
+    "x": 0.7398255844463507,
+    "y": 0.8844902387156367,
+    "w": 0.17877906350528494
+   },
+   {
+    "t": "H/L：并非每颗钻石，都能拥有FOREVERMARK",
+    "h": 0.02680965100865562,
+    "x": 0.7398255773570742,
+    "y": 0.914209115522418,
+    "w": 0.24854651955997242
+   },
+   {
+    "t": "H/IL: Not every diamond is deemed worthy enough",
+    "h": 0.024128686321531645,
+    "x": 0.7412790707384602,
+    "y": 0.766756032181536,
+    "w": 0.24709302116842824
+   },
+   {
+    "t": "钻石恒久远一颗永留传",
+    "h": 0.013595284712288769,
+    "x": 0.6409883718770085,
+    "y": 0.05093833793838776,
+    "w": 0.05668604682473577
+   },
+   {
+    "t": "FOREVERMARK",
+    "h": 0.013404825504327755,
+    "x": 0.6409883713419485,
+    "y": 0.06434316367298087,
+    "w": 0.058139536240521594
+   },
+   {
+    "t": "自DTC，隶属戴比尔斯集",
+    "h": 0.00814321372100435,
+    "x": 0.6061046522381783,
+    "y": 0.13394793918885572,
+    "w": 0.08430232328527121
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses the visual of diamonds forming a star to convey exclusivity and aspiration for the brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "并非每颗钻石,都能拥有FOREVERMARK永恒印记!",
+   "why_it_won": "Visually striking, effectively communicates exclusivity and premium quality of the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses visual exaggeration to convey exclusivity and luxury, making the diamonds appear celestial and rare."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant visual pun elevates diamond exclusivity with cosmic sparkle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "并非每颗钻石，都能拥有FOREVERMARK永恒印记！",
+   "why_it_won": "Luxury visual metaphor elevates brand exclusivity with cosmic sparkle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant visual pun elevates diamond value through exclusivity and sparkle."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative use of diamonds to convey luxury and exclusivity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Not every diamond is deemed worthy enough",
+   "why_it_won": "Strong visual metaphor for quality and exclusivity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of diamonds to convey luxury and exclusivity."
+  }
+ }
+}

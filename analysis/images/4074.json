@@ -1,0 +1,211 @@
+{
+ "id": "4074",
+ "year": 2023,
+ "group": "Media / Integrated",
+ "medal": "Gold",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "McDonald's Hong Kong",
+ "title": "McDonald's Coffee Retirement",
+ "md5": "04572ec5c05e018451bc9df58092c4d4",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/I-132-0217_1__bCoffee%20Retirement_RGB_KamFan.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:52:52",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2000,
+  "aspect": 1.7,
+  "white_share": 0.035,
+  "dark_share": 0.538,
+  "saturation": 0.363,
+  "edge_density": 0.171,
+  "text_area": 0.568,
+  "h_seams": 1,
+  "v_seams": 3,
+  "dominant": "#504D4F"
+ },
+ "B": {
+  "ocr_blocks": 92,
+  "ocr_chars": 1745,
+  "ocr_zh": 61,
+  "ocr_latin": 1558,
+  "zh_share": 0.038,
+  "headline_h": 0.0857,
+  "median_h": 0.0165,
+  "type_ratio": 5.2,
+  "text_coverage": 0.224,
+  "ocr_text": "You only realize what you LOVE when you lose it. - Giving McDonald's coffee the love that it truly deserves Challenge： In 2023, McDonald's Hong Kong decided to institutea free permanentupgrade of its standard McDonald's coffee across all stores to McCafe coffee. But although McDonald's coffeeis one of the most consumed coffee brandsin Hong Kong, it is also the least talked about So how could we generated the mass attention that this massive coffee upgrade deserved？ Idea： We went back to a fundamental human truth - you only realize your love for something when you lose it. We decided to give our silent McDonald's coffee lovers a shock-\"McDonald's Coffeeis Retiring! It will say goodbye todayr This announcement triggered large amount of netizens express theirlove to McDonald's coffee, even created a ripple effect of organic conversations on what is happening. When conversations were at their highest, we revealed the reason behind -a free upgrade to McCafe coffee across all our stores！ McDonald's coffee is Retiring！ McDonald's cottee is Retiring！ South China Morning Post Hongkongers upset with McDonald's decision to discontinue legacy coffee drinks Slan Customers were left in shock whi",
+  "blocks": [
+   {
+    "t": "Retiring！",
+    "h": 0.08573506546020515,
+    "x": 0.415612946769777,
+    "y": 0.6888177656682719,
+    "w": 0.18657237333409926
+   },
+   {
+    "t": "lose it.",
+    "h": 0.08464518737792959,
+    "x": 0.07117111872242073,
+    "y": 0.740393455867992,
+    "w": 0.20213450712316178
+   },
+   {
+    "t": "cottee is",
+    "h": 0.07852503204345707,
+    "x": 0.436060897055199,
+    "y": 0.7383441327634512,
+    "w": 0.1331309150247013
+   },
+   {
+    "t": "90,000",
+    "h": 0.07162962722778321,
+    "x": 0.8066860486307084,
+    "y": 0.17037037219932483,
+    "w": 0.14389534445369945
+   },
+   {
+    "t": "McDonald's",
+    "h": 0.060154346466064434,
+    "x": 0.4161408394818335,
+    "y": 0.8059402302313614,
+    "w": 0.18190503288717835
+   },
+   {
+    "t": "3",
+    "h": 0.054320987701416024,
+    "x": 0.4869186050032329,
+    "y": 0.501234568149292,
+    "w": 0.03633720846737132
+   },
+   {
+    "t": "USD 2.1 million+",
+    "h": 0.04632587051391601,
+    "x": 0.0564337691167922,
+    "y": 0.06619742068215295,
+    "w": 0.18515777587890625
+   },
+   {
+    "t": "121%",
+    "h": 0.04454320907592779,
+    "x": 0.3023255835360352,
+    "y": 0.12345679103122731,
+    "w": 0.08139534445369945
+   },
+   {
+    "t": "122%",
+    "h": 0.04454320907592768,
+    "x": 0.5247093034279624,
+    "y": 0.12345679103465934,
+    "w": 0.0843023232852711
+   },
+   {
+    "t": "what you LOVE",
+    "h": 0.03711728477478027,
+    "x": 0.09447674632819826,
+    "y": 0.8493827161494197,
+    "w": 0.14389534445369945
+   },
+   {
+    "t": "You only realize",
+    "h": 0.03456790161132817,
+    "x": 0.09011627856992598,
+    "y": 0.8839506171147749,
+    "w": 0.15116279153262868
+   },
+   {
+    "t": "Time Out",
+    "h": 0.033018013000488344,
+    "x": 0.26298214776021045,
+    "y": 0.06620704293241952,
+    "w": 0.051070588055778965
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly used a fake retirement announcement to generate massive buzz and appreciation for McDonald's coffee, leading to significant sales increases."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "You only realize what you LOVE when you lose it.",
+   "why_it_won": "Cleverly used irony and public sentiment to generate massive buzz and sales for a coffee upgrade."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The campaign cleverly used irony and a sense of loss to generate massive public engagement and ultimately boost sales and brand perception."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "High-energy visuals amplify reward excitement, driving record engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "You only realize what you LOVE when you lose it.",
+   "why_it_won": "Fake retirement stunt sparked massive emotional engagement and sales surge."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Fake retirement sparked massive love, sales, and social buzz."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaged audience through shock and humor, driving significant media attention."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "McDonald's coffee is Retiring!",
+   "why_it_won": "Effective use of shock to engage audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaged audience through emotional connection and surprise."
+  }
+ }
+}

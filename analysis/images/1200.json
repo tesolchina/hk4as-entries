@@ -1,0 +1,176 @@
+{
+ "id": "1200",
+ "year": 2001,
+ "group": "Digital / Social / Interactive",
+ "medal": "Gold",
+ "agency": "Fingers 10",
+ "advertiser": "PCCW",
+ "title": "U-Mail",
+ "md5": "fc44de070eaef1f9d339d4af3d8f5401",
+ "px": 1644,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/151.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:16:16",
+ "A": {
+  "px_w": 1644,
+  "px_h": 820,
+  "aspect": 2.005,
+  "white_share": 0.265,
+  "dark_share": 0.0,
+  "saturation": 0.067,
+  "edge_density": 0.017,
+  "text_area": 0.054,
+  "h_seams": 13,
+  "v_seams": 28,
+  "dominant": "#E1D8D5"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 45,
+  "ocr_zh": 0,
+  "ocr_latin": 42,
+  "zh_share": 0.0,
+  "headline_h": 0.0324,
+  "median_h": 0.0203,
+  "type_ratio": 1.59,
+  "text_coverage": 0.006,
+  "ocr_text": "Hcu have Tvoice message 2 faxes 4e-mal Ma Mar CHLE RUsR",
+  "blocks": [
+   {
+    "t": "Mar",
+    "h": 0.03242531568110585,
+    "x": 0.7456395344874536,
+    "y": 0.36873747501641685,
+    "w": 0.018895349502563552
+   },
+   {
+    "t": "4e-mal",
+    "h": 0.024195483786787486,
+    "x": 0.11720035634785066,
+    "y": 0.613237677971344,
+    "w": 0.03863148880004884
+   },
+   {
+    "t": "Ma",
+    "h": 0.023523792236266994,
+    "x": 0.7645348837702374,
+    "y": 0.8081395347240219,
+    "w": 0.01598837184905999
+   },
+   {
+    "t": "Tvoice message",
+    "h": 0.020348837475977488,
+    "x": 0.11627906975859414,
+    "y": 0.6802325583453446,
+    "w": 0.08139534759521486
+   },
+   {
+    "t": "2 faxes",
+    "h": 0.01990312182592724,
+    "x": 0.11614664180006144,
+    "y": 0.6470251833223652,
+    "w": 0.038055553436279296
+   },
+   {
+    "t": "Hcu have",
+    "h": 0.017441860420670308,
+    "x": 0.11773255758858613,
+    "y": 0.7122093025658276,
+    "w": 0.045058139801025396
+   },
+   {
+    "t": "CHLE RUsR",
+    "h": 0.012064827229073538,
+    "x": 0.9171511634720912,
+    "y": 0.14825581383229525,
+    "w": 0.036337207794189474
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear demonstration of a new service, effectively combining visual and textual information for user understanding."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Effectively demonstrates the product's utility in a relatable, everyday scenario."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The entry effectively demonstrates the product's features through a clear, multi-panel layout, showcasing its utility and interface."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Smart visual pun merges golf with mobile email alerts."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Smart visual pun merges golf focus with mobile inbox, showing seamless work-life tech."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merging golf and email notifications."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative representation of mobile communication."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "U-Mail: Stay Connected Anywhere",
+   "why_it_won": "Innovative representation of mobile communication."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative design showcasing digital communication."
+  }
+ }
+}

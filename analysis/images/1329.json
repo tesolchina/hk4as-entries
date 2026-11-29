@@ -1,0 +1,141 @@
+{
+ "id": "1329",
+ "year": 2003,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Greenpeace",
+ "title": "Slippers",
+ "md5": "f5f367fe3f680827f4c900248d04cad5",
+ "px": 1867,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/012.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:24:13",
+ "A": {
+  "px_w": 1867,
+  "px_h": 2341,
+  "aspect": 0.798,
+  "white_share": 0.069,
+  "dark_share": 0.332,
+  "saturation": 0.241,
+  "edge_density": 0.014,
+  "text_area": 0.06,
+  "h_seams": 48,
+  "v_seams": 40,
+  "dominant": "#6C6757"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 106,
+  "ocr_zh": 0,
+  "ocr_latin": 103,
+  "zh_share": 0.0,
+  "headline_h": 0.0945,
+  "median_h": 0.0567,
+  "type_ratio": 1.67,
+  "text_coverage": 0.014,
+  "ocr_text": "Who knows whot long term effects Genetically Engineered food could have on yourfamiy GREENTEACE www.greenpeace-china.org",
+  "blocks": [
+   {
+    "t": "www.greenpeace-china.org",
+    "h": 0.0944767405496103,
+    "x": 0.040072854596019815,
+    "y": 0.8851744216038285,
+    "w": 0.010928972374958962
+   },
+   {
+    "t": "Who knows whot long term effects Genetically Engineered food could have on yourfamiy GREENTEACE",
+    "h": 0.01889534876145016,
+    "x": 0.24225864179481194,
+    "y": 0.053779069872804786,
+    "w": 0.6903461072378546
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a common household scene to evoke concern about unseen dangers, making the abstract threat of GE food personal."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Who knows what long term effects Genetically Engineered food could have on your family?",
+   "why_it_won": "Effectively uses a common household scene to evoke concern about an unseen threat to family well-being."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The image of shoes by a door, representing a family, effectively conveys the potential threat of GE food to loved ones."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shoes imply family; GE food risk lingers silently at home."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Who knows what long term effects Genetically Engineered food could have on your family?",
+   "why_it_won": "Shoes imply family; silent threat in domestic space provokes fear of unseen GMO harm."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shoes imply family; GE food risk lingers silently at home."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of footwear to convey a serious message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Who knows what long term effects Genetically Engineered food could have on your family?",
+   "why_it_won": "Strong visual metaphor for the impact of food choices."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Provokes thought on the impact of genetically engineered food."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "1780",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "The Dairy Farm Company, Limited",
+ "title": "Father & Daughter",
+ "md5": "fddef85d807b216034e6075693516834",
+ "px": 604,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/170.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:57:27",
+ "A": {
+  "px_w": 604,
+  "px_h": 807,
+  "aspect": 0.748,
+  "white_share": 0.0,
+  "dark_share": 0.0,
+  "saturation": 0.135,
+  "edge_density": 0.028,
+  "text_area": 0.075,
+  "h_seams": 29,
+  "v_seams": 5,
+  "dominant": "#9C968F"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 18,
+  "ocr_zh": 1,
+  "ocr_latin": 17,
+  "zh_share": 0.056,
+  "headline_h": 0.0191,
+  "median_h": 0.0188,
+  "type_ratio": 1.02,
+  "text_coverage": 0.005,
+  "ocr_text": "Ewellcome 提 wellcome",
+  "blocks": [
+   {
+    "t": "Ewellcome",
+    "h": 0.019125689506530708,
+    "x": 0.6757000704856838,
+    "y": 0.4577336674370863,
+    "w": 0.13792024704224293
+   },
+   {
+    "t": "提 wellcome",
+    "h": 0.01853113079071045,
+    "x": 0.6773494628471065,
+    "y": 0.1484379236556863,
+    "w": 0.10549524888635309
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The campaign uses a child's perspective to highlight the value of small savings at Wellcome."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "珍惜一文一萬 wellcome",
+   "why_it_won": "The sequential narrative effectively conveys the brand's message of value and accessibility through a child's perspective."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The sequence of images tells a story of a child's journey to a store, creating a relatable and engaging narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional journey from child to city, subtle brand integration"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Emotional narrative through everyday moments, subtle brand integration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional narrative through everyday moments, subtle brand integration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures everyday moments with emotional depth."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Every penny counts in everyday life",
+   "why_it_won": "Captures relatable moments of childhood and consumerism."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures everyday moments with a nostalgic feel."
+  }
+ }
+}

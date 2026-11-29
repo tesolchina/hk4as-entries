@@ -1,0 +1,211 @@
+{
+ "id": "72",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Wong's Kong King Ltd ",
+ "title": "Orcolite Lens",
+ "md5": "9feba95782d8b3d5b5fdfaa1c0ee3c8b",
+ "px": 452,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/065d.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:56:48",
+ "A": {
+  "px_w": 452,
+  "px_h": 1304,
+  "aspect": 0.347,
+  "white_share": 0.839,
+  "dark_share": 0.054,
+  "saturation": 0.011,
+  "edge_density": 0.081,
+  "text_area": 0.245,
+  "h_seams": 17,
+  "v_seams": 10,
+  "dominant": "#DFE0E0"
+ },
+ "B": {
+  "ocr_blocks": 29,
+  "ocr_chars": 315,
+  "ocr_zh": 0,
+  "ocr_latin": 309,
+  "zh_share": 0.0,
+  "headline_h": 0.0475,
+  "median_h": 0.0217,
+  "type_ratio": 2.19,
+  "text_coverage": 0.235,
+  "ocr_text": "SILVER KONG KONE AA Adeertiser WONG'S KONG KING LTD. Product/Sereice ORCOLITE LENS Entry Title ORCOLITE LENS Agency DDB NEEDHAM WORLDWIDE DIK LTD. Creative Director EDWARD SHEN/RONNIE WONG Writer FELIX MA Art Director ENGO TANG Agency Producer STEPHEN HUNG Production House BLEU ARC PICTURES PRODUCTION LTD. Director RICHARD AU YEUNG Editor ADRIAN BRADY Music VILI CHEN",
+  "blocks": [
+   {
+    "t": "KONG KONE",
+    "h": 0.04747072982788081,
+    "x": 0.30454964881453644,
+    "y": 0.8622547729569283,
+    "w": 0.3970939350403008
+   },
+   {
+    "t": "AA",
+    "h": 0.034678855895996064,
+    "x": 0.6907692304368549,
+    "y": 0.8308764466617378,
+    "w": 0.06740384830178037
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.02564860153198245,
+    "x": 0.37455960269864774,
+    "y": 0.5529271443417114,
+    "w": 0.2467141275103566
+   },
+   {
+    "t": "Art Director",
+    "h": 0.023678916931152427,
+    "x": 0.35353939145938845,
+    "y": 0.32414320063283,
+    "w": 0.27625454949370726
+   },
+   {
+    "t": "Agency",
+    "h": 0.023412548065185557,
+    "x": 0.4074497071527865,
+    "y": 0.5020220497959526,
+    "w": 0.17260058400266798
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.02298748302459719,
+    "x": 0.30802410878643255,
+    "y": 0.27102070984950344,
+    "w": 0.37145178187477484
+   },
+   {
+    "t": "Music",
+    "h": 0.022638263702392525,
+    "x": 0.41120445876934436,
+    "y": 0.040501677514342194,
+    "w": 0.148591077293374
+   },
+   {
+    "t": "FELIX MA",
+    "h": 0.022573683738708494,
+    "x": 0.3705052303000653,
+    "y": 0.35504263840322337,
+    "w": 0.24232287228279226
+   },
+   {
+    "t": "Writer",
+    "h": 0.02200000000000002,
+    "x": 0.41666666444567646,
+    "y": 0.378499999534607,
+    "w": 0.15416666959823033
+   },
+   {
+    "t": "VILI CHEN",
+    "h": 0.02200000000000002,
+    "x": 0.35000000055431946,
+    "y": 0.01999999976895095,
+    "w": 0.2666666652008848
+   },
+   {
+    "t": "BLEU ARC PICTURES",
+    "h": 0.021863281249999922,
+    "x": 0.23287545568833465,
+    "y": 0.1990900601478276,
+    "w": 0.517568670707065
+   },
+   {
+    "t": "ADRIAN BRADY",
+    "h": 0.02174566459655758,
+    "x": 0.28333333171130143,
+    "y": 0.07225433553897964,
+    "w": 0.4041666695982304
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It simply lists the award and credits."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "SILVER",
+   "why_it_won": "This board won a Silver award, as indicated by the prominent award medal and the word 'SILVER' at the top."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This entry board is a simple, clear, and well-organized presentation of credits for an award-winning advertisement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist award design with clean typography and symbolic coin."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist award design; clean hierarchy; typographic precision"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design highlights product elegance and award prestige."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual elements to convey product benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Strong visual representation of the product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative execution and impactful design."
+  }
+ }
+}

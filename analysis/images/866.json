@@ -1,0 +1,205 @@
+{
+ "id": "866",
+ "year": 1998,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Prudential ",
+ "title": "Remain Silent",
+ "md5": "95e63f1a2f6422c1b10e13eda60a1382",
+ "px": 1238,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/061.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:48:09",
+ "A": {
+  "px_w": 1238,
+  "px_h": 1078,
+  "aspect": 1.148,
+  "white_share": 0.221,
+  "dark_share": 0.069,
+  "saturation": 0.311,
+  "edge_density": 0.115,
+  "text_area": 0.394,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#BF9295"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 213,
+  "ocr_zh": 0,
+  "ocr_latin": 211,
+  "zh_share": 0.0,
+  "headline_h": 0.016,
+  "median_h": 0.0102,
+  "type_ratio": 1.58,
+  "text_coverage": 0.01,
+  "ocr_text": "Puf De katte on Moke yoursel a nce cup cf fea anu settie doun weh or Lrest aheriang oforingn fror rund the region, Usiry af sorts of Perent meduns,We brra Cur Estering brand crpdo to Bfa h words pctues and soures wsGunSea Fhoalaa FFEIENTI PRJEFEUK FKKDXENTLA",
+  "blocks": [
+   {
+    "t": "wsGunSea",
+    "h": 0.016044615056840406,
+    "x": 0.3966848985360849,
+    "y": 0.18813795990857962,
+    "w": 0.04819997024536132
+   },
+   {
+    "t": "FKKDXENTLA",
+    "h": 0.015449248006231597,
+    "x": 0.805899037509763,
+    "y": 0.09607542567077709,
+    "w": 0.04645345306396487
+   },
+   {
+    "t": "Fhoalaa",
+    "h": 0.013728488873942735,
+    "x": 0.4025649012404649,
+    "y": 0.17510570561654226,
+    "w": 0.03643996429443358
+   },
+   {
+    "t": "Puf De katte on Moke yoursel a",
+    "h": 0.012055109070034375,
+    "x": 0.0726744196371389,
+    "y": 0.14179104484362737,
+    "w": 0.11627906799316405
+   },
+   {
+    "t": "rund the region, Usiry af sorts of",
+    "h": 0.010332950631458115,
+    "x": 0.07703488259106192,
+    "y": 0.10160734803315175,
+    "w": 0.11046511840820311
+   },
+   {
+    "t": "Perent meduns,We brra Cur",
+    "h": 0.010332950631458115,
+    "x": 0.0784883723857539,
+    "y": 0.08840413304575334,
+    "w": 0.10901162719726562
+   },
+   {
+    "t": "nce cup cf fea anu settie doun weh",
+    "h": 0.010016694271468674,
+    "x": 0.07267441704679044,
+    "y": 0.12854757941729267,
+    "w": 0.11482558441162109
+   },
+   {
+    "t": "or Lrest aheriang oforingn fror",
+    "h": 0.010016694271468674,
+    "x": 0.0741279082357602,
+    "y": 0.11519198676085007,
+    "w": 0.11191860198974611
+   },
+   {
+    "t": "Estering brand crpdo to Bfa h words",
+    "h": 0.010016694271468674,
+    "x": 0.0741279058249682,
+    "y": 0.07512520879915707,
+    "w": 0.11046511840820311
+   },
+   {
+    "t": "pctues and soures",
+    "h": 0.010016694271468674,
+    "x": 0.07412790644728955,
+    "y": 0.06176961620793375,
+    "w": 0.061046512603759776
+   },
+   {
+    "t": "FFEIENTI",
+    "h": 0.008610792192881744,
+    "x": 0.3997093025607139,
+    "y": 0.04822043635226092,
+    "w": 0.040697673797607414
+   },
+   {
+    "t": "PRJEFEUK",
+    "h": 0.008610792192881744,
+    "x": 0.8502906970229017,
+    "y": 0.26865671638577404,
+    "w": 0.04941860580444335
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The entry uses a cut-out illustration of a jeepney to represent the Philippines, effectively integrating local culture into the advertising narrative."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Some things the Philippines couldn't run without.",
+   "why_it_won": "Cleverly uses a die-cut jeepney to represent the brand's integration into local culture."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "This entry showcases a diverse portfolio of advertising campaigns across different regions and mediums, demonstrating comprehensive market reach."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on transport as lifeblood across cultures."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Some things the Philippines couldn't run without.",
+   "why_it_won": "Clever visual metaphor for regional integration through transport culture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of cultural elements."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Some things the Philippines couldn't run without.",
+   "why_it_won": "Creative representation of cultural elements."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of cultural elements."
+  }
+ }
+}

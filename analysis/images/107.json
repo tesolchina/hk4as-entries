@@ -1,0 +1,211 @@
+{
+ "id": "107",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Philip Morris ",
+ "title": "Marlboro - CNY '91",
+ "md5": "974924a5de646ea886fa89c3fe60c4ba",
+ "px": 486,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/073b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:47:42",
+ "A": {
+  "px_w": 486,
+  "px_h": 1443,
+  "aspect": 0.337,
+  "white_share": 0.856,
+  "dark_share": 0.049,
+  "saturation": 0.014,
+  "edge_density": 0.078,
+  "text_area": 0.239,
+  "h_seams": 20,
+  "v_seams": 10,
+  "dominant": "#E3E3E4"
+ },
+ "B": {
+  "ocr_blocks": 30,
+  "ocr_chars": 346,
+  "ocr_zh": 0,
+  "ocr_latin": 334,
+  "zh_share": 0.0,
+  "headline_h": 0.0231,
+  "median_h": 0.0197,
+  "type_ratio": 1.18,
+  "text_coverage": 0.21,
+  "ocr_text": "SILVER Advertiser PHILIP MORRIS ASIA INC. Product/ Service CIGARETTE Entry Title MARLBORO -CNY ’91 Agency LEO BURNETT LTD. Creative Director JOHN IMMEL/ALEX CHAN/JET LAM Writer JET LAM Art Director ALEX CHAN/RON CHEUNG/ WONG KIN HO Client Sereice STEPHEN TUNG Agency Producer TAMMY HUI Production House THE FILM FACTORY Director LOUIS NG Cameraman LESTER WONG/OCEANIC CHAN Editor NELSON NG Music REMEO DIAZ",
+  "blocks": [
+   {
+    "t": "Agency Producer",
+    "h": 0.023137508392333972,
+    "x": 0.32897889112169537,
+    "y": 0.2861840548188531,
+    "w": 0.3462088836760478
+   },
+   {
+    "t": "Production House",
+    "h": 0.02307601261138914,
+    "x": 0.3161683870950108,
+    "y": 0.2404213457611315,
+    "w": 0.3677163279728649
+   },
+   {
+    "t": "LEO BURNETT LTD.",
+    "h": 0.02283412551879871,
+    "x": 0.2824198118598891,
+    "y": 0.52508547109633,
+    "w": 0.45607533440745546
+   },
+   {
+    "t": "JOHN IMMEL/ALEX CHAN/JET LAM",
+    "h": 0.021828006744384787,
+    "x": 0.10392213575007336,
+    "y": 0.4770662162956594,
+    "w": 0.8005128402030786
+   },
+   {
+    "t": "Product/ Service",
+    "h": 0.02146617984771737,
+    "x": 0.3498842109230892,
+    "y": 0.6402500566472007,
+    "w": 0.3168982440710775
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.021207864761352502,
+    "x": 0.4000000043111639,
+    "y": 0.5912921350989833,
+    "w": 0.22499999094433887
+   },
+   {
+    "t": "TAMMY HUI",
+    "h": 0.021152057647705114,
+    "x": 0.35374660030306265,
+    "y": 0.2703228476456875,
+    "w": 0.2966734662607799
+   },
+   {
+    "t": "LESTER WONG/OCEANIC CHAN",
+    "h": 0.02109550571441654,
+    "x": 0.12499999056152636,
+    "y": 0.12640449464164472,
+    "w": 0.7375000181113225
+   },
+   {
+    "t": "CIGARETTE",
+    "h": 0.0206466188430785,
+    "x": 0.37000057107974454,
+    "y": 0.6212154690646394,
+    "w": 0.2810029162851215
+   },
+   {
+    "t": "WONG KIN HO",
+    "h": 0.020644435882568368,
+    "x": 0.3284921096874297,
+    "y": 0.364427173609539,
+    "w": 0.351268349486218
+   },
+   {
+    "t": "ALEX CHAN/RON CHEUNG/",
+    "h": 0.02035332679748536,
+    "x": 0.1871585587128715,
+    "y": 0.3830816225288125,
+    "w": 0.6382853341031853
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.020000000000000018,
+    "x": 0.33333333515283053,
+    "y": 0.4984999997888172,
+    "w": 0.3499999909443388
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It clearly lists the award and credits."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "This is an award entry board, not an advertisement. It clearly presents the award and entry details."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "This is an entry board, not an advertisement. It lists credits for an award-winning campaign."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever coin design merges brand and award, minimalist elegance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "Minimalist award design; clean hierarchy; iconic coin symbol"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on coin and cigarette, ironic for tobacco ad."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective visual storytelling for a cigarette brand."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Winter Nostalgia",
+   "why_it_won": "Strong visual representation of the theme."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective representation of the brand's identity."
+  }
+ }
+}

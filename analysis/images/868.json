@@ -1,0 +1,126 @@
+{
+ "id": "868",
+ "year": 1998,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Foote Cone & Belding ",
+ "advertiser": "Wing Tang Hair ",
+ "title": "Wing Tang Hair",
+ "md5": "ea05fb5e30c83b4b5c17fe2e36e29b70",
+ "px": 1230,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/063.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:48:12",
+ "A": {
+  "px_w": 1230,
+  "px_h": 1788,
+  "aspect": 0.688,
+  "white_share": 0.821,
+  "dark_share": 0.014,
+  "saturation": 0.037,
+  "edge_density": 0.009,
+  "text_area": 0.026,
+  "h_seams": 55,
+  "v_seams": 35,
+  "dominant": "#F2EDEC"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist design with subtle branding creates an elegant and sophisticated impression for luxury packaging and stationery."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clean, minimalist design effectively showcases the product packaging and stationery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The design is minimalist and elegant, showcasing the brand's sophisticated aesthetic through simple, clean packaging and stationery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist elegance, cohesive branding, refined typography"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist elegance, tactile texture, and cohesive system elevate brand identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist elegance, cohesive system, subtle texture, refined typography."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist design effectively communicates brand identity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Minimalist Packaging Design",
+   "why_it_won": "Innovative use of simplicity in branding."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design showcasing elegant packaging."
+  }
+ }
+}

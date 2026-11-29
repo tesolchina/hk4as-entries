@@ -1,0 +1,204 @@
+{
+ "id": "2935",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "DRAFTFCB CHINA",
+ "advertiser": "QUANJING",
+ "title": "Clow / Neil / Wieden",
+ "md5": "6882bc47d981d7cfa67bede077652eb0",
+ "px": 4280,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/E-28-1164_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:47:19",
+ "A": {
+  "px_w": 4280,
+  "px_h": 2000,
+  "aspect": 2.14,
+  "white_share": 0.565,
+  "dark_share": 0.102,
+  "saturation": 0.109,
+  "edge_density": 0.123,
+  "text_area": 0.441,
+  "h_seams": 2,
+  "v_seams": 6,
+  "dominant": "#CCC8C0"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 232,
+  "ocr_zh": 21,
+  "ocr_latin": 198,
+  "zh_share": 0.096,
+  "headline_h": 0.0419,
+  "median_h": 0.0159,
+  "type_ratio": 2.63,
+  "text_coverage": 0.02,
+  "ocr_text": "Lee Clow just taught the world the word \"apple\". You can think different too and overtake him！ Vee Glou 不过是让全世界知道“苹果”」 Neil French is nothing but： Why worship him when vou can NIKE Dan MMieden 没有那只鞋，他能走多远？ Dan Wieden wouldn't ao far without his shoes. Just do it and overtake him！",
+  "blocks": [
+   {
+    "t": "NIKE",
+    "h": 0.04186719744574996,
+    "x": 0.8199709312475766,
+    "y": 0.2934763389639079,
+    "w": 0.04226743985736181
+   },
+   {
+    "t": "Dan MMieden",
+    "h": 0.03762421739582289,
+    "x": 0.8517278220053676,
+    "y": 0.20789596588483095,
+    "w": 0.0886955185542031
+   },
+   {
+    "t": "Vee Glou",
+    "h": 0.03416808345009059,
+    "x": 0.21947674407703488,
+    "y": 0.20806794047937283,
+    "w": 0.0625
+   },
+   {
+    "t": "没有那只鞋，他能走多远？",
+    "h": 0.018785193214497564,
+    "x": 0.876453489525096,
+    "y": 0.1956521737325264,
+    "w": 0.07122092776828337
+   },
+   {
+    "t": "Lee Clow just taught the world the word \"apple\".",
+    "h": 0.018725850779539477,
+    "x": 0.0436046537304106,
+    "y": 0.06832298117428415,
+    "w": 0.15261627378917875
+   },
+   {
+    "t": "You can think different too and overtake him！",
+    "h": 0.015923566878980888,
+    "x": 0.04360465258537464,
+    "y": 0.05573248406098552,
+    "w": 0.1177325551472013
+   },
+   {
+    "t": "Just do it and overtake him！",
+    "h": 0.015923566878980888,
+    "x": 0.6816860455588555,
+    "y": 0.055732484067125276,
+    "w": 0.07412790873694042
+   },
+   {
+    "t": "Dan Wieden wouldn't ao far without his shoes.",
+    "h": 0.015620260481621795,
+    "x": 0.6816860467829177,
+    "y": 0.07142857160697824,
+    "w": 0.1453488365052239
+   },
+   {
+    "t": "不过是让全世界知道“苹果”」",
+    "h": 0.015600479838701276,
+    "x": 0.2267441842123432,
+    "y": 0.195652174096688,
+    "w": 0.08575581747388084
+   },
+   {
+    "t": "Neil French is nothing but：",
+    "h": 0.0155279499709986,
+    "x": 0.363372093299978,
+    "y": 0.06521739148824435,
+    "w": 0.08284883650522379
+   },
+   {
+    "t": "Why worship him when vou can",
+    "h": 0.009564030701947113,
+    "x": 0.363372093299978,
+    "y": 0.05254777064936922,
+    "w": 0.08284883650522379
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses everyday objects to create portraits of advertising legends, inspiring young creatives."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Dan Wieden",
+   "why_it_won": "Cleverly uses shoes to form a face, visually linking the subject to his iconic brand in an engaging way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses visual puns to represent famous ad figures, creating engaging and memorable portraits that challenge viewers to surpass them."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever object-as-portrait with sharp ironic copy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "不过是让全世界知道“苹果”！",
+   "why_it_won": "Visual puns on icons with bold irony and craft."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever object-based portraits with witty, ironic copy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual puns to convey messages."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Just do it and overtake him!",
+   "why_it_won": "Creative use of visual elements to convey a strong message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representations of influential figures."
+  }
+ }
+}

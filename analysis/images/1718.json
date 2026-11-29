@@ -1,0 +1,155 @@
+{
+ "id": "1718",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "M&C Saatchi",
+ "advertiser": "Hong Kong Broadband Network",
+ "title": "Bell",
+ "md5": "1c6d11f370b73f5122d38918937a9ad1",
+ "px": 573,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/180.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:52:13",
+ "A": {
+  "px_w": 573,
+  "px_h": 613,
+  "aspect": 0.935,
+  "white_share": 0.001,
+  "dark_share": 0.0,
+  "saturation": 0.212,
+  "edge_density": 0.032,
+  "text_area": 0.067,
+  "h_seams": 14,
+  "v_seams": 7,
+  "dominant": "#A39181"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 25,
+  "ocr_zh": 10,
+  "ocr_latin": 15,
+  "zh_share": 0.4,
+  "headline_h": 0.0337,
+  "median_h": 0.0299,
+  "type_ratio": 1.13,
+  "text_coverage": 0.014,
+  "ocr_text": "應育光統入屋 Far Sallee Te Harr 香港 寬頻",
+  "blocks": [
+   {
+    "t": "香港",
+    "h": 0.0336511631011962,
+    "x": 0.8493788826551171,
+    "y": 0.2078488371394731,
+    "w": 0.07142857026288851
+   },
+   {
+    "t": "寬頻",
+    "h": 0.03212790584564207,
+    "x": 0.8478260873064439,
+    "y": 0.1758720934004555,
+    "w": 0.07142857026288851
+   },
+   {
+    "t": "應育光統入屋",
+    "h": 0.027686046600341796,
+    "x": 0.5543478231039314,
+    "y": 0.1933139532369198,
+    "w": 0.18944099956655247
+   },
+   {
+    "t": "Far Sallee Te Harr",
+    "h": 0.020499999999999963,
+    "x": 0.6428571433932893,
+    "y": 0.08999999982645435,
+    "w": 0.1863354035239806
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous depiction of slow internet in hell, effectively promoting fast broadband with a memorable visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Hurry up!",
+   "why_it_won": "Cleverly uses a humorous, exaggerated scenario to highlight the benefit of fast internet speed."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Humorous depiction of slow internet in hell, contrasting with the advertised fast broadband. The irony is clear and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Mythical figures using broadband—clever visual pun on modern tech."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "唯有光纖入屋",
+   "why_it_won": "Mythical figures using laptops, humorously linking ancient and modern tech."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorously contrasts myth with modern tech, memorable visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Hurry up!",
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  }
+ }
+}

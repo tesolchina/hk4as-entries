@@ -1,0 +1,141 @@
+{
+ "id": "2016",
+ "year": 2009,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Publicis",
+ "advertiser": "Mercedes Benz",
+ "title": "Leave space for life",
+ "md5": "23baf2c0ace52653ca05b9a246a32595",
+ "px": 1482,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/086.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:03:48",
+ "A": {
+  "px_w": 1482,
+  "px_h": 1128,
+  "aspect": 1.314,
+  "white_share": 0.327,
+  "dark_share": 0.19,
+  "saturation": 0.253,
+  "edge_density": 0.101,
+  "text_area": 0.407,
+  "h_seams": 3,
+  "v_seams": 5,
+  "dominant": "#958482"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 18,
+  "ocr_zh": 8,
+  "ocr_latin": 10,
+  "zh_share": 0.444,
+  "headline_h": 0.0863,
+  "median_h": 0.0522,
+  "type_ratio": 1.65,
+  "text_coverage": 0.02,
+  "ocr_text": "OF RSAETTON 發掘更多生活空間",
+  "blocks": [
+   {
+    "t": "發掘更多生活空間",
+    "h": 0.08625759370380259,
+    "x": 0.1755552012090011,
+    "y": 0.10096595725403368,
+    "w": 0.21623004150390623
+   },
+   {
+    "t": "OF RSAETTON",
+    "h": 0.0181113680464835,
+    "x": 0.5372647263792706,
+    "y": 0.893738595359721,
+    "w": 0.06783322906494138
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly demonstrates the car's spaciousness and versatility in a crowded urban setting, engaging passersby with interactive displays."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "發掘更多生活空間",
+   "why_it_won": "Effectively demonstrates the car's compact size and versatility in urban settings through real-world interactions."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "It effectively demonstrates the car's versatility and space-saving features in an urban environment, engaging passersby with interactive displays."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Smart car transforms urban space into playful lifestyle scenes"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "發掘更多生活空間",
+   "why_it_won": "Turns tiny car into playful urban stage, redefining space with wit and charm."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative use of car space for daily activities, engaging public interaction."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of space and interaction with the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Smart Car: More Than Just a Vehicle",
+   "why_it_won": "Creative use of space and humor in urban setting."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of space and humor in urban setting."
+  }
+ }
+}

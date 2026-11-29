@@ -1,0 +1,211 @@
+{
+ "id": "283",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "KCRC",
+ "title": "Newspaper",
+ "md5": "8b722509a3d6f4c7e3f7c574c2848402",
+ "px": 579,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/083.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:09:10",
+ "A": {
+  "px_w": 579,
+  "px_h": 798,
+  "aspect": 0.726,
+  "white_share": 0.466,
+  "dark_share": 0.009,
+  "saturation": 0.096,
+  "edge_density": 0.35,
+  "text_area": 0.791,
+  "h_seams": 3,
+  "v_seams": 2,
+  "dominant": "#C3BFBF"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 70,
+  "ocr_zh": 58,
+  "ocr_latin": 4,
+  "zh_share": 0.935,
+  "headline_h": 0.0407,
+  "median_h": 0.0255,
+  "type_ratio": 1.6,
+  "text_coverage": 0.062,
+  "ocr_text": "格價入產國藥 𤫩斾將脹通 蘑華 蔡漸 英動 和藏 下次搭東無虾1 愛護眼睛，乘車時請勿閱報。 （搭九廣籤路者除外 實心悦日、何不改 建可業前九腐线路？ （KCRC",
+  "blocks": [
+   {
+    "t": "愛護眼睛，乘車時請勿閱報。",
+    "h": 0.04073255729675285,
+    "x": 0.21400000800473867,
+    "y": 0.13950000054924072,
+    "w": 0.5939999835221892
+   },
+   {
+    "t": "格價入產國藥",
+    "h": 0.0365057868957519,
+    "x": 0.07364356885724276,
+    "y": 0.46357850192369976,
+    "w": 0.26271286220918344
+   },
+   {
+    "t": "𤫩斾將脹通",
+    "h": 0.030744186401367113,
+    "x": 0.07600000368150417,
+    "y": 0.39825581372224317,
+    "w": 0.25999999243365834
+   },
+   {
+    "t": "蔡漸",
+    "h": 0.030546511650085373,
+    "x": 0.16800000129733877,
+    "y": 0.2805000003605268,
+    "w": 0.08199999680532241
+   },
+   {
+    "t": "蘑華",
+    "h": 0.029116278648376404,
+    "x": 0.16999999908520158,
+    "y": 0.3110000002464931,
+    "w": 0.08400000159733878
+   },
+   {
+    "t": "英動",
+    "h": 0.029116278648376404,
+    "x": 0.16800000126291922,
+    "y": 0.2485000002464931,
+    "w": 0.07999999726770995
+   },
+   {
+    "t": "和藏",
+    "h": 0.02184620475769039,
+    "x": 0.17113346157028028,
+    "y": 0.19698881129469992,
+    "w": 0.07572552914790212
+   },
+   {
+    "t": "（KCRC",
+    "h": 0.01996728801727299,
+    "x": 0.6933768226660809,
+    "y": 0.07606579041900086,
+    "w": 0.14100989559793597
+   },
+   {
+    "t": "建可業前九腐线路？",
+    "h": 0.016047521591186498,
+    "x": 0.50583357536074,
+    "y": 0.07564306649481822,
+    "w": 0.1604126964390442
+   },
+   {
+    "t": "（搭九廣籤路者除外",
+    "h": 0.014534883499145557,
+    "x": 0.4020000001569733,
+    "y": 0.12500000011954393,
+    "w": 0.18399999949557727
+   },
+   {
+    "t": "下次搭東無虾1",
+    "h": 0.013081395149230901,
+    "x": 0.16200000256709765,
+    "y": 0.07848837230183814,
+    "w": 0.11599999419913806
+   },
+   {
+    "t": "實心悦日、何不改",
+    "h": 0.013081395149230901,
+    "x": 0.3340000016032359,
+    "y": 0.07848837230183814,
+    "w": 0.15599999546019494
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses illegible text to demonstrate the problem, then offers a solution with clear text."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "愛護眼睛,乘車時請勿閱報.",
+   "why_it_won": "Cleverly uses typography to create a visual metaphor for eye strain, effectively promoting KCRC."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a visual pun of newspaper text forming a crowded train, ironically promoting a less crowded alternative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Type mimics newspaper chaos to warn against reading while riding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "愛護眼睛,乘車時請勿閱報.",
+   "why_it_won": "Visual pun on newspaper text as eye strain; ironic warning in same medium."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Irony in dense text mimics newspaper, warns against reading while riding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Creative use of typography to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "愛護眼睛, 乘車時請勿閱讀。",
+   "why_it_won": "Creative use of typography to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique visual representation of text and form."
+  }
+ }
+}

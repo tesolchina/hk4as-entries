@@ -1,0 +1,148 @@
+{
+ "id": "1064",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Speedpost ",
+ "title": "A Little Bit of Time Can Make a Big Difference",
+ "md5": "b99fcc4c4909e3ee64fc1d6f2e5a9495",
+ "px": 894,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/084.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:02:54",
+ "A": {
+  "px_w": 894,
+  "px_h": 1446,
+  "aspect": 0.618,
+  "white_share": 0.417,
+  "dark_share": 0.338,
+  "saturation": 0.214,
+  "edge_density": 0.038,
+  "text_area": 0.147,
+  "h_seams": 23,
+  "v_seams": 4,
+  "dominant": "#878487"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 36,
+  "ocr_zh": 0,
+  "ocr_latin": 35,
+  "zh_share": 0.0,
+  "headline_h": 0.0161,
+  "median_h": 0.0147,
+  "type_ratio": 1.1,
+  "text_coverage": 0.006,
+  "ocr_text": "2 Mttle sit of fime can make a big differenee",
+  "blocks": [
+   {
+    "t": "make a big differenee",
+    "h": 0.016058139324188314,
+    "x": 0.5435294143826636,
+    "y": 0.20494186062185515,
+    "w": 0.18352940630372672
+   },
+   {
+    "t": "Mttle sit of fime can",
+    "h": 0.014662790775299084,
+    "x": 0.5529411763854613,
+    "y": 0.22383720944481544,
+    "w": 0.17411764694263254
+   },
+   {
+    "t": "2",
+    "h": 0.013081395149230901,
+    "x": 0.4941176469084259,
+    "y": 0.7369186048817798,
+    "w": 0.0188235295243247
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effective storytelling through a sequence of images, culminating in a clear message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "A little bit of time can make a big difference",
+   "why_it_won": "Effectively uses a narrative sequence to convey the message of time's impact."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a narrative sequence to show the impact of a small amount of time."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through cinematic sequencing and human moments."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "A little bit of time can make a big difference",
+   "why_it_won": "Emotional narrative + subtle message = powerful human insight"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling through split-screen moments of connection"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging storytelling through visual narrative."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "A little bit of time can make a big difference",
+   "why_it_won": "Effective storytelling through visual narrative."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of everyday moments."
+  }
+ }
+}

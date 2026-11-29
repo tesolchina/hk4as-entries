@@ -1,0 +1,176 @@
+{
+ "id": "3156",
+ "year": 2013,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Publicis Hong Kong",
+ "advertiser": "Society of Community Organization",
+ "title": "Cage Home Poster",
+ "md5": "f0ed81b32b2c14457f95fe53b891657e",
+ "px": 4961,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2013/C-70-0135_1__SoCO_Cubicle%20Dwellers_1_Man.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:22:39",
+ "A": {
+  "px_w": 4961,
+  "px_h": 3775,
+  "aspect": 1.314,
+  "white_share": 0.013,
+  "dark_share": 0.452,
+  "saturation": 0.266,
+  "edge_density": 0.082,
+  "text_area": 0.284,
+  "h_seams": 3,
+  "v_seams": 5,
+  "dominant": "#5D4F3E"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 430,
+  "ocr_zh": 16,
+  "ocr_latin": 388,
+  "zh_share": 0.04,
+  "headline_h": 0.0293,
+  "median_h": 0.0134,
+  "type_ratio": 2.19,
+  "text_coverage": 0.025,
+  "ocr_text": "濟學人》最宜居城市 淳此由普 タ一起努力 ［Translation］ Hong Kong ranked the most livable city by The Economist. Over 100,000 people live in cubicle apartments in Hong Kong. Divided up from already small apartments, these rooms are only about 40 square feet. From resting to cooking， all activities take place in these tiny spaces. While our city seems prosperous, many people still live in unacceptable conditions. Please scan the QR code and send your petition to the government. Find out more at www.soco.org.hk and make a change.",
+  "blocks": [
+   {
+    "t": "濟學人》最宜居城市",
+    "h": 0.029275891678274157,
+    "x": 0.8462499997732017,
+    "y": 0.8910299928927534,
+    "w": 0.08072674463665674
+   },
+   {
+    "t": "［Translation］ Hong Kong ranked the most livable city by The Economist. Over 100,000 people live in cubicle apartments",
+    "h": 0.013423470194989462,
+    "x": 0.5232558149362941,
+    "y": 0.07627118641987873,
+    "w": 0.4360465095156716
+   },
+   {
+    "t": "Please scan the QR code and send your petition to the government. Find out more at www.soco.org.hk and make a change.",
+    "h": 0.013373707543762325,
+    "x": 0.5232558159372459,
+    "y": 0.02671755713249513,
+    "w": 0.43459301903134295
+   },
+   {
+    "t": "in Hong Kong. Divided up from already small apartments, these rooms are only about 40 square feet. From resting to cooking，",
+    "h": 0.013358778872732402,
+    "x": 0.5232558159913072,
+    "y": 0.05916030522240978,
+    "w": 0.43459301903134306
+   },
+   {
+    "t": "all activities take place in these tiny spaces. While our city seems prosperous, many people still live in unacceptable conditions.",
+    "h": 0.011517561399019716,
+    "x": 0.5232558159917965,
+    "y": 0.04389312957839153,
+    "w": 0.43459301903134306
+   },
+   {
+    "t": "タ一起努力",
+    "h": 0.005879455004397349,
+    "x": 0.9055232569142972,
+    "y": 0.8357235983125789,
+    "w": 0.026162788981483054
+   },
+   {
+    "t": "淳此由普",
+    "h": 0.0057251904125785735,
+    "x": 0.8924418608767168,
+    "y": 0.8702290079425656,
+    "w": 0.02180232509734137
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful documentary image exposing Hong Kong's housing crisis, contrasting official claims with harsh reality."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "香港膺《經濟學人》最宜居城市",
+   "why_it_won": "Powerful visual and ironic headline highlight a critical social issue, driving engagement effectively."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Powerful, raw depiction of extreme poverty in a supposedly prosperous city, compelling action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Exposes hidden poverty in 'livable' Hong Kong with stark realism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "香港稱《經濟學人》最宜居城市",
+   "why_it_won": "Exposes housing crisis with brutal visual truth against official claim."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Exposes harsh reality of Hong Kong's 'livable' city ranking through cramped living conditions."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Highlights the stark reality of living conditions in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Living in Hong Kong's Tiny Apartments",
+   "why_it_won": "Highlights urgent housing issues in a compelling way."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the harsh reality of living conditions in Hong Kong."
+  }
+ }
+}

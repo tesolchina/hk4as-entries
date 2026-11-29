@@ -1,0 +1,176 @@
+{
+ "id": "1046",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Winner Food ",
+ "title": "Octopus Man",
+ "md5": "91fc317cc5b834ed0546abaf9630b805",
+ "px": 905,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/072.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:01:41",
+ "A": {
+  "px_w": 905,
+  "px_h": 1616,
+  "aspect": 0.56,
+  "white_share": 0.481,
+  "dark_share": 0.211,
+  "saturation": 0.215,
+  "edge_density": 0.061,
+  "text_area": 0.228,
+  "h_seams": 25,
+  "v_seams": 1,
+  "dominant": "#9F9C96"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 139,
+  "ocr_zh": 0,
+  "ocr_latin": 125,
+  "zh_share": 0.0,
+  "headline_h": 0.0176,
+  "median_h": 0.0161,
+  "type_ratio": 1.09,
+  "text_coverage": 0.032,
+  "ocr_text": "3 5 MVO:It's so delicious, don't tell me you naven't tried it！ SIuuUUUUuUuUuuuuurp！ 6| Super:Sluuuuuuuuuuuuuuurp！ Tonkotsu & Wonton The Brand New Doll Bowl Noodle",
+  "blocks": [
+   {
+    "t": "you naven't tried it！",
+    "h": 0.017646421432495174,
+    "x": 0.06676114869751498,
+    "y": 0.11463792407041795,
+    "w": 0.21874991825648715
+   },
+   {
+    "t": "6| Super:Sluuuuuuuuuuuuuuurp！",
+    "h": 0.017523255348205535,
+    "x": 0.5051813449167809,
+    "y": 0.13800000033812776,
+    "w": 0.45854922703334267
+   },
+   {
+    "t": "Tonkotsu & Wonton",
+    "h": 0.016174418926239054,
+    "x": 0.5440414452190387,
+    "y": 0.11899999956872942,
+    "w": 0.2616580418178014
+   },
+   {
+    "t": "5 MVO:It's so delicious, don't tell me",
+    "h": 0.01611627912521363,
+    "x": 0.028497409677476986,
+    "y": 0.13649999982779715,
+    "w": 0.4430051803588867
+   },
+   {
+    "t": "The Brand New Doll Bowl Noodle",
+    "h": 0.013220930099487327,
+    "x": 0.06735751013767696,
+    "y": 0.05377906987195047,
+    "w": 0.3808290209089007
+   },
+   {
+    "t": "SIuuUUUUuUuUuuuuurp！",
+    "h": 0.013081395149231012,
+    "x": 0.0725388564445806,
+    "y": 0.09593023266435508,
+    "w": 0.26424871172223774
+   },
+   {
+    "t": "3",
+    "h": 0.011627906799316357,
+    "x": 0.031088082156561957,
+    "y": 0.45494186074762866,
+    "w": 0.012953369106565204
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign uses exaggerated facial expressions to convey the deliciousness of the noodles, creating a memorable and humorous impact."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Sluuuuuuuuuuuuuuurp! Tonkotsu & Wonton",
+   "why_it_won": "Captures the exaggerated joy of slurping noodles, creating a memorable and engaging visual."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated slurping faces create a memorable and humorous connection to the product's deliciousness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Exaggerated slurping faces + ironic text create viral humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Sluuuuuuuuuuuuuurp! Tonkotsu & Wonton",
+   "why_it_won": "Exaggerated slurping faces + bold text create viral, memorable humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Humor + product integration through exaggerated slurping visuals."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote the product."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Slurping Goodness Awaits!",
+   "why_it_won": "Engaging visuals and playful text create strong appeal."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor and visual appeal."
+  }
+ }
+}

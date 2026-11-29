@@ -1,0 +1,183 @@
+{
+ "id": "18",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Backer Spielvogel Bates Ltd",
+ "advertiser": "Shell",
+ "title": "Volvo, Shell",
+ "md5": "5daeeedf80586490625e796f67cbab83",
+ "px": 1508,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/014.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:51:44",
+ "A": {
+  "px_w": 1508,
+  "px_h": 2663,
+  "aspect": 0.566,
+  "white_share": 0.312,
+  "dark_share": 0.061,
+  "saturation": 0.052,
+  "edge_density": 0.044,
+  "text_area": 0.15,
+  "h_seams": 39,
+  "v_seams": 14,
+  "dominant": "#9D9B9A"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 151,
+  "ocr_zh": 0,
+  "ocr_latin": 148,
+  "zh_share": 0.0,
+  "headline_h": 0.0103,
+  "median_h": 0.0045,
+  "type_ratio": 2.29,
+  "text_coverage": 0.006,
+  "ocr_text": "VOLva THE THINKING MAN'S CAR. FORMULA SSHEEL UNLEADEO THE THINKING MAN'S PETROL LEXUS ITS MORE HAN A CARITS ANINYENTION FORMULA SHELL UNLEADEL TTS HORE HAN A PEROL IRS ANINYENTIOI",
+  "blocks": [
+   {
+    "t": "THE THINKING MAN'S CAR.",
+    "h": 0.010337250726717095,
+    "x": 0.2664327253441791,
+    "y": 0.6320370750430224,
+    "w": 0.1312834539843491
+   },
+   {
+    "t": "FORMULA SHELL UNLEADEL",
+    "h": 0.008821321321321296,
+    "x": 0.6641025636370735,
+    "y": 0.0536786785287261,
+    "w": 0.1358974365720066
+   },
+   {
+    "t": "VOLva",
+    "h": 0.007267441477503467,
+    "x": 0.3102564101190476,
+    "y": 0.6395348839383662,
+    "w": 0.03846153846153849
+   },
+   {
+    "t": "THE THINKING MAN'S PETROL",
+    "h": 0.0045045045045045695,
+    "x": 0.6538461556424052,
+    "y": 0.6351351351130298,
+    "w": 0.14615384210642202
+   },
+   {
+    "t": "LEXUS",
+    "h": 0.0045045045045044585,
+    "x": 0.3128205127659453,
+    "y": 0.05668168168736232,
+    "w": 0.033333333164690615
+   },
+   {
+    "t": "ITS MORE HAN A CARITS ANINYENTION",
+    "h": 0.004360464958099275,
+    "x": 0.2230769269945975,
+    "y": 0.04941860473287951,
+    "w": 0.21538460728976708
+   },
+   {
+    "t": "TTS HORE HAN A PEROL IRS ANINYENTIOI",
+    "h": 0.004360464958099275,
+    "x": 0.61794871918426,
+    "y": 0.04941860473301252,
+    "w": 0.2256410229427428
+   },
+   {
+    "t": "FORMULA SSHEEL UNLEADEO",
+    "h": 0.0030815698900021893,
+    "x": 0.6589743585088685,
+    "y": 0.6422672672991481,
+    "w": 0.1358974365720066
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly pairs premium cars with premium fuel, using parallel taglines to reinforce the message of quality and intelligence."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly links two disparate products with a shared, aspirational brand message, creating a strong conceptual connection."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly contrasts two brands using the same visual setup, highlighting their unique selling propositions through parallel messaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Parallel branding elevates both car and fuel as intelligent inventions."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Smart parallel branding; car and fuel as twin inventions for thinkers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Smart pairing of luxury cars with premium fuel, elevating both as intelligent choices."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay and visual contrast between cars and petrol."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Thinking Man's Car and Petrol",
+   "why_it_won": "Clever wordplay and visual contrast enhance brand messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever juxtaposition of cars and fuel with witty taglines."
+  }
+ }
+}

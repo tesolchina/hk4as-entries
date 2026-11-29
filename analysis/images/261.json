@@ -1,0 +1,155 @@
+{
+ "id": "261",
+ "year": 1993,
+ "group": "Special categories",
+ "medal": "The Best Kam Fan",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "",
+ "title": "Anti-Pollution \"Sign-Language\"",
+ "md5": "68c2506b95cf2afd45dcac42dd2aad14",
+ "px": 1218,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/022.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:07:41",
+ "A": {
+  "px_w": 1218,
+  "px_h": 1222,
+  "aspect": 0.997,
+  "white_share": 0.745,
+  "dark_share": 0.074,
+  "saturation": 0.055,
+  "edge_density": 0.033,
+  "text_area": 0.143,
+  "h_seams": 16,
+  "v_seams": 19,
+  "dominant": "#D3D1D0"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 84,
+  "ocr_zh": 0,
+  "ocr_latin": 79,
+  "zh_share": 0.0,
+  "headline_h": 0.018,
+  "median_h": 0.0132,
+  "type_ratio": 1.36,
+  "text_coverage": 0.007,
+  "ocr_text": "Gls “Sign Language” Supers: Help stop noise pollurion now. Or the consequcnces couid be dcafening.",
+  "blocks": [
+   {
+    "t": "Gls “Sign Language”",
+    "h": 0.017952423095703107,
+    "x": 0.8131902894708961,
+    "y": 0.4124505090547491,
+    "w": 0.10400062339116956
+   },
+   {
+    "t": "Supers: Help stop noise pollurion",
+    "h": 0.014827971458435063,
+    "x": 0.814764672144954,
+    "y": 0.38669772808461256,
+    "w": 0.1532816834291938
+   },
+   {
+    "t": "now. Or the consequcnces couid be",
+    "h": 0.011627906799316357,
+    "x": 0.8148688055846268,
+    "y": 0.3750000000955538,
+    "w": 0.15743440036907608
+   },
+   {
+    "t": "dcafening.",
+    "h": 0.011182259559631369,
+    "x": 0.8147503351790789,
+    "y": 0.3623434293348532,
+    "w": 0.048416413179969586
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses shadow play and sign language to convey a serious message about noise pollution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "GIS \"Sign Language\"",
+   "why_it_won": "Cleverly uses visual puns with shadows to illustrate the concept of sign language and noise pollution."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual puns with hand gestures effectively convey the message about noise pollution, making it memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun links sign language to noise pollution awareness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Help stop noise pollution now.",
+   "why_it_won": "Visual pun on sign language and silence; urgent, clear, award-worthy execution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Uses sign language to warn of noise pollution’s deafening consequences."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative approach to raise awareness about noise pollution."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Sign Language",
+   "why_it_won": "Effective visual metaphor for noise pollution awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Visual representation of sign language and its importance."
+  }
+ }
+}

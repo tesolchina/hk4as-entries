@@ -1,0 +1,148 @@
+{
+ "id": "1684",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "TBWA\\CHINA",
+ "advertiser": "adidas",
+ "title": "adidas Olympic Print Craft- Hu Jia",
+ "md5": "55eb2fb060b87543efd6cdab1af2b51f",
+ "px": 618,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/158.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:49:44",
+ "A": {
+  "px_w": 618,
+  "px_h": 435,
+  "aspect": 1.421,
+  "white_share": 0.012,
+  "dark_share": 0.0,
+  "saturation": 0.12,
+  "edge_density": 0.086,
+  "text_area": 0.316,
+  "h_seams": 7,
+  "v_seams": 4,
+  "dominant": "#BDB6A8"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 23,
+  "ocr_zh": 4,
+  "ocr_latin": 11,
+  "zh_share": 0.267,
+  "headline_h": 0.0249,
+  "median_h": 0.0229,
+  "type_ratio": 1.09,
+  "text_coverage": 0.005,
+  "ocr_text": "旅佳＋13亿人 KPO6S81E15xTSN BA",
+  "blocks": [
+   {
+    "t": "BA",
+    "h": 0.024857954545454586,
+    "x": 0.8561046504691192,
+    "y": 0.8721590913331344,
+    "w": 0.04360465240478517
+   },
+   {
+    "t": "旅佳＋13亿人",
+    "h": 0.02285906807942828,
+    "x": 0.760174417255977,
+    "y": 0.8762886598217487,
+    "w": 0.08284883880615235
+   },
+   {
+    "t": "KPO6S81E15xTSN",
+    "h": 0.020528292114084468,
+    "x": 0.7628126019982194,
+    "y": 0.8536138378046516,
+    "w": 0.0790777282714844
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for collective support and individual achievement, reinforcing the brand's aspirational message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Visually striking, it powerfully conveys collective support and aspiration, aligning perfectly with the brand's message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The image powerfully conveys the idea of collective support elevating an individual, making the impossible possible."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful human pyramid symbolizes collective strength and aspiration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "相信·13亿人",
+   "why_it_won": "Visual metaphor of collective power elevates brand message with cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for human scale and global challenge."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the spirit of perseverance and community."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The strength of community support",
+   "why_it_won": "Powerful imagery showcasing unity and determination."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the spirit of determination and unity in a crowd."
+  }
+ }
+}

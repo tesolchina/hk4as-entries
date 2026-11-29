@@ -1,0 +1,134 @@
+{
+ "id": "683",
+ "year": 1996,
+ "group": "Promo & Direct",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "The Association of Accredited Advertising Agencies of Hong Kong",
+ "title": "Advertising Practitioners",
+ "md5": "8b8259e438b1968b436f17262fbad370",
+ "px": 1548,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/117.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:37:19",
+ "A": {
+  "px_w": 1548,
+  "px_h": 978,
+  "aspect": 1.583,
+  "white_share": 0.121,
+  "dark_share": 0.49,
+  "saturation": 0.189,
+  "edge_density": 0.099,
+  "text_area": 0.352,
+  "h_seams": 9,
+  "v_seams": 2,
+  "dominant": "#6B5B4D"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 22,
+  "ocr_zh": 0,
+  "ocr_latin": 22,
+  "zh_share": 0.0,
+  "headline_h": 0.073,
+  "median_h": 0.073,
+  "type_ratio": 1.0,
+  "text_coverage": 0.01,
+  "ocr_text": "THE PRINCIPLES OF SURGERY",
+  "blocks": [
+   {
+    "t": "THE PRINCIPLES OF SURGERY",
+    "h": 0.0729732996300807,
+    "x": 0.35851213618120414,
+    "y": 0.49518160365498076,
+    "w": 0.1330865478515625
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The detailed, historical aesthetic effectively conveys the serious and academic nature of the subject matter."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE PRINCIPLES OF SURGERY",
+   "why_it_won": "Strong visual metaphor for surgical precision and historical depth in medical texts."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The detailed anatomical illustrations and surgical book create a compelling, informative, and visually rich entry."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever surgical theme with vintage medical sketches and bold typography."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE PRINCIPLES OF SURGERY",
+   "why_it_won": "Blends medical diagrams with award entry, mocking creative surgery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant fusion of medical diagrams and vintage aesthetics"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative design showcasing surgical principles."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Principles of Surgery",
+   "why_it_won": "Innovative blend of art and medical education."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative representation of anatomical studies."
+  }
+ }
+}

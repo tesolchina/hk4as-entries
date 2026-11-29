@@ -1,0 +1,148 @@
+{
+ "id": "1656",
+ "year": 2005,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "New Oriental Language School",
+ "title": "Excuse Me.",
+ "md5": "14d445f17df322a1cc749b77c54bd3c6",
+ "px": 1166,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/051.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:41:49",
+ "A": {
+  "px_w": 1166,
+  "px_h": 1466,
+  "aspect": 0.795,
+  "white_share": 0.648,
+  "dark_share": 0.024,
+  "saturation": 0.078,
+  "edge_density": 0.063,
+  "text_area": 0.208,
+  "h_seams": 22,
+  "v_seams": 9,
+  "dominant": "#E3E4D7"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 41,
+  "ocr_zh": 17,
+  "ocr_latin": 20,
+  "zh_share": 0.459,
+  "headline_h": 0.2475,
+  "median_h": 0.0262,
+  "type_ratio": 9.46,
+  "text_coverage": 0.202,
+  "ocr_text": "髦旺. Excuse me.你还在说中式英请？上海新东方学熬 OREKTRL #CHOGI",
+  "blocks": [
+   {
+    "t": "髦旺.",
+    "h": 0.24745909118652354,
+    "x": 0.14586127310821864,
+    "y": 0.5079624526502771,
+    "w": 0.7676027693838444
+   },
+   {
+    "t": "Excuse me.你还在说中式英请？上海新东方学熬",
+    "h": 0.026162790298461913,
+    "x": 0.530164533427185,
+    "y": 0.017441860682400057,
+    "w": 0.4223034744742531
+   },
+   {
+    "t": "OREKTRL #CHOGI",
+    "h": 0.009806844711303775,
+    "x": 0.8809670051771372,
+    "y": 0.018049254583381247,
+    "w": 0.07715887873427674
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on Chinese characters forming English words, highlighting the need for proper English education."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "髦呢.",
+   "why_it_won": "Clever visual pun on Chinese characters forming English words, highlighting a common language issue."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of Chinese characters forming \"Excuse me\" is clever and memorable, effectively highlighting the language school's purpose."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun mocks Chinglish, promotes English learning."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "發呢.",
+   "why_it_won": "Clever visual pun mocks Chinglish, highlights language learning need."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun mocks中式英语, blending humor and critique."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Excuse me.",
+   "why_it_won": "Unique visual style and effective communication."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of illustration to convey a message."
+  }
+ }
+}

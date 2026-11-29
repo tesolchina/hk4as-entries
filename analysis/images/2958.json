@@ -1,0 +1,211 @@
+{
+ "id": "2958",
+ "year": 2010,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Grey Hong Kong",
+ "advertiser": "Green Sense",
+ "title": "Jaws never return Vinegar Plate",
+ "md5": "cf656a25ee75e916ab92789f6026b0ba",
+ "px": 2835,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/D-30-0399_1__jaws-plate02.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:07:29",
+ "A": {
+  "px_w": 2835,
+  "px_h": 2000,
+  "aspect": 1.417,
+  "white_share": 0.046,
+  "dark_share": 0.468,
+  "saturation": 0.13,
+  "edge_density": 0.095,
+  "text_area": 0.306,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#4F403E"
+ },
+ "B": {
+  "ocr_blocks": 24,
+  "ocr_chars": 832,
+  "ocr_zh": 30,
+  "ocr_latin": 769,
+  "zh_share": 0.038,
+  "headline_h": 0.126,
+  "median_h": 0.0183,
+  "type_ratio": 6.87,
+  "text_coverage": 0.166,
+  "ocr_text": "JAWS never return Vinegar Plate Objective Sharks are facing extinction because of one Chinese dish - shark's fin soup. Hong Kong alone consumed 4,460 tons of shark's fin last year. We want to change people's mind about ordering shark's fin soup. Creative Execution We used the vinegar plates which restaurants place on the table alongside shark's fin soup. When customers look at the plate they see a finless shark drowning in red vinegar sauce， reminding them that after having their fins chopped off sharks are thrown back into the ocean alive. Result We raised public awareness of the issue of shark's fin soup. More Hong Kong people were educated about the truth of shark finning. Over 40 organizations in Hong Kong pledged not fiomte no Htong Kang peaege mfoe to eat shark's fin dishes at their banquets. 環保觸覺 Green Sense 海 ensense.org.hk 被割鰭棄置大海的鯊魚，每年高達七千萬條 請停止食用魚翅！ Jp to 70 million Sharks are thrown back into the sea alive with their fins chopped off. lease stop ordering shark's fin soup.",
+  "blocks": [
+   {
+    "t": "JAWS",
+    "h": 0.12595886993408212,
+    "x": -0.00042862729490873876,
+    "y": 0.7999071630078542,
+    "w": 0.30027585910641086
+   },
+   {
+    "t": "ensense.org.hk",
+    "h": 0.0898300399780273,
+    "x": 0.5889375751778914,
+    "y": 0.27227639767716305,
+    "w": 0.01972070298510986
+   },
+   {
+    "t": "Vinegar Plate",
+    "h": 0.05171649360656749,
+    "x": 0.011627902118558719,
+    "y": 0.6927835057840297,
+    "w": 0.28343024206766787
+   },
+   {
+    "t": "fiomte no Htong Kang peaege mfoe",
+    "h": 0.0472352943420411,
+    "x": 0.6499999994280137,
+    "y": 0.6117647063871632,
+    "w": 0.17916666738405207
+   },
+   {
+    "t": "never return",
+    "h": 0.04123711395263685,
+    "x": 0.013081395179480312,
+    "y": 0.7628865978919519,
+    "w": 0.28488372243173704
+   },
+   {
+    "t": "Creative Execution",
+    "h": 0.031123251914978,
+    "x": 0.33560683386565576,
+    "y": 0.7814240366839017,
+    "w": 0.1921733215934635
+   },
+   {
+    "t": "Objective",
+    "h": 0.030309039115905767,
+    "x": 0.33565777670206204,
+    "y": 0.8920619758482108,
+    "w": 0.10339374838157839
+   },
+   {
+    "t": "環保觸覺",
+    "h": 0.027000000000000024,
+    "x": 0.8997093019416077,
+    "y": 0.8679999997034751,
+    "w": 0.07703488434655703
+   },
+   {
+    "t": "Result",
+    "h": 0.026164022445678725,
+    "x": 0.3356190258946828,
+    "y": 0.6555593410939741,
+    "w": 0.06719792074141617
+   },
+   {
+    "t": "海",
+    "h": 0.020618556976318425,
+    "x": 0.3372093019400935,
+    "y": 0.3484536082386449,
+    "w": 0.014534884346557086
+   },
+   {
+    "t": "被割鰭棄置大海的鯊魚，每年高達七千萬條 請停止食用魚翅！",
+    "h": 0.01865463924407962,
+    "x": 0.33284883916199176,
+    "y": 0.08649999952407683,
+    "w": 0.26744185045508634
+   },
+   {
+    "t": "Green Sense",
+    "h": 0.018556701660156327,
+    "x": 0.8997093032755933,
+    "y": 0.8494845357968548,
+    "w": 0.07558139322170587
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The campaign effectively used a visual pun on a common dining item to deliver a powerful, memorable message about shark finning."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "JAWS never return Vinegar Plate",
+   "why_it_won": "Clever use of a common dining item to deliver a powerful, visceral message about shark finning."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a finless shark in red vinegar sauce powerfully conveys the cruelty of shark finning, creating a memorable and impactful message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun on vinegar plate shocks into shark conservation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "JAWS never return Vinegar Plate",
+   "why_it_won": "Powerful visual pun on shark fin soup with vinegar plate, driving conservation message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun on shark fin soup saves sharks with vinegar plate."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively raised awareness about shark finning."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "JAWS never return",
+   "why_it_won": "Effective awareness campaign against shark fin soup."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about shark fin soup and its impact."
+  }
+ }
+}

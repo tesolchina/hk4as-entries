@@ -1,0 +1,155 @@
+{
+ "id": "906",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "SUNDAY",
+ "title": "Fart",
+ "md5": "6306827cbe5edd1abeb5995044623ed5",
+ "px": 1266,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/075.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:49:25",
+ "A": {
+  "px_w": 1266,
+  "px_h": 1776,
+  "aspect": 0.713,
+  "white_share": 0.619,
+  "dark_share": 0.026,
+  "saturation": 0.062,
+  "edge_density": 0.102,
+  "text_area": 0.313,
+  "h_seams": 25,
+  "v_seams": 3,
+  "dominant": "#D2CDD0"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 25,
+  "ocr_zh": 0,
+  "ocr_latin": 21,
+  "zh_share": 0.0,
+  "headline_h": 0.0407,
+  "median_h": 0.0165,
+  "type_ratio": 2.47,
+  "text_coverage": 0.021,
+  "ocr_text": "2. eels 1ikte FooS DTa SUNDAY 5",
+  "blocks": [
+   {
+    "t": "FooS DTa SUNDAY",
+    "h": 0.04069767379760747,
+    "x": 0.06924644347173634,
+    "y": 0.14534883785894814,
+    "w": 0.4236252451678647
+   },
+   {
+    "t": "eels 1ikte",
+    "h": 0.01986585330963131,
+    "x": 0.5597831214339606,
+    "y": 0.4917468274901975,
+    "w": 0.16729625043828888
+   },
+   {
+    "t": "2.",
+    "h": 0.013081395149231012,
+    "x": 0.5152749493684976,
+    "y": 0.704941860673931,
+    "w": 0.016293278248748155
+   },
+   {
+    "t": "5",
+    "h": 0.011627906799316468,
+    "x": 0.04073319769594238,
+    "y": 0.04215116299569055,
+    "w": 0.010183298905467583
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of sequential imagery and text to convey a feeling of Sunday."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "feels like SUNDAY",
+   "why_it_won": "The ad effectively uses a sequence of images to build a narrative, culminating in a clear and relatable message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequence effectively builds up to the punchline, creating a relatable and humorous feeling of Sunday."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun transforms cityscape into emotional Sunday escape."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "feels like: SUNDAY",
+   "why_it_won": "Visual pun + emotional payoff. Turns urban solitude into aspirational calm."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on 'Sunday' with red circle, ironic urban solitude."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of urban life and leisure."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Feels Like SUNDAY",
+   "why_it_won": "Effective use of imagery and text to evoke emotion."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of a lazy Sunday."
+  }
+ }
+}

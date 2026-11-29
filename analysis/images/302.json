@@ -1,0 +1,135 @@
+{
+ "id": "302",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Man On Toshiba",
+ "title": "One Side Wind",
+ "md5": "e6da6eeaa728bcdb29ff9e9f390655b8",
+ "px": 921,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/128.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:10:32",
+ "A": {
+  "px_w": 921,
+  "px_h": 495,
+  "aspect": 1.861,
+  "white_share": 0.508,
+  "dark_share": 0.001,
+  "saturation": 0.342,
+  "edge_density": 0.048,
+  "text_area": 0.197,
+  "h_seams": 9,
+  "v_seams": 5,
+  "dominant": "#95B0DA"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 30,
+  "ocr_zh": 23,
+  "ocr_latin": 7,
+  "zh_share": 0.767,
+  "headline_h": 0.0459,
+  "median_h": 0.0406,
+  "type_ratio": 1.13,
+  "text_coverage": 0.026,
+  "ocr_text": "行東艺冷氣嘢自動坊匀送風系統 難怪風都側埋一邊 TOSHIBA東",
+  "blocks": [
+   {
+    "t": "行東艺冷氣嘢自動坊匀送風系統 難怪風都側埋一邊",
+    "h": 0.045945947174697466,
+    "x": 0.26308139136543535,
+    "y": 0.0594594588527928,
+    "w": 0.48837210083007815
+   },
+   {
+    "t": "TOSHIBA東",
+    "h": 0.03524074518924758,
+    "x": 0.8558934059005376,
+    "y": 0.06599632375750952,
+    "w": 0.10371475982666023
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a visual pun of a lopsided face to illustrate uneven airflow without Toshiba's system."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "冇東芝冷氣嘅自動均匀送風系統 難怪風都側埋一邊",
+   "why_it_won": "Cleverly uses negative space to illustrate uneven airflow, making a complex concept simple and memorable."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a simple, clean design to illustrate the concept of even airflow, making it easy to understand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on airflow using Chinese characters."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "方東芝冷氣嘅自動均勻送風系統 難怪風都側埋一邊",
+   "why_it_won": "Clever visual pun using typography to demonstrate airflow, witty copy enhances the joke."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using negative space to imply airflow."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Innovative Airflow System",
+   "why_it_won": "Clever use of negative space and irony."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of negative space and color."
+  }
+ }
+}

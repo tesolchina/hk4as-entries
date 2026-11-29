@@ -1,0 +1,211 @@
+{
+ "id": "3193",
+ "year": 2014,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "ECO:Screen",
+ "md5": "005fbfb3bdd1ed1b1f086fe2ed63c016",
+ "px": 2480,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/A-4B-0537_2__ecoscreen-01.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:24:21",
+ "A": {
+  "px_w": 2480,
+  "px_h": 1754,
+  "aspect": 1.414,
+  "white_share": 0.631,
+  "dark_share": 0.04,
+  "saturation": 0.117,
+  "edge_density": 0.034,
+  "text_area": 0.14,
+  "h_seams": 14,
+  "v_seams": 11,
+  "dominant": "#CEE1D9"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 194,
+  "ocr_zh": 6,
+  "ocr_latin": 157,
+  "zh_share": 0.037,
+  "headline_h": 0.0329,
+  "median_h": 0.0213,
+  "type_ratio": 1.55,
+  "text_coverage": 0.035,
+  "ocr_text": "》3A54% 5:10下午 3A54%■5:10下午 X8A54% 5:10下午 STEP1 Enable Bluetooth on your Phone STEP 2 Enable Bluetooth on your computer STEP 3 Click the Bluetooth icon on your task bar and choose to Add a device' ★ Add a device Skip and Test Connection",
+  "blocks": [
+   {
+    "t": "★",
+    "h": 0.032854212866405885,
+    "x": 0.49127906871047944,
+    "y": 0.49691991642785116,
+    "w": 0.018895350733110994
+   },
+   {
+    "t": "Enable Bluetooth on your",
+    "h": 0.02673323967301866,
+    "x": 0.4198033986846568,
+    "y": 0.6397127811505987,
+    "w": 0.1647248914164881
+   },
+   {
+    "t": "Enable Bluetooth on your Phone",
+    "h": 0.02356125256354613,
+    "x": 0.15540958602194543,
+    "y": 0.6295204181200054,
+    "w": 0.20515230240360383
+   },
+   {
+    "t": "Click the Bluetooth icon on your",
+    "h": 0.022586128730730404,
+    "x": 0.6394449734460179,
+    "y": 0.6525747531476682,
+    "w": 0.20655709543535794
+   },
+   {
+    "t": "computer",
+    "h": 0.022480763486472877,
+    "x": 0.46912020939371596,
+    "y": 0.6185479130615346,
+    "w": 0.06471667751189208
+   },
+   {
+    "t": "device'",
+    "h": 0.022000890229419867,
+    "x": 0.7193245514502927,
+    "y": 0.6111761465304957,
+    "w": 0.04826950257824314
+   },
+   {
+    "t": "STEP 3",
+    "h": 0.0218714275816827,
+    "x": 0.7120973936887707,
+    "y": 0.6933764012229624,
+    "w": 0.05981684038715984
+   },
+   {
+    "t": "STEP1",
+    "h": 0.021771921399245775,
+    "x": 0.22954198954468902,
+    "y": 0.693426154316265,
+    "w": 0.05690439285770538
+   },
+   {
+    "t": "STEP 2",
+    "h": 0.020728408134921494,
+    "x": 0.4709135159984566,
+    "y": 0.693947910948835,
+    "w": 0.059626456229917524
+   },
+   {
+    "t": "》3A54% 5:10下午",
+    "h": 0.020657973251429707,
+    "x": 0.25581395154066183,
+    "y": 0.7719498294063704,
+    "w": 0.11627907291535405
+   },
+   {
+    "t": "task bar and choose to Add a",
+    "h": 0.020339367734937275,
+    "x": 0.6452802673777671,
+    "y": 0.6344000405517307,
+    "w": 0.19492530822753906
+   },
+   {
+    "t": "Skip and",
+    "h": 0.019528561878095596,
+    "x": 0.23228888973208828,
+    "y": 0.3890486922360582,
+    "w": 0.04852750839725617
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, step-by-step visual instructions simplify a technical process, making it accessible and user-friendly."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "Enable Bluetooth on your phone",
+   "why_it_won": "Clear, step-by-step instructions with simple, relevant illustrations make the process easy to understand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, step-by-step instructions with simple illustrations make it easy to follow. The consistent design aids understanding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, step-by-step visual guide simplifies tech setup."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clear, step-by-step UX guidance with charming visuals wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, step-by-step visual guide for Bluetooth setup."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear and engaging user instructions for Bluetooth setup."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Enable Bluetooth in 3 Easy Steps",
+   "why_it_won": "Clear instructions with engaging visuals."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clear instructions for enabling Bluetooth on devices."
+  }
+ }
+}

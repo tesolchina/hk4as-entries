@@ -1,0 +1,126 @@
+{
+ "id": "3305",
+ "year": 1999,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "Saatchi & Saatchi China",
+ "advertiser": "Procter & Gamble China",
+ "title": "Safeguard Thinking Bubble-Taxi",
+ "md5": "a8725a76df41cc8dfa55577af9759644",
+ "px": 1272,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/052.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:54:57",
+ "A": {
+  "px_w": 1272,
+  "px_h": 871,
+  "aspect": 1.46,
+  "white_share": 0.165,
+  "dark_share": 0.265,
+  "saturation": 0.215,
+  "edge_density": 0.065,
+  "text_area": 0.213,
+  "h_seams": 2,
+  "v_seams": 2,
+  "dominant": "#767168"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures a common Hong Kong taxi interior, with a clear message about hygiene, making it relatable and effective."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "登天跟马路,到处是细菌",
+   "why_it_won": "Captures a common, relatable scene in Hong Kong taxis, subtly promoting hygiene in everyday life."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The image captures a common, relatable scene from inside a taxi, offering a glimpse into everyday life."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on taxi safety using cage as metaphor"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "每天跑马路，到处是烟雾，快点回家用「吸烟区」！",
+   "why_it_won": "Visual pun on taxi partition as 'smoking zone'—clever, ironic, culturally sharp."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Realistic taxi interior with safety mesh, capturing urban transport life."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of urban life in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Safety First in Every Ride",
+   "why_it_won": "Captures the essence of taxi safety in Hong Kong."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a unique perspective of everyday life."
+  }
+ }
+}

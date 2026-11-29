@@ -1,0 +1,155 @@
+{
+ "id": "940",
+ "year": 2000,
+ "group": "Special categories",
+ "medal": "Grand Kam Fan / Kam Fan",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Vitasoy ",
+ "title": "Conversation/Crying/Dumb",
+ "md5": "2c2987c1075b2b35df221804f73de124",
+ "px": 570,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/001.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:04:30",
+ "A": {
+  "px_w": 570,
+  "px_h": 1430,
+  "aspect": 0.399,
+  "white_share": 0.405,
+  "dark_share": 0.069,
+  "saturation": 0.111,
+  "edge_density": 0.082,
+  "text_area": 0.333,
+  "h_seams": 10,
+  "v_seams": 0,
+  "dominant": "#C4B7BC"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 30,
+  "ocr_zh": 2,
+  "ocr_latin": 22,
+  "zh_share": 0.083,
+  "headline_h": 0.0466,
+  "median_h": 0.0206,
+  "type_ratio": 2.26,
+  "text_coverage": 0.03,
+  "ocr_text": "搭訕 ［CONVERSATION ］ ［CRYING ］ ［DUMB ］",
+  "blocks": [
+   {
+    "t": "搭訕",
+    "h": 0.046616279602050725,
+    "x": 0.12727272397237016,
+    "y": 0.9184999992789741,
+    "w": 0.2400000053539611
+   },
+   {
+    "t": "［CRYING ］",
+    "h": 0.020611711502075192,
+    "x": 0.3672059484658016,
+    "y": 0.35015926069909775,
+    "w": 0.2510426456766917
+   },
+   {
+    "t": "［DUMB ］",
+    "h": 0.02060799503326416,
+    "x": 0.3890097692167782,
+    "y": 0.017312282058817297,
+    "w": 0.2037986430309171
+   },
+   {
+    "t": "［CONVERSATION ］",
+    "h": 0.020348836898803846,
+    "x": 0.2727272756066791,
+    "y": 0.6787790699328655,
+    "w": 0.4399999938811874
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The images clearly illustrate the concepts of conversation, crying, and being dumb."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The ad effectively uses a series of relatable human expressions to convey a narrative or concept."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The images clearly depict the emotions and actions described by the text, creating a straightforward and effective visual communication."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual puns + irony make complex social critique instantly digestible."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual puns across panels critique social labels with layered irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on 'dumb' with basketball fail, ironic contrast."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Emotions in Everyday Life",
+   "why_it_won": "Effective portrayal of contrasting emotions."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of emotions through visual storytelling."
+  }
+ }
+}

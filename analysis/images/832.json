@@ -1,0 +1,155 @@
+{
+ "id": "832",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Helping Hands ",
+ "title": "Rocking Chair",
+ "md5": "3bcc1934052c2bfd8be459875874aaea",
+ "px": 1122,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/031.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:44:54",
+ "A": {
+  "px_w": 1122,
+  "px_h": 1644,
+  "aspect": 0.682,
+  "white_share": 0.949,
+  "dark_share": 0.004,
+  "saturation": 0.019,
+  "edge_density": 0.031,
+  "text_area": 0.094,
+  "h_seams": 43,
+  "v_seams": 21,
+  "dominant": "#F8F6F5"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 143,
+  "ocr_zh": 0,
+  "ocr_latin": 135,
+  "zh_share": 0.0,
+  "headline_h": 0.0336,
+  "median_h": 0.0251,
+  "type_ratio": 1.34,
+  "text_coverage": 0.051,
+  "ocr_text": "TRANQUILITY Buy a delicious Cookie for only $35 and you'll be helping us help an elderly person enjoy a better Iife. ® Helping Hand. Helping the elderly fo help themseives.",
+  "blocks": [
+   {
+    "t": "helping us help an elderly person enjoy a better Iife.",
+    "h": 0.0336105728149414,
+    "x": 0.22769520384237876,
+    "y": 0.1629670054264032,
+    "w": 0.5786008862805856
+   },
+   {
+    "t": "Buy a delicious Cookie for only $35 and you'll be",
+    "h": 0.025476561546325716,
+    "x": 0.22802327253673307,
+    "y": 0.196974952036021,
+    "w": 0.5780742119484282
+   },
+   {
+    "t": "TRANQUILITY",
+    "h": 0.0247917213439941,
+    "x": 0.355887964032125,
+    "y": 0.3486709133609993,
+    "w": 0.2967558606279211
+   },
+   {
+    "t": "® Helping Hand. Helping the elderly fo help themseives.",
+    "h": 0.022106000900268485,
+    "x": 0.057391138290819856,
+    "y": 0.10303643030498078,
+    "w": 0.4331501711848194
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a cookie as a rocking chair to symbolize tranquility, linking a simple purchase to a meaningful cause."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "TRANQUILITY",
+   "why_it_won": "Clever visual pun combining a cookie and a rocking chair to represent tranquility and support for the elderly."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of the cookie as a rocking chair for an elderly person is clever and directly links to the message of providing comfort."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links cookie to elderly comfort, driving charity sales."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "TRANQUILITY",
+   "why_it_won": "Clever visual pun links cookie comfort to elder care with emotional clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links cookie comfort to elderly care."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote a charitable cause."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "TRANQUILITY",
+   "why_it_won": "Creative use of imagery to convey a meaningful message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of a cookie to convey tranquility."
+  }
+ }
+}

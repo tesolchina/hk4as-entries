@@ -1,0 +1,211 @@
+{
+ "id": "917",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Wharf Cable Ltd ",
+ "title": "Corridor",
+ "md5": "5738cdb22b0193fa9cb36586b6333da7",
+ "px": 1224,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/082.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:50:10",
+ "A": {
+  "px_w": 1224,
+  "px_h": 1805,
+  "aspect": 0.678,
+  "white_share": 0.468,
+  "dark_share": 0.128,
+  "saturation": 0.129,
+  "edge_density": 0.062,
+  "text_area": 0.224,
+  "h_seams": 7,
+  "v_seams": 2,
+  "dominant": "#ABAAA6"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 386,
+  "ocr_zh": 5,
+  "ocr_latin": 303,
+  "zh_share": 0.016,
+  "headline_h": 0.0363,
+  "median_h": 0.016,
+  "type_ratio": 2.27,
+  "text_coverage": 0.086,
+  "ocr_text": "1.TV： \"Now let's see. The left field is clear！\" Mr Chan: Get past him! Get past！ 3. Mr Chan: Oh, hi. You didn't go out tonight？ TV： \"The throw-in.... to midfield...he misses！\" Mr Chan: Left！ ... Shoot！ ...Get past！ 5. Family man: Mr Chan. You just got off work？ Mr Chan: Yes ... I'm just tying my shoelace. 2.Old man:Offside. 4. Mr Chan: Yes！ Kid: No！ 有線電視 後183 2888 6.MVO: Over a million homes now have Cable. Why wait? Connect now. MVO & Super: Cable TV. You re in control.",
+  "blocks": [
+   {
+    "t": "有線電視",
+    "h": 0.036337207794189474,
+    "x": 0.7216274075098932,
+    "y": 0.21075581476099348,
+    "w": 0.21627409268269493
+   },
+   {
+    "t": "後183 2888",
+    "h": 0.03330683135986323,
+    "x": 0.5607194551504183,
+    "y": 0.13710947282160935,
+    "w": 0.38597395005127666
+   },
+   {
+    "t": "1.TV： \"Now let's see. The left field is clear！\"",
+    "h": 0.01900273895263671,
+    "x": 0.019075570577481875,
+    "y": 0.7194690091410486,
+    "w": 0.3880449143131222
+   },
+   {
+    "t": "3. Mr Chan: Oh, hi. You didn't go out tonight？",
+    "h": 0.018879205703735358,
+    "x": 0.017036751730443663,
+    "y": 0.3925055713766211,
+    "w": 0.40706249675919526
+   },
+   {
+    "t": "2.Old man:Offside.",
+    "h": 0.01730700397491447,
+    "x": 0.5072704285343997,
+    "y": 0.720834876845029,
+    "w": 0.18465263794305398
+   },
+   {
+    "t": "5. Family man: Mr Chan. You just got off work？",
+    "h": 0.016139534473419204,
+    "x": 0.017130625022442465,
+    "y": 0.06686046524240274,
+    "w": 0.41755887822063975
+   },
+   {
+    "t": "TV： \"The throw-in.... to midfield...he misses！\"",
+    "h": 0.01608139562606814,
+    "x": 0.03854390743068208,
+    "y": 0.37199999960527863,
+    "w": 0.41113488301415
+   },
+   {
+    "t": "6.MVO: Over a million homes now have Cable.",
+    "h": 0.015988332748413048,
+    "x": 0.5095358771196375,
+    "y": 0.06826876823943806,
+    "w": 0.4263347974569045
+   },
+   {
+    "t": "MVO & Super: Cable TV. You re in control.",
+    "h": 0.014697674274444572,
+    "x": 0.5267666022167976,
+    "y": 0.021802325696440472,
+    "w": 0.3832976304675978
+   },
+   {
+    "t": "Mr Chan: Get past him! Get past！",
+    "h": 0.014662790775299084,
+    "x": 0.03854389396453858,
+    "y": 0.6989999998172508,
+    "w": 0.3040685287970709
+   },
+   {
+    "t": "Mr Chan: Left！ ... Shoot！ ...Get past！",
+    "h": 0.014662790775298973,
+    "x": 0.03640256416158304,
+    "y": 0.3488372094179679,
+    "w": 0.3297644646118524
+   },
+   {
+    "t": "Why wait? Connect now.",
+    "h": 0.014593023300170871,
+    "x": 0.5267665985016766,
+    "y": 0.044999999853506556,
+    "w": 0.2269807213527263
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a series of relatable, everyday scenarios to highlight the immersive and engaging nature of cable TV."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cable TV. You're in control.",
+   "why_it_won": "Effectively uses a series of relatable vignettes to demonstrate the immersive power of cable TV."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses visual puns and irony to show how cable TV can make everyday life feel like a thrilling sports match, highlighting its immersive quality."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends family life with soccer commentary for relatable humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cable TV. You're in control.",
+   "why_it_won": "Blends family drama with sports commentary for clever brand control metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends family life with soccer drama, clever visual pun on TV obsession."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of humor to convey the message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Over a million homes now have Cable.",
+   "why_it_won": "Clever use of humor and relatable scenarios."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Humorous take on everyday situations."
+  }
+ }
+}

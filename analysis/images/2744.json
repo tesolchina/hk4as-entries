@@ -1,0 +1,211 @@
+{
+ "id": "2744",
+ "year": 2012,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Four Directions ",
+ "title": "QR Cookies",
+ "md5": "8509688fe388d2c08d2d551f7258f956",
+ "px": 2828,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/C-86-0586_1__QR%20Cookies_PB-Outdoor.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:16:19",
+ "A": {
+  "px_w": 2828,
+  "px_h": 2000,
+  "aspect": 1.414,
+  "white_share": 0.493,
+  "dark_share": 0.05,
+  "saturation": 0.106,
+  "edge_density": 0.166,
+  "text_area": 0.488,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#CDCECC"
+ },
+ "B": {
+  "ocr_blocks": 46,
+  "ocr_chars": 1175,
+  "ocr_zh": 19,
+  "ocr_latin": 1098,
+  "zh_share": 0.017,
+  "headline_h": 0.0711,
+  "median_h": 0.0185,
+  "type_ratio": 3.84,
+  "text_coverage": 0.19,
+  "ocr_text": "CHALLENGE Electronic book store “Four Directions\" is an environmentally friendly business that saves paper and printing every time they sell an e-book.So， naturally, the book store was looking for ways to advertise offline that wouldn't be harmful to the environment. EAT WHAT YOU READ くい ン日方創重 For Drectont QR COOKIES 四方創意 Four Directions IDEA Although QR codes direct mobile devices to digital content, they are typically printed on physical materials, which if over-produced, can add up to harm to the environment. So, rather than using printed flyers to distribute a QR code, we invented an entirely new,bio-degradable, easily consumable, environmentally friendly advertising medium - QR cookies.We placed an enticing QR code on a delicious cookie using Sugar Sheets edible decorating paper. We served the cookies with coffee orders at popular cafes. Consumers could scan the QR code on their cookie to download a free trial e-book. Now you can “eat what you read' on a media that leaves no harm behind. Sugar Sheets edible decorating paper RESULTS We distributed over 8,000 QR cookies within one week. Visits to the bookstore's site increased by 45%， leading to a 12% increase in sales. Most imp",
+  "blocks": [
+   {
+    "t": "ン日方創重",
+    "h": 0.07110185241699218,
+    "x": 0.3839445434320395,
+    "y": 0.7568989228967089,
+    "w": 0.06317083636638637
+   },
+   {
+    "t": "+",
+    "h": 0.06160164260864254,
+    "x": 0.30523255755975204,
+    "y": 0.32443531854607477,
+    "w": 0.042151163794532376
+   },
+   {
+    "t": "EAT WHAT YOU READ",
+    "h": 0.05772279167175287,
+    "x": 0.5188953532514512,
+    "y": 0.895277207962299,
+    "w": 0.4331395258492088
+   },
+   {
+    "t": "For Drectont",
+    "h": 0.0503936805725097,
+    "x": 0.4047623108965009,
+    "y": 0.7642282112049011,
+    "w": 0.047597472367563176
+   },
+   {
+    "t": "QR COOKIES",
+    "h": 0.04949999999999999,
+    "x": 0.5959302301060694,
+    "y": 0.7739999999579057,
+    "w": 0.2834302370753956
+   },
+   {
+    "t": "M7夢想 馬城",
+    "h": 0.04659275817871089,
+    "x": 0.8778922179419936,
+    "y": 0.2188470674118419,
+    "w": 0.10923297671651233
+   },
+   {
+    "t": "四方創意",
+    "h": 0.03080082130432138,
+    "x": 0.710755815163559,
+    "y": 0.7063655031351557,
+    "w": 0.11337209051366914
+   },
+   {
+    "t": "Four Directions",
+    "h": 0.02536049270629892,
+    "x": 0.7076684860105339,
+    "y": 0.6762951541782889,
+    "w": 0.1181254191310942
+   },
+   {
+    "t": "IDEA",
+    "h": 0.024676591873169063,
+    "x": 0.19331395316473898,
+    "y": 0.5974999997114709,
+    "w": 0.05232558189726619
+   },
+   {
+    "t": "CHALLENGE",
+    "h": 0.02467659187316895,
+    "x": 0.037790695217636845,
+    "y": 0.5974999996883704,
+    "w": 0.12209302802402869
+   },
+   {
+    "t": "RESULTS",
+    "h": 0.02467659187316884,
+    "x": 0.8154069768610764,
+    "y": 0.5974999996957855,
+    "w": 0.08575581357705031
+   },
+   {
+    "t": "and printing every time",
+    "h": 0.023386188507080075,
+    "x": 0.03473081321717559,
+    "y": 0.4616930518180109,
+    "w": 0.1325750283507006
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative, eco-friendly advertising that boosted sales and brand image by turning QR codes into edible cookies."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "EAT WHAT YOU READ",
+   "why_it_won": "Innovative, eco-friendly advertising that directly links a physical product to digital content, boosting engagement and sales."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative, eco-friendly advertising. QR code cookies offer a unique, consumable way to promote e-books, boosting sales and brand image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Edible QR cookies merge tech and sustainability, driving sales and eco-branding."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "EAT WHAT YOU READ",
+   "why_it_won": "Innovative edible QR codes merge tech and sustainability, driving engagement and sales."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Edible QR codes merge tech and snack, eco-friendly marketing wins."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative approach to eco-friendly advertising."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "EAT WHAT YOU READ",
+   "why_it_won": "Innovative approach to eco-friendly advertising."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative approach to eco-friendly advertising."
+  }
+ }
+}

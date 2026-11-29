@@ -1,0 +1,126 @@
+{
+ "id": "1004",
+ "year": 2000,
+ "group": "Promo & Direct",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Mouse Pad",
+ "md5": "9b9f9e7c7f9081c772c8eaa5bc0ce80f",
+ "px": 1129,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/053.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:59:50",
+ "A": {
+  "px_w": 1129,
+  "px_h": 761,
+  "aspect": 1.484,
+  "white_share": 0.141,
+  "dark_share": 0.241,
+  "saturation": 0.266,
+  "edge_density": 0.049,
+  "text_area": 0.207,
+  "h_seams": 6,
+  "v_seams": 17,
+  "dominant": "#645658"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a mousepad shaped like hair to promote shampoo, creating a memorable visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "顺滑啊?",
+   "why_it_won": "Clever visual pun using a mousepad as hair to promote shampoo, with a clear, concise headline."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The mouse pad is designed to look like a head of hair, with a mouse on top, creating a clever visual pun for a shampoo ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Mouse on hair mat visually puns smooth tech and hair care."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "顺滑吗？",
+   "why_it_won": "Visual pun merges mousepad and hair; clever, minimal, instantly communicates smoothness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Mouse pad mimics hair texture, blending tech with beauty product."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun that captures attention."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "What is this?",
+   "why_it_won": "Clever visual pun that engages viewers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of everyday objects to convey a humorous message."
+  }
+ }
+}

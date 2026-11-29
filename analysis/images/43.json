@@ -1,0 +1,162 @@
+{
+ "id": "43",
+ "year": 1991,
+ "group": "Media / Integrated",
+ "medal": "Silver",
+ "agency": "Lintas Hong Kong ",
+ "advertiser": "Government Info Services Dept.",
+ "title": "Sport Shoes-Defensive Driving",
+ "md5": "bb95296a37449ad1ac987af579d245b7",
+ "px": 1421,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/042.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:53:59",
+ "A": {
+  "px_w": 1421,
+  "px_h": 1969,
+  "aspect": 0.722,
+  "white_share": 0.227,
+  "dark_share": 0.31,
+  "saturation": 0.119,
+  "edge_density": 0.237,
+  "text_area": 0.636,
+  "h_seams": 2,
+  "v_seams": 2,
+  "dominant": "#716D6C"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 26,
+  "ocr_zh": 21,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0831,
+  "median_h": 0.083,
+  "type_ratio": 1.0,
+  "text_coverage": 0.141,
+  "ocr_text": "去年共有 21 251人 在交通意外中 傷亡 馬路危險 不容冒險",
+  "blocks": [
+   {
+    "t": "在交通意外中",
+    "h": 0.08309302520751949,
+    "x": 0.17303822515742476,
+    "y": 0.22649999909039242,
+    "w": 0.6217303923292503
+   },
+   {
+    "t": "去年共有",
+    "h": 0.08304651260375984,
+    "x": 0.27364185541893044,
+    "y": 0.43895348776196075,
+    "w": 0.414486914130129
+   },
+   {
+    "t": "傷亡",
+    "h": 0.08300000000000007,
+    "x": 0.3822937595255088,
+    "y": 0.12200000126182586,
+    "w": 0.20321932129582543
+   },
+   {
+    "t": "21 251人",
+    "h": 0.08139534759521483,
+    "x": 0.27766599124944624,
+    "y": 0.33430232640588087,
+    "w": 0.40643864259165075
+   },
+   {
+    "t": "馬路危險 不容冒險",
+    "h": 0.02349278831481938,
+    "x": 0.625479653663176,
+    "y": 0.05280471570457412,
+    "w": 0.22596187010366175
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The stark imagery and direct statistics create an urgent, impactful message about road safety."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "去年共有21251人在交通意外中傷亡",
+   "why_it_won": "Powerful visual combined with stark statistics creates an impactful message about road safety."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "The stark image of a chalk outline and a single shoe powerfully conveys the tragic consequences of road accidents, making the statistics impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking statistic + visual evidence creates powerful road safety warning."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "去年共有21251人在交通意外中傷亡",
+   "why_it_won": "Shocking stat + visual evidence creates visceral impact on road safety."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking statistic + visual evidence creates powerful safety warning."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual commentary on traffic safety."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "21,251 people injured in traffic last year",
+   "why_it_won": "Powerful visual commentary on traffic safety."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Powerful visual commentary on traffic safety."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "3500",
+ "year": 1987,
+ "group": "Special categories",
+ "medal": "Grand Kam Fan / Kam Fan",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Cathay Pacific Airways",
+ "title": "Chess",
+ "md5": "f02a74b8305b98d32e9928969732a8f4",
+ "px": 1207,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1987/3500.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:32:31",
+ "A": {
+  "px_w": 1207,
+  "px_h": 1159,
+  "aspect": 1.041,
+  "white_share": 0.553,
+  "dark_share": 0.01,
+  "saturation": 0.118,
+  "edge_density": 0.041,
+  "text_area": 0.152,
+  "h_seams": 9,
+  "v_seams": 10,
+  "dominant": "#BBAEB0"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 58,
+  "ocr_zh": 0,
+  "ocr_latin": 55,
+  "zh_share": 0.0,
+  "headline_h": 0.0153,
+  "median_h": 0.0142,
+  "type_ratio": 1.08,
+  "text_coverage": 0.004,
+  "ocr_text": "Cathay Pacific \"Chess” Super: Arrive in betrer shape Cathay Pacific",
+  "blocks": [
+   {
+    "t": "Cathay Pacific \"Chess”",
+    "h": 0.015252004067103031,
+    "x": 0.8253991551348047,
+    "y": 0.26856566239832724,
+    "w": 0.11085607910156248
+   },
+   {
+    "t": "Cathay Pacific",
+    "h": 0.014184597134590193,
+    "x": 0.8545987712170231,
+    "y": 0.22513160462697757,
+    "w": 0.06696524810791016
+   },
+   {
+    "t": "Super: Arrive in betrer shape",
+    "h": 0.013814243674278193,
+    "x": 0.8239950478382371,
+    "y": 0.24036576431974865,
+    "w": 0.12962416076660155
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a narrative sequence to convey the benefit of arriving refreshed for important events."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Cathay Pacific \"Chess\"",
+   "why_it_won": "Cleverly uses the visual metaphor of chess to imply strategic advantage and readiness after travel."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a chess game as a metaphor for strategic travel, implying Cathay Pacific helps you arrive in better shape."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Chess metaphor for business strategy, elevates travel as competitive edge"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Arrive in better shape",
+   "why_it_won": "Chess metaphor elevates travel to strategic triumph, visually rich and conceptually tight."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Chess metaphor for business strategy, clever visual storytelling."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative storytelling through chess metaphor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Supper Arrive in better shape",
+   "why_it_won": "Strong visual narrative enhances the message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of chess to convey a deeper message."
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "id": "395",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Live Communications Ltd",
+ "advertiser": "Live Communications Ltd ",
+ "title": "Alternative Properties \"NCNA\"/Alternative Properties \"Flyover\"",
+ "md5": "46d65f5502f8cabb6caebf6aa82e8db7",
+ "px": 1415,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/034.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:15:35",
+ "A": {
+  "px_w": 1415,
+  "px_h": 2247,
+  "aspect": 0.63,
+  "white_share": 0.351,
+  "dark_share": 0.193,
+  "saturation": 0.176,
+  "edge_density": 0.076,
+  "text_area": 0.25,
+  "h_seams": 5,
+  "v_seams": 1,
+  "dominant": "#8E9099"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 55,
+  "ocr_zh": 48,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0791,
+  "median_h": 0.0697,
+  "type_ratio": 1.13,
+  "text_coverage": 0.068,
+  "ocr_text": "靜中莘旺 保安完善 連隔吾設備 辦公室 食料吉第王路料，3碳汁煮、炒り業港¥ 防熊站餐煒，强保害严经的慢朝六答，安心置業",
+  "blocks": [
+   {
+    "t": "連隔吾設備",
+    "h": 0.07911244660509864,
+    "x": 0.22846355269817356,
+    "y": 0.6376924830911814,
+    "w": 0.2653232940846244
+   },
+   {
+    "t": "靜中莘旺",
+    "h": 0.07151355947039728,
+    "x": 0.21562695197634038,
+    "y": 0.7414564692015,
+    "w": 0.22521989897819564
+   },
+   {
+    "t": "保安完善",
+    "h": 0.07122093417890552,
+    "x": 0.2338310747144885,
+    "y": 0.6914691398555755,
+    "w": 0.22429105252195886
+   },
+   {
+    "t": "辦公室",
+    "h": 0.06821102943284651,
+    "x": 0.29445951648462093,
+    "y": 0.5962234219598193,
+    "w": 0.1769726747846873
+   },
+   {
+    "t": "防熊站餐煒，强保害严经的慢朝六答，安心置業",
+    "h": 0.007562277580071219,
+    "x": 0.5322580679340885,
+    "y": 0.0231316724545354,
+    "w": 0.1958525275106484
+   },
+   {
+    "t": "食料吉第王路料，3碳汁煮、炒り業港¥",
+    "h": 0.007267442038050742,
+    "x": 0.532258062354801,
+    "y": 0.5203488371268845,
+    "w": 0.14746544186004806
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses contrasting imagery of protest and homelessness to highlight the value of quality real estate."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "靜中帶旺 保安完善 連隔音設備 辦公室",
+   "why_it_won": "Cleverly uses contrasting imagery of undesirable living/working conditions to highlight the value of good property."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses stark contrast between desirable office spaces and undesirable living conditions to highlight the agency's ability to find suitable properties."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Contrasts luxury claims with gritty reality, sharp visual irony wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "靜中帶旺 保安完善 連隔音設備 辦公室",
+   "why_it_won": "Visual pun contrasts luxury claims with gritty reality, ironic text-image clash."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Contrasts luxury ads with gritty reality, exposing urban hypocrisy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Powerful visual commentary on urban life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Noisy surroundings, quiet solutions.",
+   "why_it_won": "Effective contrast between message and imagery."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures urban life and social commentary effectively."
+  }
+ }
+}

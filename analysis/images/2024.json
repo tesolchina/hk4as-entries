@@ -1,0 +1,141 @@
+{
+ "id": "2024",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Osim",
+ "title": "Kung Fu",
+ "md5": "00569e42b255d894ec1ae24f8a1562cb",
+ "px": 1350,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/026.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:04:36",
+ "A": {
+  "px_w": 1350,
+  "px_h": 1968,
+  "aspect": 0.686,
+  "white_share": 0.196,
+  "dark_share": 0.086,
+  "saturation": 0.246,
+  "edge_density": 0.025,
+  "text_area": 0.102,
+  "h_seams": 32,
+  "v_seams": 22,
+  "dominant": "#8C8670"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 13,
+  "ocr_zh": 8,
+  "ocr_latin": 4,
+  "zh_share": 0.667,
+  "headline_h": 0.0175,
+  "median_h": 0.0146,
+  "type_ratio": 1.2,
+  "text_coverage": 0.003,
+  "ocr_text": "osIm） 睡得好 世上無雞事",
+  "blocks": [
+   {
+    "t": "osIm）",
+    "h": 0.01753488349914556,
+    "x": 0.08262712097046322,
+    "y": 0.059500000234062767,
+    "w": 0.07838982673845209
+   },
+   {
+    "t": "睡得好 世上無雞事",
+    "h": 0.011627906799316357,
+    "x": 0.771186438971633,
+    "y": 0.11191860475007664,
+    "w": 0.1271186472723157
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The surreal visual of a man breaking through a wall with a pillow effectively conveys the product's benefit of deep sleep."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "睡得好,世上無難事",
+   "why_it_won": "Visually striking metaphor for deep sleep, effectively communicating the product's benefit with surreal imagery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual metaphor of breaking through a wall with a pillow effectively conveys the product's benefit of overcoming obstacles through good sleep."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Dramatic martial arts pose breaks wall, symbolizing pillow’s power to conquer stress."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "睡得好 世上無難事",
+   "why_it_won": "Dramatic visual metaphor links pillow comfort to unstoppable power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Dramatic kick shatters wall, symbolizing pillow’s power to conquer sleeplessness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of visual pun to convey comfort."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Break Free with OSIM",
+   "why_it_won": "Creative use of visual metaphor for relaxation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual pun to convey message."
+  }
+ }
+}

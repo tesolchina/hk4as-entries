@@ -1,0 +1,211 @@
+{
+ "id": "3734",
+ "year": 2019,
+ "group": "Digital / Social / Interactive",
+ "medal": "Gold",
+ "agency": "Hakuhodo Hong Kong",
+ "advertiser": "Society for community organization (SOCO)",
+ "title": "Subdivided flat in a phone",
+ "md5": "f31cff34ab1475226292e9aa331b46dc",
+ "px": 3400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2019/F-74-0106_3__iphone%20board.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:39:44",
+ "A": {
+  "px_w": 3400,
+  "px_h": 2000,
+  "aspect": 1.7,
+  "white_share": 0.006,
+  "dark_share": 0.316,
+  "saturation": 0.324,
+  "edge_density": 0.159,
+  "text_area": 0.537,
+  "h_seams": 1,
+  "v_seams": 1,
+  "dominant": "#4F4038"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 526,
+  "ocr_zh": 0,
+  "ocr_latin": 497,
+  "zh_share": 0.0,
+  "headline_h": 0.0787,
+  "median_h": 0.0199,
+  "type_ratio": 3.96,
+  "text_coverage": 0.102,
+  "ocr_text": "YSUBDIIDED FLAT INA PHONE The world's top luxury housing market, Hong Kong, has developea the world's unique housing solution for the poor - 20ft2 subdivided flat. Over 200,000 people live there without dignity. Defending housing equality is urged. By making use of the mobile vertical format, a vertical ad was made to show vividly a subdivided flat's resident struggling for his living. It also projected the tough living scene in a small and bounded mobile screen, as a metaphor for the subdivided flat. The creative use of media brought the society's attention to the deep-rooted problem in Hong Kong. SoCO www.soco.org.nk",
+  "blocks": [
+   {
+    "t": "INA PHONE",
+    "h": 0.07873101806640626,
+    "x": 0.16907871828033616,
+    "y": 0.7799462092242841,
+    "w": 0.1461112796559053
+   },
+   {
+    "t": "YSUBDIIDED",
+    "h": 0.07756863403320313,
+    "x": 0.018843415541743045,
+    "y": 0.8735613621137938,
+    "w": 0.2602782844094669
+   },
+   {
+    "t": "SoCO",
+    "h": 0.0587096004486084,
+    "x": 0.8687833987951733,
+    "y": 0.8916328551088275,
+    "w": 0.0996425045237822
+   },
+   {
+    "t": "FLAT",
+    "h": 0.05679012298583985,
+    "x": 0.09011627969804749,
+    "y": 0.8197530867531422,
+    "w": 0.06686046375947839
+   },
+   {
+    "t": "www.soco.org.nk",
+    "h": 0.02765952110290537,
+    "x": 0.864666642641511,
+    "y": 0.8272008644244269,
+    "w": 0.11373005586511953
+   },
+   {
+    "t": "housing solution for the poor - 20ft2 subdivided flat. Over 200,000 people live there without",
+    "h": 0.020000000000000018,
+    "x": 0.35319767559445087,
+    "y": 0.9135000001574878,
+    "w": 0.484011625402114
+   },
+   {
+    "t": "dignity. Defending housing equality is urged.",
+    "h": 0.019753086090087968,
+    "x": 0.3531976745542146,
+    "y": 0.8888888890598943,
+    "w": 0.2369186042336856
+   },
+   {
+    "t": "By making use of the mobile vertical format, a vertical ad was made to show vividly a",
+    "h": 0.019753086090087857,
+    "x": 0.35465115602286645,
+    "y": 0.8419753088163968,
+    "w": 0.4811046645220588
+   },
+   {
+    "t": "subdivided flat's resident struggling for his living. It also projected the tough living scene in",
+    "h": 0.019753086090087857,
+    "x": 0.35319768059856055,
+    "y": 0.8172839507858156,
+    "w": 0.4825581270105698
+   },
+   {
+    "t": "a small and bounded mobile screen, as a metaphor for the subdivided flat. The creative use",
+    "h": 0.01749999999999996,
+    "x": 0.35319768060757883,
+    "y": 0.7949999998264153,
+    "w": 0.4825581270105699
+   },
+   {
+    "t": "The world's top luxury housing market, Hong Kong, has developea the world's unique",
+    "h": 0.01728395080566414,
+    "x": 0.35465115603061137,
+    "y": 0.9382716048469718,
+    "w": 0.4811046645220588
+   },
+   {
+    "t": "of media brought the society's attention to the deep-rooted problem in Hong Kong.",
+    "h": 0.017283950805664028,
+    "x": 0.35319766641126,
+    "y": 0.7703703702792778,
+    "w": 0.4345930391199449
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses phone screen as metaphor for cramped living, highlighting Hong Kong's housing crisis effectively."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "SUBDIVIDED FLAT IN A PHONE",
+   "why_it_won": "Effectively uses mobile screen as a metaphor for cramped living, highlighting a critical social issue."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad powerfully uses the mobile screen as a metaphor for cramped living, creating an impactful visual that highlights a critical social issue."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor exposes housing crisis through phone screens."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "SUBDIVIDED FLAT IN A PHONE",
+   "why_it_won": "Powerful visual metaphor exposes housing crisis through constrained phone screens."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor exposes Hong Kong's housing crisis through phone screens."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Highlights housing inequality in a compelling way."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "SUBDIVIDED FLAT IN A PHONE",
+   "why_it_won": "Highlights housing inequality in a compelling way."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the struggle for housing in Hong Kong."
+  }
+ }
+}

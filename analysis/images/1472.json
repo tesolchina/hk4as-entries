@@ -1,0 +1,162 @@
+{
+ "id": "1472",
+ "year": 2004,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Prudential ",
+ "title": "Seeing Ahead",
+ "md5": "61c4e08b3c112189d9cf9777f201b487",
+ "px": 1932,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/081.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:35:25",
+ "A": {
+  "px_w": 1932,
+  "px_h": 1536,
+  "aspect": 1.258,
+  "white_share": 0.415,
+  "dark_share": 0.113,
+  "saturation": 0.216,
+  "edge_density": 0.047,
+  "text_area": 0.135,
+  "h_seams": 20,
+  "v_seams": 3,
+  "dominant": "#B3A39C"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 63,
+  "ocr_zh": 46,
+  "ocr_latin": 10,
+  "zh_share": 0.821,
+  "headline_h": 0.0532,
+  "median_h": 0.024,
+  "type_ratio": 2.22,
+  "text_coverage": 0.042,
+  "ocr_text": "想看清楚前景，就與我們一起計劃將來 PRUDENTIAL-- 英國保誠保險淨3！ 用心酸號更知你心 有我的附察，就與我們一起了了吗了。",
+  "blocks": [
+   {
+    "t": "想看清楚前景，就與我們一起計劃將來",
+    "h": 0.05323522795671187,
+    "x": 0.30386610987993207,
+    "y": 0.7814945301941594,
+    "w": 0.5006161804199218
+   },
+   {
+    "t": "英國保誠保險淨3！",
+    "h": 0.03916906560741873,
+    "x": 0.6822961287916737,
+    "y": 0.6946612376666101,
+    "w": 0.1313684997558594
+   },
+   {
+    "t": "有我的附察，就與我們一起了了吗了。",
+    "h": 0.024018456800928734,
+    "x": 0.6568510152161385,
+    "y": 0.25770112082198593,
+    "w": 0.2531779937744141
+   },
+   {
+    "t": "PRUDENTIAL--",
+    "h": 0.018549717597241666,
+    "x": 0.6829731797474162,
+    "y": 0.7235298385841084,
+    "w": 0.11081423187255857
+   },
+   {
+    "t": "用心酸號更知你心",
+    "h": 0.01282007049464573,
+    "x": 0.6816860474148062,
+    "y": 0.6855345913010953,
+    "w": 0.12790697479248048
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses blur to represent an unclear future, resolved by the brand's planning services."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "想看清楚前景,就與我們一起計劃將來。",
+   "why_it_won": "Cleverly uses blur to represent an unclear future, with the text offering a solution for clarity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses a visual metaphor of blurred vs. clear vision to convey the benefit of financial planning."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Blurred subway = unclear future; sharp station = planned security."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "想看清楚前景，就與我們一起計劃將來。",
+   "why_it_won": "Blurred station = unclear future; ad promises clarity through planning."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Blurred ad vs clear station: visual metaphor for planning clarity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Innovative use of space and minimalism."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "想看清楚前景，就與我們一起計劃將來。",
+   "why_it_won": "Effective use of space and minimalism."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of space and color in a public setting."
+  }
+ }
+}

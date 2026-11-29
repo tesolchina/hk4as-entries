@@ -1,0 +1,148 @@
+{
+ "id": "1140",
+ "year": 2001,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "McDonald's China",
+ "title": "Incredible Journey",
+ "md5": "77522f37999d75e700c91db0a425c7dc",
+ "px": 1032,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/065.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:12:07",
+ "A": {
+  "px_w": 1032,
+  "px_h": 1183,
+  "aspect": 0.872,
+  "white_share": 0.118,
+  "dark_share": 0.0,
+  "saturation": 0.186,
+  "edge_density": 0.025,
+  "text_area": 0.083,
+  "h_seams": 33,
+  "v_seams": 21,
+  "dominant": "#717588"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 40,
+  "ocr_zh": 11,
+  "ocr_latin": 28,
+  "zh_share": 0.282,
+  "headline_h": 0.0296,
+  "median_h": 0.0295,
+  "type_ratio": 1.0,
+  "text_coverage": 0.015,
+  "ocr_text": "麦当劳椰子奶昔 限量发售 Lnticd edthion. coconul mukshake",
+  "blocks": [
+   {
+    "t": "麦当劳椰子奶昔",
+    "h": 0.029607845306396485,
+    "x": 0.5080969591906848,
+    "y": 0.12171331827829845,
+    "w": 0.20378779490059673
+   },
+   {
+    "t": "限量发售",
+    "h": 0.029542993545532248,
+    "x": 0.594709778533662,
+    "y": 0.09205989876856391,
+    "w": 0.11724710901942825
+   },
+   {
+    "t": "Lnticd edthion. coconul mukshake",
+    "h": 0.016197674274444518,
+    "x": 0.5766666707797593,
+    "y": 0.02180232570781826,
+    "w": 0.3149999916006666
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a documentary style to show the origin of coconuts, creating an authentic feel for the milkshake."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "Limited edition coconut milkshake",
+   "why_it_won": "The ad effectively uses a series of documentary-style images to convey the natural origin of the coconut milkshake."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses a dark, almost ominous, tropical setting to ironically promote a refreshing coconut milkshake."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic coconut sourcing story elevates limited edition product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "麦当劳椰子奶昔 限量发售",
+   "why_it_won": "Authentic coconut sourcing story elevates limited product with visual narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Shows coconut sourcing story with product, builds authenticity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of imagery to promote a unique product."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Limited edition coconut milkshake",
+   "why_it_won": "Strong visual storytelling with a unique product focus"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique visual storytelling through contrasting elements."
+  }
+ }
+}

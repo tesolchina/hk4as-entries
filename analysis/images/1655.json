@@ -1,0 +1,148 @@
+{
+ "id": "1655",
+ "year": 2005,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "New Oriental Language School",
+ "title": "Do You Know?",
+ "md5": "40d44bded6f92dcd987ac2f987760171",
+ "px": 1741,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/052.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:41:44",
+ "A": {
+  "px_w": 1741,
+  "px_h": 1120,
+  "aspect": 1.554,
+  "white_share": 0.691,
+  "dark_share": 0.016,
+  "saturation": 0.043,
+  "edge_density": 0.059,
+  "text_area": 0.22,
+  "h_seams": 8,
+  "v_seams": 6,
+  "dominant": "#E2E8E8"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 40,
+  "ocr_zh": 18,
+  "ocr_latin": 19,
+  "zh_share": 0.486,
+  "headline_h": 0.3441,
+  "median_h": 0.0562,
+  "type_ratio": 6.13,
+  "text_coverage": 0.269,
+  "ocr_text": "如妈烂？ Do you know？你还在说中式英语！上海新东方学校 NEW OREHTAL",
+  "blocks": [
+   {
+    "t": "如妈烂？",
+    "h": 0.34414773706700164,
+    "x": 0.15276630808714606,
+    "y": 0.4311519447866783,
+    "w": 0.7278007202148438
+   },
+   {
+    "t": "Do you know？你还在说中式英语！上海新东方学校",
+    "h": 0.05615432525682218,
+    "x": 0.6477204162078886,
+    "y": 0.038681300318601175,
+    "w": 0.32094961547851564
+   },
+   {
+    "t": "NEW OREHTAL",
+    "h": 0.011286681399189646,
+    "x": 0.8938953481878946,
+    "y": 0.05191873606643882,
+    "w": 0.04941860580444335
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using Chinese characters to represent English words, highlighting the issue of 'Chinglish' in a humorous way."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "加侣煜?",
+   "why_it_won": "Clever visual pun on Chinese characters forming English words, highlighting the need for proper English education."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of Chinese characters resembling \"do you know\" is clever and memorable for an English school."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun mocks Chinglish, highlights language learning need."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Do you know? 你还在说中式英语！",
+   "why_it_won": "Clever visual pun mocks Chinglish with handwritten characters, ironic text pairing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun mocks中式英语, instantly relatable and humorous."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual pun to engage viewers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Do you know?",
+   "why_it_won": "Clever use of visual pun to engage viewers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to engage viewers."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "1310",
+ "year": 2002,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "HK4AS",
+ "title": "Blood Bag",
+ "md5": "90b8aa9937e75bbaefc1597dfdb6c655",
+ "px": 1369,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/151.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:22:31",
+ "A": {
+  "px_w": 1369,
+  "px_h": 2316,
+  "aspect": 0.591,
+  "white_share": 0.302,
+  "dark_share": 0.024,
+  "saturation": 0.151,
+  "edge_density": 0.053,
+  "text_area": 0.179,
+  "h_seams": 14,
+  "v_seams": 9,
+  "dominant": "#A1999F"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 9,
+  "ocr_zh": 0,
+  "ocr_latin": 4,
+  "zh_share": 0.0,
+  "headline_h": 0.0253,
+  "median_h": 0.0199,
+  "type_ratio": 1.27,
+  "text_coverage": 0.003,
+  "ocr_text": "2000 HK4AS",
+  "blocks": [
+   {
+    "t": "HK4AS",
+    "h": 0.025285212693025083,
+    "x": 0.19512240291973248,
+    "y": 0.7093571745231327,
+    "w": 0.07449952842545338
+   },
+   {
+    "t": "2000",
+    "h": 0.014534882725005693,
+    "x": 0.16461916533032608,
+    "y": 0.7441860471307141,
+    "w": 0.046683045547373986
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The design effectively uses medical imagery and packaging to create a compelling and informative presentation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Excellent product design and packaging for a medical kit, clearly showcasing its contents and purpose."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The design effectively communicates complex biological information through clear, organized visuals and practical packaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative medical kit design with tactile, educational visuals."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Tactile, scientific packaging turns data into tangible experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Scientific clarity and elegant presentation of complex biological data."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative presentation of scientific concepts."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Innovative Visuals of Cellular Structures",
+   "why_it_won": "Effective communication of scientific concepts through design."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative presentation of scientific information."
+  }
+ }
+}

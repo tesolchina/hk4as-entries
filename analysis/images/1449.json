@@ -1,0 +1,169 @@
+{
+ "id": "1449",
+ "year": 2004,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Page Number",
+ "md5": "b5d4a83e5f13fb795c02b87cf8c2b150",
+ "px": 1524,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/025.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:33:45",
+ "A": {
+  "px_w": 1524,
+  "px_h": 2160,
+  "aspect": 0.706,
+  "white_share": 0.37,
+  "dark_share": 0.012,
+  "saturation": 0.08,
+  "edge_density": 0.022,
+  "text_area": 0.071,
+  "h_seams": 34,
+  "v_seams": 30,
+  "dominant": "#C9C9CA"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 53,
+  "ocr_zh": 0,
+  "ocr_latin": 44,
+  "zh_share": 0.0,
+  "headline_h": 0.0355,
+  "median_h": 0.0115,
+  "type_ratio": 3.08,
+  "text_coverage": 0.009,
+  "ocr_text": "CK MRrO！ STVESPY Agnes b. Montre Fossl Truty Imspirerd 184% 185",
+  "blocks": [
+   {
+    "t": "STVESPY",
+    "h": 0.03549171023898656,
+    "x": 0.16285264980385292,
+    "y": 0.7546161378138546,
+    "w": 0.16197812338200765
+   },
+   {
+    "t": "CK MRrO！",
+    "h": 0.013074963622622948,
+    "x": 0.24610114410584985,
+    "y": 0.8871166912007757,
+    "w": 0.07574446870898952
+   },
+   {
+    "t": "184%",
+    "h": 0.01162790722317164,
+    "x": 0.5473251030453435,
+    "y": 0.1874999999736855,
+    "w": 0.04115226325087662
+   },
+   {
+    "t": "Agnes b. Montre",
+    "h": 0.011453490345566308,
+    "x": 0.17238217731161107,
+    "y": 0.7420125212585207,
+    "w": 0.08940468935828824
+   },
+   {
+    "t": "185",
+    "h": 0.008893195788065578,
+    "x": 0.5596707815738078,
+    "y": 0.15406976738909073,
+    "w": 0.022633745288598517
+   },
+   {
+    "t": "Fossl Truty Imspirerd",
+    "h": 0.007472007142172998,
+    "x": 0.34362139854549056,
+    "y": 0.6814814813227275,
+    "w": 0.08847736749123403
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a transparent page to reveal content, creating an interactive and engaging experience for the reader."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever use of a transparent page to create a unique and interactive advertising experience within a magazine."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The image clearly shows a magazine spread with a hand turning a page, effectively demonstrating the product's use."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative page-turn reveal mocks luxury watch ads with empty space."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun: turning page reveals hidden ad, engaging reader interactively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of transparency to reveal hidden content."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of transparency to engage viewers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Style Spy: A Unique Perspective",
+   "why_it_won": "Innovative use of transparency engages the viewer."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of transparency to engage viewers."
+  }
+ }
+}

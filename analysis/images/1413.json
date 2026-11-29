@@ -1,0 +1,211 @@
+{
+ "id": "1413",
+ "year": 2003,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Rice 5",
+ "advertiser": "Rice 5",
+ "title": "Rice 5",
+ "md5": "f68c34f8237912f44c2bd830e62b9753",
+ "px": 1452,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/083.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:30:03",
+ "A": {
+  "px_w": 1452,
+  "px_h": 1625,
+  "aspect": 0.894,
+  "white_share": 0.289,
+  "dark_share": 0.275,
+  "saturation": 0.177,
+  "edge_density": 0.141,
+  "text_area": 0.534,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#87827B"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 289,
+  "ocr_zh": 9,
+  "ocr_latin": 238,
+  "zh_share": 0.036,
+  "headline_h": 0.04,
+  "median_h": 0.0104,
+  "type_ratio": 3.87,
+  "text_coverage": 0.03,
+  "ocr_text": "室餐都美 About U NE$3 01.Jan.2004 HAPPY NEW YEAR to evervone！！ 30.dec.2003 \"Explore Ihe weird and wonderut workt of this Fong Kong hased creatve studie\" Favourite Wehsite Awards 18.dec.2003 有面比 xG f now watime aceiess Xmas pary for your new face on... 11.dec.2003 we are prenaring a hof xmas pary right here. WANOY FAKINS RICK S UOREFROr Coataet us簡米",
+  "blocks": [
+   {
+    "t": "室餐都美",
+    "h": 0.040028694152832056,
+    "x": 0.5811025714554111,
+    "y": 0.8054575376142203,
+    "w": 0.17936964269719136
+   },
+   {
+    "t": "WANOY",
+    "h": 0.023255813598632824,
+    "x": 0.8178861786581242,
+    "y": 0.2674418608363426,
+    "w": 0.06991869864581146
+   },
+   {
+    "t": "有面比 xG f now watime",
+    "h": 0.02149033546447754,
+    "x": 0.3298029396834029,
+    "y": 0.31185644303363413,
+    "w": 0.16643128192398104
+   },
+   {
+    "t": "About U",
+    "h": 0.016883334159851104,
+    "x": 0.9023082219866865,
+    "y": 0.7815292637555825,
+    "w": 0.06692827041250482
+   },
+   {
+    "t": "Coataet us簡米",
+    "h": 0.013499999999999956,
+    "x": 0.3284552851111978,
+    "y": 0.07099999979451155,
+    "w": 0.09268292591342459
+   },
+   {
+    "t": "Fong Kong hased creatve studie\"",
+    "h": 0.012326964855194023,
+    "x": 0.32510711215624877,
+    "y": 0.3772794643720697,
+    "w": 0.16607369032482172
+   },
+   {
+    "t": "11.dec.2003",
+    "h": 0.010904156684875543,
+    "x": 0.32676032531921256,
+    "y": 0.26853047981162625,
+    "w": 0.06517853619534963
+   },
+   {
+    "t": "01.Jan.2004",
+    "h": 0.010519167900085447,
+    "x": 0.3251700603135082,
+    "y": 0.4431415789671862,
+    "w": 0.06510703409011465
+   },
+   {
+    "t": "Favourite Wehsite Awards",
+    "h": 0.010499999999999954,
+    "x": 0.32520325304849385,
+    "y": 0.3675000000939125,
+    "w": 0.12845527939081725
+   },
+   {
+    "t": "\"Explore Ihe weird and wonderut workt of this",
+    "h": 0.010209302425384537,
+    "x": 0.3252032549857439,
+    "y": 0.38949999982651584,
+    "w": 0.22113820530424178
+   },
+   {
+    "t": "HAPPY NEW YEAR to evervone！！",
+    "h": 0.009000000000000008,
+    "x": 0.3252032478307277,
+    "y": 0.43300000000431726,
+    "w": 0.1658536667791789
+   },
+   {
+    "t": "30.dec.2003",
+    "h": 0.009000000000000008,
+    "x": 0.32520325279820084,
+    "y": 0.4010000000003856,
+    "w": 0.06666666495986695
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The whimsical illustrations integrated into real-world Hong Kong scenes create a unique and engaging visual narrative."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The unique, consistent illustration style and integration with real-world photography create a distinctive brand identity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The whimsical, faceless characters interacting with realistic Hong Kong street scenes create a unique and engaging visual narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends street realism with surreal faces, critiquing urban decay with wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Blends street photography with surreal faceless figures to critique urban anonymity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends urban decay with surreal faces, creating ironic commentary on city life."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative blend of urban life and illustration."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Explore the weird and wonderful world of this studio",
+   "why_it_won": "Unique blend of illustration and photography"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast|personification",
+   "gaze": "observed",
+   "division": "complement|repeat",
+   "tone": "warm|neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative blend of illustration and photography."
+  }
+ }
+}

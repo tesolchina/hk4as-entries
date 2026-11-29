@@ -1,0 +1,197 @@
+{
+ "id": "1071",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Hong Kong Cable Television Limited ",
+ "title": "Shop-Keeper",
+ "md5": "d1646011489f7070793c03528dfb637f",
+ "px": 916,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/091.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:03:30",
+ "A": {
+  "px_w": 916,
+  "px_h": 1451,
+  "aspect": 0.631,
+  "white_share": 0.504,
+  "dark_share": 0.157,
+  "saturation": 0.161,
+  "edge_density": 0.068,
+  "text_area": 0.243,
+  "h_seams": 16,
+  "v_seams": 2,
+  "dominant": "#AAABA1"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 146,
+  "ocr_zh": 104,
+  "ocr_latin": 19,
+  "zh_share": 0.846,
+  "headline_h": 0.0253,
+  "median_h": 0.019,
+  "type_ratio": 1.33,
+  "text_coverage": 0.064,
+  "ocr_text": "2|優皮A：這齣好呀！拿很多獎的！ AAFM 3｜優皮B：不成嘛？港產片那會好呢？ 4|女店員：很多港產片很有時代意義哩！ 周星馳的小人物絕對破格喇！ John Wu 的 英雄片，還把浪漫主義重新定位！他們 創作甚至影響香港人的意識形態哩！啊， 梁朝偉剛在康城拿影帝呀！ 肓線電視 6| Tagline：看有線 看高一線",
+  "blocks": [
+   {
+    "t": "AAFM",
+    "h": 0.02533889579772952,
+    "x": 0.17262034843919352,
+    "y": 0.6014293893413795,
+    "w": 0.1017639111792418
+   },
+   {
+    "t": "2|優皮A：這齣好呀！拿很多獎的！",
+    "h": 0.020348836898803624,
+    "x": 0.5230414774431054,
+    "y": 0.7383720931849447,
+    "w": 0.39400921079511697
+   },
+   {
+    "t": "肓線電視",
+    "h": 0.019194812774658176,
+    "x": 0.7441807326288151,
+    "y": 0.17717584944733744,
+    "w": 0.11993346539238936
+   },
+   {
+    "t": "創作甚至影響香港人的意識形態哩！啊，",
+    "h": 0.019116279602050756,
+    "x": 0.5253456104096971,
+    "y": 0.3209999998059513,
+    "w": 0.42396315681953256
+   },
+   {
+    "t": "梁朝偉剛在康城拿影帝呀！",
+    "h": 0.019034884452819867,
+    "x": 0.5253456179371432,
+    "y": 0.2979651159542006,
+    "w": 0.28341014638377815
+   },
+   {
+    "t": "英雄片，還把浪漫主義重新定位！他們",
+    "h": 0.019023256301879954,
+    "x": 0.5253456301401681,
+    "y": 0.3444767438585321,
+    "w": 0.4331797072324436
+   },
+   {
+    "t": "6| Tagline：看有線 看高一線",
+    "h": 0.01901797485351564,
+    "x": 0.5205552248965604,
+    "y": 0.04164424498635755,
+    "w": 0.33217474549016945
+   },
+   {
+    "t": "4|女店員：很多港產片很有時代意義哩！",
+    "h": 0.01901162719726568,
+    "x": 0.5230414796221348,
+    "y": 0.39098837290297384,
+    "w": 0.4423963060091868
+   },
+   {
+    "t": "周星馳的小人物絕對破格喇！ John Wu 的",
+    "h": 0.017674418449401874,
+    "x": 0.527649777619819,
+    "y": 0.3675000000275288,
+    "w": 0.4331797072324436
+   },
+   {
+    "t": "3｜優皮B：不成嘛？港產片那會好呢？",
+    "h": 0.017511628150939984,
+    "x": 0.052995385665113325,
+    "y": 0.39098837223499294,
+    "w": 0.4124424083486034
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic portrayal of Hong Kong film culture and its impact, connecting to the cable TV service."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "看有線 看高一線",
+   "why_it_won": "Effectively uses dialogue and imagery to promote Hong Kong cinema and cable TV, resonating with local culture."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a natural conversation to highlight the value and cultural impact of Hong Kong films, subtly promoting the cable TV service."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic street scenes elevate local cinema pride subtly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "看有線 看高一線",
+   "why_it_won": "Authentic street scenes elevate local cinema, tying culture to brand prestige."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic street scene with cultural commentary on local cinema."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of Hong Kong's film culture."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Happy together",
+   "why_it_won": "Captures cultural essence and engages viewers effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of everyday life with cultural significance."
+  }
+ }
+}

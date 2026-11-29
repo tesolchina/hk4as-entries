@@ -1,0 +1,211 @@
+{
+ "id": "46",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Backer Spielvogel Bates Ltd",
+ "advertiser": "Mandarin Oriental",
+ "title": "Big",
+ "md5": "0dfcbaadece4f5c2e1dbb1ccda77c834",
+ "px": 1224,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/045a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:54:24",
+ "A": {
+  "px_w": 1224,
+  "px_h": 912,
+  "aspect": 1.342,
+  "white_share": 0.969,
+  "dark_share": 0.005,
+  "saturation": 0.002,
+  "edge_density": 0.034,
+  "text_area": 0.101,
+  "h_seams": 19,
+  "v_seams": 22,
+  "dominant": "#FAFAFA"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 378,
+  "ocr_zh": 0,
+  "ocr_latin": 363,
+  "zh_share": 0.0,
+  "headline_h": 0.0343,
+  "median_h": 0.0256,
+  "type_ratio": 1.34,
+  "text_coverage": 0.072,
+  "ocr_text": "MANDARIN ORIENTAL HONG KONG There is something rather soothing about a small, intimate hotel whose rooms are not pretentiously auditioning for Architectural Digest OT House and Garden. Indeed, Mandarin Oriental has come to be recognized as the best: hotel in the world by never trying to make it big. Of course the levelheaded people at Mandarin Oriental insist that even such a phenomenon can be explained in rational terms. Reservations, 522 0111.",
+  "blocks": [
+   {
+    "t": "Oriental insist that even such a phenomenon can",
+    "h": 0.03426840737362036,
+    "x": 0.45466014588478154,
+    "y": 0.3533074407318131,
+    "w": 0.2869032287597656
+   },
+   {
+    "t": "recognized as the best: hotel in the world by",
+    "h": 0.028141464643030356,
+    "x": 0.4519689608460934,
+    "y": 0.4229347961275328,
+    "w": 0.28941250610351565
+   },
+   {
+    "t": "OT House and Garden.",
+    "h": 0.02715355277861531,
+    "x": 0.4533287122385555,
+    "y": 0.46953050991793,
+    "w": 0.141456802368164
+   },
+   {
+    "t": "small, intimate hotel whose rooms are not",
+    "h": 0.026881938652704163,
+    "x": 0.4533998173066444,
+    "y": 0.5143253592301487,
+    "w": 0.289391845703125
+   },
+   {
+    "t": "There is something rather soothing about a",
+    "h": 0.026805913528339942,
+    "x": 0.47519097203277466,
+    "y": 0.5346993515926145,
+    "w": 0.26763516235351564
+   },
+   {
+    "t": "Of course the levelheaded people at Mandarin",
+    "h": 0.025656423632730574,
+    "x": 0.47529069724064676,
+    "y": 0.3778523486142872,
+    "w": 0.26598837280273435
+   },
+   {
+    "t": "pretentiously auditioning for Architectural Digest",
+    "h": 0.025550453134831175,
+    "x": 0.4534883795604058,
+    "y": 0.4912280699044145,
+    "w": 0.28924417114257805
+   },
+   {
+    "t": "be explained in rational terms.",
+    "h": 0.023711030435242142,
+    "x": 0.45348837149345933,
+    "y": 0.3369127517207179,
+    "w": 0.1875
+   },
+   {
+    "t": "Reservations, 522 0111.",
+    "h": 0.021730314165153808,
+    "x": 0.4752907011481195,
+    "y": 0.3138401558912619,
+    "w": 0.15261627197265631
+   },
+   {
+    "t": "never trying to make it big.",
+    "h": 0.021595561904395155,
+    "x": 0.4520348860849549,
+    "y": 0.4033557052419465,
+    "w": 0.1773255767822266
+   },
+   {
+    "t": "Indeed, Mandarin Oriental has come to be",
+    "h": 0.021476510067114152,
+    "x": 0.4738372074575235,
+    "y": 0.4483221476723226,
+    "w": 0.2674418640136719
+   },
+   {
+    "t": "MANDARIN ORIENTAL",
+    "h": 0.018120805369127524,
+    "x": 0.09156977078640005,
+    "y": 0.8087248320589923,
+    "w": 0.12936045837402343
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design with compelling copy effectively conveys exclusivity and quality without overt boasting."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist design with sophisticated copy effectively conveys exclusivity and understated luxury."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad's clear, concise text and minimalist design effectively convey its message of understated luxury."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty copy redefines luxury through restraint and irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist elegance; text and logo convey luxury without visuals."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty copy and minimalist design elevate luxury branding with self-deprecating charm."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of intimacy and comfort in hospitality."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Soothing Intimacy at Mandarin Oriental",
+   "why_it_won": "Effective blend of text and image conveying comfort."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of a renowned hotel."
+  }
+ }
+}

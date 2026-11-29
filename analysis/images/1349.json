@@ -1,0 +1,148 @@
+{
+ "id": "1349",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Sony ",
+ "title": "Washing Machine",
+ "md5": "9d09d313fda0d357019ad7e579ac2d6f",
+ "px": 2351,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/028.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:25:48",
+ "A": {
+  "px_w": 2351,
+  "px_h": 1404,
+  "aspect": 1.675,
+  "white_share": 0.145,
+  "dark_share": 0.115,
+  "saturation": 0.184,
+  "edge_density": 0.048,
+  "text_area": 0.144,
+  "h_seams": 3,
+  "v_seams": 0,
+  "dominant": "#939496"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 70,
+  "ocr_zh": 6,
+  "ocr_latin": 52,
+  "zh_share": 0.103,
+  "headline_h": 0.037,
+  "median_h": 0.0249,
+  "type_ratio": 1.48,
+  "text_coverage": 0.017,
+  "ocr_text": "Sonet Sony 優買竟级 熱線 2927 3888 VO: So-net broadband users just aren't used to waiting.",
+  "blocks": [
+   {
+    "t": "Sonet Sony 優買竟级",
+    "h": 0.03699461347357158,
+    "x": 0.7061043534874929,
+    "y": 0.25136926976491014,
+    "w": 0.18520901478877683
+   },
+   {
+    "t": "熱線 2927 3888",
+    "h": 0.024928774928774877,
+    "x": 0.774709305070701,
+    "y": 0.21866096897661014,
+    "w": 0.16569766868539404
+   },
+   {
+    "t": "VO: So-net broadband users just aren't used to waiting.",
+    "h": 0.019931518793785408,
+    "x": 0.6685460561767128,
+    "y": 0.019280828869794764,
+    "w": 0.28500127467979386
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous portrayal of impatience due to fast broadband, effectively linking product benefit to relatable, exaggerated behavior."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "So-net broadband users just aren't used to waiting.",
+   "why_it_won": "The ad uses humor and exaggeration to convey the speed of the broadband service effectively."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous portrayal of impatience, effectively linking it to fast broadband. The narrative is clear and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually witty, contrasts laundry wait with broadband speed."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visually dramatizes impatience with laundry, tying to broadband speed."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on waiting: laundry vs. broadband speed."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative portrayal of impatience in waiting."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "So-net broadband users just aren't used to waiting.",
+   "why_it_won": "Creative depiction of impatience in a humorous way."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative depiction of waiting in a humorous way."
+  }
+ }
+}

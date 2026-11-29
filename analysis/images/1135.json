@@ -1,0 +1,155 @@
+{
+ "id": "1135",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Wyeth Nutrition",
+ "title": "School Bus",
+ "md5": "056c1d0acebef6af1a2265df0537267e",
+ "px": 1030,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/059.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:11:52",
+ "A": {
+  "px_w": 1030,
+  "px_h": 1171,
+  "aspect": 0.88,
+  "white_share": 0.171,
+  "dark_share": 0.0,
+  "saturation": 0.182,
+  "edge_density": 0.027,
+  "text_area": 0.104,
+  "h_seams": 31,
+  "v_seams": 15,
+  "dominant": "#8F838C"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 21,
+  "ocr_zh": 14,
+  "ocr_latin": 7,
+  "zh_share": 0.667,
+  "headline_h": 0.0486,
+  "median_h": 0.0208,
+  "type_ratio": 2.33,
+  "text_coverage": 0.009,
+  "ocr_text": "登養之上股保障 學兒樂 Prorese 柴合力味",
+  "blocks": [
+   {
+    "t": "柴合力味",
+    "h": 0.04860923767089842,
+    "x": 0.57993841173149,
+    "y": 0.025455948280646457,
+    "w": 0.10132032741199837
+   },
+   {
+    "t": "學兒樂",
+    "h": 0.02470930290222173,
+    "x": 0.7046204634341459,
+    "y": 0.14389534868616305,
+    "w": 0.07095709280534224
+   },
+   {
+    "t": "Prorese",
+    "h": 0.01696355533599858,
+    "x": 0.7107638422077377,
+    "y": 0.12738920063142212,
+    "w": 0.0603837663477117
+   },
+   {
+    "t": "登養之上股保障",
+    "h": 0.014534883499145557,
+    "x": 0.6996699669521199,
+    "y": 0.2819767443086605,
+    "w": 0.11716171611439097
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures genuine childhood joy, effectively linking it to the product's promise of healthy development."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "學兒樂 Promise",
+   "why_it_won": "The ad effectively uses a child's genuine expression to evoke warmth and trust, linking it to the product's promise of well-being."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad effectively uses a child's genuine expression and relatable scenes to promote the product's benefits for children."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional child focus + product personification wins hearts"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Emotional child focus + product personification creates memorable brand warmth."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Child’s joy connects emotionally with product’s nurturing promise."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures joyful childhood moments effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "A Promise of Joy in Every Bite",
+   "why_it_won": "Captures genuine happiness and connection with the product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures joyful childhood moments with vibrant colors."
+  }
+ }
+}

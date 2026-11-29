@@ -1,0 +1,134 @@
+{
+ "id": "984",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "D'Arcy Masius Benton & Bowles (Hong Kong)",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Dinner Set",
+ "md5": "cbeafb19424c0c8286956793a5bfe3b3",
+ "px": 1093,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/034.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:07:49",
+ "A": {
+  "px_w": 1093,
+  "px_h": 892,
+  "aspect": 1.225,
+  "white_share": 0.357,
+  "dark_share": 0.004,
+  "saturation": 0.05,
+  "edge_density": 0.014,
+  "text_area": 0.04,
+  "h_seams": 24,
+  "v_seams": 32,
+  "dominant": "#E3DFDC"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 2,
+  "ocr_zh": 0,
+  "ocr_latin": 2,
+  "zh_share": 0.0,
+  "headline_h": 0.0479,
+  "median_h": 0.0479,
+  "type_ratio": 1.0,
+  "text_coverage": 0.001,
+  "ocr_text": "BS",
+  "blocks": [
+   {
+    "t": "BS",
+    "h": 0.04785803252575438,
+    "x": 0.26082369188395726,
+    "y": 0.4244153662072897,
+    "w": 0.016357278823852572
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses familiar dining setup to highlight the product's role in oral hygiene, creating a memorable visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun, instantly communicates the product's benefit in a memorable way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The image cleverly uses irony by replacing food with dental hygiene products, creating a humorous and memorable visual."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Toothpaste as condiment: clever twist on dining norms."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Toothpaste as condiment: absurd placement critiques overuse."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Toothpaste replaces food, cleverly linking hygiene to dining."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever juxtaposition of dining and dental care."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Brush Your Teeth After Every Meal",
+   "why_it_won": "Clever juxtaposition of eating and dental hygiene."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever juxtaposition of dining and dental hygiene."
+  }
+ }
+}

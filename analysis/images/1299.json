@@ -1,0 +1,141 @@
+{
+ "id": "1299",
+ "year": 2002,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Saatchi & Saatchi Guangzhou ",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Color Bar",
+ "md5": "df3fb85baeccade656f9a9ecaeeedfcf",
+ "px": 2029,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/131.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:21:47",
+ "A": {
+  "px_w": 2029,
+  "px_h": 1703,
+  "aspect": 1.191,
+  "white_share": 0.066,
+  "dark_share": 0.136,
+  "saturation": 0.5,
+  "edge_density": 0.014,
+  "text_area": 0.035,
+  "h_seams": 31,
+  "v_seams": 38,
+  "dominant": "#856B64"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 12,
+  "ocr_zh": 12,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0239,
+  "median_h": 0.0234,
+  "type_ratio": 1.02,
+  "text_coverage": 0.005,
+  "ocr_text": "去污出色 还你衣物本色 埠浪",
+  "blocks": [
+   {
+    "t": "埠浪",
+    "h": 0.023947923955783046,
+    "x": 0.9083061596411254,
+    "y": 0.07633517759449315,
+    "w": 0.04351601812052608
+   },
+   {
+    "t": "去污出色 还你衣物本色",
+    "h": 0.022887323943661997,
+    "x": 0.7238372113281645,
+    "y": 0.0604460088798745,
+    "w": 0.161337205106989
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Simple, direct visual metaphor for stain removal, showcasing vibrant colors to imply cleanliness and restoration."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "去污出色 还你衣物本色",
+   "why_it_won": "Simple, direct visual metaphor for stain removal and color restoration. Clear product benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The vibrant colors and clear product message effectively convey the benefit of the detergent."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Vivid fabric strips show color restoration, clean visual metaphor for detergent."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "去污出色 还你衣物本色",
+   "why_it_won": "Vivid fabric strips show color restoration, clean visual metaphor for detergent efficacy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Vibrant fabric strips show detergent’s color-safe power clearly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of color to convey product variety."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "去污色彩 还你衣物本色",
+   "why_it_won": "Effective use of color to convey cleanliness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Colorful arrangement of fabric swatches."
+  }
+ }
+}

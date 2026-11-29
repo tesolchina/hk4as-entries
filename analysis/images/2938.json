@@ -1,0 +1,134 @@
+{
+ "id": "2938",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Grey Hong Kong",
+ "advertiser": "Sara Lee Hong Kong Ltd.",
+ "title": "Floor Plan - Plane",
+ "md5": "cecc54923c7cac2cc619136608d85256",
+ "px": 2255,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/A-4-0206.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:47:23",
+ "A": {
+  "px_w": 2255,
+  "px_h": 3400,
+  "aspect": 0.663,
+  "white_share": 0.961,
+  "dark_share": 0.003,
+  "saturation": 0.002,
+  "edge_density": 0.041,
+  "text_area": 0.106,
+  "h_seams": 22,
+  "v_seams": 33,
+  "dominant": "#FBFBFB"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 16,
+  "ocr_zh": 0,
+  "ocr_latin": 15,
+  "zh_share": 0.0,
+  "headline_h": 0.0102,
+  "median_h": 0.0102,
+  "type_ratio": 1.0,
+  "text_coverage": 0.001,
+  "ocr_text": "Repels bad smells.",
+  "blocks": [
+   {
+    "t": "Repels bad smells.",
+    "h": 0.010174418056712375,
+    "x": 0.8140043756578257,
+    "y": 0.004360465405210845,
+    "w": 0.12472647808967752
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of the airplane's toilet being outside the plane cleverly illustrates the product's ability to repel bad smells."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun using an airplane layout to represent the spread of bad smells, effectively linking to the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad cleverly uses an airplane seating chart to visually represent the unpleasantness of confined spaces and bad smells, making the product's benefit clear."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Airplane layout as air freshener ad—clever visual pun on odor control."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Repels bad smells.",
+   "why_it_won": "Visual pun: plane layout implies odor problem; product solves it cleverly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Airplane layout implies odor problem; product solves it cleverly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of airplane layout to convey product message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Repels bad smells",
+   "why_it_won": "Clever use of airplane layout to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of airplane seating layout for humor."
+  }
+ }
+}

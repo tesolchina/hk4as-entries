@@ -1,0 +1,148 @@
+{
+ "id": "3245",
+ "year": 2014,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Cheil Hong Kong",
+ "advertiser": "Stabilo",
+ "title": "Judas",
+ "md5": "a7c42995a8e319effead40b6efe63736",
+ "px": 3000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/B-15-0563_1__Judas%20_%20B_15_0563_print.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:27:16",
+ "A": {
+  "px_w": 3000,
+  "px_h": 2176,
+  "aspect": 1.379,
+  "white_share": 0.349,
+  "dark_share": 0.001,
+  "saturation": 0.063,
+  "edge_density": 0.301,
+  "text_area": 0.734,
+  "h_seams": 2,
+  "v_seams": 5,
+  "dominant": "#B2B6B9"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 89,
+  "ocr_zh": 0,
+  "ocr_latin": 81,
+  "zh_share": 0.0,
+  "headline_h": 0.0234,
+  "median_h": 0.014,
+  "type_ratio": 1.67,
+  "text_coverage": 0.008,
+  "ocr_text": "L STABILO BOSS® OKIGINA L 7 And while they were eating, he said， \"Truly I tell you, one of you will betray me.”",
+  "blocks": [
+   {
+    "t": "L STABILO BOSS®",
+    "h": 0.02344059067613935,
+    "x": 0.021641694420002938,
+    "y": 0.9301298043142859,
+    "w": 0.10499788411458333
+   },
+   {
+    "t": "7 And while they were eating, he said， \"Truly I tell you, one of you will betray me.”",
+    "h": 0.014028055702938746,
+    "x": 0.17441860553164443,
+    "y": 0.9318637276627122,
+    "w": 0.3531976725260416
+   },
+   {
+    "t": "OKIGINA L",
+    "h": 0.004136029411764719,
+    "x": 0.08866279006314536,
+    "y": 0.9278492646412093,
+    "w": 0.030523256937662765
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a highlighter to pinpoint a specific detail in a complex illustration, demonstrating product utility."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "And while they were eating, he said, \"Truly I tell you, one of you will betray me.\"",
+   "why_it_won": "Cleverly uses a highlighter to pinpoint a specific detail in a complex illustration, demonstrating product utility."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Highlights the specific text in a sea of biblical illustrations, making the product's function clear and clever."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Masterful visual pun: pen tip reveals betrayal in biblical scene."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "And while they were eating, he said, \"Truly I tell you, one of you will betray me.\"",
+   "why_it_won": "Masterful visual pun: pen tip as Judas in biblical mosaic, blending art, faith, and product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Masterful visual pun: tiny orange highlighter reveals betrayal in biblical scene."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "why_it_won": "Creative use of historical references in a modern context."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "headline_on_board": "And while they were eating, he said...",
+   "why_it_won": "Clever use of irony and detail to convey betrayal."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Complexity and detail invite viewers to explore and interpret."
+  }
+ }
+}

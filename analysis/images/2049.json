@@ -1,0 +1,162 @@
+{
+ "id": "2049",
+ "year": 2009,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "Volkswagen",
+ "title": "Are you picture perfect?",
+ "md5": "d983c491a86fd6d23e92f6c4fa9b981f",
+ "px": 1416,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/180.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:06:53",
+ "A": {
+  "px_w": 1416,
+  "px_h": 2352,
+  "aspect": 0.602,
+  "white_share": 0.27,
+  "dark_share": 0.2,
+  "saturation": 0.201,
+  "edge_density": 0.1,
+  "text_area": 0.407,
+  "h_seams": 6,
+  "v_seams": 2,
+  "dominant": "#8E897E"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 54,
+  "ocr_zh": 0,
+  "ocr_latin": 51,
+  "zh_share": 0.0,
+  "headline_h": 0.0174,
+  "median_h": 0.0098,
+  "type_ratio": 1.77,
+  "text_coverage": 0.006,
+  "ocr_text": "SCIROCCO Are you picture perfect？ www.sciroccohk.com Da DaTua",
+  "blocks": [
+   {
+    "t": "Da DaTua",
+    "h": 0.01739191522403638,
+    "x": 0.4913210028918202,
+    "y": 0.37538082657843186,
+    "w": 0.0919373722399695
+   },
+   {
+    "t": "picture perfect？",
+    "h": 0.013781490780058303,
+    "x": 0.7266232313020895,
+    "y": 0.6600183916268525,
+    "w": 0.13614989674023992
+   },
+   {
+    "t": "Are you",
+    "h": 0.009813143687994352,
+    "x": 0.7580615573891736,
+    "y": 0.6743483092109473,
+    "w": 0.07069212164582517
+   },
+   {
+    "t": "SCIROCCO",
+    "h": 0.008928571428571397,
+    "x": 0.7463768107737454,
+    "y": 0.7019557824372613,
+    "w": 0.10144927676788151
+   },
+   {
+    "t": "www.sciroccohk.com",
+    "h": 0.008720929930810195,
+    "x": 0.7270531422929385,
+    "y": 0.635174418810031,
+    "w": 0.13285023748537916
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures public interaction with the car and models, creating a buzz and aspirational image for the brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Are you picture perfect?",
+   "why_it_won": "Effectively uses real-world interaction to demonstrate product appeal and generate buzz."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engages public interaction, creating a buzz around the car and its \"picture perfect\" claim."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends street performance with car launch, turning public into photographers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Are you picture perfect?",
+   "why_it_won": "Real-time public reaction to car launch created authentic buzz."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures real public reaction to car launch with raw authenticity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging visual interaction with the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Are you picture perfect?",
+   "why_it_won": "Engaging visual narrative with a clear call to action."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of urban life and interaction."
+  }
+ }
+}

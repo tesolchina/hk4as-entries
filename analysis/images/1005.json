@@ -1,0 +1,141 @@
+{
+ "id": "1005",
+ "year": 2000,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Dustpan",
+ "md5": "9f34341176724b288dab4cded542dbfc",
+ "px": 1102,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/054.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:59:53",
+ "A": {
+  "px_w": 1102,
+  "px_h": 813,
+  "aspect": 1.355,
+  "white_share": 0.229,
+  "dark_share": 0.029,
+  "saturation": 0.133,
+  "edge_density": 0.025,
+  "text_area": 0.06,
+  "h_seams": 20,
+  "v_seams": 20,
+  "dominant": "#AF9DA9"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 13,
+  "ocr_zh": 10,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0537,
+  "median_h": 0.051,
+  "type_ratio": 1.05,
+  "text_coverage": 0.009,
+  "ocr_text": "今天头上收 保安美コ大1端ス",
+  "blocks": [
+   {
+    "t": "今天头上收",
+    "h": 0.05372817600322599,
+    "x": 0.46946556264829814,
+    "y": 0.3225453604488191,
+    "w": 0.08868515014648443
+   },
+   {
+    "t": "保安美コ大1端ス",
+    "h": 0.04826154166120822,
+    "x": 0.556238815062112,
+    "y": 0.19859030841332193,
+    "w": 0.0784771957397461
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a dustpan to represent hair, highlighting the need for hair care products."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "今天头上收集了多少尘埃?",
+   "why_it_won": "Clever visual pun using a dustpan to represent hair and dust, effectively conveying the product's benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the dustpan as a head collecting dust is clever and directly relates to the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun: dustpan holds hair, not dust, questioning daily habits."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "今天头上收集了多少尘埃？",
+   "why_it_won": "Visual pun on hair and dust, ironic text, clean composition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun: dustpan holds hair, not dust—witty twist on cleaning."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of everyday objects to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "How much dirt did you collect today?",
+   "why_it_won": "Clever use of everyday objects to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of everyday objects to convey a message."
+  }
+ }
+}

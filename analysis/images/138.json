@@ -1,0 +1,134 @@
+{
+ "id": "138",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "The Ball Partnership",
+ "advertiser": "Man On Toshiba",
+ "title": "A Good Sleep",
+ "md5": "994746e703e3aa98a10a87da2800d45f",
+ "px": 1739,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/015.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:59:32",
+ "A": {
+  "px_w": 1739,
+  "px_h": 939,
+  "aspect": 1.852,
+  "white_share": 0.668,
+  "dark_share": 0.003,
+  "saturation": 0.25,
+  "edge_density": 0.063,
+  "text_area": 0.292,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#B8C6DF"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 9,
+  "ocr_zh": 2,
+  "ocr_latin": 7,
+  "zh_share": 0.222,
+  "headline_h": 0.0269,
+  "median_h": 0.0269,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "TOSHIBA東呈",
+  "blocks": [
+   {
+    "t": "TOSHIBA東呈",
+    "h": 0.02691158895139345,
+    "x": 0.3168604644236457,
+    "y": 0.8629032262814111,
+    "w": 0.10610465240478517
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of typography to illustrate the product's benefit, creating a memorable visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "屋企有東芝 零舍舒服",
+   "why_it_won": "Cleverly integrates product into Chinese characters, creating a unique and memorable visual."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly integrates the product (air conditioner) into the typography, creating a visual pun that enhances the message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typographic pun integrates product into character."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "屋企有東芝 零舍舒服咖",
+   "why_it_won": "Bold typographic pun merges brand with comfort, visually unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typography integrates product subtly, clever visual pun wins."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of design to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "TOSHIBA",
+   "why_it_won": "Clever use of typography to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of negative space and color."
+  }
+ }
+}

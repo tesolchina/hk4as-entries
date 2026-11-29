@@ -1,0 +1,169 @@
+{
+ "id": "187",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "South China Morning Post ",
+ "title": "Phone Number",
+ "md5": "b002548b8fad2f83e0574f3ec5cfd06f",
+ "px": 1410,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/057.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:02:34",
+ "A": {
+  "px_w": 1410,
+  "px_h": 927,
+  "aspect": 1.521,
+  "white_share": 0.906,
+  "dark_share": 0.04,
+  "saturation": 0.015,
+  "edge_density": 0.065,
+  "text_area": 0.23,
+  "h_seams": 12,
+  "v_seams": 8,
+  "dominant": "#EDEBEB"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 114,
+  "ocr_zh": 0,
+  "ocr_latin": 104,
+  "zh_share": 0.0,
+  "headline_h": 0.1125,
+  "median_h": 0.0887,
+  "type_ratio": 1.27,
+  "text_coverage": 0.291,
+  "ocr_text": "To employ the best staff， you can either ring this number or interview this many people. 5658822 Classified Post THE MEASURE OF SUCCESS.",
+  "blocks": [
+   {
+    "t": "To employ the best staff，",
+    "h": 0.11246359257574678,
+    "x": 0.17408320881814215,
+    "y": 0.7209720170770045,
+    "w": 0.6605785522460936
+   },
+   {
+    "t": "you can either ring this number or",
+    "h": 0.10213358979246934,
+    "x": 0.029069764217841566,
+    "y": 0.6238938063837929,
+    "w": 0.940406982421875
+   },
+   {
+    "t": "interview this many people.",
+    "h": 0.10197869101978685,
+    "x": 0.11773254675922487,
+    "y": 0.5197869089832574,
+    "w": 0.7616279296875
+   },
+   {
+    "t": "5658822",
+    "h": 0.07539971234047249,
+    "x": 0.3779069795103561,
+    "y": 0.38274336365209327,
+    "w": 0.24709301757812496
+   },
+   {
+    "t": "Classified Post",
+    "h": 0.06203651718534464,
+    "x": 0.3865117954732427,
+    "y": 0.1528253578361236,
+    "w": 0.2299511871337891
+   },
+   {
+    "t": "THE MEASURE OF SUCCESS.",
+    "h": 0.03319690361777761,
+    "x": 0.35311654179639757,
+    "y": 0.0751426274033643,
+    "w": 0.2981490173339843
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on \"this many people\" with the phone number. Clear, concise, and effective."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "To employ the best staff, ring this number or interview this many people.",
+   "why_it_won": "Cleverly uses the phone number itself to illustrate the benefit of using the classifieds."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using the phone number to represent the number of people to interview, highlighting efficiency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun equates phone number with candidate volume."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "To employ the best staff, you can either ring this number or interview this many people.",
+   "why_it_won": "Clever visual pun turns phone number into hiring burden; minimalist, memorable, and witty."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun equates phone digits to interviewees, highlighting efficiency."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Employ the best staff easily",
+   "why_it_won": "Clever use of humor to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever play on words about hiring."
+  }
+ }
+}

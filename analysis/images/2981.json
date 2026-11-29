@@ -1,0 +1,126 @@
+{
+ "id": "2981",
+ "year": 2010,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd.",
+ "advertiser": "Chow Tai Fook Jewellery Co., Ltd.",
+ "title": "Reflection/Rarity/Cut",
+ "md5": "effaa3cbee3767816fac4551c2a4145f",
+ "px": 1689,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/I-54-0249_1__(RGB)CTF3EX_Design_Format_01_Reflection.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:08:33",
+ "A": {
+  "px_w": 1689,
+  "px_h": 1689,
+  "aspect": 1.0,
+  "white_share": 0.065,
+  "dark_share": 0.485,
+  "saturation": 0.004,
+  "edge_density": 0.388,
+  "text_area": 0.744,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#414141"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The illustration effectively conveys the brilliance and allure of a diamond through intricate detail and radial design."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Toast Box",
+   "why_it_won": "Effectively uses real-world context to promote reviews, increasing engagement and sales for TimeOut Hong Kong."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The intricate details forming the light rays create a captivating visual, drawing the eye to the central diamond."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Radiant diamond illusion commands attention through hypnotic symmetry."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Radial brilliance elevates diamond to cosmic symbol of luxury."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Radiant diamond illusion commands attention through symmetry and contrast."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Striking visual impact with a clever use of contrast."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Shine Bright Like a Diamond",
+   "why_it_won": "Strong visual impact and effective use of contrast."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique visual impact with striking contrast."
+  }
+ }
+}

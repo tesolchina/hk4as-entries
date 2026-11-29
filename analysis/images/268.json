@@ -1,0 +1,176 @@
+{
+ "id": "268",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Jardine Riche Monde",
+ "title": "Night Race",
+ "md5": "cdabf868b30d4859e671ec635d1f51c6",
+ "px": 582,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/053.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:08:13",
+ "A": {
+  "px_w": 582,
+  "px_h": 808,
+  "aspect": 0.72,
+  "white_share": 0.852,
+  "dark_share": 0.0,
+  "saturation": 0.061,
+  "edge_density": 0.036,
+  "text_area": 0.146,
+  "h_seams": 24,
+  "v_seams": 19,
+  "dominant": "#F6F0E8"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 48,
+  "ocr_zh": 24,
+  "ocr_latin": 12,
+  "zh_share": 0.667,
+  "headline_h": 0.198,
+  "median_h": 0.0182,
+  "type_ratio": 10.86,
+  "text_coverage": 0.078,
+  "ocr_text": "十二月 DECEMBER 1992 23 宜 四海 忌 夜馬.照匙？ 世事無絕好，只有收情趣.軒尼山 VS.O.P",
+  "blocks": [
+   {
+    "t": "23",
+    "h": 0.19800000000000006,
+    "x": 0.37701613372751164,
+    "y": 0.5885000004706533,
+    "w": 0.3024193445841471
+   },
+   {
+    "t": "十二月 DECEMBER 1992",
+    "h": 0.02824886131286619,
+    "x": 0.3545596168075736,
+    "y": 0.7983059137259232,
+    "w": 0.3413033803304037
+   },
+   {
+    "t": "夜馬.照匙？",
+    "h": 0.0201175489425659,
+    "x": 0.44741551328278384,
+    "y": 0.39619122602068846,
+    "w": 0.1313786506652832
+   },
+   {
+    "t": "忌",
+    "h": 0.018233366012573193,
+    "x": 0.4276135026706953,
+    "y": 0.4549994228610389,
+    "w": 0.04147133562299943
+   },
+   {
+    "t": "四海",
+    "h": 0.015988373756408714,
+    "x": 0.4556451601731851,
+    "y": 0.4767441853480553,
+    "w": 0.020161292288038424
+   },
+   {
+    "t": "世事無絕好，只有收情趣.軒尼山 VS.O.P",
+    "h": 0.01454651165008547,
+    "x": 0.3004032291021206,
+    "y": 0.06395348848857563,
+    "w": 0.32661289638943136
+   },
+   {
+    "t": "宜",
+    "h": 0.013081395149230901,
+    "x": 0.36693548412638094,
+    "y": 0.5232558141467301,
+    "w": 0.020161289638943147
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist design with a clear product focus and a clever, culturally relevant headline."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "夜馬照跑?",
+   "why_it_won": "Cleverly uses a traditional calendar to suggest a moment of indulgence, linking it to the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The contrast between the large calendar and small bottle creates visual interest and highlights the product subtly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever date pun ties to brand, minimalist elegance"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "夜馬，照跑？",
+   "why_it_won": "Clever visual pun on date and horse racing, culturally resonant with Hong Kong."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever date pun ties to brand, minimalist design amplifies wit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of calendar to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "What will you drink?",
+   "why_it_won": "Clever use of date to evoke nostalgia."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of calendar to convey a message."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "2803",
+ "year": 2012,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Mindshare HK Ltd",
+ "advertiser": "HSBC",
+ "title": "HSBC wealth management realization passage",
+ "md5": "4c6b31728c4b7e7c5dd1d6e10e5137e9",
+ "px": 2828,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/G-147-0569_1__HSBC_Wealth%20management%20presentation%20board%20final.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:18:49",
+ "A": {
+  "px_w": 2828,
+  "px_h": 2000,
+  "aspect": 1.414,
+  "white_share": 0.19,
+  "dark_share": 0.231,
+  "saturation": 0.297,
+  "edge_density": 0.149,
+  "text_area": 0.6,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#A3886E"
+ },
+ "B": {
+  "ocr_blocks": 37,
+  "ocr_chars": 607,
+  "ocr_zh": 32,
+  "ocr_latin": 545,
+  "zh_share": 0.055,
+  "headline_h": 0.0536,
+  "median_h": 0.0207,
+  "type_ratio": 2.59,
+  "text_coverage": 0.165,
+  "ocr_text": "HSBC ENLIGHTENS WEALTH MANAGEMENT RELEVANCE IN 30-SEC 婚齡隨樓價冋步遞升 364.06 雪生中屋企業存 HSBCA滙 退休保險計劃 通脹令糧食價格急升 1 Reality strikes around consumer's life 2 Realization in real person's context， demonstrated interactively 3 HSBC is the destination to solutions CHALLENGE Consumers perceive significant amount of asset is the perquisite for “wealth management\"， thus is not relevant to ordinary people IDEA Through a collective outdoor experience， turn real life consumers into ambassadors to convince their peers WHERE Transformed MTR Hong Kong Station travellator into the realization iourney RESULT 900,000 consumers wentthrough the realization journey. 80% triggered to consider HSBC Wealth Management solution",
+  "blocks": [
+   {
+    "t": "RELEVANCE IN 30-SEC",
+    "h": 0.053617044448852624,
+    "x": 0.03343023199334073,
+    "y": 0.8354999995277331,
+    "w": 0.4796511637945323
+   },
+   {
+    "t": "HSBC ENLIGHTENS WEALTH MANAGEMENT",
+    "h": 0.05149999999999999,
+    "x": 0.03343023549459813,
+    "y": 0.9075000002117631,
+    "w": 0.9345930172328059
+   },
+   {
+    "t": "1",
+    "h": 0.03901437377929684,
+    "x": 0.03488372042498723,
+    "y": 0.2689938399817349,
+    "w": 0.029069768320215808
+   },
+   {
+    "t": "2",
+    "h": 0.0369609832763671,
+    "x": 0.3212209308673382,
+    "y": 0.26899384124169323,
+    "w": 0.030523254308201464
+   },
+   {
+    "t": "3",
+    "h": 0.03285420989990229,
+    "x": 0.7252906979468124,
+    "y": 0.27104722784825663,
+    "w": 0.021802324891258995
+   },
+   {
+    "t": "consumer's life",
+    "h": 0.029277536392211867,
+    "x": 0.07089906619605697,
+    "y": 0.257867146664277,
+    "w": 0.13434857661181154
+   },
+   {
+    "t": "demonstrated interactively",
+    "h": 0.026707731246948252,
+    "x": 0.35601563809858056,
+    "y": 0.258614484225264,
+    "w": 0.23711549578158148
+   },
+   {
+    "t": "IDEA",
+    "h": 0.0247289524078369,
+    "x": 0.28779069920537476,
+    "y": 0.1642710473039638,
+    "w": 0.050872090513669144
+   },
+   {
+    "t": "Realization in real person's context，",
+    "h": 0.024640657424926826,
+    "x": 0.3561046480601641,
+    "y": 0.28542094439762977,
+    "w": 0.3154069827671941
+   },
+   {
+    "t": "Reality strikes around",
+    "h": 0.024640657424926715,
+    "x": 0.06976744529895863,
+    "y": 0.28542094439770327,
+    "w": 0.20494185343827354
+   },
+   {
+    "t": "to solutions",
+    "h": 0.02444874763488769,
+    "x": 0.7585424240859945,
+    "y": 0.2605601686034522,
+    "w": 0.10647713581608576
+   },
+   {
+    "t": "is not relevant to ordinary people",
+    "h": 0.021368434906005818,
+    "x": 0.037647135815016254,
+    "y": 0.04034602247892349,
+    "w": 0.18049896758213071
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of interactive outdoor media to demonstrate wealth management relevance to everyday consumers, driving consideration."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "HSBC ENLIGHTENS WEALTH MANAGEMENT RELEVANCE IN 30-SEC",
+   "why_it_won": "Effectively demonstrates an interactive outdoor campaign, showing consumer engagement and the journey to solutions."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively connected wealth management to everyday life, making it relevant and engaging for a broad audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Turned transit into interactive wealth education hub"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "HSBC ENLIGHTENS WEALTH MANAGEMENT RELEVANCE IN 30-SEC",
+   "why_it_won": "Turned transit into immersive wealth education, driving mass engagement and conversion."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Turned real commuters into brand ambassadors via immersive station experience."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaged consumers effectively in a relatable context."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "HSBC ENLIGHTENS WEALTH MANAGEMENT RELEVANCE IN 30-SEC",
+   "why_it_won": "Engaged consumers effectively in a real-life context."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging outdoor experience that resonated with consumers."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "742",
+ "year": 1997,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Leo Burnett Limited",
+ "title": "Camp Leo Creative Fitness Kit",
+ "md5": "015e8e2aa76a476e1b10300519cc471c",
+ "px": 608,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/190.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:40:49",
+ "A": {
+  "px_w": 608,
+  "px_h": 449,
+  "aspect": 1.354,
+  "white_share": 0.127,
+  "dark_share": 0.136,
+  "saturation": 0.249,
+  "edge_density": 0.082,
+  "text_area": 0.273,
+  "h_seams": 2,
+  "v_seams": 4,
+  "dominant": "#6C7681"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative direct mail kit engaging recipients with interactive elements, showcasing creativity and problem-solving."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "LEO",
+   "why_it_won": "Innovative and interactive direct mail piece, showcasing creativity and engagement through a physical kit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "This entry won for its innovative and interactive design, engaging the user with various sensory and intellectual challenges."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative product presentation with tactile, educational elements."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Elegant product storytelling through tactile, unfoldable design."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative packaging design with interactive educational elements."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of culinary traditions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Creative Packaging for Innovative Products",
+   "why_it_won": "Unique design showcases product functionality effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative design showcasing creativity and functionality."
+  }
+ }
+}

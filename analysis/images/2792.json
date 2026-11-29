@@ -1,0 +1,197 @@
+{
+ "id": "2792",
+ "year": 2012,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Leo Burnett Hong Kong",
+ "advertiser": "Shanghai Dai Zhi Men Food & Beverage Management Co. Ltd",
+ "title": "Office Worker",
+ "md5": "ddc11e07823479e1cdcdc3927c38311d",
+ "px": 3943,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/B-11-0054_1__Diamond%20Coffee%20Office%20Worker.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:18:47",
+ "A": {
+  "px_w": 3943,
+  "px_h": 4950,
+  "aspect": 0.797,
+  "white_share": 0.009,
+  "dark_share": 0.022,
+  "saturation": 0.061,
+  "edge_density": 0.027,
+  "text_area": 0.095,
+  "h_seams": 25,
+  "v_seams": 28,
+  "dominant": "#A1A0A3"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 76,
+  "ocr_zh": 0,
+  "ocr_latin": 74,
+  "zh_share": 0.0,
+  "headline_h": 0.0315,
+  "median_h": 0.0222,
+  "type_ratio": 1.42,
+  "text_coverage": 0.021,
+  "ocr_text": "WWW.DIAMONDCOFFEE.COM WHEN EVERYONE DEPENDS ON YOU TO STAY AWAKE DLAMOND DIAMOND COFFEE",
+  "blocks": [
+   {
+    "t": "TO STAY",
+    "h": 0.03154615182725207,
+    "x": 0.8107010614506833,
+    "y": 0.21917977882241535,
+    "w": 0.1356461692420513
+   },
+   {
+    "t": "WHEN",
+    "h": 0.030307811404031382,
+    "x": 0.8023250962239192,
+    "y": 0.31710537174010234,
+    "w": 0.0814483851602632
+   },
+   {
+    "t": "AWAKE",
+    "h": 0.025671504792712962,
+    "x": 0.8155100414939879,
+    "y": 0.19428634066053918,
+    "w": 0.10073174159523857
+   },
+   {
+    "t": "ON YOU",
+    "h": 0.02331349206349209,
+    "x": 0.8120437954574046,
+    "y": 0.24851190515270372,
+    "w": 0.10948905137229525
+   },
+   {
+    "t": "DEPENDS",
+    "h": 0.022178780464899073,
+    "x": 0.7955702165301095,
+    "y": 0.2745210749240844,
+    "w": 0.12783766921103967
+   },
+   {
+    "t": "EVERYONE",
+    "h": 0.022154883732871444,
+    "x": 0.8007675856882599,
+    "y": 0.2961765289605217,
+    "w": 0.15212692507771153
+   },
+   {
+    "t": "DIAMOND",
+    "h": 0.011758206382630254,
+    "x": 0.8521680826921663,
+    "y": 0.09150461775807994,
+    "w": 0.05478792202428151
+   },
+   {
+    "t": "COFFEE",
+    "h": 0.011708656473765289,
+    "x": 0.8576642324667746,
+    "y": 0.07986111092977344,
+    "w": 0.043795622449140925
+   },
+   {
+    "t": "WWW.DIAMONDCOFFEE.COM",
+    "h": 0.008767073116605295,
+    "x": 0.8010948863973386,
+    "y": 0.9723837207477538,
+    "w": 0.1751824897965637
+   },
+   {
+    "t": "DLAMOND",
+    "h": 0.0072674415414295535,
+    "x": 0.8649635044480435,
+    "y": 0.14825581423413015,
+    "w": 0.032846714461577164
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually striking exaggeration of responsibility, effectively linking coffee to staying alert under pressure."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "WHEN EVERYONE DEPENDS ON YOU TO STAY AWAKE",
+   "why_it_won": "Visually striking exaggeration effectively conveys the burden of responsibility and the need for alertness."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual exaggeration of people stacked on one another effectively conveys the burden of responsibility, making the coffee's benefit clear."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually arresting human pyramid shows coffee’s vital role in family life."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "WHEN EVERYONE DEPENDS ON YOU TO STAY AWAKE",
+   "why_it_won": "Visually arresting human pyramid implies coffee’s vital role in modern life."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually arresting metaphor for coffee’s essential role in family survival."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of dependence on coffee."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHEN EVERYONE DEPENDS ON YOU TO STAY AWAKE",
+   "why_it_won": "Creative depiction of multitasking and reliance on coffee."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative depiction of dependence on coffee."
+  }
+ }
+}

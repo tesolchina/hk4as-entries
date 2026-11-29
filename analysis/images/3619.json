@@ -1,0 +1,141 @@
+{
+ "id": "3619",
+ "year": 2018,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Cheil Worldwide, Hong Kong",
+ "advertiser": "JBL (iTect Ltd)",
+ "title": "BLOCK OUT THE CHAOS: WORLD LEADERS",
+ "md5": "f07966bd69f61b436e0b84e767fe9c81",
+ "px": 2764,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2018/A-5-0160_1__JBL_World%20Leaders%201mb.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:35:00",
+ "A": {
+  "px_w": 2764,
+  "px_h": 1984,
+  "aspect": 1.393,
+  "white_share": 0.027,
+  "dark_share": 0.298,
+  "saturation": 0.455,
+  "edge_density": 0.033,
+  "text_area": 0.088,
+  "h_seams": 4,
+  "v_seams": 12,
+  "dominant": "#6D4F4E"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 29,
+  "ocr_zh": 0,
+  "ocr_latin": 28,
+  "zh_share": 0.0,
+  "headline_h": 0.0779,
+  "median_h": 0.0461,
+  "type_ratio": 1.69,
+  "text_coverage": 0.01,
+  "ocr_text": "JBL NOISE-CANCELLING HEADPHONES",
+  "blocks": [
+   {
+    "t": "JBL",
+    "h": 0.07788243985945187,
+    "x": 0.4486784459940684,
+    "y": 0.03917826209135955,
+    "w": 0.10316505928978043
+   },
+   {
+    "t": "NOISE-CANCELLING HEADPHONES",
+    "h": 0.014276152176241785,
+    "x": 0.43313953301365943,
+    "y": 0.02620967757115078,
+    "w": 0.13226744545523922
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses exaggerated political figures to humorously demonstrate the effectiveness of noise-cancelling headphones."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly visualizes the product's benefit by exaggerating a common problem with humor and strong imagery."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly illustrates the product's benefit by exaggerating a common problem with humor and strong visual impact."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual metaphor for noise cancellation using global leaders' shouting."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "JBL NOISE-CANCELLING HEADPHONES",
+   "why_it_won": "Visually arresting metaphor for noise cancellation using global figures."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: headphones silence global shouting. Clever, bold, universally understood."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of noise-cancelling headphones."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Noise-Cancelling Headphones for a Chaotic World",
+   "why_it_won": "Clever use of satire to highlight product benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous commentary on political figures and their influence."
+  }
+ }
+}

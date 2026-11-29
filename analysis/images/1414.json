@@ -1,0 +1,211 @@
+{
+ "id": "1414",
+ "year": 2003,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Euro RSCG Ball Partnership",
+ "title": "X'mas Greeting",
+ "md5": "9c1e544acd8a9285dc0d041542ddef1c",
+ "px": 1854,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/084.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:30:15",
+ "A": {
+  "px_w": 1854,
+  "px_h": 2405,
+  "aspect": 0.771,
+  "white_share": 0.253,
+  "dark_share": 0.196,
+  "saturation": 0.138,
+  "edge_density": 0.076,
+  "text_area": 0.294,
+  "h_seams": 6,
+  "v_seams": 2,
+  "dominant": "#ABA69B"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 175,
+  "ocr_zh": 0,
+  "ocr_latin": 170,
+  "zh_share": 0.0,
+  "headline_h": 0.0732,
+  "median_h": 0.0172,
+  "type_ratio": 4.25,
+  "text_coverage": 0.083,
+  "ocr_text": "EURO RSCG PARTNERSHIP we've been pushing you around all year long. EURO RSCG PARTNERSHIP pthis Christmas， it's your turn. EURO RSCG PARTNERSHIP EURO RSCG PARTNERSHIP Y MERRY CHRISTMAS EURO RSCG PARTNERSHIP",
+  "blocks": [
+   {
+    "t": "Y MERRY CHRISTMAS",
+    "h": 0.07316102291877724,
+    "x": 0.1368036768797709,
+    "y": 0.29075818280982557,
+    "w": 0.7490198162124123
+   },
+   {
+    "t": "pushing you",
+    "h": 0.022251132321377542,
+    "x": 0.028087582194502643,
+    "y": 0.9336418758841829,
+    "w": 0.1457116251495921
+   },
+   {
+    "t": "EURO RSCG PARTNERSHIP",
+    "h": 0.020437533916876194,
+    "x": 0.06386035032164476,
+    "y": 0.7936741839128921,
+    "w": 0.2533570323561387
+   },
+   {
+    "t": "your turn.",
+    "h": 0.019317782331484068,
+    "x": 0.5131515759833108,
+    "y": 0.8965911090189831,
+    "w": 0.11897986452170561
+   },
+   {
+    "t": "all",
+    "h": 0.018895348210386187,
+    "x": 0.028301886087824572,
+    "y": 0.8997093028751848,
+    "w": 0.037735849522464095
+   },
+   {
+    "t": "Christmas，",
+    "h": 0.01888718212631868,
+    "x": 0.5147513192000247,
+    "y": 0.9314124972220241,
+    "w": 0.13085352332846634
+   },
+   {
+    "t": "year long.",
+    "h": 0.018786299555676234,
+    "x": 0.037571821701013655,
+    "y": 0.8782786838286925,
+    "w": 0.11363137089833215
+   },
+   {
+    "t": "we've been",
+    "h": 0.017223032335390798,
+    "x": 0.02802916581722291,
+    "y": 0.9548337372040644,
+    "w": 0.13817707543234226
+   },
+   {
+    "t": "EURO RSCG PARTNERSHIP",
+    "h": 0.015988371318712447,
+    "x": 0.06415094308635372,
+    "y": 0.4723837214772717,
+    "w": 0.2528301843933303
+   },
+   {
+    "t": "around",
+    "h": 0.015174675463440979,
+    "x": 0.027992977113734645,
+    "y": 0.9175571036624113,
+    "w": 0.08920278209698625
+   },
+   {
+    "t": "pthis",
+    "h": 0.014717324812612453,
+    "x": 0.5132075465493647,
+    "y": 0.9549418609345651,
+    "w": 0.0509433972668365
+   },
+   {
+    "t": "it's",
+    "h": 0.014685910637935673,
+    "x": 0.513207547633692,
+    "y": 0.9171511632807926,
+    "w": 0.0415094328286707
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a police lineup to humorously convey the agency's hard work and then a playful Christmas message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "we've been pushing you around all year long. this Christmas, it's your turn.",
+   "why_it_won": "Cleverly uses a mugshot lineup to convey a playful, self-aware message about client-agency dynamics during Christmas."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the mugshot lineup combined with the text creates a humorous and memorable Christmas greeting."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Holiday humor with mugshot twist wins hearts and awards."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "MERRY CHRISTMAS",
+   "why_it_won": "Holiday cheer subverted by mugshot staging; clever, memorable, brand-aligned humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Holiday humor with mugshot twist, clever brand integration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative holiday spirit with a humorous twist."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "MERRY CHRISTMAS",
+   "why_it_won": "Creative holiday message with engaging visuals."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative holiday greeting with a humorous twist."
+  }
+ }
+}

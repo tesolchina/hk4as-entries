@@ -1,0 +1,134 @@
+{
+ "id": "1687",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "TBWA\\CHINA",
+ "advertiser": "adidas",
+ "title": "adidas Olympic TVC- Together",
+ "md5": "4b7e2a10651fb2d8d420eaaaeb991270",
+ "px": 588,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/192.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:49:54",
+ "A": {
+  "px_w": 588,
+  "px_h": 622,
+  "aspect": 0.945,
+  "white_share": 0.168,
+  "dark_share": 0.0,
+  "saturation": 0.122,
+  "edge_density": 0.077,
+  "text_area": 0.275,
+  "h_seams": 10,
+  "v_seams": 2,
+  "dominant": "#C5BBAF"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 19,
+  "ocr_zh": 0,
+  "ocr_latin": 19,
+  "zh_share": 0.0,
+  "headline_h": 0.0246,
+  "median_h": 0.0246,
+  "type_ratio": 1.0,
+  "text_coverage": 0.006,
+  "ocr_text": "IMPOSSIBLE IS NOTHING",
+  "blocks": [
+   {
+    "t": "IMPOSSIBLE IS NOTHING",
+    "h": 0.02463822078704836,
+    "x": 0.6152040229352347,
+    "y": 0.17622438368766635,
+    "w": 0.22952291498739252
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually striking and aspirational, effectively conveying the brand's message of overcoming limits."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Visually striking, it uses surreal imagery to powerfully convey the brand's aspirational message of overcoming limits."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses visual exaggeration to convey the aspirational message that \"Impossible is Nothing,\" effectively linking the brand to overcoming challenges."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful sports imagery with iconic slogan inspires triumph over limits."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Epic sports moments + iconic slogan = timeless motivational power"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful sports moments inspire overcoming limits."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful imagery conveying the message of overcoming challenges."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "IMPOSSIBLE IS NOTHING",
+   "why_it_won": "Strong visual narrative of overcoming challenges."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the spirit of overcoming challenges."
+  }
+ }
+}

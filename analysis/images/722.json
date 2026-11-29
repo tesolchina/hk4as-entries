@@ -1,0 +1,169 @@
+{
+ "id": "722",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DMB&B",
+ "advertiser": "Effem Food ",
+ "title": "Scratches",
+ "md5": "8a67f70b117c93bfa025b0dae355dfbc",
+ "px": 422,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/062.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:39:25",
+ "A": {
+  "px_w": 422,
+  "px_h": 573,
+  "aspect": 0.736,
+  "white_share": 0.042,
+  "dark_share": 0.001,
+  "saturation": 0.548,
+  "edge_density": 0.032,
+  "text_area": 0.075,
+  "h_seams": 19,
+  "v_seams": 11,
+  "dominant": "#EDAE68"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 95,
+  "ocr_zh": 76,
+  "ocr_latin": 7,
+  "zh_share": 0.916,
+  "headline_h": 0.0278,
+  "median_h": 0.0197,
+  "type_ratio": 1.41,
+  "text_coverage": 0.033,
+  "ocr_text": "以後 以所 偉要“低卡路里營養猫租，超重貓適用。 炸鲜男女選高表果7袋点紅手商型協養餐性、含料造量口貨・韓石中供2和 浜付京、夕体免食用炊態至付1天産品日情賞な防力社（詳接額対数设期。 whiskas",
+  "blocks": [
+   {
+    "t": "whiskas",
+    "h": 0.027821134567260764,
+    "x": 0.844128542846174,
+    "y": 0.04931617713316572,
+    "w": 0.09872516341831383
+   },
+   {
+    "t": "偉要“低卡路里營養猫租，超重貓適用。",
+    "h": 0.02180232620239264,
+    "x": 0.26035503747036687,
+    "y": 0.09593023240337173,
+    "w": 0.48717946591584577
+   },
+   {
+    "t": "以後",
+    "h": 0.02056976699829094,
+    "x": 0.739644970193806,
+    "y": 0.7834302328405691,
+    "w": 0.053254438483196664
+   },
+   {
+    "t": "以所",
+    "h": 0.01889534950256344,
+    "x": 0.7376725834211236,
+    "y": 0.28633720901072524,
+    "w": 0.053254438483196775
+   },
+   {
+    "t": "浜付京、夕体免食用炊態至付1天産品日情賞な防力社（詳接額対数设期。",
+    "h": 0.014662790775298973,
+    "x": 0.17554240241669808,
+    "y": 0.03633720941964935,
+    "w": 0.6390532617983611
+   },
+   {
+    "t": "炸鲜男女選高表果7袋点紅手商型協養餐性、含料造量口貨・韓石中供2和",
+    "h": 0.013220930099487327,
+    "x": 0.17554241367058826,
+    "y": 0.05377906986991454,
+    "w": 0.641025626141092
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses visual contrast of a scratched vs. unscratched door to show product benefit for cat owners."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "偉嘉”低卡路里營養貓糧,超重貓適用。",
+   "why_it_won": "Cleverly uses visual contrast of a scratched door to imply cat activity before and after product use."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses a scratched door to imply a cat's frustration, contrasting it with the promise of a calmer cat after using the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun: cat scratches on door imply Whiskas' appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "以後 以前",
+   "why_it_won": "Visual pun on cat scratches as time markers, clever brand tie-in."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Irony: cat-scratched door contrasts with premium cat food branding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a message about pet care."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "The door to happiness for your cat",
+   "why_it_won": "Clever use of imagery to convey the message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a message."
+  }
+ }
+}

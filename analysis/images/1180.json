@@ -1,0 +1,190 @@
+{
+ "id": "1180",
+ "year": 2001,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "TBWA\\Hong Kong",
+ "advertiser": "Shangri-la Hotels & Resorts",
+ "title": "Captive/ Door Policy/ Views",
+ "md5": "747865ed2002d3ef5f9ae808e243cf21",
+ "px": 1635,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/121.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:14:57",
+ "A": {
+  "px_w": 1635,
+  "px_h": 757,
+  "aspect": 2.16,
+  "white_share": 0.255,
+  "dark_share": 0.0,
+  "saturation": 0.054,
+  "edge_density": 0.054,
+  "text_area": 0.241,
+  "h_seams": 7,
+  "v_seams": 6,
+  "dominant": "#928E8F"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 225,
+  "ocr_zh": 0,
+  "ocr_latin": 217,
+  "zh_share": 0.0,
+  "headline_h": 0.0401,
+  "median_h": 0.0287,
+  "type_ratio": 1.4,
+  "text_coverage": 0.053,
+  "ocr_text": "\"Captive/Door Policy/Views\" Jazz was often played against a backdrop of political tension and racial conflict. oharlle Parker was a heroin addict， Bix Beiderbeck an alcoholic and Billie Holiday a jailbird. escaping the fact that jazz its origins to the slave trade.",
+  "blocks": [
+   {
+    "t": "\"Captive/Door Policy/Views\"",
+    "h": 0.04012955857147149,
+    "x": 0.021718248244309565,
+    "y": 0.8878996646253497,
+    "w": 0.18336436462402345
+   },
+   {
+    "t": "Jazz was often played against",
+    "h": 0.03587638327678899,
+    "x": 0.06090599379021649,
+    "y": 0.6565157453139998,
+    "w": 0.21689872741699218
+   },
+   {
+    "t": "oharlle Parker was a heroin addict，",
+    "h": 0.03128980302913653,
+    "x": 0.37058608970521495,
+    "y": 0.6613459659758074,
+    "w": 0.24576354980468745
+   },
+   {
+    "t": "Billie Holiday a jailbird.",
+    "h": 0.03108439229219573,
+    "x": 0.3690953641684339,
+    "y": 0.584085282421025,
+    "w": 0.1745763092041015
+   },
+   {
+    "t": "Bix Beiderbeck an alcoholic and",
+    "h": 0.028735253517365167,
+    "x": 0.36911062178251347,
+    "y": 0.6234921672201285,
+    "w": 0.23270947265625003
+   },
+   {
+    "t": "a backdrop of political tension",
+    "h": 0.02530857090301175,
+    "x": 0.061046508016239384,
+    "y": 0.6269592477212433,
+    "w": 0.22238372802734374
+   },
+   {
+    "t": "and racial conflict.",
+    "h": 0.02512914933602184,
+    "x": 0.06104651262725304,
+    "y": 0.5893416928673857,
+    "w": 0.1395348815917969
+   },
+   {
+    "t": "escaping the fact that jazz",
+    "h": 0.022678185745140356,
+    "x": 0.7514534892060373,
+    "y": 0.6609071275121434,
+    "w": 0.178779067993164
+   },
+   {
+    "t": "its origins to the slave trade.",
+    "h": 0.022678185745140356,
+    "x": 0.7151162782446677,
+    "y": 0.6295896332887507,
+    "w": 0.19622093200683588
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses dark historical facts about jazz to ironically promote a club's superior, less troubled atmosphere."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Jazz was often played against a backdrop of political tension and racial conflict.",
+   "why_it_won": "Cleverly uses historical facts about jazz to create an ironic, engaging ad for a club."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ads use historical facts about jazz to create a provocative and ironic commentary on the genre and its audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Juxtaposes jazz legends’ dark truths with club’s elitist policy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Juxtaposes jazz legends’ dark truths with club’s elitist policy, sharp irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Reveals jazz’s dark truths with stark, poetic contrast."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Highlights the complex history of jazz with impactful visuals."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Jazz's complex history and its artists",
+   "why_it_won": "Provocative commentary on jazz's cultural roots."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the complex history of jazz through impactful visuals."
+  }
+ }
+}

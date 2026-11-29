@@ -1,0 +1,134 @@
+{
+ "id": "3283",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "DMB&B",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "Guard",
+ "md5": "31d914cb84b7ff4f258c773a4d17e55b",
+ "px": 698,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/019.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:53:22",
+ "A": {
+  "px_w": 698,
+  "px_h": 517,
+  "aspect": 1.35,
+  "white_share": 0.698,
+  "dark_share": 0.0,
+  "saturation": 0.102,
+  "edge_density": 0.005,
+  "text_area": 0.005,
+  "h_seams": 29,
+  "v_seams": 43,
+  "dominant": "#F8E3DD"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 5,
+  "ocr_zh": 0,
+  "ocr_latin": 5,
+  "zh_share": 0.0,
+  "headline_h": 0.0327,
+  "median_h": 0.0327,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "Cresi",
+  "blocks": [
+   {
+    "t": "Cresi",
+    "h": 0.032671538441769954,
+    "x": 0.8355149286699027,
+    "y": 0.10102759158943964,
+    "w": 0.08639775848388664
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses traditional imagery on teeth to symbolize strength and protection, linking it to the product's benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses cultural imagery to imply strength and protection for teeth, a unique visual metaphor."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses an illustration on teeth to show how clean and white they are, implying Crest's effectiveness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Teeth as canvas for cultural guardians—clever, clean, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on teeth as canvases; clever, memorable, brand-relevant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Teeth as canvas for tiny warriors—clever, memorable, brand-relevant."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of dental art to promote oral hygiene."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Protect your teeth with Crest",
+   "why_it_won": "Clever use of imagery to convey dental care."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of dental imagery to convey a message."
+  }
+ }
+}

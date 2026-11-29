@@ -1,0 +1,148 @@
+{
+ "id": "61",
+ "year": 1991,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "The Ball Partnership",
+ "advertiser": "The Ball Partnership ",
+ "title": "Sing Tao Daily News - 52nd Anniversary",
+ "md5": "6ab631ba4ecfe20d0e74c894e101c29d",
+ "px": 1024,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/061b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:55:55",
+ "A": {
+  "px_w": 1024,
+  "px_h": 1489,
+  "aspect": 0.688,
+  "white_share": 0.974,
+  "dark_share": 0.006,
+  "saturation": 0.001,
+  "edge_density": 0.026,
+  "text_area": 0.085,
+  "h_seams": 55,
+  "v_seams": 16,
+  "dominant": "#FBFBFB"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 32,
+  "ocr_zh": 30,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0509,
+  "median_h": 0.0377,
+  "type_ratio": 1.35,
+  "text_coverage": 0.055,
+  "ocr_text": "，不尹二十正辤日惠呈樵多 。真中背事料安峰香門命 管廣告有限公司致您",
+  "blocks": [
+   {
+    "t": "，不尹二十正辤日惠呈樵多",
+    "h": 0.05086042213439945,
+    "x": 0.2170680188521125,
+    "y": 0.7827567258121573,
+    "w": 0.5657329559326172
+   },
+   {
+    "t": "。真中背事料安峰香門命",
+    "h": 0.037687011718749996,
+    "x": 0.17693011190229618,
+    "y": 0.757164475481461,
+    "w": 0.6482115457224291
+   },
+   {
+    "t": "管廣告有限公司致您",
+    "h": 0.0119999999999999,
+    "x": 0.4240506346527608,
+    "y": 0.05650000000745381,
+    "w": 0.16666666297025456
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Minimalist design with impactful typography, conveying a clear message directly and effectively."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "來丰二十五日息呈憶念。真的背奸合",
+   "why_it_won": "Minimalist design with a strong, direct message that stands out through its simplicity and bold typography."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses a simple, direct message with clear typography, making it easy to read and understand. The minimalist design focuses solely on the text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist typography commands attention through stark contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist typography commands attention through stark emptiness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist typography conveys clarity and impact through absence."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design effectively conveys the message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist approach highlights the message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design emphasizes the message."
+  }
+ }
+}

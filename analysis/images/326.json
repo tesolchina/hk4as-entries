@@ -1,0 +1,204 @@
+{
+ "id": "326",
+ "year": 1993,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Enterprise (AJWT Enterprise)",
+ "advertiser": "Hutchison Whampoa Ltd",
+ "title": "Stand",
+ "md5": "0dd4749ff7ce08695757d7a0e50fb088",
+ "px": 1285,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/180.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:11:56",
+ "A": {
+  "px_w": 1285,
+  "px_h": 1228,
+  "aspect": 1.046,
+  "white_share": 0.59,
+  "dark_share": 0.065,
+  "saturation": 0.221,
+  "edge_density": 0.032,
+  "text_area": 0.119,
+  "h_seams": 14,
+  "v_seams": 16,
+  "dominant": "#AABBCF"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 226,
+  "ocr_zh": 36,
+  "ocr_latin": 172,
+  "zh_share": 0.173,
+  "headline_h": 0.0161,
+  "median_h": 0.0122,
+  "type_ratio": 1.33,
+  "text_coverage": 0.017,
+  "ocr_text": "Stand Supers: To carry che skies upon your head, never bowing, feet firm, never flecing- The character “Stand”. One company recognises chis character in the people of Hong Kong. Hurchison Whampoa Limited （logo）. Super：腳踏大地，頭頂蒼天，衝擊 下不折腰。遠古立字精神，今日 我們與你互勉。和記黄埔有限公司",
+  "blocks": [
+   {
+    "t": "Hurchison Whampoa Limited （logo）.",
+    "h": 0.016124488918352275,
+    "x": 0.4009764173568199,
+    "y": 0.8767149421970374,
+    "w": 0.1573089447021484
+   },
+   {
+    "t": "head, never bowing, feet firm, never",
+    "h": 0.014764985778840556,
+    "x": 0.39813472615814927,
+    "y": 0.9438209048144142,
+    "w": 0.15288792419433594
+   },
+   {
+    "t": "One company recognises chis character",
+    "h": 0.014176226061258346,
+    "x": 0.40104334801453073,
+    "y": 0.9045681087016603,
+    "w": 0.16301484680175776
+   },
+   {
+    "t": "Supers: To carry che skies upon your",
+    "h": 0.012267744192019703,
+    "x": 0.39825581832502494,
+    "y": 0.9589665654832531,
+    "w": 0.15988371276855468
+   },
+   {
+    "t": "in the people of Hong Kong.",
+    "h": 0.012191438275899857,
+    "x": 0.3997093012649418,
+    "y": 0.8920972644582615,
+    "w": 0.12209302520751958
+   },
+   {
+    "t": "The character “Stand”.",
+    "h": 0.012158054686989161,
+    "x": 0.39970930263714455,
+    "y": 0.9194528875754517,
+    "w": 0.09738372039794924
+   },
+   {
+    "t": "flecing-",
+    "h": 0.011396886913347393,
+    "x": 0.3993573575199647,
+    "y": 0.9318796663262541,
+    "w": 0.031315681457519506
+   },
+   {
+    "t": "下不折腰。遠古立字精神，今日",
+    "h": 0.010983263598326354,
+    "x": 0.40116278989669774,
+    "y": 0.8493723851526398,
+    "w": 0.15697674560546881
+   },
+   {
+    "t": "Super：腳踏大地，頭頂蒼天，衝擊",
+    "h": 0.010682809801780047,
+    "x": 0.39970930012377365,
+    "y": 0.8617021276751581,
+    "w": 0.15843023681640617
+   },
+   {
+    "t": "我們與你互勉。和記黄埔有限公司",
+    "h": 0.010681219679541165,
+    "x": 0.4011627899146097,
+    "y": 0.8373430964242401,
+    "w": 0.15697674560546876
+   },
+   {
+    "t": "Stand",
+    "h": 0.009118541015241899,
+    "x": 0.39825581361063483,
+    "y": 0.9878419453231795,
+    "w": 0.02761627960205082
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for resilience, connecting a character to a company's values."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Stand",
+   "why_it_won": "Strong visual metaphor for resilience, linking a character to a company's values."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a strong visual metaphor of a person standing firm, combined with text that reinforces the idea of resilience and strength, creating an aspirational message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual pun on 'Stand' with Hong Kong resilience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Stand",
+   "why_it_won": "Visual pun on 'Stand' character; powerful, symbolic, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor for resilience and strength through cultural symbol."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual representation of resilience and identity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Stand",
+   "why_it_won": "Strong visual representation of resilience and identity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Strong visual representation of resilience and strength."
+  }
+ }
+}

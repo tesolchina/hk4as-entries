@@ -1,0 +1,155 @@
+{
+ "id": "844",
+ "year": 1998,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Light Rail Transit ",
+ "title": "School",
+ "md5": "6e66eb262d66d53bb6e6d8e439cc7e23",
+ "px": 1820,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/042.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:46:03",
+ "A": {
+  "px_w": 1820,
+  "px_h": 873,
+  "aspect": 2.085,
+  "white_share": 0.112,
+  "dark_share": 0.108,
+  "saturation": 0.231,
+  "edge_density": 0.142,
+  "text_area": 0.545,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#A3927F"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 22,
+  "ocr_zh": 13,
+  "ocr_latin": 6,
+  "zh_share": 0.684,
+  "headline_h": 0.0549,
+  "median_h": 0.0414,
+  "type_ratio": 1.32,
+  "text_coverage": 0.014,
+  "ocr_text": "gntRai 第438輪 秋季聯校集訓 味方便之道",
+  "blocks": [
+   {
+    "t": "gntRai",
+    "h": 0.05485877593358357,
+    "x": 0.880162099034833,
+    "y": 0.8706503777340397,
+    "w": 0.06823502349853516
+   },
+   {
+    "t": "第438輪",
+    "h": 0.0429806113243103,
+    "x": 0.2979330133347459,
+    "y": 0.520933937115301,
+    "w": 0.08436653137207029
+   },
+   {
+    "t": "秋季聯校集訓",
+    "h": 0.0398994445800781,
+    "x": 0.2774930969538297,
+    "y": 0.4830067130107425,
+    "w": 0.1194341430664062
+   },
+   {
+    "t": "味方便之道",
+    "h": 0.018181816736857037,
+    "x": 0.5668604686661594,
+    "y": 0.003030304055813837,
+    "w": 0.07558139038085943
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Nostalgic image of a school volleyball team promotes the Light Rail as a convenient way to connect communities."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "第438輪 秋季聯校集訓",
+   "why_it_won": "The image evokes nostalgia and community, subtly linking to the brand's role in connecting people and places."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image captures a moment of a school volleyball team, evoking nostalgia and a sense of community."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Authentic youth energy aligns with light rail’s accessible, community-focused brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "第438輪 秋季聯校集訓",
+   "why_it_won": "Humanizes transit with youth, sport, community—subtle brand integration wins hearts."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Authentic team spirit, clean composition, subtle brand integration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the spirit of teamwork and school pride."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Team Training for the 438th Season",
+   "why_it_won": "Captures team spirit and dedication effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a moment of teamwork and camaraderie."
+  }
+ }
+}

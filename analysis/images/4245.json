@@ -1,0 +1,126 @@
+{
+ "id": "4245",
+ "year": 2025,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "Leo Hong Kong",
+ "advertiser": "Cathay",
+ "title": "Taking Off Again with Kai Tak",
+ "md5": "df0dde401c09c6cbb299fea43683c56e",
+ "px": 8256,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2025/B-20-0120_1__bLaunchPhoto1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:58:53",
+ "A": {
+  "px_w": 8256,
+  "px_h": 5504,
+  "aspect": 1.5,
+  "white_share": 0.09,
+  "dark_share": 0.16,
+  "saturation": 0.181,
+  "edge_density": 0.121,
+  "text_area": 0.355,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#91848A"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging interactive display creates a sense of wonder and aspiration, effectively promoting the brand's message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "I CAN FLY THE FUTURE FOR HONG KONG'S TAKE OFF",
+   "why_it_won": "Clever use of a large-scale digital display to create an interactive and aspirational experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of people interacting with the ceiling display creates an engaging and memorable scene."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Giant ceiling ad creates immersive, playful illusion of flight."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Surreal scale shift creates wonder; human interaction elevates brand experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Playful scale illusion inspires wonder and joy"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of space and perspective in advertising."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Elevate Your Experience",
+   "why_it_won": "Innovative use of space and perspective."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of perspective and interaction."
+  }
+ }
+}

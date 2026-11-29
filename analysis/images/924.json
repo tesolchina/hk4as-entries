@@ -1,0 +1,204 @@
+{
+ "id": "924",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Hong Kong Telecom",
+ "title": "Imagine2",
+ "md5": "14f27bc109b7fc18c3cf28f01633536c",
+ "px": 1224,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/086.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:50:38",
+ "A": {
+  "px_w": 1224,
+  "px_h": 1770,
+  "aspect": 0.692,
+  "white_share": 0.574,
+  "dark_share": 0.107,
+  "saturation": 0.138,
+  "edge_density": 0.056,
+  "text_area": 0.178,
+  "h_seams": 19,
+  "v_seams": 9,
+  "dominant": "#C2C3C6"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 155,
+  "ocr_zh": 48,
+  "ocr_latin": 86,
+  "zh_share": 0.358,
+  "headline_h": 0.0523,
+  "median_h": 0.0152,
+  "type_ratio": 3.45,
+  "text_coverage": 0.051,
+  "ocr_text": "一国两制 tte 1 COUNTRY 2 SYSTEMS 2. Hong Kong What can be imagined, can be achieved. Hongxong felecom S ACASE&W 5.VO：世界變得更理想，往往始於天馬行空嘅想像。 6.VO：只要有夢想，凡事可成真，香港電訊。 Super： 香港 只要有夢想，凡事可成真！",
+  "blocks": [
+   {
+    "t": "一国两制",
+    "h": 0.0523372764587402,
+    "x": 0.11481323900487529,
+    "y": 0.8974378151075239,
+    "w": 0.28581087851110915
+   },
+   {
+    "t": "5.VO：世界變得更理想，往往始於天馬行空嘅想像。",
+    "h": 0.020631340026855516,
+    "x": 0.016636812946472,
+    "y": 0.04935440991641804,
+    "w": 0.45205966310004964
+   },
+   {
+    "t": "6.VO：只要有夢想，凡事可成真，香港電訊。",
+    "h": 0.020482784271240284,
+    "x": 0.5082326278362976,
+    "y": 0.04727893092968971,
+    "w": 0.38483702378465934
+   },
+   {
+    "t": "Super： 香港 只要有夢想，凡事可成真！",
+    "h": 0.0176511631011963,
+    "x": 0.5294117671943536,
+    "y": 0.024499999561716,
+    "w": 0.35294117128228863
+   },
+   {
+    "t": "What can be imagined, can be achieved.",
+    "h": 0.01627310562133788,
+    "x": 0.5859738933452786,
+    "y": 0.19665595984310447,
+    "w": 0.3427344305666884
+   },
+   {
+    "t": "Hong Kong",
+    "h": 0.015156203746795716,
+    "x": 0.7036898848571725,
+    "y": 0.2148056193204272,
+    "w": 0.10102359132270589
+   },
+   {
+    "t": "2.",
+    "h": 0.014558139801025272,
+    "x": 0.5147058823832346,
+    "y": 0.7179999997683149,
+    "w": 0.016806722376387917
+   },
+   {
+    "t": "Hongxong felecom",
+    "h": 0.013220930099487327,
+    "x": 0.779411763598022,
+    "y": 0.12050000004884076,
+    "w": 0.11764706076914178
+   },
+   {
+    "t": "1 COUNTRY 2 SYSTEMS",
+    "h": 0.01320930242538454,
+    "x": 0.1680672307849403,
+    "y": 0.7614999998127346,
+    "w": 0.19747898344359643
+   },
+   {
+    "t": "tte",
+    "h": 0.011627906799316357,
+    "x": 1.8556045588979941e-10,
+    "y": 0.8125000001468534,
+    "w": 0.023109243095265648
+   },
+   {
+    "t": "S ACASE&W",
+    "h": 0.008720930099487267,
+    "x": 0.5672268908214538,
+    "y": 0.09738372106944237,
+    "w": 0.06722688950555178
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, aspirational message about Hong Kong's potential, effectively using typography and branding."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Hong Kong What can be imagined, can be achieved.",
+   "why_it_won": "Effectively uses a simple, aspirational message to connect with the audience about future possibilities."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image is a documentary photograph of a man speaking at a podium, likely a political figure."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on 'one country, two systems' with aspirational messaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "What can be imagined, can be achieved.",
+   "why_it_won": "Elevates brand to national dream; simple, cosmic, timeless."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on 'one country, two systems' with cartoon."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of aspirations for Hong Kong's future."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "What can be imagined, can be achieved.",
+   "why_it_won": "Strong visual metaphor for innovation and aspiration."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of complex ideas."
+  }
+ }
+}

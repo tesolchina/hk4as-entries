@@ -1,0 +1,211 @@
+{
+ "id": "3211",
+ "year": 2014,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup",
+ "advertiser": "HMV Marketing Limited",
+ "title": "Lost & Found: Beggar",
+ "md5": "3b357dad45188ebfb7d6aae8fca22c68",
+ "px": 2828,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/H-119-0446_2__Lost%20&%20Found%20Beggar.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:25:25",
+ "A": {
+  "px_w": 2828,
+  "px_h": 2000,
+  "aspect": 1.414,
+  "white_share": 0.009,
+  "dark_share": 0.239,
+  "saturation": 0.068,
+  "edge_density": 0.132,
+  "text_area": 0.439,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#565456"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 490,
+  "ocr_zh": 0,
+  "ocr_latin": 464,
+  "zh_share": 0.0,
+  "headline_h": 0.0544,
+  "median_h": 0.0125,
+  "type_ratio": 4.35,
+  "text_coverage": 0.043,
+  "ocr_text": "hmv ideal LOST & FOUND: BEGGAR HMV, the traditional home of music, virtually disappeared from Hong Kong's streets, making music and Nipper, the iconic dog in the logo， homeless. Fortunately, with the opening of the newly conceived HMVideal store this summer, music found a new home. So how did we help Nipper find his new master's voice too？ 7 DAYS BEFORE OPENING： With a nod to Hong Kong's famous homeless “bag lady'， we dramatized Nipper's homeless plight by taking to the streets of Central outside HMVideal for seven days, and urged caring passers-by to visit his soon-to-be new home.",
+  "blocks": [
+   {
+    "t": "ideal",
+    "h": 0.05439270210266112,
+    "x": 0.03498396085245869,
+    "y": 0.8433693945539006,
+    "w": 0.05623496674749436
+   },
+   {
+    "t": "hmv",
+    "h": 0.050669666290283244,
+    "x": 0.020283681333927887,
+    "y": 0.9058200192514367,
+    "w": 0.07852846763427389
+   },
+   {
+    "t": "LOST & FOUND: BEGGAR",
+    "h": 0.033018480300903374,
+    "x": 0.6526162754836717,
+    "y": 0.8069815192883669,
+    "w": 0.29505814656172646
+   },
+   {
+    "t": "HMVideal for seven days, and urged caring passers-by to visit his",
+    "h": 0.01584012889862063,
+    "x": 0.7310536807978121,
+    "y": 0.6413077493457785,
+    "w": 0.24281956350280665
+   },
+   {
+    "t": "help Nipper find his new master's voice too？",
+    "h": 0.012527720928192099,
+    "x": 0.7311046520939509,
+    "y": 0.7104722791809995,
+    "w": 0.16569767241093525
+   },
+   {
+    "t": "Kong's streets, making music and Nipper, the iconic dog in the logo，",
+    "h": 0.012513347148895182,
+    "x": 0.7311046495803268,
+    "y": 0.7494866528960309,
+    "w": 0.25145349138359707
+   },
+   {
+    "t": "homeless. Fortunately, with the opening of the newly conceived",
+    "h": 0.012500000000000067,
+    "x": 0.7311046538188666,
+    "y": 0.7370000002169925,
+    "w": 0.23691859913007207
+   },
+   {
+    "t": "Nipper's homeless plight by taking to the streets of Central outside",
+    "h": 0.012499999999999956,
+    "x": 0.7311046510888106,
+    "y": 0.6569999998920677,
+    "w": 0.25
+   },
+   {
+    "t": "7 DAYS BEFORE OPENING：",
+    "h": 0.012320328712463469,
+    "x": 0.731104650209921,
+    "y": 0.6837782340088555,
+    "w": 0.1206395366404317
+   },
+   {
+    "t": "HMV, the traditional home of music, virtually disappeared from Hong",
+    "h": 0.012320328712463358,
+    "x": 0.7311046465693366,
+    "y": 0.7618069814380561,
+    "w": 0.2543604741507912
+   },
+   {
+    "t": "With a nod to Hong Kong's famous homeless “bag lady'， we dramatized",
+    "h": 0.012320328712463358,
+    "x": 0.731104648329571,
+    "y": 0.6694045173720558,
+    "w": 0.26308140086992793
+   },
+   {
+    "t": "soon-to-be new home.",
+    "h": 0.01026694011688245,
+    "x": 0.7311046500849604,
+    "y": 0.6324435320042805,
+    "w": 0.08430232758906464
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly personifies the HMV dog, Nipper, as a homeless beggar to promote the store's return, creating an emotional connection."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "LOST & FOUND: BEGGAR",
+   "why_it_won": "Cleverly personifies the brand's mascot to create an engaging and memorable pre-opening campaign."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Cleverly personifies the brand's iconic dog as a homeless beggar, creating empathy and drawing attention to the new store opening."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Blends street art, social commentary, and brand revival with emotional resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "LOST & FOUND: BEGGAR",
+   "why_it_won": "Emotional personification of brand mascot drives public empathy and engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful personification of homeless dog as beggar, blending social issue with brand story."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun connecting music and eggs."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "LOST & FOUND: BEGGAR",
+   "why_it_won": "Highlights social issues with a creative approach."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about homelessness through creative storytelling."
+  }
+ }
+}

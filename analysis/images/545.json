@@ -1,0 +1,169 @@
+{
+ "id": "545",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "South China Morning Post ",
+ "title": "Factory",
+ "md5": "a89aa42877497cecd56bc8bff1c5ee34",
+ "px": 1557,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/091b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:27:03",
+ "A": {
+  "px_w": 1557,
+  "px_h": 1236,
+  "aspect": 1.26,
+  "white_share": 0.452,
+  "dark_share": 0.137,
+  "saturation": 0.202,
+  "edge_density": 0.265,
+  "text_area": 0.609,
+  "h_seams": 5,
+  "v_seams": 2,
+  "dominant": "#BDB2A3"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 169,
+  "ocr_zh": 0,
+  "ocr_latin": 162,
+  "zh_share": 0.0,
+  "headline_h": 0.5393,
+  "median_h": 0.0205,
+  "type_ratio": 26.33,
+  "text_coverage": 0.036,
+  "ocr_text": "OR IS THIS A HABIT PEOPLE ARE KICKING？ ESNOT NENA NI EWIL- LHDIN SIHL SI HO OR IS THIS WHAT'S SCREWING UP THE WEATHER？ IS THIS WHAT'S CAUSING OUR SKIES TO RAIN ACID？ South China Morning Post GET IT IN WRITING，",
+  "blocks": [
+   {
+    "t": "OR IS THIS WHAT'S SCREWING UP THE WEATHER？",
+    "h": 0.5393052953917074,
+    "x": 0.8968023065315921,
+    "y": 0.28519196464418284,
+    "w": 0.014534921646118137
+   },
+   {
+    "t": "OR IS THIS A HABIT PEOPLE ARE KICKING？",
+    "h": 0.46617914387200887,
+    "x": 0.03924416986259131,
+    "y": 0.31809873121103127,
+    "w": 0.015988404273986817
+   },
+   {
+    "t": "IS THIS WHAT'S CAUSING OUR SKIES TO RAIN ACID？",
+    "h": 0.022072537419777993,
+    "x": 0.2500000038312102,
+    "y": 0.18450881579511014,
+    "w": 0.44912789916992185
+   },
+   {
+    "t": "GET IT IN WRITING，",
+    "h": 0.018891687657430656,
+    "x": 0.8081395317914098,
+    "y": 0.04722921920254397,
+    "w": 0.1671511688232421
+   },
+   {
+    "t": "ESNOT NENA NI EWIL- LHDIN SIHL SI HO",
+    "h": 0.01836672657983429,
+    "x": 0.3023255777763306,
+    "y": 0.9030226700478274,
+    "w": 0.34738372802734374
+   },
+   {
+    "t": "South China Morning Post",
+    "h": 0.014784098272059398,
+    "x": 0.8299418612805007,
+    "y": 0.08942065498806706,
+    "w": 0.11627906799316401
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses multiple questions to highlight the need for reliable news, linking to the newspaper's tagline."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "GET IT IN WRITING.",
+   "why_it_won": "Cleverly uses an ambiguous illustration and questions to highlight the need for reliable news."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustration effectively conveys the environmental concern, and the text reinforces the newspaper's role in providing answers."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor linking pollution to acid rain with ironic text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "IS THIS WHAT'S CAUSING OUR SKIES TO RAIN ACID?",
+   "why_it_won": "Powerful visual metaphor links pollution to acid rain with ironic text framing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor linking pollution to acid rain with ironic text."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly highlights environmental issues through humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Is this what's causing our skies to rain acid?",
+   "why_it_won": "Clever use of irony to highlight environmental issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Commentary on environmental issues through humor."
+  }
+ }
+}

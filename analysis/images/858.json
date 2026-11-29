@@ -1,0 +1,211 @@
+{
+ "id": "858",
+ "year": 1998,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Saatchi & Saatchi China",
+ "advertiser": "Guang Dong Nowadays Co",
+ "title": "Robust Purified Water",
+ "md5": "504b7d992cf515c0fac943a7dfcd2ddb",
+ "px": 321,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/051.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:47:08",
+ "A": {
+  "px_w": 321,
+  "px_h": 2182,
+  "aspect": 0.147,
+  "white_share": 0.562,
+  "dark_share": 0.0,
+  "saturation": 0.1,
+  "edge_density": 0.052,
+  "text_area": 0.173,
+  "h_seams": 60,
+  "v_seams": 8,
+  "dominant": "#DAE4E8"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 227,
+  "ocr_zh": 213,
+  "ocr_latin": 2,
+  "zh_share": 0.991,
+  "headline_h": 0.015,
+  "median_h": 0.0088,
+  "type_ratio": 1.71,
+  "text_coverage": 0.088,
+  "ocr_text": "第一报石美相製砂位速養運杂质 第二成石美相型5立怎饼3分步 第三業石英和成妙过地铁機杂教 第五服石美材政約计传有机梅分顏 ★大屋石美中りっ地県深流演 果七菜有爽中包砂过款羅法和服 第八屋石英中發砂过總供博杂强 第九层石荟中監幼过建股体众费 第十一限石英坦煎砂过速蘇浮森步 第十二服石英摊型砂过造论迎我典 第二十层及浓罗商过建热劑 第二十二賀成、 第二士五旅反迎透續过选行1认筹案子 *二十六編特電計部食責干D.2uみ 好酒得要協过足足二十七展泳化 不含な所 乐百氏纯净水 真正纯净品版保证",
+  "blocks": [
+   {
+    "t": "果七菜有爽中包砂过款羅法和服",
+    "h": 0.015035837315070744,
+    "x": 0.18598763117287584,
+    "y": 0.7889937092623887,
+    "w": 0.5790051288486268
+   },
+   {
+    "t": "*二十六編特電計部食責干D.2uみ",
+    "h": 0.014749376190353436,
+    "x": 0.18627451906998446,
+    "y": 0.2950581395359726,
+    "w": 0.588235274605129
+   },
+   {
+    "t": "乐百氏纯净水",
+    "h": 0.011629239230064203,
+    "x": 0.15686274555282342,
+    "y": 0.05087076081997033,
+    "w": 0.6274509785338218
+   },
+   {
+    "t": "第二十层及浓罗商过建热劑",
+    "h": 0.011181192808911722,
+    "x": 0.19480275493575103,
+    "y": 0.45498986569571975,
+    "w": 0.5610061076857288
+   },
+   {
+    "t": "★大屋石美中りっ地県深流演",
+    "h": 0.010174418238736882,
+    "x": 0.19607843232291888,
+    "y": 0.8212209305172595,
+    "w": 0.5686274463345545
+   },
+   {
+    "t": "好酒得要協过足足二十七展泳化",
+    "h": 0.008902116612924726,
+    "x": 0.1568627455447915,
+    "y": 0.0726744185810797,
+    "w": 0.6274509785338218
+   },
+   {
+    "t": "第十二服石英摊型砂过造论迎我典",
+    "h": 0.008895455315832024,
+    "x": 0.19607843309054493,
+    "y": 0.6640696610030081,
+    "w": 0.5686274463345545
+   },
+   {
+    "t": "不含な所",
+    "h": 0.00883683625106746,
+    "x": 0.3627451000797205,
+    "y": 0.06540697673549556,
+    "w": 0.22549019096800993
+   },
+   {
+    "t": "真正纯净品版保证",
+    "h": 0.008798201077581003,
+    "x": 0.15686274925368077,
+    "y": 0.040697674395033134,
+    "w": 0.6372548926691091
+   },
+   {
+    "t": "第五服石美材政約计传有机梅分顏",
+    "h": 0.008795536733569587,
+    "x": 0.1862745143729222,
+    "y": 0.8487626029190163,
+    "w": 0.5784313604698418
+   },
+   {
+    "t": "第三業石英和成妙过地铁機杂教",
+    "h": 0.007421983260828657,
+    "x": 0.19607843319667187,
+    "y": 0.9010082493290965,
+    "w": 0.5686274463345545
+   },
+   {
+    "t": "第九层石荟中監幼过建股体众费",
+    "h": 0.00741798630774726,
+    "x": 0.1862745153533144,
+    "y": 0.7441860464925921,
+    "w": 0.5784313604698418
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clearly communicates the extensive purification process of the bottled water through a detailed, step-by-step visual list."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clearly communicates the product's purification process and purity through visual and textual elements."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad effectively communicates the product's purity through a detailed, step-by-step filtration process, building trust and credibility."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, structured purification process builds trust in purity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "乐百氏纯净水 真正纯净 品质保证",
+   "why_it_won": "Visualizes 27 purification steps with elegant minimalism and clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear, structured purification process builds trust in purity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of repetition to convey purity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Pure Water, Pure Quality",
+   "why_it_won": "Effective visual representation of product purity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

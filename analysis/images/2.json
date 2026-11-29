@@ -1,0 +1,126 @@
+{
+ "id": "2",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Best",
+ "agency": "The Ball Partnership",
+ "advertiser": "City Chain Co. Ltd.",
+ "title": "Winter Nostalgia",
+ "md5": "b43ef5d4ee4f4501c92b094c05599577",
+ "px": 1632,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/002a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:51:53",
+ "A": {
+  "px_w": 1632,
+  "px_h": 1278,
+  "aspect": 1.277,
+  "white_share": 0.184,
+  "dark_share": 0.213,
+  "saturation": 0.227,
+  "edge_density": 0.015,
+  "text_area": 0.044,
+  "h_seams": 28,
+  "v_seams": 37,
+  "dominant": "#81808A"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Striking composition with strong contrast and a sense of isolation, creating a powerful, evocative mood."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Evocative and stark imagery creates a sense of isolation and journey, drawing the viewer into the scene."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The stark contrast between the dark figure and trees against the snow creates a powerful, solitary mood."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist solitude evokes quiet strength in vastness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Stark solitude, vast negative space, and emotional weight through minimalism."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist winter solitude evokes quiet human resilience against vast nature."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating portrayal of solitude in nature."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Strong visual impact and emotional resonance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures solitude and vastness in a serene landscape."
+  }
+ }
+}

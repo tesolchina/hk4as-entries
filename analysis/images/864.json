@@ -1,0 +1,183 @@
+{
+ "id": "864",
+ "year": 1998,
+ "group": "Promo & Direct",
+ "medal": "Bronze",
+ "agency": "DMB&B",
+ "advertiser": "Orbis",
+ "title": "Scratch Away With Coin",
+ "md5": "e64179936d18ebddf8601dea0f303eb7",
+ "px": 1189,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/058.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:47:55",
+ "A": {
+  "px_w": 1189,
+  "px_h": 1749,
+  "aspect": 0.68,
+  "white_share": 0.141,
+  "dark_share": 0.216,
+  "saturation": 0.246,
+  "edge_density": 0.066,
+  "text_area": 0.22,
+  "h_seams": 8,
+  "v_seams": 3,
+  "dominant": "#8E837C"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 128,
+  "ocr_zh": 0,
+  "ocr_latin": 117,
+  "zh_share": 0.0,
+  "headline_h": 0.0155,
+  "median_h": 0.0139,
+  "type_ratio": 1.11,
+  "text_coverage": 0.016,
+  "ocr_text": "Scratch away with coin. Removing cataracts Is this easy. Now all we need is the money in your hand. ORBIS Fying Teaching Eye Hospital PLEASE CALL 1836 836.",
+  "blocks": [
+   {
+    "t": "Scratch away",
+    "h": 0.015481552600860704,
+    "x": 0.3948455637812717,
+    "y": 0.7466827659567312,
+    "w": 0.13980411080753102
+   },
+   {
+    "t": "with coin.",
+    "h": 0.015044543743133576,
+    "x": 0.4123193971772806,
+    "y": 0.7293963330401829,
+    "w": 0.10698513704187729
+   },
+   {
+    "t": "PLEASE CALL 1836 836.",
+    "h": 0.014288119316101078,
+    "x": 0.38229834961062265,
+    "y": 0.1785542143144605,
+    "w": 0.17775676951688874
+   },
+   {
+    "t": "Removing cataracts",
+    "h": 0.014041676044464158,
+    "x": 0.39718845875705316,
+    "y": 0.3014543816409191,
+    "w": 0.1500169641831342
+   },
+   {
+    "t": "Is this easy.",
+    "h": 0.013763149261474705,
+    "x": 0.4248849393757807,
+    "y": 0.2883998485078102,
+    "w": 0.09256306255564967
+   },
+   {
+    "t": "Now all we need",
+    "h": 0.013081395149231012,
+    "x": 0.40384615220324716,
+    "y": 0.26598837220354876,
+    "w": 0.13675213982077206
+   },
+   {
+    "t": "ORBIS Fying Teaching Eye Hospital",
+    "h": 0.012595865249633742,
+    "x": 0.3695179549010572,
+    "y": 0.19114324572312835,
+    "w": 0.20540006300982305
+   },
+   {
+    "t": "is the money in your hand.",
+    "h": 0.01163953495025638,
+    "x": 0.36752136511305344,
+    "y": 0.25436046521117794,
+    "w": 0.20512820973115808
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Interactive ad effectively demonstrates ease of cataract removal and urgency of donation, using a scratch-off element."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Scratch away with coin.",
+   "why_it_won": "Interactive and impactful, it effectively demonstrates the ease of cataract removal and the need for donations."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Interactive element and visual pun effectively communicate the ease of cataract removal and the need for donations."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Brilliant visual pun: scratch-off mimics cataract surgery, driving urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Scratch away with coin.",
+   "why_it_won": "Shocking visual pun exposes cataract surgery myth, drives urgent action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Scratch-off simulates cataract removal, urging donations with stark visual metaphor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative approach to raising awareness about cataract surgery."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Removing cataracts is this easy.",
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative approach to raising awareness about cataract surgery."
+  }
+ }
+}

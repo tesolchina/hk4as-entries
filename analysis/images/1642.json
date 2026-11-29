@@ -1,0 +1,126 @@
+{
+ "id": "1642",
+ "year": 2005,
+ "group": "Design & Craft",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Coca-Cola ",
+ "title": "Liquid Freedom",
+ "md5": "4ec08ccb1eba9ce34b74af05b950fce9",
+ "px": 1748,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/223.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:40:40",
+ "A": {
+  "px_w": 1748,
+  "px_h": 927,
+  "aspect": 1.886,
+  "white_share": 0.193,
+  "dark_share": 0.005,
+  "saturation": 0.233,
+  "edge_density": 0.059,
+  "text_area": 0.24,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#B2AD8E"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual metaphor of a basketball court turning into a pool to convey extreme thirst and refreshment."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Freedom From Thirst",
+   "why_it_won": "Visually striking transformation of a basketball court into a pool, effectively conveying refreshment."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses visual exaggeration to show the refreshing power of Sprite, creating a memorable and aspirational message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Transforms thirst into underwater freedom with cinematic visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Freedom From Thirst",
+   "why_it_won": "Visual metaphor transforms sweat into water, linking sport and refreshment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual pun: basketball court becomes ocean, Sprite = freedom from thirst."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of basketball imagery to convey thirst."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Freedom From Thirst",
+   "why_it_won": "Clever use of imagery to convey refreshing message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative depiction of thirst and refreshment."
+  }
+ }
+}

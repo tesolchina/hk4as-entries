@@ -1,0 +1,134 @@
+{
+ "id": "1097",
+ "year": 2001,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "ING Life ",
+ "title": "Button",
+ "md5": "7d00f5aa1ad2762185c7613876b2b960",
+ "px": 1636,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/009.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:09:30",
+ "A": {
+  "px_w": 1636,
+  "px_h": 956,
+  "aspect": 1.711,
+  "white_share": 0.539,
+  "dark_share": 0.0,
+  "saturation": 0.051,
+  "edge_density": 0.021,
+  "text_area": 0.069,
+  "h_seams": 13,
+  "v_seams": 28,
+  "dominant": "#C6C3C9"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 8,
+  "ocr_zh": 4,
+  "ocr_latin": 4,
+  "zh_share": 0.5,
+  "headline_h": 0.0404,
+  "median_h": 0.0327,
+  "type_ratio": 1.24,
+  "text_coverage": 0.006,
+  "ocr_text": "ING A 安杂人壽",
+  "blocks": [
+   {
+    "t": "ING A",
+    "h": 0.040424157495367985,
+    "x": 0.7978411706046159,
+    "y": 0.189915913786477,
+    "w": 0.09908747100830073
+   },
+   {
+    "t": "安杂人壽",
+    "h": 0.024999147408629074,
+    "x": 0.7994186033945231,
+    "y": 0.13681592073437665,
+    "w": 0.0988372116088867
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a slice of life, subtly implying the brand's relevance to everyday moments and financial security."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "The ad uses a slice-of-life approach to subtly convey a message of security and planning."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad effectively uses a documentary style to convey a sense of reliability and trust, aligning with the financial brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic human moments evoke quiet trust in brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic human moment, subtle brand integration, emotional resonance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the essence of urban solitude."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Connecting Generations in Hong Kong",
+   "why_it_won": "Captures the essence of urban life and relationships."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a moment of quiet reflection in a busy environment."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "1991",
+ "year": 2009,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "M&C Saatchi",
+ "advertiser": "Hong Kong Broadband Network",
+ "title": "Hongkong Broadband Internet Service Provider 18 districts - Southern District",
+ "md5": "6056299b6bd255139c6c07bcb6fc4ed0",
+ "px": 1416,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/068.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:01:18",
+ "A": {
+  "px_w": 1416,
+  "px_h": 1068,
+  "aspect": 1.326,
+  "white_share": 0.202,
+  "dark_share": 0.122,
+  "saturation": 0.268,
+  "edge_density": 0.02,
+  "text_area": 0.078,
+  "h_seams": 23,
+  "v_seams": 29,
+  "dominant": "#808369"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The panda mask creates an immediate, intriguing contrast with the human subject, drawing the viewer in."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The image is striking and memorable, with a clear focal point that draws the viewer's attention."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The panda mask creates a striking contrast with the human figure and the blurred background, drawing immediate attention."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Panda mask on child creates ironic, memorable visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Panda mask on child creates ironic commentary on identity and observation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Child in panda mask evokes innocence and cultural playfulness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Childhood Innocence Meets Urban Reality",
+   "why_it_won": "Unique perspective on identity and environment."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique perspective on identity and observation."
+  }
+ }
+}

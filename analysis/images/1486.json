@@ -1,0 +1,126 @@
+{
+ "id": "1486",
+ "year": 2004,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Guangzhou President Enterprises Corp.",
+ "title": "Ping Pong",
+ "md5": "b676b989af46554c71662af48a2b64a3",
+ "px": 1422,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/121.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:36:34",
+ "A": {
+  "px_w": 1422,
+  "px_h": 1883,
+  "aspect": 0.755,
+  "white_share": 0.145,
+  "dark_share": 0.319,
+  "saturation": 0.411,
+  "edge_density": 0.037,
+  "text_area": 0.12,
+  "h_seams": 13,
+  "v_seams": 3,
+  "dominant": "#6D534C"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image evokes a sense of nostalgia and playfulness, subtly promoting the product's benefits."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "体质好不得了!",
+   "why_it_won": "Subtle product integration within a realistic, evocative scene, implying health benefits."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image evokes a sense of nostalgia and playfulness, subtly connecting to the product's message of good health."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Concrete ping pong table in old alley implies durability and health."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "体质好不得了！",
+   "why_it_won": "Concrete ping pong table visually puns on product’s strength claim."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Concrete ping pong table in old alley, humor meets daily life."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of urban life in Hong Kong."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "A place to relax and unwind",
+   "why_it_won": "Captures the essence of local culture and tranquility."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of simplicity in urban life."
+  }
+ }
+}

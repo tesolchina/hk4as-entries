@@ -1,0 +1,134 @@
+{
+ "id": "1711",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Silver",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "Diageo Greater China Ltd",
+ "title": "Guinness Passport to Greatness",
+ "md5": "de25fad7125e83f774b749f00485195d",
+ "px": 561,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/424.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:51:46",
+ "A": {
+  "px_w": 561,
+  "px_h": 404,
+  "aspect": 1.389,
+  "white_share": 0.021,
+  "dark_share": 0.0,
+  "saturation": 0.127,
+  "edge_density": 0.044,
+  "text_area": 0.166,
+  "h_seams": 3,
+  "v_seams": 14,
+  "dominant": "#837B70"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 9,
+  "ocr_zh": 0,
+  "ocr_latin": 9,
+  "zh_share": 0.0,
+  "headline_h": 0.0223,
+  "median_h": 0.0223,
+  "type_ratio": 1.0,
+  "text_coverage": 0.002,
+  "ocr_text": "KHUINNESS",
+  "blocks": [
+   {
+    "t": "KHUINNESS",
+    "h": 0.02233422928386264,
+    "x": 0.21511627804030783,
+    "y": 0.8284722223966072,
+    "w": 0.07122093200683596
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Showcases a mobile app for Guinness, offering event info and social features, demonstrating innovative brand engagement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Demonstrates a practical, interactive mobile application for an event, showing its features and real-world use."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "It effectively showcases the mobile app's features and user interaction in a real-world context."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever phone interface mimics bar interactions, blending tech and pub culture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun: phone as bar menu, blending tech and pub culture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever phone interface mimics bar choices, blending tech and pub culture humorously."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Engaging interaction with the audience through mobile technology."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "Guinness Hong Kong Wins 2016",
+   "why_it_won": "Engaging interaction with the audience through questions."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of mobile technology in advertising."
+  }
+ }
+}

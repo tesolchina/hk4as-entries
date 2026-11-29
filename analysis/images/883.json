@@ -1,0 +1,190 @@
+{
+ "id": "883",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Lam Soon ",
+ "title": "Oh! Daddy",
+ "md5": "2fe9841099802608954d32e369d1433b",
+ "px": 1230,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/068.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:48:49",
+ "A": {
+  "px_w": 1230,
+  "px_h": 1740,
+  "aspect": 0.707,
+  "white_share": 0.457,
+  "dark_share": 0.21,
+  "saturation": 0.197,
+  "edge_density": 0.04,
+  "text_area": 0.141,
+  "h_seams": 16,
+  "v_seams": 4,
+  "dominant": "#9E9591"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 169,
+  "ocr_zh": 7,
+  "ocr_latin": 127,
+  "zh_share": 0.052,
+  "headline_h": 0.0265,
+  "median_h": 0.0161,
+  "type_ratio": 1.64,
+  "text_coverage": 0.04,
+  "ocr_text": "3. Daddy: son... Boy: Yes？ Daddy: Where's the suger? rice？ 5. Mom: It taste alright... 2. Boy: Daddy, mom's not well. 4. Daddy: Son, ask mom come out and have supper. “始終都係媽媽好” 6. Boy: Mom's always the best",
+  "blocks": [
+   {
+    "t": "“始終都係媽媽好”",
+    "h": 0.02650000000000008,
+    "x": 0.5913757694075283,
+    "y": 0.21499999967610228,
+    "w": 0.3121149907523536
+   },
+   {
+    "t": "4. Daddy: Son, ask mom come out and have",
+    "h": 0.021194860458374043,
+    "x": 0.5027897718692504,
+    "y": 0.37082258707588456,
+    "w": 0.40295440371673885
+   },
+   {
+    "t": "2. Boy: Daddy, mom's not well.",
+    "h": 0.01936134910583498,
+    "x": 0.5028908935038161,
+    "y": 0.7125441609950798,
+    "w": 0.2795971299836456
+   },
+   {
+    "t": "5. Mom: It taste alright...",
+    "h": 0.01650801467895502,
+    "x": 0.012117567599428558,
+    "y": 0.03592477430345209,
+    "w": 0.2180846779484729
+   },
+   {
+    "t": "Boy: Yes？",
+    "h": 0.016124538421630863,
+    "x": 0.034883530305482614,
+    "y": 0.35022261452885706,
+    "w": 0.09039721023581154
+   },
+   {
+    "t": "6. Boy: Mom's always the best",
+    "h": 0.016116279125213517,
+    "x": 0.5030800819402789,
+    "y": 0.03488372106623916,
+    "w": 0.277207392108491
+   },
+   {
+    "t": "Daddy: Where's the suger? rice？",
+    "h": 0.016023255825042826,
+    "x": 0.034907595882165084,
+    "y": 0.3269999998725195,
+    "w": 0.2977412762028156
+   },
+   {
+    "t": "3. Daddy: son...",
+    "h": 0.014534883499145446,
+    "x": 0.01437371697284157,
+    "y": 0.3750000001310798,
+    "w": 0.14579055332901455
+   },
+   {
+    "t": "supper.",
+    "h": 0.01320930242538454,
+    "x": 0.5215605737899444,
+    "y": 0.3502906977934591,
+    "w": 0.07597536143690053
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "This ad uses a relatable family scenario to highlight the product's role in making life easier, especially for mothers."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Mom's always the best.",
+   "why_it_won": "Effectively uses a relatable family scenario to connect with the audience emotionally."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "This ad uses a relatable family scenario to highlight the mother's importance, subtly linking it to the product as a comforting solution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional storytelling elevates everyday family moments into brand love."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "Mom's always the best.",
+   "why_it_won": "Emotional storytelling elevates product through family warmth and authenticity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional family moment highlights mom’s irreplaceable role."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures family dynamics with humor and warmth."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Mom's always the best.",
+   "why_it_won": "Captures family dynamics with warmth and humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a relatable family moment with humor."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "627",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Pearl & Dean ",
+ "title": "Weird, Big Ego, Fame",
+ "md5": "653ffdc67961b26a35db9b0034077705",
+ "px": 835,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/054.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:33:56",
+ "A": {
+  "px_w": 835,
+  "px_h": 1216,
+  "aspect": 0.687,
+  "white_share": 0.076,
+  "dark_share": 0.032,
+  "saturation": 0.578,
+  "edge_density": 0.051,
+  "text_area": 0.178,
+  "h_seams": 12,
+  "v_seams": 10,
+  "dominant": "#E7A75F"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun connecting a honeycomb head with bees to the idea of a busy, buzzing mind from subway ads."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "猜用貝登地鐵海報的必然後果。",
+   "why_it_won": "Clever visual pun combining bees and a honeycomb head to represent a busy mind, with a clear, warm aesthetic."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of bees forming a honeycomb on a head is clever and memorable, effectively conveying the message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bee-hive head visual pun critiques overused ads with wit"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "猜用貝登地鐵海報的必然後果",
+   "why_it_won": "Visual pun on bees/honeycomb head critiques ad overuse with wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merging bees, honeycomb, and human head for witty critique."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of ideas through visual metaphor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Bees in Your Head",
+   "why_it_won": "Clever use of metaphor to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of thought and nature."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "951",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Hong Kong Cancer Fund ",
+ "title": "Split Ends",
+ "md5": "d03154fc6e23038879b32e4dcb9434b6",
+ "px": 1012,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/008.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:05:15",
+ "A": {
+  "px_w": 1012,
+  "px_h": 1488,
+  "aspect": 0.68,
+  "white_share": 0.344,
+  "dark_share": 0.0,
+  "saturation": 0.063,
+  "edge_density": 0.032,
+  "text_area": 0.1,
+  "h_seams": 19,
+  "v_seams": 2,
+  "dominant": "#DCE6E0"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun using split ends to represent cervical cancer, creating an urgent and memorable message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "每年,有多少人死於頭髮開叉?",
+   "why_it_won": "Cleverly uses a common beauty concern to highlight a more serious health issue, creating a strong, urgent message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a visual pun of split ends to represent a serious health issue, creating a strong, memorable contrast that grabs attention."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Hair strands mimic cancer cells, shocking visual pun on ignorance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "每年,有多少人死於頭髮開叉?",
+   "why_it_won": "Visual pun shocks: split hair = cervical cancer. Urgent, ironic, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Uses hair split to symbolize deadly cervical cancer, shocking yet simple."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique visual representation of a serious issue."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "每年，有多少人死於頭髮問題？",
+   "why_it_won": "Unique visual representation of a serious issue."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Thought-provoking visual representation of mortality."
+  }
+ }
+}

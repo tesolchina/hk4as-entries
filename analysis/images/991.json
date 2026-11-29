@@ -1,0 +1,148 @@
+{
+ "id": "991",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Lowe & Partners/Live ",
+ "advertiser": "Izzue.com",
+ "title": "Worn Out",
+ "md5": "09e84ac6e8571657964bf6496cdc08b9",
+ "px": 1116,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/040.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:08:21",
+ "A": {
+  "px_w": 1116,
+  "px_h": 1532,
+  "aspect": 0.728,
+  "white_share": 0.215,
+  "dark_share": 0.109,
+  "saturation": 0.242,
+  "edge_density": 0.047,
+  "text_area": 0.136,
+  "h_seams": 6,
+  "v_seams": 0,
+  "dominant": "#939184"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 26,
+  "ocr_zh": 0,
+  "ocr_latin": 23,
+  "zh_share": 0.0,
+  "headline_h": 0.0335,
+  "median_h": 0.0314,
+  "type_ratio": 1.07,
+  "text_coverage": 0.015,
+  "ocr_text": "Jeanskzue Shirt'zzue enzzp01",
+  "blocks": [
+   {
+    "t": "Shirt'zzue",
+    "h": 0.03351798629760738,
+    "x": 0.8160213727768569,
+    "y": 0.5216992358295742,
+    "w": 0.14067559713845723
+   },
+   {
+    "t": "Jeanskzue",
+    "h": 0.03138582992553696,
+    "x": 0.2997893516767776,
+    "y": 0.5207097314250162,
+    "w": 0.1633265987857358
+   },
+   {
+    "t": "enzzp01",
+    "h": 0.029069789886474573,
+    "x": 0.7724550878436046,
+    "y": 0.018895337650353228,
+    "w": 0.16766467461219192
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns for clothing items, using unexpected objects to represent them. Engaging and memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual puns for clothing items, using everyday objects to represent them."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The images are visually interesting and the wordplay is clever, creating a memorable and engaging advertisement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Industrial visuals cleverly mimic clothing shapes with ironic text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual puns turn pipes and rust into fashion, cleverly branding decay as style."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns turn pipes, stains, and cranes into clothing."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of everyday objects to represent clothing."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Fashion that speaks volumes",
+   "why_it_won": "Clever use of imagery to convey clothing themes."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of everyday objects to convey a message."
+  }
+ }
+}

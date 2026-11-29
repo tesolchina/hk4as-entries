@@ -1,0 +1,211 @@
+{
+ "id": "3089",
+ "year": 2011,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "Intel",
+ "title": "The Escape",
+ "md5": "7cdf5ee600d37734fb73e5137faeb26e",
+ "px": 2828,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2011/D-36-0497_2__Intel%2072dpi.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:13:29",
+ "A": {
+  "px_w": 2828,
+  "px_h": 2000,
+  "aspect": 1.414,
+  "white_share": 0.037,
+  "dark_share": 0.615,
+  "saturation": 0.79,
+  "edge_density": 0.141,
+  "text_area": 0.464,
+  "h_seams": 2,
+  "v_seams": 5,
+  "dominant": "#213B4F"
+ },
+ "B": {
+  "ocr_blocks": 52,
+  "ocr_chars": 1757,
+  "ocr_zh": 1,
+  "ocr_latin": 1672,
+  "zh_share": 0.001,
+  "headline_h": 0.0942,
+  "median_h": 0.0145,
+  "type_ratio": 6.49,
+  "text_coverage": 0.181,
+  "ocr_text": "THEESCAPE Escape to a World of New Visual Possibilities LHEBRIEE To build awareness of Intel's Znd Generation Core family of processors. This new processor doesn't just feature superior performance, but it's also the first CPU to feature a new set of powerful built-in graphics features. Our task was to get a non-technical audience -who take computer processors for granted - excited about the new Core, and to educate them about the new technology benefits it offers. THE IDEA We wanted our audience to experience how the new Core processor could completely transform your everyday computing experience. But how can you experience the new Core when you don't have one？ To explain the benefits of the new Core, we took something else they take for granted - YouTube - and we transformed it. We took what was a passive watching experience and turned it into an immersive, fully interactive adventure. The Escape's many interaction points Saw the viewer become the hero as he or she used the product attributes of the Core to evade two ruthless pursuers. Along the way, plavers picked computerised locks, fought enemies, piloted a combat drone, drafted Facebook friends into battle, and watched specia",
+  "blocks": [
+   {
+    "t": "THEESCAPE",
+    "h": 0.09415367889404302,
+    "x": 0.0519454806358054,
+    "y": 0.8178874681046058,
+    "w": 0.34230652287117663
+   },
+   {
+    "t": "（intel）",
+    "h": 0.028999999999999915,
+    "x": 0.9113372092375078,
+    "y": 0.931999999823439,
+    "w": 0.0625
+   },
+   {
+    "t": "EXPERIENCE THE ESCAPE AT: www.youtube.com/inteltheescape",
+    "h": 0.027002302169799708,
+    "x": 0.44034614623614227,
+    "y": 0.09090241631730833,
+    "w": 0.4637971740463667
+   },
+   {
+    "t": "Escape to a World of New Visual Possibilities",
+    "h": 0.02464168357849128,
+    "x": 0.05959302819431878,
+    "y": 0.7885000003762719,
+    "w": 0.32848836205467646
+   },
+   {
+    "t": "0240",
+    "h": 0.020579054832458477,
+    "x": 0.7514534882648889,
+    "y": 0.2854209449380235,
+    "w": 0.03779069773715826
+   },
+   {
+    "t": "content on their mobile phones. This wasn't about watching a YouTube",
+    "h": 0.01874947738647459,
+    "x": 0.062460465854481936,
+    "y": 0.3039352810450423,
+    "w": 0.3111322125080114
+   },
+   {
+    "t": "THEESCAPE",
+    "h": 0.018698152542114266,
+    "x": 0.5087209310596139,
+    "y": 0.8193018477102633,
+    "w": 0.0668604633595683
+   },
+   {
+    "t": "THERESULTS",
+    "h": 0.018622177124023365,
+    "x": 0.06104651180619124,
+    "y": 0.1683778230525832,
+    "w": 0.1351744181027338
+   },
+   {
+    "t": "THE IDEA",
+    "h": 0.018535934448242197,
+    "x": 0.061046512309299965,
+    "y": 0.5790000002246821,
+    "w": 0.09302325430820146
+   },
+   {
+    "t": "accelerometer and touchscreen capabilities of the iOs, players could tap，",
+    "h": 0.01844175148010252,
+    "x": 0.06246592883039717,
+    "y": 0.22993131045765813,
+    "w": 0.31839530977197883
+   },
+   {
+    "t": "We took what was a passive watching experience and turned it into an",
+    "h": 0.018113100051879938,
+    "x": 0.0639047695184518,
+    "y": 0.43195724611804165,
+    "w": 0.3082244096078832
+   },
+   {
+    "t": "shake, and swipe their way to a successful escape.",
+    "h": 0.01799680042266838,
+    "x": 0.06243473325393033,
+    "y": 0.2101878022189897,
+    "w": 0.22397368564632691
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Transformed passive YouTube viewing into an interactive adventure, showcasing Intel's new processor capabilities effectively."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE ESCAPE Escape to a World of New Visual Possibilities",
+   "why_it_won": "Successfully transformed a passive platform into an interactive experience, exceeding engagement targets and showcasing new technology."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "It effectively transformed a passive viewing experience into an interactive adventure, engaging users and exceeding campaign targets."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Turned passive video into immersive interactive experience"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE ESCAPE",
+   "why_it_won": "Turned passive viewing into interactive heroism via tech, boosting engagement massively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Turned passive YouTube into immersive interactive game for processor awareness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative engagement through interactive storytelling."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Escape to a World of New Visual Possibilities",
+   "why_it_won": "Innovative approach to engaging the audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative approach to showcasing technology through interactive experience."
+  }
+ }
+}

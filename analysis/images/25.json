@@ -1,0 +1,141 @@
+{
+ "id": "25",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Red Light",
+ "md5": "de295b86d51ec18c67fb28919a767b07",
+ "px": 1077,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/022a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:52:27",
+ "A": {
+  "px_w": 1077,
+  "px_h": 1598,
+  "aspect": 0.674,
+  "white_share": 0.194,
+  "dark_share": 0.465,
+  "saturation": 0.236,
+  "edge_density": 0.058,
+  "text_area": 0.239,
+  "h_seams": 0,
+  "v_seams": 3,
+  "dominant": "#645558"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 21,
+  "ocr_zh": 21,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0287,
+  "median_h": 0.0267,
+  "type_ratio": 1.07,
+  "text_coverage": 0.026,
+  "ocr_text": "閃一閃令你遲到又誤點 米搭地下鐵路話咁快就到",
+  "blocks": [
+   {
+    "t": "米搭地下鐵路話咁快就到",
+    "h": 0.028670417785644497,
+    "x": 0.4761095507808423,
+    "y": 0.03460925651200619,
+    "w": 0.4400137157044
+   },
+   {
+    "t": "閃一閃令你遲到又誤點",
+    "h": 0.02470930290222173,
+    "x": 0.21120690647073326,
+    "y": 0.6453488370754153,
+    "w": 0.5280172195208179
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses an exaggerated visual of red traffic lights to highlight the frustration of delays, promoting subway travel."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "閃一閃令你遲到又誤點",
+   "why_it_won": "Visually striking, effectively conveys the frustration of traffic lights and the solution."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "repeat",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The repeated red traffic lights effectively convey the frustration of delays, making the subway alternative appealing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun on traffic lights urges subway use with witty irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "閃一閃令你遲到又誤點",
+   "why_it_won": "Overwhelming red lights visually scream urgency, forcing transit choice."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Red lights flash, mocking delays; subway promise cuts irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of traffic lights to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "閃一閃令你遲到又錯點",
+   "why_it_won": "Clever use of traffic signals to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of traffic lights to convey a message."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "1132",
+ "year": 2001,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Ikea ",
+ "title": "Moving Fast",
+ "md5": "eef571ea5dc8e5ad53d83b9c2efafa46",
+ "px": 1029,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/053.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:11:37",
+ "A": {
+  "px_w": 1029,
+  "px_h": 1177,
+  "aspect": 0.874,
+  "white_share": 0.755,
+  "dark_share": 0.0,
+  "saturation": 0.079,
+  "edge_density": 0.027,
+  "text_area": 0.071,
+  "h_seams": 24,
+  "v_seams": 13,
+  "dominant": "#EADFDA"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 19,
+  "ocr_zh": 4,
+  "ocr_latin": 15,
+  "zh_share": 0.211,
+  "headline_h": 0.0857,
+  "median_h": 0.0247,
+  "type_ratio": 3.47,
+  "text_coverage": 0.041,
+  "ocr_text": "ANNOALSALE NOW ON 五家保俬",
+  "blocks": [
+   {
+    "t": "ANNOALSALE",
+    "h": 0.0856735877990723,
+    "x": 0.5373590197271575,
+    "y": 0.14603925494216696,
+    "w": 0.4302863638242813
+   },
+   {
+    "t": "NOW ON",
+    "h": 0.024720930099487393,
+    "x": 0.7026578071321464,
+    "y": 0.11627906955179601,
+    "w": 0.09966777391237314
+   },
+   {
+    "t": "五家保俬",
+    "h": 0.014200945854186964,
+    "x": 0.7091914243756784,
+    "y": 0.054672782899629735,
+    "w": 0.08327828064663179
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses Bruce Lee's iconic pose to suggest the ease and speed of IKEA's annual sale."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "ANNUAL SALE",
+   "why_it_won": "Cleverly uses a cultural icon to humorously convey the idea of a sale, creating an immediate and memorable impact."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a dynamic, exaggerated pose reminiscent of martial arts to convey the excitement and speed of an annual sale."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun merges athlete with furniture, boosting sale appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "ANNUAL SALE NOW ON",
+   "why_it_won": "Visual pun merges human motion with furniture, making assembly fun and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun merges human motion with furniture function."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote a sale."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "ANNUAL SALE NOW ON",
+   "why_it_won": "Creative use of humor to promote sale."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor to promote a sale."
+  }
+ }
+}

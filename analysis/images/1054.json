@@ -1,0 +1,211 @@
+{
+ "id": "1054",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Swire Properties ",
+ "title": "Home",
+ "md5": "aef7adc9ce42bffd40f35bac8a53f061",
+ "px": 914,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/077.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:02:10",
+ "A": {
+  "px_w": 914,
+  "px_h": 1595,
+  "aspect": 0.573,
+  "white_share": 0.471,
+  "dark_share": 0.092,
+  "saturation": 0.121,
+  "edge_density": 0.067,
+  "text_area": 0.247,
+  "h_seams": 16,
+  "v_seams": 2,
+  "dominant": "#B0ABA8"
+ },
+ "B": {
+  "ocr_blocks": 21,
+  "ocr_chars": 204,
+  "ocr_zh": 38,
+  "ocr_latin": 133,
+  "zh_share": 0.222,
+  "headline_h": 0.0182,
+  "median_h": 0.0153,
+  "type_ratio": 1.19,
+  "text_coverage": 0.052,
+  "ocr_text": "nome com Deautycom 鹿頭 com 1｜ beauty.com 21 home.com 鹿頭.com 9腐指B0 襪com makes nermove com 39唔搭 8.com 4セ.com 襪.com 不如去街咯.com cate com good-ft.com 5 good-fit.com 6|cafe.com VO：出咁多 dot com，想引你睇啫， 咪諗錯隔離，Cityplaza 其買未 上市住。 SUPER:Cityplaza.未上市住",
+  "blocks": [
+   {
+    "t": "不如去街咯.com",
+    "h": 0.018197115898132332,
+    "x": 0.5629578357929477,
+    "y": 0.4033447312828228,
+    "w": 0.1811645534442149
+   },
+   {
+    "t": "鹿頭.com",
+    "h": 0.01719687747955334,
+    "x": 0.56318521317178,
+    "y": 0.7435817943485796,
+    "w": 0.10713211112829613
+   },
+   {
+    "t": "4セ.com",
+    "h": 0.016346162796020525,
+    "x": 0.5202351848300063,
+    "y": 0.4474955232886241,
+    "w": 0.12450424913336466
+   },
+   {
+    "t": "咪諗錯隔離，Cityplaza 其買未",
+    "h": 0.01619767427444463,
+    "x": 0.6192893392997161,
+    "y": 0.08700000002832775,
+    "w": 0.3375634531284085
+   },
+   {
+    "t": "襪.com",
+    "h": 0.016163362503051837,
+    "x": 0.5608630255041398,
+    "y": 0.42578459791720646,
+    "w": 0.08385770441557938
+   },
+   {
+    "t": "5 good-fit.com",
+    "h": 0.016139534473419204,
+    "x": 0.0482233483034065,
+    "y": 0.12936046525563938,
+    "w": 0.17766497813386237
+   },
+   {
+    "t": "SUPER:Cityplaza.未上市住",
+    "h": 0.016093022823333802,
+    "x": 0.5609137052018169,
+    "y": 0.0435000003173901,
+    "w": 0.3350253812513635
+   },
+   {
+    "t": "1｜ beauty.com",
+    "h": 0.016083684921264663,
+    "x": 0.05029626118899931,
+    "y": 0.7651321806908975,
+    "w": 0.17085921202654614
+   },
+   {
+    "t": "9腐指B0",
+    "h": 0.015999999999999903,
+    "x": 0.28934010388463677,
+    "y": 0.5624999998449991,
+    "w": 0.09137055428656399
+   },
+   {
+    "t": "Deautycom",
+    "h": 0.015828601837158174,
+    "x": 0.3448180411883938,
+    "y": 0.9069582347405061,
+    "w": 0.13505012285855011
+   },
+   {
+    "t": "上市住。",
+    "h": 0.015339161872863771,
+    "x": 0.6216473991317695,
+    "y": 0.06645832606863955,
+    "w": 0.0968067242420988
+   },
+   {
+    "t": "21 home.com",
+    "h": 0.01532792758941659,
+    "x": 0.5225791342130717,
+    "y": 0.7661088693217334,
+    "w": 0.16033942204287333
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses visual puns and literal interpretations of dot-com names to create engaging, memorable ads."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Cityplaza. 未上市住",
+   "why_it_won": "Cleverly uses visual puns with domain names to promote a physical shopping mall."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image of a coffee cup directly illustrates the 'cafe.com' text, creating a clear and simple association."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever domain puns with visual wit across lifestyle themes."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual puns on domain names with ironic text-image contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay and visual puns across ads create memorable brand identity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to convey brand messages."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Fashion Meets Functionality",
+   "why_it_won": "Creative visual storytelling with strong brand alignment."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of various themes."
+  }
+ }
+}

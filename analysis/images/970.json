@@ -1,0 +1,176 @@
+{
+ "id": "970",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Bodykey Fitness Centre ",
+ "title": "Ginger",
+ "md5": "bedd2fd986f0823daae50bef4ea21b2e",
+ "px": 1056,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/021.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:06:36",
+ "A": {
+  "px_w": 1056,
+  "px_h": 1460,
+  "aspect": 0.723,
+  "white_share": 0.079,
+  "dark_share": 0.297,
+  "saturation": 0.505,
+  "edge_density": 0.041,
+  "text_area": 0.097,
+  "h_seams": 20,
+  "v_seams": 6,
+  "dominant": "#614336"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 40,
+  "ocr_zh": 9,
+  "ocr_latin": 23,
+  "zh_share": 0.281,
+  "headline_h": 0.0233,
+  "median_h": 0.0192,
+  "type_ratio": 1.21,
+  "text_coverage": 0.012,
+  "ocr_text": "JCBBA 亞州男子 1526271 大！ 為大业載 PONSORED BY FEINESS U",
+  "blocks": [
+   {
+    "t": "大！",
+    "h": 0.023255813598632713,
+    "x": 0.022088353433678147,
+    "y": 0.441860465409986,
+    "w": 0.05823293134549511
+   },
+   {
+    "t": "1526271",
+    "h": 0.02147974109649653,
+    "x": 0.021931068781278488,
+    "y": 0.638969432272176,
+    "w": 0.13686075382048
+   },
+   {
+    "t": "亞州男子",
+    "h": 0.020593023300170876,
+    "x": 0.022088357388573773,
+    "y": 0.7889999999699674,
+    "w": 0.12048192109969312
+   },
+   {
+    "t": "JCBBA",
+    "h": 0.019162967681884746,
+    "x": 0.026060007544692218,
+    "y": 0.8748661906027854,
+    "w": 0.1085225549806038
+   },
+   {
+    "t": "為大业載",
+    "h": 0.018338171005249038,
+    "x": 0.02195595870580494,
+    "y": 0.3832727749877801,
+    "w": 0.1107065562225806
+   },
+   {
+    "t": "PONSORED BY",
+    "h": 0.010174418449401812,
+    "x": 0.7730923681628779,
+    "y": 0.06250000020480495,
+    "w": 0.10040160795135289
+   },
+   {
+    "t": "FEINESS U",
+    "h": 0.007500000000000062,
+    "x": 0.8795180720888381,
+    "y": 0.030500000060873833,
+    "w": 0.054216867660585755
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses ginger root to represent a flexing bicep, creating a memorable visual pun for a bodybuilding competition."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "亞洲男子健美錦標賽",
+   "why_it_won": "Clever visual pun using ginger to represent strength and local pride for a bodybuilding event."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of ginger as a bicep is clever and memorable, effectively linking the product to strength and health for a fitness event."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Ginger root shaped as muscular arm, clever visual pun for fitness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Ginger root shaped as bicep—clever visual pun for fitness event."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Ginger root shaped as muscular arm, clever visual pun for bodybuilding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of imagery to convey strength and health."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Ginger Strength Competition",
+   "why_it_won": "Clever use of visual pun to convey strength."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of food to convey strength."
+  }
+ }
+}

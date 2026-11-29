@@ -1,0 +1,211 @@
+{
+ "id": "1416",
+ "year": 2003,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "PCCW",
+ "title": "Now Broadband TV",
+ "md5": "d109580fe9fc5247c23bc5eb96e9503d",
+ "px": 1614,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/086.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:30:22",
+ "A": {
+  "px_w": 1614,
+  "px_h": 2406,
+  "aspect": 0.671,
+  "white_share": 0.14,
+  "dark_share": 0.127,
+  "saturation": 0.286,
+  "edge_density": 0.052,
+  "text_area": 0.186,
+  "h_seams": 24,
+  "v_seams": 0,
+  "dominant": "#88948F"
+ },
+ "B": {
+  "ocr_blocks": 17,
+  "ocr_chars": 141,
+  "ocr_zh": 49,
+  "ocr_latin": 76,
+  "zh_share": 0.392,
+  "headline_h": 0.0518,
+  "median_h": 0.0118,
+  "type_ratio": 4.38,
+  "text_coverage": 0.081,
+  "ocr_text": "看來平平無奇？ 按此便有新發現 看來平平無奇？ 按此便有新發现 CELL Ched. 11010 12000X DHA sond GTOGAGTATCEA TGTOTGCTAETT AOGTETTOCOCE CTCAGACGTAFT TECGAACGCATC 這便算世外桃源？ 按此看更達 只欠一桿⋯ 按此完成這洞吧！",
+  "blocks": [
+   {
+    "t": "看來平平無奇？",
+    "h": 0.05175087755160446,
+    "x": 0.12322354414081346,
+    "y": 0.8818280498472563,
+    "w": 0.3228169834746747
+   },
+   {
+    "t": "看來平平無奇？",
+    "h": 0.05100094548682821,
+    "x": 0.5018986552600933,
+    "y": 0.6983367367779797,
+    "w": 0.32304251858736055
+   },
+   {
+    "t": "這便算世外桃源？",
+    "h": 0.04827709626081278,
+    "x": 0.5755107426147859,
+    "y": 0.28836145204065966,
+    "w": 0.3641300319591271
+   },
+   {
+    "t": "只欠一桿⋯",
+    "h": 0.031559585038563265,
+    "x": 0.3720710721327974,
+    "y": 0.09327350005425417,
+    "w": 0.2514329269768432
+   },
+   {
+    "t": "按此完成這洞吧！",
+    "h": 0.02180232510206015,
+    "x": 0.38528138375568305,
+    "y": 0.0697674421199529,
+    "w": 0.214285716986863
+   },
+   {
+    "t": "按此便有新發現",
+    "h": 0.020463617662539235,
+    "x": 0.17316017599613884,
+    "y": 0.8677325584279052,
+    "w": 0.19913419324078377
+   },
+   {
+    "t": "按此便有新發现",
+    "h": 0.01889534821038641,
+    "x": 0.5670995710430651,
+    "y": 0.6860465119525656,
+    "w": 0.19047618237274433
+   },
+   {
+    "t": "按此看更達",
+    "h": 0.018895348210386298,
+    "x": 0.6688311699507385,
+    "y": 0.27470930265473903,
+    "w": 0.13852813607254888
+   },
+   {
+    "t": "12000X",
+    "h": 0.011827263154293832,
+    "x": 0.7575757565466863,
+    "y": 0.5099750623472369,
+    "w": 0.06277056461225505
+   },
+   {
+    "t": "CELL Ched.",
+    "h": 0.011535642945756597,
+    "x": 0.7314392597884181,
+    "y": 0.5501914808773543,
+    "w": 0.08906953190043654
+   },
+   {
+    "t": "DHA sond",
+    "h": 0.010390689941812137,
+    "x": 0.7272727295624962,
+    "y": 0.46508728175568204,
+    "w": 0.09090908575235246
+   },
+   {
+    "t": "AOGTETTOCOCE",
+    "h": 0.00888403990024944,
+    "x": 0.7164502167103296,
+    "y": 0.43750000018422597,
+    "w": 0.1082251074884314
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses interactive elements to reveal hidden details, engaging the viewer with a sense of discovery."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "看來平平無奇?",
+   "why_it_won": "Cleverly uses interactive elements to suggest deeper meaning and discovery, engaging the viewer with a playful tone."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses interactive elements to reveal hidden details, creating engagement and curiosity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns turn mundane scenes into discoveries."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "看來平平無奇？按此便有新發現",
+   "why_it_won": "Visual puns transform mundane scenes into wonder, inviting discovery with elegant irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns invite curiosity and deeper exploration."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative holiday campaign showcasing teamwork and humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "看來平平無奇？",
+   "why_it_won": "Clever use of visuals to convey unexpected messages."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual elements to convey messages."
+  }
+ }
+}

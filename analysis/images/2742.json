@@ -1,0 +1,211 @@
+{
+ "id": "2742",
+ "year": 2012,
+ "group": "Digital / Social / Interactive",
+ "medal": "Bronze",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "Four Directions ",
+ "title": "QR Cookies",
+ "md5": "cb4361876a002212180845147c0fd7db",
+ "px": 839,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/2742.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:16:18",
+ "A": {
+  "px_w": 839,
+  "px_h": 1673,
+  "aspect": 0.501,
+  "white_share": 0.496,
+  "dark_share": 0.016,
+  "saturation": 0.063,
+  "edge_density": 0.101,
+  "text_area": 0.297,
+  "h_seams": 38,
+  "v_seams": 5,
+  "dominant": "#ABACAC"
+ },
+ "B": {
+  "ocr_blocks": 50,
+  "ocr_chars": 2059,
+  "ocr_zh": 4,
+  "ocr_latin": 1972,
+  "zh_share": 0.002,
+  "headline_h": 0.022,
+  "median_h": 0.0076,
+  "type_ratio": 2.9,
+  "text_coverage": 0.144,
+  "ocr_text": "EAT WHAT YOU READ Four Directions QR COOKIES Challenge Electronic bookstore \"Four Directions\"is an environmentally friendly business that saves paper and printing every time they sellan e- book. So, naturally, the bookstore was looking for ways to advertise ofline that wouldntbe harmful to the environment. Idea Although QR codes direct mobile devices to digital content, they are typically printed on physical materials, which if over-produced. can add up to harm to the environment So, rather than using printed flyers to distribute a QR code, we invented an entirely new, bio- degradable, easily consumable, environmentally friendly advertising medium -QR cookies. We placed an enticing QR code ona delicious cookie using Sugar Sheets edible decorating paper We served the cookies with cofee orders at popular cafes.Consumers could scan the QR code on their cookie to download a free trial e-book. Now you can eat what you read-on a media thatleaves no harm behind. Results With a budget of only HKD40.000, we distributed over 8,000 QR cookies within one week. Visits to the bookstore's site increased by 45%， leading to a 12% increase in sales. Mostimportantly. we strengthened the brand's image",
+  "blocks": [
+   {
+    "t": "EAT WHAT YOU READ",
+    "h": 0.02200000000000002,
+    "x": 0.4695652188364129,
+    "y": 0.9665000001405374,
+    "w": 0.43768115624220305
+   },
+   {
+    "t": "EAT WHAT YOU READ",
+    "h": 0.01889534950256344,
+    "x": 0.5130434787791847,
+    "y": 0.2863372089770876,
+    "w": 0.3768115928786957
+   },
+   {
+    "t": "QR COOKIES",
+    "h": 0.01753488349914556,
+    "x": 0.5797101482729852,
+    "y": 0.24700000011596668,
+    "w": 0.2434782534540294
+   },
+   {
+    "t": "QR COOKIES",
+    "h": 0.016220930576324455,
+    "x": 0.6289855107559489,
+    "y": 0.929999999559234,
+    "w": 0.2521739053631019
+   },
+   {
+    "t": "Presentation Board",
+    "h": 0.010657610893249458,
+    "x": 0.06927048803738323,
+    "y": 0.3223046229689376,
+    "w": 0.159999717971284
+   },
+   {
+    "t": "45%， leading to a 12% increase in sales. Mostimportantly. we strengthened the brand's image as an environmentally friendly",
+    "h": 0.010500000000000065,
+    "x": 0.06956521906207098,
+    "y": 0.7294999997729069,
+    "w": 0.8057970972118264
+   },
+   {
+    "t": "四方創意",
+    "h": 0.010418793678283689,
+    "x": 0.6695218334577567,
+    "y": 0.22807548689749846,
+    "w": 0.11313024585594433
+   },
+   {
+    "t": "-OR cookies We placed an enticing QR code on a delicious cookic using Sugar Shoets cdible decorading Papor.",
+    "h": 0.010209866523742672,
+    "x": 0.23761028898758826,
+    "y": 0.16125706803095008,
+    "w": 0.51028515478808
+   },
+   {
+    "t": "busincss that Sives papcr",
+    "h": 0.009634980201721155,
+    "x": 0.10105367321630372,
+    "y": 0.16167286008247117,
+    "w": 0.11384663229692958
+   },
+   {
+    "t": "Case Video",
+    "h": 0.009070047378539892,
+    "x": 0.06950097155700266,
+    "y": 0.697499860049146,
+    "w": 0.09288211449415623
+   },
+   {
+    "t": "Electronic bookstore \"Four Directions\"is an environmentally friendly business that saves paper and printing every time they sellan e-",
+    "h": 0.009000000000000008,
+    "x": 0.06956522015402926,
+    "y": 0.8735000000458869,
+    "w": 0.8579710086662612
+   },
+   {
+    "t": "Although QR codes direct mobile devices to digital content, they are typically printed on physical materials, which if over-produced.",
+    "h": 0.009000000000000008,
+    "x": 0.06956521989428098,
+    "y": 0.8225000002232935,
+    "w": 0.8410136209514565
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative, eco-friendly advertising boosted sales and brand image effectively with a small budget."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "EAT WHAT YOU READ QR COOKIES",
+   "why_it_won": "Innovative, eco-friendly advertising medium that effectively drove engagement and sales for an e-bookstore."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative, eco-friendly advertising that boosted sales and brand image by turning QR codes into edible cookies."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Eco-friendly QR cookies merge tech, taste, and sustainability cleverly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "EAT WHAT YOU READ",
+   "why_it_won": "Tangible eco-innovation: edible QR cookies merge digital and physical sustainably."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Eco-friendly QR cookies merge tech and treat, driving sales sustainably."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of edible QR codes to promote eco-friendly reading."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "EAT WHAT YOU READ",
+   "why_it_won": "Innovative use of cookies to promote eco-friendly reading."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Innovative use of cookies to promote eco-friendly reading."
+  }
+ }
+}

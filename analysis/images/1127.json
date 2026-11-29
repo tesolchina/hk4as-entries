@@ -1,0 +1,176 @@
+{
+ "id": "1127",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Hong Kong Advertisers Association ",
+ "title": "Judges (Knife)",
+ "md5": "a963a5ab7434b7bab9b299bb9da47d1b",
+ "px": 815,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/043.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:11:07",
+ "A": {
+  "px_w": 815,
+  "px_h": 1258,
+  "aspect": 0.648,
+  "white_share": 0.672,
+  "dark_share": 0.001,
+  "saturation": 0.028,
+  "edge_density": 0.023,
+  "text_area": 0.105,
+  "h_seams": 48,
+  "v_seams": 29,
+  "dominant": "#E9E6EB"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 89,
+  "ocr_zh": 8,
+  "ocr_latin": 81,
+  "zh_share": 0.09,
+  "headline_h": 0.0364,
+  "median_h": 0.0164,
+  "type_ratio": 2.22,
+  "text_coverage": 0.02,
+  "ocr_text": "Clicnts Judges Jonight youll find us more mercifuL IFKAA The Hong Kong Advertisers Association 養滩演经客戸当會",
+  "blocks": [
+   {
+    "t": "IFKAA",
+    "h": 0.03640274810791011,
+    "x": 0.6230152382868603,
+    "y": 0.07689223488275687,
+    "w": 0.10157453277964656
+   },
+   {
+    "t": "Jonight youll find us more mercifuL",
+    "h": 0.022400566101074215,
+    "x": 0.09386085714339286,
+    "y": 0.08510617251343366,
+    "w": 0.38632661324960216
+   },
+   {
+    "t": "Judges",
+    "h": 0.019023256301879843,
+    "x": 0.44843049405722357,
+    "y": 0.3444767439883363,
+    "w": 0.10089685887466238
+   },
+   {
+    "t": "Clicnts",
+    "h": 0.016395719528198294,
+    "x": 0.4500779213255088,
+    "y": 0.6978854980582658,
+    "w": 0.09092124891869818
+   },
+   {
+    "t": "Advertisers Association",
+    "h": 0.010499999999999954,
+    "x": 0.7309417017998514,
+    "y": 0.09000000003142783,
+    "w": 0.16816143930694205
+   },
+   {
+    "t": "The Hong Kong",
+    "h": 0.0102093019485473,
+    "x": 0.7331838601887808,
+    "y": 0.10029069792161693,
+    "w": 0.1076233122083875
+   },
+   {
+    "t": "養滩演经客戸当會",
+    "h": 0.010174418449401812,
+    "x": 0.7331838594976158,
+    "y": 0.07994186071231457,
+    "w": 0.11659192450252587
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual metaphor for the differing expectations of clients versus judges in advertising awards."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Tonight you'll find us more merciful",
+   "why_it_won": "Clever visual metaphor using knives to represent the different levels of scrutiny from clients versus judges."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun comparing client demands to judges' scrutiny, implying relief after judging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Sharp visual pun on judging clients with knives, darkly humorous."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Tonight you'll find us more merciful",
+   "why_it_won": "Sharp visual pun on knives and judgment; ironic tone wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Sharp visual pun contrasts client vs judge tools with dark humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun highlighting the relationship between clients and judges."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Tonight you'll find us more merciful",
+   "why_it_won": "Clever use of imagery to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey a message."
+  }
+ }
+}

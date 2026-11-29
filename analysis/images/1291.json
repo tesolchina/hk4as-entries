@@ -1,0 +1,190 @@
+{
+ "id": "1291",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Coca Cola China ",
+ "title": "31A",
+ "md5": "a4b1ef600e733dfbac07ffdc612cfdff",
+ "px": 1865,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/113.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:21:07",
+ "A": {
+  "px_w": 1865,
+  "px_h": 2291,
+  "aspect": 0.814,
+  "white_share": 0.087,
+  "dark_share": 0.107,
+  "saturation": 0.3,
+  "edge_density": 0.08,
+  "text_area": 0.255,
+  "h_seams": 6,
+  "v_seams": 6,
+  "dominant": "#969874"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 81,
+  "ocr_zh": 36,
+  "ocr_latin": 33,
+  "zh_share": 0.522,
+  "headline_h": 0.1263,
+  "median_h": 0.0372,
+  "type_ratio": 3.4,
+  "text_coverage": 0.137,
+  "ocr_text": "找131A！ 平胸又点？Who cave？ 大把Super model都 平胸啦！在哋咪一样 好靚好sery！有自億 有個人風采，就係型！ 駛咩理人品睇！ oged i7 Vonine",
+  "blocks": [
+   {
+    "t": "找131A！",
+    "h": 0.1263284000842776,
+    "x": 0.3400781443343062,
+    "y": 0.662629527416126,
+    "w": 0.5965281790092445
+   },
+   {
+    "t": "Vonine",
+    "h": 0.05087209371996182,
+    "x": 0.8035714275409092,
+    "y": 0.37063953478972833,
+    "w": 0.10714285831103887
+   },
+   {
+    "t": "平胸啦！在哋咪一样",
+    "h": 0.038810933031544925,
+    "x": 0.6336403946931337,
+    "y": 0.5516362391781391,
+    "w": 0.259611418009571
+   },
+   {
+    "t": "好靚好sery！有自億",
+    "h": 0.03869529377935654,
+    "x": 0.6463843166124856,
+    "y": 0.5109683997369978,
+    "w": 0.24859813759692362
+   },
+   {
+    "t": "有個人風采，就係型！",
+    "h": 0.03720092607002201,
+    "x": 0.6527936966867278,
+    "y": 0.47768233468461097,
+    "w": 0.28920890587319126
+   },
+   {
+    "t": "平胸又点？Who cave？",
+    "h": 0.03359511343804544,
+    "x": 0.6392857134334078,
+    "y": 0.6234729489199717,
+    "w": 0.2660714299732466
+   },
+   {
+    "t": "駛咩理人品睇！",
+    "h": 0.03264609598156465,
+    "x": 0.6980251653295027,
+    "y": 0.44251087250894594,
+    "w": 0.2238649325355455
+   },
+   {
+    "t": "oged i7",
+    "h": 0.03197674310228171,
+    "x": 0.8464285705952111,
+    "y": 0.4069767449277836,
+    "w": 0.08928571662207763
+   },
+   {
+    "t": "大把Super model都",
+    "h": 0.027404578776467736,
+    "x": 0.6300048225843212,
+    "y": 0.5899143052519559,
+    "w": 0.2507288238754354
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic portrayal of youth culture, empowering message, and effective integration of product into a relatable scene."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "我係31A!",
+   "why_it_won": "Authentic portrayal of youth culture, empowering message of self-acceptance, and effective brand integration."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic portrayal of youth culture, empowering message, and direct engagement with the audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Empowers youth with bold self-expression and brand alignment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "我係31A!",
+   "why_it_won": "Authentic teen voice + bold self-acceptance message resonates culturally."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Empowers youth with confident, relatable voice and bold self-expression."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Celebrates individuality and confidence in youth culture."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "我係31A！",
+   "why_it_won": "Captures youthful confidence and individuality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures youthful confidence and cultural commentary."
+  }
+ }
+}

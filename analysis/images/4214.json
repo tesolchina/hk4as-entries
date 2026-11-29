@@ -1,0 +1,211 @@
+{
+ "id": "4214",
+ "year": 2024,
+ "group": "Out of Home / Ambient",
+ "medal": "Merit",
+ "agency": "Grey Advertising Hong Kong",
+ "advertiser": "Lee Kum Kee (Hong Kong) Limited",
+ "title": "LKK Yummy Convenience Store",
+ "md5": "9a02e876fca3f66a2b76c48fe558e57b",
+ "px": 1170,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2024/B-33-0195_1__bLKK%20Convenience%20Store%20KV.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:58:02",
+ "A": {
+  "px_w": 1170,
+  "px_h": 657,
+  "aspect": 1.781,
+  "white_share": 0.132,
+  "dark_share": 0.024,
+  "saturation": 0.52,
+  "edge_density": 0.101,
+  "text_area": 0.35,
+  "h_seams": 3,
+  "v_seams": 0,
+  "dominant": "#D26A71"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 83,
+  "ocr_zh": 29,
+  "ocr_latin": 43,
+  "zh_share": 0.403,
+  "headline_h": 0.5047,
+  "median_h": 0.0513,
+  "type_ratio": 9.83,
+  "text_coverage": 0.455,
+  "ocr_text": "香 HONG 李錦記 港 KONG LEE KUM KEE 7.19円RI 隨時隨地 8.18SUN 時嚐美味 D•PARK•愉景新城凹嘔區 美味需 YUMMY 餐餐陪住你 L EE® KU KOEEI M",
+  "blocks": [
+   {
+    "t": "美味需",
+    "h": 0.5047250116422931,
+    "x": 0.1402452998996783,
+    "y": 0.12342503413918415,
+    "w": 0.5803746337890625
+   },
+   {
+    "t": "YUMMY",
+    "h": 0.20028188304968997,
+    "x": 0.4487450396758918,
+    "y": 0.1288878644162501,
+    "w": 0.24991490173339842
+   },
+   {
+    "t": "D•PARK•愉景新城凹嘔區",
+    "h": 0.09697508896797158,
+    "x": 0.5166666760753038,
+    "y": 0.8514234863106378,
+    "w": 0.4583333129882813
+   },
+   {
+    "t": "7.19円RI",
+    "h": 0.090439277187361,
+    "x": 0.26162790581307604,
+    "y": 0.8475452194930002,
+    "w": 0.11046511840820311
+   },
+   {
+    "t": "8.18SUN",
+    "h": 0.09043927718736089,
+    "x": 0.39680232541138016,
+    "y": 0.8475452197898969,
+    "w": 0.10901162719726565
+   },
+   {
+    "t": "餐餐陪住你",
+    "h": 0.08625664490397722,
+    "x": 0.8062671385459994,
+    "y": 0.24676256261284812,
+    "w": 0.12121077728271479
+   },
+   {
+    "t": "李錦記",
+    "h": 0.06761565836298933,
+    "x": 0.07412790870649945,
+    "y": 0.8549822068760997,
+    "w": 0.11918604278564453
+   },
+   {
+    "t": "L EE®",
+    "h": 0.059601257704331,
+    "x": 0.8209130189188074,
+    "y": 0.16983612962084815,
+    "w": 0.09687225341796879
+   },
+   {
+    "t": "KOEEI",
+    "h": 0.05203907345537606,
+    "x": 0.8210050657424528,
+    "y": 0.11377118874274095,
+    "w": 0.08470526885986329
+   },
+   {
+    "t": "時嚐美味",
+    "h": 0.050604375655964984,
+    "x": 0.3981454442594028,
+    "y": 0.8054471665883998,
+    "w": 0.10487190246582034
+   },
+   {
+    "t": "隨時隨地",
+    "h": 0.048303583762823954,
+    "x": 0.2644076213555624,
+    "y": 0.8053055724984625,
+    "w": 0.10199871063232424
+   },
+   {
+    "t": "KU",
+    "h": 0.043570698368167515,
+    "x": 0.8660632012165057,
+    "y": 0.15508931557917527,
+    "w": 0.051318218231201196
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold typography and brand colors create an eye-catching, playful advertisement for a pop-up store, effectively conveying deliciousness and convenience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "美味便利店 YUMMY!",
+   "why_it_won": "Bold typography and brand integration create an eye-catching, clear promotional message for a pop-up store."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The vibrant red and white, along with the playful 3D text and bottle-shaped sign, create an inviting and energetic atmosphere."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typography and vibrant color create irresistible snack appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "美味便利店！YUMMY!",
+   "why_it_won": "Bold 3D type and iconic bottle merge product with experience, driving foot traffic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold 3D text and playful bottle design grab attention instantly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Vibrant colors and clear messaging attract attention."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "YUMMY!",
+   "why_it_won": "Strong visual appeal and clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Eye-catching design with vibrant colors."
+  }
+ }
+}

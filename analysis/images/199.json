@@ -1,0 +1,155 @@
+{
+ "id": "199",
+ "year": 1992,
+ "group": "Design & Craft",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Leo Burnett Limited",
+ "title": "Creasia '91 Notebook",
+ "md5": "cb0aa398a8c19e98d40eb9cd53a3d081",
+ "px": 1284,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/074.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:03:39",
+ "A": {
+  "px_w": 1284,
+  "px_h": 1764,
+  "aspect": 0.728,
+  "white_share": 0.284,
+  "dark_share": 0.158,
+  "saturation": 0.509,
+  "edge_density": 0.027,
+  "text_area": 0.089,
+  "h_seams": 25,
+  "v_seams": 29,
+  "dominant": "#A05559"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 7,
+  "ocr_zh": 0,
+  "ocr_latin": 4,
+  "zh_share": 0.0,
+  "headline_h": 0.1061,
+  "median_h": 0.0459,
+  "type_ratio": 2.31,
+  "text_coverage": 0.01,
+  "ocr_text": "CPR E 91 1",
+  "blocks": [
+   {
+    "t": "CPR",
+    "h": 0.10610465240478517,
+    "x": 0.5628742451393816,
+    "y": 0.6453488369672503,
+    "w": 0.049900212130703725
+   },
+   {
+    "t": "91",
+    "h": 0.05549999999999988,
+    "x": 0.6187624756993698,
+    "y": 0.511499999951992,
+    "w": 0.041916166033063584
+   },
+   {
+    "t": "E",
+    "h": 0.036337207794189474,
+    "x": 0.5349301400843886,
+    "y": 0.5770348847021058,
+    "w": 0.03792415084419676
+   },
+   {
+    "t": "1",
+    "h": 0.02761627960205071,
+    "x": 0.5369261477079306,
+    "y": 0.3590116277942589,
+    "w": 0.03393213565532982
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Elegant design, traditional binding, and bold typography create a sophisticated and memorable award entry."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Elegant design and traditional binding evoke quality and heritage, making it a desirable collectible."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The design is clean and elegant, with a strong visual hierarchy. The use of red and black creates a striking contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant book design with bold cultural typography and rich color contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Elegant typographic object design with cultural gravitas and restrained luxury."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant typographic hierarchy and bold color contrast"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique design showcasing creativity and cultural significance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Creativity Through the Years",
+   "why_it_won": "Strong visual identity and cultural resonance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "A striking design that captures attention."
+  }
+ }
+}

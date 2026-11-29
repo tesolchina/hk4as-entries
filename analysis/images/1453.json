@@ -1,0 +1,169 @@
+{
+ "id": "1453",
+ "year": 2004,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "I.T",
+ "title": "Unisex Apparel - Guy",
+ "md5": "b77382960159397cb1a48649e42f4528",
+ "px": 1458,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/033.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:34:00",
+ "A": {
+  "px_w": 1458,
+  "px_h": 1938,
+  "aspect": 0.752,
+  "white_share": 0.212,
+  "dark_share": 0.335,
+  "saturation": 0.287,
+  "edge_density": 0.041,
+  "text_area": 0.105,
+  "h_seams": 20,
+  "v_seams": 6,
+  "dominant": "#665954"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 220,
+  "ocr_zh": 0,
+  "ocr_latin": 205,
+  "zh_share": 0.0,
+  "headline_h": 0.0591,
+  "median_h": 0.01,
+  "type_ratio": 5.88,
+  "text_coverage": 0.025,
+  "ocr_text": "5cm unsex appare Horg Kong China pafeison strecf / festivel waik / grranvilie roere / whmpoa serden /1a po megs mall / yuen lorg piazo & ten mun town plaza / longrcm slace shonghoi fuating isetan / shanghai Tashion 100 / beling orienfal plozo /hangzteu tone crawfora",
+  "blocks": [
+   {
+    "t": "5cm",
+    "h": 0.05905172348022458,
+    "x": 0.14843582432275773,
+    "y": 0.35776864422629273,
+    "w": 0.1587134929413491
+   },
+   {
+    "t": "unsex appare",
+    "h": 0.013500000000000068,
+    "x": 0.154440152892954,
+    "y": 0.35299999977608576,
+    "w": 0.14285714575584899
+   },
+   {
+    "t": "pafeison strecf / festivel waik / grranvilie roere / whmpoa serden /1a po megs mall / yuen lorg piazo & ten mun town plaza / longrcm slace",
+    "h": 0.011073649406433184,
+    "x": 0.16791988147423142,
+    "y": 0.03294924717879255,
+    "w": 0.7703381802173371
+   },
+   {
+    "t": "shonghoi fuating isetan / shanghai Tashion 100 / beling orienfal plozo /hangzteu tone crawfora",
+    "h": 0.009000000000000008,
+    "x": 0.16795367459397245,
+    "y": 0.02449999996989205,
+    "w": 0.5193050059866398
+   },
+   {
+    "t": "China",
+    "h": 0.007499999999999951,
+    "x": 0.07335907379830942,
+    "y": 0.024499999983594645,
+    "w": 0.03474903360326238
+   },
+   {
+    "t": "Horg Kong",
+    "h": 0.007267441749572723,
+    "x": 0.07335907427789887,
+    "y": 0.03343023262530731,
+    "w": 0.06177605973913314
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Boldly challenges fashion norms by presenting nudity, creating a stark contrast with the brand's apparel focus."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "5cm unisex apparel",
+   "why_it_won": "The stark contrast between the naked figure and the 'unisex apparel' tagline creates a memorable and thought-provoking image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The stark contrast between the nude model and the framed sky creates a surreal, thought-provoking image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual pun on unisex apparel with minimalist elegance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "5cm unisex apparel",
+   "why_it_won": "Bold visual pun on gender-neutral fashion with minimalist elegance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold minimalism challenges gender norms with raw, unadorned presence."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique portrayal of unisex fashion in a striking setting."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "5cm unisex apparel",
+   "why_it_won": "Unique portrayal of unisex fashion and identity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Challenges societal norms through visual storytelling."
+  }
+ }
+}

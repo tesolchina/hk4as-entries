@@ -1,0 +1,148 @@
+{
+ "id": "1402",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Sony ",
+ "title": "Elevator",
+ "md5": "8e2ca764e340bf7a50ff8bcb96a435f6",
+ "px": 2376,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/070.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:29:22",
+ "A": {
+  "px_w": 2376,
+  "px_h": 1404,
+  "aspect": 1.692,
+  "white_share": 0.24,
+  "dark_share": 0.247,
+  "saturation": 0.125,
+  "edge_density": 0.042,
+  "text_area": 0.177,
+  "h_seams": 5,
+  "v_seams": 2,
+  "dominant": "#747471"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 70,
+  "ocr_zh": 6,
+  "ocr_latin": 52,
+  "zh_share": 0.103,
+  "headline_h": 0.0341,
+  "median_h": 0.0222,
+  "type_ratio": 1.54,
+  "text_coverage": 0.015,
+  "ocr_text": "Sonet Sony 世質實级 新線 2927 3888 VO: So-net broadband users just aren't used to waiting.",
+  "blocks": [
+   {
+    "t": "Sonet Sony 世質實级",
+    "h": 0.034065787269179304,
+    "x": 0.7090871846943106,
+    "y": 0.2727709210035353,
+    "w": 0.183543182784058
+   },
+   {
+    "t": "新線 2927 3888",
+    "h": 0.022158522211928044,
+    "x": 0.7776162815360427,
+    "y": 0.24074074045187377,
+    "w": 0.1656976693407053
+   },
+   {
+    "t": "VO: So-net broadband users just aren't used to waiting.",
+    "h": 0.01733726789469059,
+    "x": 0.6744186036788339,
+    "y": 0.03917378888306178,
+    "w": 0.2834302343503393
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a series of mundane, frustrating waiting scenarios to highlight the benefit of fast broadband."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "So-net Sony 優質寬頻 熱線 2927 3888",
+   "why_it_won": "Effectively uses a series of mundane scenarios to illustrate the concept of waiting, leading to the product's benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The series of images effectively conveys the frustration of waiting, leading to the punchline about fast broadband."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Real-life scenes show user impatience with broadband speed."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual storytelling turns waiting into absurdity, reinforcing brand speed."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on impatience with broadband, clever and relatable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative depiction of impatience in a humorous way."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "So-net broadband users just aren't used to waiting.",
+   "why_it_won": "Creative depiction of impatience with broadband waiting."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual storytelling."
+  }
+ }
+}

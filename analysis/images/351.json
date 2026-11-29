@@ -1,0 +1,148 @@
+{
+ "id": "351",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "BSB Hong Kong",
+ "advertiser": "Whitehall Limited",
+ "title": "Bicycle Seat",
+ "md5": "3e3d28bd7530cde069793a2a34d61c46",
+ "px": 1436,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/006.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:13:14",
+ "A": {
+  "px_w": 1436,
+  "px_h": 1958,
+  "aspect": 0.733,
+  "white_share": 0.108,
+  "dark_share": 0.687,
+  "saturation": 0.66,
+  "edge_density": 0.031,
+  "text_area": 0.11,
+  "h_seams": 27,
+  "v_seams": 14,
+  "dominant": "#46414F"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 42,
+  "ocr_zh": 0,
+  "ocr_latin": 42,
+  "zh_share": 0.0,
+  "headline_h": 0.0256,
+  "median_h": 0.0172,
+  "type_ratio": 1.49,
+  "text_coverage": 0.009,
+  "ocr_text": "BE PREPARED PREPARATIONF HEMORRMOIDAL OINTMENT",
+  "blocks": [
+   {
+    "t": "PREPARATIONF",
+    "h": 0.025623321533203125,
+    "x": 0.7101290794377213,
+    "y": 0.06402898976933513,
+    "w": 0.17399367141203215
+   },
+   {
+    "t": "HEMORRMOIDAL OINTMENT",
+    "h": 0.01719645690917959,
+    "x": 0.7105521025055728,
+    "y": 0.05277768541009009,
+    "w": 0.16510733152964596
+   },
+   {
+    "t": "BE PREPARED",
+    "h": 0.014686046600341784,
+    "x": 0.5524752496090518,
+    "y": 0.06831395360979708,
+    "w": 0.14257425305625426
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun for a sensitive product, using a bicycle seat and saw to imply discomfort."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "BE PREPARED",
+   "why_it_won": "Clever visual pun effectively communicates the product's benefit in a memorable and impactful way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a saw as a bike seat effectively communicates the discomfort Preparation H alleviates."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Saw blade on bike seat implies pain, cleverly sells hemorrhoid ointment."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "BE PREPARED",
+   "why_it_won": "Visual pun shocks with saw-blade bike seat, making hemorrhoid risk unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Saw blade on bike implies painful hemorrhoids, clever visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun effectively communicates the product's purpose."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "BE PREPARED",
+   "why_it_won": "Clever visual pun effectively communicates the product's purpose."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey a humorous message."
+  }
+ }
+}

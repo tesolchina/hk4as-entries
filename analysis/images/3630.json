@@ -1,0 +1,211 @@
+{
+ "id": "3630",
+ "year": 2018,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "DDB Group Hong Kong",
+ "advertiser": "MHK Restaurants Limited",
+ "title": "Can't Stop",
+ "md5": "ca7d7b6042bbc5b511a626d699d1699a",
+ "px": 3508,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2018/B-27-0288_1__McD%20Can't%20Stop%20Billboard%20Presentation%20Board.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:36:05",
+ "A": {
+  "px_w": 3508,
+  "px_h": 2481,
+  "aspect": 1.414,
+  "white_share": 0.03,
+  "dark_share": 0.328,
+  "saturation": 0.28,
+  "edge_density": 0.153,
+  "text_area": 0.54,
+  "h_seams": 0,
+  "v_seams": 0,
+  "dominant": "#734D48"
+ },
+ "B": {
+  "ocr_blocks": 30,
+  "ocr_chars": 1155,
+  "ocr_zh": 8,
+  "ocr_latin": 1084,
+  "zh_share": 0.007,
+  "headline_h": 0.1089,
+  "median_h": 0.0144,
+  "type_ratio": 7.58,
+  "text_coverage": 0.187,
+  "ocr_text": "Car't stop. M 源與纸業有限公司 McDonald's “Can't Stop\" Billboard Brief While McDonald's in HK is known for its exciting limited time offers, 80% of its business actually relies on sales of core menu items: Hamburgers, Sundaes, Big Macs, and... FRIES. The problem, however, is that people tend to take McDonald's fries for granted. So, how could we rekindle Hong Kongers' excite- ment for a product that's been on our menu since forever？ The Strategy One undeniable truth about McDonald's fries is that once you start eating them, you cannot possibly stop. Thus, our strateay was to remind Hong Kongers of how irresistible McDonald's fries are. And we would do so by utilizing one of Hong Kong's most iconic traffic signs: The “Can't Stop\" yellow box. With one crucial twist. however: instead of yellow lines, we showed... yes, you guessed it...yellow fries. The Execution We place our bilboard right next to a high traffic flyover where thousands of drivers pass by every day. While they see the vellow box marking on the road, they also see a “yellow box tunction\" made of McDonald's fries on the side. This would attract eyeballs and give McDonald's the opportunity to promote itself. The Result The campai",
+  "blocks": [
+   {
+    "t": "McDonald's “Can't Stop\" Billboard",
+    "h": 0.1089346345445017,
+    "x": 0.01017442826164896,
+    "y": 0.16221765905879693,
+    "w": 0.9796511433687286
+   },
+   {
+    "t": "Car't stop. M",
+    "h": 0.04655181276135445,
+    "x": 0.3829119014651343,
+    "y": 0.7137431129158693,
+    "w": 0.12353395572953785
+   },
+   {
+    "t": "源與纸業有限公司",
+    "h": 0.03236194582930696,
+    "x": 0.10463617744878932,
+    "y": 0.6551524085983202,
+    "w": 0.06976656331983368
+   },
+   {
+    "t": "The Strategy",
+    "h": 0.024661505251138305,
+    "x": 0.2614463860526308,
+    "y": 0.12072570255230708,
+    "w": 0.10644713937896416
+   },
+   {
+    "t": "The Result",
+    "h": 0.0231941024878638,
+    "x": 0.7601361956639603,
+    "y": 0.12289986928473551,
+    "w": 0.08873923637712011
+   },
+   {
+    "t": "Brief",
+    "h": 0.022646834829178286,
+    "x": 0.013081396434059811,
+    "y": 0.12320328608831066,
+    "w": 0.039244183112985054
+   },
+   {
+    "t": "The Execution",
+    "h": 0.022646834829178286,
+    "x": 0.5101744204376433,
+    "y": 0.1232032860318425,
+    "w": 0.11773255368866697
+   },
+   {
+    "t": "are. And we would do so by utilizing one of Hong Kong's most",
+    "h": 0.016991521541770638,
+    "x": 0.2615695558442188,
+    "y": 0.05785311084080336,
+    "w": 0.2297761888841131
+   },
+   {
+    "t": "tunction\" made of McDonald's fries on the side. This would",
+    "h": 0.01626684817453239,
+    "x": 0.5115630292375688,
+    "y": 0.059508254722215215,
+    "w": 0.2297537269722777
+   },
+   {
+    "t": "twist. however: instead of yellow lines, we showed...",
+    "h": 0.015227742006853728,
+    "x": 0.2615697659033009,
+    "y": 0.030702264729693618,
+    "w": 0.19053860428395808
+   },
+   {
+    "t": "thousands of drivers pass by every day. While they see the",
+    "h": 0.01450443190975026,
+    "x": 0.510174419753486,
+    "y": 0.08823529384986939,
+    "w": 0.22965116076757586
+   },
+   {
+    "t": "attract eyeballs and give McDonald's the opportunity to",
+    "h": 0.01450443190975026,
+    "x": 0.5101744226298573,
+    "y": 0.045124899472002045,
+    "w": 0.23110464307030365
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a familiar road marking to represent fries, creating an irresistible visual pun that drives sales."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "McDonald's \"Can't Stop\" Billboard",
+   "why_it_won": "Clever visual pun connecting road markings with fries, creating an unmissable and memorable ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "The billboard cleverly uses a visual pun with fries mimicking road markings, creating an engaging and memorable ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Brilliant visual pun merging road marking with fries, driving engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Can't stop. M",
+   "why_it_won": "Visual pun on traffic yellow box + fries; clever, context-aware, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Fries form yellow box junction; clever, context-driven visual pun that stops drivers."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to engage viewers."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Can't stop.",
+   "why_it_won": "Clever use of visual pun to engage viewers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey a message."
+  }
+ }
+}

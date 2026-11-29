@@ -1,0 +1,204 @@
+{
+ "id": "449",
+ "year": 1994,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Saatchi & Saatchi ",
+ "advertiser": "Hewlett Packard ",
+ "title": "Hole! Hole!",
+ "md5": "62cada79f7998454ffd839180454a951",
+ "px": 1428,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/071.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:18:19",
+ "A": {
+  "px_w": 1428,
+  "px_h": 3246,
+  "aspect": 0.44,
+  "white_share": 0.702,
+  "dark_share": 0.034,
+  "saturation": 0.042,
+  "edge_density": 0.019,
+  "text_area": 0.065,
+  "h_seams": 67,
+  "v_seams": 27,
+  "dominant": "#E0DEE0"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 174,
+  "ocr_zh": 0,
+  "ocr_latin": 153,
+  "zh_share": 0.0,
+  "headline_h": 0.0758,
+  "median_h": 0.0122,
+  "type_ratio": 6.24,
+  "text_coverage": 0.073,
+  "ocr_text": "HEWLETT 【ゆ PACKARD DeskJet 520 The new HP DeskJet 520 printer. With superb 600 dpi resolution gives you an image so clear. You maybe in for a shock. The all new HP DeskJet 520 printer. HEWLETT DACKARC Desklet 520",
+  "blocks": [
+   {
+    "t": "DeskJet",
+    "h": 0.0758295441143908,
+    "x": 0.17019389343017324,
+    "y": 0.8630175872654662,
+    "w": 0.2607552664620536
+   },
+   {
+    "t": "【ゆ PACKARD",
+    "h": 0.06634089010994304,
+    "x": 0.12610403264837014,
+    "y": 0.9112911721168345,
+    "w": 0.2798768158386401
+   },
+   {
+    "t": "520",
+    "h": 0.0488725663406645,
+    "x": 0.31159909224454585,
+    "y": 0.8600369261850562,
+    "w": 0.13426323898700104
+   },
+   {
+    "t": "HEWLETT",
+    "h": 0.047674417642627476,
+    "x": 0.21515495946849877,
+    "y": 0.9409883723622393,
+    "w": 0.17101020706134012
+   },
+   {
+    "t": "Desklet 520",
+    "h": 0.02529603084956722,
+    "x": 0.2923821829437711,
+    "y": 0.024935993737657536,
+    "w": 0.11617728909190628
+   },
+   {
+    "t": "an image so clear. You maybe in for a shock.",
+    "h": 0.012160214243740253,
+    "x": 0.5905676193037883,
+    "y": 0.7873680645265569,
+    "w": 0.393089444029565
+   },
+   {
+    "t": "The all new HP DeskJet 520 printer.",
+    "h": 0.011758658596562888,
+    "x": 0.5907590746411859,
+    "y": 0.776032039140166,
+    "w": 0.32343234535024945
+   },
+   {
+    "t": "With superb 600 dpi resolution gives you",
+    "h": 0.010193224828770608,
+    "x": 0.5940594086194335,
+    "y": 0.7994186049112659,
+    "w": 0.3630362972825849
+   },
+   {
+    "t": "The new HP DeskJet 520 printer.",
+    "h": 0.01018516531125746,
+    "x": 0.5940594015154991,
+    "y": 0.8095930235084796,
+    "w": 0.2937293814009979
+   },
+   {
+    "t": "DACKARC",
+    "h": 0.007403566450963961,
+    "x": 0.15511551463189197,
+    "y": 0.1161429453019488,
+    "w": 0.0924092354226847
+   },
+   {
+    "t": "HEWLETT",
+    "h": 0.007393715341959317,
+    "x": 0.15511551128034232,
+    "y": 0.12353666049771705,
+    "w": 0.09900990120169165
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a mouse and a hole to illustrate the printer's high resolution and clarity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The new HP DeskJet 520 printer.",
+   "why_it_won": "Cleverly uses a visual pun of a mouse entering a printed hole to demonstrate printer resolution and clarity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the mouse entering the printer as a 'hole' effectively communicates the printer's high resolution and clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: mouse hole = printer output, showcasing clarity humorously."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun shows printer clarity by revealing mouse through paper."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: mouse hole becomes printer output, showcasing clarity humorously."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to highlight printer's clarity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "The new HP DeskJet 520 printer.",
+   "why_it_won": "Clever use of visual pun to convey clarity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual pun to highlight printer features."
+  }
+ }
+}

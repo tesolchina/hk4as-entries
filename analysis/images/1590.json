@@ -1,0 +1,126 @@
+{
+ "id": "1590",
+ "year": 2006,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Orbis",
+ "title": "Wolf",
+ "md5": "98ba178366718039683c178957dd5184",
+ "px": 367,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2006/047.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:44:50",
+ "A": {
+  "px_w": 367,
+  "px_h": 548,
+  "aspect": 0.67,
+  "white_share": 0.079,
+  "dark_share": 0.0,
+  "saturation": 0.062,
+  "edge_density": 0.01,
+  "text_area": 0.0,
+  "h_seams": 32,
+  "v_seams": 21,
+  "dominant": "#767671"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustration of a snarling wolf with exaggerated features creates an immediate, impactful sense of urgency and danger."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "The illustration's dramatic exaggeration of the wolf's mouth creates a strong, immediate impact, conveying urgency and danger effectively."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated snarl and direct gaze create an immediate, intense impact. The snowy setting adds to the dramatic atmosphere."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking scale contrast creates visceral fear, unforgettable impact"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visceral scale contrast creates unforgettable threat metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic scale contrast evokes primal fear and awe"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Striking visual impact and clever use of exaggeration."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Beware the Beast Within",
+   "why_it_won": "Striking visual impact and strong emotional response."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique portrayal of a wolf in a dramatic setting."
+  }
+ }
+}

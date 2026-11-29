@@ -1,0 +1,211 @@
+{
+ "id": "1196",
+ "year": 2001,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "D'Arcy Greater China ",
+ "advertiser": "SPCA",
+ "title": "Employee",
+ "md5": "b59611dc61cf97acb7dd937072b34b18",
+ "px": 808,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/147.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:16:10",
+ "A": {
+  "px_w": 808,
+  "px_h": 612,
+  "aspect": 1.32,
+  "white_share": 0.907,
+  "dark_share": 0.0,
+  "saturation": 0.008,
+  "edge_density": 0.098,
+  "text_area": 0.256,
+  "h_seams": 12,
+  "v_seams": 10,
+  "dominant": "#F3F2F3"
+ },
+ "B": {
+  "ocr_blocks": 12,
+  "ocr_chars": 137,
+  "ocr_zh": 107,
+  "ocr_latin": 6,
+  "zh_share": 0.947,
+  "headline_h": 0.075,
+  "median_h": 0.0492,
+  "type_ratio": 1.52,
+  "text_coverage": 0.249,
+  "ocr_text": "MVO1： 跟咗你咁多年，無功都有勞， 幫你擔擔抬抬， 你叫我坐，我都唔敢行開， 就算叫我鞋底，都照做𠺢， 你都算冇人情味，嫌我老，就踢我走， 而家我死喇，你滿意啦！？ 個狗竇..留番俾下一手啦。 旺財絕筆 MVO2： 拎出你嘅愛心，令被遺棄寵物逃過人道毀滅嘅下場， 請支持愛護動物協會領養計劃。",
+  "blocks": [
+   {
+    "t": "而家我死喇，你滿意啦！？",
+    "h": 0.07504701047466489,
+    "x": 0.059120372338470534,
+    "y": 0.4677452966123282,
+    "w": 0.434150634765625
+   },
+   {
+    "t": "個狗竇..留番俾下一手啦。",
+    "h": 0.05217965653896961,
+    "x": 0.05813953090171998,
+    "y": 0.4180977541098616,
+    "w": 0.42587210083007815
+   },
+   {
+    "t": "就算叫我鞋底，都照做𠺢，",
+    "h": 0.051822914315025836,
+    "x": 0.05948144135518851,
+    "y": 0.5851117687961671,
+    "w": 0.4682197265625
+   },
+   {
+    "t": "旺財絕筆",
+    "h": 0.050262496524946854,
+    "x": 0.05926952206829097,
+    "y": 0.3678534048370913,
+    "w": 0.14452838134765625
+   },
+   {
+    "t": "你都算冇人情味，嫌我老，就踢我走，",
+    "h": 0.05023237956562321,
+    "x": 0.05813953913198662,
+    "y": 0.5316698655788359,
+    "w": 0.6206395263671874
+   },
+   {
+    "t": "你叫我坐，我都唔敢行開，",
+    "h": 0.05022984483282977,
+    "x": 0.0595930288350969,
+    "y": 0.6426684278189421,
+    "w": 0.43168603515625004
+   },
+   {
+    "t": "跟咗你咁多年，無功都有勞，",
+    "h": 0.048216644649934026,
+    "x": 0.059593023900024605,
+    "y": 0.7542932638573084,
+    "w": 0.4680232543945312
+   },
+   {
+    "t": "拎出你嘅愛心，令被遺棄寵物逃過人道毀滅嘅下場，",
+    "h": 0.048216644649934026,
+    "x": 0.05813952202095481,
+    "y": 0.18031704140608584,
+    "w": 0.8255814208984374
+   },
+   {
+    "t": "幫你擔擔抬抬，",
+    "h": 0.04798464353049914,
+    "x": 0.05959302654047514,
+    "y": 0.6986564306514953,
+    "w": 0.25436045837402343
+   },
+   {
+    "t": "請支持愛護動物協會領養計劃。",
+    "h": 0.04798464353049914,
+    "x": 0.05813953196636004,
+    "y": 0.1266794632712558,
+    "w": 0.5029069824218749
+   },
+   {
+    "t": "MVO2：",
+    "h": 0.04098281583193908,
+    "x": 0.05953570884546588,
+    "y": 0.23958536817682574,
+    "w": 0.13528904724121094
+   },
+   {
+    "t": "MVO1：",
+    "h": 0.03846885348563145,
+    "x": 0.0610465092285462,
+    "y": 0.8137384406645191,
+    "w": 0.13517442321777343
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of a dog's 'last words' to advocate for pet adoption, creating a strong emotional appeal."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Powerful, emotional copy effectively conveys the urgency of pet adoption, despite the lack of visuals."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses personification to evoke empathy for abandoned pets, creating an urgent and impactful message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional punch via dog’s voice, drives adoption urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Raw emotional voice drives action for animal rescue."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful irony in pet's voice exposes abandonment, drives adoption action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to animal welfare awareness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Engaging call to action for animal welfare."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative expression of emotions through text."
+  }
+ }
+}

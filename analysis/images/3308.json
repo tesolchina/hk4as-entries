@@ -1,0 +1,184 @@
+{
+ "id": "3308",
+ "year": 1999,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "Saatchi & Saatchi China",
+ "advertiser": "Procter & Gamble China",
+ "title": "Safeguard Thinking Bubble-Bus Shelter",
+ "md5": "fe4cde12bdaae979ed26ed9b32b6fcd8",
+ "px": 978,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/054.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:55:12",
+ "A": {
+  "px_w": 978,
+  "px_h": 1428,
+  "aspect": 0.685,
+  "white_share": 0.108,
+  "dark_share": 0.079,
+  "saturation": 0.225,
+  "edge_density": 0.072,
+  "text_area": 0.247,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#847A75"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 54,
+  "ocr_zh": 34,
+  "ocr_latin": 14,
+  "zh_share": 0.708,
+  "headline_h": 0.0537,
+  "median_h": 0.0205,
+  "type_ratio": 2.62,
+  "text_coverage": 0.039,
+  "ocr_text": "200 舒肤佳 促进健康为全家 Saeg 18 S Sanlieuel 上下班都站在满是 灰尘和细蕾马路上， 真想快回家用時佳",
+  "blocks": [
+   {
+    "t": "S Sanlieuel",
+    "h": 0.05368962669372557,
+    "x": 0.5366833778643728,
+    "y": 0.8310599277939882,
+    "w": 0.2482760018675867
+   },
+   {
+    "t": "舒肤佳",
+    "h": 0.026162790298462024,
+    "x": 0.1927966094972304,
+    "y": 0.6613372095310015,
+    "w": 0.1122881367258782
+   },
+   {
+    "t": "灰尘和细蕾马路上，",
+    "h": 0.021438387870788445,
+    "x": 0.5632574746573197,
+    "y": 0.6578422055718556,
+    "w": 0.2527238386390853
+   },
+   {
+    "t": "上下班都站在满是",
+    "h": 0.020839506149291864,
+    "x": 0.6055848349053369,
+    "y": 0.6866570148433164,
+    "w": 0.21470588628393017
+   },
+   {
+    "t": "促进健康为全家",
+    "h": 0.020523255348205538,
+    "x": 0.1080508432196027,
+    "y": 0.6350000003200971,
+    "w": 0.2817796693231067
+   },
+   {
+    "t": "18",
+    "h": 0.020348836898803624,
+    "x": 0.4406779667975531,
+    "y": 0.5537790701261796,
+    "w": 0.04449152424387687
+   },
+   {
+    "t": "Saeg",
+    "h": 0.01912790679931642,
+    "x": 0.11228813634815592,
+    "y": 0.4299999997138917,
+    "w": 0.046610168122897186
+   },
+   {
+    "t": "真想快回家用時佳",
+    "h": 0.01889534950256344,
+    "x": 0.5762711861721086,
+    "y": 0.6308139531679648,
+    "w": 0.24576271224195945
+   },
+   {
+    "t": "200",
+    "h": 0.017495035171508744,
+    "x": 0.22301933374222466,
+    "y": 0.8601992362666744,
+    "w": 0.051765174587277585
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses real-world context to highlight the product's benefit in a relatable, everyday scenario."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "上下班都站在满是灰尘和细菌的马路上, 真想快回家用舒肤佳",
+   "why_it_won": "Effectively uses a real-world setting to highlight the product's relevance to daily life."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a relatable scenario (waiting for a bus) to highlight the need for hygiene products."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Real people in real context amplify product urgency cleverly."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "上下班都站在满是灰尘和细菌的马路上",
+   "why_it_won": "Real people in real context make hygiene desire feel urgent and personal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures everyday life with effective advertising integration."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "喂，你我呀！",
+   "why_it_won": "Unique visual approach with engaging text."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures everyday life with a humorous twist."
+  }
+ }
+}

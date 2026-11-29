@@ -1,0 +1,141 @@
+{
+ "id": "52",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Regent Of Melbourne ",
+ "title": "Man On Pier",
+ "md5": "ca94087d19ad6cf47ba9729143841625",
+ "px": 1508,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/052a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:54:58",
+ "A": {
+  "px_w": 1508,
+  "px_h": 950,
+  "aspect": 1.587,
+  "white_share": 0.579,
+  "dark_share": 0.006,
+  "saturation": 0.154,
+  "edge_density": 0.024,
+  "text_area": 0.115,
+  "h_seams": 17,
+  "v_seams": 21,
+  "dominant": "#CCBBD3"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 88,
+  "ocr_zh": 0,
+  "ocr_latin": 81,
+  "zh_share": 0.0,
+  "headline_h": 0.0186,
+  "median_h": 0.0186,
+  "type_ratio": 1.0,
+  "text_coverage": 0.01,
+  "ocr_text": "6.64pm. Bick ar the Rezent of Melhnrne. the alitirium Fihes fim tor a sttellire trmsmission fnrm Milano.",
+  "blocks": [
+   {
+    "t": "the alitirium Fihes fim tor a sttellire trmsmission fnrm Milano.",
+    "h": 0.0185611883799236,
+    "x": 0.05087208703064434,
+    "y": 0.8663594467457563,
+    "w": 0.31831396484375
+   },
+   {
+    "t": "6.64pm. Bick ar the Rezent of Melhnrne.",
+    "h": 0.018561188379923488,
+    "x": 0.10465116425834872,
+    "y": 0.9007936506432227,
+    "w": 0.20930232238769533
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes luxury and tranquility, suggesting the hotel offers a perfect escape and sophisticated experience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "6.04pm. Back at the Regent of Melbourne. the auditorium lights dim for a satellite transmission from Milano.",
+   "why_it_won": "Evokes a sense of luxury and escape, subtly linking the hotel to a global, sophisticated lifestyle."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The serene sunset image evokes luxury and escape, complementing the hotel's promise of a perfect retreat."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Serene sunset pier evokes luxury escape, masterfully composed."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Serene visual + subtle luxury narrative elevates hotel branding beyond cliché."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Serene sunset pier evokes luxury escape, blending text and image seamlessly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating imagery evokes a sense of tranquility and aspiration."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Every aspect of your stay is attended to.",
+   "why_it_won": "Strong visual appeal and effective messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captivating sunset over the water creates a serene atmosphere."
+  }
+ }
+}

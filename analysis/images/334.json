@@ -1,0 +1,211 @@
+{
+ "id": "334",
+ "year": 1993,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Ciba-Geigy (Hong Kong) Ltd",
+ "title": "Traffic Jam",
+ "md5": "cd8aa90f74945c8e6c5c821188beaf7d",
+ "px": 534,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/197.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:12:32",
+ "A": {
+  "px_w": 534,
+  "px_h": 556,
+  "aspect": 0.96,
+  "white_share": 0.933,
+  "dark_share": 0.011,
+  "saturation": 0.002,
+  "edge_density": 0.09,
+  "text_area": 0.308,
+  "h_seams": 5,
+  "v_seams": 10,
+  "dominant": "#F4F4F4"
+ },
+ "B": {
+  "ocr_blocks": 34,
+  "ocr_chars": 312,
+  "ocr_zh": 91,
+  "ocr_latin": 160,
+  "zh_share": 0.363,
+  "headline_h": 0.0552,
+  "median_h": 0.0319,
+  "type_ratio": 1.73,
+  "text_coverage": 0.294,
+  "ocr_text": "Traffic Jam （SFX： （SFX： Driver： （SFX： Driver： （SFX： MVO： （SFX： MVO： （SFX： （SFX： Police： Driver： MVO： Traffic noise） Motor horn） 又要塞⋯ Motor horn） 重塞！ Traffic noise under...） 塞車？唔算煩！痔患頻頻作痛， 隨時要喺患處塞藥先至煩⋯ Motor horn） 對付痔惠，瑞士「爲痔謀」口服 藥丸就方便得多！ change gear...driving） 「爲痔謀」，幾時想食都（K，又 冇不良副作用，邊使日塞、夜塞 喎！ Speeding.police siren） 老友，也開咁快呀！ 阿Sir，以後都唔塞啦！ 「爲痔謀」，對付痔患至就手！",
+  "blocks": [
+   {
+    "t": "對付痔惠，瑞士「爲痔謀」口服",
+    "h": 0.05521667098999017,
+    "x": 0.34156360196233376,
+    "y": 0.41107818064452595,
+    "w": 0.5463412602742512
+   },
+   {
+    "t": "塞車？唔算煩！痔患頻頻作痛，",
+    "h": 0.04820930099487297,
+    "x": 0.34795762715896406,
+    "y": 0.539000000727752,
+    "w": 0.5355522155761718
+   },
+   {
+    "t": "「爲痔謀」，對付痔患至就手！",
+    "h": 0.04431560897827147,
+    "x": 0.3614863324081384,
+    "y": 0.04731543356636925,
+    "w": 0.5206832567850748
+   },
+   {
+    "t": "喎！",
+    "h": 0.04399999999999993,
+    "x": 0.3494705002322442,
+    "y": 0.21200000095195926,
+    "w": 0.0635400891304016
+   },
+   {
+    "t": "重塞！",
+    "h": 0.04365116310119632,
+    "x": 0.35098335827642174,
+    "y": 0.623500000528522,
+    "w": 0.10590015252431229
+   },
+   {
+    "t": "藥丸就方便得多！",
+    "h": 0.04360465240478517,
+    "x": 0.3494704984677341,
+    "y": 0.3779069763412122,
+    "w": 0.29954614639282223
+   },
+   {
+    "t": "阿Sir，以後都唔塞啦！",
+    "h": 0.041000000000000036,
+    "x": 0.34795764169133997,
+    "y": 0.09000000006891296,
+    "w": 0.39636913935343426
+   },
+   {
+    "t": "老友，也開咁快呀！",
+    "h": 0.04069767379760736,
+    "x": 0.3494704985471047,
+    "y": 0.13081395405323126,
+    "w": 0.33736763000488273
+   },
+   {
+    "t": "「爲痔謀」，幾時想食都（K，又",
+    "h": 0.03946597099304194,
+    "x": 0.3614173256954409,
+    "y": 0.2949061174156148,
+    "w": 0.5282401720682781
+   },
+   {
+    "t": "Traffic Jam",
+    "h": 0.03840635681152349,
+    "x": 0.11887510551284534,
+    "y": 0.8647316085346737,
+    "w": 0.171872345606486
+   },
+   {
+    "t": "change gear...driving）",
+    "h": 0.03749866104125976,
+    "x": 0.3447710229540302,
+    "y": 0.3322776730831992,
+    "w": 0.33916177749633786
+   },
+   {
+    "t": "隨時要喺患處塞藥先至煩⋯",
+    "h": 0.03604751586914057,
+    "x": 0.3463000018340311,
+    "y": 0.5054591326894415,
+    "w": 0.46623894373575847
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the common frustration of traffic jams as a metaphor for the discomfort of hemorrhoids."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Traffic Jam",
+   "why_it_won": "Cleverly uses a common frustration (traffic jam) to highlight a personal, embarrassing problem (hemorrhoids)."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses a traffic jam as a metaphor for hemorrhoids, creating a humorous and relatable scenario to promote the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty script turns traffic jam into pill ad with sharp irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Traffic Jam",
+   "why_it_won": "Clever script format turns traffic frustration into drug ad punchline."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay turns traffic jam into medical pun, humorous and memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of humor to depict everyday frustrations."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Traffic Jam",
+   "why_it_won": "Clever use of humor to depict frustration."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the chaos of urban life in a relatable way."
+  }
+ }
+}

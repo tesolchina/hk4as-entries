@@ -1,0 +1,162 @@
+{
+ "id": "712",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Guinness ",
+ "title": "Temptation",
+ "md5": "d358094f10973720952711e7ae689c2e",
+ "px": 423,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/042.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:38:46",
+ "A": {
+  "px_w": 423,
+  "px_h": 610,
+  "aspect": 0.693,
+  "white_share": 0.311,
+  "dark_share": 0.569,
+  "saturation": 0.124,
+  "edge_density": 0.044,
+  "text_area": 0.184,
+  "h_seams": 27,
+  "v_seams": 2,
+  "dominant": "#5B5F5A"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 338,
+  "ocr_zh": 0,
+  "ocr_latin": 315,
+  "zh_share": 0.0,
+  "headline_h": 0.0384,
+  "median_h": 0.0165,
+  "type_ratio": 2.32,
+  "text_coverage": 0.071,
+  "ocr_text": "A pint of Draught Guinness at 100 yards. Tempting, Isn't it？ Your next Gainress coald te p fot slosee thas :00 yards. Yoi mgh: be stapditg riahi next to it. beeedse tre Fitest eraucxt Guiness is 01 sale trreashaut the Hors Korg StaE-am daritg the Serers Toatnamant And at tta snt of a nard dap's waictingi ragty，\"tis bat a shari wala to fied ore of thest fire estatis7ren's sEruirg *he nsble drauzht 》 GitINNISS",
+  "blocks": [
+   {
+    "t": "Tempting, Isn't it？",
+    "h": 0.03839673995971682,
+    "x": 0.34777113215807104,
+    "y": 0.24726352107140992,
+    "w": 0.3028574361429586
+   },
+   {
+    "t": "A pint of Draught Guinness at 100 yards.",
+    "h": 0.03320986938476567,
+    "x": 0.16754163804688993,
+    "y": 0.2867215939643215,
+    "w": 0.6648985407225153
+   },
+   {
+    "t": "waictingi ragty，\"tis bat a shari wala to fied ore of thest fire estatis7ren's sEruirg *he nsble drauzht 》 GitINNISS",
+    "h": 0.016524560928344645,
+    "x": 0.064936366647487,
+    "y": 0.11745036014675603,
+    "w": 0.8743270279525162
+   },
+   {
+    "t": "Guiness is 01 sale trreashaut the Hors Korg StaE-am daritg the Serers Toatnamant And at tta snt of a nard dap's",
+    "h": 0.013162790775299138,
+    "x": 0.06079664487142097,
+    "y": 0.13799999983365818,
+    "w": 0.8763102741984576
+   },
+   {
+    "t": "Your next Gainress coald te p fot slosee thas :00 yards. Yoi mgh: be stapditg riahi next to it. beeedse tre Fitest eraucxt",
+    "h": 0.013081395149230901,
+    "x": 0.06079664937943571,
+    "y": 0.1569767445038729,
+    "w": 0.8784066953012265
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses negative space to represent distance, creating an engaging visual pun for Guinness's availability."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "A pint of Draught Guinness at 100 yards. Tempting, isn't it?",
+   "why_it_won": "Cleverly uses negative space and a simple visual cue to create desire and a sense of proximity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Minimalist design creates intrigue, while the text cleverly plays on desire and proximity, making the product highly desirable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking contrast between black voids and injured hand drives anti-drug message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "A pint of Draught Guinness at 100 yards. Tempting, isn't it?",
+   "why_it_won": "Minimalist visual pun + witty copy creates memorable, crave-inducing tension."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun: white line as 100-yard mark, tempting pint nearby."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of minimalism to convey a strong message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "A pint of Draught Guinness at 100 yards.",
+   "why_it_won": "Clever use of minimalism and irony to engage viewers."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of minimalism to convey a message."
+  }
+ }
+}

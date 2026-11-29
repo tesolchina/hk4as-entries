@@ -1,0 +1,211 @@
+{
+ "id": "1099",
+ "year": 2001,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "ING Life ",
+ "title": "Good Man Statements/ Give Seat",
+ "md5": "88926f83c1ebd4018bf3f8515775835f",
+ "px": 1280,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/011.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:09:35",
+ "A": {
+  "px_w": 1280,
+  "px_h": 1076,
+  "aspect": 1.19,
+  "white_share": 0.307,
+  "dark_share": 0.0,
+  "saturation": 0.11,
+  "edge_density": 0.04,
+  "text_area": 0.14,
+  "h_seams": 18,
+  "v_seams": 11,
+  "dominant": "#B5B6C3"
+ },
+ "B": {
+  "ocr_blocks": 19,
+  "ocr_chars": 120,
+  "ocr_zh": 69,
+  "ocr_latin": 45,
+  "zh_share": 0.605,
+  "headline_h": 0.0624,
+  "median_h": 0.0276,
+  "type_ratio": 2.26,
+  "text_coverage": 0.086,
+  "ocr_text": "“Goodman statement” 安泰人壽 豚氨市民 讓座給 讓座的人 INGA wGive Seat” 安泰人時 把別人亂拋的垃圾放進垃圾桶 ING A 安發人醬 孝順別人父母 ING. 安餐食靜 愛錫他人子 女 ING AD 安泰人壽機 乘搭電样時，請緊握長者的手 INGA）",
+  "blocks": [
+   {
+    "t": "INGA",
+    "h": 0.06244898012503719,
+    "x": 0.17232057009786292,
+    "y": 0.18539919468819144,
+    "w": 0.18291790771484376
+   },
+   {
+    "t": "讓座給",
+    "h": 0.04666909026192423,
+    "x": 0.2078488344752112,
+    "y": 0.5181347149887932,
+    "w": 0.15116279602050783
+   },
+   {
+    "t": "安泰人壽",
+    "h": 0.045625725200712064,
+    "x": 0.2040611087046532,
+    "y": 0.7618406028077588,
+    "w": 0.15854444885253907
+   },
+   {
+    "t": "讓座的人",
+    "h": 0.045184304399524367,
+    "x": 0.18168604750352016,
+    "y": 0.45422116556795755,
+    "w": 0.20203488159179686
+   },
+   {
+    "t": "INGA）",
+    "h": 0.039833531510106934,
+    "x": 0.6333333337083332,
+    "y": 0.4405469681117624,
+    "w": 0.11250000000000004
+   },
+   {
+    "t": "孝順別人父母",
+    "h": 0.029360967357150214,
+    "x": 0.5857558144156032,
+    "y": 0.7305699481509764,
+    "w": 0.19476744079589847
+   },
+   {
+    "t": "安發人醬",
+    "h": 0.029360967357150103,
+    "x": 0.4898255818087374,
+    "y": 0.7322970638547495,
+    "w": 0.06395348739624024
+   },
+   {
+    "t": "ING AD",
+    "h": 0.028079127018006633,
+    "x": 0.8092133858759724,
+    "y": 0.6635862143052424,
+    "w": 0.09233975219726565
+   },
+   {
+    "t": "愛錫他人子 女",
+    "h": 0.0276338506963959,
+    "x": 0.5857558143951087,
+    "y": 0.663212435632667,
+    "w": 0.19476744079589847
+   },
+   {
+    "t": "乘搭電样時，請緊握長者的手",
+    "h": 0.0276338506963959,
+    "x": 0.5058139519892936,
+    "y": 0.5319516411517907,
+    "w": 0.3764534912109375
+   },
+   {
+    "t": "安餐食靜",
+    "h": 0.026161387757654087,
+    "x": 0.49273255854157605,
+    "y": 0.6646848992659666,
+    "w": 0.058139533996582005
+   },
+   {
+    "t": "“Goodman statement”",
+    "h": 0.024207794425320284,
+    "x": 0.03479832934452786,
+    "y": 0.930988664711325,
+    "w": 0.18482363891601564
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, direct messaging promoting civic responsibility and good manners, effectively using simple typography."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "讓座給讓座的人",
+   "why_it_won": "Clear, concise messaging promoting civic responsibility, effectively using a simple, direct approach."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The clear, direct text and simple layout effectively convey the public service messages, making them easily understandable and impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay elevates civic duty into poetic social contract."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "讓座給讓座的人",
+   "why_it_won": "Elegant typographic pun elevates civic virtue with brand grace."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay promotes social values with minimalist design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Promoted social awareness effectively."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Give Seat",
+   "why_it_won": "Promotes social responsibility effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Promotes kindness and consideration in public spaces."
+  }
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "id": "178",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Regent International Hotels",
+ "title": "Facelift",
+ "md5": "1c199b752d8c3569d1b2906a8089b6bb",
+ "px": 1836,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/046.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:01:45",
+ "A": {
+  "px_w": 1836,
+  "px_h": 1224,
+  "aspect": 1.5,
+  "white_share": 0.703,
+  "dark_share": 0.0,
+  "saturation": 0.174,
+  "edge_density": 0.017,
+  "text_area": 0.055,
+  "h_seams": 20,
+  "v_seams": 33,
+  "dominant": "#E8D8C0"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 277,
+  "ocr_zh": 0,
+  "ocr_latin": 270,
+  "zh_share": 0.0,
+  "headline_h": 0.0259,
+  "median_h": 0.0131,
+  "type_ratio": 1.98,
+  "text_coverage": 0.017,
+  "ocr_text": "Of course we've had a facelift. This is Beverly Hills. You\"ll find no Iines or creases in the clegance of the Regent Beverly W/ilshire. Oniy smcxoth and even artention ro every uolifrine derail. RCsenl BEVERIY WTLSHIRE AUCKIAND AANGKOK AEVERIY HILLS EHICAGO FIII HONG KONG KUALA LUMPUR MELBOURNE NEW YORK SINGAPORE SYDNEY TAIPEI",
+  "blocks": [
+   {
+    "t": "RCsenl",
+    "h": 0.025899355200634577,
+    "x": 0.8687547119330344,
+    "y": 0.28194217730389914,
+    "w": 0.04041857528686521
+   },
+   {
+    "t": "This is Beverly Hills.",
+    "h": 0.017262505269658335,
+    "x": 0.181529318023764,
+    "y": 0.7607199600834147,
+    "w": 0.08604909515380857
+   },
+   {
+    "t": "BEVERIY WTLSHIRE",
+    "h": 0.015742128935532285,
+    "x": 0.8357558152514554,
+    "y": 0.26761619203829523,
+    "w": 0.09593022918701177
+   },
+   {
+    "t": "Of course we've had a facelift.",
+    "h": 0.015742128935532174,
+    "x": 0.16279069760086856,
+    "y": 0.7796101952528312,
+    "w": 0.125
+   },
+   {
+    "t": "the clegance of the Regent",
+    "h": 0.013493253373313419,
+    "x": 0.8357558150674983,
+    "y": 0.39205397277812193,
+    "w": 0.09738372039794918
+   },
+   {
+    "t": "Beverly W/ilshire. Oniy smcxoth",
+    "h": 0.013071895181864579,
+    "x": 0.8372093038969426,
+    "y": 0.37254901974489085,
+    "w": 0.09593022918701177
+   },
+   {
+    "t": "You\"ll find no Iines or creases in",
+    "h": 0.011244377811094441,
+    "x": 0.8357558140764834,
+    "y": 0.4137931035154,
+    "w": 0.09738372039794918
+   },
+   {
+    "t": "KUALA LUMPUR MELBOURNE NEW YORK SINGAPORE SYDNEY TAIPEI",
+    "h": 0.011244377811094441,
+    "x": 0.5261627895546348,
+    "y": 0.09145427276211204,
+    "w": 0.29796511840820317
+   },
+   {
+    "t": "and even artention ro every",
+    "h": 0.010893246223186659,
+    "x": 0.8357558141402265,
+    "y": 0.35294117646276324,
+    "w": 0.09738372039794918
+   },
+   {
+    "t": "uolifrine derail.",
+    "h": 0.010893246223186548,
+    "x": 0.8372093026181445,
+    "y": 0.33333333333487425,
+    "w": 0.04651162719726565
+   },
+   {
+    "t": "AUCKIAND AANGKOK AEVERIY HILLS EHICAGO FIII HONG KONG",
+    "h": 0.008995502248875575,
+    "x": 0.21220930041163252,
+    "y": 0.09145427272874995,
+    "w": 0.29505813598632813
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses the term \"facelift\" to refer to both cosmetic surgery and hotel renovation, highlighting luxury."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Of course we've had a facelift. This is Beverly Hills.",
+   "why_it_won": "Clever wordplay on \"facelift\" and \"lines/creases\" to highlight the hotel's renovation and elegance."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a visual pun, comparing a hotel renovation to a facelift, cleverly linking it to Beverly Hills' reputation for cosmetic surgery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Luxury architecture shot with witty copy elevates brand prestige."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Of course we've had a facelift. This is Beverly Hills.",
+   "why_it_won": "Elegant restraint, luxury implied through architecture, not clutter."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Luxury conveyed through architectural detail and understated text."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of irony to convey elegance and transformation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Of course we've had a facelift. This is Beverly Hills.",
+   "why_it_won": "Clever use of irony to convey elegance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of language and imagery to convey luxury."
+  }
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "id": "1322",
+ "year": 2003,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Greenpeace",
+ "title": "Milk",
+ "md5": "17c06b453802b7d1c379da56d2f646b0",
+ "px": 1770,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/005.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:23:43",
+ "A": {
+  "px_w": 1770,
+  "px_h": 2436,
+  "aspect": 0.727,
+  "white_share": 0.807,
+  "dark_share": 0.0,
+  "saturation": 0.07,
+  "edge_density": 0.013,
+  "text_area": 0.037,
+  "h_seams": 54,
+  "v_seams": 28,
+  "dominant": "#F8F6E8"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 268,
+  "ocr_zh": 0,
+  "ocr_latin": 252,
+  "zh_share": 0.0,
+  "headline_h": 0.0961,
+  "median_h": 0.0316,
+  "type_ratio": 3.04,
+  "text_coverage": 0.061,
+  "ocr_text": "www.greenpeace-china.org Several baby foods， already on supermarket shelves have been found to be containing engineered genes from unidentified creatures. Shouldnt you have a right to know what youre feeding your baby？ Genetically Engineered Food Label Them Now！ GREENPEACE For enquiries and donation: 2854 8300",
+  "blocks": [
+   {
+    "t": "www.greenpeace-china.org",
+    "h": 0.09614227244810902,
+    "x": 0.025869423724689027,
+    "y": 0.8748828470254117,
+    "w": 0.014129502355715647
+   },
+   {
+    "t": "have been found to be containing engineered genes",
+    "h": 0.04126785541402889,
+    "x": 0.4401521504761649,
+    "y": 0.10784215483909176,
+    "w": 0.28334126445533186
+   },
+   {
+    "t": "GREENPEACE",
+    "h": 0.03852862246909561,
+    "x": 0.7369215777359509,
+    "y": 0.05478533189141499,
+    "w": 0.17987991591631358
+   },
+   {
+    "t": "Label Them Now！",
+    "h": 0.034331395316789526,
+    "x": 0.7394788131312818,
+    "y": 0.0789825577818376,
+    "w": 0.18284237964005123
+   },
+   {
+    "t": "Shouldnt you have a right to know",
+    "h": 0.033536735622362146,
+    "x": 0.5282364392799503,
+    "y": 0.08377913857449648,
+    "w": 0.19132555945444907
+   },
+   {
+    "t": "Genetically Engineered Food",
+    "h": 0.031581852040658887,
+    "x": 0.746025719252512,
+    "y": 0.09594547488107219,
+    "w": 0.17755770063669662
+   },
+   {
+    "t": "what youre feeding your baby？",
+    "h": 0.030438784895272075,
+    "x": 0.544234646264424,
+    "y": 0.07281070044562554,
+    "w": 0.17295108083951272
+   },
+   {
+    "t": "For enquiries and donation: 2854 8300",
+    "h": 0.029258114168013605,
+    "x": 0.7342828306491721,
+    "y": 0.043597544016155676,
+    "w": 0.17917028739627472
+   },
+   {
+    "t": "already on supermarket shelves",
+    "h": 0.02875000150332896,
+    "x": 0.5483992109121341,
+    "y": 0.12029069684578719,
+    "w": 0.17900157863810906
+   },
+   {
+    "t": "from unidentified creatures.",
+    "h": 0.027659492931146668,
+    "x": 0.5679072231312017,
+    "y": 0.09678268331841144,
+    "w": 0.15161798337085097
+   },
+   {
+    "t": "Several baby foods，",
+    "h": 0.025259273197067555,
+    "x": 0.6158367772735885,
+    "y": 0.12994971545626888,
+    "w": 0.11205617613711605
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The shocking visual of maggots in baby milk effectively conveys the danger of unlabeled GMOs, creating urgency."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Genetically Engineered Food Label Them Now!",
+   "why_it_won": "The visual shock of maggots in a baby bottle effectively conveys the urgency of labeling genetically engineered food."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of maggots in baby formula creates a shocking and urgent message about genetically engineered food."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun links baby food to GMOs, demands labeling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Genetically Engineered Food Label Them Now!",
+   "why_it_won": "Shocking visual metaphor forces GMO labeling awareness with emotional urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking visual of baby bottle with GMOs demands labeling."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Provocative imagery raises awareness about food labeling."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Label Them Now!",
+   "why_it_won": "Strong visual metaphor for food safety awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about food labeling in a striking way."
+  }
+ }
+}

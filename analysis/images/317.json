@@ -1,0 +1,211 @@
+{
+ "id": "317",
+ "year": 1993,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Man On Toshiba",
+ "title": "A Dog, A Cat And A Mouse",
+ "md5": "b40f0738a9963771833d9bc4e5878bab",
+ "px": 1101,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/171.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:11:23",
+ "A": {
+  "px_w": 1101,
+  "px_h": 886,
+  "aspect": 1.243,
+  "white_share": 0.468,
+  "dark_share": 0.062,
+  "saturation": 0.144,
+  "edge_density": 0.051,
+  "text_area": 0.193,
+  "h_seams": 12,
+  "v_seams": 13,
+  "dominant": "#C9B9B2"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 340,
+  "ocr_zh": 47,
+  "ocr_latin": 270,
+  "zh_share": 0.148,
+  "headline_h": 0.0222,
+  "median_h": 0.0162,
+  "type_ratio": 1.37,
+  "text_coverage": 0.04,
+  "ocr_text": "A DOG, A CAT AND A MOUSE STORY: Man has tried her best to barbeque some food for her sons. However, the taste is so bad that her sons refuse to cat it. So does the dog, the cat and the mouse.After she changes to a Toshiba Microwave Oven, her sons and their pets enjoy the food so much, that they can't wait for mealtimes. SFX: Cat screeching M.V.O.：用全新東芝美味燒燒烤微 波爐，煮出嚟嘅中西美食，比一般 微波爐更加好，自然叫座又叫好。 SUPER：東芝「美味燒」燒烤微波城",
+  "blocks": [
+   {
+    "t": "SUPER：東芝「美味燒」燒烤微波城",
+    "h": 0.02224399021693635,
+    "x": 0.3036418766268443,
+    "y": 0.07647174210531871,
+    "w": 0.1776206665039063
+   },
+   {
+    "t": "she changes to a Toshiba Microwave",
+    "h": 0.019301955892432554,
+    "x": 0.30365633895508276,
+    "y": 0.2317830495760207,
+    "w": 0.18196824645996096
+   },
+   {
+    "t": "Oven, her sons and their pets enjoy",
+    "h": 0.01882287848810238,
+    "x": 0.3050922695229321,
+    "y": 0.21573030290813866,
+    "w": 0.17616215515136718
+   },
+   {
+    "t": "A DOG, A CAT AND A MOUSE",
+    "h": 0.01805054208506718,
+    "x": 0.3037790723561841,
+    "y": 0.3465703968357825,
+    "w": 0.1613372039794922
+   },
+   {
+    "t": "SFX: Cat screeching",
+    "h": 0.016729288515837215,
+    "x": 0.30504395347132546,
+    "y": 0.16769786885029958,
+    "w": 0.1020956039428711
+   },
+   {
+    "t": "the food so much, that they can't",
+    "h": 0.01640917558847743,
+    "x": 0.30523255789759,
+    "y": 0.20036101064187806,
+    "w": 0.16424418640136718
+   },
+   {
+    "t": "波爐，煮出嚟嘅中西美食，比一般",
+    "h": 0.016270152974572905,
+    "x": 0.3052325603397961,
+    "y": 0.11913357382260836,
+    "w": 0.17732557678222655
+   },
+   {
+    "t": "微波爐更加好，自然叫座又叫好。",
+    "h": 0.01624997239675574,
+    "x": 0.30523256036823054,
+    "y": 0.09927797814986739,
+    "w": 0.1773255767822266
+   },
+   {
+    "t": "M.V.O.：用全新東芝美味燒燒烤微",
+    "h": 0.016245487758091537,
+    "x": 0.3052325570330013,
+    "y": 0.1353790611865464,
+    "w": 0.1729651184082031
+   },
+   {
+    "t": "barbeque some food for her sons.",
+    "h": 0.014906832298136719,
+    "x": 0.3052325612385132,
+    "y": 0.2993788818032318,
+    "w": 0.1686046447753906
+   },
+   {
+    "t": "However, the taste is so bad that her",
+    "h": 0.014906832298136719,
+    "x": 0.3052325575288895,
+    "y": 0.2832298138718867,
+    "w": 0.18023255920410158
+   },
+   {
+    "t": "dog, the cat and the mouse.After",
+    "h": 0.014440433431115896,
+    "x": 0.30523255504578894,
+    "y": 0.25090252697356397,
+    "w": 0.1671511688232422
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses animals to represent picky eaters, highlighting the product's ability to make food appealing to everyone."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "A DOG, A CAT AND A MOUSE",
+   "why_it_won": "Cleverly uses animals to exaggerate the poor taste of food, highlighting the product's benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses humor and a narrative to highlight the product's benefit, making it memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Pets prefer microwave food over human cooking—clever visual irony wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "A DOG, A CAT AND A MOUSE",
+   "why_it_won": "Visual pun on pets rejecting food until microwave saves dinner."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Pets enjoy food so much, humans can't compete—clever twist on family meals."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey the message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "A DOG, A CAT AND A MOUSE",
+   "why_it_won": "Clever use of color change to convey humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on pets and food preferences."
+  }
+ }
+}

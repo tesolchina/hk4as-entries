@@ -1,0 +1,162 @@
+{
+ "id": "1037",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Sunday ",
+ "title": "Moon & Cloud",
+ "md5": "9ba608e26f0495263812114747cd26ba",
+ "px": 896,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/068.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:01:11",
+ "A": {
+  "px_w": 896,
+  "px_h": 1465,
+  "aspect": 0.612,
+  "white_share": 0.52,
+  "dark_share": 0.109,
+  "saturation": 0.265,
+  "edge_density": 0.025,
+  "text_area": 0.11,
+  "h_seams": 45,
+  "v_seams": 20,
+  "dominant": "#989BAD"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 41,
+  "ocr_zh": 13,
+  "ocr_latin": 14,
+  "zh_share": 0.481,
+  "headline_h": 0.0166,
+  "median_h": 0.0161,
+  "type_ratio": 1.03,
+  "text_coverage": 0.012,
+  "ocr_text": "22°C90% Is a doudy night. 1|男旁白：今晚密雲，冇月光， 有月光！ 2",
+  "blocks": [
+   {
+    "t": "22°C90%",
+    "h": 0.016584117889404282,
+    "x": 0.3253164530966663,
+    "y": 0.9488300341602368,
+    "w": 0.1260891833336525
+   },
+   {
+    "t": "1|男旁白：今晚密雲，冇月光，",
+    "h": 0.016174418926239054,
+    "x": 0.014251782684665466,
+    "y": 0.7398255815232521,
+    "w": 0.36817101871266084
+   },
+   {
+    "t": "有月光！",
+    "h": 0.016058139324188203,
+    "x": 0.054631830474140934,
+    "y": 0.7165000001194608,
+    "w": 0.0950118731829076
+   },
+   {
+    "t": "Is a doudy night.",
+    "h": 0.013081395149231012,
+    "x": 0.17102137827255706,
+    "y": 0.7819767442975294,
+    "w": 0.14489311018800424
+   },
+   {
+    "t": "2",
+    "h": 0.013081395149230901,
+    "x": 0.49406175764321014,
+    "y": 0.7427325583701521,
+    "w": 0.019002375259898008
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a visual pun to represent a cloudy night, creating an engaging and memorable ad."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "It's a cloudy night.",
+   "why_it_won": "Cleverly uses a visual pun to represent a cloudy night, then reveals the brand in a subtle, integrated way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The animation of the moon and clouds is a clever visual pun, transforming the weather report into a playful narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clouds hide moon, then reveal it as 'Sunday'—clever visual pun on weather and mood."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "It's a cloudy night.",
+   "why_it_won": "Visual pun on clouds as sheep, ironic weather report twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clouds hide moon, then reveal sun—clever twist on weather forecast."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of imagery to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "It's a cloudy night.",
+   "why_it_won": "Clever use of imagery to convey weather."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a cloudy night."
+  }
+ }
+}

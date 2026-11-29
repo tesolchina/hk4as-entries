@@ -1,0 +1,141 @@
+{
+ "id": "621",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Nokia ",
+ "title": "Siu Ming",
+ "md5": "07b8754853db606516d1dcf5ecd3295f",
+ "px": 1602,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/041.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:33:19",
+ "A": {
+  "px_w": 1602,
+  "px_h": 823,
+  "aspect": 1.947,
+  "white_share": 0.093,
+  "dark_share": 0.003,
+  "saturation": 0.578,
+  "edge_density": 0.014,
+  "text_area": 0.018,
+  "h_seams": 19,
+  "v_seams": 35,
+  "dominant": "#F9C265"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 58,
+  "ocr_zh": 40,
+  "ocr_latin": 9,
+  "zh_share": 0.816,
+  "headline_h": 0.0318,
+  "median_h": 0.0273,
+  "type_ratio": 1.16,
+  "text_coverage": 0.017,
+  "ocr_text": "每玩小解：就一定益甲NOK1A冷動發器•只菜通與上下9日、后回健疫録、可料果後通目级系統为2多9先進動麼： NOKIA",
+  "blocks": [
+   {
+    "t": "每玩小解：就一定益甲NOK1A冷動發器•只菜通與上下9日、后回健疫録、可料果後通目级系統为2多9先進動麼：",
+    "h": 0.03175641590519174,
+    "x": 0.3982017516920521,
+    "y": 0.06594412466199051,
+    "w": 0.4971948852539062
+   },
+   {
+    "t": "NOKIA",
+    "h": 0.022826491626784073,
+    "x": 0.9011508372287056,
+    "y": 0.07050765817142968,
+    "w": 0.056709953308105465
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses text to mimic a game, highlighting the phone's easy navigation with minimal buttons."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "小明小明小小明",
+   "why_it_won": "Minimalist design with playful text and a clear product message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a playful, memorable jingle to highlight the phone's simple navigation, making it appealing and easy to understand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever typographic pun mimics game controls, highlighting phone’s intuitive UI."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Typographic play mimics game controls; clever, minimal, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever text repetition mimics phone navigation, blending humor and function."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of minimalism to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "小明 小明 小小明",
+   "why_it_won": "Clever use of text and minimalism."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of minimalism and color."
+  }
+ }
+}

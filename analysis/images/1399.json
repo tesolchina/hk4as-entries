@@ -1,0 +1,134 @@
+{
+ "id": "1399",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "GZ Uni-President Ent. Corp.",
+ "title": "Hop-Scotch",
+ "md5": "cdfc1091d1cb8b698ab211a68cd6d496",
+ "px": 1788,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/066.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:29:08",
+ "A": {
+  "px_w": 1788,
+  "px_h": 2387,
+  "aspect": 0.749,
+  "white_share": 0.031,
+  "dark_share": 0.251,
+  "saturation": 0.132,
+  "edge_density": 0.056,
+  "text_area": 0.204,
+  "h_seams": 4,
+  "v_seams": 6,
+  "dominant": "#595853"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 5,
+  "ocr_zh": 2,
+  "ocr_latin": 2,
+  "zh_share": 0.5,
+  "headline_h": 0.0102,
+  "median_h": 0.0102,
+  "type_ratio": 1.0,
+  "text_coverage": 0.0,
+  "ocr_text": "可护P/W",
+  "blocks": [
+   {
+    "t": "可护P/W",
+    "h": 0.01017441821457754,
+    "x": 0.9029126219788262,
+    "y": 0.08575581419477263,
+    "w": 0.04466019274137689
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes nostalgia for childhood play, subtly linking it to the product's benefit of good health."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "体质好不得了!",
+   "why_it_won": "The image evokes nostalgia and childhood, subtly linking the product to health and vitality."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image evokes nostalgia and childhood, subtly linking the product to a sense of well-being and simple joys."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Childhood hopscotch on aged alley evokes nostalgia and product vitality."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "体质好不得了！",
+   "why_it_won": "Childhood hopscotch evokes health; visual pun ties play to product benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Hopscotch on alleyway implies childhood health, ties to product."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of urban space to evoke nostalgia."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Rediscovering Childhood in Urban Spaces",
+   "why_it_won": "Captures nostalgia through urban playfulness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of urban solitude and nostalgia."
+  }
+ }
+}

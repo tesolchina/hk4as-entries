@@ -1,0 +1,148 @@
+{
+ "id": "1614",
+ "year": 2005,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike CHBL - Block the Steps / Block Shot / Recovery Shot",
+ "md5": "bf814460dce3c330ef224f2f807ba00d",
+ "px": 1035,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/185.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:38:35",
+ "A": {
+  "px_w": 1035,
+  "px_h": 1464,
+  "aspect": 0.707,
+  "white_share": 0.069,
+  "dark_share": 0.021,
+  "saturation": 0.282,
+  "edge_density": 0.044,
+  "text_area": 0.139,
+  "h_seams": 10,
+  "v_seams": 1,
+  "dominant": "#78695D"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 31,
+  "ocr_zh": 31,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.6558,
+  "median_h": 0.404,
+  "type_ratio": 1.62,
+  "text_coverage": 0.494,
+  "ocr_text": "盖帽盖掉也们中偏贝 胆大就能寶为 光靠来自无題 中国高中男子监球联赛",
+  "blocks": [
+   {
+    "t": "盖帽盖掉也们中偏贝",
+    "h": 0.6558449096679688,
+    "x": 0.5120281359959465,
+    "y": 0.35540227802076085,
+    "w": 0.49211826351440957
+   },
+   {
+    "t": "胆大就能寶为 光靠来自无題",
+    "h": 0.40402645874023435,
+    "x": 0.4618413952872937,
+    "y": 0.5885575345479424,
+    "w": 0.28754676484319747
+   },
+   {
+    "t": "中国高中男子监球联赛",
+    "h": 0.27062216186523436,
+    "x": 0.7783625139217424,
+    "y": 0.21631716030165227,
+    "w": 0.202276626435837
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold, dynamic illustration with strong cultural references and a clear, aspirational message for basketball players."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "盖帽盖掉他们的偏见",
+   "why_it_won": "Strong visual metaphor and bold graphic style effectively convey a message of defiance and aspiration."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The bold, exaggerated imagery and strong message create a powerful, aspirational call to action for basketball players."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual pun challenges bias, empowers youth through sport."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "盖帽盖掉他们的偏见",
+   "why_it_won": "Bold visual metaphor challenges stereotypes with athletic power and cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual pun challenges bias with basketball power."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Strong visual impact and cultural relevance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Unleash Your Potential with Nike",
+   "why_it_won": "Strong visual impact and cultural relevance."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Strong visual impact and cultural commentary."
+  }
+ }
+}

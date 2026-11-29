@@ -1,0 +1,148 @@
+{
+ "id": "1151",
+ "year": 2001,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Euro RSCG Partnership",
+ "advertiser": "Carrier Hong Kong Ltd ",
+ "title": "Visitor",
+ "md5": "626e4759cf92ff88dc20b2939f762874",
+ "px": 1024,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/083.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:13:01",
+ "A": {
+  "px_w": 1024,
+  "px_h": 1152,
+  "aspect": 0.889,
+  "white_share": 0.221,
+  "dark_share": 0.0,
+  "saturation": 0.099,
+  "edge_density": 0.029,
+  "text_area": 0.111,
+  "h_seams": 34,
+  "v_seams": 13,
+  "dominant": "#7C797C"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 29,
+  "ocr_zh": 5,
+  "ocr_latin": 21,
+  "zh_share": 0.192,
+  "headline_h": 0.041,
+  "median_h": 0.0235,
+  "type_ratio": 1.74,
+  "text_coverage": 0.016,
+  "ocr_text": "Carrier 開利做得到 www.carrer.com.nk",
+  "blocks": [
+   {
+    "t": "Carrier",
+    "h": 0.041006561279296916,
+    "x": 0.6466265689591092,
+    "y": 0.18068741124501808,
+    "w": 0.19519314159826706
+   },
+   {
+    "t": "開利做得到",
+    "h": 0.023500000000000076,
+    "x": 0.6470588233659178,
+    "y": 0.10599999990217268,
+    "w": 0.20424836612525488
+   },
+   {
+    "t": "www.carrer.com.nk",
+    "h": 0.016151162624359228,
+    "x": 0.7745098047495476,
+    "y": 0.026000000057462058,
+    "w": 0.18627450812117718
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Effectively uses a slice-of-life scenario to subtly highlight the product's benefit of comfort and relaxation."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "It subtly conveys the comfort provided by the product through a relatable, everyday scenario."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses a documentary style to show people in a public transport setting, creating a relatable and authentic feel."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Real-life comfort sells air conditioning with subtle storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "開利做得到",
+   "why_it_won": "Real-life comfort story, subtle brand integration, emotional resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Shows real-life comfort with AC, reinforcing brand reliability and everyday trust."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures relatable moments of everyday life."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Stay Comfortable at Home",
+   "why_it_won": "Captures relatable moments of home comfort."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a relatable moment of everyday life."
+  }
+ }
+}

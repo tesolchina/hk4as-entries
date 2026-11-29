@@ -1,0 +1,211 @@
+{
+ "id": "257",
+ "year": 1992,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Government Info Services Dept.",
+ "title": "Waste Minimization - The Will",
+ "md5": "a5daa0595274ea41e78d9a6ef42ef5f1",
+ "px": 891,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/137.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:07:24",
+ "A": {
+  "px_w": 891,
+  "px_h": 1235,
+  "aspect": 0.721,
+  "white_share": 0.944,
+  "dark_share": 0.006,
+  "saturation": 0.001,
+  "edge_density": 0.058,
+  "text_area": 0.202,
+  "h_seams": 25,
+  "v_seams": 17,
+  "dominant": "#F7F7F7"
+ },
+ "B": {
+  "ocr_blocks": 22,
+  "ocr_chars": 443,
+  "ocr_zh": 0,
+  "ocr_latin": 421,
+  "zh_share": 0.0,
+  "headline_h": 0.0366,
+  "median_h": 0.0292,
+  "type_ratio": 1.25,
+  "text_coverage": 0.276,
+  "ocr_text": "GOVERNMENT INFORMATION SERVICES THE WILL MVO： Eoughsl Ne are gathered here fon the reading of the last wll and testament of Mn Chan. （Reads Will） Beng of sound mind L assign my worldly goods as Pollour To my ufe. I leave all the 60.000 rastie bags L have disnosed of m m Lfetime and which are stile mostly intact. To my sona L leave 4 tonnes of mayon air nollutants To my doughters Z leave 7600 tonnes of waste water （Fade under） MVO 2: The werage reron could leare a lot of unwanted legaces in theirn Efetime Eut doun on waste. while you ttle cam",
+  "blocks": [
+   {
+    "t": "mayon air nollutants",
+    "h": 0.036574920654296905,
+    "x": 0.33204213737548677,
+    "y": 0.35652757480132935,
+    "w": 0.34198425546929173
+   },
+   {
+    "t": "a lot of unwanted legaces in theirn",
+    "h": 0.032543701171874995,
+    "x": 0.3304428783739132,
+    "y": 0.13667933706549307,
+    "w": 0.562912643369127
+   },
+   {
+    "t": "To my sona L leave 4 tonnes of",
+    "h": 0.032466621398925755,
+    "x": 0.3344579790164722,
+    "y": 0.39639253557040344,
+    "w": 0.5064349763105711
+   },
+   {
+    "t": "MVO 2: The werage reron could leare",
+    "h": 0.032425182342529335,
+    "x": 0.16516222776977976,
+    "y": 0.17318626604061338,
+    "w": 0.6676259034218968
+   },
+   {
+    "t": "mostly intact.",
+    "h": 0.031641550064086865,
+    "x": 0.33234804547856805,
+    "y": 0.4347606206157234,
+    "w": 0.22038455280616115
+   },
+   {
+    "t": "（Reads Will） Beng of sound mind",
+    "h": 0.03135052490234369,
+    "x": 0.33048463494466496,
+    "y": 0.6208425635189225,
+    "w": 0.5728876164154603
+   },
+   {
+    "t": "To my doughters Z leave 7600 tonnes",
+    "h": 0.03069767475128171,
+    "x": 0.3326612888317168,
+    "y": 0.3224999999176187,
+    "w": 0.6169354866017249
+   },
+   {
+    "t": "Eoughsl Ne are gathered here fon",
+    "h": 0.03058139514923086,
+    "x": 0.3306451672680332,
+    "y": 0.7325000004534157,
+    "w": 0.5362903102922374
+   },
+   {
+    "t": "Efetime Eut doun on waste.",
+    "h": 0.030214610099792427,
+    "x": 0.3303948247267348,
+    "y": 0.10163279194852104,
+    "w": 0.45418075582686807
+   },
+   {
+    "t": "the reading of the last wll and",
+    "h": 0.02950000000000008,
+    "x": 0.3326612949371782,
+    "y": 0.6960000003644813,
+    "w": 0.5282257968939624
+   },
+   {
+    "t": "rastie bags L have disnosed of",
+    "h": 0.029244185447692916,
+    "x": 0.3346774287696801,
+    "y": 0.5100000003863513,
+    "w": 0.49395159378792475
+   },
+   {
+    "t": "L assign my worldly goods as Pollour",
+    "h": 0.029197673797607404,
+    "x": 0.33669355574991705,
+    "y": 0.5843023258103051,
+    "w": 0.6068548236905122
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses an ironic will to highlight the environmental legacy of waste, effectively urging action against pollution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE WILL",
+   "why_it_won": "Clever use of a will format to highlight environmental impact, creating a memorable and impactful message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses irony to highlight the negative environmental legacy we leave behind, urging action against waste."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Uses will format to shock with environmental legacy stats."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE WILL",
+   "why_it_won": "Uses dark humor to expose environmental legacy, making waste personal and urgent."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Uses dark humor to highlight environmental waste legacy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly highlights environmental issues through humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Will",
+   "why_it_won": "Cleverly highlights environmental issues through humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights environmental issues through humor and irony."
+  }
+ }
+}

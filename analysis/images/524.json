@@ -1,0 +1,126 @@
+{
+ "id": "524",
+ "year": 1995,
+ "group": "Special categories",
+ "medal": "Silver",
+ "agency": "Alan Chan Design Co ",
+ "advertiser": "The Swank Shop ",
+ "title": "The Swank Inspiration",
+ "md5": "d57ff36cd7cff2e3ea39f583e1a9a697",
+ "px": 1626,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/072.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:25:18",
+ "A": {
+  "px_w": 1626,
+  "px_h": 2172,
+  "aspect": 0.749,
+  "white_share": 0.234,
+  "dark_share": 0.401,
+  "saturation": 0.232,
+  "edge_density": 0.072,
+  "text_area": 0.295,
+  "h_seams": 8,
+  "v_seams": 5,
+  "dominant": "#7C746E"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The designs are visually appealing and consistent, effectively conveying the brand's message of 'inspiration' through abstract art."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Inspiration",
+   "why_it_won": "Elegant and cohesive design across multiple products, effectively conveying the brand's aspirational message through abstract art."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The consistent branding across different abstract designs creates a cohesive and appealing visual identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant object design with poetic visual puns across themes"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Elegant object design with artistic textures elevates brand perception through tactile storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual puns across nature themes unify brand identity elegantly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of color and design to convey innovation."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Creative Packaging Design for Innovation",
+   "why_it_won": "Unique visual appeal and effective branding."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of color and design in packaging."
+  }
+ }
+}

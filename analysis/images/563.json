@@ -1,0 +1,141 @@
+{
+ "id": "563",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Channel {V}, Star TV",
+ "advertiser": "Channel {V}, Star TV",
+ "title": "The Legend of The Quick Gun Murugun-Villain",
+ "md5": "fa8f91f1cd61c1b002c1344b67ce7c9f",
+ "px": 1193,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/105b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:28:36",
+ "A": {
+  "px_w": 1193,
+  "px_h": 701,
+  "aspect": 1.702,
+  "white_share": 0.27,
+  "dark_share": 0.171,
+  "saturation": 0.249,
+  "edge_density": 0.039,
+  "text_area": 0.128,
+  "h_seams": 0,
+  "v_seams": 7,
+  "dominant": "#938F82"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 6,
+  "ocr_zh": 0,
+  "ocr_latin": 6,
+  "zh_share": 0.0,
+  "headline_h": 0.0824,
+  "median_h": 0.0786,
+  "type_ratio": 1.05,
+  "text_coverage": 0.01,
+  "ocr_text": "WAA NTF",
+  "blocks": [
+   {
+    "t": "WAA",
+    "h": 0.08243392113925652,
+    "x": 0.8976223875938729,
+    "y": 0.785251791324559,
+    "w": 0.08271310424804679
+   },
+   {
+    "t": "NTF",
+    "h": 0.07482993197278909,
+    "x": 0.9302325584424801,
+    "y": 0.6811224478745418,
+    "w": 0.04651162719726565
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "Captures a candid, authentic moment between two individuals, suggesting a narrative without explicit details."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "The image captures a moment of interaction, suggesting a narrative without explicit text, which can be engaging."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "why_it_won": "The image captures a candid moment between two individuals, suggesting a narrative without explicit text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic cultural moment captured with raw, unposed intimacy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Authentic cultural moment captured with raw, unposed intimacy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Authentic cultural moment captured with raw, unposed intimacy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a candid moment of interaction."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Captures a relatable moment of conversation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a moment of connection and conversation."
+  }
+ }
+}

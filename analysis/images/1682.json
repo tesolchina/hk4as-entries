@@ -1,0 +1,134 @@
+{
+ "id": "1682",
+ "year": 2008,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "TBWA\\CHINA",
+ "advertiser": "adidas",
+ "title": "adidas Olympic Print Craft- Sui FeiFei",
+ "md5": "177f0cc4426fe833459b197bcd68b3fb",
+ "px": 578,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/150.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:49:27",
+ "A": {
+  "px_w": 578,
+  "px_h": 417,
+  "aspect": 1.386,
+  "white_share": 0.002,
+  "dark_share": 0.0,
+  "saturation": 0.109,
+  "edge_density": 0.069,
+  "text_area": 0.254,
+  "h_seams": 5,
+  "v_seams": 2,
+  "dominant": "#B2AC9F"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 13,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0.0121,
+  "median_h": 0.0121,
+  "type_ratio": 1.0,
+  "text_coverage": 0.001,
+  "ocr_text": "※112851155504",
+  "blocks": [
+   {
+    "t": "※112851155504",
+    "h": 0.01209678993807084,
+    "x": 0.8066860469690347,
+    "y": 0.8770161211783253,
+    "w": 0.06976744079589847
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually striking exaggeration of support, making the athlete's achievement monumental and inspiring."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Impossible is Nothing",
+   "why_it_won": "Visually striking, it powerfully conveys the idea of collective support and aspiration."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The image powerfully conveys collective support and aspiration, with the central figure elevated by the crowd's hands."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful visual metaphor of collective support lifting athlete to greatness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "用篮球→13亿人",
+   "why_it_won": "Visual metaphor of collective support elevating athlete, powerful and culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Athlete soars above crowd, symbolizing triumph over collective struggle."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful depiction of aspiration and achievement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Reach for greatness",
+   "why_it_won": "Powerful imagery of aspiration and achievement."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the spirit of aspiration and determination."
+  }
+ }
+}

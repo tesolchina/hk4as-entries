@@ -1,0 +1,176 @@
+{
+ "id": "599",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Garden Bread",
+ "title": "Imagination",
+ "md5": "b42310bc3384134dd6897afc6f739207",
+ "px": 1572,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/018.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:31:22",
+ "A": {
+  "px_w": 1572,
+  "px_h": 703,
+  "aspect": 2.236,
+  "white_share": 0.139,
+  "dark_share": 0.439,
+  "saturation": 0.314,
+  "edge_density": 0.047,
+  "text_area": 0.19,
+  "h_seams": 8,
+  "v_seams": 19,
+  "dominant": "#76503B"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 83,
+  "ocr_zh": 71,
+  "ocr_latin": 6,
+  "zh_share": 0.922,
+  "headline_h": 0.0392,
+  "median_h": 0.035,
+  "type_ratio": 1.12,
+  "text_coverage": 0.044,
+  "ocr_text": "何妨以想像力為畫筆 美味材料為色彩 然後鑫情發揮 嘉頓三文浴方包食法多多，只要花點心恩， 加點劉底，配搭簡單材料，便可創出超乎 你想你的三文治，绝化藏干美味新花樣。 Garden",
+  "blocks": [
+   {
+    "t": "何妨以想像力為畫筆",
+    "h": 0.039193469139286896,
+    "x": 0.6453488388239966,
+    "y": 0.7012987014107477,
+    "w": 0.2078488311767578
+   },
+   {
+    "t": "美味材料為色彩",
+    "h": 0.039186206706684934,
+    "x": 0.642441860114292,
+    "y": 0.6263982094335877,
+    "w": 0.2093023223876953
+   },
+   {
+    "t": "然後鑫情發揮",
+    "h": 0.03609924721771174,
+    "x": 0.6438953518609437,
+    "y": 0.554809844098874,
+    "w": 0.20639533996582027
+   },
+   {
+    "t": "你想你的三文治，绝化藏干美味新花樣。",
+    "h": 0.03495037155663405,
+    "x": 0.6423472751089746,
+    "y": 0.3342156788807362,
+    "w": 0.21099238586425784
+   },
+   {
+    "t": "Garden",
+    "h": 0.03176356535363256,
+    "x": 0.9373593891003774,
+    "y": 0.053377596996334264,
+    "w": 0.048347099304199226
+   },
+   {
+    "t": "加點劉底，配搭簡單材料，便可創出超乎",
+    "h": 0.029278886398212967,
+    "x": 0.6409883721971905,
+    "y": 0.40584415573125343,
+    "w": 0.21075581359863282
+   },
+   {
+    "t": "嘉頓三文浴方包食法多多，只要花點心恩，",
+    "h": 0.02619192904273937,
+    "x": 0.6438953517781353,
+    "y": 0.4805194804181986,
+    "w": 0.2078488311767578
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a slice of bread as a blank canvas, inspiring creativity in sandwich making."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "何妨以想像力為畫筆 美味材料為色彩 然後盡情發揮",
+   "why_it_won": "Cleverly uses a visual pun to suggest creativity and versatility with a common product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun of bread as a canvas, inviting creativity with sandwiches. Clear, aspirational message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bread as canvas inspires culinary creativity through clever visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "何妨以想像力為畫筆",
+   "why_it_won": "Visual pun elevates bread to art, inspiring culinary creativity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual pun: bread as canvas inspires culinary artistry."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of bread as an artistic medium."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Artistry in Every Slice",
+   "why_it_won": "Clever use of bread as art representation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of bread as art."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "1113",
+ "year": 2001,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Nokia ",
+ "title": "Lost Dog",
+ "md5": "fb43ed3cd5c5c9fe5ff352ad570ae3ef",
+ "px": 1040,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/029.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:10:28",
+ "A": {
+  "px_w": 1040,
+  "px_h": 1199,
+  "aspect": 0.867,
+  "white_share": 0.212,
+  "dark_share": 0.0,
+  "saturation": 0.067,
+  "edge_density": 0.028,
+  "text_area": 0.127,
+  "h_seams": 27,
+  "v_seams": 14,
+  "dominant": "#7D7C7B"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 21,
+  "ocr_zh": 8,
+  "ocr_latin": 13,
+  "zh_share": 0.381,
+  "headline_h": 0.0289,
+  "median_h": 0.0178,
+  "type_ratio": 1.63,
+  "text_coverage": 0.007,
+  "ocr_text": "NOKIA Proeshon 對攤露穀旺角全灣",
+  "blocks": [
+   {
+    "t": "Proeshon",
+    "h": 0.02888268661499027,
+    "x": 0.7484740623733153,
+    "y": 0.18588821033084046,
+    "w": 0.07837071578257915
+   },
+   {
+    "t": "NOKIA",
+    "h": 0.01776592445373537,
+    "x": 0.6481957195492948,
+    "y": 0.19024494476935816,
+    "w": 0.08216802471649276
+   },
+   {
+    "t": "對攤露穀旺角全灣",
+    "h": 0.01465116262435906,
+    "x": 0.6348408746082764,
+    "y": 0.09000000006135478,
+    "w": 0.21273031091745054
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a series of candid shots to tell a story, implying the phone's camera quality."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "",
+   "why_it_won": "The ad uses a narrative sequence to imply the product's utility in a real-world scenario."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a narrative sequence to tell a story, creating engagement and emotional connection with the viewer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional narrative through fragmented real-life imagery"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "",
+   "why_it_won": "Subtle storytelling through fragmented visuals and brand integration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional narrative through fragmented visuals and subtle branding."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures emotional urgency in a relatable urban setting."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Missing Dog: A Community's Search",
+   "why_it_won": "Emotional storytelling through visual narrative."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a poignant moment of loss and longing."
+  }
+ }
+}

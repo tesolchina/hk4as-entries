@@ -1,0 +1,148 @@
+{
+ "id": "4289",
+ "year": 2025,
+ "group": "Promo & Direct",
+ "medal": "Merit",
+ "agency": "Saatchi & Saatchi Hong Kong",
+ "advertiser": "The Hongkong Bank Foundation",
+ "title": "Soulfull Playmate",
+ "md5": "49289b5b15eadbb5220ee8af9e7a8c03",
+ "px": 7812,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2025/J-182-0107_1__b_Playmate_%20Gameset%20Photo%201%20Compressed.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T03:00:38",
+ "A": {
+  "px_w": 7812,
+  "px_h": 5208,
+  "aspect": 1.5,
+  "white_share": 0.35,
+  "dark_share": 0.001,
+  "saturation": 0.195,
+  "edge_density": 0.053,
+  "text_area": 0.223,
+  "h_seams": 10,
+  "v_seams": 23,
+  "dominant": "#B5BEC7"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 38,
+  "ocr_zh": 13,
+  "ocr_latin": 25,
+  "zh_share": 0.342,
+  "headline_h": 0.056,
+  "median_h": 0.0157,
+  "type_ratio": 3.57,
+  "text_coverage": 0.015,
+  "ocr_text": "餈貵友得玩 滙豐銀行慈善基金 The Hongkong Bank Foundation",
+  "blocks": [
+   {
+    "t": "餈貵友得玩",
+    "h": 0.05599844455718983,
+    "x": 0.28025798485580894,
+    "y": 0.49564303334615956,
+    "w": 0.2302514636327349
+   },
+   {
+    "t": "The Hongkong Bank Foundation",
+    "h": 0.015670198769796473,
+    "x": 0.3079897139004078,
+    "y": 0.44207540800428724,
+    "w": 0.10056529726300922
+   },
+   {
+    "t": "滙豐銀行慈善基金",
+    "h": 0.013071896064849153,
+    "x": 0.32703488259213803,
+    "y": 0.4553376903273638,
+    "w": 0.06395349048432852
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The design effectively uses a familiar pattern to evoke a sense of nostalgia and community, making the product approachable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "餐餐友得玩",
+   "why_it_won": "The design effectively uses a familiar pattern to evoke a sense of local culture and nostalgia."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The clean design and clear branding make it visually appealing and professional."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on food boxes and community play, clean execution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "餐餐友得玩",
+   "why_it_won": "Clean design, smart pattern, strong brand integration, cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean geometric design with cultural typography and brand synergy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcases the importance of community support."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Food Angel: A Culinary Journey",
+   "why_it_won": "Strong visual identity and clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcases design and branding effectively."
+  }
+ }
+}

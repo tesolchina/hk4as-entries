@@ -1,0 +1,155 @@
+{
+ "id": "833",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Helping Hands ",
+ "title": "Helmet",
+ "md5": "50852071141c15fc6dbcf9d18de45b2a",
+ "px": 1086,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/032.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:45:00",
+ "A": {
+  "px_w": 1086,
+  "px_h": 1752,
+  "aspect": 0.62,
+  "white_share": 0.92,
+  "dark_share": 0.007,
+  "saturation": 0.041,
+  "edge_density": 0.034,
+  "text_area": 0.109,
+  "h_seams": 37,
+  "v_seams": 24,
+  "dominant": "#F4EFED"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 139,
+  "ocr_zh": 0,
+  "ocr_latin": 133,
+  "zh_share": 0.0,
+  "headline_h": 0.05,
+  "median_h": 0.0267,
+  "type_ratio": 1.87,
+  "text_coverage": 0.06,
+  "ocr_text": "LIFE SAVER Buy a delicious cookie far only $35 and you'll be helping us help an elderly person enjoy a better life. L teping tland. tteping tfe siterty fo wlp thxnselves",
+  "blocks": [
+   {
+    "t": "L teping tland. tteping tfe siterty fo wlp thxnselves",
+    "h": 0.04995884704589848,
+    "x": 0.05645843286573911,
+    "y": 0.06869339871806024,
+    "w": 0.47395181963520666
+   },
+   {
+    "t": "helping us help an elderly person enjoy a better life.",
+    "h": 0.028782945632934598,
+    "x": 0.2549423487508226,
+    "y": 0.13995999361370515,
+    "w": 0.6001214304277973
+   },
+   {
+    "t": "Buy a delicious cookie far only $35 and you'll be",
+    "h": 0.02454929351806645,
+    "x": 0.2574531090523846,
+    "y": 0.17063446588356235,
+    "w": 0.5998433266916583
+   },
+   {
+    "t": "LIFE SAVER",
+    "h": 0.01882029151916509,
+    "x": 0.4189941961611064,
+    "y": 0.31270807342051554,
+    "w": 0.25569401402627273
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using a cookie as hair for a character, effectively linking the product to the \"Life Saver\" message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "LIFE SAVER",
+   "why_it_won": "Clever visual pun combines product and cause, clear call to action, and heartwarming message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using a cookie as hair for a drawn character, effectively linking the product to the \"Life Saver\" message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun links cookie to elderly care with warmth and wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "LIFE SAVER",
+   "why_it_won": "Clever visual pun links cookie to life-saving charity, making giving feel joyful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun links cookie to life-saving aid for elderly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to promote a charitable cause."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "LIFE SAVER",
+   "why_it_won": "Clever use of humor to promote a charitable cause."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of a cookie to convey a message."
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "1398",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nike ",
+ "title": "Perfume Sampler:New Fragrance",
+ "md5": "061812152f709c14fa0d20c059bcae7e",
+ "px": 1150,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/065.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:28:58",
+ "A": {
+  "px_w": 1150,
+  "px_h": 716,
+  "aspect": 1.606,
+  "white_share": 0.054,
+  "dark_share": 0.009,
+  "saturation": 0.197,
+  "edge_density": 0.043,
+  "text_area": 0.156,
+  "h_seams": 3,
+  "v_seams": 11,
+  "dominant": "#707D78"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly subverts beauty norms by promoting exercise over cosmetics, using a perfume strip to deliver an impactful message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "YOUR SWEAT IS THE BEST FRAGRANCE",
+   "why_it_won": "Cleverly subverts beauty norms by promoting exercise over cosmetics, using an unexpected medium for the message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly subverts expectations by promoting sweat as a fragrance, challenging traditional beauty norms with a unique product distribution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Reframes sweat as beauty—clever, tactile, and empowering."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "YOUR SWEAT IS YOUR FRAGRANCE",
+   "why_it_won": "Reframes sweat as beauty; clever, tactile, and empowering visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Reframes sweat as beauty, cleverly linking fitness to fragrance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative approach to changing perceptions of beauty."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "YOUR SWEAT IS YOUR FRAGRANCE",
+   "why_it_won": "Effective visual storytelling of beauty perception."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative approach to beauty perception."
+  }
+ }
+}

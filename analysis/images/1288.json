@@ -1,0 +1,148 @@
+{
+ "id": "1288",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "BBDO CNUAC Advertising Co Ltd ",
+ "advertiser": "Bayer China Co Ltd ",
+ "title": "Mosquito Coil",
+ "md5": "eb927003c88c7bb9e95e3ac2e9b3de3c",
+ "px": 2268,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/107.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:20:59",
+ "A": {
+  "px_w": 2268,
+  "px_h": 1205,
+  "aspect": 1.882,
+  "white_share": 0.241,
+  "dark_share": 0.021,
+  "saturation": 0.132,
+  "edge_density": 0.023,
+  "text_area": 0.073,
+  "h_seams": 14,
+  "v_seams": 22,
+  "dominant": "#909487"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 43,
+  "ocr_zh": 2,
+  "ocr_latin": 39,
+  "zh_share": 0.049,
+  "headline_h": 0.0471,
+  "median_h": 0.044,
+  "type_ratio": 1.07,
+  "text_coverage": 0.021,
+  "ocr_text": "拜高 Baygor Mosquito Health Warning: SMOKING KILIS.",
+  "blocks": [
+   {
+    "t": "Mosquito Health Warning: SMOKING KILIS.",
+    "h": 0.047122632686178556,
+    "x": 0.30078433758450623,
+    "y": 0.06887687313947233,
+    "w": 0.38823564048376874
+   },
+   {
+    "t": "拜高",
+    "h": 0.043987710677569125,
+    "x": 0.014534883730120473,
+    "y": 0.9286898843082516,
+    "w": 0.03924418589004974
+   },
+   {
+    "t": "Baygor",
+    "h": 0.03316749585406298,
+    "x": 0.014534883518845566,
+    "y": 0.8988391379311539,
+    "w": 0.03924418589004974
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a familiar health warning in an unexpected context to highlight the product's effectiveness against mosquitoes."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Mosquito Health Warning: SMOKING KILLS.",
+   "why_it_won": "Clever visual pun on a mosquito coil resembling a cigarette, with a well-known health warning."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a mosquito coil to mimic a cigarette, creating a strong visual pun that links mosquito coil smoke to the dangers of smoking."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Mosquito coil mimics cigarette, delivering lethal health warning with dark irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Mosquito Health Warning: SMOKING KILLS.",
+   "why_it_won": "Visual pun equates mosquito coil with cigarette, delivering anti-smoking message with dark humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Mosquito coil mimics cigarette, warning 'SMOKING KILLS' with dark irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun highlighting health risks."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Mosquito Health Warning: SMOKING KILLS.",
+   "why_it_won": "Clever visual pun highlighting health risks."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey a serious message."
+  }
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "id": "4039",
+ "year": 2023,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Cheil HK",
+ "advertiser": "Samsung",
+ "title": "Playroom",
+ "md5": "d430268ae890d0d93b51989c9be00b72",
+ "px": 1520,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/A-5-0050_1__bSamsung%20POWERbot%20Playroom%205Mb.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:50:40",
+ "A": {
+  "px_w": 1520,
+  "px_h": 1075,
+  "aspect": 1.414,
+  "white_share": 0.04,
+  "dark_share": 0.035,
+  "saturation": 0.313,
+  "edge_density": 0.087,
+  "text_area": 0.301,
+  "h_seams": 1,
+  "v_seams": 11,
+  "dominant": "#A37B7B"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 49,
+  "ocr_zh": 0,
+  "ocr_latin": 48,
+  "zh_share": 0.0,
+  "headline_h": 0.0281,
+  "median_h": 0.0186,
+  "type_ratio": 1.51,
+  "text_coverage": 0.011,
+  "ocr_text": "SAMSUNG COVERS A SLNOOK AND CRANNY POWERbot™ Robot Vacuum",
+  "blocks": [
+   {
+    "t": "SAMSUNG",
+    "h": 0.028094357783251422,
+    "x": 0.02462558907743238,
+    "y": 0.9459117533665546,
+    "w": 0.10917905426025391
+   },
+   {
+    "t": "SLNOOK AND CRANNY",
+    "h": 0.02713541330340219,
+    "x": 0.5254602922164323,
+    "y": 0.33484580414696263,
+    "w": 0.11447434234619147
+   },
+   {
+    "t": "POWERbot™",
+    "h": 0.01856762347835128,
+    "x": 0.37354650987084076,
+    "y": 0.02669404537224973,
+    "w": 0.09156977081298828
+   },
+   {
+    "t": "Robot Vacuum",
+    "h": 0.01856762347835128,
+    "x": 0.5363372110235135,
+    "y": 0.02669404537988329,
+    "w": 0.1191860427856446
+   },
+   {
+    "t": "COVERS A",
+    "h": 0.013824990311640195,
+    "x": 0.48237145565349193,
+    "y": 0.3825609862575249,
+    "w": 0.0498139114379883
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly visualizes a robot vacuum's ability to clean every nook and cranny with an exaggerated, playful room design."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visually striking and clearly communicates the product's benefit of cleaning every nook and cranny."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The exaggerated, intricate rug highlights the robot vacuum's ability to clean every nook and cranny."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever 3D carpet maze visualizes vacuum’s thorough cleaning power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Covers every nook and cranny",
+   "why_it_won": "Visually stunning exaggeration of cleaning reach; clever spatial metaphor wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly visualizes vacuum’s reach in chaotic kid’s room with maze design."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of a vacuum's efficiency."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Covers every nook and cranny",
+   "why_it_won": "Creative representation of product functionality"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a vacuum's cleaning path."
+  }
+ }
+}

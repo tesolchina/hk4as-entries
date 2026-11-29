@@ -1,0 +1,148 @@
+{
+ "id": "546",
+ "year": 1995,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Hong Kong Chingying Institute Of Fine Arts",
+ "title": "The Qi Gong Of Air-Conditioners",
+ "md5": "e3f188eb3ceb1a4b19be495c1835c87b",
+ "px": 1104,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1995/092a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:27:24",
+ "A": {
+  "px_w": 1104,
+  "px_h": 1530,
+  "aspect": 0.722,
+  "white_share": 0.825,
+  "dark_share": 0.038,
+  "saturation": 0.091,
+  "edge_density": 0.121,
+  "text_area": 0.398,
+  "h_seams": 2,
+  "v_seams": 5,
+  "dominant": "#E9E5DD"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 16,
+  "ocr_zh": 15,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.1527,
+  "median_h": 0.077,
+  "type_ratio": 1.98,
+  "text_coverage": 0.122,
+  "ocr_text": "藥功心法照 （第三式 定溫器然制謝照",
+  "blocks": [
+   {
+    "t": "藥功心法照",
+    "h": 0.15272092437744134,
+    "x": 0.1307847044335726,
+    "y": 0.8037790735703579,
+    "w": 0.7545271685909367
+   },
+   {
+    "t": "定溫器然制謝照",
+    "h": 0.07703488159179683,
+    "x": 0.7806840998928414,
+    "y": 0.1962209317785929,
+    "w": 0.018108661154961014
+   },
+   {
+    "t": "（第三式",
+    "h": 0.030709302902221625,
+    "x": 0.6981891348625526,
+    "y": 0.7439999996868891,
+    "w": 0.17303822905733313
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, instructional illustration with detailed annotations for traditional exercise."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "棄功心法 圖解",
+   "why_it_won": "Clear, instructional illustration with detailed annotations, effectively communicating a complex exercise."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear instructional illustration with detailed annotations, effectively conveying the exercise steps and benefits."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear instructional design blends tradition with modern clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "圖解功心法",
+   "why_it_won": "Clever visual pun on 'qigong' with diagrammatic clarity and cultural wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear instructional diagram blends tradition with practical health guidance."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique visual representation of traditional techniques."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Understanding the Art of Movement",
+   "why_it_won": "Effective visual explanation of a complex concept."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Illustrates a traditional technique with clarity and detail."
+  }
+ }
+}

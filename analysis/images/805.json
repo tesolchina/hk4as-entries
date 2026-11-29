@@ -1,0 +1,134 @@
+{
+ "id": "805",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Just Gold ",
+ "title": "Grave",
+ "md5": "253e3d2d000dff49650842a91b429c03",
+ "px": 1170,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/014.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:43:16",
+ "A": {
+  "px_w": 1170,
+  "px_h": 1473,
+  "aspect": 0.794,
+  "white_share": 0.078,
+  "dark_share": 0.033,
+  "saturation": 0.476,
+  "edge_density": 0.08,
+  "text_area": 0.269,
+  "h_seams": 0,
+  "v_seams": 1,
+  "dominant": "#7CA2C2"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 7,
+  "ocr_zh": 5,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0178,
+  "median_h": 0.0178,
+  "type_ratio": 1.0,
+  "text_coverage": 0.003,
+  "ocr_text": "是戀愛成送？！",
+  "blocks": [
+   {
+    "t": "是戀愛成送？！",
+    "h": 0.017797407150268563,
+    "x": 0.43115531048632205,
+    "y": 0.7647397132470672,
+    "w": 0.14684533952765866
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses tombstone imagery to ironically question love's longevity, then offers a solution with jewelry."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "是戀愛墳墓?! 還是至死不渝的愛慕?",
+   "why_it_won": "Cleverly uses funerary imagery to question the nature of love, promoting wedding jewelry with a provocative twist."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses irony to challenge traditional views on love and marriage, promoting self-choice and modern values."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Romantic irony elevates jewelry into eternal love symbol."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "是戀愛墳墓？！還是至死不渝的愛慕？",
+   "why_it_won": "Visual pun on love and death, ironic text-image contrast, bold romantic framing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Romantic irony elevates jewelry into eternal love symbol."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey a deeper message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "定想受損？！",
+   "why_it_won": "Creative use of irony and visual elements."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of color and symbolism to convey a message."
+  }
+ }
+}

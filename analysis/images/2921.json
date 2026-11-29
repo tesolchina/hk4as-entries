@@ -1,0 +1,126 @@
+{
+ "id": "2921",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong Ltd",
+ "advertiser": "Liby",
+ "title": "Roach at Pier",
+ "md5": "e4b67a5834adca08b6d35a1c7018eb75",
+ "px": 3175,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/A-4-0411.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:46:46",
+ "A": {
+  "px_w": 3175,
+  "px_h": 2531,
+  "aspect": 1.254,
+  "white_share": 0.0,
+  "dark_share": 0.702,
+  "saturation": 0.223,
+  "edge_density": 0.012,
+  "text_area": 0.043,
+  "h_seams": 27,
+  "v_seams": 34,
+  "dominant": "#1E2126"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly personifies cockroaches as leaving due to a clean kitchen, creating a memorable and humorous visual metaphor."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly personifies cockroaches as fleeing a clean kitchen, creating a memorable and humorous visual."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The personified cockroach fishing for a boat creates a humorous and memorable image, effectively conveying the product's cleaning power."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cockroach fleeing with suitcase—clever visual metaphor for pest control."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "LIBY. For cleaner kitchens.",
+   "why_it_won": "Personified cockroach fleeing with suitcase—darkly humorous, memorable, and on-brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cockroach fleeing with suitcase—dark humor highlights product’s power."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey cleanliness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "LIBY. For cleaner kitchens.",
+   "why_it_won": "Clever use of humor to convey cleanliness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor to convey a cleaning message."
+  }
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "id": "927",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "President Enterprises Corp ",
+ "title": "Rascal",
+ "md5": "a8b870c6fdb3652cd2fb5435c02bdd5e",
+ "px": 1254,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/089.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:50:55",
+ "A": {
+  "px_w": 1254,
+  "px_h": 1740,
+  "aspect": 0.721,
+  "white_share": 0.389,
+  "dark_share": 0.076,
+  "saturation": 0.17,
+  "edge_density": 0.109,
+  "text_area": 0.374,
+  "h_seams": 11,
+  "v_seams": 3,
+  "dominant": "#9EA09A"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 193,
+  "ocr_zh": 3,
+  "ocr_latin": 152,
+  "zh_share": 0.019,
+  "headline_h": 0.1365,
+  "median_h": 0.0191,
+  "type_ratio": 7.16,
+  "text_coverage": 0.057,
+  "ocr_text": "1.VO1: Hey, wait for Brother Man！ 2. VO2: Shouldn't you wait for \"Slasher\" Lung？ 3.VO3： “Big\" Wei isn't here yet！ 4. VO4: Have you seen \"Fingers\" Kai？ 來一安 5. VO: Why should eating be so much troubles？ 6. Let's have one. Break the rules.",
+  "blocks": [
+   {
+    "t": "來一安",
+    "h": 0.1364531707763672,
+    "x": 0.656083521301706,
+    "y": 0.1186130855703097,
+    "w": 0.146082577857495
+   },
+   {
+    "t": "3.VO3： “Big\" Wei isn't here yet！",
+    "h": 0.02036683464050293,
+    "x": 0.029983220621307552,
+    "y": 0.3790032283521092,
+    "w": 0.27668626761469534
+   },
+   {
+    "t": "1.VO1: Hey, wait for Brother Man！",
+    "h": 0.02032558250427241,
+    "x": 0.03202136412136262,
+    "y": 0.7183236954861312,
+    "w": 0.3029402522538141
+   },
+   {
+    "t": "4. VO4: Have you seen \"Fingers\" Kai？",
+    "h": 0.019065867424011174,
+    "x": 0.5119782996630214,
+    "y": 0.37802484640099276,
+    "w": 0.3309076020853199
+   },
+   {
+    "t": "2. VO2: Shouldn't you wait for \"Slasher\" Lung？",
+    "h": 0.01749999999999996,
+    "x": 0.5120967686376278,
+    "y": 0.7179999996497587,
+    "w": 0.40524194640690014
+   },
+   {
+    "t": "6. Let's have one. Break the rules.",
+    "h": 0.016186046123504605,
+    "x": 0.510080640470696,
+    "y": 0.04050000042602531,
+    "w": 0.30241935825215627
+   },
+   {
+    "t": "5. VO: Why should eating be so much troubles？",
+    "h": 0.016139534473419204,
+    "x": 0.028225814061447505,
+    "y": 0.04200000031052631,
+    "w": 0.4233870803896498
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the frustration of waiting for others to eat, offering instant noodles as a solution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Why should eating be so much troubles? Let's have one. Break the rules.",
+   "why_it_won": "Cleverly uses a relatable, frustrating social situation to highlight the convenience of instant noodles."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a narrative sequence to build anticipation and then subverts it with the instant noodle, creating a humorous and relatable scenario."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Edgy character + food puns break dining norms, driving brand rebellion."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Let's have one. Break the rules.",
+   "why_it_won": "Subverts gangster tropes to sell instant noodles with humor and visual punch."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humor through gangster tropes applied to instant noodles."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative storytelling through humor and relatable scenarios."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Let's have one. Break the rules.",
+   "why_it_won": "Clever use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a humorous moment in a relatable setting."
+  }
+ }
+}

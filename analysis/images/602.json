@@ -1,0 +1,135 @@
+{
+ "id": "602",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Swire Loxley Ltd ",
+ "title": "Can-Opener",
+ "md5": "6cd15a1566acae6a11cd472962ae94ba",
+ "px": 1002,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/022.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:31:44",
+ "A": {
+  "px_w": 1002,
+  "px_h": 1338,
+  "aspect": 0.749,
+  "white_share": 0.941,
+  "dark_share": 0.001,
+  "saturation": 0.04,
+  "edge_density": 0.006,
+  "text_area": 0.018,
+  "h_seams": 53,
+  "v_seams": 38,
+  "dominant": "#F8F6EF"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 17,
+  "ocr_zh": 0,
+  "ocr_latin": 17,
+  "zh_share": 0.0,
+  "headline_h": 0.0184,
+  "median_h": 0.0152,
+  "type_ratio": 1.21,
+  "text_coverage": 0.004,
+  "ocr_text": "TROIAN FORM FITTING",
+  "blocks": [
+   {
+    "t": "TROIAN",
+    "h": 0.018354814529418895,
+    "x": 0.8429114132922978,
+    "y": 0.040241197411033935,
+    "w": 0.12425469269898926
+   },
+   {
+    "t": "FORM FITTING",
+    "h": 0.01200000000000001,
+    "x": 0.841085268771406,
+    "y": 0.026000000021289105,
+    "w": 0.11240310567084233
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 202 (char 201)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "FORM FITTING",
+   "why_it_won": "Clever visual pun for a sensitive product, using a common object to imply the product's benefit without being explicit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The visual pun of a form-fitting object effectively communicates the product's key benefit in a simple, memorable way."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun on Trojan condom shape, clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on Trojan’s form-fitting claim with suggestive object."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: tool shaped like Trojan condom, clever brand association."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey a strong message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Form Fitting",
+   "why_it_won": "Clever use of imagery to convey a strong message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of everyday object to convey a deeper message."
+  }
+ }
+}

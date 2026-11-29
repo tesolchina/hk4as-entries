@@ -1,0 +1,211 @@
+{
+ "id": "311",
+ "year": 1993,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "BSB Hong Kong",
+ "advertiser": "Friends of the Earth (HK)",
+ "title": "Wipe",
+ "md5": "152222548d84b41cc7b9ae2b916ae22b",
+ "px": 1095,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/152.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:11:01",
+ "A": {
+  "px_w": 1095,
+  "px_h": 1132,
+  "aspect": 0.967,
+  "white_share": 0.567,
+  "dark_share": 0.006,
+  "saturation": 0.09,
+  "edge_density": 0.063,
+  "text_area": 0.223,
+  "h_seams": 13,
+  "v_seams": 6,
+  "dominant": "#CFDFDD"
+ },
+ "B": {
+  "ocr_blocks": 24,
+  "ocr_chars": 463,
+  "ocr_zh": 68,
+  "ocr_latin": 373,
+  "zh_share": 0.154,
+  "headline_h": 0.05,
+  "median_h": 0.0135,
+  "type_ratio": 3.69,
+  "text_coverage": 0.092,
+  "ocr_text": "你正在呼吸的空氣 有多骯髒？ 試試這個簡單實驗 弄一張濕紙巾，在電視 螢光幕上抹一下 可惜，要清潔我們的肺部， 絕非如此簡單！ Wipe Open on wiute sereen. Supercaption: Just How Dirty Is The Air You're Breathing？ Supercaption: Try this Simple Test. Supercaption: Moisten A Tissue And Wipe It Across Your TV Screen. A hand on the inside of the screen does this, leaving a cleaner, whiter streak in the middle of the screen. And the filthy tisste in the corner. Supercaption: Shame You Can t Do The Same Thng With Your Lungs. Supercaption: Jomn The Fight Against Pollution-Join Friends Of The Earth. 請加入對抗污染的行列 加入地球之友",
+  "blocks": [
+   {
+    "t": "絕非如此簡單！",
+    "h": 0.049984348297119174,
+    "x": 0.30472411799605437,
+    "y": 0.19448457024521815,
+    "w": 0.18484605948952143
+   },
+   {
+    "t": "可惜，要清潔我們的肺部，",
+    "h": 0.04300682258605959,
+    "x": 0.24608227947772643,
+    "y": 0.23938834648056173,
+    "w": 0.3081069835832472
+   },
+   {
+    "t": "加入地球之友",
+    "h": 0.03719832992553718,
+    "x": 0.677079461780182,
+    "y": 0.09113920714810919,
+    "w": 0.16986510031225766
+   },
+   {
+    "t": "請加入對抗污染的行列",
+    "h": 0.03656976699829095,
+    "x": 0.6231231200841832,
+    "y": 0.15843023353931518,
+    "w": 0.27777778128433617
+   },
+   {
+    "t": "弄一張濕紙巾，在電視",
+    "h": 0.0318831605911255,
+    "x": 0.06444371173912293,
+    "y": 0.4728666755080223,
+    "w": 0.2029323952644293
+   },
+   {
+    "t": "試試這個簡單實驗",
+    "h": 0.03064083480834967,
+    "x": 0.07794119012428913,
+    "y": 0.6592263175354982,
+    "w": 0.17292566309300672
+   },
+   {
+    "t": "螢光幕上抹一下",
+    "h": 0.02950558090209965,
+    "x": 0.0914331553277091,
+    "y": 0.4420989226939016,
+    "w": 0.15046052824255107
+   },
+   {
+    "t": "你正在呼吸的空氣",
+    "h": 0.028186109542846616,
+    "x": 0.08253249519118518,
+    "y": 0.879075550111885,
+    "w": 0.16676684027497252
+   },
+   {
+    "t": "有多骯髒？",
+    "h": 0.02761627960205071,
+    "x": 0.1126126120612298,
+    "y": 0.845930232489257,
+    "w": 0.10810811024047473
+   },
+   {
+    "t": "Supercaption: Try this Simple Test.",
+    "h": 0.014458165168762194,
+    "x": 0.6004637786313207,
+    "y": 0.43398932286778136,
+    "w": 0.17740955372507594
+   },
+   {
+    "t": "Supercaption: Just How Dirty Is The",
+    "h": 0.013881607055664102,
+    "x": 0.6005084158975023,
+    "y": 0.4602963886523814,
+    "w": 0.1818672977041188
+   },
+   {
+    "t": "And the filthy tisste in the corner.",
+    "h": 0.013552797794342042,
+    "x": 0.6004975420369297,
+    "y": 0.35477877680200187,
+    "w": 0.17288817097013964
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses a simple, relatable demonstration to highlight a serious environmental issue and call to action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "你正在呼吸的空氣有多骯髒?",
+   "why_it_won": "Cleverly uses a common household item to illustrate an invisible problem, making it tangible and urgent."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a simple, relatable experiment to highlight air pollution's invisible threat, creating an urgent call to action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor for perseverance and ambition in urban climb."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "你正在呼吸的空氣有多骯髒？",
+   "why_it_won": "Simple visual metaphor makes invisible pollution shockingly tangible."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual metaphor links screen dirt to lung pollution, urging action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative approach to raise awareness about air pollution."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "How Dirty Is The Air You're Breathing?",
+   "why_it_won": "Effective visual metaphor for air pollution awareness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about air pollution in a creative way."
+  }
+ }
+}

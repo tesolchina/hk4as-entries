@@ -1,0 +1,204 @@
+{
+ "id": "2952",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Publicis Worldwide Hong Kong",
+ "advertiser": "Western Union",
+ "title": "HK to Thailand",
+ "md5": "b69b4792d1cb4f303d62d3a74cdfa56f",
+ "px": 2667,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/A-12-1191.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:48:16",
+ "A": {
+  "px_w": 2667,
+  "px_h": 2000,
+  "aspect": 1.333,
+  "white_share": 0.789,
+  "dark_share": 0.017,
+  "saturation": 0.036,
+  "edge_density": 0.038,
+  "text_area": 0.141,
+  "h_seams": 14,
+  "v_seams": 15,
+  "dominant": "#ECE9E7"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 390,
+  "ocr_zh": 0,
+  "ocr_latin": 384,
+  "zh_share": 0.0,
+  "headline_h": 0.0252,
+  "median_h": 0.012,
+  "type_ratio": 2.1,
+  "text_coverage": 0.025,
+  "ocr_text": "WESMEONT The fastest way to send money worldwide Transfer money from Hong Kong to Thailand at the turn of a page. Specially positioned bank notes on consecutive pages demonstrate that Western Union is the fastest way to send money to your loved ones. Hong Kong has a large population of Thai migrant workers who diliaently send their money back home. As you are turning the page, it looks like you are holding the bank note, enhancing the sender and receiver connection.",
+  "blocks": [
+   {
+    "t": "WESMEONT",
+    "h": 0.025209301948547425,
+    "x": 0.7180232558520774,
+    "y": 0.3120000002198119,
+    "w": 0.06831395322236344
+   },
+   {
+    "t": "The fastest way to send money worldwide",
+    "h": 0.015245885372161871,
+    "x": 0.717971807221977,
+    "y": 0.2852957501676405,
+    "w": 0.17743758354587347
+   },
+   {
+    "t": "Specially positioned bank notes on consecutive pages",
+    "h": 0.014272840023040856,
+    "x": 0.7179702153393951,
+    "y": 0.20722309575022912,
+    "w": 0.21376058186726954
+   },
+   {
+    "t": "Transfer money from Hong Kong to Thailand at the turn",
+    "h": 0.013689922332763671,
+    "x": 0.7180232591952092,
+    "y": 0.24600000004923683,
+    "w": 0.2136627837814491
+   },
+   {
+    "t": "you are turning the page, it looks like you are holding the",
+    "h": 0.013593022823333745,
+    "x": 0.7180232591448857,
+    "y": 0.12790697701725928,
+    "w": 0.2136627837814492
+   },
+   {
+    "t": "demonstrate that Western Union is the fastest way to",
+    "h": 0.01200000000000001,
+    "x": 0.7180232591388297,
+    "y": 0.1955000002337718,
+    "w": 0.2136627837814491
+   },
+   {
+    "t": "send money to your loved ones.",
+    "h": 0.01200000000000001,
+    "x": 0.7180232587010936,
+    "y": 0.18200000004159256,
+    "w": 0.12209301766963199
+   },
+   {
+    "t": "bank note, enhancing the sender and receiver connection.",
+    "h": 0.01172093009948727,
+    "x": 0.7180232591351029,
+    "y": 0.11627906986360947,
+    "w": 0.2136627837814491
+   },
+   {
+    "t": "Hong Kong has a large population of Thai migrant",
+    "h": 0.011666666507720969,
+    "x": 0.7180232549427588,
+    "y": 0.1550000000741869,
+    "w": 0.21511628066581945
+   },
+   {
+    "t": "of a page.",
+    "h": 0.011627906799316357,
+    "x": 0.7180232565188857,
+    "y": 0.2344961241843212,
+    "w": 0.040697672556543996
+   },
+   {
+    "t": "workers who diliaently send their money back home. As",
+    "h": 0.009689922332763667,
+    "x": 0.7180232591993919,
+    "y": 0.14341085279040244,
+    "w": 0.2136627837814491
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses magazine pages to illustrate fast money transfer, creating an engaging and relatable visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "The fastest way to send money worldwide",
+   "why_it_won": "Clever visual pun demonstrates speed and connection of money transfer, engaging the viewer directly."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using a magazine page turn to illustrate fast money transfer, connecting sender and receiver."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever page-turn illusion links sender and receiver emotionally."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "The fastest way to send money worldwide",
+   "why_it_won": "Clever page-turn illusion makes sending money feel instant and personal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Page turn visually connects sender and receiver across borders."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of imagery to convey connection."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "The fastest way to send money worldwide",
+   "why_it_won": "Innovative use of design to convey message effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of banknotes to illustrate connection."
+  }
+ }
+}

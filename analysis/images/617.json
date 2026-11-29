@@ -1,0 +1,162 @@
+{
+ "id": "617",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Foote Cone & Belding ",
+ "advertiser": "Icon Ages ",
+ "title": "Rice Grain",
+ "md5": "9121b83ce6715a1717945019618043e8",
+ "px": 1074,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/037.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:32:56",
+ "A": {
+  "px_w": 1074,
+  "px_h": 1476,
+  "aspect": 0.728,
+  "white_share": 0.095,
+  "dark_share": 0.203,
+  "saturation": 0.538,
+  "edge_density": 0.015,
+  "text_area": 0.072,
+  "h_seams": 54,
+  "v_seams": 40,
+  "dominant": "#304D5C"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 22,
+  "ocr_zh": 18,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0232,
+  "median_h": 0.0116,
+  "type_ratio": 2.0,
+  "text_coverage": 0.009,
+  "ocr_text": "有個字刻錯咗，邊個幫到我？， 目 電腦插 及相片 3",
+  "blocks": [
+   {
+    "t": "有個字刻錯咗，邊個幫到我？，",
+    "h": 0.023211105346679695,
+    "x": 0.4908968876773116,
+    "y": 0.6934356534805698,
+    "w": 0.27777594262427024
+   },
+   {
+    "t": "目",
+    "h": 0.018895349502563552,
+    "x": 0.487025948447193,
+    "y": 0.6773255811976385,
+    "w": 0.01796407096988545
+   },
+   {
+    "t": "及相片",
+    "h": 0.011627906799316357,
+    "x": 0.5309381215983876,
+    "y": 0.04796511638042267,
+    "w": 0.0998004033015325
+   },
+   {
+    "t": "電腦插",
+    "h": 0.010174418449401923,
+    "x": 0.37724551115583477,
+    "y": 0.04941860473896187,
+    "w": 0.1037924106304462
+   },
+   {
+    "t": "3",
+    "h": 0.008720930099487267,
+    "x": 0.9041916165454299,
+    "y": 0.04941860480490756,
+    "w": 0.011976048186585153
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a typo as a visual pun to highlight the need for professional photo retouching services."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "有個字刻錯咗,邊個幫到我?",
+   "why_it_won": "Minimalist design effectively highlights the service offered by the company."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design with a clever, relatable question about a typo, highlighting the need for precise digital services."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Visual pun on typo error with smoky texture, clever irony"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "有個字刻錯咗，邊個幫到我？",
+   "why_it_won": "Visual pun on typo + dark mood highlights editing service."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Visual pun on typo with dark, moody texture draws attention cleverly."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique visual approach to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "有個字劃錯，這個是我？",
+   "why_it_won": "Clever use of irony in visual and text."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Evokes curiosity through minimalistic design."
+  }
+ }
+}

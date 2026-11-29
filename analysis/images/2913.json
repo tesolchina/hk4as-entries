@@ -1,0 +1,211 @@
+{
+ "id": "2913",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Evergreen Travel Co Ltd",
+ "title": "Letter",
+ "md5": "d5206119a691a6c7fe087c03e3168450",
+ "px": 2920,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/E-27-0940_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:46:18",
+ "A": {
+  "px_w": 2920,
+  "px_h": 2336,
+  "aspect": 1.25,
+  "white_share": 0.521,
+  "dark_share": 0.011,
+  "saturation": 0.024,
+  "edge_density": 0.036,
+  "text_area": 0.101,
+  "h_seams": 22,
+  "v_seams": 14,
+  "dominant": "#DFDFDE"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 348,
+  "ocr_zh": 0,
+  "ocr_latin": 306,
+  "zh_share": 0.0,
+  "headline_h": 0.0638,
+  "median_h": 0.021,
+  "type_ratio": 3.04,
+  "text_coverage": 0.067,
+  "ocr_text": "Evergreen Travel Co Ltd Air Mail （Poster） \"Letter\" MEUKICE 228 re de Rivati,7500） FRANGE So Cheap irs like posting yourself Call 2317 6660 for discount fickers EvergreenTrave/ licence number: 352361 Headline So cheap it's like posting yourself. Call 2317 6660 for discount tickets. Brief statement of Strategy / Objective To promote discounted plane tickets available on various routes from Evergreen Travel.",
+  "blocks": [
+   {
+    "t": "MEUKICE 228",
+    "h": 0.06377083961277785,
+    "x": 0.39161690622728507,
+    "y": 0.4709840557378209,
+    "w": 0.11942175251163845
+   },
+   {
+    "t": "re de Rivati,7500）",
+    "h": 0.05510398133160321,
+    "x": 0.38822198551228687,
+    "y": 0.4453918263332801,
+    "w": 0.11941279581148329
+   },
+   {
+    "t": "FRANGE",
+    "h": 0.03368278725506513,
+    "x": 0.4016672356477115,
+    "y": 0.43057506909397014,
+    "w": 0.06339774458375697
+   },
+   {
+    "t": "Evergreen Travel Co Ltd Air Mail （Poster） \"Letter\"",
+    "h": 0.027879763955939385,
+    "x": 0.12488744131258193,
+    "y": 0.9056423136368734,
+    "w": 0.4028867538661172
+   },
+   {
+    "t": "So cheap it's like posting yourself.",
+    "h": 0.025453464625632916,
+    "x": 0.1248914281049611,
+    "y": 0.13344739363303681,
+    "w": 0.2734984097415454
+   },
+   {
+    "t": "routes from Evergreen Travel.",
+    "h": 0.021877253708774136,
+    "x": 0.44767441683717163,
+    "y": 0.10526315751912396,
+    "w": 0.22819767782132921
+   },
+   {
+    "t": "Call 2317 6660 for discount tickets.",
+    "h": 0.021817613954413395,
+    "x": 0.12494512476154503,
+    "y": 0.10701917963942598,
+    "w": 0.2821175771216824
+   },
+   {
+    "t": "To promote discounted plane tickets available on various",
+    "h": 0.02013384724316536,
+    "x": 0.4476744214438582,
+    "y": 0.1361161525781832,
+    "w": 0.4302325523062928
+   },
+   {
+    "t": "Brief statement of Strategy / Objective",
+    "h": 0.01996370211039511,
+    "x": 0.44912790738130987,
+    "y": 0.1651542652968896,
+    "w": 0.26744186192342684
+   },
+   {
+    "t": "So Cheap irs like posting yourself",
+    "h": 0.018155035907275074,
+    "x": 0.534883725962204,
+    "y": 0.3756805805854807,
+    "w": 0.1904069665360124
+   },
+   {
+    "t": "Headline",
+    "h": 0.016791477595290094,
+    "x": 0.12496216907746378,
+    "y": 0.16674037738130032,
+    "w": 0.06257566164617669
+   },
+   {
+    "t": "EvergreenTrave/",
+    "h": 0.01270417399602386,
+    "x": 0.7906976742244044,
+    "y": 0.2468239565732726,
+    "w": 0.06540697698723785
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun of a person as a letter, effectively communicating cheap travel by likening it to postage."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "So Cheap it's like posting yourself",
+   "why_it_won": "Clever visual pun effectively communicates the low cost of travel, making it memorable and engaging."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of a person as a letter effectively communicates the idea of cheap travel, making it memorable and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Body as envelope visual pun makes discount travel unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "So Cheap it's like posting yourself",
+   "why_it_won": "Visual pun turns body into air mail, making cheap travel unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual pun: body as air mail, highlighting absurdly low prices."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "So cheap it's like posting yourself",
+   "why_it_won": "Creative use of visual pun to convey affordability."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual pun to convey message."
+  }
+ }
+}

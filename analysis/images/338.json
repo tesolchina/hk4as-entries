@@ -1,0 +1,169 @@
+{
+ "id": "338",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Live Communications Ltd",
+ "advertiser": "Style Dimension Ltd",
+ "title": "Watch The World",
+ "md5": "34da6a840d136f1a14dc3d7c585f9286",
+ "px": 651,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/214.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:12:57",
+ "A": {
+  "px_w": 651,
+  "px_h": 493,
+  "aspect": 1.32,
+  "white_share": 0.5,
+  "dark_share": 0.125,
+  "saturation": 0.192,
+  "edge_density": 0.089,
+  "text_area": 0.306,
+  "h_seams": 7,
+  "v_seams": 0,
+  "dominant": "#C7B7A7"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 30,
+  "ocr_zh": 0,
+  "ocr_latin": 30,
+  "zh_share": 0.0,
+  "headline_h": 0.0494,
+  "median_h": 0.0406,
+  "type_ratio": 1.22,
+  "text_coverage": 0.032,
+  "ocr_text": "SWITCH OFF THE TV AND WATCH THE WORLD",
+  "blocks": [
+   {
+    "t": "WATCH",
+    "h": 0.04935577271636604,
+    "x": 0.7847743094854567,
+    "y": 0.6461474495568198,
+    "w": 0.17027696228027345
+   },
+   {
+    "t": "WORLD",
+    "h": 0.04926581741796621,
+    "x": 0.7833287771820208,
+    "y": 0.5060772640680465,
+    "w": 0.1717145385742187
+   },
+   {
+    "t": "THE",
+    "h": 0.04798464353049925,
+    "x": 0.8212209304300628,
+    "y": 0.5777351254960712,
+    "w": 0.09738372039794918
+   },
+   {
+    "t": "THE TV",
+    "h": 0.03321702067729193,
+    "x": 0.8182596177576713,
+    "y": 0.7885738315814516,
+    "w": 0.10039936828613283
+   },
+   {
+    "t": "SWITCH OFF",
+    "h": 0.03262955729838568,
+    "x": 0.783430232839666,
+    "y": 0.8387715937263497,
+    "w": 0.17151162719726554
+   },
+   {
+    "t": "AND",
+    "h": 0.03262955729838568,
+    "x": 0.8386627916037342,
+    "y": 0.73896353237288,
+    "w": 0.0595930213928223
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful imagery and stark contrast effectively convey the message to engage with reality over television."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "SWITCH OFF THE TV AND WATCH THE WORLD",
+   "why_it_won": "Powerful imagery and direct headline create an urgent call to action, effectively promoting engagement with reality."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The stark contrast between the apocalyptic imagery and the call to 'watch the world' creates a powerful, thought-provoking message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful visual pun urging real-world engagement over TV."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "SWITCH OFF THE TV AND WATCH THE WORLD",
+   "why_it_won": "Dramatic contrast between screen fantasy and real-world urgency"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful contrast urges real-world engagement over passive TV."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful message encouraging real-world engagement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "SWITCH OFF THE TV AND WATCH THE WORLD",
+   "why_it_won": "Strong visual contrast with a compelling message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Powerful message about disconnecting from media."
+  }
+ }
+}

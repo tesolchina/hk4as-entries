@@ -1,0 +1,211 @@
+{
+ "id": "2786",
+ "year": 2012,
+ "group": "Special categories",
+ "medal": "Bronze",
+ "agency": "Ogilvy and Mather Hong Kong",
+ "advertiser": "Reebok",
+ "title": "Reebok Zigtech Marathon",
+ "md5": "b73113a553d181634959b72054fd8b1c",
+ "px": 5000,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/G-158-0434_2__Retail%20Shop_HK_02.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:18:28",
+ "A": {
+  "px_w": 5000,
+  "px_h": 3333,
+  "aspect": 1.5,
+  "white_share": 0.02,
+  "dark_share": 0.125,
+  "saturation": 0.455,
+  "edge_density": 0.08,
+  "text_area": 0.289,
+  "h_seams": 0,
+  "v_seams": 1,
+  "dominant": "#907151"
+ },
+ "B": {
+  "ocr_blocks": 16,
+  "ocr_chars": 94,
+  "ocr_zh": 0,
+  "ocr_latin": 85,
+  "zh_share": 0.0,
+  "headline_h": 0.1191,
+  "median_h": 0.0519,
+  "type_ratio": 2.3,
+  "text_coverage": 0.09,
+  "ocr_text": "RUN 10KM GET $20 coupon Reebok Reebok AARAD ZIGTECH PINBALL MARATHON RUN AND WINI TOP PRIZE Reezig 8888 Km ReeDOK",
+  "blocks": [
+   {
+    "t": "ReeDOK",
+    "h": 0.11914235069638202,
+    "x": 0.42030621449850075,
+    "y": 0.2334419328238252,
+    "w": 0.16329586695110992
+   },
+   {
+    "t": "MARATHON",
+    "h": 0.08858744303385413,
+    "x": 0.1835623533483686,
+    "y": 0.7019461321133286,
+    "w": 0.15291285136389351
+   },
+   {
+    "t": "ZIGTECH",
+    "h": 0.0869936375390915,
+    "x": 0.19847450613554476,
+    "y": 0.7830107464788963,
+    "w": 0.12953381311325798
+   },
+   {
+    "t": "PINBALL",
+    "h": 0.08203984442211332,
+    "x": 0.20359093022406535,
+    "y": 0.7396889178578399,
+    "w": 0.11924387159801667
+   },
+   {
+    "t": "Reebok",
+    "h": 0.07424728075663245,
+    "x": 0.23541207303436226,
+    "y": 0.9233346709147705,
+    "w": 0.07558138408358137
+   },
+   {
+    "t": "Reezig",
+    "h": 0.05958146140688936,
+    "x": 0.23170805855794468,
+    "y": 0.5305889057719024,
+    "w": 0.09517403254433282
+   },
+   {
+    "t": "PRIZE",
+    "h": 0.05396954218546546,
+    "x": 0.3185152040568997,
+    "y": 0.6070021580758479,
+    "w": 0.06355098694089856
+   },
+   {
+    "t": "RUN AND WINI",
+    "h": 0.05211515086037777,
+    "x": 0.20751371009869196,
+    "y": 0.6710733310539184,
+    "w": 0.11257936840965638
+   },
+   {
+    "t": "10KM",
+    "h": 0.05165985368546988,
+    "x": 0.06997249391756381,
+    "y": 0.8461721718578943,
+    "w": 0.06809684208461216
+   },
+   {
+    "t": "TOP",
+    "h": 0.0473870209285191,
+    "x": 0.31942593255273194,
+    "y": 0.639683332632268,
+    "w": 0.04904378406585208
+   },
+   {
+    "t": "GET $20",
+    "h": 0.04329629171462279,
+    "x": 0.0370348858028853,
+    "y": 0.796303924398383,
+    "w": 0.07587208823552206
+   },
+   {
+    "t": "RUN",
+    "h": 0.0418961275191535,
+    "x": 0.06992693786997226,
+    "y": 0.874407365444507,
+    "w": 0.05090811139061337
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Interactive display engages customers with a game, promoting the product and offering incentives."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "ZIGTECH PINBALL MARATHON RUN AND WIN!",
+   "why_it_won": "Engaging in-store activation that creatively promotes product features and encourages interaction with the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The interactive pinball machine engages customers, promoting the product through a fun, competitive experience with clear incentives."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Blends retail, game, and fitness into immersive brand experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "ZIGTECH PINBALL MARATHON",
+   "why_it_won": "Blends retail, game, and fitness into immersive brand experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Blends product, game, and promotion into immersive brand experience."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Engaging display encourages interaction and promotes fitness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Run and Win!",
+   "why_it_won": "Engaging interactive display promotes fitness and brand."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging display promoting fitness and fun."
+  }
+ }
+}

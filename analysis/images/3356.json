@@ -1,0 +1,183 @@
+{
+ "id": "3356",
+ "year": 1999,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "McDonald's Restaurants (Hong Kong) Limited",
+ "title": "Mr McDonald",
+ "md5": "0dcbbe5a1681927fbf1fa3609a7cf700",
+ "px": 1158,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/106.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:58:24",
+ "A": {
+  "px_w": 1158,
+  "px_h": 1506,
+  "aspect": 0.769,
+  "white_share": 0.436,
+  "dark_share": 0.211,
+  "saturation": 0.228,
+  "edge_density": 0.031,
+  "text_area": 0.121,
+  "h_seams": 32,
+  "v_seams": 5,
+  "dominant": "#988E8F"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 135,
+  "ocr_zh": 7,
+  "ocr_latin": 108,
+  "zh_share": 0.061,
+  "headline_h": 0.019,
+  "median_h": 0.0148,
+  "type_ratio": 1.28,
+  "text_coverage": 0.026,
+  "ocr_text": "3. Passenger：My name is Mak, Mak Donala！ 5. Passenger：Hamburg 2. Lady ：I'm sorry can you say your name again？ 4. Lady： And where are you travelling to？ 開心無價麥當勞. 6.",
+  "blocks": [
+   {
+    "t": "開心無價麥當勞.",
+    "h": 0.019023255348205592,
+    "x": 0.7296786427988015,
+    "y": 0.09447674496450498,
+    "w": 0.1512287273828633
+   },
+   {
+    "t": "3. Passenger：My name is Mak, Mak",
+    "h": 0.01609302282333369,
+    "x": 0.056710784742562526,
+    "y": 0.37790697687949126,
+    "w": 0.34215499024707413
+   },
+   {
+    "t": "2. Lady ：I'm sorry can you say your name",
+    "h": 0.016058139324188314,
+    "x": 0.5444234492235273,
+    "y": 0.7049418608535707,
+    "w": 0.391304323670148
+   },
+   {
+    "t": "5. Passenger：Hamburg",
+    "h": 0.015000000000000013,
+    "x": 0.05860113503610235,
+    "y": 0.05500000018168616,
+    "w": 0.22306238380303153
+   },
+   {
+    "t": "4. Lady： And where are you travelling to？",
+    "h": 0.014639534950256383,
+    "x": 0.5425330801036046,
+    "y": 0.3793604652305994,
+    "w": 0.4026465050110737
+   },
+   {
+    "t": "again？",
+    "h": 0.014302962303161637,
+    "x": 0.5668916115523845,
+    "y": 0.6834232062295311,
+    "w": 0.06877603518482311
+   },
+   {
+    "t": "Donala！",
+    "h": 0.013637193679809645,
+    "x": 0.0793154070976947,
+    "y": 0.3587337287846294,
+    "w": 0.07577372279371801
+   },
+   {
+    "t": "6.",
+    "h": 0.013499999999999956,
+    "x": 0.540642721973081,
+    "y": 0.05650000012010081,
+    "w": 0.024574669191834153
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay on 'McDonald' and 'Mak Donald' to promote the brand humorously."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "My name is Mak, Mak Donald!",
+   "why_it_won": "Cleverly uses a pun on McDonald's name to create a memorable and humorous ad for the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a clever visual pun with the name \"Mak, Mak Donald\" and \"Hamburg\" to promote McDonald's, creating a memorable and humorous connection."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever name pun ties travel to burger, memorable twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "開心無價麥當勞",
+   "why_it_won": "Clever name pun ties travel scene to burger, humor wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever name pun ties travel to burger, humor wins."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay and engaging visuals captured attention."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "A Play on Names with a Twist",
+   "why_it_won": "Clever use of humor and wordplay."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Humorous play on words with a visual pun."
+  }
+ }
+}

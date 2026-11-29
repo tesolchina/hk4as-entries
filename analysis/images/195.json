@@ -1,0 +1,183 @@
+{
+ "id": "195",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "GP",
+ "title": "Take Two",
+ "md5": "eeef9639b2ab3d8524a61ad339d86294",
+ "px": 1306,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/067.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:03:11",
+ "A": {
+  "px_w": 1306,
+  "px_h": 1882,
+  "aspect": 0.694,
+  "white_share": 0.25,
+  "dark_share": 0.437,
+  "saturation": 0.375,
+  "edge_density": 0.077,
+  "text_area": 0.315,
+  "h_seams": 17,
+  "v_seams": 7,
+  "dominant": "#5F5760"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 72,
+  "ocr_zh": 22,
+  "ocr_latin": 46,
+  "zh_share": 0.324,
+  "headline_h": 0.1222,
+  "median_h": 0.0483,
+  "type_ratio": 2.53,
+  "text_coverage": 0.271,
+  "ocr_text": "欲求長壽 兩粒就夠 1.5 VOLT GP AIKASEI SUPER ALKALINE BATTERY MADE IN JAPAN CP®超霸鹼性電瓜 超霸勁力 銳不可擋",
+  "blocks": [
+   {
+    "t": "欲求長壽",
+    "h": 0.12224929809570306,
+    "x": 0.13749467976079152,
+    "y": 0.786792017674782,
+    "w": 0.7729148315077901
+   },
+   {
+    "t": "兩粒就夠",
+    "h": 0.10696293258666989,
+    "x": 0.1457495333146058,
+    "y": 0.6710546268510911,
+    "w": 0.7462853863191193
+   },
+   {
+    "t": "GP AIKASEI",
+    "h": 0.07166311645507817,
+    "x": 0.2688166613653508,
+    "y": 0.5055297116222943,
+    "w": 0.5150799929923902
+   },
+   {
+    "t": "CP®超霸鹼性電瓜",
+    "h": 0.05913011169433591,
+    "x": 0.2523886234112443,
+    "y": 0.08324247661056328,
+    "w": 0.535072348646884
+   },
+   {
+    "t": "超霸勁力 銳不可擋",
+    "h": 0.03750000000000009,
+    "x": 0.24550899343140367,
+    "y": 0.050000000374999964,
+    "w": 0.5389221367300072
+   },
+   {
+    "t": "SUPER ALKALINE BATTERY",
+    "h": 0.014558139324188257,
+    "x": 0.42468618814559034,
+    "y": 0.5174418605859641,
+    "w": 0.34728034291555976
+   },
+   {
+    "t": "1.5 VOLT",
+    "h": 0.01167441844940198,
+    "x": 0.269874475019953,
+    "y": 0.6148255814967016,
+    "w": 0.0962343133492154
+   },
+   {
+    "t": "MADE IN JAPAN",
+    "h": 0.011627906799316357,
+    "x": 0.2677824287006455,
+    "y": 0.15988372102762405,
+    "w": 0.14853556080579072
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on longevity and batteries, clear product focus, and strong branding."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "欲求長壽 兩粒就夠",
+   "why_it_won": "Cleverly uses a common idiom to highlight the product's long-lasting power."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a clever pun, equating long life (longevity) with the long-lasting power of two batteries."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay links longevity to battery count, visually striking."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "欲求長壽 兩粒就夠",
+   "why_it_won": "Clever visual pun links longevity to battery life, minimalist and culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever wordplay links longevity to battery count, boosting memorability."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective visual representation of battery longevity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Super Alkaline Battery for Long Lasting Power",
+   "why_it_won": "Effective visual representation of product benefits."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective advertisement for a battery product."
+  }
+ }
+}

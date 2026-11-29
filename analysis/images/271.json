@@ -1,0 +1,141 @@
+{
+ "id": "271",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nestle China Ltd",
+ "title": "Chris And Lu Ping (Strip Ad)",
+ "md5": "f3d45134910a892dfa28fa0c6eda1089",
+ "px": 342,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/057.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:08:24",
+ "A": {
+  "px_w": 342,
+  "px_h": 1420,
+  "aspect": 0.241,
+  "white_share": 0.284,
+  "dark_share": 0.005,
+  "saturation": 0.163,
+  "edge_density": 0.055,
+  "text_area": 0.212,
+  "h_seams": 7,
+  "v_seams": 3,
+  "dominant": "#968E93"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 25,
+  "ocr_zh": 8,
+  "ocr_latin": 10,
+  "zh_share": 0.444,
+  "headline_h": 0.0275,
+  "median_h": 0.0198,
+  "type_ratio": 1.39,
+  "text_coverage": 0.014,
+  "ocr_text": "係時候…颗吓.叫杯...Kit Kat杯. Kit/a",
+  "blocks": [
+   {
+    "t": "Kit/a",
+    "h": 0.02750000000000008,
+    "x": 0.4249999970098877,
+    "y": 0.03900000043785368,
+    "w": 0.18333333755429854
+   },
+   {
+    "t": "係時候…颗吓.叫杯...Kit Kat杯.",
+    "h": 0.012130522251129205,
+    "x": 0.15416667485640395,
+    "y": 0.09236947781457727,
+    "w": 0.7041666497828061
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a political debate to imply the need for a Kit Kat break, creating a relatable, humorous scenario."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "係時候...鬆吓...喇吓... Kit Kat吓。",
+   "why_it_won": "Cleverly uses a political debate to illustrate the need for a break, making the product highly relevant."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a comic strip format to show a conversation, implying Kit Kat is a break from serious discussions."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on Kit Kat’s name with speech pauses."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "係時候...鬆吓...叫吓...Kit Kat吓.",
+   "why_it_won": "Visual pun on speech bubbles + Kit Kat name, ironic twist on political tension."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun on Kit Kat and political tension, clever and memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of dialogue to create humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Have a break... Have a Kit Kat.",
+   "why_it_won": "Clever use of dialogue to convey humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of dialogue and imagery to create humor."
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "908",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "SUNDAY",
+ "title": "Breast",
+ "md5": "482ca8faba279767f74920a80c68f16f",
+ "px": 1221,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/076.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:49:29",
+ "A": {
+  "px_w": 1221,
+  "px_h": 1713,
+  "aspect": 0.713,
+  "white_share": 0.634,
+  "dark_share": 0.002,
+  "saturation": 0.214,
+  "edge_density": 0.011,
+  "text_area": 0.027,
+  "h_seams": 55,
+  "v_seams": 40,
+  "dominant": "#DBB8D0"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 30,
+  "ocr_zh": 0,
+  "ocr_latin": 24,
+  "zh_share": 0.0,
+  "headline_h": 0.0363,
+  "median_h": 0.019,
+  "type_ratio": 1.91,
+  "text_coverage": 0.019,
+  "ocr_text": "feels like： 4. feels like:S UNDAY 5.",
+  "blocks": [
+   {
+    "t": "feels like:S UNDAY",
+    "h": 0.036277418136596684,
+    "x": 0.07885012352055851,
+    "y": 0.13789603396797245,
+    "w": 0.3860991104789402
+   },
+   {
+    "t": "feels like：",
+    "h": 0.024889837265014703,
+    "x": 0.5475137761235354,
+    "y": 0.5666375910045287,
+    "w": 0.1698251860673431
+   },
+   {
+    "t": "4.",
+    "h": 0.013081395149231012,
+    "x": 0.517311608909347,
+    "y": 0.3604651164878845,
+    "w": 0.018329938698617432
+   },
+   {
+    "t": "5.",
+    "h": 0.011627906799316357,
+    "x": 0.026476578333990655,
+    "y": 0.015988372327086053,
+    "w": 0.018329938698617473
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun for comfort, building anticipation to reveal the product's benefit."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "feels like: SUNDAY",
+   "why_it_won": "Cleverly uses visual progression and a tactile object to evoke a feeling of comfort and relaxation."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a buttock resembling a face, combined with the text \"feels like: SUNDAY\", creates a humorous and relatable image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold visual pun transforms body part into Sunday symbol"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "feels like: SUNDAY",
+   "why_it_won": "Visual pun on Sunday as a soft, indulgent feeling wins with wit and simplicity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun transforms body part into Sunday sun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of imagery to evoke feelings."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "feels like: SUNDAY",
+   "why_it_won": "Clever use of imagery and text to evoke emotion."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to convey a feeling."
+  }
+ }
+}

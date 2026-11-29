@@ -1,0 +1,211 @@
+{
+ "id": "4054",
+ "year": 2023,
+ "group": "Digital / Social / Interactive",
+ "medal": "Gold",
+ "agency": "Ogilvy Hong Kong",
+ "advertiser": "Women Helping Women Asia",
+ "title": "Undercover",
+ "md5": "f6168769adb20f50f98f802098511309",
+ "px": 3385,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2023/E-61-0017_1__Undercover%20presentation%20board.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:51:49",
+ "A": {
+  "px_w": 3385,
+  "px_h": 2400,
+  "aspect": 1.41,
+  "white_share": 0.008,
+  "dark_share": 0.88,
+  "saturation": 0.202,
+  "edge_density": 0.11,
+  "text_area": 0.341,
+  "h_seams": 8,
+  "v_seams": 4,
+  "dominant": "#101417"
+ },
+ "B": {
+  "ocr_blocks": 51,
+  "ocr_chars": 1231,
+  "ocr_zh": 20,
+  "ocr_latin": 1116,
+  "zh_share": 0.018,
+  "headline_h": 0.1021,
+  "median_h": 0.0146,
+  "type_ratio": 7.0,
+  "text_coverage": 0.213,
+  "ocr_text": "Your recoras FUCK YOU DE 2023-03-06 16:40:05 715094.114.207007 2023-03-06 17:44:27 原你老利STUPID 正仆街 2023-03-06 20:07:31 HELp UCKING WHIORE 無热用 Welcome to UNDERCOVER Hold to stop recording STOP PLEASE 去成哦 PRE USELE55 SLUT UNDERCOVER THE FIRST MOBILE APP THAT DETECTS DOMESTIC VIOLENCE BY T REOSNIS INE THE LANGUAGE USED IN ABUSIVE SLITUATLONSY PROBLEM In Hong Kong,gender-based violence is considered a family affair and often goes unreported due to a Lack of evidence. If the AI determines the incident is escalating， an emergency alert is sent to a pre-determined trusted contact. The UNDERCOVER app runs in the background, is designed to Look generic to avoid detection， and is biometrically protected so there is no way for the abuser to access the recordings. INSIGHT Studies show that the vast majority of incidents have one thing in common. A few very specific verbal insults tend to be shouted by perpetrators in the Lead-up to physical abuse. SOLUTTON UNDERCOVER is the first app designed to recognise these insults in any situation or context. When the AI hears these phrases at over 9o decibels， the app secretly starts recording the entire incident that follows,helping victims collect evide",
+  "blocks": [
+   {
+    "t": "原你老利STUPID",
+    "h": 0.1020711167653402,
+    "x": 0.15759167493489887,
+    "y": 0.6598329818322789,
+    "w": 0.16877237354871163
+   },
+   {
+    "t": "SLUT",
+    "h": 0.09450735727945958,
+    "x": 0.6845755502413281,
+    "y": 0.5531123241010182,
+    "w": 0.1541020528001329
+   },
+   {
+    "t": "去成哦",
+    "h": 0.06806435267130528,
+    "x": 0.6982245126285583,
+    "y": 0.6749541313793679,
+    "w": 0.14719593208074155
+   },
+   {
+    "t": "UNDERCOVER",
+    "h": 0.06503311793009436,
+    "x": 0.3152162501136049,
+    "y": 0.41470336518254824,
+    "w": 0.37106389937426165
+   },
+   {
+    "t": "UCKING WHIORE",
+    "h": 0.04713235378265379,
+    "x": 0.19999999800803203,
+    "y": 0.5941176469253046,
+    "w": 0.20000000360514802
+   },
+   {
+    "t": "FUCK YOU DE",
+    "h": 0.046176837285359706,
+    "x": 0.1524813802840013,
+    "y": 0.7364491695791429,
+    "w": 0.1571713136063478
+   },
+   {
+    "t": "T REOSNIS INE THE LANGUAGE USED IN ABUSIVE SLITUATLONSY",
+    "h": 0.041299020449320545,
+    "x": 0.3166666580463212,
+    "y": 0.3645833330759737,
+    "w": 0.3708333501573575
+   },
+   {
+    "t": "無热用",
+    "h": 0.03893442471822106,
+    "x": 0.23255813978697562,
+    "y": 0.5573770500244588,
+    "w": 0.07122092970855406
+   },
+   {
+    "t": "正仆街",
+    "h": 0.03577133178710934,
+    "x": 0.1798780549745588,
+    "y": 0.6590415840023851,
+    "w": 0.06567862297188792
+   },
+   {
+    "t": "HELp",
+    "h": 0.03083333333333338,
+    "x": 0.25581395336817075,
+    "y": 0.6474999994885804,
+    "w": 0.03924418594171081
+   },
+   {
+    "t": "STOP PLEASE",
+    "h": 0.025377135276794416,
+    "x": 0.6918081266782813,
+    "y": 0.7475573340231418,
+    "w": 0.09167444417269643
+   },
+   {
+    "t": "PRE USELE55",
+    "h": 0.025217844645182286,
+    "x": 0.6961762059927974,
+    "y": 0.6451779629451326,
+    "w": 0.08584526228749811
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Effectively uses stark contrast between app interface and abusive language to highlight the problem and solution."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "UNDERCOVER",
+   "why_it_won": "Effectively highlights the problem of verbal abuse and offers a tangible solution through technology."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad effectively uses stark imagery and text to highlight the severity of domestic violence and the app's crucial role."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Tech fights abuse with AI—silent, smart, life-saving."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "UNDERCOVER",
+   "why_it_won": "Powerful visual metaphor for hidden abuse detection via tech."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Innovative app detects abuse via verbal cues, empowering victims with legal evidence."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative approach to addressing domestic violence."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "UNDERCOVER: Detecting Domestic Violence",
+   "why_it_won": "Innovative approach to a critical social issue."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about domestic violence through innovative technology."
+  }
+ }
+}

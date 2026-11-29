@@ -1,0 +1,190 @@
+{
+ "id": "2757",
+ "year": 2012,
+ "group": "Media / Integrated",
+ "medal": "Silver",
+ "agency": "Mindshare HK Ltd",
+ "advertiser": "Hong Kong Disneyland Resort",
+ "title": "Grizzly Gulch - A Runaway Adventure",
+ "md5": "97f6901e70fdd1a7fad5df062db26576",
+ "px": 4493,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/G-162-0416_2__Grizzly%20Gulch%20Board%20Game.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:16:58",
+ "A": {
+  "px_w": 4493,
+  "px_h": 2996,
+  "aspect": 1.5,
+  "white_share": 0.0,
+  "dark_share": 0.344,
+  "saturation": 0.567,
+  "edge_density": 0.135,
+  "text_area": 0.411,
+  "h_seams": 4,
+  "v_seams": 1,
+  "dominant": "#67442F"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 64,
+  "ocr_zh": 13,
+  "ocr_latin": 46,
+  "zh_share": 0.22,
+  "headline_h": 0.1459,
+  "median_h": 0.0373,
+  "type_ratio": 3.91,
+  "text_coverage": 0.05,
+  "ocr_text": "メ午 5/.2 灰熊山谷冒險之旅 GRIZZLY GULEE RUNEUAY EDUEN 金石欠單 GOLD IN DEBT WANTED REWARD",
+  "blocks": [
+   {
+    "t": "WANTED",
+    "h": 0.14590517632580147,
+    "x": 0.8563000887496706,
+    "y": 0.7038793095699045,
+    "w": 0.15421016632564477
+   },
+   {
+    "t": "REWARD",
+    "h": 0.07730806769048415,
+    "x": 0.8616555183449849,
+    "y": 0.500292156823932,
+    "w": 0.08837307067144484
+   },
+   {
+    "t": "5/.2",
+    "h": 0.06716798122930712,
+    "x": 0.28079650975366893,
+    "y": 0.042758163996632126,
+    "w": 0.0756116443210178
+   },
+   {
+    "t": "メ午",
+    "h": 0.05910780669144977,
+    "x": 0.16569767467154242,
+    "y": 0.13494423659232857,
+    "w": 0.08284883650522382
+   },
+   {
+    "t": "灰熊山谷冒險之旅",
+    "h": 0.037339028284009035,
+    "x": 0.4976973984744765,
+    "y": 0.7242390900028342,
+    "w": 0.11376074382237028
+   },
+   {
+    "t": "GRIZZLY GULEE",
+    "h": 0.03435499481995308,
+    "x": 0.5063832065869188,
+    "y": 0.6995126528160698,
+    "w": 0.09751643831767731
+   },
+   {
+    "t": "GOLD IN DEBT",
+    "h": 0.027136684261733324,
+    "x": 0.5044986034687227,
+    "y": 0.07236687009477227,
+    "w": 0.04474373847719215
+   },
+   {
+    "t": "金石欠單",
+    "h": 0.023210993486709297,
+    "x": 0.510286168606126,
+    "y": 0.08211831770351852,
+    "w": 0.03583419133746435
+   },
+   {
+    "t": "RUNEUAY EDUEN",
+    "h": 0.015228427475713069,
+    "x": 0.5127714984560019,
+    "y": 0.7010716297299788,
+    "w": 0.06598250071207679
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Excellent product photography showcasing a themed board game, evoking adventure and playfulness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "GRIZZLY GULEH RUNAWAY ADVENTURE",
+   "why_it_won": "Excellent product photography showcasing the game's intricate details and immersive theme."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "The detailed, immersive setup of the board game creates a strong sense of adventure and invites immediate engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Immersive board game aesthetic merges theme park adventure with tactile storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "灰熊山谷冒險之旅",
+   "why_it_won": "Immersive board game aesthetic evokes adventure, blending theme park and Wild West."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Immersive Western theme with rich detail and playful storytelling."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of a board game theme."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Grizzly Gulch: A Wild Adventure Awaits",
+   "why_it_won": "Creative depiction of a board game theme."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of adventure and nostalgia."
+  }
+ }
+}

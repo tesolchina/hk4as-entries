@@ -1,0 +1,126 @@
+{
+ "id": "656",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "DDB Worldwide Ltd",
+ "advertiser": "Remy China & Hong Kong Limited",
+ "title": "Raise The Red Lantern",
+ "md5": "964d8fba9b7f2512cdd92ad8d0f512d1",
+ "px": 540,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/092.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:35:55",
+ "A": {
+  "px_w": 540,
+  "px_h": 2219,
+  "aspect": 0.243,
+  "white_share": 0.162,
+  "dark_share": 0.341,
+  "saturation": 0.443,
+  "edge_density": 0.111,
+  "text_area": 0.404,
+  "h_seams": 11,
+  "v_seams": 3,
+  "dominant": "#664844"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "Evokes a sense of tradition and warmth, subtly linking the product to a rich cultural experience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "Light the Lantern",
+   "why_it_won": "Evokes a sense of tradition and warmth, subtly linking the product to cultural heritage and social gatherings."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad tells a story, building anticipation for the product. The warm tone and cultural elements create an inviting atmosphere."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cultural ritual meets luxury brand, evoking heritage and desire."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "CLUB人頭馬特級香檳干邑 男人至靚嘅心得",
+   "why_it_won": "Cultural symbolism + product elegance fused in cinematic storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Cultural heritage meets luxury, evoking tradition and refined taste."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Captivating visuals evoke cultural nostalgia."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "Light the Lantern!",
+   "why_it_won": "Captures cultural essence and evokes nostalgia."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures cultural essence through vibrant imagery."
+  }
+ }
+}

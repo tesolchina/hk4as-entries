@@ -1,0 +1,183 @@
+{
+ "id": "2011",
+ "year": 2009,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "McCann Worldgroup Hong Kong",
+ "advertiser": "McCann Worldgroup (Hong Kong)",
+ "title": "www.theorangesquid.com",
+ "md5": "92810a5d026c8fa276559f26c826a853",
+ "px": 2190,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/094.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:03:18",
+ "A": {
+  "px_w": 2190,
+  "px_h": 1872,
+  "aspect": 1.17,
+  "white_share": 0.203,
+  "dark_share": 0.345,
+  "saturation": 0.417,
+  "edge_density": 0.07,
+  "text_area": 0.269,
+  "h_seams": 2,
+  "v_seams": 1,
+  "dominant": "#716354"
+ },
+ "B": {
+  "ocr_blocks": 8,
+  "ocr_chars": 138,
+  "ocr_zh": 3,
+  "ocr_latin": 125,
+  "zh_share": 0.023,
+  "headline_h": 0.0274,
+  "median_h": 0.0132,
+  "type_ratio": 2.07,
+  "text_coverage": 0.013,
+  "ocr_text": "Double click to zoom. Drag to move. Every orange spot Is a hint, Zoom in to get more. Collect 50 green spots to win the special prize Not one less！ View All こ了が1 正記 arkberg",
+  "blocks": [
+   {
+    "t": "こ了が1",
+    "h": 0.027407116360134598,
+    "x": 0.7616279082135592,
+    "y": 0.9198717948611292,
+    "w": 0.17732557880279698
+   },
+   {
+    "t": "正記",
+    "h": 0.017181231425358656,
+    "x": 0.9142441855687509,
+    "y": 0.8824786325857679,
+    "w": 0.030523256624125916
+   },
+   {
+    "t": "Every orange spot Is a hint, Zoom in to get more.",
+    "h": 0.013689958132230395,
+    "x": 0.08276246911510611,
+    "y": 0.8618031055325232,
+    "w": 0.19201183580372433
+   },
+   {
+    "t": "View All",
+    "h": 0.013616343848725676,
+    "x": 0.07994186055447634,
+    "y": 0.3520299144958787,
+    "w": 0.03779069735034961
+   },
+   {
+    "t": "arkberg",
+    "h": 0.01284144474909854,
+    "x": 0.7452368578865077,
+    "y": 0.8499633702740472,
+    "w": 0.03287154245594326
+   },
+   {
+    "t": "Collect 50 green spots to win the special prize Not",
+    "h": 0.011991976672767524,
+    "x": 0.0828488382681166,
+    "y": 0.8384353739358372,
+    "w": 0.2020348814524472
+   },
+   {
+    "t": "Double click to zoom. Drag to move.",
+    "h": 0.010411215643597482,
+    "x": 0.06250000345407031,
+    "y": 0.8843537413900835,
+    "w": 0.14389534170769122
+   },
+   {
+    "t": "one less！",
+    "h": 0.010314509909377212,
+    "x": 0.08283799595560608,
+    "y": 0.8264753984004702,
+    "w": 0.03781238015928225
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Interactive game within a realistic setting, engaging users to explore details for a prize."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Double click to zoom. Drag to move.",
+   "why_it_won": "Interactive ad uses a familiar setting to engage users in a digital scavenger hunt."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The interactive elements and hidden details create an engaging, mysterious narrative, encouraging exploration and discovery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Interactive hidden spots turn dining into playful treasure hunt."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Double click to zoom. Drag to move.",
+   "why_it_won": "Clever visual pun merging digital UI with street food culture."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Interactive hidden spots reveal cultural commentary through everyday dining."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures the vibrant atmosphere of Hong Kong dining culture."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Collect 50 green spots to win!",
+   "why_it_won": "Engaging visual narrative with interactive elements."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures a vibrant social scene with humor and detail."
+  }
+ }
+}

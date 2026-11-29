@@ -1,0 +1,126 @@
+{
+ "id": "1698",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Gold",
+ "agency": "TBWA\\Tequila Hong Kong",
+ "advertiser": "adidas",
+ "title": "'AS ONE' 'FOOSBALL' TOURNAMENT",
+ "md5": "07d99889bdd8169d7b0d8bdc923a042f",
+ "px": 568,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/420.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:50:50",
+ "A": {
+  "px_w": 568,
+  "px_h": 403,
+  "aspect": 1.409,
+  "white_share": 0.0,
+  "dark_share": 0.0,
+  "saturation": 0.158,
+  "edge_density": 0.082,
+  "text_area": 0.278,
+  "h_seams": 3,
+  "v_seams": 0,
+  "dominant": "#918D82"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative, engaging, and interactive campaign that brought the foosball game to life, creating a memorable brand experience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Effectively showcases an engaging and interactive brand experience, demonstrating strong event execution and audience participation."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The image clearly documents a unique, life-sized foosball game event, showing different angles and participants, making it informative and engaging."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative stadium setup turns fans into players, blending sport and spectacle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Creative staging turns retail into immersive football theater."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative twist on soccer with umbrella-clad players in urban arena."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of sports jerseys in a unique setting."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Interactive Soccer Experience",
+   "why_it_won": "Engaging concept that combines sports and creativity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of sports jerseys in a unique setting."
+  }
+ }
+}

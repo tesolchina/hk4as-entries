@@ -1,0 +1,211 @@
+{
+ "id": "1084",
+ "year": 2000,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Caltex ",
+ "title": "Petrol Discount Winner",
+ "md5": "04bebe3f9226bdf65f38a72dd653ea05",
+ "px": 915,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/099.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:04:27",
+ "A": {
+  "px_w": 915,
+  "px_h": 1080,
+  "aspect": 0.847,
+  "white_share": 0.932,
+  "dark_share": 0.006,
+  "saturation": 0.008,
+  "edge_density": 0.082,
+  "text_area": 0.23,
+  "h_seams": 15,
+  "v_seams": 8,
+  "dominant": "#F5F5F5"
+ },
+ "B": {
+  "ocr_blocks": 29,
+  "ocr_chars": 269,
+  "ocr_zh": 133,
+  "ocr_latin": 87,
+  "zh_share": 0.605,
+  "headline_h": 0.0407,
+  "median_h": 0.0291,
+  "type_ratio": 1.4,
+  "text_coverage": 0.23,
+  "ocr_text": "Caltex \"Petrol Discount Winner' 客戶：加德士 產品：無鉛汽油（入油折扣） 媒介：電台廣告 時間：30秒 日期：99年7月12日 Man： Woman： Man： Woman： Man： Woman： Man： Woman： Man： Woman： Anncr： 喂？ 喂，出嚟目吓我吖！ 都叫你俾啲時間我咯！你喺邊呀？ 你屋企附近間油站！ 唔係又中咗加德士金多寶一百萬大獎吓嘛？ 唔係！ 贏到免費入油？ 唔係！ 出嚟做咩啫，汽油好平咩！ 係呀！加德士有6%汽油折扣，你嚟唔嚟呀？ 記得帶埋 VISA 或者 Mastercard 嚟簽賬呀。 加德士以你做No.1，不停為你加油！",
+  "blocks": [
+   {
+    "t": "都叫你俾啲時間我咯！你喺邊呀？",
+    "h": 0.04074418640136723,
+    "x": 0.2161234975729086,
+    "y": 0.4607558144335606,
+    "w": 0.49399657626641824
+   },
+   {
+    "t": "唔係！",
+    "h": 0.03779069900512688,
+    "x": 0.21440823530728312,
+    "y": 0.24127906937202126,
+    "w": 0.09262435354617862
+   },
+   {
+    "t": "唔係又中咗加德士金多寶一百萬大獎吓嘛？",
+    "h": 0.03649999999999998,
+    "x": 0.2161235020967715,
+    "y": 0.3720000009368186,
+    "w": 0.6260720425260109
+   },
+   {
+    "t": "唔係！",
+    "h": 0.035104650497436496,
+    "x": 0.21440823235527814,
+    "y": 0.33139534932137416,
+    "w": 0.09433962519081593
+   },
+   {
+    "t": "出嚟做咩啫，汽油好平咩！",
+    "h": 0.03365116310119631,
+    "x": 0.2144082387572829,
+    "y": 0.1960000001898713,
+    "w": 0.3996569420680527
+   },
+   {
+    "t": "係呀！加德士有6%汽油折扣，你嚟唔嚟呀？",
+    "h": 0.03354651260375974,
+    "x": 0.2126929543444169,
+    "y": 0.15249999943165538,
+    "w": 0.6638079106174366
+   },
+   {
+    "t": "贏到免費入油？",
+    "h": 0.03275747489929193,
+    "x": 0.21604690879844482,
+    "y": 0.28740033344557336,
+    "w": 0.2248530112022211
+   },
+   {
+    "t": "你屋企附近間油站！",
+    "h": 0.03235921478271475,
+    "x": 0.2157923201603407,
+    "y": 0.41990885267260825,
+    "w": 0.2871573131790972
+   },
+   {
+    "t": "記得帶埋 VISA 或者 Mastercard 嚟簽賬呀。",
+    "h": 0.03229291915893562,
+    "x": 0.21252756376448653,
+    "y": 0.10855540079585235,
+    "w": 0.6126762309068772
+   },
+   {
+    "t": "Caltex \"Petrol Discount Winner'",
+    "h": 0.030709301948547374,
+    "x": 0.05660378312748163,
+    "y": 0.9127906976212258,
+    "w": 0.4665523020126181
+   },
+   {
+    "t": "產品：無鉛汽油（入油折扣）",
+    "h": 0.030632081985473625,
+    "x": 0.05648299999560941,
+    "y": 0.7774527014207349,
+    "w": 0.41361136588464803
+   },
+   {
+    "t": "加德士以你做No.1，不停為你加油！",
+    "h": 0.030546511650085373,
+    "x": 0.21097769466010555,
+    "y": 0.06395348813311719,
+    "w": 0.533447697987382
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear, direct radio ad script for a petrol discount, effectively communicating the offer and call to action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Caltex 'Petrol Discount Winner'",
+   "why_it_won": "This is a radio ad script, not a visual ad. It's clear and direct, focusing on a discount."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "This is a script for a radio advertisement, which is a form of pure type. It documents a conversation about a petrol discount."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clear dialogue-driven script delivers discount offer memorably."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "Caltex 'Petrol Discount Winner'",
+   "why_it_won": "Clear dialogue format delivers offer with local flavor and urgency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever dialogue mimics real calls, humorously promotes discount with urgency."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Engaging dialogue highlights the benefits of the petrol discount."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Caltex 'Petrol Discount Winner'",
+   "why_it_won": "Engaging dialogue highlights the discount effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Engaging dialogue about petrol discounts."
+  }
+ }
+}

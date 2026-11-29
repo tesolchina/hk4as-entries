@@ -1,0 +1,211 @@
+{
+ "id": "4253",
+ "year": 2025,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Cheil HK",
+ "advertiser": "Save the Children",
+ "title": "Safe Sketch",
+ "md5": "68f2af0445c822ee75296c48deb8df75",
+ "px": 3394,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2025/E-57-0009_1__SAFESKETCH_BOARD_low.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:59:31",
+ "A": {
+  "px_w": 3394,
+  "px_h": 2400,
+  "aspect": 1.414,
+  "white_share": 0.038,
+  "dark_share": 0.012,
+  "saturation": 0.126,
+  "edge_density": 0.074,
+  "text_area": 0.258,
+  "h_seams": 4,
+  "v_seams": 9,
+  "dominant": "#9C9BA1"
+ },
+ "B": {
+  "ocr_blocks": 102,
+  "ocr_chars": 2087,
+  "ocr_zh": 2,
+  "ocr_latin": 1998,
+  "zh_share": 0.001,
+  "headline_h": 0.1171,
+  "median_h": 0.0105,
+  "type_ratio": 11.2,
+  "text_coverage": 0.17,
+  "ocr_text": "BACKGROUND In Hong Kong, child abuse cases surged by over 50% in 2023, highlighting the urgent need for intervention. A tragic high-profile case in which a five-year-old girl's drawing led to her parents' murder conviction further underscored this necessity. In response, a new law was passed in 2024， making it mandatory for teachers to report suspected cases of abuse*. However, research revealed that most teachers lack the training to recognise signs of abuse-particularly those hidden in children's drawings. INSIGHT Abused children often hide subconscious clues in their drawings. Sadly, most of these go unnoticed. HOW Using a database of over 200,000 drawings， “Safe Sketch' searches for subtle clues hiding in plain sight. From object proportions and distortions, to colour choices and brush pressure, an algorithm identifies （combinations of） elements that may serve as warning signs. Potential cases of abuse are then red-flagged, prompting teachers to seek further evaluation-and allowing them to intervene before it's too late. * The Mandatory Reporting of Child Abuse Bill SAfe SkEtCh A FREE APP THAT HELPS DETECT HIDDEN SIGNS OF ABUSE IN CHILDREN'S DRAWINGS STORMY WEATHER Otten assocl",
+  "blocks": [
+   {
+    "t": "SAfe SkEtCh",
+    "h": 0.11707091013590498,
+    "x": 0.3596280183184955,
+    "y": 0.8149555616648538,
+    "w": 0.3736361861580178
+   },
+   {
+    "t": "INSIGHT",
+    "h": 0.04011968930562326,
+    "x": 0.04109625241660522,
+    "y": 0.4960899481662653,
+    "w": 0.07906078547678348
+   },
+   {
+    "t": "RESULTS",
+    "h": 0.03353947957356773,
+    "x": 0.8763836071101152,
+    "y": 0.8045854964086625,
+    "w": 0.08008162274245445
+   },
+   {
+    "t": "BACKGROUND",
+    "h": 0.033018480936686245,
+    "x": 0.04215116243652926,
+    "y": 0.8069815189890666,
+    "w": 0.1366279076040669
+   },
+   {
+    "t": "HOW",
+    "h": 0.03100701649983728,
+    "x": 0.04215116302941355,
+    "y": 0.35708333323458985,
+    "w": 0.05087209239593309
+   },
+   {
+    "t": "Save the Children",
+    "h": 0.018480493227640782,
+    "x": 0.07558139557195341,
+    "y": 0.057494866337672534,
+    "w": 0.11337209239593309
+   },
+   {
+    "t": "suspected cases of abuse*.",
+    "h": 0.01496356328328452,
+    "x": 0.044946913860387995,
+    "y": 0.6369465526423665,
+    "w": 0.1136036897028764
+   },
+   {
+    "t": "A FREE APP THAT HELPS DETECT HIDDEN SIGNS OF",
+    "h": 0.014583333333333393,
+    "x": 0.35610464774402983,
+    "y": 0.763749999752301,
+    "w": 0.2906976811100471
+   },
+   {
+    "t": "HKAAT",
+    "h": 0.014583333333333282,
+    "x": 0.24418604668992902,
+    "y": 0.042916666766103284,
+    "w": 0.029069766762260835
+   },
+   {
+    "t": "or distress",
+    "h": 0.01455818335215242,
+    "x": 0.34413602598673426,
+    "y": 0.5334763091936414,
+    "w": 0.03544191844897476
+   },
+   {
+    "t": "letting them draw-because sometimes，",
+    "h": 0.014415809313456207,
+    "x": 0.7848289658180435,
+    "y": 0.7223392034266554,
+    "w": 0.16870530802288963
+   },
+   {
+    "t": "ABUSE IN CHILDREN'S DRAWINGS",
+    "h": 0.014373717308044487,
+    "x": 0.405523256786817,
+    "y": 0.7453798764644002,
+    "w": 0.1904069746531103
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Addresses a critical social issue with an innovative, practical solution, clearly demonstrating impact and expert collaboration."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Safe Sketch: A free app that helps detect hidden signs of abuse in children's drawings",
+   "why_it_won": "Clearly demonstrates a vital tool for safeguarding children by interpreting their drawings, addressing a critical social issue."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "It effectively uses a child's drawing to illustrate the problem and solution, making the complex issue of child abuse detection accessible and urgent."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns children’s drawings into abuse detection tool with emotional clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "Safe Sketch",
+   "why_it_won": "Turns children’s drawings into abuse detection tool with emotional clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Uses child art to detect abuse, empowering teachers with AI insights."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative approach to safeguarding children through art."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "A free app that helps detect hidden signs of abuse",
+   "why_it_won": "Effective visual communication of a critical issue."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the urgent need for child protection through art."
+  }
+ }
+}

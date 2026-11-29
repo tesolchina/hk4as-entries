@@ -1,0 +1,190 @@
+{
+ "id": "1300",
+ "year": 2002,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Media Nation Ltd ",
+ "title": "Ad Coming Through/Typical/24 Hours/100,000 Miles/Give Way/If You Miss This Ad",
+ "md5": "3a61d7035750c65c12de9446f4fa0128",
+ "px": 1841,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/133.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:21:50",
+ "A": {
+  "px_w": 1841,
+  "px_h": 2351,
+  "aspect": 0.783,
+  "white_share": 0.185,
+  "dark_share": 0.277,
+  "saturation": 0.188,
+  "edge_density": 0.09,
+  "text_area": 0.35,
+  "h_seams": 1,
+  "v_seams": 2,
+  "dominant": "#887E76"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 136,
+  "ocr_zh": 0,
+  "ocr_latin": 128,
+  "zh_share": 0.0,
+  "headline_h": 0.0828,
+  "median_h": 0.016,
+  "type_ratio": 5.17,
+  "text_coverage": 0.076,
+  "ocr_text": "1020 Sath Hortars OUTA THE WAY AD COMING THROUCH. HT TE FOwER OF Ouroo COTBUS NE TPCAL, YOU WAIT FOR AN AD, THEN THREE COME AT ONCE. WEOINATIONING THE ROWER OF OUTDOOR",
+  "blocks": [
+   {
+    "t": "TPCAL, YOU WAIT FOR AN AD, THEN THREE COME AT ONCE.",
+    "h": 0.08282073338826501,
+    "x": 0.1341905868235108,
+    "y": 0.2622509958319901,
+    "w": 0.5856685079270154
+   },
+   {
+    "t": "OUTA THE WAY AD COMING THROUCH.",
+    "h": 0.059871894161717454,
+    "x": 0.35285077273107773,
+    "y": 0.7586577847326887,
+    "w": 0.3594953804140371
+   },
+   {
+    "t": "HT",
+    "h": 0.020556479084248513,
+    "x": 0.7513914665901298,
+    "y": 0.8035714281735828,
+    "w": 0.040816324670980064
+   },
+   {
+    "t": "COTBUS NE",
+    "h": 0.019336296587574298,
+    "x": 0.556897730768972,
+    "y": 0.679422523015792,
+    "w": 0.06056822239381865
+   },
+   {
+    "t": "TE FOwER OF Ouroo",
+    "h": 0.0160330185273877,
+    "x": 0.7371877811418858,
+    "y": 0.7824182472447956,
+    "w": 0.07650553882445632
+   },
+   {
+    "t": "Sath Hortars",
+    "h": 0.01403175243715038,
+    "x": 0.1583402552961632,
+    "y": 0.758497316855417,
+    "w": 0.038178915050726125
+   },
+   {
+    "t": "WEOINATIONING",
+    "h": 0.009194465721545586,
+    "x": 0.4655048520277727,
+    "y": 0.21387653854156174,
+    "w": 0.09870847687529694
+   },
+   {
+    "t": "THE ROWER OF OUTDOOR",
+    "h": 0.008720929930810195,
+    "x": 0.47309832929468604,
+    "y": 0.20058139552151366,
+    "w": 0.08905380530673185
+   },
+   {
+    "t": "1020",
+    "h": 0.0073168804856384995,
+    "x": 0.27087198521548306,
+    "y": 0.7746598637502123,
+    "w": 0.018552875415251135
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the bus itself as a medium to deliver a witty message about outdoor advertising's impact and frequency."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "OUTTA' THE WAY! AD COMING THROUGH. | TYPICAL. YOU WAIT FOR AN AD, THEN THREE COME AT ONCE.",
+   "why_it_won": "Cleverly uses the medium itself to deliver an ironic and memorable message about outdoor advertising's impact."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the medium itself to deliver a humorous and self-aware message about advertising's omnipresence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever self-referential ads on buses that mock ad saturation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "OUTTA' THE WAY! AD COMING THROUGH.",
+   "why_it_won": "Self-referential ads on buses create witty, real-world irony that grabs attention."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever ad placement mocks ad saturation with self-referential humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of bus advertising to convey humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "OUTTA' THE WAY! AD COMING THROUGH.",
+   "why_it_won": "Clever use of bus ads to create humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of bus advertisements to convey humor."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "1428",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "M&C Saatchi ",
+ "advertiser": "Longyin Review ",
+ "title": "Pig",
+ "md5": "4cf910b16785ba5f346312c15e57e7c8",
+ "px": 1794,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/099.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:31:41",
+ "A": {
+  "px_w": 1794,
+  "px_h": 2400,
+  "aspect": 0.748,
+  "white_share": 0.12,
+  "dark_share": 0.214,
+  "saturation": 0.295,
+  "edge_density": 0.054,
+  "text_area": 0.208,
+  "h_seams": 6,
+  "v_seams": 0,
+  "dominant": "#92756E"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 35,
+  "ocr_zh": 0,
+  "ocr_latin": 32,
+  "zh_share": 0.0,
+  "headline_h": 0.0727,
+  "median_h": 0.0429,
+  "type_ratio": 1.69,
+  "text_coverage": 0.003,
+  "ocr_text": "photography by hei yw./ongytprenow.com",
+  "blocks": [
+   {
+    "t": "photography by hei",
+    "h": 0.07267442067464192,
+    "x": 0.9592232956540667,
+    "y": 0.825581395040586,
+    "w": 0.011650494774315567
+   },
+   {
+    "t": "yw./ongytprenow.com",
+    "h": 0.013081395626068137,
+    "x": 0.7553398019405375,
+    "y": 0.03197674405494899,
+    "w": 0.19029126969999832
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold, raw imagery with provocative text creates a memorable and impactful statement, challenging perceptions directly."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "豬怕肥 出名你怕唔怕",
+   "why_it_won": "Bold, provocative imagery with a clever, ironic headline that grabs attention and sparks curiosity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The image is a raw, documentary-style photograph of a pig carcass, with text that adds an ironic layer to the scene."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking visual pun on fame and fear, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "豬怕肥 出名你怕唔怕",
+   "why_it_won": "Brutal visual pun on fame and fear, culturally sharp, unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Shocking visual pun on fame and fear using butchered pig."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique perspective on cultural practices."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Fear the Pig!",
+   "why_it_won": "Unique perspective on food culture."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provokes thought about food culture and ethics."
+  }
+ }
+}

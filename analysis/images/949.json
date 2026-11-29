@@ -1,0 +1,204 @@
+{
+ "id": "949",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Hong Kong Cancer Fund ",
+ "title": "Nail",
+ "md5": "c2862f666e1b5f7b71a06680ce88ce57",
+ "px": 1108,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/007.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:05:02",
+ "A": {
+  "px_w": 1108,
+  "px_h": 1444,
+  "aspect": 0.767,
+  "white_share": 0.075,
+  "dark_share": 0.002,
+  "saturation": 0.172,
+  "edge_density": 0.015,
+  "text_area": 0.047,
+  "h_seams": 47,
+  "v_seams": 33,
+  "dominant": "#E2C6BE"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 254,
+  "ocr_zh": 8,
+  "ocr_latin": 229,
+  "zh_share": 0.034,
+  "headline_h": 0.0363,
+  "median_h": 0.0135,
+  "type_ratio": 2.69,
+  "text_coverage": 0.033,
+  "ocr_text": "How many people die ofa broken nail？ Tiet lie Nom 香港滿症基金會 smd 補 Cervical cancer, on the other hand, is a deadly threat to all women. So gve it the attention it deserves- don't be the next woman dying of ignorance, Cancertink Hotline 2323 7663 www.cancerfundarg Snocsored sg CWOW.com Chinese Women On the Web",
+  "blocks": [
+   {
+    "t": "補",
+    "h": 0.03633720779418936,
+    "x": 0.8958333330567312,
+    "y": 0.12209302417505119,
+    "w": 0.03977272749879679
+   },
+   {
+    "t": "How many people die ofa broken nail？",
+    "h": 0.017441860198974646,
+    "x": 0.5416666618158918,
+    "y": 0.9287790699088183,
+    "w": 0.34280303994866357
+   },
+   {
+    "t": "Cervical cancer, on the other hand, is a deadly threat to all women.",
+    "h": 0.015025466918945352,
+    "x": 0.04158103573976016,
+    "y": 0.07627047984895463,
+    "w": 0.4585081097977103
+   },
+   {
+    "t": "香港滿症基金會",
+    "h": 0.014732550621032736,
+    "x": 0.7725408598078113,
+    "y": 0.17328857941906883,
+    "w": 0.10835296949165274
+   },
+   {
+    "t": "smd",
+    "h": 0.013499999999999956,
+    "x": 0.9261363638186423,
+    "y": 0.18000000009792239,
+    "w": 0.03030303000160428
+   },
+   {
+    "t": "So gve it the attention it deserves- don't be the next woman",
+    "h": 0.013499999999999956,
+    "x": 0.03977273318853563,
+    "y": 0.056500000014279905,
+    "w": 0.4621212000641705
+   },
+   {
+    "t": "dying of ignorance, Cancertink Hotline 2323 7663 www.cancerfundarg",
+    "h": 0.013499999999999956,
+    "x": 0.039772738472449685,
+    "y": 0.04049999993064357,
+    "w": 0.4640151201668432
+   },
+   {
+    "t": "CWOW.com",
+    "h": 0.013127906799316413,
+    "x": 0.8238636359675133,
+    "y": 0.050872093133121576,
+    "w": 0.12689393999679155
+   },
+   {
+    "t": "Tiet lie Nom",
+    "h": 0.011627906799316468,
+    "x": 0.81818181747853,
+    "y": 0.18750000010633194,
+    "w": 0.06628787999358288
+   },
+   {
+    "t": "Chinese Women On the Web",
+    "h": 0.011602912902831997,
+    "x": 0.8255771926976182,
+    "y": 0.04229487241242624,
+    "w": 0.12722925536791074
+   },
+   {
+    "t": "Snocsored sg",
+    "h": 0.008649563789367654,
+    "x": 0.8958054942617504,
+    "y": 0.07175847944613134,
+    "w": 0.0552014745043341
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Uses a common, trivial concern to highlight the deadly seriousness of cervical cancer, creating a powerful contrast."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "How many people die of a broken nail?",
+   "why_it_won": "The ad uses a relatable, trivial issue to highlight the serious threat of cervical cancer, creating a powerful contrast."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses a striking visual and rhetorical question to highlight the stark contrast between a minor inconvenience and a deadly disease, urging attention to cervical cancer."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking contrast between trivial injury and deadly cancer saves lives."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "How many people die of a broken nail?",
+   "why_it_won": "Shocking visual pun forces attention to cervical cancer's silent threat."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocks with trivial vs deadly contrast, drives cervical cancer awareness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively highlights the seriousness of cervical cancer."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "How many people die of a broken nail?",
+   "why_it_won": "Effective use of irony to highlight a serious issue."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the seriousness of cervical cancer through a humorous visual."
+  }
+ }
+}

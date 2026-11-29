@@ -1,0 +1,211 @@
+{
+ "id": "1387",
+ "year": 2003,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Brands",
+ "title": "Classroom",
+ "md5": "b990cb2a89897d062da805c62132820a",
+ "px": 1862,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/056.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:28:20",
+ "A": {
+  "px_w": 1862,
+  "px_h": 2380,
+  "aspect": 0.782,
+  "white_share": 0.536,
+  "dark_share": 0.003,
+  "saturation": 0.101,
+  "edge_density": 0.04,
+  "text_area": 0.115,
+  "h_seams": 23,
+  "v_seams": 24,
+  "dominant": "#E7F2DE"
+ },
+ "B": {
+  "ocr_blocks": 18,
+  "ocr_chars": 195,
+  "ocr_zh": 76,
+  "ocr_latin": 81,
+  "zh_share": 0.484,
+  "headline_h": 0.0424,
+  "median_h": 0.0225,
+  "type_ratio": 1.88,
+  "text_coverage": 0.108,
+  "ocr_text": "眾人：Good Morning Miss Chan！ Miss Chan：湯遠。 學生A：到！ Miss Chan：尤裕司。 學生B：到！ Miss Chan：車莉芷。 學生C：到！ Miss Chan：羅百高。 學生D：到！ Miss Chan：魯瑞娥。 學生E：到！ Miss Chan：蕭邁。 學生F：到！ Miss Chan：燕窩。（轉大聲）燕窩？！！ 男旁白：燕窩走堂？ 咪就係甜味不變全新白蘭氏無糖燕窩！ 屈臣氏獨家發售。 白蘭氏®",
+  "blocks": [
+   {
+    "t": "白蘭氏®",
+    "h": 0.04240976862546786,
+    "x": 0.10433006071775763,
+    "y": 0.21853258575271628,
+    "w": 0.14249396400984324
+   },
+   {
+    "t": "男旁白：燕窩走堂？",
+    "h": 0.030686989151129218,
+    "x": 0.13712971328527662,
+    "y": 0.3654704590818523,
+    "w": 0.23223408208369695
+   },
+   {
+    "t": "Miss Chan：燕窩。（轉大聲）燕窩？！！",
+    "h": 0.028617208144244066,
+    "x": 0.07219898136830388,
+    "y": 0.40462191280031723,
+    "w": 0.49199049608535844
+   },
+   {
+    "t": "咪就係甜味不變全新白蘭氏無糖燕窩！",
+    "h": 0.02781414865445686,
+    "x": 0.23191095788462882,
+    "y": 0.3284883719674271,
+    "w": 0.47309831236154
+   },
+   {
+    "t": "學生A：到！",
+    "h": 0.02573527488387939,
+    "x": 0.1427088529718812,
+    "y": 0.8425102697337661,
+    "w": 0.1375878617791689
+   },
+   {
+    "t": "學生E：到！",
+    "h": 0.02482167332112295,
+    "x": 0.14471243377484458,
+    "y": 0.526050420005138,
+    "w": 0.13358070053936458
+   },
+   {
+    "t": "學生B：到！",
+    "h": 0.023258217242585588,
+    "x": 0.1445187994415456,
+    "y": 0.7626493272863931,
+    "w": 0.13592740723705188
+   },
+   {
+    "t": "眾人：Good Morning Miss Chan！",
+    "h": 0.023255814624433824,
+    "x": 0.1632653119474569,
+    "y": 0.9200581392070609,
+    "w": 0.417439691234224
+   },
+   {
+    "t": "學生D：到！",
+    "h": 0.022865466911251797,
+    "x": 0.14272207146354435,
+    "y": 0.6070265690968845,
+    "w": 0.1375614252305569
+   },
+   {
+    "t": "學生F：到！",
+    "h": 0.022220694918592465,
+    "x": 0.14836758290722699,
+    "y": 0.44891872249263987,
+    "w": 0.13369155211812314
+   },
+   {
+    "t": "學生C：到！",
+    "h": 0.022038724242138263,
+    "x": 0.14282696043221252,
+    "y": 0.6844748239406431,
+    "w": 0.13920693238746976
+   },
+   {
+    "t": "Miss Chan：羅百高。",
+    "h": 0.02196599575651792,
+    "x": 0.07421150425170064,
+    "y": 0.646638655401585,
+    "w": 0.26530612244897955
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever wordplay on student names sounding like bird's nest soup, leading to the product reveal."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "燕窩走堂?",
+   "why_it_won": "Clever wordplay and a familiar scenario create an engaging and memorable ad for sugar-free bird's nest."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a pun on the Chinese word for bird's nest (燕窩) and a student's name (蕭邁) to create a humorous and memorable connection to the product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever pun on 'swallow' as student name and product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever pun on 'swallow' as student name and bird nest product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever pun on 'swallow' as student name and bird nest product."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of dialogue to create humor and engagement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Good Morning Miss Chan!",
+   "why_it_won": "Clever use of dialogue to convey product message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a classroom interaction with humor."
+  }
+ }
+}

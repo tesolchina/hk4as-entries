@@ -1,0 +1,155 @@
+{
+ "id": "982",
+ "year": 2000,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Solar Inc.",
+ "title": "Mrs. Chan",
+ "md5": "a83962f5c2720348788aed05b69dd8fc",
+ "px": 1095,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/032.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:07:28",
+ "A": {
+  "px_w": 1095,
+  "px_h": 614,
+  "aspect": 1.783,
+  "white_share": 0.293,
+  "dark_share": 0.074,
+  "saturation": 0.159,
+  "edge_density": 0.078,
+  "text_area": 0.32,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#9B998B"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 61,
+  "ocr_zh": 30,
+  "ocr_latin": 26,
+  "zh_share": 0.536,
+  "headline_h": 0.0356,
+  "median_h": 0.0235,
+  "type_ratio": 1.51,
+  "text_coverage": 0.018,
+  "ocr_text": "免被淘汰 定必夥拍ASP新勢力—SOLAR SOLART-貼式SASP） 頻們絡•歡炎術存及保安•系統整合及管理 SOLAR com",
+  "blocks": [
+   {
+    "t": "SOLAR",
+    "h": 0.035567536923549636,
+    "x": 0.760085078642663,
+    "y": 0.107863899965984,
+    "w": 0.1091903076171874
+   },
+   {
+    "t": "免被淘汰 定必夥拍ASP新勢力—SOLAR SOLART-貼式SASP）",
+    "h": 0.026100689927099463,
+    "x": 0.043604643940063456,
+    "y": 0.16042780771541076,
+    "w": 0.3822674560546875
+   },
+   {
+    "t": "頻們絡•歡炎術存及保安•系統整合及管理",
+    "h": 0.02091934251700278,
+    "x": 0.6482558144130973,
+    "y": 0.16042780742054452,
+    "w": 0.19476744079589847
+   },
+   {
+    "t": "com",
+    "h": 0.013368983957219194,
+    "x": 0.9375000008833774,
+    "y": 0.1007130126143353,
+    "w": 0.024709300994873118
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a museum exhibit to ironically portray outdated business practices, highlighting the need for modern ASP solutions."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "免被淘汰定必夥拍ASP新勢力―SOLAR",
+   "why_it_won": "The visual metaphor of a person in a museum exhibit effectively communicates the idea of being outdated without the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a museum exhibit to highlight the value and importance of the person/service, making it seem precious and essential."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Office as museum exhibit critiques corporate culture with sharp irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "免被淘汰 定必夥拍ASP新勢力—SOLAR",
+   "why_it_won": "Visual pun on museum display critiques corporate obsolescence with wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Office as exhibit critiques corporate culture with dark humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of a business environment."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Power of ASP",
+   "why_it_won": "Clever use of irony to convey the message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a serious topic."
+  }
+ }
+}

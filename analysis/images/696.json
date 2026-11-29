@@ -1,0 +1,126 @@
+{
+ "id": "696",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Best",
+ "agency": "Burnett Boutique",
+ "advertiser": "Pearl & Dean",
+ "title": "Cutlery",
+ "md5": "8823ddac54520844b2f74726b8c296fc",
+ "px": 424,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/028.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:38:26",
+ "A": {
+  "px_w": 424,
+  "px_h": 623,
+  "aspect": 0.681,
+  "white_share": 0.962,
+  "dark_share": 0.001,
+  "saturation": 0.029,
+  "edge_density": 0.013,
+  "text_area": 0.037,
+  "h_seams": 30,
+  "v_seams": 22,
+  "dominant": "#FBFBF4"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Simple, clear visual contrast between reusable and disposable forks effectively promotes environmental awareness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "好又 好差",
+   "why_it_won": "Clear visual contrast and concise messaging effectively highlight the environmental impact of choices."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The clear contrast between the two forks and their labels effectively conveys the message about environmental choices."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun contrasts metal vs plastic forks with clever Chinese text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on fork tines as 'good' vs 'bad' choices, minimalist clarity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun contrasts real vs plastic fork, highlighting consumer choice irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of forks to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Forks: Different but the Same",
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of forks to convey a humorous message."
+  }
+ }
+}

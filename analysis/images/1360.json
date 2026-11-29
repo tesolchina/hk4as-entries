@@ -1,0 +1,135 @@
+{
+ "id": "1360",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Coca Cola China ",
+ "title": "Super Lemon",
+ "md5": "c44576765f30c8be57a74e9d53ab99f3",
+ "px": 2334,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/036.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:26:34",
+ "A": {
+  "px_w": 2334,
+  "px_h": 1374,
+  "aspect": 1.699,
+  "white_share": 0.246,
+  "dark_share": 0.127,
+  "saturation": 0.261,
+  "edge_density": 0.05,
+  "text_area": 0.186,
+  "h_seams": 2,
+  "v_seams": 5,
+  "dominant": "#B4AC88"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 11,
+  "ocr_zh": 5,
+  "ocr_latin": 5,
+  "zh_share": 0.5,
+  "headline_h": 0.0296,
+  "median_h": 0.0261,
+  "type_ratio": 1.14,
+  "text_coverage": 0.003,
+  "ocr_text": "揚就口 SUPER：激檸",
+  "blocks": [
+   {
+    "t": "揚就口",
+    "h": 0.029629628210609105,
+    "x": 0.7238372101407188,
+    "y": 0.2864197540922263,
+    "w": 0.049418602218562535
+   },
+   {
+    "t": "SUPER：激檸",
+    "h": 0.022561863173216956,
+    "x": 0.6715116286742021,
+    "y": 0.014556041036792866,
+    "w": 0.06686046374794141
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The campaign effectively uses a series of dramatic, documentary-style images to convey intense thirst and the relief offered by Sprite."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "渴就喝",
+   "why_it_won": "Evokes a sense of intense thirst and relief, connecting the product to a strong physical need."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic human struggle contrasts with refreshing soda payoff."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "SUPER: 激檸",
+   "why_it_won": "Visually arresting contrast between human drama and product resolution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional narrative builds to refreshing payoff with Sprite."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Powerful imagery conveying emotional struggle."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "Emotional Refreshment in Every Sip",
+   "why_it_won": "Powerful imagery evokes strong emotions."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures intense emotions and contrasts effectively."
+  }
+ }
+}

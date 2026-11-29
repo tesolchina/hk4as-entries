@@ -1,0 +1,197 @@
+{
+ "id": "279",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Gallery 13",
+ "title": "Tin Can",
+ "md5": "654ab77a46449cd74fd28f61aea673b5",
+ "px": 492,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/079.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:08:52",
+ "A": {
+  "px_w": 492,
+  "px_h": 760,
+  "aspect": 0.647,
+  "white_share": 0.814,
+  "dark_share": 0.005,
+  "saturation": 0.011,
+  "edge_density": 0.059,
+  "text_area": 0.236,
+  "h_seams": 19,
+  "v_seams": 4,
+  "dominant": "#E3E4E3"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 194,
+  "ocr_zh": 0,
+  "ocr_latin": 184,
+  "zh_share": 0.0,
+  "headline_h": 0.0466,
+  "median_h": 0.0291,
+  "type_ratio": 1.6,
+  "text_coverage": 0.207,
+  "ocr_text": "THERE'S AN AMERICAN IN PARIS WHO EVACUATES HIS BOWELS INTO A CAN. AFTER HAVING IT VACUUM PACKED. HE LOVINGLY LABELS IT,AND CALLS IT MODERN ART. SO FAR IT HASN'T INCREASED IN VALUE. NOWONDER MODERN CHINESEARTIS SO POPULAR. Gallery 13",
+  "blocks": [
+   {
+    "t": "THERE'S AN AMERICAN IN",
+    "h": 0.0466279067993165,
+    "x": 0.07191010078628411,
+    "y": 0.9025000000551303,
+    "w": 0.8426966482926004
+   },
+   {
+    "t": "HIS BOWELS INTO A CAN.",
+    "h": 0.03621084022521981,
+    "x": 0.08963671160713964,
+    "y": 0.7338739145500712,
+    "w": 0.8186290805822547
+   },
+   {
+    "t": "IT,AND CALLS IT MODERN ART.",
+    "h": 0.03218451690673818,
+    "x": 0.0695367411672834,
+    "y": 0.2933294783469219,
+    "w": 0.8564092762871908
+   },
+   {
+    "t": "IN VALUE.",
+    "h": 0.029256448745727526,
+    "x": 0.36796537089225645,
+    "y": 0.13346618881517036,
+    "w": 0.26205802811352874
+   },
+   {
+    "t": "SO FAR IT HASN'T INCREASED",
+    "h": 0.02909302330017094,
+    "x": 0.07415732690830688,
+    "y": 0.2179999998953569,
+    "w": 0.8494381558213389
+   },
+   {
+    "t": "PACKED. HE LOVINGLY LABELS",
+    "h": 0.029069766998291002,
+    "x": 0.07415729014986917,
+    "y": 0.3764534886007992,
+    "w": 0.8516854193332207
+   },
+   {
+    "t": "PARIS WHO EVACUATES",
+    "h": 0.028000000000000025,
+    "x": 0.13707865473295866,
+    "y": 0.8209999998721398,
+    "w": 0.7191011172358
+   },
+   {
+    "t": "AFTER HAVING IT VACUUM",
+    "h": 0.02620103931426998,
+    "x": 0.07183106878630144,
+    "y": 0.462064431286615,
+    "w": 0.8518489029897605
+   },
+   {
+    "t": "Gallery 13",
+    "h": 0.01919478607177738,
+    "x": 0.7662454769576333,
+    "y": 0.0856060953528579,
+    "w": 0.14391354025792114
+   },
+   {
+    "t": "NOWONDER MODERN CHINESEARTIS SO POPULAR.",
+    "h": 0.013197674274444626,
+    "x": 0.06966292664129486,
+    "y": 0.08430232568358553,
+    "w": 0.6224718993008598
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a provocative story and visual pun to highlight the value of Chinese art."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "THERE'S AN AMERICAN IN PARIS WHO EVACUATES HIS BOWELS INTO A CAN.",
+   "why_it_won": "Cleverly uses a provocative story and image to highlight the value of modern Chinese art by contrast."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a shocking, humorous story to critique modern art, making it memorable and engaging for an art gallery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty visual pun mocks pretentious art with deadpan delivery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Sharp visual pun mocks art pretension with deadpan wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty visual pun mocks modern art's absurdity with deadpan text."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever critique of modern art's absurdity."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "There's an american in paris who evacuates",
+   "why_it_won": "Clever critique of modern art and cultural commentary."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever commentary on modern art and its value."
+  }
+ }
+}

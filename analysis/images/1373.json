@@ -1,0 +1,190 @@
+{
+ "id": "1373",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "HSBC",
+ "title": "Father",
+ "md5": "1752ea1d7ce2965d8b1752a83d22d41c",
+ "px": 2346,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/044.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:27:23",
+ "A": {
+  "px_w": 2346,
+  "px_h": 1511,
+  "aspect": 1.553,
+  "white_share": 0.199,
+  "dark_share": 0.294,
+  "saturation": 0.219,
+  "edge_density": 0.066,
+  "text_area": 0.253,
+  "h_seams": 3,
+  "v_seams": 0,
+  "dominant": "#837B6D"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 130,
+  "ocr_zh": 102,
+  "ocr_latin": 12,
+  "zh_share": 0.895,
+  "headline_h": 0.0293,
+  "median_h": 0.0206,
+  "type_ratio": 1.42,
+  "text_coverage": 0.032,
+  "ocr_text": "睇住佢每次出場，都一定打輸… 後來先知道，原來佢嘅能力，真係可以保護到我。 VO：保障，梗係嚟自最親近嘅人。正如匯豐，一直喺你身邊， 為你提供可靠、全面嘅保險服務。 有時我都分唔清楚， 但究竟係做戲？抑或真係咁有用？ HSBCO SUPER：匯豐保險服務 匯豐 環球金融 地方智慧",
+  "blocks": [
+   {
+    "t": "HSBCO",
+    "h": 0.02927927996115709,
+    "x": 0.7790697681834376,
+    "y": 0.21621621591484386,
+    "w": 0.07558139368497907
+   },
+   {
+    "t": "VO：保障，梗係嚟自最親近嘅人。正如匯豐，一直喺你身邊，",
+    "h": 0.024597758338564923,
+    "x": 0.3414948261571504,
+    "y": 0.10308859371716383,
+    "w": 0.2981099082380914
+   },
+   {
+    "t": "睇住佢每次出場，都一定打輸…",
+    "h": 0.023248201955563208,
+    "x": 0.06818911184717293,
+    "y": 0.5491868397463611,
+    "w": 0.15866429685834932
+   },
+   {
+    "t": "但究竟係做戲？抑或真係咁有用？",
+    "h": 0.022594023003149277,
+    "x": 0.671511630023644,
+    "y": 0.5449735448578312,
+    "w": 0.16860464995271207
+   },
+   {
+    "t": "後來先知道，原來佢嘅能力，真係可以保護到我。",
+    "h": 0.020574145846896652,
+    "x": 0.017441858502876936,
+    "y": 0.10780423273135809,
+    "w": 0.24418605014186384
+   },
+   {
+    "t": "匯豐 環球金融 地方智慧",
+    "h": 0.020502645502645467,
+    "x": 0.7136627906241244,
+    "y": 0.07870370368182078,
+    "w": 0.125
+   },
+   {
+    "t": "為你提供可靠、全面嘅保險服務。",
+    "h": 0.020270270645303068,
+    "x": 0.3633720930832689,
+    "y": 0.08108108090482591,
+    "w": 0.16715116248817807
+   },
+   {
+    "t": "SUPER：匯豐保險服務",
+    "h": 0.020270270645303068,
+    "x": 0.6700581414389692,
+    "y": 0.10360360343217478,
+    "w": 0.11046511234631418
+   },
+   {
+    "t": "有時我都分唔清楚，",
+    "h": 0.018018017370234007,
+    "x": 0.6729651177849336,
+    "y": 0.5720720724109791,
+    "w": 0.0988372061258691
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling connects family protection with HSBC's insurance services, building trust and relevance."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Effectively uses a narrative arc to convey the value of protection and insurance."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a narrative of a child's evolving understanding of his father's 'power' to subtly introduce the concept of HSBC's protective insurance services."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling ties family protection to global banking trust."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "匯豐保險服務",
+   "why_it_won": "Emotional narrative ties protection to family, elevating brand as trusted guardian."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional journey ties family protection to global banking trust."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling that resonates with the audience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "HSBC: Comprehensive Protection Services",
+   "why_it_won": "Strong emotional storytelling through visuals."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures emotional depth and cultural context."
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "id": "910",
+ "year": 1998,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "SUNDAY",
+ "title": "I Won't Grow Up",
+ "md5": "1c83caca7e1da006c8434b797608b31b",
+ "px": 1248,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/077.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:49:35",
+ "A": {
+  "px_w": 1248,
+  "px_h": 1698,
+  "aspect": 0.735,
+  "white_share": 0.548,
+  "dark_share": 0.001,
+  "saturation": 0.14,
+  "edge_density": 0.017,
+  "text_area": 0.056,
+  "h_seams": 42,
+  "v_seams": 30,
+  "dominant": "#FAEFD7"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 18,
+  "ocr_zh": 0,
+  "ocr_latin": 15,
+  "zh_share": 0.0,
+  "headline_h": 0.042,
+  "median_h": 0.0276,
+  "type_ratio": 1.52,
+  "text_coverage": 0.018,
+  "ocr_text": "5. feels like :SUNDAY",
+  "blocks": [
+   {
+    "t": "feels like :SUNDAY",
+    "h": 0.04200000000000004,
+    "x": 0.5254237313460236,
+    "y": 0.15400000002853875,
+    "w": 0.4237288079294218
+   },
+   {
+    "t": "5.",
+    "h": 0.013104650974273602,
+    "x": 0.017786561379592815,
+    "y": 0.018895349067826417,
+    "w": 0.015810276213146394
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The whimsical illustrations effectively convey the feeling of Sunday relaxation and freedom."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "feels like : SUNDAY",
+   "why_it_won": "The sequential illustrations effectively convey the feeling of a relaxed Sunday, making it relatable and aspirational."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The sequential narrative effectively conveys the feeling of Sunday, from struggle to relaxation, with a charming, relatable character."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Whimsical journey from stress to Sunday bliss, clever visual storytelling."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "feels like: SUNDAY",
+   "why_it_won": "Whimsical journey from stress to Sunday bliss, emotionally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Whimsical storytelling with emotional arc and clever text twist."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative depiction of everyday emotions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "feels like: SUNDAY",
+   "why_it_won": "Captures a nostalgic and warm feeling of relaxation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative storytelling through simple illustrations."
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "105",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "The Ball Partnership",
+ "advertiser": "City Chain Co. Ltd.",
+ "title": "Winter Nostalgia",
+ "md5": "32003213e2801246638ca1497b79e524",
+ "px": 462,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/072h.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:47:12",
+ "A": {
+  "px_w": 462,
+  "px_h": 1434,
+  "aspect": 0.322,
+  "white_share": 0.848,
+  "dark_share": 0.046,
+  "saturation": 0.012,
+  "edge_density": 0.073,
+  "text_area": 0.238,
+  "h_seams": 21,
+  "v_seams": 10,
+  "dominant": "#E2E2E3"
+ },
+ "B": {
+  "ocr_blocks": 31,
+  "ocr_chars": 332,
+  "ocr_zh": 0,
+  "ocr_latin": 328,
+  "zh_share": 0.0,
+  "headline_h": 0.0561,
+  "median_h": 0.0192,
+  "type_ratio": 2.92,
+  "text_coverage": 0.209,
+  "ocr_text": "SILVER NGAO） AA'S Advertiser CITY CHAIN CO LTD Product/ Sereice SOLVIL ET TITUS Entry Title WINTER NOSTALGIA Agency THE BALL PARTNERSHIP Creatiee Director MIKE CHU Writer IRIS HO Art Director KINSON CHAN Client Sereice FLORINE YUN Agency Producer ANGELA LEE Production House MOVIOLA PRODUCTION LTD Director DAVID TSUI Cameraman RICHARD WONG Editor ADRIAN BRADY - TOUCHES LTD Music ROMEO DIAZ",
+  "blocks": [
+   {
+    "t": "AA'S",
+    "h": 0.05609414291381842,
+    "x": 0.6665931029506796,
+    "y": 0.8068014178693139,
+    "w": 0.10172867626877302
+   },
+   {
+    "t": "MIKE CHU",
+    "h": 0.024087041854858326,
+    "x": 0.36983610833043024,
+    "y": 0.4691897230837858,
+    "w": 0.26032778343058527
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.023427648544311563,
+    "x": 0.37830151017770886,
+    "y": 0.5838397245981019,
+    "w": 0.2435268852281275
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.023207078933715874,
+    "x": 0.3201542505008121,
+    "y": 0.2961511748616499,
+    "w": 0.3637392743033652
+   },
+   {
+    "t": "CITY CHAIN CO LTD",
+    "h": 0.022290853500366303,
+    "x": 0.2493265760604197,
+    "y": 0.6617251223787468,
+    "w": 0.5014059884207589
+   },
+   {
+    "t": "Agency",
+    "h": 0.021640985488891595,
+    "x": 0.4150118264536771,
+    "y": 0.5361544402538114,
+    "w": 0.17037153540190703
+   },
+   {
+    "t": "WINTER NOSTALGIA",
+    "h": 0.021631367683410563,
+    "x": 0.23749999502539665,
+    "y": 0.5654999997697807,
+    "w": 0.5250000094775087
+   },
+   {
+    "t": "Product/ Sereice",
+    "h": 0.021591381072998073,
+    "x": 0.3329162830834799,
+    "y": 0.6333061861647197,
+    "w": 0.3341674330812063
+   },
+   {
+    "t": "Advertiser",
+    "h": 0.020788234710693354,
+    "x": 0.38697753053230505,
+    "y": 0.6811547927365003,
+    "w": 0.22630227130392316
+   },
+   {
+    "t": "Writer",
+    "h": 0.020500000000000074,
+    "x": 0.4291666668791331,
+    "y": 0.44350000016244673,
+    "w": 0.14999999763062277
+   },
+   {
+    "t": "ANGELA LEE",
+    "h": 0.02030151367187505,
+    "x": 0.34160812944197594,
+    "y": 0.2787232378182004,
+    "w": 0.3209504074191455
+   },
+   {
+    "t": "THE BALL PARTNERSHIP",
+    "h": 0.02023324394226078,
+    "x": 0.19583332522854316,
+    "y": 0.518766755957435,
+    "w": 0.6041666824625145
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The silver award medal is clearly displayed, signifying recognition for creative excellence."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "This is an award entry board, not an advertisement. It lists credits for an award-winning piece of work."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an entry board, not an advertisement. It clearly lists the credits for an award-winning entry."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean layout, elegant typography, award medal as focal point."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "SILVER",
+   "why_it_won": "Minimalist award design; clean hierarchy; strong typographic presence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design honors award with elegant typography and symbolic coin."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captivating imagery evoking nostalgia."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Winter Nostalgia",
+   "why_it_won": "Strong emotional connection with the audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of nostalgia in advertising."
+  }
+ }
+}

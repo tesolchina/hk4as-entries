@@ -1,0 +1,197 @@
+{
+ "id": "26",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Backer Spielvogel Bates Ltd",
+ "advertiser": "Air New Zealand ",
+ "title": "Bathing",
+ "md5": "e3fae97868baa6214c768564dcf19d05",
+ "px": 577,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/024a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:52:27",
+ "A": {
+  "px_w": 577,
+  "px_h": 3074,
+  "aspect": 0.188,
+  "white_share": 0.482,
+  "dark_share": 0.375,
+  "saturation": 0.192,
+  "edge_density": 0.131,
+  "text_area": 0.401,
+  "h_seams": 7,
+  "v_seams": 9,
+  "dominant": "#878583"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 255,
+  "ocr_zh": 0,
+  "ocr_latin": 243,
+  "zh_share": 0.0,
+  "headline_h": 0.0232,
+  "median_h": 0.0082,
+  "type_ratio": 2.84,
+  "text_coverage": 0.066,
+  "ocr_text": "When trathing with atranger. Smile. After all, if is only pofite. Wiatever yon to, don'T get steamed. You see, a dip in one of Ne Zenland's hrot Springs is bownd to be tie begrming ofa nete adventure. Sownds Hike frot stuff? Talk ho your travef agent and see for voursef. GaI NEW ZEaLano THE PRIDE OF THE PIEIFIE",
+  "blocks": [
+   {
+    "t": "When trathing",
+    "h": 0.023187734123632064,
+    "x": 0.2112535644300676,
+    "y": 0.14460254584191956,
+    "w": 0.5909547904783466
+   },
+   {
+    "t": "with atranger.",
+    "h": 0.021589431812333526,
+    "x": 0.140626933180621,
+    "y": 0.12838314644726045,
+    "w": 0.6690234015969668
+   },
+   {
+    "t": "GaI NEW ZEaLano",
+    "h": 0.014878621098276978,
+    "x": 0.15416667646057317,
+    "y": 0.05324980467068474,
+    "w": 0.6333333051740917
+   },
+   {
+    "t": "Wiatever yon to, don'T get steamed.",
+    "h": 0.008616740934710654,
+    "x": 0.20416666293677468,
+    "y": 0.10962914783949018,
+    "w": 0.5291666737064771
+   },
+   {
+    "t": "You see, a dip in one of Ne Zenland's hrot",
+    "h": 0.0084179342762557,
+    "x": 0.16223962664806824,
+    "y": 0.10068255398681714,
+    "w": 0.6172285772937391
+   },
+   {
+    "t": "Smile. After all, if is only pofite.",
+    "h": 0.007929185186025034,
+    "x": 0.23333333663300057,
+    "y": 0.11971372797977375,
+    "w": 0.4708333262935229
+   },
+   {
+    "t": "ho your travef agent and see for voursef.",
+    "h": 0.007848940658817583,
+    "x": 0.17500000859142964,
+    "y": 0.07124268041525161,
+    "w": 0.5833333157338073
+   },
+   {
+    "t": "Springs is bownd to be tie begrming ofa",
+    "h": 0.007047767986627762,
+    "x": 0.1791666682772084,
+    "y": 0.09162098680116193,
+    "w": 0.5791666631467615
+   },
+   {
+    "t": "nete adventure. Sownds Hike frot stuff? Talk",
+    "h": 0.006317924506957451,
+    "x": 0.16250000510680676,
+    "y": 0.08295380611979375,
+    "w": 0.6124999894402844
+   },
+   {
+    "t": "THE PRIDE OF THE PIEIFIE",
+    "h": 0.005582476561924232,
+    "x": 0.22083333839735034,
+    "y": 0.04776820661577441,
+    "w": 0.4874999894402844
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a visual pun and ironic headline to promote New Zealand's hot springs as an adventure."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "When bathing with strangers.",
+   "why_it_won": "The unique, hand-drawn illustration style effectively conveys the quirky, adventurous spirit of New Zealand's hot springs."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The illustration's quirky style and the humorous headline create an engaging, memorable ad for Air New Zealand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty visual pun on hot springs and social awkwardness."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "When bathing with strangers.",
+   "why_it_won": "Witty visual pun on hot springs social awkwardness, cleverly sells adventure."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Witty visual pun on hot springs and social awkwardness."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of humor to convey a unique experience."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "When bathing with strangers.",
+   "why_it_won": "Clever use of imagery and text to convey humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey a humorous message."
+  }
+ }
+}

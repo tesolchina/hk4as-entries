@@ -1,0 +1,169 @@
+{
+ "id": "441",
+ "year": 1994,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "MTRC",
+ "title": "Bus Stop",
+ "md5": "9e280e4d5e951e4a2b4b1f560cf139e5",
+ "px": 1465,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/065.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:17:48",
+ "A": {
+  "px_w": 1465,
+  "px_h": 1746,
+  "aspect": 0.839,
+  "white_share": 0.666,
+  "dark_share": 0.06,
+  "saturation": 0.091,
+  "edge_density": 0.036,
+  "text_area": 0.139,
+  "h_seams": 23,
+  "v_seams": 18,
+  "dominant": "#D4D7CD"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 119,
+  "ocr_zh": 10,
+  "ocr_latin": 98,
+  "zh_share": 0.093,
+  "headline_h": 0.0593,
+  "median_h": 0.0233,
+  "type_ratio": 2.55,
+  "text_coverage": 0.057,
+  "ocr_text": "（Bus Stop） Song Iyrics : Don't wait, time will never come back. Don't let your youth slip away. MVO : Say MTR and you're almost there. 搭地下鐵路 話咁快就到",
+  "blocks": [
+   {
+    "t": "搭地下鐵路",
+    "h": 0.0592848281860352,
+    "x": 0.10392395434993491,
+    "y": 0.24214581427699478,
+    "w": 0.27925813695387
+   },
+   {
+    "t": "話咁快就到",
+    "h": 0.0572279758453369,
+    "x": 0.10737344759593954,
+    "y": 0.16397322256780378,
+    "w": 0.27572104416530097
+   },
+   {
+    "t": "Don't let your youth slip away.",
+    "h": 0.026059501647949235,
+    "x": 0.5524361802347282,
+    "y": 0.8918643285110537,
+    "w": 0.26593968751745933
+   },
+   {
+    "t": "MVO : Say MTR and you're almost there.",
+    "h": 0.020499999999999963,
+    "x": 0.5511265133959907,
+    "y": 0.854499999852762,
+    "w": 0.3587521722404835
+   },
+   {
+    "t": "Song Iyrics : Don't wait, time will never come back.",
+    "h": 0.019046511650085418,
+    "x": 0.5511265088212508,
+    "y": 0.917000000315445,
+    "w": 0.4419410896528606
+   },
+   {
+    "t": "（Bus Stop）",
+    "h": 0.018328916549682606,
+    "x": 0.5438953563342496,
+    "y": 0.9370219434971482,
+    "w": 0.09418110171148686
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a nostalgic song to highlight the MTR's speed, contrasting past sentiment with modern efficiency."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Say MTR and you're almost there.",
+   "why_it_won": "Effectively uses relatable imagery and a clear call to action to promote MTR as a time-saving solution."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively combines images and text to convey a message about time and travel, using a relatable scenario."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional pull + cultural lyric + clear MTR call to action"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "搭地下鐵路 話咁快就到",
+   "why_it_won": "Emotional pull + cultural lyric + clear transit benefit"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional urgency + cultural resonance + clear MTR call to action"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Captures the essence of waiting and nostalgia."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "(Bus Stop)",
+   "why_it_won": "Captures the essence of waiting and nostalgia."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures the essence of waiting and nostalgia."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "1273",
+ "year": 2002,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "M&C Saatchi ",
+ "advertiser": "M&C Saatchi",
+ "title": "Dog",
+ "md5": "80796c8f0a857dc3e4ab420d7ccec900",
+ "px": 1550,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/079.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:19:51",
+ "A": {
+  "px_w": 1550,
+  "px_h": 2284,
+  "aspect": 0.679,
+  "white_share": 0.178,
+  "dark_share": 0.008,
+  "saturation": 0.229,
+  "edge_density": 0.022,
+  "text_area": 0.042,
+  "h_seams": 47,
+  "v_seams": 18,
+  "dominant": "#BE9EB7"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 66,
+  "ocr_zh": 0,
+  "ocr_latin": 63,
+  "zh_share": 0.0,
+  "headline_h": 0.1179,
+  "median_h": 0.0471,
+  "type_ratio": 2.51,
+  "text_coverage": 0.186,
+  "ocr_text": "Is your agency just pleasing itselt， or is it doing something for you？ M&GSAATG",
+  "blocks": [
+   {
+    "t": "M&GSAATG",
+    "h": 0.11788539585841729,
+    "x": 0.03190407010420131,
+    "y": 0.038441023280404885,
+    "w": 0.934050529233871
+   },
+   {
+    "t": "Is your agency just pleasing itselt，",
+    "h": 0.04705342895721598,
+    "x": 0.07901508619512015,
+    "y": 0.35022997676569545,
+    "w": 0.8419645444808468
+   },
+   {
+    "t": "or is it doing something for you？",
+    "h": 0.045971978984238104,
+    "x": 0.07361962607373493,
+    "y": 0.3082311730661008,
+    "w": 0.7914110540574596
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a visual pun of a dog licking itself to question agency effectiveness, making a memorable, bold statement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Is your agency just pleasing itself, or is it doing something for you?",
+   "why_it_won": "Clever visual pun and direct question effectively challenge potential clients to consider agency value."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the dog licking itself perfectly illustrates the ironic question posed by the text."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun critiques agencies with bold, colorful art."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Is your agency just pleasing itself, or is it doing something for you?",
+   "why_it_won": "Visual pun + sharp copy challenges agency self-indulgence with wit and color."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun questions agency self-interest with absurd dog art."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to provoke thought."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Is your agency just pleasing itself?",
+   "why_it_won": "Clever use of humor to provoke thought."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provokes thought about agency-client relationships."
+  }
+ }
+}

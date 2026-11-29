@@ -1,0 +1,134 @@
+{
+ "id": "1303",
+ "year": 2002,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Medecins Sans Frontieres HK",
+ "title": "Mini-Bus Window/Washroom/Lift/Water/Candle Light",
+ "md5": "f8fbdc681abbb2f638321f58ed35efce",
+ "px": 1889,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2002/137.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:22:03",
+ "A": {
+  "px_w": 1889,
+  "px_h": 1542,
+  "aspect": 1.225,
+  "white_share": 0.558,
+  "dark_share": 0.078,
+  "saturation": 0.087,
+  "edge_density": 0.049,
+  "text_area": 0.189,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#CAC8C7"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 76,
+  "ocr_zh": 0,
+  "ocr_latin": 74,
+  "zh_share": 0.0,
+  "headline_h": 0.0294,
+  "median_h": 0.0294,
+  "type_ratio": 1.0,
+  "text_coverage": 0.021,
+  "ocr_text": "For our ambulance teams, driving through sniper infested territory is just a fact of life.",
+  "blocks": [
+   {
+    "t": "For our ambulance teams, driving through sniper infested territory is just a fact of life.",
+    "h": 0.029357192563075674,
+    "x": 0.027578131404537715,
+    "y": 0.01360640981527017,
+    "w": 0.7006480102539063
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful, realistic imagery combined with direct, impactful copy effectively conveys the danger faced by ambulance teams."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "For our ambulance teams, driving through sniper infested territory is just a fact of life.",
+   "why_it_won": "Powerful visual of bullet holes combined with text effectively conveys the danger faced by ambulance teams."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "The image of bullet holes on a vehicle window powerfully conveys the danger faced by ambulance teams, making the message impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Bullet holes on bus window shockingly reveal ambulance teams' daily danger."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "For our ambulance teams, driving through sniper infested territory is just a fact of life.",
+   "why_it_won": "Shocking realism forces empathy for ambulance crews in war zones."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking realism highlights ambulance teams’ daily peril in war zones."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Powerful depiction of real-life challenges faced by ambulance teams."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "For our ambulance teams, driving through sniper infested territory",
+   "why_it_won": "Powerful depiction of a harsh reality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the harsh realities faced by ambulance teams."
+  }
+ }
+}

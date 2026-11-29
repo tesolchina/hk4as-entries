@@ -1,0 +1,155 @@
+{
+ "id": "3303",
+ "year": 1999,
+ "group": "Out of Home / Ambient",
+ "medal": "Gold",
+ "agency": "Saatchi & Saatchi China",
+ "advertiser": "Procter & Gamble China",
+ "title": "Safeguard Thinking Bubble-Toilet",
+ "md5": "692d7c0574b577d23e45e8831c352319",
+ "px": 920,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/051.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:54:53",
+ "A": {
+  "px_w": 920,
+  "px_h": 1425,
+  "aspect": 0.646,
+  "white_share": 0.077,
+  "dark_share": 0.193,
+  "saturation": 0.297,
+  "edge_density": 0.035,
+  "text_area": 0.1,
+  "h_seams": 30,
+  "v_seams": 19,
+  "dominant": "#7E6768"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 26,
+  "ocr_zh": 19,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0218,
+  "median_h": 0.0212,
+  "type_ratio": 1.03,
+  "text_coverage": 0.016,
+  "ocr_text": "嘘⋯啊… 我要快点了， 这里满是细菌， 快回家用［談佳】！",
+  "blocks": [
+   {
+    "t": "快回家用［談佳】！",
+    "h": 0.02180232620239253,
+    "x": 0.3797752768246999,
+    "y": 0.8008720927251449,
+    "w": 0.2359550641417134
+   },
+   {
+    "t": "嘘⋯啊…",
+    "h": 0.021760262489318838,
+    "x": 0.39975253177560277,
+    "y": 0.8830152182157268,
+    "w": 0.13532639730825513
+   },
+   {
+    "t": "我要快点了，",
+    "h": 0.020590073585510238,
+    "x": 0.4471557562525987,
+    "y": 0.8574375218748149,
+    "w": 0.16636264434908937
+   },
+   {
+    "t": "这里满是细菌，",
+    "h": 0.0205581398010255,
+    "x": 0.3528089911228763,
+    "y": 0.8299418606494353,
+    "w": 0.19999999527591678
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a common, relatable scenario to highlight the product's benefit in a humorous way."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "我要快点了, 这里满是细菌, 快回家用舒肤佳!",
+   "why_it_won": "Effectively uses a common, relatable scenario to create an urgent need for the product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a thought bubble to create a humorous and relatable scenario, effectively promoting hygiene products."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Humorously links urgency with hygiene, making product memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "嘘…啊…我要快点了。这里满是细菌。快回家用舒肤佳！",
+   "why_it_won": "Humor + hygiene fear + brand solution in one bathroom scene."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorously links urgency to product use in public restroom."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "快回家用頭髮!",
+   "why_it_won": "Clever use of humor to convey urgency."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous commentary on public restroom etiquette."
+  }
+ }
+}

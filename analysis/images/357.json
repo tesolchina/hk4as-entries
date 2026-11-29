@@ -1,0 +1,141 @@
+{
+ "id": "357",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Siber Hegner",
+ "title": "Mr Chow Yuan Fa",
+ "md5": "5348d0f0d889813be3ad8a86de513ed1",
+ "px": 1094,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/008.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:13:26",
+ "A": {
+  "px_w": 1094,
+  "px_h": 2044,
+  "aspect": 0.535,
+  "white_share": 0.881,
+  "dark_share": 0.001,
+  "saturation": 0.02,
+  "edge_density": 0.035,
+  "text_area": 0.136,
+  "h_seams": 16,
+  "v_seams": 25,
+  "dominant": "#E9E9EA"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 13,
+  "ocr_zh": 0,
+  "ocr_latin": 13,
+  "zh_share": 0.0,
+  "headline_h": 0.0149,
+  "median_h": 0.012,
+  "type_ratio": 1.24,
+  "text_coverage": 0.003,
+  "ocr_text": "GLISS CORIMIST",
+  "blocks": [
+   {
+    "t": "CORIMIST",
+    "h": 0.014862373150491437,
+    "x": 0.8202639217939228,
+    "y": 0.170300165945808,
+    "w": 0.12310373979251177
+   },
+   {
+    "t": "GLISS",
+    "h": 0.009133631002646414,
+    "x": 0.8477422889649274,
+    "y": 0.1858401612843793,
+    "w": 0.07353716053518133
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using a celebrity's name to advertise hair treatment, making it memorable and engaging."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "周潤髮",
+   "why_it_won": "Clever use of a celebrity's name as a visual pun for hair care, combining cultural relevance with product benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a visual pun, where the character for \"hair\" is integrated into the name of a famous actor, Chow Yun-fat."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typography visually puns 'weekly hair moisturizing' with product name."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "周潤髮",
+   "why_it_won": "Typeplay merges celebrity name with product benefit, elegant and instantly legible."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typography dominates; product subtly complements, achieving visual harmony and clarity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of typography to convey product benefits."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "每周有效滋潤頭髮",
+   "why_it_won": "Strong visual identity and clear messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective visual communication of hair treatment."
+  }
+ }
+}

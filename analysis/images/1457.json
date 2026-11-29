@@ -1,0 +1,169 @@
+{
+ "id": "1457",
+ "year": 2004,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Fiat Nanjing ",
+ "title": "Farewell",
+ "md5": "b3580840c6bb93baf741c897b64c5b3a",
+ "px": 1476,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/047.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:34:23",
+ "A": {
+  "px_w": 1476,
+  "px_h": 1122,
+  "aspect": 1.316,
+  "white_share": 0.507,
+  "dark_share": 0.207,
+  "saturation": 0.115,
+  "edge_density": 0.046,
+  "text_area": 0.18,
+  "h_seams": 9,
+  "v_seams": 6,
+  "dominant": "#9B9997"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 75,
+  "ocr_zh": 0,
+  "ocr_latin": 53,
+  "zh_share": 0.0,
+  "headline_h": 0.0259,
+  "median_h": 0.0193,
+  "type_ratio": 1.34,
+  "text_coverage": 0.014,
+  "ocr_text": "4 2. 960 km on every full tank. Palio1.5hl 5. 6. Super :960km on every full tank. Palio 1.5hl",
+  "blocks": [
+   {
+    "t": "Super :960km on every full tank. Palio 1.5hl",
+    "h": 0.025896877991525735,
+    "x": 0.6278295718185094,
+    "y": 0.0793367491530983,
+    "w": 0.3300732421875
+   },
+   {
+    "t": "960 km on every full tank. Palio1.5hl",
+    "h": 0.02129163804807166,
+    "x": 0.720930234953881,
+    "y": 0.3747609940201255,
+    "w": 0.20058139038085931
+   },
+   {
+    "t": "5.",
+    "h": 0.019363238309559105,
+    "x": 0.6482558146289087,
+    "y": 0.1720841303476084,
+    "w": 0.027616277694702096
+   },
+   {
+    "t": "2.",
+    "h": 0.019324242441277728,
+    "x": 0.6627906977015473,
+    "y": 0.911842105573128,
+    "w": 0.013081395149230901
+   },
+   {
+    "t": "6.",
+    "h": 0.017389554099032756,
+    "x": 0.9433139534829854,
+    "y": 0.17208413015521518,
+    "w": 0.014534883499145557
+   },
+   {
+    "t": "4",
+    "h": 0.015296366340235679,
+    "x": 0.3793604651091169,
+    "y": 0.1759082223110804,
+    "w": 0.010174418449401867
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The narrative effectively conveys the car's fuel efficiency by showing a family's emotional reunion, implying a long journey."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "960 km on every full tank. Palio1.5hl.",
+   "why_it_won": "Effectively uses a narrative sequence to highlight the car's fuel efficiency in a dramatic, relatable context."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a dramatic narrative to highlight the car's fuel efficiency, creating an emotional connection with the audience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling ties fuel efficiency to family moments."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "960km on every full tank. Palio 1.5hl.",
+   "why_it_won": "Emotional storytelling makes fuel efficiency feel human and heroic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional family reunion highlights car's long range, blending human story with product benefit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Emotional storytelling highlights fuel efficiency."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "960 km on every full tank. Palio 1.5hl.",
+   "why_it_won": "Strong emotional narrative combined with effective messaging."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures a poignant moment of human connection."
+  }
+ }
+}

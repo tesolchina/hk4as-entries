@@ -1,0 +1,155 @@
+{
+ "id": "854",
+ "year": 1998,
+ "group": "Out of Home / Ambient",
+ "medal": "Silver",
+ "agency": "OgilvyOne Worldwide Hong Kong",
+ "advertiser": "Speedpost ",
+ "title": "Traffic Light",
+ "md5": "28569d1b0792aba58002bfd35d406ac8",
+ "px": 1879,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/048.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:46:58",
+ "A": {
+  "px_w": 1879,
+  "px_h": 944,
+  "aspect": 1.99,
+  "white_share": 0.07,
+  "dark_share": 0.103,
+  "saturation": 0.324,
+  "edge_density": 0.041,
+  "text_area": 0.143,
+  "h_seams": 6,
+  "v_seams": 22,
+  "dominant": "#7C869A"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 40,
+  "ocr_zh": 4,
+  "ocr_latin": 35,
+  "zh_share": 0.103,
+  "headline_h": 0.0456,
+  "median_h": 0.0279,
+  "type_ratio": 1.64,
+  "text_coverage": 0.01,
+  "ocr_text": "WE PUT TIME ON YOUR SIDE. Speedpost 特快專透 a Coarcr",
+  "blocks": [
+   {
+    "t": "Speedpost",
+    "h": 0.04559394562861829,
+    "x": 0.9140646844962417,
+    "y": 0.07980418367093045,
+    "w": 0.06721946716308591
+   },
+   {
+    "t": "WE PUT TIME ON YOUR SIDE.",
+    "h": 0.0292759597064014,
+    "x": 0.5959302305319427,
+    "y": 0.5115606933681494,
+    "w": 0.18168605041503905
+   },
+   {
+    "t": "特快專透",
+    "h": 0.026464524022136615,
+    "x": 0.9360126136644623,
+    "y": 0.05757698727949878,
+    "w": 0.04367244720458985
+   },
+   {
+    "t": "a Coarcr",
+    "h": 0.019249655810960276,
+    "x": 0.9402256061538306,
+    "y": 0.03998647652358611,
+    "w": 0.04114102554321286
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun of a traffic light with a broken red light, implying no delays. Clear message for a courier service."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WE PUT TIME ON YOUR SIDE.",
+   "why_it_won": "Clever visual pun of a green light with a broken red light, effectively conveying speed and advantage."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the traffic light with a green light and a broken red light suggests speed and efficiency, aligning with the tagline."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: traffic light as timekeeper, reinforcing speed and reliability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "WE PUT TIME ON YOUR SIDE.",
+   "why_it_won": "Clever visual pun on time + traffic light; instantly communicates speed and reliability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Green light = time saved; clever visual pun on speed and service."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of imagery to convey timely service."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WE PUT TIME ON YOUR SIDE.",
+   "why_it_won": "Clever use of imagery to convey timely service."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of a traffic light to convey a message."
+  }
+ }
+}

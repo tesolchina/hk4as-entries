@@ -1,0 +1,155 @@
+{
+ "id": "1767",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Eight Partnership Ltd",
+ "advertiser": "Nokia",
+ "title": "MC FARMER",
+ "md5": "b57c81554284baa61547b7ddae210c9e",
+ "px": 590,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/238.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:56:23",
+ "A": {
+  "px_w": 590,
+  "px_h": 657,
+  "aspect": 0.898,
+  "white_share": 0.004,
+  "dark_share": 0.0,
+  "saturation": 0.224,
+  "edge_density": 0.033,
+  "text_area": 0.1,
+  "h_seams": 14,
+  "v_seams": 6,
+  "dominant": "#AE9A85"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 37,
+  "ocr_zh": 6,
+  "ocr_latin": 28,
+  "zh_share": 0.176,
+  "headline_h": 0.0497,
+  "median_h": 0.0291,
+  "type_ratio": 1.7,
+  "text_coverage": 0.025,
+  "ocr_text": "N酷邦 NSERIES 酷約友源 •The Origin of Coor* “MC Fur",
+  "blocks": [
+   {
+    "t": "“MC Fur",
+    "h": 0.049651163101196216,
+    "x": 0.6504854359336082,
+    "y": 0.49250000047205256,
+    "w": 0.13430420805457444
+   },
+   {
+    "t": "N酷邦",
+    "h": 0.048011627197265594,
+    "x": 0.18284789751690536,
+    "y": 0.2659883729903111,
+    "w": 0.1359223278699845
+   },
+   {
+    "t": "酷約友源",
+    "h": 0.02913953495025634,
+    "x": 0.17152103219988218,
+    "y": 0.19186046549956248,
+    "w": 0.1618123043884413
+   },
+   {
+    "t": "•The Origin of Coor*",
+    "h": 0.023499999999999965,
+    "x": 0.142394821376282,
+    "y": 0.11900000009759015,
+    "w": 0.2168284800642052
+   },
+   {
+    "t": "NSERIES",
+    "h": 0.01611261367797856,
+    "x": 0.20861107279226668,
+    "y": 0.248777559441836,
+    "w": 0.0941973051143383
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Cleverly links a rural image with modern 'cool' through a visual pun, creating an aspirational brand message."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "headline_on_board": "The Origin of Cool",
+   "why_it_won": "Effectively links rural imagery with a modern concept of 'cool' for brand identity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses humor and contrast to connect a rural, traditional image with modern 'cool,' creating a memorable and aspirational brand identity."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic visuals + bold branding = cultural coolness"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Authentic cool culture captured with raw, nostalgic energy."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures authentic moments of cultural significance."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "The Origin of Cool",
+   "why_it_won": "Captures cultural essence with engaging visuals."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures cultural essence with a unique visual narrative."
+  }
+ }
+}

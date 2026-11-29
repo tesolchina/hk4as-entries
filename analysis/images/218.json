@@ -1,0 +1,155 @@
+{
+ "id": "218",
+ "year": 1992,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "The Ball Partnership",
+ "advertiser": "Duchess Of Kent Children's Hospital At Sandy Bay",
+ "title": "Signature/Christmas Stocking/Autograph",
+ "md5": "76d26838db3a0e3c5f081ed259e30be0",
+ "px": 1824,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/094.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:04:48",
+ "A": {
+  "px_w": 1824,
+  "px_h": 2156,
+  "aspect": 0.846,
+  "white_share": 0.219,
+  "dark_share": 0.385,
+  "saturation": 0.133,
+  "edge_density": 0.052,
+  "text_area": 0.208,
+  "h_seams": 14,
+  "v_seams": 4,
+  "dominant": "#77746F"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 71,
+  "ocr_zh": 0,
+  "ocr_latin": 63,
+  "zh_share": 0.0,
+  "headline_h": 0.0437,
+  "median_h": 0.0325,
+  "type_ratio": 1.34,
+  "text_coverage": 0.041,
+  "ocr_text": "$750._ Please give generously. The Duchess of Kent Children's Hospital at Sandy Bay",
+  "blocks": [
+   {
+    "t": "$750._",
+    "h": 0.04372208016701662,
+    "x": 0.581571507633039,
+    "y": 0.5730656873483528,
+    "w": 0.17652218801933417
+   },
+   {
+    "t": "Please give generously.",
+    "h": 0.03887463854504869,
+    "x": 0.037683510189943,
+    "y": 0.14010250162275828,
+    "w": 0.40743804396244515
+   },
+   {
+    "t": "Children's Hospital at Sandy Bay",
+    "h": 0.026162791561770815,
+    "x": 0.5429553211911432,
+    "y": 0.042151162366577455,
+    "w": 0.41924399660344713
+   },
+   {
+    "t": "The Duchess of Kent",
+    "h": 0.021842775185607954,
+    "x": 0.6013745665529189,
+    "y": 0.07699443404280815,
+    "w": 0.2852233752869723
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses visual metaphor to link donation to life-saving, creating an urgent call to action."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Please give generously.",
+   "why_it_won": "Effectively uses visual metaphor to convey urgency and impact of donation for children's health."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad effectively uses a visual metaphor of a heartbeat to evoke empathy, transitioning to a direct call for donations for a children's hospital."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Turns scribbles into donation forms—clever, emotional, and actionable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Please give generously.",
+   "why_it_won": "Visual pun on scribbles as both child’s drawing and donation form."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Pen stroke forms child’s drawing, then donation—emotional visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative representation of donation appeal."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Please give generously.",
+   "why_it_won": "Effective visual storytelling for charity appeal."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a fundraising message."
+  }
+ }
+}

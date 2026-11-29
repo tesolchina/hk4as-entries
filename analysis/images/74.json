@@ -1,0 +1,205 @@
+{
+ "id": "74",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "The Ball Partnership",
+ "advertiser": "Man On Toshiba",
+ "title": "Hunch Back",
+ "md5": "82423cb7d39c5d1503edb60e93242fb1",
+ "px": 474,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/066a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:56:49",
+ "A": {
+  "px_w": 474,
+  "px_h": 1386,
+  "aspect": 0.342,
+  "white_share": 0.858,
+  "dark_share": 0.051,
+  "saturation": 0.008,
+  "edge_density": 0.072,
+  "text_area": 0.227,
+  "h_seams": 22,
+  "v_seams": 10,
+  "dominant": "#E3E3E3"
+ },
+ "B": {
+  "ocr_blocks": 28,
+  "ocr_chars": 306,
+  "ocr_zh": 0,
+  "ocr_latin": 303,
+  "zh_share": 0.0,
+  "headline_h": 0.046,
+  "median_h": 0.0202,
+  "type_ratio": 2.28,
+  "text_coverage": 0.202,
+  "ocr_text": "SILVER CORC KONA Advertiser MAN ON TOSHIBA LTD. Product/ Sereice TOSHIBA VACUUM CLEANER Entry Title HUNCH BACK Agency THE BALL PARTNERSHIP Creative Director TITANIA YUEN Writer PAMELA CHAN Art Director BRYAN WONG Client Seroice BENNETT CHIU Agency Producer CANDY TSE Production House MOVIOLA LTD. Director DAVID TSUI Cameraman RICHARD WONG Editor TOUCHES LTD",
+  "blocks": [
+   {
+    "t": "CORC KONA",
+    "h": 0.045996940612792914,
+    "x": 0.2986049113091565,
+    "y": 0.8783454133142791,
+    "w": 0.3782676562928317
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.02374168968200685,
+    "x": 0.3829441290812493,
+    "y": 0.5906932577527492,
+    "w": 0.2341117412723296
+   },
+   {
+    "t": "Director",
+    "h": 0.023220752716064497,
+    "x": 0.4180862845253472,
+    "y": 0.19556003398255217,
+    "w": 0.18045722113715273
+   },
+   {
+    "t": "Production House",
+    "h": 0.022850227355957098,
+    "x": 0.32029599663176145,
+    "y": 0.2448827435867873,
+    "w": 0.3716955129166095
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.022160346031188882,
+    "x": 0.3331299985351809,
+    "y": 0.2944753830358532,
+    "w": 0.3504066690366867
+   },
+   {
+    "t": "Creative Director",
+    "h": 0.021880180358886725,
+    "x": 0.3242843159654831,
+    "y": 0.49366488025457167,
+    "w": 0.35979814139025945
+   },
+   {
+    "t": "RICHARD WONG",
+    "h": 0.021782815933227617,
+    "x": 0.30337914492576057,
+    "y": 0.12727295380016534,
+    "w": 0.4057429352698968
+   },
+   {
+    "t": "TOSHIBA VACUUM CLEANER",
+    "h": 0.021500000000000075,
+    "x": 0.15416667841466464,
+    "y": 0.6224999997070337,
+    "w": 0.695833306563528
+   },
+   {
+    "t": "MOVIOLA LTD.",
+    "h": 0.021275056838989226,
+    "x": 0.3244679325043906,
+    "y": 0.22636813931450117,
+    "w": 0.36787800482142047
+   },
+   {
+    "t": "Editor",
+    "h": 0.020745847702026365,
+    "x": 0.4392840800473335,
+    "y": 0.09740516806588384,
+    "w": 0.14189685576143324
+   },
+   {
+    "t": "Agency",
+    "h": 0.020598793029785067,
+    "x": 0.4246517049282968,
+    "y": 0.5424071563124033,
+    "w": 0.1590299215930247
+   },
+   {
+    "t": "Client Seroice",
+    "h": 0.02055978107452383,
+    "x": 0.35815561493751924,
+    "y": 0.34584546609191413,
+    "w": 0.2920221027575042
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 200 (char 199)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It provides credits for an ad campaign."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an entry board, not an advertisement. It lists credits for an ad titled \"Hunch Back\" for Toshiba Vacuum Cleaner."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun on hunchback vacuum design wins with wit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "HUNCH BACK",
+   "why_it_won": "Visual pun on vacuum cleaner shape and hunchback, clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on vacuum cleaner’s suction power"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative concept effectively highlights product features."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "HUNCH BACK",
+   "why_it_won": "Creative visual representation of product functionality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to highlight product features."
+  }
+ }
+}

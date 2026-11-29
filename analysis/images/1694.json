@@ -1,0 +1,211 @@
+{
+ "id": "1694",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "TBWA\\Tequila Hong Kong",
+ "advertiser": "Adidas",
+ "title": "Adidas aims to reach to Youth through Print Media",
+ "md5": "3ad2c48e14716d9749c6e833405780a2",
+ "px": 568,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/374.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:50:25",
+ "A": {
+  "px_w": 568,
+  "px_h": 412,
+  "aspect": 1.379,
+  "white_share": 0.102,
+  "dark_share": 0.0,
+  "saturation": 0.168,
+  "edge_density": 0.11,
+  "text_area": 0.446,
+  "h_seams": 4,
+  "v_seams": 0,
+  "dominant": "#B2A9A1"
+ },
+ "B": {
+  "ocr_blocks": 13,
+  "ocr_chars": 86,
+  "ocr_zh": 7,
+  "ocr_latin": 60,
+  "zh_share": 0.104,
+  "headline_h": 0.0582,
+  "median_h": 0.0264,
+  "type_ratio": 2.21,
+  "text_coverage": 0.05,
+  "ocr_text": "Best Use Of Print Media Ailt Jersey2007 Dec さの きゅ 18 13 EURO 2008 Camdign 昼選手評场1 EHの王 adidas Olytic 日0 SUC",
+  "blocks": [
+   {
+    "t": "Best Use Of Print Media",
+    "h": 0.05824346081963894,
+    "x": 0.034780764315855944,
+    "y": 0.8572502014097341,
+    "w": 0.5133123168945313
+   },
+   {
+    "t": "adidas",
+    "h": 0.043425308753704206,
+    "x": 0.8385850027189294,
+    "y": 0.8405427318766857,
+    "w": 0.11501593017578127
+   },
+   {
+    "t": "13",
+    "h": 0.04012300557103643,
+    "x": 0.4593023252607203,
+    "y": 0.5731034479153343,
+    "w": 0.03052325630187991
+   },
+   {
+    "t": "きゅ",
+    "h": 0.03040149162555572,
+    "x": 0.5290697680495151,
+    "y": 0.6613226457842443,
+    "w": 0.04215116119384765
+   },
+   {
+    "t": "18",
+    "h": 0.030344827586206824,
+    "x": 0.3750000006532418,
+    "y": 0.5710344830961129,
+    "w": 0.024709300994873062
+   },
+   {
+    "t": "SUC",
+    "h": 0.027840819523252347,
+    "x": 0.8171064397461778,
+    "y": 0.28265736190762814,
+    "w": 0.04038461685180661
+   },
+   {
+    "t": "さの",
+    "h": 0.026393476025811546,
+    "x": 0.4622093015802854,
+    "y": 0.6653306614774028,
+    "w": 0.03779069900512699
+   },
+   {
+    "t": "EURO 2008 Camdign",
+    "h": 0.021991875747154443,
+    "x": 0.028850705069568407,
+    "y": 0.4878345847281045,
+    "w": 0.1370948486328125
+   },
+   {
+    "t": "昼選手評场1",
+    "h": 0.02029852768470497,
+    "x": 0.03633721028570132,
+    "y": 0.26452905878982713,
+    "w": 0.061046508789062495
+   },
+   {
+    "t": "EHの王",
+    "h": 0.020273649939175353,
+    "x": 0.03924418671562728,
+    "y": 0.24248497056337437,
+    "w": 0.053779067993164065
+   },
+   {
+    "t": "Ailt Jersey2007 Dec",
+    "h": 0.02005113667455216,
+    "x": 0.03052325768637789,
+    "y": 0.7675350699186809,
+    "w": 0.13081394958496093
+   },
+   {
+    "t": "Olytic",
+    "h": 0.019003164357152436,
+    "x": 0.7368331384192951,
+    "y": 0.49049841791617055,
+    "w": 0.05249651336669925
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "This entry showcases a comprehensive and effective use of print media across multiple campaigns for Adidas, demonstrating versatility and reach."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "Best Use Of Print Media",
+   "why_it_won": "Showcases a wide range of print media applications for Adidas campaigns, demonstrating versatility and reach."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Comprehensive display of print media usage across various campaigns, showcasing product range and marketing efforts."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcases print media versatility across global campaigns effectively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Best Use Of Print Media",
+   "why_it_won": "Showcases print versatility across campaigns with strong brand consistency."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Showcases diverse print media use in global campaigns effectively."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of print media to showcase diverse campaigns."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Best Use Of Print Media",
+   "why_it_won": "Effective showcase of diverse campaigns and products."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Effective showcase of Adidas campaigns across various events."
+  }
+ }
+}

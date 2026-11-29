@@ -1,0 +1,148 @@
+{
+ "id": "3287",
+ "year": 1999,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Bates Hong Kong Limited",
+ "advertiser": "Eveready",
+ "title": "Bruce Lee",
+ "md5": "78d4e0641cc24178168abf8f919e2bdf",
+ "px": 532,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/022.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:53:47",
+ "A": {
+  "px_w": 532,
+  "px_h": 713,
+  "aspect": 0.746,
+  "white_share": 0.082,
+  "dark_share": 0.027,
+  "saturation": 0.556,
+  "edge_density": 0.027,
+  "text_area": 0.083,
+  "h_seams": 30,
+  "v_seams": 17,
+  "dominant": "#F0DB63"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 28,
+  "ocr_zh": 8,
+  "ocr_latin": 18,
+  "zh_share": 0.308,
+  "headline_h": 0.0647,
+  "median_h": 0.0322,
+  "type_ratio": 2.01,
+  "text_coverage": 0.025,
+  "ocr_text": "勁是_… EnergIzer Energizer勁量 運身星動",
+  "blocks": [
+   {
+    "t": "EnergIzer",
+    "h": 0.06470919036865241,
+    "x": 0.40958605064257236,
+    "y": 0.106804091688812,
+    "w": 0.18213508340053197
+   },
+   {
+    "t": "Energizer勁量 運身星動",
+    "h": 0.0322220764160156,
+    "x": 0.6078953543506375,
+    "y": 0.037151949273909635,
+    "w": 0.34363836129932557
+   },
+   {
+    "t": "勁是_…",
+    "h": 0.02419720554351812,
+    "x": 0.41766863511081276,
+    "y": 0.15333073532958552,
+    "w": 0.10609325582795748
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses Bruce Lee's iconic image and the battery symbols to convey power and energy."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Energizer.勁量 渾身是勁",
+   "why_it_won": "Cleverly links Bruce Lee's iconic energy with battery power using a simple, striking visual pun."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad cleverly uses Bruce Lee's iconic image and the battery's polarity to symbolize power and energy, linking it to the Energizer brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Bruce Lee as battery terminals—clever, iconic, instantly memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Energizer 劲量 浑身是劲",
+   "why_it_won": "Visual pun merges Bruce Lee with battery terminals, iconic and instantly clear."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Bruce Lee as battery terminals—clever, iconic, instantly memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of visual pun to convey energy."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Energize Your Life",
+   "why_it_won": "Clever use of visual pun to convey energy."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of imagery to convey the product's energy."
+  }
+ }
+}

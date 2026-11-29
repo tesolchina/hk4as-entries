@@ -1,0 +1,126 @@
+{
+ "id": "1130",
+ "year": 2001,
+ "group": "Promo & Direct",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Procter & Gamble Hong Kong Limited",
+ "title": "SKII Memo Pad",
+ "md5": "3f8c39b0cf19880d2631473a27503314",
+ "px": 1660,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2001/049.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:11:23",
+ "A": {
+  "px_w": 1660,
+  "px_h": 821,
+  "aspect": 2.022,
+  "white_share": 0.423,
+  "dark_share": 0.004,
+  "saturation": 0.097,
+  "edge_density": 0.046,
+  "text_area": 0.271,
+  "h_seams": 3,
+  "v_seams": 4,
+  "dominant": "#9E9998"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a notepad to visually represent the product's benefit of reducing lines, creating an immediate, memorable connection."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Reduces Lines",
+   "why_it_won": "Cleverly uses a notepad to illustrate the product's benefit of reducing lines."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clear demonstration of product functionality and design, highlighting the 'reduces lines' feature effectively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Smart visual pun: lined paper mimics skin repair product."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist product reveal; lines visually vanish as pages tear off."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: notepads mimic reduced lines for skill repair."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative design showcasing versatility of paper products."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "The Power of Blank Pages",
+   "why_it_won": "Effective visual simplicity and clarity in design."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Minimalist design showcasing the product effectively."
+  }
+ }
+}

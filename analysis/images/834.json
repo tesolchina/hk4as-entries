@@ -1,0 +1,211 @@
+{
+ "id": "834",
+ "year": 1998,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Rugmark ",
+ "title": "We Want To Buy Your Child",
+ "md5": "7e467d6b3264f8beb69839d5212aea67",
+ "px": 956,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1998/033.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:45:03",
+ "A": {
+  "px_w": 956,
+  "px_h": 1413,
+  "aspect": 0.677,
+  "white_share": 0.908,
+  "dark_share": 0.03,
+  "saturation": 0.016,
+  "edge_density": 0.099,
+  "text_area": 0.342,
+  "h_seams": 20,
+  "v_seams": 9,
+  "dominant": "#EFEFEE"
+ },
+ "B": {
+  "ocr_blocks": 24,
+  "ocr_chars": 705,
+  "ocr_zh": 0,
+  "ocr_latin": 670,
+  "zh_share": 0.0,
+  "headline_h": 0.0853,
+  "median_h": 0.028,
+  "type_ratio": 3.05,
+  "text_coverage": 0.441,
+  "ocr_text": "We want to buy your child. We are pleased to announce that a highly reputable manufacturer, of fine, int- ernationally acclaimed, carpets and rugs， nas several vacancies for young carpet Weavers. If your child is no more than 6 years old. And interested in a career in the extreemly prosperous weaving industry, We are willing to pay you, the gaurdian, US$140. for a minimum 1 4 hour day, 7 days a week. you child can expect to earn up to 60 cents a day Apply now： in selling us your child you will be helping to promote a booming business that is responsible for employing half a million children, under the age of 12 in Pakistan, not to mention the other 200 million children in slavery around the world. If you are thinking of buying of a carpet or rug, please look for this RUGMARK label This assures you that no child labour has been used in its manufacture.",
+  "blocks": [
+   {
+    "t": "We want to buy",
+    "h": 0.08532910919189451,
+    "x": 0.09477213138741125,
+    "y": 0.830428369752016,
+    "w": 0.7616039822689715
+   },
+   {
+    "t": "your child.",
+    "h": 0.06497546386718756,
+    "x": 0.1816007634967776,
+    "y": 0.768530465077351,
+    "w": 0.56332708496815
+   },
+   {
+    "t": "to pay you, the gaurdian, US$140.",
+    "h": 0.03366541671752932,
+    "x": 0.07263529886607607,
+    "y": 0.4526254073024114,
+    "w": 0.6078946495337888
+   },
+   {
+    "t": "reputable manufacturer, of fine, int-",
+    "h": 0.03106508445739742,
+    "x": 0.07283585906485121,
+    "y": 0.6609904048901825,
+    "w": 0.6032777952478766
+   },
+   {
+    "t": "a day",
+    "h": 0.03004860496520989,
+    "x": 0.0776817780476557,
+    "y": 0.35219141293361,
+    "w": 0.10451734083617985
+   },
+   {
+    "t": "you child can expect to earn up to 60 cents",
+    "h": 0.03000221824645999,
+    "x": 0.07695936051227344,
+    "y": 0.37926486670643955,
+    "w": 0.7708943083860321
+   },
+   {
+    "t": "Apply now：",
+    "h": 0.02955606651306153,
+    "x": 0.07884741366774724,
+    "y": 0.30030792392221384,
+    "w": 0.22435716547325057
+   },
+   {
+    "t": "promote a booming business that is",
+    "h": 0.029450576782226623,
+    "x": 0.07917055225402767,
+    "y": 0.24830964723206816,
+    "w": 0.6356208384301144
+   },
+   {
+    "t": "children, under the age of 12 in Pakistan, not",
+    "h": 0.0288805198669434,
+    "x": 0.0792743519853846,
+    "y": 0.1972313564094479,
+    "w": 0.7728081256635433
+   },
+   {
+    "t": "for young carpet",
+    "h": 0.028771051406860315,
+    "x": 0.5102094578131179,
+    "y": 0.610967469744976,
+    "w": 0.2969927653956449
+   },
+   {
+    "t": "for a minimum 1 4 hour day, 7 days a week.",
+    "h": 0.02866510391235355,
+    "x": 0.07289911114860248,
+    "y": 0.4045375154550749,
+    "w": 0.776946345319424
+   },
+   {
+    "t": "in selling us your child you will be helping to",
+    "h": 0.028266756057739317,
+    "x": 0.0771167059039856,
+    "y": 0.27480348550570644,
+    "w": 0.7513505267956055
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses shocking irony to highlight child labor, effectively promoting the RUGMARK label."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "We want to buy your child.",
+   "why_it_won": "Shocking headline and copy effectively highlight the horrors of child labor, creating a powerful, memorable message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses shocking, ironic language to highlight the issue of child labor, effectively drawing attention to the Rugmark label."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking headline exposes child labor with dark irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "We want to buy your child.",
+   "why_it_won": "Shocking headline exposes child labor; irony forces ethical consumer choice."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Shocking ad exposes child labor in rug industry with dark irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "why_it_won": "Provocative commentary on child labor practices."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "text",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 2,
+   "headline_on_board": "We want to buy your child.",
+   "why_it_won": "Provokes thought on child labor issues."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Provokes thought on child labor and exploitation."
+  }
+ }
+}

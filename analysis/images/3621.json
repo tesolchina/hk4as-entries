@@ -1,0 +1,148 @@
+{
+ "id": "3621",
+ "year": 2018,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group, HK",
+ "advertiser": "Birdland (Hong Kong) Ltd",
+ "title": "Shuttle",
+ "md5": "29d20f304db40bc72db9982a4994f62d",
+ "px": 2821,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2018/A-10-0048_1__KFC_Shuttle%20print.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:35:17",
+ "A": {
+  "px_w": 2821,
+  "px_h": 2000,
+  "aspect": 1.411,
+  "white_share": 0.005,
+  "dark_share": 0.219,
+  "saturation": 0.401,
+  "edge_density": 0.021,
+  "text_area": 0.07,
+  "h_seams": 18,
+  "v_seams": 27,
+  "dominant": "#48413E"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 12,
+  "ocr_zh": 0,
+  "ocr_latin": 11,
+  "zh_share": 0.0,
+  "headline_h": 0.0579,
+  "median_h": 0.0559,
+  "type_ratio": 1.04,
+  "text_coverage": 0.009,
+  "ocr_text": "HOT& KFC SPICY",
+  "blocks": [
+   {
+    "t": "SPICY",
+    "h": 0.05790370941162104,
+    "x": 0.9023681240167335,
+    "y": 0.030361921493843758,
+    "w": 0.0760954296563553
+   },
+   {
+    "t": "HOT&",
+    "h": 0.05589747619628915,
+    "x": 0.9042856305588535,
+    "y": 0.07549428949630255,
+    "w": 0.07021356659692535
+   },
+   {
+    "t": "KFC",
+    "h": 0.018581967353820894,
+    "x": 0.8764534886577228,
+    "y": 0.02650000013752407,
+    "w": 0.03052325556246127
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses exaggeration to equate the explosive flavor of KFC's hot and spicy chicken with a rocket launch."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Clever visual pun combining a space shuttle launch with fried chicken to convey 'hot & spicy' in a memorable way."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses fried chicken as rocket exhaust, creating a memorable and impactful visual for \"Hot & Spicy.\""
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Spicy chicken launch mimics rocket blastoff—bold, tasty, unforgettable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "HOT & SPICY",
+   "why_it_won": "Visual pun merges space launch with fried chicken, bold and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Fried chicken launch visual pun sells spicy flavor with humor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative representation of spicy food through a rocket launch."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "KFC's Hot & Spicy Takes Off!",
+   "why_it_won": "Creative visual pun on spiciness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captivating imagery of a rocket launch."
+  }
+ }
+}

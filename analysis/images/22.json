@@ -1,0 +1,156 @@
+{
+ "id": "22",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Touches ",
+ "title": "Perfection",
+ "md5": "e5d6ed2fcfb39acc63055745ca8a6d36",
+ "px": 979,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/019a.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:52:07",
+ "A": {
+  "px_w": 979,
+  "px_h": 1224,
+  "aspect": 0.8,
+  "white_share": 0.968,
+  "dark_share": 0.015,
+  "saturation": 0.011,
+  "edge_density": 0.018,
+  "text_area": 0.068,
+  "h_seams": 44,
+  "v_seams": 22,
+  "dominant": "#F9F8F8"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 120,
+  "ocr_zh": 0,
+  "ocr_latin": 105,
+  "zh_share": 0.0,
+  "headline_h": 0.081,
+  "median_h": 0.022,
+  "type_ratio": 3.68,
+  "text_coverage": 0.078,
+  "ocr_text": "PERFECTION The right cut can make your commercial grow in stature. TOUCHES POST-PRODUCTION Contact Nelson or Afrian at 8955399 or FAX B907705",
+  "blocks": [
+   {
+    "t": "PERFECTION",
+    "h": 0.08099978256225582,
+    "x": 0.23363414026120266,
+    "y": 0.7972312948981585,
+    "w": 0.6435144805908203
+   },
+   {
+    "t": "TOUCHES",
+    "h": 0.03893533706665042,
+    "x": 0.4634826924994852,
+    "y": 0.11406809060418666,
+    "w": 0.17081947326660157
+   },
+   {
+    "t": "The right cut can make your commercial grow in stature.",
+    "h": 0.022036763191223163,
+    "x": 0.2866109186485712,
+    "y": 0.16093481426574796,
+    "w": 0.5302488708496094
+   },
+   {
+    "t": "POST-PRODUCTION",
+    "h": 0.016232557773590117,
+    "x": 0.47005444468612867,
+    "y": 0.10150000026975092,
+    "w": 0.16333938598632813
+   },
+   {
+    "t": "Contact Nelson or Afrian at 8955399 or FAX B907705",
+    "h": 0.01465116262435906,
+    "x": 0.3883847510226596,
+    "y": 0.08284883732432402,
+    "w": 0.3248638916015624
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 158 (char 157)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "PERFECTION",
+   "why_it_won": "Clever visual pun on 'perfection' and 'cut' effectively communicates the post-production service."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on \"perfection\" and \"cut\" for post-production services. Clear, concise, and effective."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'cut' for post-production services."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "PERFECTION",
+   "why_it_won": "Clever visual pun on 'cut' ties to post-production service."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'perfection' with red slash implying edit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of typography to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "PERFECTION",
+   "why_it_won": "Clever use of irony to convey the message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever play on the word perfection."
+  }
+ }
+}

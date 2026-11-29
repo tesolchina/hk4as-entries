@@ -1,0 +1,141 @@
+{
+ "id": "15",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Conrad International ",
+ "title": "Steamed",
+ "md5": "f57ee57e74cf5c9fb38cb20dffe1e986",
+ "px": 826,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/011b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:51:25",
+ "A": {
+  "px_w": 826,
+  "px_h": 1338,
+  "aspect": 0.617,
+  "white_share": 0.549,
+  "dark_share": 0.254,
+  "saturation": 0.141,
+  "edge_density": 0.031,
+  "text_area": 0.132,
+  "h_seams": 30,
+  "v_seams": 16,
+  "dominant": "#B0A7A4"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 14,
+  "ocr_zh": 0,
+  "ocr_latin": 14,
+  "zh_share": 0.0,
+  "headline_h": 0.0141,
+  "median_h": 0.0099,
+  "type_ratio": 1.42,
+  "text_coverage": 0.002,
+  "ocr_text": "CONRAD HONCIONG",
+  "blocks": [
+   {
+    "t": "CONRAD",
+    "h": 0.014066277980804398,
+    "x": 0.8210109889515592,
+    "y": 0.05764709382412936,
+    "w": 0.09915449244469843
+   },
+   {
+    "t": "HONCIONG",
+    "h": 0.005813953399658178,
+    "x": 0.8399999985949061,
+    "y": 0.05377906982391123,
+    "w": 0.061176473163128686
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic steam from the chef's pot creates an aspirational, high-quality dining experience, emphasizing freshness and skill."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THIS WEEK'S SPECIAL IS PELLEGRINELLI GRILLED, SAUTED, BAKED OR STEAMED.",
+   "why_it_won": "The dramatic visual of the chef engulfed in steam effectively conveys the freshness and culinary expertise of the restaurant."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The dramatic steam and obscured chef create a sense of mystery and culinary excellence, hinting at a premium dining experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dramatic steam obscures chef, implying intense flavor and culinary mastery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THIS WEEK'S SPECIAL IS PELLEGRINELLI",
+   "why_it_won": "Dramatic steam obscures chef, turning cooking into theatrical spectacle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Steam obscures chef’s face, cleverly hinting at mystery and culinary artistry."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of steam to convey cooking methods."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "This week's special is Pellegrinelli",
+   "why_it_won": "Clever use of smoke to create intrigue."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of smoke to convey cooking."
+  }
+ }
+}

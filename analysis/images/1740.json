@@ -1,0 +1,141 @@
+{
+ "id": "1740",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "M&C Saatchi",
+ "advertiser": "MTRC",
+ "title": "Water",
+ "md5": "deca1b0508a40a1176b842ef34fbb588",
+ "px": 600,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/240.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:54:02",
+ "A": {
+  "px_w": 600,
+  "px_h": 634,
+  "aspect": 0.946,
+  "white_share": 0.0,
+  "dark_share": 0.0,
+  "saturation": 0.178,
+  "edge_density": 0.033,
+  "text_area": 0.087,
+  "h_seams": 19,
+  "v_seams": 11,
+  "dominant": "#9C8D7F"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 33,
+  "ocr_zh": 0,
+  "ocr_latin": 33,
+  "zh_share": 0.0,
+  "headline_h": 0.0265,
+  "median_h": 0.022,
+  "type_ratio": 1.2,
+  "text_coverage": 0.011,
+  "ocr_text": "WHY BE DULL STYLE SALVATION HAS ARRIVED",
+  "blocks": [
+   {
+    "t": "WHY BE DULL",
+    "h": 0.026499999999999968,
+    "x": 0.16129032652590547,
+    "y": 0.7904999998804152,
+    "w": 0.21044546050702795
+   },
+   {
+    "t": "STYLE SALVATION HAS ARRIVED",
+    "h": 0.01749999999999996,
+    "x": 0.12442396419738508,
+    "y": 0.18750000013925594,
+    "w": 0.28725038169554373
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic visual transformation from dull to vibrant, effectively conveying the product's impact on style."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHY BE DULL?",
+   "why_it_won": "Visually striking transformation of a dull room into a vibrant, stylish space, effectively conveying the product's benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a dramatic visual transformation to convey the idea of escaping dullness and embracing style."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Transforms dull rooms into lush escapes with visual metaphor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHY BE DULL?",
+   "why_it_won": "Dramatic visual transformation tells a compelling style story."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Transforms dull room into vibrant scene, clever visual metaphor for style."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of visual metaphor to convey excitement."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "WHY BE DULL?",
+   "why_it_won": "Creative use of visual storytelling to convey transformation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual storytelling to convey a message."
+  }
+ }
+}

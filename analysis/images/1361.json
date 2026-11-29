@@ -1,0 +1,141 @@
+{
+ "id": "1361",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Fortress ",
+ "title": "Home Cinema",
+ "md5": "dff5a13cac84e4aa53765aafb698c3e8",
+ "px": 2346,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/037.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:26:49",
+ "A": {
+  "px_w": 2346,
+  "px_h": 1392,
+  "aspect": 1.685,
+  "white_share": 0.145,
+  "dark_share": 0.243,
+  "saturation": 0.194,
+  "edge_density": 0.047,
+  "text_area": 0.224,
+  "h_seams": 5,
+  "v_seams": 2,
+  "dominant": "#776D62"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 21,
+  "ocr_zh": 0,
+  "ocr_latin": 20,
+  "zh_share": 0.0,
+  "headline_h": 0.0275,
+  "median_h": 0.024,
+  "type_ratio": 1.15,
+  "text_coverage": 0.004,
+  "ocr_text": "crap Speakers？ Mega Sale",
+  "blocks": [
+   {
+    "t": "Mega Sale",
+    "h": 0.027549406577800806,
+    "x": 0.828334007424561,
+    "y": 0.24112725752399522,
+    "w": 0.08025058964227672
+   },
+   {
+    "t": "crap Speakers？",
+    "h": 0.020419468824890874,
+    "x": 0.5332819329087624,
+    "y": 0.36331516823907517,
+    "w": 0.09049501280853711
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous exaggeration of poor sound quality, leading to a clear call to action for a sale."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "crap speakers?",
+   "why_it_won": "Cleverly uses visual storytelling and a rhetorical question to highlight the need for better audio equipment."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The ad uses humor and exaggeration to highlight the poor quality of generic speakers, making the brand's offering seem superior."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on speakers as faces, ironic twist on sound quality."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "crap speakers?",
+   "why_it_won": "Visual pun on speaker faces critiques audio quality with dry humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on speakers as faces, cleverly ties to audio quality."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to highlight product flaws."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Crap speakers?",
+   "why_it_won": "Clever use of irony to highlight product flaws."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of humor to critique technology."
+  }
+ }
+}

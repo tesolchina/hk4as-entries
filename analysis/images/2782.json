@@ -1,0 +1,155 @@
+{
+ "id": "2782",
+ "year": 2012,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Hong Kong",
+ "advertiser": "Pattex",
+ "title": "C-hair",
+ "md5": "2806b1afa41bf58aa01dc9c16a9b9e19",
+ "px": 4950,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2012/B-16-0311_1__Pattex%20C-hair.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:18:16",
+ "A": {
+  "px_w": 4950,
+  "px_h": 3500,
+  "aspect": 1.414,
+  "white_share": 0.04,
+  "dark_share": 0.105,
+  "saturation": 0.179,
+  "edge_density": 0.042,
+  "text_area": 0.151,
+  "h_seams": 6,
+  "v_seams": 7,
+  "dominant": "#778487"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 62,
+  "ocr_zh": 0,
+  "ocr_latin": 59,
+  "zh_share": 0.0,
+  "headline_h": 0.1305,
+  "median_h": 0.0812,
+  "type_ratio": 1.61,
+  "text_coverage": 0.075,
+  "ocr_text": "HATR EESBROKEN， HI'S NOT QUSE THE SAMIE THHINTG® MAKE JT RIGHT WINE Pottex",
+  "blocks": [
+   {
+    "t": "HATR",
+    "h": 0.13045789550096432,
+    "x": 0.16741562837655577,
+    "y": 0.20425043946520727,
+    "w": 0.21840210566445
+   },
+   {
+    "t": "MAKE JT RIGHT WINE Pottex",
+    "h": 0.08813953533413366,
+    "x": 0.4273083271821991,
+    "y": 0.11621351308021033,
+    "w": 0.24622263227190294
+   },
+   {
+    "t": "HI'S NOT QUSE THE SAMIE THHINTG®",
+    "h": 0.07420315414792533,
+    "x": 0.2874104973018914,
+    "y": 0.13569584134383295,
+    "w": 0.24427713666643414
+   },
+   {
+    "t": "EESBROKEN，",
+    "h": 0.057016629490578064,
+    "x": 0.3060256424301663,
+    "y": 0.17293965021942237,
+    "w": 0.1251923016139439
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on 'hair' and 'chair' to demonstrate the product's ability to fix things, even humorously."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "IF IT'S BROKEN, IT'S NOT QUITE THE SAME THING. MAKE IT RIGHT WITH Pattex",
+   "why_it_won": "Clever visual metaphor using a broken chair and hair to demonstrate the product's strong adhesive quality."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on \"chair\" and \"hair\" to promote glue, making it memorable and effective."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: hair as broken chair, clever glue solution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "HAIR",
+   "why_it_won": "Visual pun on hair as broken object, glue as solution, clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative visual pun: hair as broken chair, cleverly promoting glue."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun effectively communicates the product's message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "If it's broken, make it right with Pattex",
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual pun to convey message."
+  }
+ }
+}

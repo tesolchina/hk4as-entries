@@ -1,0 +1,141 @@
+{
+ "id": "3040",
+ "year": 2010,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Grey Hong Kong",
+ "advertiser": "Thinking Group Ltd.",
+ "title": "5 Line Staff - Low Key",
+ "md5": "67dda02a016e710e0930a0c5a6f4cea9",
+ "px": 2511,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/A-3-0410_1__westone-5%20line%20staff-low%20key.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:11:28",
+ "A": {
+  "px_w": 2511,
+  "px_h": 2000,
+  "aspect": 1.256,
+  "white_share": 0.968,
+  "dark_share": 0.001,
+  "saturation": 0.0,
+  "edge_density": 0.026,
+  "text_area": 0.066,
+  "h_seams": 28,
+  "v_seams": 29,
+  "dominant": "#FDFDFD"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 23,
+  "ocr_zh": 0,
+  "ocr_latin": 21,
+  "zh_share": 0.0,
+  "headline_h": 0.024,
+  "median_h": 0.0193,
+  "type_ratio": 1.24,
+  "text_coverage": 0.005,
+  "ocr_text": "more can be heard ③Westone®",
+  "blocks": [
+   {
+    "t": "③Westone®",
+    "h": 0.02400000000000002,
+    "x": 0.4156976754780076,
+    "y": 0.06000000023878471,
+    "w": 0.1162790675072154
+   },
+   {
+    "t": "more can be heard",
+    "h": 0.01466423368453973,
+    "x": 0.4171511649230083,
+    "y": 0.092999999987052,
+    "w": 0.15552325157602875
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "abstract",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses musical notation to visually represent the product's benefit of hearing more."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "more can be heard",
+   "why_it_won": "Cleverly uses musical notation to visually represent extended sound range, directly linking to the product's benefit."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The visual pun of the musical note extending into an ear canal effectively communicates the product's benefit of enhanced hearing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visual pun: music staff as ruler implies precision hearing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "more can be heard",
+   "why_it_won": "Visual pun: musical staff as ruler implies precision hearing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: music staff as ruler implies precision in sound."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of music notes to convey sound quality."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "more can be heard",
+   "why_it_won": "Clever use of music notation to convey sound quality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of music notation to convey a message."
+  }
+ }
+}

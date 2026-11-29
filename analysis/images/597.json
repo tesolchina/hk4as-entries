@@ -1,0 +1,148 @@
+{
+ "id": "597",
+ "year": 1996,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "DMB&B",
+ "advertiser": "Panasia Holdings Limited ",
+ "title": "Leap August",
+ "md5": "78dce5bf756f4f34ad5e55b2ef727402",
+ "px": 967,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/017.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:31:22",
+ "A": {
+  "px_w": 967,
+  "px_h": 1523,
+  "aspect": 0.635,
+  "white_share": 0.046,
+  "dark_share": 0.24,
+  "saturation": 0.609,
+  "edge_density": 0.071,
+  "text_area": 0.21,
+  "h_seams": 1,
+  "v_seams": 3,
+  "dominant": "#76483F"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 25,
+  "ocr_zh": 22,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0182,
+  "median_h": 0.0162,
+  "type_ratio": 1.13,
+  "text_coverage": 0.01,
+  "ocr_text": "總代理：泛亞集團，電話：貳捌叁捌 柒玖伍查 家郷死正 百",
+  "blocks": [
+   {
+    "t": "總代理：泛亞集團，電話：貳捌叁捌 柒玖伍查",
+    "h": 0.01824668788909911,
+    "x": 0.2515922957462277,
+    "y": 0.020286175180849297,
+    "w": 0.4831260861374262
+   },
+   {
+    "t": "家郷死正",
+    "h": 0.016209302425384542,
+    "x": 0.8466819226721976,
+    "y": 0.10029069785350153,
+    "w": 0.08466819102369894
+   },
+   {
+    "t": "百",
+    "h": 0.014534883499145446,
+    "x": 0.8512585815508722,
+    "y": 0.07703488397717151,
+    "w": 0.02059496481587575
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a striking visual contrast and traditional Chinese typography to highlight the product's natural origin and benefits."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "閏八月",
+   "why_it_won": "The ad effectively uses a visual pun with the bees and the honey jar to convey the product's natural origin."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The bold, traditional typography and the realistic depiction of bees create a strong visual impact, effectively conveying the product's natural origin."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold type + bees = genius visual pun for honey brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "閏八月",
+   "why_it_won": "Bold type as product; bees + honey jar reinforce natural quality visually."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold type + bees = memorable honey brand identity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "headline_on_board": "Natural Honey for Every Taste",
+   "why_it_won": "Effective use of color and imagery to convey freshness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Unique design and vibrant colors attract attention."
+  }
+ }
+}

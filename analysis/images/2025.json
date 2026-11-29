@@ -1,0 +1,134 @@
+{
+ "id": "2025",
+ "year": 2009,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Osim",
+ "title": "Quality Performance",
+ "md5": "ddb10882e7b23f0d6c42e386c79c1b65",
+ "px": 1446,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2009/036.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:04:39",
+ "A": {
+  "px_w": 1446,
+  "px_h": 2196,
+  "aspect": 0.658,
+  "white_share": 0.15,
+  "dark_share": 0.145,
+  "saturation": 0.325,
+  "edge_density": 0.018,
+  "text_area": 0.07,
+  "h_seams": 45,
+  "v_seams": 31,
+  "dominant": "#687B58"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 5,
+  "ocr_zh": 0,
+  "ocr_latin": 4,
+  "zh_share": 0.0,
+  "headline_h": 0.046,
+  "median_h": 0.046,
+  "type_ratio": 1.0,
+  "text_coverage": 0.004,
+  "ocr_text": "Osim）",
+  "blocks": [
+   {
+    "t": "Osim）",
+    "h": 0.04601548234838815,
+    "x": 0.06329114181953834,
+    "y": 0.054166666646625394,
+    "w": 0.09493670325061591
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The surreal image of a child sleeping soundly despite precarious bowls effectively conveys the pillow's comfort."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "Help them see what's happening.",
+   "why_it_won": "Innovative use of tactile design to convey the experience of blindness and the urgency of the cause."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The surreal scene of a child sleeping vertically, balancing bowls, effectively conveys deep, undisturbed sleep despite challenges."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Sleeping child balanced on unstable stack implies pillow’s vital support."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "睡得好 世上無難事",
+   "why_it_won": "Visual pun on balance and sleep; culturally resonant, elegant execution."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Sleeping child balanced on bowls, symbolizing restful sleep through clever visual metaphor."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of balance and humor to convey comfort."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Sleep Well, Live Well",
+   "why_it_won": "Creative use of visual elements to convey relaxation."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of balance and humor in a unique composition."
+  }
+ }
+}

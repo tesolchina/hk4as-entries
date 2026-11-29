@@ -1,0 +1,162 @@
+{
+ "id": "1720",
+ "year": 2008,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "M&C Saatchi",
+ "advertiser": "Hong Kong Broadband Network",
+ "title": "Telephone Lines Suck",
+ "md5": "34e9083679bd7b0845e637905ec265e4",
+ "px": 596,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/200.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:52:35",
+ "A": {
+  "px_w": 596,
+  "px_h": 627,
+  "aspect": 0.951,
+  "white_share": 0.003,
+  "dark_share": 0.0,
+  "saturation": 0.131,
+  "edge_density": 0.028,
+  "text_area": 0.078,
+  "h_seams": 14,
+  "v_seams": 15,
+  "dominant": "#B8B3A5"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 35,
+  "ocr_zh": 10,
+  "ocr_latin": 25,
+  "zh_share": 0.286,
+  "headline_h": 0.0523,
+  "median_h": 0.0247,
+  "type_ratio": 2.12,
+  "text_coverage": 0.024,
+  "ocr_text": "TRiEeTETKE 唯有光繼八屋 晋觉 寬頻 HETArOIHo To Home",
+  "blocks": [
+   {
+    "t": "唯有光繼八屋",
+    "h": 0.052325580596923826,
+    "x": 0.10534350736647129,
+    "y": 0.2238372097177883,
+    "w": 0.326717565237661
+   },
+   {
+    "t": "寬頻",
+    "h": 0.027999999999999914,
+    "x": 0.2687022896724371,
+    "y": 0.13350000003953089,
+    "w": 0.05954198506352282
+   },
+   {
+    "t": "晋觉",
+    "h": 0.02470930290222162,
+    "x": 0.2717557246490765,
+    "y": 0.16133720905385918,
+    "w": 0.056488550549175176
+   },
+   {
+    "t": "HETArOIHo To Home",
+    "h": 0.017604650497436536,
+    "x": 0.1847328238128165,
+    "y": 0.08139534911562896,
+    "w": 0.17099236489345096
+   },
+   {
+    "t": "TRiEeTETKE",
+    "h": 0.01320930242538454,
+    "x": 0.1587786244136512,
+    "y": 0.38649999988215245,
+    "w": 0.07022900987498767
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "It effectively uses a diverse group of people to represent a broad customer base."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "The largest internet provider",
+   "why_it_won": "Cleverly uses visual metaphors and humor to convey the speed and capacity of fiber optics."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses visual puns and a clear message to convey the benefit of fiber optics, making it memorable and impactful."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns mock pop culture to sell fiber optics."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "唯有光纖入屋",
+   "why_it_won": "Visual puns mock slow internet with absurd characters; clever, memorable, culturally resonant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns critique tech ads with humor and cultural icons."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "The biggest internet provider",
+   "why_it_won": "Creative use of characters to convey message"
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery and humor."
+  }
+ }
+}

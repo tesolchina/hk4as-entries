@@ -1,0 +1,169 @@
+{
+ "id": "177",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Montblanc",
+ "title": "Christmas",
+ "md5": "8706640e9a5b044389ae901fe0b7dc2c",
+ "px": 1236,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/045.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:01:32",
+ "A": {
+  "px_w": 1236,
+  "px_h": 1877,
+  "aspect": 0.658,
+  "white_share": 0.397,
+  "dark_share": 0.498,
+  "saturation": 0.154,
+  "edge_density": 0.031,
+  "text_area": 0.157,
+  "h_seams": 30,
+  "v_seams": 21,
+  "dominant": "#6B6664"
+ },
+ "B": {
+  "ocr_blocks": 6,
+  "ocr_chars": 86,
+  "ocr_zh": 0,
+  "ocr_latin": 85,
+  "zh_share": 0.0,
+  "headline_h": 0.0255,
+  "median_h": 0.017,
+  "type_ratio": 1.5,
+  "text_coverage": 0.015,
+  "ocr_text": "Im dreamingofa Lhnstmas. MONTO BLANC THE ART OF WRITING The Montblane Boutique The Mall Pacific Place",
+  "blocks": [
+   {
+    "t": "MONTO",
+    "h": 0.025461307525634802,
+    "x": 0.4567576672645123,
+    "y": 0.13043795104574896,
+    "w": 0.10855972150901172
+   },
+   {
+    "t": "Im dreamingofa",
+    "h": 0.02180232620239264,
+    "x": 0.16114790474664378,
+    "y": 0.8488372090048045,
+    "w": 0.20529800925211342
+   },
+   {
+    "t": "BLANC",
+    "h": 0.017627906799316473,
+    "x": 0.454746136079587,
+    "y": 0.11337209317927643,
+    "w": 0.09050772762588455
+   },
+   {
+    "t": "Lhnstmas.",
+    "h": 0.01637576675415031,
+    "x": 0.6112276445423117,
+    "y": 0.852365375068566,
+    "w": 0.12418345767313954
+   },
+   {
+    "t": "The Montblane Boutique The Mall Pacific Place",
+    "h": 0.010499999999999954,
+    "x": 0.3664459147938079,
+    "y": 0.05950000003765332,
+    "w": 0.2737306867327009
+   },
+   {
+    "t": "THE ART OF WRITING",
+    "h": 0.008999999999999897,
+    "x": 0.4348785856675951,
+    "y": 0.10300000021908107,
+    "w": 0.13465783951130317
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses the pen's white star as a snowcap, creating a festive visual pun for Christmas gifting."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "I'm dreaming of a Christmas.",
+   "why_it_won": "Clever visual pun on \"White Christmas\" using the Montblanc logo, creating a sophisticated holiday ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses a visual pun, making the pen's cap resemble a snow-capped mountain, tying into the Christmas theme and Montblanc's name."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant visual pun merges pen with Christmas tree, luxury meets holiday dream."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "I'm dreaming of a Christmas.",
+   "why_it_won": "Elegant visual pun merges pen and Santa hat, luxury with holiday desire."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Elegant visual pun merges pen with Santa hat, blending luxury and holiday spirit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever use of imagery to evoke holiday spirit."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "I'm dreaming of a Christmas.",
+   "why_it_won": "Clever use of imagery to evoke holiday sentiment."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of imagery to evoke holiday spirit."
+  }
+ }
+}

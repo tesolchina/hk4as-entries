@@ -1,0 +1,148 @@
+{
+ "id": "1668",
+ "year": 2005,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Vigconic (International) Ltd",
+ "title": "Wedding",
+ "md5": "d6ff9ae240bd1f2f3f4f90828503a82d",
+ "px": 1767,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/039.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:42:49",
+ "A": {
+  "px_w": 1767,
+  "px_h": 1292,
+  "aspect": 1.368,
+  "white_share": 0.094,
+  "dark_share": 0.002,
+  "saturation": 0.305,
+  "edge_density": 0.085,
+  "text_area": 0.275,
+  "h_seams": 7,
+  "v_seams": 2,
+  "dominant": "#92706E"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 11,
+  "ocr_zh": 10,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0796,
+  "median_h": 0.0775,
+  "type_ratio": 1.03,
+  "text_coverage": 0.02,
+  "ocr_text": "婚聯 毛 需要增強記憶力？",
+  "blocks": [
+   {
+    "t": "婚聯",
+    "h": 0.07963872771256597,
+    "x": 0.24583333056961357,
+    "y": 0.8068181814607546,
+    "w": 0.16666667175292968
+   },
+   {
+    "t": "毛",
+    "h": 0.07753479170897093,
+    "x": 0.6031976747894996,
+    "y": 0.8111332008900474,
+    "w": 0.058139533996582005
+   },
+   {
+    "t": "需要增強記憶力？",
+    "h": 0.020034376475781657,
+    "x": 0.751453488306686,
+    "y": 0.03761969933829701,
+    "w": 0.125
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses faceless people in a wedding photo to ironically highlight memory loss, effectively promoting a memory-enhancing product."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "需要增強記憶力?",
+   "why_it_won": "Cleverly uses a common social situation to highlight memory loss, creating an immediate, relatable problem."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "The visual pun of faceless people and the text about memory loss is striking and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Faces erased to mock forgettable weddings; product solves memory loss."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "需要增強記憶力？",
+   "why_it_won": "Faces erased to mock forgetfulness; ironic text highlights memory aid need."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Faces erased to question memory in wedding photos."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Unique portrayal of family dynamics at a wedding."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Who are we without our identities?",
+   "why_it_won": "Challenges perceptions of identity in a cultural context."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Explores identity and anonymity in a family setting."
+  }
+ }
+}

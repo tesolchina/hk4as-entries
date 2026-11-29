@@ -1,0 +1,141 @@
+{
+ "id": "13",
+ "year": 1991,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Nestle China Ltd",
+ "title": "Day Of Thatcher's Challenge",
+ "md5": "601511c6caf3d98bcd67d146f7bef884",
+ "px": 1113,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/010b.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:51:16",
+ "A": {
+  "px_w": 1113,
+  "px_h": 1528,
+  "aspect": 0.728,
+  "white_share": 0.917,
+  "dark_share": 0.033,
+  "saturation": 0.006,
+  "edge_density": 0.039,
+  "text_area": 0.157,
+  "h_seams": 26,
+  "v_seams": 27,
+  "dominant": "#EEEDED"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 59,
+  "ocr_zh": 0,
+  "ocr_latin": 56,
+  "zh_share": 0.0,
+  "headline_h": 0.0284,
+  "median_h": 0.0259,
+  "type_ratio": 1.1,
+  "text_coverage": 0.021,
+  "ocr_text": "At least there's one thing that won't leave a bitter taste in her mouth.",
+  "blocks": [
+   {
+    "t": "At least there's one thing that won't leave",
+    "h": 0.028397779464721662,
+    "x": 0.245214037253533,
+    "y": 0.4373248511580753,
+    "w": 0.4876223553668012
+   },
+   {
+    "t": "a bitter taste in her mouth.",
+    "h": 0.02334130477905272,
+    "x": 0.32525748786929115,
+    "y": 0.4170747294410856,
+    "w": 0.3236282683990814
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a political reference (10 Downing Street) to create an ironic, memorable ad for coffee."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "At least there's one thing that won't leave a bitter taste in her mouth.",
+   "why_it_won": "Cleverly uses current events (Thatcher's resignation) to create an ironic, memorable, and relevant ad for coffee."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses irony by juxtaposing 10 Downing Street with the tagline, implying political bitterness, then offering coffee as a pleasant alternative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty visual pun linking politics and coffee taste."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "At least there's one thing that won't leave a bitter taste in her mouth.",
+   "why_it_won": "Witty visual pun on political bitterness vs. coffee taste, cleverly tied to brand."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever pun linking politics and coffee taste."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of irony to convey the message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "At least there’s one thing that won’t leave a bitter taste",
+   "why_it_won": "Clever use of irony and minimalism."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of irony in advertising."
+  }
+ }
+}

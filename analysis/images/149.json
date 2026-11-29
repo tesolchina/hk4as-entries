@@ -1,0 +1,211 @@
+{
+ "id": "149",
+ "year": 1992,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "BSB Hong Kong",
+ "advertiser": "RSPCA",
+ "title": "Stop The Slaughter",
+ "md5": "3f20315d5ad43dbe48384f3767893983",
+ "px": 1218,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1992/020.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:59:43",
+ "A": {
+  "px_w": 1218,
+  "px_h": 1643,
+  "aspect": 0.741,
+  "white_share": 0.708,
+  "dark_share": 0.112,
+  "saturation": 0.052,
+  "edge_density": 0.191,
+  "text_area": 0.677,
+  "h_seams": 3,
+  "v_seams": 2,
+  "dominant": "#CDCDCB"
+ },
+ "B": {
+  "ocr_blocks": 109,
+  "ocr_chars": 2814,
+  "ocr_zh": 0,
+  "ocr_latin": 2733,
+  "zh_share": 0.0,
+  "headline_h": 0.0764,
+  "median_h": 0.0102,
+  "type_ratio": 7.49,
+  "text_coverage": 0.412,
+  "ocr_text": "THE RSPCA WOULD LIKE TO WARN YOU ABOUT THE VICIOUS ANIMALS ROAMING OUR STREETS. They're a partieularly nasty breed. Capable of acts of ineredible cruelty， savagery and barbarity. One hawker at Western Market was prosecuted for his method of selling turtle. Cracking open the botton of the shell, he asked customers to select their favourite cut ofmeat. Which he then cheerfully sliced off the still living turtle. Fur. The fur debate is a highlyopinion ated and passionate subject. Here are some simple facts. They kill, maim and torture whilst remaining entirely indifferent to the victim's pain, suffering and distress. In actual fact, they are universally regarded as the most vicious and indiseriminitely cruel species to ever walk the planet. In aneffortto prove fresh- ness many hawkers also still skin Quail and Francolin alive. Not bothering to stun or kill them quickly first. Three quarters of the 20 million animals caught in steel jawed traps are non-target victims such as domestic pets and protected species. The traps cut through flesh and splinter bone to immobilise the animal. Greed of a different form guarantees misery fora totally different set of animals. Favoured methods for t",
+  "blocks": [
+   {
+    "t": "ROAMING OUR STREETS.",
+    "h": 0.07640421295166022,
+    "x": 0.10146590175540508,
+    "y": 0.6363943049739269,
+    "w": 0.7894784615911775
+   },
+   {
+    "t": "TO WARN YOU ABOUT THE",
+    "h": 0.06981836700439459,
+    "x": 0.07819619148231098,
+    "y": 0.8002919308469925,
+    "w": 0.825969165796854
+   },
+   {
+    "t": "THE RSPCA WOULD LIKE",
+    "h": 0.066860466003418,
+    "x": 0.10784315310456644,
+    "y": 0.880813953065312,
+    "w": 0.7686274190019822
+   },
+   {
+    "t": "VICIOUS ANIMALS",
+    "h": 0.06561627960205085,
+    "x": 0.20784314079077296,
+    "y": 0.7223837219178492,
+    "w": 0.5686274437125717
+   },
+   {
+    "t": "Not all of them concern domestic pets.",
+    "h": 0.013818392753601083,
+    "x": 0.11159807503624038,
+    "y": 0.041782481354075696,
+    "w": 0.23565848861467825
+   },
+   {
+    "t": "Three quarters of",
+    "h": 0.012696039199829201,
+    "x": 0.658542106183449,
+    "y": 0.5629675995239414,
+    "w": 0.11223055573127527
+   },
+   {
+    "t": "before a charge is passed through them.",
+    "h": 0.012587806701660154,
+    "x": 0.6351595175320688,
+    "y": 0.37698707791698227,
+    "w": 0.24729915315162154
+   },
+   {
+    "t": "prosecuted for his method of selling turtle.",
+    "h": 0.012314192295074355,
+    "x": 0.3606853909392388,
+    "y": 0.6002450111596468,
+    "w": 0.25898417319685174
+   },
+   {
+    "t": "asked customers to select their favourite",
+    "h": 0.01227105522155758,
+    "x": 0.3606569848104777,
+    "y": 0.5717180782496437,
+    "w": 0.2571142816994033
+   },
+   {
+    "t": "Please give as much as you can.",
+    "h": 0.012125783920288069,
+    "x": 0.658679699456855,
+    "y": 0.14912402208657793,
+    "w": 0.19638180957953777
+   },
+   {
+    "t": "alive. Not bothering to stun",
+    "h": 0.012066687583923374,
+    "x": 0.4508408177957908,
+    "y": 0.4788996301257106,
+    "w": 0.16891596867487985
+   },
+   {
+    "t": "ness many hawkers also still",
+    "h": 0.01206203556060792,
+    "x": 0.44688850178476963,
+    "y": 0.5069780226367944,
+    "w": 0.17293277797106948
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "The ad uses irony to highlight human cruelty towards animals, making a powerful and memorable statement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE RSPCA WOULD LIKE TO WARN YOU ABOUT THE VICIOUS ANIMALS ROAMING OUR STREETS.",
+   "why_it_won": "Powerful, shocking imagery and text create a strong emotional impact, effectively highlighting human cruelty towards animals."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful irony and shocking content effectively highlight human cruelty towards animals."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Brilliant irony: calls humans 'vicious animals' to shock into action."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "headline_on_board": "THE RSPCA WOULD LIKE TO WARN YOU ABOUT THE VICIOUS ANIMALS ROAMING OUR STREETS.",
+   "why_it_won": "Shocking visual pun exposes human cruelty as the real viciousness, forcing moral confrontation."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "irony",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Exposes human cruelty as the real viciousness, using irony to shock and provoke action."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "Powerful message against animal cruelty."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "headline_on_board": "THE RSPCA WOULD LIKE TO WARN YOU",
+   "why_it_won": "Powerful message against animal cruelty."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 1,
+   "why_it_won": "Raises awareness about animal cruelty and neglect."
+  }
+ }
+}

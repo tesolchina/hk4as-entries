@@ -1,0 +1,149 @@
+{
+ "id": "953",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Sing Tao Daily ",
+ "title": "Hooker",
+ "md5": "4a119faadea8177c0e0649060a19de4a",
+ "px": 1105,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/009.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:05:24",
+ "A": {
+  "px_w": 1105,
+  "px_h": 1416,
+  "aspect": 0.78,
+  "white_share": 0.569,
+  "dark_share": 0.223,
+  "saturation": 0.171,
+  "edge_density": 0.035,
+  "text_area": 0.171,
+  "h_seams": 18,
+  "v_seams": 14,
+  "dominant": "#A79C8F"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 42,
+  "ocr_zh": 29,
+  "ocr_latin": 6,
+  "zh_share": 0.829,
+  "headline_h": 0.1701,
+  "median_h": 0.0551,
+  "type_ratio": 3.09,
+  "text_coverage": 0.069,
+  "ocr_text": "北姑 .COM 周街都係.COm、唔歸星島日發【每日雜誌】選入剖折•點知邊間買得過？ 星島",
+  "blocks": [
+   {
+    "t": "北姑",
+    "h": 0.1701436614990235,
+    "x": 0.3084954533710336,
+    "y": 0.48177724455466375,
+    "w": 0.24418182373046876
+   },
+   {
+    "t": ".COM",
+    "h": 0.07811050415039056,
+    "x": 0.5406623445088483,
+    "y": 0.48721274035363094,
+    "w": 0.18452942677033257
+   },
+   {
+    "t": "星島",
+    "h": 0.03205813884735098,
+    "x": 0.8324022344344736,
+    "y": 0.07994186075476051,
+    "w": 0.08379888290014015
+   },
+   {
+    "t": "周街都係.COm、唔歸星島日發【每日雜誌】選入剖折•點知邊間買得過？",
+    "h": 0.016186046123504605,
+    "x": 0.18063315576973066,
+    "y": 0.1655000002686795,
+    "w": 0.6294227013221154
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 226 (char 225)"
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "北姑.com",
+   "why_it_won": "Cleverly uses a real-world sign to create a humorous and memorable visual pun for a .com advertisement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The ad uses a visual pun by adding \".com\" to a traditional sign, creating an ironic commentary on the digital age."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever .com pun on street sign, blending digital and physical worlds."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "周街都係.com",
+   "why_it_won": "Visual pun on .com + street sign critiques digital saturation with local irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever .com overlay on street sign critiques digital age irony."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of signage to convey a deeper message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Discover the essence of urban life",
+   "why_it_won": "Captures the vibrancy of city culture effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of signage to convey a message."
+  }
+ }
+}

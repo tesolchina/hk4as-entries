@@ -1,0 +1,142 @@
+{
+ "id": "1657",
+ "year": 2005,
+ "group": "Design & Craft",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "New Oriental Language School",
+ "title": "Excuse Me. / Do You Know? / Can I Help You?",
+ "md5": "0937d7bd0a76270c13a49b2fd951006a",
+ "px": 1191,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/195.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:42:01",
+ "A": {
+  "px_w": 1191,
+  "px_h": 1471,
+  "aspect": 0.81,
+  "white_share": 0.646,
+  "dark_share": 0.025,
+  "saturation": 0.07,
+  "edge_density": 0.063,
+  "text_area": 0.214,
+  "h_seams": 21,
+  "v_seams": 11,
+  "dominant": "#E4E5D9"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 41,
+  "ocr_zh": 17,
+  "ocr_latin": 21,
+  "zh_share": 0.447,
+  "headline_h": 0.2415,
+  "median_h": 0.0401,
+  "type_ratio": 6.03,
+  "text_coverage": 0.186,
+  "ocr_text": "髡呢. EXCUSe me.你还在说中式英语？上海新东方学校 DREKERL WEHOOL",
+  "blocks": [
+   {
+    "t": "髡呢.",
+    "h": 0.24146218872070313,
+    "x": 0.18654668927330922,
+    "y": 0.5273365142788342,
+    "w": 0.6980666172357254
+   },
+   {
+    "t": "EXCUSe me.你还在说中式英语？上海新东方学校",
+    "h": 0.04005358886718757,
+    "x": 0.5369375416985926,
+    "y": 0.019472879083908046,
+    "w": 0.4156237190152392
+   },
+   {
+    "t": "DREKERL WEHOOL",
+    "h": 0.007500000000000062,
+    "x": 0.8763440858628327,
+    "y": 0.030500000053674037,
+    "w": 0.07885304674690152
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on Chinese characters forming English words, highlighting the need for proper English education."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "髦呢.",
+   "why_it_won": "Clever visual pun on 'Excuse me' in Chinese, highlighting the need for proper English."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The illustration and text work together to create a clear, relatable message about Chinese-style English."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun mocks中式英语, memorable and culturally sharp."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "發呢.",
+   "why_it_won": "Clever visual pun mocks Chinglish, highlights language learning need."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun mocks Chinglish, highlights language learning gap."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of illustration to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Excuse me.",
+   "why_it_won": "Effective use of illustration to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  }
+ }
+}

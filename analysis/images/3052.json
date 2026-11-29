@@ -1,0 +1,211 @@
+{
+ "id": "3052",
+ "year": 2010,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Zoo Records",
+ "title": "Hidden Sound Campaign",
+ "md5": "78caaa7a64acf3bca5f94df0d07b26d5",
+ "px": 1866,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2010/084.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:12:11",
+ "A": {
+  "px_w": 1866,
+  "px_h": 1337,
+  "aspect": 1.396,
+  "white_share": 0.682,
+  "dark_share": 0.073,
+  "saturation": 0.07,
+  "edge_density": 0.117,
+  "text_area": 0.424,
+  "h_seams": 1,
+  "v_seams": 0,
+  "dominant": "#D1CDCC"
+ },
+ "B": {
+  "ocr_blocks": 23,
+  "ocr_chars": 285,
+  "ocr_zh": 0,
+  "ocr_latin": 276,
+  "zh_share": 0.0,
+  "headline_h": 0.0476,
+  "median_h": 0.0232,
+  "type_ratio": 2.05,
+  "text_coverage": 0.042,
+  "ocr_text": "ZOO RECORDS& HIDDEN SOUND CAMPAIGN ZOO RECORDS8 HIDDEN SOUND CAMIPAIGN/APPLIGATION SCAN ANYwERE ZOO RECORDS$ HIDDEN SOUND CAMPAIGN /LOGATIONS THE CITYIS ALIVE WETH SOUNDS E YOU KNOW WHEERE TOLOOK. THE CEFY IS ALIVE WETH SOUNDS， IYOUICNOW WHERE TOLOOK ND OET BAND PROFILES ON TIE SPOT THE CITYIS ALIVE WITH SOUNDS. FYOUKNOW WHERE TOTOOK.",
+  "blocks": [
+   {
+    "t": "WHERE TOTOOK.",
+    "h": 0.04762259021796278,
+    "x": 0.3766578612087189,
+    "y": 0.07298734442867882,
+    "w": 0.08473837280273439
+   },
+   {
+    "t": "ALIVE WITH",
+    "h": 0.03871971061206425,
+    "x": 0.3693704891835236,
+    "y": 0.1136305131078954,
+    "w": 0.059069770812988254
+   },
+   {
+    "t": "FYOUKNOW",
+    "h": 0.0377494327859067,
+    "x": 0.3786864404894084,
+    "y": 0.0891600424503356,
+    "w": 0.05920517349243165
+   },
+   {
+    "t": "THE CITYIS",
+    "h": 0.037534810841665434,
+    "x": 0.3666138660494629,
+    "y": 0.1278822788494981,
+    "w": 0.05971387100219727
+   },
+   {
+    "t": "WHERE TOLOOK",
+    "h": 0.03739351674270086,
+    "x": 0.8669715036846962,
+    "y": 0.5568948897049617,
+    "w": 0.06681992340087894
+   },
+   {
+    "t": "IYOUICNOW",
+    "h": 0.03477576719999642,
+    "x": 0.8686730544309276,
+    "y": 0.5721572452439883,
+    "w": 0.0549760551452636
+   },
+   {
+    "t": "HIDDEN SOUND CAMPAIGN",
+    "h": 0.024638761203824466,
+    "x": 0.02180232745550583,
+    "y": 0.9267782427563989,
+    "w": 0.1613372039794922
+   },
+   {
+    "t": "HIDDEN SOUND CAMIPAIGN/APPLIGATION",
+    "h": 0.024638761203824355,
+    "x": 0.014534884777810618,
+    "y": 0.42677824257688635,
+    "w": 0.22529069519042969
+   },
+   {
+    "t": "SOUNDS.",
+    "h": 0.02459065451947884,
+    "x": 0.37756699646322656,
+    "y": 0.10546109849781782,
+    "w": 0.039113185882568346
+   },
+   {
+    "t": "SOUNDS，",
+    "h": 0.02453447818091059,
+    "x": 0.8716784210021808,
+    "y": 0.5913101157975029,
+    "w": 0.03582729721069333
+   },
+   {
+    "t": "THE CEFY IS",
+    "h": 0.024060740131713332,
+    "x": 0.8780187852784826,
+    "y": 0.6110231954042683,
+    "w": 0.04209525680541992
+   },
+   {
+    "t": "ALIVE WETH",
+    "h": 0.023204138421945908,
+    "x": 0.8766211998196234,
+    "y": 0.6013689676920808,
+    "w": 0.04170393371582026
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of QR codes as street art to promote music, creating an interactive urban treasure hunt."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE CITY IS ALIVE WITH SOUNDS, IF YOU KNOW WHERE TO LOOK.",
+   "why_it_won": "Clever use of QR codes integrated into street art to create an interactive and engaging music discovery experience."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of QR codes as street art to promote music, creating an interactive and engaging urban experience."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Blends street art with tech to reveal hidden city sounds creatively."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE CITY IS ALIVE WITH SOUNDS, IF YOU KNOW WHERE TO LOOK.",
+   "why_it_won": "Blends street art with AR tech to turn urban decay into musical discovery."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Blends street art with tech to reveal hidden city sounds creatively."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of urban space to engage audiences."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "THE CITY IS ALIVE WITH SOUNDS",
+   "why_it_won": "Creative use of visuals to engage audience."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of urban art to engage with the audience."
+  }
+ }
+}

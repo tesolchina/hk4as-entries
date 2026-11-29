@@ -1,0 +1,190 @@
+{
+ "id": "3202",
+ "year": 2014,
+ "group": "Out of Home / Ambient",
+ "medal": "Bronze",
+ "agency": "McCann Worldgroup",
+ "advertiser": "HMV Marketing Limited",
+ "title": "Egg Music Poster - Piano",
+ "md5": "538ddd141c472c56f34659e998f5c73c",
+ "px": 1400,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/C-38-0334_1__HMVPOSTER_piano.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:24:55",
+ "A": {
+  "px_w": 1400,
+  "px_h": 1979,
+  "aspect": 0.707,
+  "white_share": 0.016,
+  "dark_share": 0.625,
+  "saturation": 0.069,
+  "edge_density": 0.009,
+  "text_area": 0.026,
+  "h_seams": 53,
+  "v_seams": 39,
+  "dominant": "#695F58"
+ },
+ "B": {
+  "ocr_blocks": 9,
+  "ocr_chars": 21,
+  "ocr_zh": 0,
+  "ocr_latin": 19,
+  "zh_share": 0.0,
+  "headline_h": 0.0907,
+  "median_h": 0.0132,
+  "type_ratio": 6.89,
+  "text_coverage": 0.034,
+  "ocr_text": "C# D piano G# G B hmv ideal C",
+  "blocks": [
+   {
+    "t": "piano",
+    "h": 0.09065655136108397,
+    "x": 0.3435717452365743,
+    "y": 0.8389890815217491,
+    "w": 0.3090642473147984
+   },
+   {
+    "t": "ideal",
+    "h": 0.03170961570739739,
+    "x": 0.4686762283474288,
+    "y": 0.034875865250823535,
+    "w": 0.06750907520256416
+   },
+   {
+    "t": "hmv",
+    "h": 0.03138572120666505,
+    "x": 0.45317979477977277,
+    "y": 0.07175251855914133,
+    "w": 0.09139084445030721
+   },
+   {
+    "t": "C#",
+    "h": 0.013162790775299138,
+    "x": 0.2669404521733172,
+    "y": 0.4504999999533861,
+    "w": 0.020533880047616082
+   },
+   {
+    "t": "G#",
+    "h": 0.013162790775299138,
+    "x": 0.5646817248702783,
+    "y": 0.4504999999860897,
+    "w": 0.022587268996609677
+   },
+   {
+    "t": "G",
+    "h": 0.011627906799316357,
+    "x": 0.5277207390547222,
+    "y": 0.3531976746042178,
+    "w": 0.01642710484743448
+   },
+   {
+    "t": "D",
+    "h": 0.010174418449401923,
+    "x": 0.30800821366366066,
+    "y": 0.3546511630378959,
+    "w": 0.010266940023808069
+   },
+   {
+    "t": "B",
+    "h": 0.010174418449401923,
+    "x": 0.6796714578905236,
+    "y": 0.3546511630378959,
+    "w": 0.01232032829835028
+   },
+   {
+    "t": "C",
+    "h": 0.010174418449401923,
+    "x": 0.7535934291430905,
+    "y": 0.3546511630378959,
+    "w": 0.01232032829835017
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a breast as a piano keyboard, creating a humorous and memorable visual pun for music."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "piano",
+   "why_it_won": "Clever visual pun using an egg to represent a piano, effectively linking the product to the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a breast as a piano keyboard, creating a humorous and memorable visual pun for \"piano\" and \"ideal\"."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Egg as piano keys: absurd, memorable, clever brand twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "piano",
+   "why_it_won": "Egg as piano keys: absurd, memorable, clever brand twist."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Egg as piano keys: clever, minimalist, memorable visual pun."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun connecting music and eggs."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "piano",
+   "why_it_won": "Clever visual pun combining egg and piano."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a piano using an egg."
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "1721",
+ "year": 2008,
+ "group": "Media / Integrated",
+ "medal": "Bronze",
+ "agency": "M&C Saatchi",
+ "advertiser": "Hong Kong Broadband Network",
+ "title": "Telephone Lines Suck",
+ "md5": "f15cf3b0770183317073bdfd6e7f7d05",
+ "px": 559,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2008/452.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:52:37",
+ "A": {
+  "px_w": 559,
+  "px_h": 408,
+  "aspect": 1.37,
+  "white_share": 0.115,
+  "dark_share": 0.0,
+  "saturation": 0.18,
+  "edge_density": 0.053,
+  "text_area": 0.144,
+  "h_seams": 2,
+  "v_seams": 4,
+  "dominant": "#B6A896"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 6,
+  "ocr_zh": 5,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0782,
+  "median_h": 0.0782,
+  "type_ratio": 1.0,
+  "text_coverage": 0.01,
+  "ocr_text": "絕漫真相骨：",
+  "blocks": [
+   {
+    "t": "絕漫真相骨：",
+    "h": 0.07817809745056992,
+    "x": 0.525238423145929,
+    "y": 0.8259620978421893,
+    "w": 0.12977299499511719
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Humorous and relatable depiction of common frustrations, using a comic strip format to engage the audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "絕漫真相",
+   "why_it_won": "The humorous illustrations and narrative effectively convey a relatable, frustrating experience with technology, making it engaging."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph|illustration",
+   "figure": "contrast|exaggeration|documentary",
+   "gaze": "observed|no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "The board uses a mix of styles and humor to comment on technology, justice, and social issues."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns and layered irony engage viewers critically."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "壹有此理",
+   "why_it_won": "Visual puns + irony critique bureaucracy with wit and cultural resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns and irony critique society with wit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative storytelling through engaging visuals."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Creativity Meets Tradition",
+   "why_it_won": "Clever use of humor to convey a serious message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative blend of different artistic styles."
+  }
+ }
+}

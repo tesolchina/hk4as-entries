@@ -1,0 +1,155 @@
+{
+ "id": "1620",
+ "year": 2005,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "JWT Shanghai",
+ "advertiser": "Nike (Suzhou) Sports Co. Ltd ",
+ "title": "Nike CHBL- Recovery Shot",
+ "md5": "15b65e85b550f7a90261cf47b5001018",
+ "px": 1012,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2005/049.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:39:05",
+ "A": {
+  "px_w": 1012,
+  "px_h": 1463,
+  "aspect": 0.692,
+  "white_share": 0.047,
+  "dark_share": 0.181,
+  "saturation": 0.305,
+  "edge_density": 0.037,
+  "text_area": 0.115,
+  "h_seams": 39,
+  "v_seams": 11,
+  "dominant": "#81644B"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 34,
+  "ocr_zh": 34,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.131,
+  "median_h": 0.0531,
+  "type_ratio": 2.47,
+  "text_coverage": 0.127,
+  "ocr_text": "祁盤 帮对手补补谦虚这节课 胆大就能衰为 光荣来自无畏 中国喜中男子藍班联與",
+  "blocks": [
+   {
+    "t": "祁盤",
+    "h": 0.131,
+    "x": 0.025210087934376926,
+    "y": 0.0275000017636694,
+    "w": 0.2773109171431878
+   },
+   {
+    "t": "帮对手补补谦虚这节课",
+    "h": 0.06461931228637696,
+    "x": 0.2771218938786323,
+    "y": 0.09725255862836624,
+    "w": 0.7084654438702357
+   },
+   {
+    "t": "胆大就能衰为 光荣来自无畏",
+    "h": 0.04166666793823237,
+    "x": 0.3012048183574763,
+    "y": 0.04583333272265089,
+    "w": 0.6807228926289288
+   },
+   {
+    "t": "中国喜中男子藍班联與",
+    "h": 0.02474418640136722,
+    "x": 0.31932773006591486,
+    "y": 0.02325581369458407,
+    "w": 0.6596638673991826
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic illustration and bold typography create an aspirational tone, effectively promoting basketball and Nike's brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "补篮 帮对手补补谦虚这节课",
+   "why_it_won": "Strong visual metaphor and dynamic composition effectively convey the intensity and aspiration of basketball."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Dynamic composition and exaggerated scale create a powerful, aspirational message for basketball players."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Giant hands dwarf players, symbolizing courage over fear in competition."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "补篮 帮对手补补谦虚这节课",
+   "why_it_won": "Bold scale contrast + cultural wordplay elevates sports spirit beyond game."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold visual metaphor inspires courage and humility in youth sports."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of basketball training and aspiration."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Elevate Your Game with Nike",
+   "why_it_won": "Strong visual impact and motivational message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of basketball training."
+  }
+ }
+}

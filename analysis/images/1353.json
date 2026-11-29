@@ -1,0 +1,141 @@
+{
+ "id": "1353",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "J. Walter Thompson Co. Ltd",
+ "advertiser": "Advance Agro",
+ "title": "Fat Boy",
+ "md5": "caa9824c164fd22c8aca74ca4ab29e08",
+ "px": 2351,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/030.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:25:54",
+ "A": {
+  "px_w": 2351,
+  "px_h": 1344,
+  "aspect": 1.749,
+  "white_share": 0.052,
+  "dark_share": 0.316,
+  "saturation": 0.164,
+  "edge_density": 0.046,
+  "text_area": 0.172,
+  "h_seams": 6,
+  "v_seams": 3,
+  "dominant": "#6E685D"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 16,
+  "ocr_zh": 0,
+  "ocr_latin": 16,
+  "zh_share": 0.0,
+  "headline_h": 0.0513,
+  "median_h": 0.0335,
+  "type_ratio": 1.53,
+  "text_coverage": 0.012,
+  "ocr_text": "DpubIA NEverStuck",
+  "blocks": [
+   {
+    "t": "NEverStuck",
+    "h": 0.0513392857142857,
+    "x": 0.7296511630197712,
+    "y": 0.1525297620972259,
+    "w": 0.20494185986162028
+   },
+   {
+    "t": "DpubIA",
+    "h": 0.015625,
+    "x": 0.7965116289675087,
+    "y": 0.24925595242538467,
+    "w": 0.06540697448107657
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun illustrating \"never stuck\" with a car driving over a person."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Never Stuck",
+   "why_it_won": "Clever visual metaphor for paper not jamming, using a familiar and humorous scenario."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of a person stuck under a van, then a paper tray, cleverly illustrates the product's benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: van stuck = paper jam, highlighting product reliability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "Never Stuck",
+   "why_it_won": "Visual pun on van stuck vs paper jam; clever, memorable, brand-relevant."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: van 'unstucks' paper jam, linking product to reliability."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of humor to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Never Stuck",
+   "why_it_won": "Clever visual pun on printer reliability."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor to convey a message."
+  }
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "id": "4144",
+ "year": 2024,
+ "group": "Digital / Social / Interactive",
+ "medal": "Silver",
+ "agency": "Leo Burnett Hong Kong",
+ "advertiser": "Cathay",
+ "title": "Rerighting History",
+ "md5": "9d6d7fd50993e1d762c91088326c1ca8",
+ "px": 2480,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2024/E-61-0099_1__20240917_Paralympics_CaseBoard.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:55:37",
+ "A": {
+  "px_w": 2480,
+  "px_h": 1754,
+  "aspect": 1.414,
+  "white_share": 0.075,
+  "dark_share": 0.216,
+  "saturation": 0.323,
+  "edge_density": 0.107,
+  "text_area": 0.403,
+  "h_seams": 5,
+  "v_seams": 1,
+  "dominant": "#625551"
+ },
+ "B": {
+  "ocr_blocks": 46,
+  "ocr_chars": 1558,
+  "ocr_zh": 26,
+  "ocr_latin": 1463,
+  "zh_share": 0.017,
+  "headline_h": 0.2035,
+  "median_h": 0.0123,
+  "type_ratio": 16.52,
+  "text_coverage": 0.202,
+  "ocr_text": "▶ CATHAY Recreated by Al with our Paralympians や PE-PIGHTING S INSIGHT Hong Kong isn't known for creating many Olympic medallists. But the city erupts in fervour every four years to support its homegrown athletes. To date, there are only a handful of medallists. and it's a known fact that our city's first gold medal was in 1996 for sailing. Unfortunately, Paralympians from Hong Kong don't get the same support. No one watches the games because broadcast networks only first aired the Paralympics in 2021. However, this unique human insight and misunderstood truth became the strategy for the idea. primarily since the first gold medal was awarded in 1984 at the Paralympics. We turned this misunderstood truth into a rallving cry to get more people to watch the games. What's also disturbina is all these moments from the Paralvmpics were never recorded. IDEA We collaborated with three pioneering Paralympians and used their hand recollection and Al to recreate forgotten history. We created a video in which we reqenerated the moments from the recollection of three pioneer Paralympians and shocked Hong Kong. It's too late to celebrate the past, but we still have 23 Paralympians to cheer on. W",
+  "blocks": [
+   {
+    "t": "PE-PIGHTING",
+    "h": 0.20354276372198377,
+    "x": 0.028025940911638764,
+    "y": 0.602540733671421,
+    "w": 0.47737835299584164
+   },
+   {
+    "t": "3880",
+    "h": 0.07082299305340578,
+    "x": 0.6416666685009126,
+    "y": 0.458823528734172,
+    "w": 0.10833332923150829
+   },
+   {
+    "t": "▶ CATHAY",
+    "h": 0.04432827852742838,
+    "x": 0.029329157144164748,
+    "y": 0.9117357202073111,
+    "w": 0.11120751903903099
+   },
+   {
+    "t": "7.8M+",
+    "h": 0.04431304148692505,
+    "x": 0.6769707443064337,
+    "y": 0.35659748952269454,
+    "w": 0.10105778478807015
+   },
+   {
+    "t": "7.2M+",
+    "h": 0.04123165778722293,
+    "x": 0.8270348855333401,
+    "y": 0.3591790195069634,
+    "w": 0.09883720644058713
+   },
+   {
+    "t": "12M+",
+    "h": 0.04115439168131885,
+    "x": 0.6787790701251591,
+    "y": 0.2689938404952623,
+    "w": 0.08720930161014673
+   },
+   {
+    "t": "S",
+    "h": 0.04106776064586748,
+    "x": 0.17877907002579732,
+    "y": 0.5359342924183393,
+    "w": 0.01598837144913212
+   },
+   {
+    "t": "54+",
+    "h": 0.0365300194839252,
+    "x": 0.8267479968316898,
+    "y": 0.27389610796121966,
+    "w": 0.06299795335338965
+   },
+   {
+    "t": "Recreated by Al with our Paralympians や",
+    "h": 0.023971955615818996,
+    "x": 0.38941237348879904,
+    "y": 0.918704639618311,
+    "w": 0.21678422497164812
+   },
+   {
+    "t": "RESULT",
+    "h": 0.022397135927032852,
+    "x": 0.6800571068231791,
+    "y": 0.4220663191910837,
+    "w": 0.05267648389262536
+   },
+   {
+    "t": "IDEA",
+    "h": 0.020559636054044428,
+    "x": 0.3677325582313222,
+    "y": 0.42299794696258186,
+    "w": 0.0348837206440587
+   },
+   {
+    "t": "INSIGHT",
+    "h": 0.018480492290640416,
+    "x": 0.0305232554570694,
+    "y": 0.42299794689813397,
+    "w": 0.05523255871188257
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Effectively uses AI to recreate historical Paralympic moments, highlighting overlooked achievements and driving engagement."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "RE-RIGHTING HISTORY",
+   "why_it_won": "Successfully used AI to recreate forgotten Paralympic history, generating significant media attention and public engagement."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "It effectively uses AI to recreate and highlight overlooked Paralympic history, generating significant engagement and promoting current Paralympians."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Reclaimed Paralympic glory with AI, sparking national pride and viral engagement."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "RE-RIGHTING HISTORY",
+   "why_it_won": "Powerful visual pun + AI twist reclaims Paralympic legacy with emotional resonance."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Innovative use of AI to celebrate Paralympians."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Re-Writing History",
+   "why_it_won": "Highlighting Paralympians' achievements effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Highlights the achievements of Paralympians in a compelling way."
+  }
+ }
+}

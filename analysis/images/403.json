@@ -1,0 +1,141 @@
+{
+ "id": "403",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "The Association of Accredited Advertising Agencies of Hong Kong",
+ "title": "Enter At Your Own Risk",
+ "md5": "1d4972b9c3c16d927234ca7dd741de22",
+ "px": 1430,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/043.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:16:22",
+ "A": {
+  "px_w": 1430,
+  "px_h": 2098,
+  "aspect": 0.682,
+  "white_share": 0.08,
+  "dark_share": 0.363,
+  "saturation": 0.581,
+  "edge_density": 0.031,
+  "text_area": 0.101,
+  "h_seams": 14,
+  "v_seams": 19,
+  "dominant": "#723D34"
+ },
+ "B": {
+  "ocr_blocks": 2,
+  "ocr_chars": 35,
+  "ocr_zh": 0,
+  "ocr_latin": 30,
+  "zh_share": 0.0,
+  "headline_h": 0.3026,
+  "median_h": 0.2443,
+  "type_ratio": 1.24,
+  "text_coverage": 0.019,
+  "ocr_text": "1994 4As Creative Awards Call For Entries",
+  "blocks": [
+   {
+    "t": "1994 4As Creative Awards",
+    "h": 0.3026187631263405,
+    "x": 0.8720058583642383,
+    "y": 0.10886272084294146,
+    "w": 0.03942922312062935
+   },
+   {
+    "t": "Call For Entries",
+    "h": 0.1860465167021048,
+    "x": 0.8251599032747426,
+    "y": 0.01308139365740435,
+    "w": 0.03624735878897711
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The gritty texture and stark lighting create an urgent, intriguing call to action for creative awards entries."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "閒人免進",
+   "why_it_won": "Evokes a sense of exclusivity and challenge, fitting for a creative awards call for entries."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 3,
+   "why_it_won": "The peeling paint and dark tones create a sense of decay and urgency, fitting for a call for entries that implies a challenge."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Distressed texture + warning text creates visceral urgency for entries."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "abstract",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "headline_on_board": "閒人免進",
+   "why_it_won": "Visceral texture and bold typography create high-impact, memorable entry call."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Visually arresting decay metaphor for creative risk-taking."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Innovative use of texture and color to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 2,
+   "headline_on_board": "1994 4As Creative Awards",
+   "why_it_won": "Strong visual impact and effective use of color."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Captivating use of color and texture."
+  }
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "id": "435",
+ "year": 1994,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "MTV Promos (In House)",
+ "advertiser": "MTV Asia",
+ "title": "MTV India Campaign",
+ "md5": "2b4835c21bc0c786ebd6df145db63995",
+ "px": 1391,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/060.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:17:27",
+ "A": {
+  "px_w": 1391,
+  "px_h": 2206,
+  "aspect": 0.631,
+  "white_share": 0.658,
+  "dark_share": 0.105,
+  "saturation": 0.069,
+  "edge_density": 0.052,
+  "text_area": 0.194,
+  "h_seams": 27,
+  "v_seams": 7,
+  "dominant": "#C6C7C6"
+ },
+ "B": {
+  "ocr_blocks": 11,
+  "ocr_chars": 289,
+  "ocr_zh": 0,
+  "ocr_latin": 277,
+  "zh_share": 0.0,
+  "headline_h": 0.0177,
+  "median_h": 0.0146,
+  "type_ratio": 1.21,
+  "text_coverage": 0.047,
+  "ocr_text": "（Ear Cleaner） Respectable middle class clerk is tormented by loud rocking music in his ear. He sits, bewildered, hoping for relief. In search of help he turns to a traditional ear cleaner. The ear cleaner digs deeply for the source of the discomfort. He concentrates, using all his skill. He finally extracts the culprit. He has been rocked by MTV.",
+  "blocks": [
+   {
+    "t": "The ear cleaner digs deeply for the source",
+    "h": 0.017679057116953834,
+    "x": 0.5806451612261881,
+    "y": 0.860380779337534,
+    "w": 0.3778801841297369
+   },
+   {
+    "t": "He has been rocked by MTV.",
+    "h": 0.017679057116953723,
+    "x": 0.5806451640534084,
+    "y": 0.7964641885645768,
+    "w": 0.2695852476975015
+   },
+   {
+    "t": "by loud rocking music in his ear.",
+    "h": 0.016319129646418795,
+    "x": 0.5806451606925165,
+    "y": 0.9256572987074422,
+    "w": 0.299539171416184
+   },
+   {
+    "t": "He sits, bewildered, hoping for relief.",
+    "h": 0.01608061509465264,
+    "x": 0.5806451642044204,
+    "y": 0.909791477652651,
+    "w": 0.33640552389210665
+   },
+   {
+    "t": "He finally extracts the culprit.",
+    "h": 0.014602089619917602,
+    "x": 0.5829493137762908,
+    "y": 0.8154069767718637,
+    "w": 0.27188939061658135
+   },
+   {
+    "t": "In search of help he turns to a traditional",
+    "h": 0.014598136583675814,
+    "x": 0.5829493127377827,
+    "y": 0.8952855843366851,
+    "w": 0.3709677334489494
+   },
+   {
+    "t": "He concentrates, using all his skill.",
+    "h": 0.014561238984897362,
+    "x": 0.5829493108555363,
+    "y": 0.831368993559191,
+    "w": 0.3133640508542116
+   },
+   {
+    "t": "Respectable middle class clerk is tormented",
+    "h": 0.014534883680715427,
+    "x": 0.582949308954311,
+    "y": 0.9433139535202012,
+    "w": 0.38940092064868437
+   },
+   {
+    "t": "of the discomfort.",
+    "h": 0.014421731044461539,
+    "x": 0.5827726504638465,
+    "y": 0.848747783415662,
+    "w": 0.16177830750914834
+   },
+   {
+    "t": "（Ear Cleaner）",
+    "h": 0.013369421038104568,
+    "x": 0.5736094568670057,
+    "y": 0.9599571214843117,
+    "w": 0.12707136965346055
+   },
+   {
+    "t": "ear cleaner.",
+    "h": 0.012683173687157545,
+    "x": 0.5828411658503647,
+    "y": 0.8813231158813789,
+    "w": 0.10639505276734795
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun using a traditional ear cleaner to extract the MTV logo, humorously depicting the impact of loud music."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Ear Cleaner",
+   "why_it_won": "Clever visual storytelling with a surprising, humorous twist. The narrative builds effectively to the punchline."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of MTV being extracted from the ear is clever and well-executed, supported by the narrative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: ear cleaner extracts MTV logo as noise culprit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Visual pun on ear cleaning + MTV logo as culprit, clever and memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: MTV literally extracted from ear, mocking music overload."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Ear Cleaner",
+   "why_it_won": "Clever visual pun on music's impact."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on music's impact on daily life."
+  }
+ }
+}

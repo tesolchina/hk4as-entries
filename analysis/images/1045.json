@@ -1,0 +1,211 @@
+{
+ "id": "1045",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "Sunday ",
+ "title": "Romance",
+ "md5": "e501307950f36ecee9298c6bec109f59",
+ "px": 885,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/071.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:01:39",
+ "A": {
+  "px_w": 885,
+  "px_h": 1628,
+  "aspect": 0.544,
+  "white_share": 0.534,
+  "dark_share": 0.023,
+  "saturation": 0.164,
+  "edge_density": 0.052,
+  "text_area": 0.171,
+  "h_seams": 24,
+  "v_seams": 8,
+  "dominant": "#C7C5C9"
+ },
+ "B": {
+  "ocr_blocks": 14,
+  "ocr_chars": 193,
+  "ocr_zh": 29,
+  "ocr_latin": 123,
+  "zh_share": 0.191,
+  "headline_h": 0.0354,
+  "median_h": 0.0162,
+  "type_ratio": 2.19,
+  "text_coverage": 0.067,
+  "ocr_text": "Whose JUMDAY is this 7 1| Super：誰SUNDAY？ 'SUNDAY 2|“SUNDAY？\" “SUNDAY.” *SONDAV2 INDAYS 3|“SUNDAY？” \"SUNDAY\" 4|\"SUNDAY？\" “SUNDAY.” 5|“SUNDAY？” 6| MVO：據非正式統計 十個SUNDAY用戶九個靚仔 唔係同你講笑 Super：十個 SUNDAY用戶九個靚仔 feels like: SUNDAY",
+  "blocks": [
+   {
+    "t": "Whose JUMDAY is this 7",
+    "h": 0.03536156082153319,
+    "x": 0.02375036937300651,
+    "y": 0.8600864110494995,
+    "w": 0.46725188984590416
+   },
+   {
+    "t": "'SUNDAY",
+    "h": 0.017674418449401874,
+    "x": 0.5573333331438519,
+    "y": 0.8023255816530044,
+    "w": 0.0906666657503914
+   },
+   {
+    "t": "*SONDAV2",
+    "h": 0.017674418449401874,
+    "x": 0.8240000010672728,
+    "y": 0.8023255816077008,
+    "w": 0.09599999820484828
+   },
+   {
+    "t": "Super：十個 SUNDAY用戶九個靚仔",
+    "h": 0.017441331863403242,
+    "x": 0.5438508352664567,
+    "y": 0.0535910839746877,
+    "w": 0.421617451836081
+   },
+   {
+    "t": "6| MVO：據非正式統計",
+    "h": 0.017121574401855466,
+    "x": 0.503750214312406,
+    "y": 0.1386089465763154,
+    "w": 0.280485097099753
+   },
+   {
+    "t": "十個SUNDAY用戶九個靚仔",
+    "h": 0.016220930576324566,
+    "x": 0.5466666617836613,
+    "y": 0.11749999954102675,
+    "w": 0.32533334283267745
+   },
+   {
+    "t": "INDAYS",
+    "h": 0.016220929622650093,
+    "x": 0.8480000003837437,
+    "y": 0.4912790699893508,
+    "w": 0.06666666619917927
+   },
+   {
+    "t": "1| Super：誰SUNDAY？",
+    "h": 0.01611627912521363,
+    "x": 0.018666667783762712,
+    "y": 0.7614999998363553,
+    "w": 0.3146666638991412
+   },
+   {
+    "t": "2|“SUNDAY？\" “SUNDAY.”",
+    "h": 0.01611627912521363,
+    "x": 0.504000004553135,
+    "y": 0.7614999998295237,
+    "w": 0.33333332398358506
+   },
+   {
+    "t": "唔係同你講笑",
+    "h": 0.014616279125213572,
+    "x": 0.5466666687585734,
+    "y": 0.09738372105458326,
+    "w": 0.15466666221618652
+   },
+   {
+    "t": "3|“SUNDAY？” \"SUNDAY\"",
+    "h": 0.01456976747512817,
+    "x": 0.0160000045518856,
+    "y": 0.45199999986210504,
+    "w": 0.3333333239835851
+   },
+   {
+    "t": "4|\"SUNDAY？\" “SUNDAY.”",
+    "h": 0.01456976747512817,
+    "x": 0.5040000044375859,
+    "y": 0.45199999986815775,
+    "w": 0.3333333239835852
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Effective use of celebrity endorsement and a clear, direct question to engage the audience."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Whose SUNDAY is this?",
+   "why_it_won": "Effective use of celebrity endorsement and aspirational imagery to promote the brand."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The campaign uses a series of photographs to ask \"Whose Sunday is this?\" and then shows various people interacting with the brand, creating a sense of community and relatability."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on 'Sunday' as brand and day, ironic youth appeal."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Whose SUNDAY is this?",
+   "why_it_won": "Visual pun on 'Sunday' as brand and day, ironic text-image clash."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual puns and ironic contrasts around 'SUNDAY' theme."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative exploration of identity and perception."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Whose SUNDAY is this?",
+   "why_it_won": "Engaging visual narrative with strong thematic consistency."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Explores identity and perception through visual storytelling."
+  }
+ }
+}

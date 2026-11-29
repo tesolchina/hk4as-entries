@@ -1,0 +1,162 @@
+{
+ "id": "3353",
+ "year": 1999,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "BBDO Hong Kong",
+ "advertiser": "SUNDAY",
+ "title": "Samurai",
+ "md5": "98964ade91d9abd5ba8298c9f732db5a",
+ "px": 1121,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1999/103.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:58:09",
+ "A": {
+  "px_w": 1121,
+  "px_h": 1420,
+  "aspect": 0.789,
+  "white_share": 0.386,
+  "dark_share": 0.218,
+  "saturation": 0.228,
+  "edge_density": 0.043,
+  "text_area": 0.171,
+  "h_seams": 15,
+  "v_seams": 3,
+  "dominant": "#988F87"
+ },
+ "B": {
+  "ocr_blocks": 5,
+  "ocr_chars": 55,
+  "ocr_zh": 8,
+  "ocr_latin": 33,
+  "zh_share": 0.195,
+  "headline_h": 0.0179,
+  "median_h": 0.0147,
+  "type_ratio": 1.22,
+  "text_coverage": 0.01,
+  "ocr_text": "22°C 91% Beware of thunderstorms！ 1.VO：雷暴警告現正生效！ 3. Jegs Fke:Su",
+  "blocks": [
+   {
+    "t": "1.VO：雷暴警告現正生效！",
+    "h": 0.017888507843017543,
+    "x": 0.04586692078787595,
+    "y": 0.7015082089339669,
+    "w": 0.23057844309450254
+   },
+   {
+    "t": "22°C 91%",
+    "h": 0.01767033004760743,
+    "x": 0.3351456657506714,
+    "y": 0.940292742172464,
+    "w": 0.10871419193475718
+   },
+   {
+    "t": "Beware of thunderstorms！",
+    "h": 0.014720930099487384,
+    "x": 0.16390423809285234,
+    "y": 0.74127906988575,
+    "w": 0.18416205770011482
+   },
+   {
+    "t": "3.",
+    "h": 0.014593023300170871,
+    "x": 0.04235727410776753,
+    "y": 0.3574999999658748,
+    "w": 0.022099447794286922
+   },
+   {
+    "t": "Jegs Fke:Su",
+    "h": 0.012311975479125992,
+    "x": 0.8354620209648308,
+    "y": 0.06937528772691481,
+    "w": 0.08013965331102968
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses a weather warning to set up a humorous, unexpected scenario, linking it to the brand 'Sunday'."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "feels like: SUNDAY",
+   "why_it_won": "Cleverly uses a dramatic, exaggerated scenario to humorously illustrate the impact of weather on daily life."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a weather warning to set up a humorous visual pun about a samurai being struck by lightning."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun: sword strike = lightning. Clever, cinematic, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Beware of thunderstorms!",
+   "why_it_won": "Visual pun: sword strike = lightning. Irony: weather warning vs. cinematic drama."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun: weather app warning triggers literal thunderstorm duel."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor to convey a weather warning."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "contrast",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Beware of thunderstorms!",
+   "why_it_won": "Clever use of irony to convey weather warning."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual storytelling and humor."
+  }
+ }
+}

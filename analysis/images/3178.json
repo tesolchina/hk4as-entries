@@ -1,0 +1,155 @@
+{
+ "id": "3178",
+ "year": 2014,
+ "group": "Design & Craft",
+ "medal": "Gold",
+ "agency": "Ogilvy & Mather Group, HK",
+ "advertiser": "AW Faber-Castell (HK) Ltd",
+ "title": "Iceberg",
+ "md5": "9a224e9ddfe71ea54a5d5401d9ea7633",
+ "px": 2126,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2014/Faber%20Castell_Iceberg.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:24:04",
+ "A": {
+  "px_w": 2126,
+  "px_h": 3007,
+  "aspect": 0.707,
+  "white_share": 0.558,
+  "dark_share": 0.045,
+  "saturation": 0.001,
+  "edge_density": 0.086,
+  "text_area": 0.262,
+  "h_seams": 23,
+  "v_seams": 15,
+  "dominant": "#CBCBCB"
+ },
+ "B": {
+  "ocr_blocks": 4,
+  "ocr_chars": 53,
+  "ocr_zh": 0,
+  "ocr_latin": 47,
+  "zh_share": 0.0,
+  "headline_h": 0.0243,
+  "median_h": 0.0137,
+  "type_ratio": 1.77,
+  "text_coverage": 0.006,
+  "ocr_text": "JusF FABER-CASTELL since 1761 Water-soluble Graphite Pencil",
+  "blocks": [
+   {
+    "t": "JusF",
+    "h": 0.02426207572855854,
+    "x": 0.7197786580492748,
+    "y": 0.7569320213634217,
+    "w": 0.06526024747545267
+   },
+   {
+    "t": "FABER-CASTELL",
+    "h": 0.01999084809993179,
+    "x": 0.41432767194874076,
+    "y": 0.0715129190417021,
+    "w": 0.1692983603993341
+   },
+   {
+    "t": "since 1761",
+    "h": 0.007429799500932033,
+    "x": 0.48459958975026746,
+    "y": 0.06815159570627405,
+    "w": 0.030800820294126285
+   },
+   {
+    "t": "Water-soluble Graphite Pencil",
+    "h": 0.0073911430353814644,
+    "x": 0.45174537996799813,
+    "y": 0.053779069628053455,
+    "w": 0.09445585177287896
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Visually stunning, it perfectly demonstrates the product's unique feature with imaginative detail."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "JUST ADD WATER",
+   "why_it_won": "Visually stunning, it cleverly demonstrates the product's unique feature and creative potential."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "The intricate illustration showcases the pencil's ability to create detailed worlds, enhanced by the \"just add water\" concept."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Masterful surrealism turns pencil into oceanic wonder, showcasing product magic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "Just Add Water",
+   "why_it_won": "Masterful illustration shows pencil’s water-soluble magic with surreal underwater city."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Masterful surrealism turns pencil into underwater cityscape, blending art and product."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of water to illustrate artistic potential."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Just add water",
+   "why_it_won": "Creative use of illustration to convey product functionality."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of water to transform the scene."
+  }
+ }
+}

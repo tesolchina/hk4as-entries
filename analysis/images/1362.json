@@ -1,0 +1,197 @@
+{
+ "id": "1362",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Silver",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "City Telecom ",
+ "title": "Citizen Pig",
+ "md5": "be5f1755e912f045049749ff31d54ccd",
+ "px": 2382,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/038.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:26:50",
+ "A": {
+  "px_w": 2382,
+  "px_h": 1506,
+  "aspect": 1.582,
+  "white_share": 0.144,
+  "dark_share": 0.004,
+  "saturation": 0.268,
+  "edge_density": 0.071,
+  "text_area": 0.236,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#CFA8B0"
+ },
+ "B": {
+  "ocr_blocks": 10,
+  "ocr_chars": 218,
+  "ocr_zh": 115,
+  "ocr_latin": 39,
+  "zh_share": 0.747,
+  "headline_h": 0.0254,
+  "median_h": 0.0208,
+  "type_ratio": 1.22,
+  "text_coverage": 0.044,
+  "ocr_text": "VO：當選了這麼久，為何香港人還不把他換掉？ 豬1：真的可以換的嗎？ 豬2：我想，不換，是一種高尚情操！ 豬3：你們只懂complain, complain, complain 豬4：換不得！拿他跟北京溝通，方便得多啦！ 豬5：我的腦袋不懂轉彎呢！ VO：現在選用CTI1666致電廣東省，一分鐘收費只是五毫九 SUPER:0060 廣東省＄2.59/分鐘，1666廣東省＄0.59/分鐘 豬6：…我不懂，你懂不懂？（我不要老董，你呢？） 豬7：CTI•膚淺！",
+  "blocks": [
+   {
+    "t": "豬3：你們只懂complain, complain, complain",
+    "h": 0.025398440569995406,
+    "x": 0.6728270746091524,
+    "y": 0.5464771910717611,
+    "w": 0.22555426686476698
+   },
+   {
+    "t": "VO：當選了這麼久，為何香港人還不把他換掉？",
+    "h": 0.023309061726725755,
+    "x": 0.026162789796669497,
+    "y": 0.5517241382099503,
+    "w": 0.23401163327003302
+   },
+   {
+    "t": "豬4：換不得！拿他跟北京溝通，方便得多啦！",
+    "h": 0.021248340606689453,
+    "x": 0.6715116290332372,
+    "y": 0.5239043823058007,
+    "w": 0.22093022600329282
+   },
+   {
+    "t": "豬5：我的腦袋不懂轉彎呢！",
+    "h": 0.020827036929795484,
+    "x": 0.02616279300938807,
+    "y": 0.08275862065310968,
+    "w": 0.13226743709330394
+   },
+   {
+    "t": "SUPER:0060 廣東省＄2.59/分鐘，1666廣東省＄0.59/分鐘",
+    "h": 0.0208041398807034,
+    "x": 0.34738372231972986,
+    "y": 0.08034528546182684,
+    "w": 0.29360464818331494
+   },
+   {
+    "t": "豬7：CTI•膚淺！",
+    "h": 0.0208041398807034,
+    "x": 0.6715116295239387,
+    "y": 0.08034528571331334,
+    "w": 0.0843023240916575
+   },
+   {
+    "t": "豬6：…我不懂，你懂不懂？（我不要老董，你呢？）",
+    "h": 0.02074918708953255,
+    "x": 0.34883720915866684,
+    "y": 0.05511288193605324,
+    "w": 0.25000000000000006
+   },
+   {
+    "t": "VO：現在選用CTI1666致電廣東省，一分鐘收費只是五毫九",
+    "h": 0.02074918708953244,
+    "x": 0.024709301655910725,
+    "y": 0.055112881929249125,
+    "w": 0.295058140726674
+   },
+   {
+    "t": "豬2：我想，不換，是一種高尚情操！",
+    "h": 0.020707972654466666,
+    "x": 0.3502907035644522,
+    "y": 0.5264367818197765,
+    "w": 0.17587208527661885
+   },
+   {
+    "t": "豬1：真的可以換的嗎？",
+    "h": 0.0206896552684932,
+    "x": 0.34883720876548496,
+    "y": 0.5517241379005284,
+    "w": 0.11191860554500555
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses personified pigs in a lavish setting to ironically comment on political apathy and promote a phone service."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly uses political satire with pigs to promote a phone service, creating a memorable and humorous ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses pigs to satirize political discourse, making it memorable and humorous. The visual pun of pigs in human-like settings is effective."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Pigs parody elite life to mock telecom pricing, surreal humor wins."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Surreal pig characters mock politics with CTI telecom pricing punchline."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Personified pigs mock bureaucracy with CTI ads, surreal pink luxury."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative use of humor and visual storytelling."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Why don't Hong Kong people change?",
+   "why_it_won": "Creative use of humor to convey a message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on societal issues using anthropomorphized pigs."
+  }
+ }
+}

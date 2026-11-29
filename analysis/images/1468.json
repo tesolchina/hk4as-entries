@@ -1,0 +1,211 @@
+{
+ "id": "1468",
+ "year": 2004,
+ "group": "Radio / Audio",
+ "medal": "Bronze",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Kubrick ",
+ "title": "Bitch/Look/Play",
+ "md5": "40181440869cd9d6821cdaca525fe835",
+ "px": 1350,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2004/071.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:35:05",
+ "A": {
+  "px_w": 1350,
+  "px_h": 2202,
+  "aspect": 0.613,
+  "white_share": 0.923,
+  "dark_share": 0.03,
+  "saturation": 0.015,
+  "edge_density": 0.071,
+  "text_area": 0.179,
+  "h_seams": 41,
+  "v_seams": 15,
+  "dominant": "#F0F0F0"
+ },
+ "B": {
+  "ocr_blocks": 15,
+  "ocr_chars": 238,
+  "ocr_zh": 164,
+  "ocr_latin": 33,
+  "zh_share": 0.832,
+  "headline_h": 0.0385,
+  "median_h": 0.0233,
+  "type_ratio": 1.65,
+  "text_coverage": 0.165,
+  "ocr_text": "KubricK Kubrick “海德格篇” （Bitch） Radio 30\" 惡人：死八婆！ 女人：德國哲學家海德格喺「存在與時間」中講過， 生命，其實係通往死亡既存在。 而存在者既一切感知，都屬於生命範疇之內。 但係當人到達死亡一刻，生命同時完結， 即代表人唔能夠對任何事情產生感知，包括死亡在內。 既然我啱啱憑聽覺感知到你既聲音， 印證到我仍然存在，並未經歷死亡， 死，八，婆！既死，又存在，唔成立架喎。 惡人：…八婆. 女人：嗯，呢句成立！ VO：知識既力量，問你怕未， 睇多啲書，Kubrick書店。",
+  "blocks": [
+   {
+    "t": "KubricK",
+    "h": 0.03849937653779767,
+    "x": 0.6515457883900639,
+    "y": 0.8833665908516755,
+    "w": 0.31302216706452546
+   },
+   {
+    "t": "女人：嗯，呢句成立！",
+    "h": 0.027616279110055375,
+    "x": 0.6587677771198256,
+    "y": 0.18604651180502219,
+    "w": 0.3080568666811343
+   },
+   {
+    "t": "死，八，婆！既死，又存在，唔成立架喎。",
+    "h": 0.026162791100553195,
+    "x": 0.3483412234412222,
+    "y": 0.35319767440404226,
+    "w": 0.6113744212962963
+   },
+   {
+    "t": "惡人：死八婆！",
+    "h": 0.025597812261070496,
+    "x": 0.7534198043938576,
+    "y": 0.7306603964346257,
+    "w": 0.2135395417390047
+   },
+   {
+    "t": "惡人：…八婆.",
+    "h": 0.0245648660408595,
+    "x": 0.7461043089138497,
+    "y": 0.2704207001874305,
+    "w": 0.2235052264178241
+   },
+   {
+    "t": "但係當人到達死亡一刻，生命同時完結，",
+    "h": 0.024466744127542128,
+    "x": 0.38138262103453313,
+    "y": 0.5216243463460157,
+    "w": 0.5760904947916666
+   },
+   {
+    "t": "VO：知識既力量，問你怕未，",
+    "h": 0.02361489554950047,
+    "x": 0.5260663623709572,
+    "y": 0.10445049923189986,
+    "w": 0.4336492693865741
+   },
+   {
+    "t": "女人：德國哲學家海德格喺「存在與時間」中講過，",
+    "h": 0.023282216528564215,
+    "x": 0.23222748044099634,
+    "y": 0.6453224343367943,
+    "w": 0.7251184986255788
+   },
+   {
+    "t": "既然我啱啱憑聽覺感知到你既聲音，",
+    "h": 0.021991106946288586,
+    "x": 0.44786730028297406,
+    "y": 0.43895348849894633,
+    "w": 0.5094786693431713
+   },
+   {
+    "t": "印證到我仍然存在，並未經歷死亡，",
+    "h": 0.02190793805724378,
+    "x": 0.44786730028295274,
+    "y": 0.3968023257081834,
+    "w": 0.5094786693431712
+   },
+   {
+    "t": "即代表人唔能夠對任何事情產生感知，包括死亡在內。",
+    "h": 0.02188945531195441,
+    "x": 0.18957347759167945,
+    "y": 0.47956403294283745,
+    "w": 0.7701421440972221
+   },
+   {
+    "t": "而存在者既一切感知，都屬於生命範疇之內。",
+    "h": 0.021877573794608418,
+    "x": 0.31753554968106307,
+    "y": 0.5639534884999,
+    "w": 0.6421800853587962
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses philosophical concepts and a humorous dialogue to promote reading and Kubrick bookstore."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "Kubrick \"Bitch\" Radio 30\"",
+   "why_it_won": "Cleverly uses philosophical debate in a humorous dialogue to promote reading and a bookstore."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses philosophical concepts and a playful argument to promote reading and Kubrick bookstore, creating an engaging and memorable message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty philosophical wordplay elevates book ad into cultural commentary."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "惡人：死八婆！",
+   "why_it_won": "Philosophy meets street slang—sharp, witty, and intellectually provocative."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Witty wordplay merges philosophy and slang, making deep ideas accessible and memorable."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of irony to convey complex themes."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "Death and Existence in a Single Breath",
+   "why_it_won": "Clever use of irony to provoke thought."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "documentary",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Explores existential themes in a unique format."
+  }
+ }
+}

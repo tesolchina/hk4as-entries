@@ -1,0 +1,211 @@
+{
+ "id": "85",
+ "year": 1991,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "Dentsu, Young & Rubicam ",
+ "advertiser": "Mentholatum",
+ "title": "Lady",
+ "md5": "5563fe0fe512a65519b79f9911c01096",
+ "px": 480,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1991/068e.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-29T23:57:53",
+ "A": {
+  "px_w": 480,
+  "px_h": 1332,
+  "aspect": 0.36,
+  "white_share": 0.852,
+  "dark_share": 0.095,
+  "saturation": 0.061,
+  "edge_density": 0.063,
+  "text_area": 0.184,
+  "h_seams": 30,
+  "v_seams": 10,
+  "dominant": "#DFDEDE"
+ },
+ "B": {
+  "ocr_blocks": 27,
+  "ocr_chars": 294,
+  "ocr_zh": 0,
+  "ocr_latin": 285,
+  "zh_share": 0.0,
+  "headline_h": 0.0294,
+  "median_h": 0.0205,
+  "type_ratio": 1.43,
+  "text_coverage": 0.194,
+  "ocr_text": "BRONZE Advertiser MENTHOLATUM （HK） LTD. Product/ Seruice MENTHOLATUM LIPBALM Entry Title LADY Agency DENTSU, YOUNG & RUBICAM Creative Director GARYJOHNSTON/TERRY COMER Writer IRENE TSE Art Director KENDAL YIM Client Sereice EMILY LI Agency Producer PETER CHAN Production House COLOR AD Director C.F.HO Cameraman HARRY LAM Music SCHTUNG MUSIC",
+  "blocks": [
+   {
+    "t": "DENTSU, YOUNG & RUBICAM",
+    "h": 0.029393051147460936,
+    "x": 0.15238873893940913,
+    "y": 0.4898012717455108,
+    "w": 0.6952842288547092
+   },
+   {
+    "t": "Entry Title",
+    "h": 0.025942065238952594,
+    "x": 0.38186798980459263,
+    "y": 0.5632236643289583,
+    "w": 0.23225142161051432
+   },
+   {
+    "t": "Product/ Seruice",
+    "h": 0.023577671051025373,
+    "x": 0.33391606578048727,
+    "y": 0.6163342167209624,
+    "w": 0.3236642413669163
+   },
+   {
+    "t": "MENTHOLATUM （HK） LTD.",
+    "h": 0.023255813598632713,
+    "x": 0.17741934642941454,
+    "y": 0.6468023257665751,
+    "w": 0.6411290486653647
+   },
+   {
+    "t": "MENTHOLATUM LIPBALM",
+    "h": 0.023255813598632713,
+    "x": 0.18951613494306008,
+    "y": 0.5959302327588232,
+    "w": 0.6129032135009765
+   },
+   {
+    "t": "IRENE TSE",
+    "h": 0.02274253463745124,
+    "x": 0.3706570035679466,
+    "y": 0.39051826772266995,
+    "w": 0.25062147776285804
+   },
+   {
+    "t": "KENDAL YIM",
+    "h": 0.02268647575378413,
+    "x": 0.3465356083576649,
+    "y": 0.3396742040170292,
+    "w": 0.3069287829928928
+   },
+   {
+    "t": "Agency Producer",
+    "h": 0.022146911621093834,
+    "x": 0.33056101036897334,
+    "y": 0.255641660486965,
+    "w": 0.3429102367824979
+   },
+   {
+    "t": "LADY",
+    "h": 0.02199999999999991,
+    "x": 0.4233870971428941,
+    "y": 0.5450000004497085,
+    "w": 0.1451612896389431
+   },
+   {
+    "t": "GARYJOHNSTON/TERRY COMER",
+    "h": 0.02180232620239253,
+    "x": 0.12096773766414996,
+    "y": 0.4418604648127239,
+    "w": 0.7580645243326822
+   },
+   {
+    "t": "C.F.HO",
+    "h": 0.02066344070434567,
+    "x": 0.41115171624814284,
+    "y": 0.13211014013938005,
+    "w": 0.17769656711154513
+   },
+   {
+    "t": "Art Director",
+    "h": 0.02055719184875482,
+    "x": 0.3749347152349557,
+    "y": 0.3618144274771692,
+    "w": 0.25013056861029737
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an award entry board, not an advertisement. It won a Bronze award."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "headline_on_board": "",
+   "why_it_won": "This is an award entry board, not an advertisement. It provides credits for an ad campaign."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "This is an entry board, not an advertisement. It won a Bronze award."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist object focus, clean hierarchy, award recognition"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Minimalist object focus, clean typography, strong brand presence."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Minimalist design highlights product with elegant simplicity."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Strong visual impact and effective branding."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "LADY",
+   "why_it_won": "Strong visual representation of the product."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of visual elements to convey the product's essence."
+  }
+ }
+}

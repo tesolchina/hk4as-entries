@@ -1,0 +1,176 @@
+{
+ "id": "4031",
+ "year": 2022,
+ "group": "Special categories",
+ "medal": "Merit",
+ "agency": "Kids & Dogs",
+ "advertiser": "yuu/ DFI group",
+ "title": "Professor yuu",
+ "md5": "40c9d018ab4219778d2fca197c29e873",
+ "px": 7017,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2022/M-183-0030_Professor%20yuu.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T02:50:00",
+ "A": {
+  "px_w": 7017,
+  "px_h": 4961,
+  "aspect": 1.414,
+  "white_share": 0.053,
+  "dark_share": 0.168,
+  "saturation": 0.384,
+  "edge_density": 0.107,
+  "text_area": 0.396,
+  "h_seams": 3,
+  "v_seams": 1,
+  "dominant": "#62707D"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 91,
+  "ocr_zh": 65,
+  "ocr_latin": 18,
+  "zh_share": 0.783,
+  "headline_h": 0.1104,
+  "median_h": 0.0226,
+  "type_ratio": 4.89,
+  "text_coverage": 0.045,
+  "ocr_text": "yiome 網購 • 過去一年，香港廣告幾乎全以Mirror 主導，品牌之間毫無差異。yuu to me 網購作為本地網購品牌，決定以家傳戶曉 的角色，再配以獨特的執行手法去另闢 蹊徑，展現香港特色。",
+  "blocks": [
+   {
+    "t": "yiome",
+    "h": 0.11037862919490438,
+    "x": 0.03711551490705997,
+    "y": 0.8175006268317458,
+    "w": 0.14233873760889448
+   },
+   {
+    "t": "網購",
+    "h": 0.04735104265253143,
+    "x": 0.10901162739627197,
+    "y": 0.7720739218885352,
+    "w": 0.06831395436847022
+   },
+   {
+    "t": "主導，品牌之間毫無差異。yuu to me",
+    "h": 0.030287834905808886,
+    "x": 0.04922032205151484,
+    "y": 0.6757594676962475,
+    "w": 0.24896642896864152
+   },
+   {
+    "t": "網購作為本地網購品牌，決定以家傳戶曉",
+    "h": 0.022587269252011932,
+    "x": 0.04941860464130529,
+    "y": 0.6468172485567456,
+    "w": 0.24709301903134298
+   },
+   {
+    "t": "• 過去一年，香港廣告幾乎全以Mirror",
+    "h": 0.020694437067104166,
+    "x": 0.03343023915514019,
+    "y": 0.7145790552098134,
+    "w": 0.2616278935992528
+   },
+   {
+    "t": "蹊徑，展現香港特色。",
+    "h": 0.020687237026647987,
+    "x": 0.04941860262384802,
+    "y": 0.5809957921867754,
+    "w": 0.13808139922126889
+   },
+   {
+    "t": "的角色，再配以獨特的執行手法去另闢",
+    "h": 0.020687237026647876,
+    "x": 0.04941860669072385,
+    "y": 0.6139551191383757,
+    "w": 0.24709301903134306
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of a recognizable local figure as a doll to promote a local e-commerce brand."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "達聞西教授",
+   "why_it_won": "Unique character and execution stand out in a crowded market, showcasing Hong Kong's distinctiveness."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a well-known local figure as a doll, creating a unique and memorable brand image."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative doll + real person fusion breaks ad norms with local flavor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "達聞西教授",
+   "why_it_won": "Satirical toy figure subverts local iconography with tech-meets-culture irony."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Creative personification of local icon with miniature scenes, standing out in saturated market."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative representation of a unique character."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "Innovative Approach to Online Shopping",
+   "why_it_won": "Creative representation of a unique brand identity."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative representation of a character in a unique setting."
+  }
+ }
+}

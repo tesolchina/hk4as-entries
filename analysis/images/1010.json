@@ -1,0 +1,148 @@
+{
+ "id": "1010",
+ "year": 2000,
+ "group": "Print / Press / Poster",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Leo Burnett Limited",
+ "title": "Stuck",
+ "md5": "7ff375aa3568aca61a7767a8f62a2328",
+ "px": 1104,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/058.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:00:23",
+ "A": {
+  "px_w": 1104,
+  "px_h": 1482,
+  "aspect": 0.745,
+  "white_share": 0.305,
+  "dark_share": 0.197,
+  "saturation": 0.364,
+  "edge_density": 0.069,
+  "text_area": 0.288,
+  "h_seams": 2,
+  "v_seams": 0,
+  "dominant": "#A47386"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 16,
+  "ocr_zh": 6,
+  "ocr_latin": 9,
+  "zh_share": 0.4,
+  "headline_h": 0.0756,
+  "median_h": 0.0741,
+  "type_ratio": 1.02,
+  "text_coverage": 0.077,
+  "ocr_text": "就有計 JobMarket® 睇星島",
+  "blocks": [
+   {
+    "t": "睇星島",
+    "h": 0.07558139801025399,
+    "x": 0.07212475302124864,
+    "y": 0.6729651151126688,
+    "w": 0.4074074149931837
+   },
+   {
+    "t": "就有計",
+    "h": 0.07412790679931636,
+    "x": 0.07407406902165338,
+    "y": 0.8938953489489443,
+    "w": 0.4054580995700504
+   },
+   {
+    "t": "JobMarket®",
+    "h": 0.041989068984985334,
+    "x": 0.09332774741644191,
+    "y": 0.810893767902315,
+    "w": 0.3806151114854237
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses a treadmill to symbolize the endless job search, making the ad memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "就有計 JobMarket 睇星島",
+   "why_it_won": "Cleverly uses a treadmill to symbolize the endless job search, with text reinforcing the struggle."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad cleverly uses a treadmill to symbolize the endless job search, with the text on the belt reinforcing the struggle."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Treadmill as job hunt metaphor, bold pink text, ironic twist"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "就有計 睇星島",
+   "why_it_won": "Treadmill ad visually puns job hunt as endless running. Clever, ironic, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "Treadmill with job ad implies endless job hunt struggle."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "JobMarket: Customer Satisfaction?",
+   "why_it_won": "Clever use of imagery to convey job market challenges."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of space and text to convey a message."
+  }
+ }
+}

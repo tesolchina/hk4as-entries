@@ -1,0 +1,148 @@
+{
+ "id": "275",
+ "year": 1993,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Man On Toshiba",
+ "title": "Lack Of Sleep",
+ "md5": "4f17d6c4fdc6a2f65137263376da5990",
+ "px": 615,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1993/071.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:08:44",
+ "A": {
+  "px_w": 615,
+  "px_h": 876,
+  "aspect": 0.702,
+  "white_share": 0.716,
+  "dark_share": 0.0,
+  "saturation": 0.088,
+  "edge_density": 0.036,
+  "text_area": 0.075,
+  "h_seams": 6,
+  "v_seams": 21,
+  "dominant": "#EFDDEA"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 23,
+  "ocr_zh": 16,
+  "ocr_latin": 7,
+  "zh_share": 0.696,
+  "headline_h": 0.0132,
+  "median_h": 0.0132,
+  "type_ratio": 1.0,
+  "text_coverage": 0.005,
+  "ocr_text": "万舆艺浴氣面降 雞怪醫睦眠为足 TOSHIBA東光",
+  "blocks": [
+   {
+    "t": "万舆艺浴氣面降",
+    "h": 0.013220930099487327,
+    "x": 0.7950310560333642,
+    "y": 0.9330000000453801,
+    "w": 0.11594202851298185
+   },
+   {
+    "t": "TOSHIBA東光",
+    "h": 0.013174418449401815,
+    "x": 0.7784679104530107,
+    "y": 0.05232558150506217,
+    "w": 0.14492753292420657
+   },
+   {
+    "t": "雞怪醫睦眠为足",
+    "h": 0.013104650974273713,
+    "x": 0.7950310569109112,
+    "y": 0.905500000100606,
+    "w": 0.11801242013262891
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Bold, minimalist typography creates a strong visual impact, effectively highlighting the brand name."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "冇東芝冷氣銅屋 難怪會睡眠不足",
+   "why_it_won": "Strong visual impact with minimalist design, using typography to create a memorable and relevant image."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "The pure typography creates a strong visual impact, making the ad memorable and distinct."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typographic pun commands attention with minimal elements."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "exaggeration",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "headline_on_board": "短腿不够",
+   "why_it_won": "Bold typography solves visual problem, cleverly merges form and function."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Bold typography creates striking visual impact with minimal elements."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative use of typography and color."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Toshiba: Innovation in Design",
+   "why_it_won": "Strong visual impact with bold typography."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of typography and color."
+  }
+ }
+}

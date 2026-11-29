@@ -1,0 +1,148 @@
+{
+ "id": "400",
+ "year": 1994,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Euro RSCG Ball Partnership",
+ "advertiser": "Man On Toshiba",
+ "title": "Hot Dancing",
+ "md5": "bd3e06f8e944eef226060599c92ec715",
+ "px": 1698,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1994/040.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:15:59",
+ "A": {
+  "px_w": 1698,
+  "px_h": 930,
+  "aspect": 1.826,
+  "white_share": 0.221,
+  "dark_share": 0.051,
+  "saturation": 0.561,
+  "edge_density": 0.065,
+  "text_area": 0.264,
+  "h_seams": 1,
+  "v_seams": 2,
+  "dominant": "#B8555F"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 22,
+  "ocr_zh": 15,
+  "ocr_latin": 7,
+  "zh_share": 0.682,
+  "headline_h": 0.4032,
+  "median_h": 0.0511,
+  "type_ratio": 7.89,
+  "text_coverage": 0.109,
+  "ocr_text": "软 行東芝冷氣响度 難怪會熱到跳舞 TOSHIBA",
+  "blocks": [
+   {
+    "t": "软",
+    "h": 0.403183011242943,
+    "x": 0.17005814152182802,
+    "y": 0.44297082947252,
+    "w": 0.21656976318359372
+   },
+   {
+    "t": "行東芝冷氣响度 難怪會熱到跳舞",
+    "h": 0.05109489051094884,
+    "x": 0.3124999942938732,
+    "y": 0.07390510915176696,
+    "w": 0.38081396484374996
+   },
+   {
+    "t": "TOSHIBA",
+    "h": 0.030376597912642245,
+    "x": 0.8923785980725496,
+    "y": 0.08428119709033277,
+    "w": 0.0815218734741211
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 5,
+   "why_it_won": "Cleverly uses typography and footprints to convey the feeling of heat and dancing, creating a dynamic visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "熱",
+   "why_it_won": "Clever visual pun on 'hot' and dancing, creating an engaging and memorable ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "urgent",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of the character for \"hot\" with dancing footprints is clever and directly communicates the product's benefit."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun on heat with footprints and Chinese character."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "方東芝冷氣响度 難怪會熱到跳舞",
+   "why_it_won": "Clever visual pun: footprints + '熱' imply heat-induced dancing, witty brand message."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Clever visual pun: footprints form '熱' (hot), mocking AC's heat."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "Toshiba: Follow the Steps",
+   "why_it_won": "Clever use of visual pun to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of footprints to convey a message."
+  }
+ }
+}

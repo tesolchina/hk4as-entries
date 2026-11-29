@@ -1,0 +1,134 @@
+{
+ "id": "677",
+ "year": 1996,
+ "group": "Film / TV / Cinema",
+ "medal": "Bronze",
+ "agency": "DMB&B",
+ "advertiser": "Hua Feng Food Industry (Group) Co Ltd ",
+ "title": "Muppets",
+ "md5": "25769910a8d05d69d3d1316e5052ca64",
+ "px": 517,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1996/110.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:36:55",
+ "A": {
+  "px_w": 517,
+  "px_h": 2196,
+  "aspect": 0.235,
+  "white_share": 0.103,
+  "dark_share": 0.566,
+  "saturation": 0.396,
+  "edge_density": 0.09,
+  "text_area": 0.308,
+  "h_seams": 10,
+  "v_seams": 2,
+  "dominant": "#4D3331"
+ },
+ "B": {
+  "ocr_blocks": 1,
+  "ocr_chars": 6,
+  "ocr_zh": 5,
+  "ocr_latin": 0,
+  "zh_share": 1.0,
+  "headline_h": 0.0193,
+  "median_h": 0.0193,
+  "type_ratio": 1.0,
+  "text_coverage": 0.004,
+  "ocr_text": "国製技力付す",
+  "blocks": [
+   {
+    "t": "国製技力付す",
+    "h": 0.019266017364891086,
+    "x": 0.13460784326650516,
+    "y": 0.07893165106235256,
+    "w": 0.18465685752367877
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses a creative, almost surreal, visual narrative to explain the product's ingredients and preparation, making it memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "将咱四个一起打破",
+   "why_it_won": "The ad uses a sequential narrative to demonstrate the product's preparation and ingredients, making it clear and informative."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses visual puns and a narrative structure to engage the viewer, making the product memorable and appealing."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Surreal visuals + witty text turn instant noodles into epic fantasy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Whimsical surrealism turns instant noodles into mythic ritual."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "repeat",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative visual puns turn noodle prep into surreal adventure."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 4,
+   "why_it_won": "Creative storytelling through visual humor."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 3,
+   "headline_on_board": "Noodles that bring us together",
+   "why_it_won": "Creative use of visual storytelling and humor."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative visual storytelling with a warm tone."
+  }
+ }
+}

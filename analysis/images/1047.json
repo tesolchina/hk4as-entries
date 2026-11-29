@@ -1,0 +1,211 @@
+{
+ "id": "1047",
+ "year": 2000,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Grey Group Hong Kong",
+ "advertiser": "CTI",
+ "title": "Life is Short, Live It",
+ "md5": "3fba7d61353885313f4ce7c90f35e584",
+ "px": 904,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2000/073.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:01:41",
+ "A": {
+  "px_w": 904,
+  "px_h": 1739,
+  "aspect": 0.52,
+  "white_share": 0.563,
+  "dark_share": 0.061,
+  "saturation": 0.186,
+  "edge_density": 0.039,
+  "text_area": 0.121,
+  "h_seams": 35,
+  "v_seams": 9,
+  "dominant": "#C6BBB1"
+ },
+ "B": {
+  "ocr_blocks": 25,
+  "ocr_chars": 139,
+  "ocr_zh": 80,
+  "ocr_latin": 46,
+  "zh_share": 0.635,
+  "headline_h": 0.0247,
+  "median_h": 0.0146,
+  "type_ratio": 1.69,
+  "text_coverage": 0.045,
+  "ocr_text": "3 5 她笑 全世界哭 德蘭修女 愛是永不悬 TE TIY OE LOVIG WN TNUR HEART ANO SHARE THES JOY 整 2 李小脂 不半凡， 君在中或 香港 重頻 生有限•活無限 蘭家版 永遠年青 6|MVO：據無論生命幾短， 都一樣可以精彩。 以速度突破生命 生有限，活無限 香港寬頻 Super：生有限，活無限",
+  "blocks": [
+   {
+    "t": "愛是永不悬",
+    "h": 0.02470930290222162,
+    "x": 0.773743017355516,
+    "y": 0.8619186043830962,
+    "w": 0.1843575404240535
+   },
+   {
+    "t": "重頻",
+    "h": 0.01913953399658197,
+    "x": 0.5977653629449662,
+    "y": 0.3168604658947376,
+    "w": 0.05586592234097998
+   },
+   {
+    "t": "她笑",
+    "h": 0.018156692504882832,
+    "x": 0.25782685165590985,
+    "y": 0.8360536587701329,
+    "w": 0.06512292715219353
+   },
+   {
+    "t": "永遠年青",
+    "h": 0.017812866210937472,
+    "x": 0.3183392280922876,
+    "y": 0.24690752041320774,
+    "w": 0.12309807997483474
+   },
+   {
+    "t": "全世界哭",
+    "h": 0.017651163101196188,
+    "x": 0.33519552716497025,
+    "y": 0.8369999995782329,
+    "w": 0.13966481135441705
+   },
+   {
+    "t": "香港",
+    "h": 0.016151162624359117,
+    "x": 0.5977653627039761,
+    "y": 0.3328488373783085,
+    "w": 0.05586592234097987
+   },
+   {
+    "t": "6|MVO：據無論生命幾短，",
+    "h": 0.014732558250427186,
+    "x": 0.5223463666016881,
+    "y": 0.19476744198589246,
+    "w": 0.32122905437762916
+   },
+   {
+    "t": "不半凡，",
+    "h": 0.01473255777359006,
+    "x": 0.8268156446873588,
+    "y": 0.569767442075178,
+    "w": 0.10055865507859452
+   },
+   {
+    "t": "以速度突破生命",
+    "h": 0.014709302425384596,
+    "x": 0.5642458126462185,
+    "y": 0.13499999980383948,
+    "w": 0.1759776482215295
+   },
+   {
+    "t": "生有限，活無限",
+    "h": 0.014674418449401871,
+    "x": 0.5614525158783327,
+    "y": 0.11482558151855893,
+    "w": 0.17877094562237072
+   },
+   {
+    "t": "君在中或",
+    "h": 0.01467441844940176,
+    "x": 0.3435754183480331,
+    "y": 0.5523255815331577,
+    "w": 0.1117318446819599
+   },
+   {
+    "t": "德蘭修女",
+    "h": 0.014662790775299084,
+    "x": 0.7402234628479892,
+    "y": 0.886499999932607,
+    "w": 0.08100558794461754
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Evokes emotion through iconic figures, connecting their legacies to the idea of living a full life despite its brevity."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "headline_on_board": "生有限,活無限",
+   "why_it_won": "Uses iconic figures to convey a message of living life to the fullest, despite its brevity."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "documentary",
+   "gaze": "observed",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "The ad uses famous figures to convey the message of living a full life, connecting with the audience through relatable aspirations."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Emotional portraits + iconic figures inspire life’s limitless potential."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "headline_on_board": "生有限·活無限",
+   "why_it_won": "Emotional portraits + tagline elevate ordinary lives to timeless inspiration."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 5,
+   "why_it_won": "Powerful contrast between life’s brevity and boundless spirit."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "observed",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Captures diverse human experiences and emotions."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Life is limited, live it fully.",
+   "why_it_won": "Strong emotional connection and impactful visuals."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Captures diverse human experiences and emotions."
+  }
+ }
+}

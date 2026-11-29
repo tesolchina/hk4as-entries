@@ -1,0 +1,126 @@
+{
+ "id": "2923",
+ "year": 2007,
+ "group": "Print / Press / Poster",
+ "medal": "Bronze",
+ "agency": "BBDO Hong Kong Ltd",
+ "advertiser": "Liby",
+ "title": "Roach Evacuated",
+ "md5": "928ec6729d5672aceaaecbb922ebe68f",
+ "px": 3175,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2007/B18_1.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:46:52",
+ "A": {
+  "px_w": 3175,
+  "px_h": 2531,
+  "aspect": 1.254,
+  "white_share": 0.001,
+  "dark_share": 0.807,
+  "saturation": 0.535,
+  "edge_density": 0.018,
+  "text_area": 0.058,
+  "h_seams": 23,
+  "v_seams": 26,
+  "dominant": "#241209"
+ },
+ "B": {
+  "ocr_blocks": 0,
+  "ocr_chars": 0,
+  "ocr_zh": 0,
+  "ocr_latin": 0,
+  "zh_share": 0.0,
+  "headline_h": 0,
+  "median_h": 0,
+  "type_ratio": 0.0,
+  "text_coverage": 0,
+  "ocr_text": "",
+  "blocks": []
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun connecting a dirty kitchen to a dirty train station, implying the product's effectiveness."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun connecting a dirty kitchen with a lonely, abandoned cleaning product."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "personification",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The personified cleaning bottle waiting for a train is a clever and memorable visual pun."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "aspirational",
+   "clarity_1_5": 4,
+   "why_it_won": "Lonely traveler + cleaning spray = unexpected emotional contrast wins hearts."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "LIBY. For cleaner kitchens.",
+   "why_it_won": "Juxtaposes lonely station with kitchen cleaner—absurd, memorable, ironic."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Lonely traveler with cleaning spray implies grimy stations need Liby."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey cleanliness."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "LIBY. For cleaner kitchens.",
+   "why_it_won": "Clever use of visual pun to convey cleanliness."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "warm",
+   "clarity_1_5": 1,
+   "why_it_won": "Creative use of humor to convey a cleaning message."
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "718",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Nick Lim ",
+ "advertiser": "Thomas ",
+ "title": "Seaview",
+ "md5": "27d5a04beb9e1bee28a904901b9d62de",
+ "px": 624,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/054.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:39:12",
+ "A": {
+  "px_w": 624,
+  "px_h": 375,
+  "aspect": 1.664,
+  "white_share": 0.893,
+  "dark_share": 0.01,
+  "saturation": 0.021,
+  "edge_density": 0.058,
+  "text_area": 0.268,
+  "h_seams": 13,
+  "v_seams": 3,
+  "dominant": "#EDEDEA"
+ },
+ "B": {
+  "ocr_blocks": 3,
+  "ocr_chars": 70,
+  "ocr_zh": 0,
+  "ocr_latin": 46,
+  "zh_share": 0.0,
+  "headline_h": 0.2697,
+  "median_h": 0.2367,
+  "type_ratio": 1.14,
+  "text_coverage": 0.236,
+  "ocr_text": "1Lus AV 325' studio flat, bit of seaview， $9,000 pm, Central. Call 74750235 Thomas.",
+  "blocks": [
+   {
+    "t": "1Lus",
+    "h": 0.2697247522642925,
+    "x": 0.07139794369072126,
+    "y": 0.38496684081337107,
+    "w": 0.4877740173339844
+   },
+   {
+    "t": "AV",
+    "h": 0.23671497719458445,
+    "x": 0.6090116274281805,
+    "y": 0.4009661835965128,
+    "w": 0.25
+   },
+   {
+    "t": "325' studio flat, bit of seaview， $9,000 pm, Central. Call 74750235 Thomas.",
+    "h": 0.05323840695093951,
+    "x": 0.056636395803042375,
+    "y": 0.07495305797694374,
+    "w": 0.8562042846679688
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun on \"seaview\" with upside-down text, creating an ironic and memorable ad for a flat with a limited view."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "headline_on_board": "",
+   "why_it_won": "Clever visual pun on \"seaview\" that is both simple and effective, enhancing the ad's message."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of \"seaview\" being upside down and fragmented cleverly illustrates the \"bit of seaview\" mentioned in the ad copy."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Inverted text creates clever visual pun on 'sea view'"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "We View",
+   "why_it_won": "Inverts 'We View' to 'View We'—clever typographic twist mocks real estate clichés."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "pure_type",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Inverted text creates clever visual pun, demands attention, rewards viewer insight."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Clever use of typography to convey a message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 2,
+   "headline_on_board": "Seaview Flat for Rent",
+   "why_it_won": "Clever use of typography to convey message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "illustration",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Clever use of typography to convey a message."
+  }
+ }
+}

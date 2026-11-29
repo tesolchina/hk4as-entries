@@ -1,0 +1,176 @@
+{
+ "id": "713",
+ "year": 1997,
+ "group": "Print / Press / Poster",
+ "medal": "Silver",
+ "agency": "Ogilvy & Mather Group HK",
+ "advertiser": "Conrad International ",
+ "title": "Duck/Cow/Smoking",
+ "md5": "53f944c669db122575e79ac2674ef201",
+ "px": 442,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/1997/044.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T00:38:49",
+ "A": {
+  "px_w": 442,
+  "px_h": 626,
+  "aspect": 0.706,
+  "white_share": 0.393,
+  "dark_share": 0.161,
+  "saturation": 0.11,
+  "edge_density": 0.049,
+  "text_area": 0.159,
+  "h_seams": 17,
+  "v_seams": 4,
+  "dominant": "#898C87"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 98,
+  "ocr_zh": 0,
+  "ocr_latin": 91,
+  "zh_share": 0.0,
+  "headline_h": 0.0745,
+  "median_h": 0.0196,
+  "type_ratio": 3.81,
+  "text_coverage": 0.05,
+  "ocr_text": "SONRAR Mir Catinge, Rusert. UK Pevide Special Pilieas, has allangy to featters. ed.we do. intimporors. Bur rei AKOw",
+  "blocks": [
+   {
+    "t": "Mir Catinge, Rusert. UK",
+    "h": 0.07453777313232424,
+    "x": 0.5989313219674898,
+    "y": 0.23294029023677365,
+    "w": 0.24508375216475964
+   },
+   {
+    "t": "Pevide Special Pilieas, has",
+    "h": 0.06406600570678711,
+    "x": 0.589759829627687,
+    "y": 0.22118925403560452,
+    "w": 0.25486234497416127
+   },
+   {
+    "t": "allangy to featters.",
+    "h": 0.050760219573974585,
+    "x": 0.5797749341321956,
+    "y": 0.212421132726616,
+    "w": 0.19735190415855175
+   },
+   {
+    "t": "SONRAR",
+    "h": 0.019566188812255914,
+    "x": 0.7090814901900304,
+    "y": 0.2992508948727578,
+    "w": 0.056829106706397736
+   },
+   {
+    "t": "AKOw",
+    "h": 0.014445437908172654,
+    "x": 0.15909906373515775,
+    "y": 0.17211538495357082,
+    "w": 0.0539133001657113
+   },
+   {
+    "t": "intimporors. Bur rei",
+    "h": 0.013497497558593752,
+    "x": 0.32899936038984545,
+    "y": 0.17193346974249812,
+    "w": 0.16711024859809337
+   },
+   {
+    "t": "ed.we do.",
+    "h": 0.011627906799316468,
+    "x": 0.5473251036760206,
+    "y": 0.17296511638439493,
+    "w": 0.0823045249701222
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever visual pun and ironic tone effectively highlight personalized service, making it memorable."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "How we remember isn't important. But rest assured, we do.",
+   "why_it_won": "Cleverly uses absurd imagery to highlight meticulous customer service, creating a memorable and humorous ad."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "contrast",
+   "gaze": "direct",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The absurd scenario of a man with a gun to a duck, combined with the text, creates a memorable and humorous ad."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Visual pun on allergy vs. hunting, dark humor, strong contrast."
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "How we remember isn't important. But rest assured, we do.",
+   "why_it_won": "Visual pun + irony: duck decoy + gun = memory insurance. Clever, dark, memorable."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "direct",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 5,
+   "why_it_won": "Irony in duck decoy ad with gun, clever twist on memory and allergies."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Clever use of humor to convey a serious message."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "exaggeration",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 3,
+   "headline_on_board": "How we remember isn't important.",
+   "why_it_won": "Unique visual pun with strong message."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "observed",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 1,
+   "why_it_won": "Humorous take on memory and importance."
+  }
+ }
+}

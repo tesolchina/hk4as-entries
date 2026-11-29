@@ -1,0 +1,176 @@
+{
+ "id": "1388",
+ "year": 2003,
+ "group": "Film / TV / Cinema",
+ "medal": "Gold",
+ "agency": "Leo Burnett Limited",
+ "advertiser": "Green Hill ",
+ "title": "2nd-Hand Shopping Bag",
+ "md5": "549998ae8b0026dd8f214ac68542d2cf",
+ "px": 2253,
+ "url": "https://kamfan.admango.com/KamFanArchiveImages/2003/058.jpg",
+ "analysis_version": "full-1",
+ "analysed_at": "2026-11-30T01:28:22",
+ "A": {
+  "px_w": 2253,
+  "px_h": 1562,
+  "aspect": 1.442,
+  "white_share": 0.19,
+  "dark_share": 0.028,
+  "saturation": 0.146,
+  "edge_density": 0.032,
+  "text_area": 0.08,
+  "h_seams": 15,
+  "v_seams": 17,
+  "dominant": "#857F7B"
+ },
+ "B": {
+  "ocr_blocks": 7,
+  "ocr_chars": 63,
+  "ocr_zh": 0,
+  "ocr_latin": 61,
+  "zh_share": 0.0,
+  "headline_h": 0.1998,
+  "median_h": 0.0669,
+  "type_ratio": 2.99,
+  "text_coverage": 0.068,
+  "ocr_text": "CREEN HIT SECOND-HAND CLOTHING POL GREEN HII SECOND-HAND CLOTHING RALs CO",
+  "blocks": [
+   {
+    "t": "CREEN HIT",
+    "h": 0.19977376158808324,
+    "x": 0.13992482901154002,
+    "y": 0.2928625211945919,
+    "w": 0.12443280495048731
+   },
+   {
+    "t": "SECOND-HAND CLOTHING",
+    "h": 0.16324814761036033,
+    "x": 0.1796182919505922,
+    "y": 0.28109672117692786,
+    "w": 0.0937836451560074
+   },
+   {
+    "t": "GREEN HII",
+    "h": 0.11083303493055274,
+    "x": 0.4707440536047505,
+    "y": 0.28745324543269213,
+    "w": 0.13558106985151402
+   },
+   {
+    "t": "SECOND-HAND CLOTHING",
+    "h": 0.06689586956888705,
+    "x": 0.4651206335532367,
+    "y": 0.2639588938055001,
+    "w": 0.1288703437811945
+   },
+   {
+    "t": "POL",
+    "h": 0.0391180365705307,
+    "x": 0.40630243117433545,
+    "y": 0.31587075125347386,
+    "w": 0.06239513813550224
+   },
+   {
+    "t": "CO",
+    "h": 0.03563941242447588,
+    "x": 0.6162790699491073,
+    "y": 0.32494758960799264,
+    "w": 0.042151162554547095
+   },
+   {
+    "t": "RALs",
+    "h": 0.014948851015137432,
+    "x": 0.49418604653579756,
+    "y": 0.2701664531404411,
+    "w": 0.029069766812125697
+   }
+  ]
+ },
+ "C": {
+  "gemini-2.5-flash|v1_schema": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "Cleverly uses famous brand logos to highlight the second-hand nature of the clothing, creating an ironic visual pun."
+  },
+  "gemini-2.5-flash|v2_grammar": {
+   "subject": "object",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Cleverly integrates the brand name into luxury logos, highlighting the second-hand concept."
+  },
+  "gemini-2.5-flash|v3_blind": {
+   "subject": "photograph",
+   "figure": "visual_pun",
+   "gaze": "no_person",
+   "division": "irony",
+   "tone": "ironic",
+   "clarity_1_5": 4,
+   "why_it_won": "The visual pun of placing a \"Green Hill\" sticker over luxury brand logos effectively communicates the second-hand clothing concept with humor."
+  },
+  "qwen3-vl-235b-a22b-instruct|v1_schema": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 5,
+   "why_it_won": "Clean, consistent branding across varied bag formats"
+  },
+  "qwen3-vl-235b-a22b-instruct|v2_grammar": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "headline_on_board": "",
+   "why_it_won": "Clean, functional branding on everyday objects elevates second-hand retail."
+  },
+  "qwen3-vl-235b-a22b-instruct|v3_blind": {
+   "subject": "object",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "complement",
+   "tone": "neutral",
+   "clarity_1_5": 4,
+   "why_it_won": "Clean, consistent branding across varied bag materials and sizes."
+  },
+  "gpt-4o-mini|v1_schema": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "why_it_won": "Creative packaging design for second-hand clothing."
+  },
+  "gpt-4o-mini|v2_grammar": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "repeat",
+   "tone": "neutral",
+   "clarity_1_5": 3,
+   "headline_on_board": "Sustainable Fashion Choices",
+   "why_it_won": "Highlights eco-friendly branding effectively."
+  },
+  "gpt-4o-mini|v3_blind": {
+   "subject": "photograph",
+   "figure": "none",
+   "gaze": "no_person",
+   "division": "no_text",
+   "tone": "neutral",
+   "clarity_1_5": 1,
+   "why_it_won": "Showcases creativity in packaging design."
+  }
+ }
+}
