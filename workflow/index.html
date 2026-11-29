@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analysis workflow — from 246 boards to a claim the archive can carry</title>
+<style>
+:root{
+  --bg:#f7f5f1; --panel:#fff; --ink:#1c1a17; --muted:#6b6558; --line:#e2ddd3;
+  --accent:#8a2b12; --accent-soft:#f3e7e2; --ok:#1d6b3a; --ok-soft:#e6f1e9;
+  --warn:#8a6a12; --warn-soft:#f7f0dc;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans TC",sans-serif}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px 64px}
+header{background:var(--panel);border-bottom:1px solid var(--line);padding:18px 0 16px;margin-bottom:0}
+header .wrap{padding-bottom:0}
+h1{margin:0 0 4px;font-size:22px;letter-spacing:.2px}
+.sub{color:var(--muted);font-size:13px}
+nav.site{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+nav.site a{font-size:12.5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);
+           background:#fbfaf7;color:var(--muted);text-decoration:none}
+nav.site a:hover{border-color:#c9c0b2;color:var(--ink)}
+nav.site a.on{background:var(--accent-soft);border-color:#e3c9c0;color:var(--accent)}
+.stats{display:flex;gap:22px;flex-wrap:wrap;margin:16px 0 4px}
+.stat{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.stat b{display:block;font-size:19px;color:var(--ink);font-weight:600;letter-spacing:0;text-transform:none}
+section{margin-top:34px}
+h2{font-size:17px;margin:0 0 4px;letter-spacing:.1px}
+h3{font-size:13px;margin:22px 0 8px;letter-spacing:.02px}
+.lede{color:var(--muted);font-size:13.5px;margin:0 0 14px;max-width:78ch}
+table{width:100%;border-collapse:collapse;background:var(--panel);margin:8px 0 4px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);font-size:13px;vertical-align:top}
+th{background:#fbfaf7;font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.sum td{font-weight:600;background:#fbfaf7}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.filters{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line);
+         padding:10px 0 10px;display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;margin-bottom:14px}
+.f{display:flex;flex-direction:column;gap:3px}
+.f label{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+select,input[type=search]{padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:#fff;
+        font:inherit;font-size:13px;min-width:120px;color:inherit}
+input[type=search]{min-width:240px}
+.count{font-size:12px;color:var(--muted);padding-bottom:7px;margin-left:auto}
+.btn{padding:6px 12px;border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer;
+     font:inherit;font-size:12.5px}
+.btn:hover{border-color:#c9c0b2}
+.btn:disabled{opacity:.4;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;
+      text-decoration:none;color:inherit;display:flex;flex-direction:column;text-align:left;padding:0;cursor:pointer;font:inherit}
+.card:hover{border-color:#c9c0b2;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.thumb{aspect-ratio:4/3;background:#efece6;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .no{font-size:11px;color:#a29a8c}
+.cap{padding:8px 9px 9px}
+.cap b{display:block;font-size:12.5px;font-weight:600;line-height:1.3;margin-bottom:2px;
+       display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cap span{font-size:11px;color:var(--muted)}
+.pill{display:inline-block;padding:1px 7px;border-radius:999px;font-size:10.5px;border:1px solid var(--line);
+      background:#fff;color:var(--muted);white-space:nowrap}
+.pill.a{background:var(--ok-soft);border-color:#cfe3d5;color:var(--ok)}
+.pill.b{background:#eef1f5;border-color:#d7dde6;color:#3a4a5e}
+.pill.c{background:var(--warn-soft);border-color:#e6d9b0;color:var(--warn)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{font-size:11px;padding:2px 8px;border-radius:999px;background:#f1efe9;border:1px solid var(--line)}
+.pager{display:flex;gap:8px;align-items:center;margin-top:16px;font-size:13px}
+.pager .mid{margin:0 auto 0 0;color:var(--muted)}
+.detail{position:fixed;inset:0 0 0 auto;width:min(560px,92vw);background:var(--panel);
+        border-left:1px solid var(--line);box-shadow:-6px 0 24px rgba(0,0,0,.10);
+        transform:translateX(102%);transition:transform .18s ease;z-index:30;overflow-y:auto;padding:20px 22px}
+.detail.open{transform:none}
+.detail .x{position:absolute;top:12px;right:14px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--muted)}
+.detail h2{font-size:18px;margin:8px 0 2px;padding-right:30px}
+.detail .meta{color:var(--muted);font-size:12.5px;margin-bottom:12px}
+.detail img{width:100%;border:1px solid var(--line);border-radius:6px;margin:6px 0 12px;background:#efece6}
+dl{display:grid;grid-template-columns:104px 1fr;gap:6px 10px;margin:0;font-size:12.5px}
+dt{color:var(--muted)}
+dd{margin:0}
+.note{border-left:3px solid var(--accent);background:var(--accent-soft);padding:10px 14px;
+      font-size:13px;border-radius:0 6px 6px 0;margin:12px 0}
+.note.ok{border-color:var(--ok);background:var(--ok-soft)}
+details{border-top:1px solid var(--line);padding:10px 0}
+details>summary{cursor:pointer;font-size:13px;font-weight:600;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"▸ ";color:var(--muted)}
+details[open]>summary::before{content:"▾ "}
+.foot{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:11.5px}
+.foot a{color:var(--accent)}
+/* flow chart */
+.flow{display:flex;flex-direction:column;gap:0;margin:18px 0}
+.stage{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;position:relative}
+.stage .step{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.stage h4{margin:2px 0 6px;font-size:15px}
+.stage p{margin:0;font-size:13px;color:var(--muted)}
+.arrow{text-align:center;color:#b9b1a2;font-size:20px;line-height:1.1;padding:2px 0}
+.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:10px}
+.branch{background:#fbfaf7;border:1px solid var(--line);border-radius:8px;padding:12px 13px}
+.branch h5{margin:0 0 4px;font-size:13px}
+.branch .tool{font-size:11px;color:var(--accent);margin:0 0 6px}
+.branch ul{margin:0;padding-left:16px;font-size:12px;color:var(--muted)}
+.branch li{margin-bottom:3px}
+.ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:14px 0}
+.ex figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.ex img{width:100%;display:block;background:#efece6;border-bottom:1px solid var(--line)}
+.ex figcaption{padding:10px 12px;font-size:12px;color:var(--muted)}
+.ex figcaption b{color:var(--ink);display:block;font-size:12.5px;margin-bottom:3px}
+code,kbd{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;background:#f1efe9;
+         padding:1px 5px;border-radius:4px}
+pre{background:#fbfaf7;border:1px solid var(--line);border-radius:8px;padding:12px 14px;overflow-x:auto;
+    font-size:12px;line-height:1.5}
+.q{font-size:12.5px;color:var(--muted);font-style:italic;margin:6px 0 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Analysis workflow — from 246 boards to a claim the archive can carry</h1>
+<div class="sub">three measurement routes, one merged table, then pattern recognition · proposed 29 Nov 2026</div>
+<nav class="site"><a href="../">overview</a><a href="../full_pic/">full_pic</a><a href="../to_analyze/">to_analyze</a><a href="../workflow/" class="on">workflow</a></nav>
+</div></header>
+<main class="wrap">
+
+<section>
+<h2>The shape of it</h2>
+<p class="lede">Six stages. Each one has a cheap deterministic part and a judgement part, and the judgement is only allowed to run on top of the numbers. Nothing here needs a GPU, and the whole run is under an hour on a laptop — which is the point, because the column is due 2 December.</p>
+
+<div class="flow">
+  <div class="stage"><div class="step">stage 0 · collection</div><h4>246 analysis-ready boards</h4>
+    <p>Print / Press / Poster, 1991–1999, ≥800 px. Fixed in advance, fetched once, never re-scoped mid-analysis. <a href="../to_analyze/">See the collection</a>.</p></div>
+  <div class="arrow">↓</div>
+
+  <div class="stage"><div class="step">stage 1 · measurement (parallel)</div><h4>Three routes, same 246 images</h4>
+    <p>Each route answers a different question, so a disagreement between them is information rather than noise.</p>
+    <div class="branches">
+      <div class="branch"><h5>A · Layout statistics</h5><p class="tool">Python: Pillow · OpenCV · scikit-image</p>
+        <ul><li>what the page looks like as geometry</li><li>white space, ink density, colour</li><li>grid seams, block count, aspect</li><li>deterministic, no model, ~2 min</li></ul></div>
+      <div class="branch"><h5>B · OCR with positions</h5><p class="tool">PaddleOCR (zh-Hant + Latin) · Tesseract fallback</p>
+        <ul><li>what was written, and where</li><li>block height ⇒ type hierarchy</li><li>characters, Chinese share, alignment</li><li>~6 min for 246 boards</li></ul></div>
+      <div class="branch"><h5>C · Vision model reading</h5><p class="tool">GPT / Claude / Gemini, fixed schema, temp 0</p>
+        <ul><li>what the picture is doing</li><li>scene, product, human presence</li><li>joke type, verbal anchor, addressee</li><li>3 runs per board ⇒ stability score</li></ul></div>
+    </div></div>
+  <div class="arrow">↓</div>
+
+  <div class="stage"><div class="step">stage 2 · merge</div><h4>One row per board, 25 columns</h4>
+    <p>Joined on archive id. Every column says which route produced it, so a later claim can name its evidence. Conflicts between routes are kept as a flag, not averaged away.</p></div>
+  <div class="arrow">↓</div>
+
+  <div class="stage"><div class="step">stage 3 · check</div><h4>Read the conflicts, not the averages</h4>
+    <p>Sort by <code>route_conflict</code> and by distance from the year's median. Ten minutes of human reading on the outliers protects the whole table — OCR hallucinates on dark backgrounds and the vision model invents copy that is not there.</p></div>
+  <div class="arrow">↓</div>
+
+  <div class="stage"><div class="step">stage 4 · pattern recognition</div><h4>Ask the table five questions</h4>
+    <p>The LLM sees <b>numbers, not images</b>: trends by year, base rates, and what would have to be true for a trend to be an artefact. Model output is checked against the counts before a sentence survives.</p></div>
+  <div class="arrow">↓</div>
+
+  <div class="stage"><div class="step">stage 5 · write</div><h4>6–8 exemplars carry the claim</h4>
+    <p>Each decade-level statement is paired with one named board the reader can be shown. The exemplars are chosen from the table's extremes, not from memory.</p></div>
+</div>
+</section>
+
+<section>
+<h2>The three routes in detail</h2>
+
+<details open><summary>A · Layout statistics — what the page is, as a measurement</summary>
+<p class="lede">No model, no OCR. The board is treated as an image and described with a dozen numbers. This is the route that can be trusted completely: run it twice, get the same answer.</p>
+<table><thead><tr><th>measure</th><th>what it separates</th><th>how</th></tr></thead><tbody>
+<tr><td>white share, dark share</td><td>newspaper page vs full-bleed photograph</td><td>pixel histogram thresholds</td></tr>
+<tr><td>edge density</td><td>busy montage vs one clean object</td><td>Canny + normalise by area</td></tr>
+<tr><td>text area</td><td>copy-led vs image-led board</td><td>morphological text mask, share of canvas</td></tr>
+<tr><td>vertical / horizontal seams</td><td>the montage grid (4–9 frames) vs a single frame</td><td>projection profiles, count the gaps</td></tr>
+<tr><td>block count</td><td>“a schedule of scenes” vs “one picture”</td><td>connected components on the non-background mask</td></tr>
+<tr><td>dominant colour, saturation</td><td>period palette; flat graphic vs photograph</td><td>k-means on a downsample</td></tr>
+</tbody></table>
+<p class="q">Failure mode: a scanned board with a white border reads as “more white space”. Borders are cropped before measuring, and the crop is logged.</p>
+</details>
+
+<details><summary>B · OCR with positions — what was written, and how it was set</summary>
+<p class="lede">The point is not transcription, it is <b>typographic hierarchy</b>: which line is the headline, how many characters of body copy sit under it, and whether the reader is being addressed in Chinese or English.</p>
+<ul style="font-size:13px;line-height:1.7">
+<li><b>Engine:</b> PaddleOCR is the candidate for 1990s Hong Kong boards because it handles mixed traditional Chinese and Latin on the same sheet; Tesseract is the fallback, and the probe below shows exactly why a fallback is sometimes not enough.</li>
+<li><b>Per block:</b> text, bbox, height in px, confidence. Sort by height → the tallest block is the headline, the next tier is the deck, the small text is body copy.</li>
+<li><b>Derived:</b> headline characters, body characters, Chinese share, count of blocks, alignment (ragged-left / centred), and type ratio (headline height ÷ body height).</li>
+<li><b>Watch for:</b> OCR on a photograph invents words; OCR on a white sheet is near-perfect. Confidence &lt; 0.7 on a block ⇒ do not quote it.</li>
+</ul>
+</details>
+
+<details><summary>C · Vision model — what the picture is doing</summary>
+<p class="lede">This is the only route that can tell a pun from a product shot. It must return a <b>fixed schema</b>, not prose, or the 246 answers cannot be counted.</p>
+<pre>{
+"scene": "street | interior | studio object | typographic | collage | other",
+"human_present": true, "product_visible": false, "brand_mark": "corner | bottom | absent",
+"joke_type": "visual pun | verbal pun | none | shock | local reference",
+"verbal_anchor": "headline only | headline + body | body only | none",
+"addressed_to": "mass | local Cantonese reader | young | trade",
+"confidence": 0.0
+}</pre>
+<ul style="font-size:13px;line-height:1.7">
+<li>Temperature 0, three runs per board, keep the modal answer and record the agreement rate. A field with &lt; 2/3 agreement is reported as unstable, not as a finding.</li>
+<li>Run two model families on a 30-board subsample; where they disagree, a human reads the board. Agreement between families is what licenses the label.</li>
+<li>The model must not be asked “is this a good ad?” — that returns taste, not data.</li>
+</ul>
+</details>
+</section>
+
+<section>
+<h2>Worked examples — the probe of 28 Nov</h2>
+<p class="lede">Four of the eight boards already measured. Each figure shows what route A and route B return on a real board; the numbers under each image are genuine outputs, not illustrations.</p>
+<div class="ex"><figure>
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1988/3499.jpg" alt="">
+<figcaption><b>1988 · Roller Coaster</b>Ocean Park — Ogilvy & Mather Group HK
+<br><span class="pill">651×883</span>
+<span class="pill">text area 0.48</span>
+<span class="pill">16 text blocks</span>
+<span class="pill">507 chars</span>
+<span class="pill">zh 0 / lat 398</span>
+<p class="q">“And you think the stock | market has its ups and downs? | There'smo doubt thut tlie Hang Seng hadex | OcanPukhopttsontheFunVaeodex | Cnkeeyctheeyrseat | lnosrupsouDeitelya | a5:30m | The market'sopen everyday f…”</p></figcaption>
+</figure><figure>
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/1998/007.jpg" alt="">
+<figcaption><b>1998 · Engine</b>DHL Worldwide  — Bates Hong Kong Limited
+<br><span class="pill">1848×1165</span>
+<span class="pill">text area 0.65</span>
+<span class="pill">6 text blocks</span>
+<span class="pill">451 chars</span>
+<span class="pill">zh 0 / lat 396</span>
+<p class="q">“Many f thirwurld'smosi umpetinve businessek relym Dhlt. Why Becauseweunderstandthetumeandetfortputnioeach shipment.andweknowhowmurh dependsupon delivering on amr, esetylime Fhanis why we'sedeteloped Expfess Log…”</p></figcaption>
+</figure><figure>
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2007/E-27-0639_1.jpg" alt="">
+<figcaption><b>2007 · Olympic Torch Bearers Inside a Bus Shelter!</b>Coca Cola China  — McCann Worldgroup (Hong Kong)
+<br><span class="pill">3400×2000</span>
+<span class="pill">text area 0.69</span>
+<span class="pill">121 text blocks</span>
+<span class="pill">1551 chars</span>
+<span class="pill">zh 314 / lat 722</span>
+<p class="q">“OLYMPICSTORCHBEARERSLVEINSIDEABUSSHELTER! | 我支持 | 我提名 | 我提名 | 我握名 | 我提名 | 我拉事 | 我女持 | 我女持 | 我提名 | 我支持 | 我提名 | 我支持 | 我支持 | 我支持 | 粼居 | 路人甲 | 第三者 | 七叔公 | 有心人 | 大姨媽 | 師傅 | 媽媽 | 初情1 | 隔離位 | 新抱仔 | 情散個妹 | 環保戟士 | 型師 | …”</p></figcaption>
+</figure><figure>
+<img loading="lazy" src="https://kamfan.admango.com/KamFanArchiveImages/2018/A-17-0106_1__KFC_Dragster%20print.jpg" alt="">
+<figcaption><b>2018 · Hot & Spicy</b>Birdland (Hong Kong) Ltd — Ogilvy & Mather Group, HK
+<br><span class="pill">2821×2000</span>
+<span class="pill">text area 0.51</span>
+<span class="pill">5 text blocks</span>
+<span class="pill">29 chars</span>
+<span class="pill">zh 0 / lat 14</span>
+<p class="q">“way | 11 | HOT&amp; | SPICY | KFC ”</p></figcaption>
+</figure></div>
+<p class="q">Read across the four: 507 characters on the 1988 Grand board, 29 on the 2018 KFC board. That difference is the column's argument, and it is countable.</p>
+</section>
+
+<section>
+<h2>The merged table</h2>
+<p class="lede">One row per board. This is the only artefact the pattern-recognition stage is allowed to see.</p>
+<table><thead><tr><th>column</th><th>route</th><th>type</th><th>example</th></tr></thead><tbody>
+<tr><td><code>year</code>, <code>medal</code>, <code>agency</code>, <code>advertiser</code></td><td>record</td><td>text</td><td>1994 · Bronze · Ogilvy</td></tr>
+<tr><td><code>aspect</code>, <code>px_w</code>, <code>px_h</code></td><td>A layout</td><td>number</td><td>0.68 · 1430 · 2098</td></tr>
+<tr><td><code>white_share</code>, <code>dark_share</code>, <code>saturation</code>, <code>edge_density</code></td><td>A layout</td><td>0–1</td><td>0.668 · 0.014 · 0.035 · 0.128</td></tr>
+<tr><td><code>text_area</code>, <code>blocks</code>, <code>v_seams</code>, <code>h_seams</code></td><td>A layout</td><td>number</td><td>0.48 · 9 · 6 · 19</td></tr>
+<tr><td><code>headline_chars</code>, <code>body_chars</code>, <code>n_text_blocks</code></td><td>B OCR</td><td>number</td><td>34 · 380 · 16</td></tr>
+<tr><td><code>zh_share</code>, <code>type_max_px</code>, <code>type_median_px</code></td><td>B OCR</td><td>number</td><td>0.62 · 148 · 36</td></tr>
+<tr><td><code>scene</code>, <code>human_present</code>, <code>product_visible</code></td><td>C vision</td><td>category</td><td>street scene · yes · no</td></tr>
+<tr><td><code>joke_type</code>, <code>verbal_anchor</code>, <code>addressed_to</code></td><td>C vision</td><td>category</td><td>visual pun · headline-only · local reader</td></tr>
+<tr><td><code>route_conflict</code>, <code>manual_note</code></td><td>merge</td><td>flag + text</td><td>yes · OCR found type the vision model called “no text”</td></tr>
+</tbody></table>
+</section>
+
+<section>
+<h2>Pattern recognition — five questions</h2>
+<p class="lede">The table is aggregated by year, then given to a model with the questions below and the instruction to answer with counts and to name what would falsify it.</p>
+<div class="panel">
+<p style="font-size:13px"><b>1. Copy length.</b> Did the median character count and the headline length fall across 1991–1999, and is the fall monotonic or a single break?</p>
+<p style="font-size:13px"><b>2. Language.</b> Did the Chinese share of written text rise, and does it rise with the fall in copy length or independently of it?</p>
+<p style="font-size:13px"><b>3. Layout.</b> Did the montage grid (many frames, many seams) give way to a single image, and in which year does the median board cross over?</p>
+<p style="font-size:13px"><b>4. Register.</b> Is the movement from verbal to visual joke visible as a shift from “headline + body” anchoring to “headline only”?</p>
+<p style="font-size:13px"><b>5. Medal effect.</b> Do Gold boards differ from Bronze on any of the above, or is the trend the whole category moving?</p>
+<p class="q">Each answer must come with the counts that produce it and the artefact that would explain it away (different scan quality by year, category mix, agency mix). Question 5 is the one that protects the column from a spurious “awards reward brevity” claim.</p>
+</div>
+</section>
+
+<section>
+<h2>What this buys the column</h2>
+<div class="panel"><dl>
+<dt>The claim</dt><dd>“In the 1990s the sheet of paper was the medium, and the entry board is the only surviving evidence of it.”</dd>
+<dt>Its evidence</dt><dd>character counts, Chinese share, layout class and joke type, measured on 246 boards — not on impressions.</dd>
+<dt>Its limits</dt><dd>the board reproduces the ad at a size chosen by the agency; the 73 low-resolution scans are read for layout only; one archive, one award, one city.</dd>
+<dt>Its examples</dt><dd>6–8 boards picked from the extremes of the table, each described in two sentences.</dd>
+</dl></div>
+</section>
+
+<section>
+<h2>Order of work</h2>
+<table><thead><tr><th>step</th><th>what runs</th><th>time</th><th>blocks</th></tr></thead><tbody>
+<tr><td>1</td><td>fetch 246 boards → local folder</td><td>~5 min, ~99 MB</td><td>nothing</td></tr>
+<tr><td>2</td><td>route A on all 246</td><td>~2 min</td><td>nothing</td></tr>
+<tr><td>3</td><td>route B on all 246</td><td>~6 min</td><td>OCR engine choice</td></tr>
+<tr><td>4</td><td>route C on all 246, 3 runs</td><td>~30 min, small API cost</td><td>model access</td></tr>
+<tr><td>5</td><td>merge + conflict check</td><td>~20 min, human</td><td>step 4</td></tr>
+<tr><td>6</td><td>pattern recognition + exemplar pick</td><td>~30 min</td><td>step 5</td></tr>
+</tbody></table>
+</section>
+
+<div class="foot">
+Source: HK4As Kam Fan archive via <code>aaaa.com.hk/work</code>; entries compiled 2026-11-29.
+Data: <a href="../entries.json">entries.json</a> ·
+<a href="https://github.com/tesolchina/hk4as-entries">repo</a> ·
+Anaylsis notes: <a href="https://github.com/luoki0919/SmartDecision/issues/95">SmartDecision#95</a>.
+Pages built by <code>research/hk4as/scripts/build_pages.py</code>.
+</div>
+</main>
