@@ -11,13 +11,13 @@
   --warn:#8a6a12; --warn-soft:#f7f0dc; --blue:#2b4a6f; --blue-soft:#e8eef6;
 }
 *{box-sizing:border-box}
-html{font-size:17px}
+html{font-size:18px}
 body{margin:0;background:var(--bg);color:var(--ink);
-     font:17px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans TC",sans-serif}
-.wrap{max-width:1440px;margin:0 auto;padding:0 28px 72px}
-header{background:var(--panel);border-bottom:1px solid var(--line);padding:22px 0 18px}
+     font:18px/1.66 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans TC",sans-serif}
+.wrap{max-width:1560px;margin:0 auto;padding:0 32px 80px}
+header{background:var(--panel);border-bottom:1px solid var(--line);padding:26px 0 22px}
 header .wrap{padding-bottom:0}
-h1{margin:0 0 6px;font-size:27px;letter-spacing:.2px;line-height:1.25}
+h1{margin:0 0 8px;font-size:30px;letter-spacing:.2px;line-height:1.24}
 .sub{color:var(--muted);font-size:15px}
 nav.site{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
 nav.site a{font-size:14px;padding:7px 15px;border-radius:999px;border:1px solid var(--line);
@@ -26,15 +26,15 @@ nav.site a:hover{border-color:#c9c0b2;color:var(--ink)}
 nav.site a.on{background:var(--accent-soft);border-color:#e3c9c0;color:var(--accent);font-weight:600}
 .stats{display:flex;gap:34px;flex-wrap:wrap;margin:22px 0 6px}
 .stat{font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
-.stat b{display:block;font-size:25px;color:var(--ink);font-weight:650;letter-spacing:0;
+.stat b{display:block;font-size:29px;color:var(--ink);font-weight:650;letter-spacing:0;
         text-transform:none;line-height:1.25}
-section{margin-top:44px}
-h2{font-size:21px;margin:0 0 8px;letter-spacing:.1px}
-h3{font-size:17px;margin:28px 0 10px}
-.lede{color:var(--muted);font-size:15.5px;margin:0 0 16px;max-width:82ch}
-table{width:100%;border-collapse:collapse;background:var(--panel);margin:10px 0 6px}
-th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);font-size:14.5px;vertical-align:top}
-th{background:#fbfaf7;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+section{margin-top:52px}
+h2{font-size:24px;margin:0 0 10px;letter-spacing:.1px}
+h3{font-size:19px;margin:30px 0 12px}
+.lede{color:var(--muted);font-size:16.5px;margin:0 0 18px;max-width:84ch}
+table{width:100%;border-collapse:collapse;background:var(--panel);margin:12px 0 8px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);font-size:15.5px;vertical-align:top}
+th{background:#fbfaf7;font-size:12.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 tr.sum td{font-weight:650;background:#fbfaf7}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
@@ -42,9 +42,9 @@ tr.sum td{font-weight:650;background:#fbfaf7}
          padding:12px 0;display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin-bottom:18px}
 .f{display:flex;flex-direction:column;gap:4px}
 .f label{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
-select,input[type=search]{padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:#fff;
-        font:inherit;font-size:14.5px;min-width:132px;color:inherit}
-input[type=search]{min-width:280px}
+select,input[type=search]{padding:11px 13px;border:1px solid var(--line);border-radius:9px;background:#fff;
+        font:inherit;font-size:15.5px;min-width:140px;color:inherit}
+input[type=search]{min-width:300px}
 .chk{display:flex;align-items:center;gap:7px;font-size:14px;color:var(--muted);padding-bottom:9px}
 .chk input{width:17px;height:17px}
 .count{font-size:13.5px;color:var(--muted);padding-bottom:9px;margin-left:auto}
@@ -52,17 +52,17 @@ input[type=search]{min-width:280px}
      font:inherit;font-size:14px;text-decoration:none;color:var(--ink);display:inline-block}
 .btn:hover{border-color:#c9c0b2}
 .btn:disabled{opacity:.4;cursor:default}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:18px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;
       text-decoration:none;color:inherit;display:flex;flex-direction:column;text-align:left;padding:0;cursor:pointer;font:inherit}
-.card:hover{border-color:#c9c0b2;box-shadow:0 2px 10px rgba(0,0,0,.07)}
+.card:hover{border-color:#c9c0b2;box-shadow:0 3px 14px rgba(0,0,0,.09)}
 .thumb{aspect-ratio:4/3;background:#efece6;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.thumb .no{font-size:12.5px;color:#9d9587;text-align:center;padding:0 10px;line-height:1.4}
-.cap{padding:10px 12px 12px}
-.cap b{display:block;font-size:15px;font-weight:600;line-height:1.32;margin-bottom:3px;
+.thumb .no{font-size:13.5px;color:#9d9587;text-align:center;padding:0 12px;line-height:1.45}
+.cap{padding:13px 15px 15px}
+.cap b{display:block;font-size:16.5px;font-weight:600;line-height:1.32;margin-bottom:4px;
        display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.cap span{font-size:12.5px;color:var(--muted)}
+.cap span{font-size:14px;color:var(--muted)}
 .pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;border:1px solid var(--line);
       background:#fff;color:var(--muted);white-space:nowrap}
 .pill.a{background:var(--ok-soft);border-color:#cfe3d5;color:var(--ok)}
@@ -172,7 +172,7 @@ pre{background:#fbfaf7;border:1px solid var(--line);border-radius:10px;padding:1
 </section>
 
 <div class="foot">
-Source: HK4As Kam Fan archive via <code>aaaa.com.hk/work</code>; compiled 2026-11-29.
+Source: HK4As Kam Fan archive via <code>aaaa.com.hk/work</code>; compiled 2026-11-29. <b>Layout v3 · 18&nbsp;px base · 340&nbsp;px cards</b>.
 
 <br>Data: <a href="../entries.json">entries.json</a> ·
 <a href="https://github.com/tesolchina/hk4as-entries">repo</a> ·
