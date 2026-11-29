@@ -3,242 +3,181 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kam Fan entries — browse and analysis</title>
+<title>HK4As Kam Fan archive — entry boards, collection and analysis</title>
 <style>
-  :root{
-    --bg:#f7f5f1; --panel:#fff; --ink:#1c1a17; --muted:#6b6558; --line:#e2ddd3;
-    --accent:#8a2b12; --accent-soft:#f3e7e2; --ok:#1d6b3a; --ok-soft:#e6f1e9;
-  }
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--ink);
-       font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans TC",sans-serif}
-  header{background:var(--panel);border-bottom:1px solid var(--line);padding:18px 22px}
-  h1{margin:0 0 4px;font-size:21px;letter-spacing:.2px}
-  .sub{color:var(--muted);font-size:13px}
-  .stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}
-  .stat{font-size:12px;color:var(--muted)}
-  .stat b{display:block;font-size:17px;color:var(--ink);font-weight:600}
-  .filters{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
-           padding:12px 22px;display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
-  .f{display:flex;flex-direction:column;gap:4px}
-  .f label{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
-  select,input[type=search]{padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:#fff;
-          font:inherit;min-width:130px;color:inherit}
-  input[type=search]{min-width:220px}
-  .spacer{flex:1}
-  .count{font-size:12px;color:var(--muted);padding-bottom:8px}
-  main{display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,420px);gap:0;align-items:start}
-  @media (max-width:900px){main{grid-template-columns:1fr}}
-  .listwrap{min-width:0;border-right:1px solid var(--line)}
-  table{width:100%;border-collapse:collapse;background:var(--panel)}
-  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);font-size:13px;vertical-align:top}
-  th{position:sticky;top:57px;background:#fbfaf7;font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);z-index:3}
-  tbody tr{cursor:pointer}
-  tbody tr:hover{background:#fbf8f3}
-  tbody tr.sel{background:var(--accent-soft)}
-  .yr{color:var(--muted);white-space:nowrap}
-  .ttl{font-weight:500}
-  .pill{display:inline-block;padding:1px 7px;border-radius:999px;font-size:11px;border:1px solid var(--line);background:#fff;color:var(--muted);white-space:nowrap}
-  .pill.kam{background:var(--accent-soft);border-color:#e3c9c0;color:var(--accent)}
-  .pill.an{background:var(--ok-soft);border-color:#cfe3d5;color:var(--ok)}
-  .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#cfc9bd}
-  .dot.on{background:var(--ok)}
-  .pager{display:flex;gap:8px;align-items:center;padding:12px 22px;font-size:13px}
-  .pager button{padding:6px 12px;border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer;font:inherit}
-  .pager button:disabled{opacity:.4;cursor:default}
-  .detail{position:sticky;top:57px;background:var(--panel);padding:18px 20px;min-height:60vh}
-  @media (max-width:900px){.detail{position:static;border-top:1px solid var(--line)}}
-  .detail h2{margin:6px 0 2px;font-size:19px}
-  .detail .meta{color:var(--muted);font-size:13px;margin-bottom:12px}
-  .detail h3{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:18px 0 8px;border-top:1px solid var(--line);padding-top:12px}
-  dl{display:grid;grid-template-columns:92px 1fr;gap:6px 10px;margin:0;font-size:13px}
-  dt{color:var(--muted)}
-  dd{margin:0}
-  ul.an{margin:0;padding-left:16px;font-size:13px}
-  ul.an li{margin-bottom:6px}
-  .chips{display:flex;flex-wrap:wrap;gap:6px}
-  .chip{font-size:11px;padding:2px 8px;border-radius:999px;background:#f1efe9;border:1px solid var(--line)}
-  .btn{display:inline-block;margin-top:10px;padding:7px 12px;border-radius:6px;background:var(--accent);color:#fff;
-       text-decoration:none;font-size:13px}
-  .btn.ghost{background:#fff;color:var(--accent);border:1px solid #e3c9c0}
-  .empty{color:var(--muted);font-size:14px;padding:6px 0}
-  .note{font-size:12px;color:var(--muted);margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+:root{
+  --bg:#f7f5f1; --panel:#fff; --ink:#1c1a17; --muted:#5f594d; --line:#e2ddd3;
+  --accent:#8a2b12; --accent-soft:#f3e7e2; --ok:#1d6b3a; --ok-soft:#e6f1e9;
+  --warn:#8a6a12; --warn-soft:#f7f0dc; --blue:#2b4a6f; --blue-soft:#e8eef6;
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font:17px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans TC",sans-serif}
+.wrap{max-width:1440px;margin:0 auto;padding:0 28px 72px}
+header{background:var(--panel);border-bottom:1px solid var(--line);padding:22px 0 18px}
+header .wrap{padding-bottom:0}
+h1{margin:0 0 6px;font-size:27px;letter-spacing:.2px;line-height:1.25}
+.sub{color:var(--muted);font-size:15px}
+nav.site{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+nav.site a{font-size:14px;padding:7px 15px;border-radius:999px;border:1px solid var(--line);
+           background:#fbfaf7;color:var(--muted);text-decoration:none}
+nav.site a:hover{border-color:#c9c0b2;color:var(--ink)}
+nav.site a.on{background:var(--accent-soft);border-color:#e3c9c0;color:var(--accent);font-weight:600}
+.stats{display:flex;gap:34px;flex-wrap:wrap;margin:22px 0 6px}
+.stat{font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
+.stat b{display:block;font-size:25px;color:var(--ink);font-weight:650;letter-spacing:0;
+        text-transform:none;line-height:1.25}
+section{margin-top:44px}
+h2{font-size:21px;margin:0 0 8px;letter-spacing:.1px}
+h3{font-size:17px;margin:28px 0 10px}
+.lede{color:var(--muted);font-size:15.5px;margin:0 0 16px;max-width:82ch}
+table{width:100%;border-collapse:collapse;background:var(--panel);margin:10px 0 6px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);font-size:14.5px;vertical-align:top}
+th{background:#fbfaf7;font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.sum td{font-weight:650;background:#fbfaf7}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.filters{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line);
+         padding:12px 0;display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin-bottom:18px}
+.f{display:flex;flex-direction:column;gap:4px}
+.f label{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+select,input[type=search]{padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:#fff;
+        font:inherit;font-size:14.5px;min-width:132px;color:inherit}
+input[type=search]{min-width:280px}
+.chk{display:flex;align-items:center;gap:7px;font-size:14px;color:var(--muted);padding-bottom:9px}
+.chk input{width:17px;height:17px}
+.count{font-size:13.5px;color:var(--muted);padding-bottom:9px;margin-left:auto}
+.btn{padding:8px 15px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;
+     font:inherit;font-size:14px;text-decoration:none;color:var(--ink);display:inline-block}
+.btn:hover{border-color:#c9c0b2}
+.btn:disabled{opacity:.4;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;
+      text-decoration:none;color:inherit;display:flex;flex-direction:column;text-align:left;padding:0;cursor:pointer;font:inherit}
+.card:hover{border-color:#c9c0b2;box-shadow:0 2px 10px rgba(0,0,0,.07)}
+.thumb{aspect-ratio:4/3;background:#efece6;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .no{font-size:12.5px;color:#9d9587;text-align:center;padding:0 10px;line-height:1.4}
+.cap{padding:10px 12px 12px}
+.cap b{display:block;font-size:15px;font-weight:600;line-height:1.32;margin-bottom:3px;
+       display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cap span{font-size:12.5px;color:var(--muted)}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;border:1px solid var(--line);
+      background:#fff;color:var(--muted);white-space:nowrap}
+.pill.a{background:var(--ok-soft);border-color:#cfe3d5;color:var(--ok)}
+.pill.b{background:var(--blue-soft);border-color:#d3dfec;color:var(--blue)}
+.pill.c{background:var(--warn-soft);border-color:#e6d9b0;color:var(--warn)}
+.pill.n{background:#f1efe9;border-color:#e2ddd3;color:#8b8375}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{font-size:13px;padding:4px 11px;border-radius:999px;background:#f1efe9;border:1px solid var(--line)}
+.pager{display:flex;gap:10px;align-items:center;margin-top:22px;font-size:14.5px}
+.pager .mid{margin:0 auto 0 0;color:var(--muted)}
+.detail{position:fixed;inset:0 0 0 auto;width:min(640px,94vw);background:var(--panel);
+        border-left:1px solid var(--line);box-shadow:-8px 0 30px rgba(0,0,0,.12);
+        transform:translateX(102%);transition:transform .18s ease;z-index:30;overflow-y:auto;padding:26px 28px}
+.detail.open{transform:none}
+.detail .x{position:absolute;top:14px;right:18px;border:0;background:none;font-size:26px;cursor:pointer;color:var(--muted)}
+.detail h2{font-size:22px;margin:10px 0 4px;padding-right:36px}
+.detail .meta{color:var(--muted);font-size:14px;margin-bottom:14px}
+.detail img{width:100%;border:1px solid var(--line);border-radius:8px;margin:8px 0 14px;background:#efece6}
+dl{display:grid;grid-template-columns:120px 1fr;gap:8px 12px;margin:0;font-size:14.5px}
+dt{color:var(--muted)}
+dd{margin:0}
+.note{border-left:4px solid var(--accent);background:var(--accent-soft);padding:14px 18px;
+      font-size:15px;border-radius:0 8px 8px 0;margin:16px 0}
+.note.ok{border-color:var(--ok);background:var(--ok-soft)}
+.note.blue{border-color:var(--blue);background:var(--blue-soft)}
+details{border-top:1px solid var(--line);padding:14px 0}
+details>summary{cursor:pointer;font-size:15.5px;font-weight:600;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"▸ ";color:var(--muted)}
+details[open]>summary::before{content:"▾ "}
+.foot{margin-top:52px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;line-height:1.7}
+.foot a{color:var(--accent)}
+/* flow */
+.loop{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:20px 0}
+.loop .node{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 16px;position:relative}
+.loop .node .step{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.loop .node h4{margin:4px 0 6px;font-size:17px;line-height:1.3}
+.loop .node p{margin:0;font-size:14px;color:var(--muted)}
+.flow{display:flex;flex-direction:column;gap:0;margin:22px 0}
+.stage{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.stage .step{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.stage h4{margin:3px 0 8px;font-size:19px}
+.stage p{margin:0;font-size:15px;color:var(--muted)}
+.arrow{text-align:center;color:#b9b1a2;font-size:22px;line-height:1.1;padding:3px 0}
+.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:14px}
+.branch{background:#fbfaf7;border:1px solid var(--line);border-radius:10px;padding:16px 17px}
+.branch h5{margin:0 0 5px;font-size:16px}
+.branch .tool{font-size:13px;color:var(--accent);margin:0 0 8px}
+.branch ul{margin:0;padding-left:18px;font-size:14px;color:var(--muted)}
+.branch li{margin-bottom:5px}
+.ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin:18px 0}
+.ex figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.ex img{width:100%;display:block;background:#efece6;border-bottom:1px solid var(--line)}
+.ex figcaption{padding:13px 15px;font-size:14px;color:var(--muted);line-height:1.55}
+.ex figcaption b{color:var(--ink);display:block;font-size:15px;margin-bottom:4px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;background:#f1efe9;
+     padding:1px 6px;border-radius:4px}
+pre{background:#fbfaf7;border:1px solid var(--line);border-radius:10px;padding:16px 18px;overflow-x:auto;
+    font-size:13.5px;line-height:1.55}
+.q{font-size:14px;color:var(--muted);font-style:italic;margin:8px 0 0}
+.zh{font-size:15.5px;line-height:1.85}
+.zh b{color:var(--accent)}
 </style>
 </head>
 <body>
-<nav class="site" style="display:flex;gap:6px;flex-wrap:wrap;padding:10px 22px 0"><a href="./full_pic/" style="font-size:12.5px;padding:5px 11px;border-radius:999px;border:1px solid #e2ddd3;background:#fbfaf7;color:#6b6558;text-decoration:none">full_pic</a><a href="./to_analyze/" style="font-size:12.5px;padding:5px 11px;border-radius:999px;border:1px solid #e2ddd3;background:#fbfaf7;color:#6b6558;text-decoration:none">to_analyze</a><a href="./workflow/" style="font-size:12.5px;padding:5px 11px;border-radius:999px;border:1px solid #e2ddd3;background:#fbfaf7;color:#6b6558;text-decoration:none">workflow</a></nav>
-<header>
-  <h1>Kam Fan Awards — all entries, with analysis</h1>
-  <div class="sub">Hong Kong 4As Kam Fan archive, 1984–2025 · one row per award entry · analysis computed from the archive's own detail pages</div>
-  <div class="stats" id="stats"></div>
-</header>
+<header><div class="wrap">
+<h1>HK4As Kam Fan archive — entry boards, collection and analysis</h1>
+<div class="sub">3,386 award records 1984–2025 · 2,575 entry boards · four views of the same data</div>
+<nav class="site"><a href="../" class="on">overview</a><a href="../full_pic/">full_pic</a><a href="../to_analyze/">to_analyze</a><a href="../workflow/">workflow</a><a href="../pilot/">pilot</a></nav>
+</div></header>
+<main class="wrap">
 
-<div class="filters">
-  <div class="f"><label for="fYear">Year</label><select id="fYear"></select></div>
-  <div class="f"><label for="fGroup">Media</label><select id="fGroup"></select></div>
-  <div class="f"><label for="fMedal">Award</label><select id="fMedal"></select></div>
-  <div class="f"><label for="fStatus">Analysis</label>
-    <select id="fStatus">
-      <option value="">All entries</option>
-      <option value="an">Measured only</option>
-      <option value="film">Has a film</option>
-      <option value="board">Has a board</option>
-      <option value="noan">Not yet measured</option>
-    </select>
-  </div>
-  <div class="f"><label for="fQ">Search</label><input id="fQ" type="search" placeholder="title, brand, agency"></div>
-  <div class="spacer"></div>
-  <div class="count" id="count"></div>
+<div class="stats">
+  <div class="stat">records<b>3,386</b></div>
+  <div class="stat">entry boards<b>2,575</b></div>
+  <div class="stat">distinct pictures<b>2,018</b></div>
+  <div class="stat">category groups<b>9</b></div>
+  <div class="stat">years<b>1984–2025</b></div>
 </div>
 
-<main>
-  <div class="listwrap">
-    <table>
-      <thead><tr><th style="width:52px">Year</th><th>Entry title</th><th style="width:150px">Media</th><th style="width:120px">Award</th><th style="width:28px" title="measured"></th></tr></thead>
-      <tbody id="rows"></tbody>
-    </table>
-    <div class="pager">
-      <button id="prev">← Prev</button>
-      <button id="next">Next →</button>
-      <span id="pageinfo"></span>
-    </div>
-  </div>
-  <aside class="detail" id="detail">
-    <div class="empty">Select an entry to see its analysis.</div>
-  </aside>
+<section>
+<h2>Four views of one archive</h2>
+<p class="lede">This is the front door. The data is the organiser's own Kam Fan record; the analysis is for a newspaper column on what Hong Kong advertising changed, measured rather than remembered.</p>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:18px"><a class="panel" href="./full_pic/" style="display:block;text-decoration:none;color:inherit;padding:22px 24px"><div style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700">full_pic</div><h3 style="margin:6px 0 6px;font-size:20px">Every entry</h3><p style="margin:0;font-size:15px;color:var(--muted)">3,386 records with the category × decade tables, medal shares and a filterable gallery of the whole archive.</p></a><a class="panel" href="./to_analyze/" style="display:block;text-decoration:none;color:inherit;padding:22px 24px"><div style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700">to_analyze</div><h3 style="margin:6px 0 6px;font-size:20px">The collection</h3><p style="margin:0;font-size:15px;color:var(--muted)">2,018 distinct pictures, 1985–2025, de-duplicated by MD5 and tagged by board kind; 1,650 analysis-ready.</p></a><a class="panel" href="./workflow/" style="display:block;text-decoration:none;color:inherit;padding:22px 24px"><div style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700">workflow</div><h3 style="margin:6px 0 6px;font-size:20px">The method</h3><p style="margin:0;font-size:15px;color:var(--muted)">Three measurement routes, one merged table, then pattern recognition — with worked examples.</p></a><a class="panel" href="./pilot/" style="display:block;text-decoration:none;color:inherit;padding:22px 24px"><div style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700">pilot</div><h3 style="margin:6px 0 6px;font-size:20px">The pilot</h3><p style="margin:0;font-size:15px;color:var(--muted)">50 stratified boards measured three ways, with the backend agreement check.</p></a></div>
+</section>
+
+<section>
+<h2>The archive, by category and decade</h2>
+<table><thead><tr><th>category group</th><th class="num">1980s</th><th class="num">1990s</th><th class="num">2000s</th><th class="num">2010s</th><th class="num">2020s</th><th class="num">total</th></tr></thead>
+<tbody><tr><td>Film / TV / Cinema</td><td class="num">32</td><td class="num">497</td><td class="num">316</td><td class="num">56</td><td class="num">25</td><td class="num"><b>926</b></td></tr><tr><td>Print / Press / Poster</td><td class="num">27</td><td class="num">441</td><td class="num">221</td><td class="num">60</td><td class="num">15</td><td class="num"><b>764</b></td></tr><tr><td>Media / Integrated</td><td class="num">0</td><td class="num">3</td><td class="num">64</td><td class="num">188</td><td class="num">107</td><td class="num"><b>362</b></td></tr><tr><td>Out of Home / Ambient</td><td class="num">5</td><td class="num">70</td><td class="num">89</td><td class="num">104</td><td class="num">29</td><td class="num"><b>297</b></td></tr><tr><td>Design & Craft</td><td class="num">0</td><td class="num">12</td><td class="num">25</td><td class="num">131</td><td class="num">106</td><td class="num"><b>274</b></td></tr><tr><td>Digital / Social / Interactive</td><td class="num">0</td><td class="num">0</td><td class="num">83</td><td class="num">106</td><td class="num">78</td><td class="num"><b>267</b></td></tr><tr><td>Special categories</td><td class="num">18</td><td class="num">21</td><td class="num">80</td><td class="num">25</td><td class="num">92</td><td class="num"><b>236</b></td></tr><tr><td>Promo & Direct</td><td class="num">0</td><td class="num">20</td><td class="num">13</td><td class="num">66</td><td class="num">58</td><td class="num"><b>157</b></td></tr><tr><td>Radio / Audio</td><td class="num">2</td><td class="num">36</td><td class="num">46</td><td class="num">13</td><td class="num">6</td><td class="num"><b>103</b></td></tr><tr class="sum"><td>total</td><td class="num">84</td><td class="num">1100</td><td class="num">937</td><td class="num">749</td><td class="num">516</td><td class="num">3386</td></tr></tbody></table>
+</section>
+
+<section>
+<h2>By medal</h2>
+<table style="max-width:560px"><thead><tr><th>medal</th><th class="num">records</th><th class="num">share</th></tr></thead><tbody><tr><td>Bronze</td><td class="num">1680</td><td class="num">49.6%</td></tr><tr><td>Silver</td><td class="num">1024</td><td class="num">30.2%</td></tr><tr><td>Gold</td><td class="num">432</td><td class="num">12.8%</td></tr><tr><td>Merit</td><td class="num">133</td><td class="num">3.9%</td></tr><tr><td>Grand / Kam Fan</td><td class="num">65</td><td class="num">1.9%</td></tr><tr><td>Best</td><td class="num">46</td><td class="num">1.4%</td></tr><tr><td>Other</td><td class="num">5</td><td class="num">0.1%</td></tr><tr><td>blank</td><td class="num">1</td><td class="num">0.0%</td></tr></tbody></table>
+</section>
+
+<section>
+<h2>Where the numbers come from</h2>
+<div class="panel"><dl>
+<dt>source</dt><dd>the HK4As Kam Fan archive at <code>kamfan.admango.com</code>, reached from <code>aaaa.com.hk/work</code> — the organiser's record of its own award.</dd>
+<dt>records</dt><dd>3,386 award entries, 1984–2025, with title, category, medal, agency and advertiser.</dd>
+<dt>pictures</dt><dd>2,575 entry boards probed alive on 25 Nov 2026 (4.0 GB); a further 1,524 films (71.7 GB) are out of scope here.</dd>
+<dt>de-duplication</dt><dd>from 2010 one case board is filed under every category it entered, so records ≠ pictures: 2,575 filings hold 2,018 distinct images (MD5).</dd>
+<dt>typography</dt><dd>this page uses a 17 px base and a 1440 px container; the previous version set body text at 13 px with absolute sizes, which is why it read small — see <a href="https://github.com/tesolchina/hk4as-entries/issues/1">issue #1</a>.</dd>
+</dl></div>
+</section>
+
+<div class="foot">
+Source: HK4As Kam Fan archive via <code>aaaa.com.hk/work</code>; compiled 2026-11-29.
+
+<br>Data: <a href="../entries.json">entries.json</a> ·
+<a href="https://github.com/tesolchina/hk4as-entries">repo</a> ·
+research record: <a href="https://github.com/luoki0919/SmartDecision/issues/95">SmartDecision#95</a>.
+</div>
 </main>
-<footer style="padding:16px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px">
-  Kam Fan archive data © The Association of Accredited Advertising Agencies of Hong Kong (HK4As);
-  used here for research and teaching. Analysis and page: tesolchina/simongtd #341.
-  Entry boards open on the archive's own site.
-</footer>
-
-<script>
-const PAGE = 50;
-let DATA = [], VIEW = [], page = 0, selected = null;
-
-const $ = s => document.querySelector(s);
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-
-function tier(m){
-  const x = (m||"").toLowerCase();
-  if (x.includes("kam fan")) return "Kam Fan / Grand";
-  for (const t of ["gold","silver","bronze","merit"]) if (x.includes(t)) return t[0].toUpperCase()+t.slice(1);
-  return (m||"Other").trim() || "Other";
-}
-
-fetch("entries.json").then(r=>r.json()).then(d=>{
-  DATA = d;
-  buildStats(); buildFilters(); apply();
-}).catch(e=>{
-  $("#detail").innerHTML = '<div class="empty">Could not load entries.json — '+esc(e.message)+'</div>';
-});
-
-function buildStats(){
-  const n = DATA.length;
-  const measured = DATA.filter(x=>x.analysed).length;
-  const films = DATA.filter(x=>x.film).length;
-  const boards = DATA.filter(x=>x.board).length;
-  $("#stats").innerHTML = [
-    [n.toLocaleString(), "entries"], [measured.toLocaleString(), "analysed (measured film)"],
-    [films.toLocaleString(), "carry a film"], [boards.toLocaleString(), "carry a board"]
-  ].map(([v,l])=>`<div class="stat"><b>${v}</b>${l}</div>`).join("");
-}
-
-function buildFilters(){
-  const years = [...new Set(DATA.map(x=>x.year).filter(Boolean))].sort((a,b)=>a-b);
-  $("#fYear").innerHTML = '<option value="">All years</option>' +
-    years.map(y=>`<option value="${y}">${y}</option>`).join("");
-  const groups = [...new Set(DATA.map(x=>x.group))].sort();
-  $("#fGroup").innerHTML = '<option value="">All media</option>' +
-    groups.map(g=>`<option value="${esc(g)}">${esc(g)}</option>`).join("");
-  const medals = ["Kam Fan / Grand","Gold","Silver","Bronze","Merit","Other"];
-  $("#fMedal").innerHTML = '<option value="">All awards</option>' +
-    medals.map(m=>`<option value="${m}">${m}</option>`).join("");
-}
-
-function apply(){
-  const y = $("#fYear").value, g = $("#fGroup").value, m = $("#fMedal").value,
-        st = $("#fStatus").value, q = $("#fQ").value.trim().toLowerCase();
-  VIEW = DATA.filter(x=>{
-    if (y && String(x.year) !== y) return false;
-    if (g && x.group !== g) return false;
-    if (m && tier(x.medal) !== m) return false;
-    if (st === "an" && !x.analysed) return false;
-    if (st === "noan" && x.analysed) return false;
-    if (st === "film" && !x.film) return false;
-    if (st === "board" && !x.board) return false;
-    if (q){
-      const hay = (x.title+" "+x.adv+" "+x.agency).toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
-    return true;
-  }).sort((a,b)=> (b.year||0)-(a.year||0) || a.id.localeCompare(b.id));
-  page = 0;
-  render();
-}
-
-function render(){
-  const start = page*PAGE;
-  const slice = VIEW.slice(start, start+PAGE);
-  $("#rows").innerHTML = slice.map(x=>`
-    <tr data-id="${x.id}" class="${selected===x.id?'sel':''}">
-      <td class="yr">${x.year||""}</td>
-      <td class="ttl">${esc(x.title||"(untitled)")}</td>
-      <td><span class="pill">${esc((x.media||"—").slice(0,26))}</span></td>
-      <td>${x.medal?`<span class="pill ${tier(x.medal)==='Kam Fan / Grand'?'kam':''}">${esc(tier(x.medal))}</span>`:""}</td>
-      <td><span class="dot ${x.analysed?'on':''}" title="${x.analysed?'measured':'not yet measured'}"></span></td>
-    </tr>`).join("");
-  document.querySelectorAll("#rows tr").forEach(tr=>tr.onclick=()=>{ selected=tr.dataset.id; render(); show(tr.dataset.id); });
-  $("#count").textContent = `${VIEW.length.toLocaleString()} entries match`;
-  const pages = Math.max(1, Math.ceil(VIEW.length/PAGE));
-  $("#pageinfo").textContent = `page ${page+1} / ${pages}`;
-  $("#prev").disabled = page===0;
-  $("#next").disabled = page>=pages-1;
-}
-
-$("#prev").onclick = ()=>{ if(page>0){page--;render();} };
-$("#next").onclick = ()=>{ if((page+1)*PAGE < VIEW.length){page++;render();} };
-["fYear","fGroup","fMedal","fStatus"].forEach(id=>$("#"+id).onchange=apply);
-$("#fQ").oninput = ()=>{ clearTimeout(window._t); window._t = setTimeout(apply, 150); };
-
-function show(id){
-  const x = DATA.find(e=>e.id===id);
-  if (!x) return;
-  const t = tier(x.medal);
-  const bullets = [];
-  if (x.title){
-    bullets.push(`<b>Title</b>: ${x.w} word${x.w===1?"":"s"}${x.w?` · ${esc(x.shape)}`:""} · ${x.en?"English only":"contains Chinese"}.`);
-  }
-  if (x.analysed){
-    bullets.push(`<b>Film measured</b>: ${x.dur} s · ${x.shots} shots · average shot ${x.shot_len.toFixed(1)} s · ${esc(x.frame)}.`);
-  } else if (x.film){
-    bullets.push(`<b>Film</b>: hosted in the archive, not yet measured.`);
-  } else {
-    bullets.push(`<b>Film</b>: none hosted — this entry is evidenced by its board.`);
-  }
-  if (x.board) bullets.push(`<b>Board</b>: available (headline + body copy).`);
-  if (x.roles.length) bullets.push(`<b>Credits recorded</b>: ${x.roles.map(r=>esc(r)).join(", ")}.`);
-
-  $("#detail").innerHTML = `
-    <div class="sub">${x.year||""} · ${esc(x.group)}</div>
-    <h2>${esc(x.title||"(untitled)")}</h2>
-    <div class="meta">${t!=='Other'?`<span class="pill ${t==='Kam Fan / Grand'?'kam':''}">${esc(t)}</span> `:""}${esc(x.media||"—")}</div>
-    <dl>
-      <dt>Advertiser</dt><dd>${esc(x.adv||"—")}</dd>
-      <dt>Agency</dt><dd>${esc(x.agency||"—")}</dd>
-      <dt>Category</dt><dd>${esc(x.cat||"—")}</dd>
-      <dt>Archive ID</dt><dd>${esc(x.id)}</dd>
-    </dl>
-    <h3>Analysis</h3>
-    <ul class="an">${bullets.map(b=>`<li>${b}</li>`).join("")}</ul>
-    ${x.board?`<a class="btn ghost" href="${esc(x.board)}" target="_blank" rel="noopener">Open entry board ↗</a>`:""}
-    <h3>Credits</h3>
-    ${x.roles.length?`<div class="chips">${x.roles.map(r=>`<span class="chip">${esc(r)}</span>`).join("")}</div>`:'<div class="empty">No credits recorded on this record.</div>'}
-    ${x.cd?`<dl style="margin-top:10px"><dt>Creative dir.</dt><dd>${esc(x.cd)}</dd>${x.writer?`<dt>Writer</dt><dd>${esc(x.writer)}</dd>`:""}${x.director?`<dt>Director</dt><dd>${esc(x.director)}</dd>`:""}${x.ph?`<dt>Prod. house</dt><dd>${esc(x.ph)}</dd>`:""}</dl>`:""}
-    <div class="note">${x.analysed?"Measured entry — film probed with ffprobe, cuts counted with ffmpeg scene detection.":"Not yet measured — shown for completeness; analysis is being added in batches."}</div>
-  `;
-}
-</script>
 </body>
 </html>
